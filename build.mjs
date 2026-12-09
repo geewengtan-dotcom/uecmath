@@ -70,8 +70,8 @@ a{color:inherit;text-decoration:none}
 .stat b{display:block;font-family:var(--serif);font-size:24px;color:var(--ink);line-height:1.2}
 .stat span{font-size:12px;color:var(--muted);font-family:var(--mono)}
 
-.filters{display:flex;gap:8px;flex-wrap:wrap;padding:14px 0 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:26px}
-.filters .grp{display:flex;gap:6px;align-items:center;margin-right:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding:14px 0 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:26px;max-width:100%}
+.filters .grp{display:flex;gap:6px;align-items:center;margin-right:14px;flex-wrap:wrap;min-width:0;max-width:100%}
 .filters .lbl{font-size:11.5px;color:var(--muted);font-family:var(--mono);letter-spacing:.06em}
 .fbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 13px;font-size:13px;color:var(--body);cursor:pointer;font-family:var(--sans)}
 .fbtn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -107,6 +107,8 @@ a{color:inherit;text-decoration:none}
 .opt.is-answer .mark{color:var(--ok)}
 .tag-ans{font-size:11px;color:var(--ok);background:#fff;border:1px solid rgba(47,122,85,.35);border-radius:999px;padding:0 7px;flex:none}
 .conj{margin:0 .3em;color:var(--muted);font-size:.94em}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:3px 0}
+.katex-display>.katex{white-space:normal}
 .qmarks{font-family:var(--mono);font-size:11.5px;color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:1px 8px}
 
 .part{display:flex;gap:10px;align-items:flex-start;margin:2px 0 12px}
@@ -192,6 +194,16 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   .ftab{display:block;overflow-x:auto;font-size:12.5px}
   .ftab th,.ftab td{padding:5px 9px}
   .gallery{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+  .plist{grid-template-columns:1fr}
+  .filters{flex-direction:column;align-items:stretch;gap:6px}
+  .filters .grp{margin-right:0}
+  .stats{flex-wrap:wrap;row-gap:14px}
+}
+@media(max-width:360px){
+  .wrap{padding:0 13px}
+  .nav{gap:10px;font-size:12px}
+  .hero h1{font-size:20px}
+  .brand{font-size:14px}
 }
 `;
 
