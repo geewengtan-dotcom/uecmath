@@ -25,6 +25,7 @@ const tex = (s, display = false) =>
 
 const renderText = (s) =>
   String(s)
+    .replace(/@@\s*或\s*/g, "@@")                 // 源里 @@ 后还留着「或」时去掉，避免重复
     .split("@@")
     .join("\u0000")                                  // 保护连接词
     .replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => tex(m, true))
@@ -145,6 +146,8 @@ a{color:inherit;text-decoration:none}
 .fold .fchev{font-family:var(--mono);color:var(--muted);font-size:11px;flex:none}
 .fold .fchev::after{content:"展开"}
 .fold[open] .fchev::after{content:"收起"}
+body[data-lang="en"] .fold .fchev::after{content:"open"}
+body[data-lang="en"] .fold[open] .fchev::after{content:"close"}
 .fold[open]{background:#fff;border-color:rgba(31,42,38,.26)}
 .fold-body{padding:2px 16px 14px 39px;font-size:14.5px;line-height:2;color:var(--ink)}
 .fold.hint .fico{color:var(--accent);border-color:var(--accent-soft);background:var(--accent-soft)}
@@ -192,11 +195,11 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 }
 `;
 
-const header = (sub, pre = "") => `<div class="topbar"><div class="wrap">
-  <a class="brand" href="${pre}index.html"><i>μ</i>uecmath<small>${sub}</small></a>
+const header = (sub, pre = "", subEn = "") => `<div class="topbar"><div class="wrap">
+  <a class="brand" href="${pre}index.html"><i>μ</i>uecmath<small${subEn ? ` data-zh="${esc(sub)}" data-en="${esc(subEn)}"` : ""}>${esc(sub)}</small></a>
   <div style="display:flex;align-items:center;gap:18px">
     <nav class="nav"><a href="${pre}index.html" data-zh="题库" data-en="Papers">题库</a><a href="${pre}about.html" data-zh="说明" data-en="About">说明</a></nav>
-    <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">中文</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
   </div>
 </div></div>`;
 
@@ -204,31 +207,35 @@ const LANGJS = `<script>
 const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{el.textContent=el.dataset.zh?el.dataset[l]:el.dataset[l];});};
-document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.setLang)));
-if(new URLSearchParams(location.search).get("lang")==="en")setLang("en");
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);localStorage.setItem("uecmath-lang",b.dataset.setLang);}));
+const ql=new URLSearchParams(location.search).get("lang");const saved=localStorage.getItem("uecmath-lang");setLang(ql||saved||"en");
 </script>`;
 
 /* ---------- 首页 ---------- */
 const levelLabel = (p) => (p.level ? `高级数学 ${p.level}` : "高级数学");
+const levelLabelEn = (p) => (p.level ? `Advanced Maths ${p.level}` : "Advanced Maths");
+const paperEn = (p) => ({ 毕业考: "Final exam", 预考: "Mock exam" }[p.paper] || p.paper);
 const qCount = (p) => (qmap.get(p.slug)?.questions.length ?? 0);
 
 const card = (p) => `
     <a class="pcard" href="papers/${p.slug}.html" data-year="${p.year}" data-level="${p.level || "AM"}">
-      <div class="row1"><span>${p.year}</span><span>·</span><span>${levelLabel(p)}</span></div>
-      <h3>${esc(p.school)}</h3>
+      <div class="row1"><span>${p.year}</span><span>·</span><span data-zh="${levelLabel(p)}" data-en="${levelLabelEn(p)}">${levelLabel(p)}</span></div>
+      <h3 data-zh="${esc(p.school)}" data-en="${esc(p.schoolEn || p.school)}">${esc(p.school)}</h3>
       <div class="row2">
-        <span>${p.paper}${p.isAnswer ? " · 含答案" : ""}</span><span>·</span><span>${p.pages} 页</span>
+        <span data-zh="${esc(p.paper)}" data-en="${esc(paperEn(p))}">${esc(p.paper)}</span>
+        ${p.isAnswer ? `<span>·</span><span data-zh="含答案" data-en="with answers">含答案</span>` : ""}
+        <span>·</span><span data-zh="${p.pages} 页" data-en="${p.pages} pages">${p.pages} 页</span>
         ${qCount(p) ? `<span class="badge ok" data-zh="已录入 ${qCount(p)} 题 · 带提示" data-en="${qCount(p)} questions · with hints">已录入 ${qCount(p)} 题 · 带提示</span>`
                     : `<span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>`}
       </div>
     </a>`;
 
 const indexHtml = `<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>uecmath · UEC 高级数学历年试题库</title>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>uecmath · UEC Advanced Maths past papers</title>
 <link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}</style></head>
-<body data-lang="zh">
-${header("题库")}
+<body data-lang="en">
+${header("题库", "", "Papers")}
 <main>
   <div class="wrap hero">
     <span class="kicker" data-zh="UEC 高级数学 · 开源索引" data-en="UEC Advanced Maths · Open index">UEC 高级数学 · 开源索引</span>
@@ -243,15 +250,15 @@ ${header("题库")}
     </div>
 
     <div class="filters">
-      <div class="grp"><span class="lbl">年份</span>
-        <button class="fbtn" data-filter="year" data-value="all" aria-pressed="true">全部</button>
+      <div class="grp"><span class="lbl" data-zh="年份" data-en="Year">年份</span>
+        <button class="fbtn" data-filter="year" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
         ${[...new Set(papers.map((p) => p.year))].sort((a, b) => b - a).map((y) => `<button class="fbtn" data-filter="year" data-value="${y}" aria-pressed="false">${y}</button>`).join("")}
       </div>
-      <div class="grp"><span class="lbl">卷别</span>
-        <button class="fbtn" data-filter="level" data-value="all" aria-pressed="true">全部</button>
-        <button class="fbtn" data-filter="level" data-value="AM" aria-pressed="false">高级数学</button>
-        <button class="fbtn" data-filter="level" data-value="I" aria-pressed="false">卷 I</button>
-        <button class="fbtn" data-filter="level" data-value="II" aria-pressed="false">卷 II</button>
+      <div class="grp"><span class="lbl" data-zh="卷别" data-en="Paper">卷别</span>
+        <button class="fbtn" data-filter="level" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
+        <button class="fbtn" data-filter="level" data-value="AM" aria-pressed="false" data-zh="高级数学" data-en="Adv. Maths">高级数学</button>
+        <button class="fbtn" data-filter="level" data-value="I" aria-pressed="false" data-zh="卷 I" data-en="Paper I">卷 I</button>
+        <button class="fbtn" data-filter="level" data-value="II" aria-pressed="false" data-zh="卷 II" data-en="Paper II">卷 II</button>
       </div>
     </div>
   </div>
@@ -377,18 +384,18 @@ const paperHtml = (p) => {
   const gallery = p.pagesFiles.map((f, i) => `
       <a href="../${f}" target="_blank" rel="noopener"><img src="../${f}" alt="第 ${i + 1} 页" loading="lazy"><span>p.${i + 1}</span></a>`).join("");
   return `<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${p.year} ${esc(p.school)} · ${levelLabel(p)} · uecmath</title>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
 <link rel="stylesheet" href="../assets/katex/katex.min.css"><style>${CSS}</style></head>
-<body data-lang="zh">
-${header(esc(p.school), "../")}
+<body data-lang="en">
+${header(p.school, "../", p.schoolEn || p.school)}
 <main>
   <div class="wrap">
-    <div class="crumbs"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a> / ${p.year} / ${esc(p.school)}</div>
+    <div class="crumbs"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a> / ${p.year} / <span data-zh="${esc(p.school)}" data-en="${esc(p.schoolEn || p.school)}">${esc(p.school)}</span></div>
     <div class="phead">
-      <span class="kicker">${p.year} · ${levelLabel(p)} · ${p.paper}</span>
-      <h1>${esc(p.school)}</h1>
-      <div class="m">${p.pages} 页 · ${p.isAnswer ? "含答案" : "试题"} · 文件 ${esc(prettyFile(p.file))}</div>
+      <span class="kicker">${p.year} · <span data-zh="${levelLabel(p)} · ${esc(p.paper)}" data-en="${levelLabelEn(p)} · ${esc(paperEn(p))}">${levelLabel(p)} · ${esc(p.paper)}</span></span>
+      <h1 data-zh="${esc(p.school)}" data-en="${esc(p.schoolEn || p.school)}">${esc(p.school)}</h1>
+      <div class="m">${p.pages} <span data-zh="页" data-en="pages">页</span> · <span data-zh="${p.isAnswer ? "含答案" : "试题"}" data-en="${p.isAnswer ? "with answers" : "question paper"}">${p.isAnswer ? "含答案" : "试题"}</span> · <span data-zh="文件" data-en="File">文件</span> ${esc(prettyFile(p.file))}</div>
     </div>
     ${qd ? `<div class="note"><b data-zh="已录入 ${qd.questions.length} 题" data-en="${qd.questions.length} questions catalogued">已录入 ${qd.questions.length} 题</b>
       <span data-zh="· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认。原卷有学生笔迹，仅作参考。" data-en="· Each question has a collapsible hint; some have an alternative method. Answers computed during re-typesetting; those marked “needs review” are unconfirmed.">· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认。原卷有学生笔迹，仅作参考。</span></div>
@@ -415,11 +422,11 @@ ${LANGJS}
 
 /* ---------- 说明页 ---------- */
 const aboutHtml = `<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>说明 · uecmath</title>
 <link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}</style></head>
-<body data-lang="zh">
-${header("说明")}
+<body data-lang="en">
+${header("说明", "", "About")}
 <main><div class="wrap">
   <div class="hero"><span class="kicker">About</span><h1 data-zh="这个站是怎么做的" data-en="How this site is made">这个站是怎么做的</h1></div>
   <div class="note" style="font-size:14.5px;line-height:2">

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2025 大山脚日新独立中学 · 高级数学 · uecmath</title>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2025 Jit Sin High School · Advanced Maths · uecmath</title>
 <link rel="stylesheet" href="../assets/katex/katex.min.css"><style>
 :root{
   --paper:#FAF8F3; --card:#fff; --ink:#1F2A26; --body:#3C4742; --muted:#7C877F;
@@ -109,6 +109,8 @@ a{color:inherit;text-decoration:none}
 .fold .fchev{font-family:var(--mono);color:var(--muted);font-size:11px;flex:none}
 .fold .fchev::after{content:"展开"}
 .fold[open] .fchev::after{content:"收起"}
+body[data-lang="en"] .fold .fchev::after{content:"open"}
+body[data-lang="en"] .fold[open] .fchev::after{content:"close"}
 .fold[open]{background:#fff;border-color:rgba(31,42,38,.26)}
 .fold-body{padding:2px 16px 14px 39px;font-size:14.5px;line-height:2;color:var(--ink)}
 .fold.hint .fico{color:var(--accent);border-color:var(--accent-soft);background:var(--accent-soft)}
@@ -155,21 +157,21 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   .gallery{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
 }
 </style></head>
-<body data-lang="zh">
+<body data-lang="en">
 <div class="topbar"><div class="wrap">
-  <a class="brand" href="../index.html"><i>μ</i>uecmath<small>大山脚日新独立中学</small></a>
+  <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</small></a>
   <div style="display:flex;align-items:center;gap:18px">
     <nav class="nav"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a><a href="../about.html" data-zh="说明" data-en="About">说明</a></nav>
-    <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">中文</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
   </div>
 </div></div>
 <main>
   <div class="wrap">
-    <div class="crumbs"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a> / 2025 / 大山脚日新独立中学</div>
+    <div class="crumbs"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a> / 2025 / <span data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</span></div>
     <div class="phead">
-      <span class="kicker">2025 · 高级数学 · 毕业考</span>
-      <h1>大山脚日新独立中学</h1>
-      <div class="m">8 页 · 试题 · 文件 2025大山脚日新独立中学 高级数学 毕业考（试卷一和试卷二）.pdf</div>
+      <span class="kicker">2025 · <span data-zh="高级数学 · 毕业考" data-en="Advanced Maths · Final exam">高级数学 · 毕业考</span></span>
+      <h1 data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</h1>
+      <div class="m">8 <span data-zh="页" data-en="pages">页</span> · <span data-zh="试题" data-en="question paper">试题</span> · <span data-zh="文件" data-en="File">文件</span> 2025大山脚日新独立中学 高级数学 毕业考（试卷一和试卷二）.pdf</div>
     </div>
     <div class="note" data-zh="这份卷还没录入题目，下面是扫描页，可直接点开看。" data-en="This paper has not been catalogued; the scans are below.">这份卷还没录入题目，下面是扫描页，可直接点开看。</div>
     <h2 style="font-family:var(--serif);font-size:18px;color:var(--ink);margin:26px 0 4px" data-zh="扫描页" data-en="Scanned pages">扫描页</h2>
@@ -199,7 +201,7 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{el.textContent=el.dataset.zh?el.dataset[l]:el.dataset[l];});};
-document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.setLang)));
-if(new URLSearchParams(location.search).get("lang")==="en")setLang("en");
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);localStorage.setItem("uecmath-lang",b.dataset.setLang);}));
+const ql=new URLSearchParams(location.search).get("lang");const saved=localStorage.getItem("uecmath-lang");setLang(ql||saved||"en");
 </script>
 </body></html>

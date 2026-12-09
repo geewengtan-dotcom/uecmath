@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>uecmath · UEC 高级数学历年试题库</title>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>uecmath · UEC Advanced Maths past papers</title>
 <link rel="stylesheet" href="assets/katex/katex.min.css"><style>
 :root{
   --paper:#FAF8F3; --card:#fff; --ink:#1F2A26; --body:#3C4742; --muted:#7C877F;
@@ -109,6 +109,8 @@ a{color:inherit;text-decoration:none}
 .fold .fchev{font-family:var(--mono);color:var(--muted);font-size:11px;flex:none}
 .fold .fchev::after{content:"展开"}
 .fold[open] .fchev::after{content:"收起"}
+body[data-lang="en"] .fold .fchev::after{content:"open"}
+body[data-lang="en"] .fold[open] .fchev::after{content:"close"}
 .fold[open]{background:#fff;border-color:rgba(31,42,38,.26)}
 .fold-body{padding:2px 16px 14px 39px;font-size:14.5px;line-height:2;color:var(--ink)}
 .fold.hint .fico{color:var(--accent);border-color:var(--accent-soft);background:var(--accent-soft)}
@@ -155,12 +157,12 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   .gallery{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
 }
 </style></head>
-<body data-lang="zh">
+<body data-lang="en">
 <div class="topbar"><div class="wrap">
-  <a class="brand" href="index.html"><i>μ</i>uecmath<small>题库</small></a>
+  <a class="brand" href="index.html"><i>μ</i>uecmath<small data-zh="题库" data-en="Papers">题库</small></a>
   <div style="display:flex;align-items:center;gap:18px">
     <nav class="nav"><a href="index.html" data-zh="题库" data-en="Papers">题库</a><a href="about.html" data-zh="说明" data-en="About">说明</a></nav>
-    <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">中文</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
   </div>
 </div></div>
 <main>
@@ -177,417 +179,517 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
     </div>
 
     <div class="filters">
-      <div class="grp"><span class="lbl">年份</span>
-        <button class="fbtn" data-filter="year" data-value="all" aria-pressed="true">全部</button>
+      <div class="grp"><span class="lbl" data-zh="年份" data-en="Year">年份</span>
+        <button class="fbtn" data-filter="year" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
         <button class="fbtn" data-filter="year" data-value="2026" aria-pressed="false">2026</button><button class="fbtn" data-filter="year" data-value="2025" aria-pressed="false">2025</button><button class="fbtn" data-filter="year" data-value="2024" aria-pressed="false">2024</button><button class="fbtn" data-filter="year" data-value="2023" aria-pressed="false">2023</button>
       </div>
-      <div class="grp"><span class="lbl">卷别</span>
-        <button class="fbtn" data-filter="level" data-value="all" aria-pressed="true">全部</button>
-        <button class="fbtn" data-filter="level" data-value="AM" aria-pressed="false">高级数学</button>
-        <button class="fbtn" data-filter="level" data-value="I" aria-pressed="false">卷 I</button>
-        <button class="fbtn" data-filter="level" data-value="II" aria-pressed="false">卷 II</button>
+      <div class="grp"><span class="lbl" data-zh="卷别" data-en="Paper">卷别</span>
+        <button class="fbtn" data-filter="level" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
+        <button class="fbtn" data-filter="level" data-value="AM" aria-pressed="false" data-zh="高级数学" data-en="Adv. Maths">高级数学</button>
+        <button class="fbtn" data-filter="level" data-value="I" aria-pressed="false" data-zh="卷 I" data-en="Paper I">卷 I</button>
+        <button class="fbtn" data-filter="level" data-value="II" aria-pressed="false" data-zh="卷 II" data-en="Paper II">卷 II</button>
       </div>
     </div>
   </div>
 
   <div class="wrap"><div class="plist">
     <a class="pcard" href="papers/2026-pinhua-II.html" data-year="2026" data-level="II">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 II</span></div>
-      <h3>巴生滨华中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="巴生滨华中学" data-en="Pin Hua High School">巴生滨华中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>16 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="16 页" data-en="16 pages">16 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-hinhua-II.html" data-year="2026" data-level="II">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 II</span></div>
-      <h3>巴生兴华中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="巴生兴华中学" data-en="Hin Hua High School">巴生兴华中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>6 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="6 页" data-en="6 pages">6 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-jitsin-I.html" data-year="2026" data-level="I">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 I</span></div>
-      <h3>大山脚日新独立中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>7 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="7 页" data-en="7 pages">7 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-tsunjin.html" data-year="2026" data-level="AM">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学</span></div>
-      <h3>吉隆坡循人中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="吉隆坡循人中学" data-en="Tsun Jin High School">吉隆坡循人中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>9 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="9 页" data-en="9 pages">9 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-tsunjin-I.html" data-year="2026" data-level="I">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 I</span></div>
-      <h3>吉隆坡循人中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="吉隆坡循人中学" data-en="Tsun Jin High School">吉隆坡循人中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>5 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="5 页" data-en="5 pages">5 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-tsunjin-II.html" data-year="2026" data-level="II">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 II</span></div>
-      <h3>吉隆坡循人中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="吉隆坡循人中学" data-en="Tsun Jin High School">吉隆坡循人中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>15 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="15 页" data-en="15 pages">15 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-chungkwo-I.html" data-year="2026" data-level="I">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 I</span></div>
-      <h3>吉隆坡尊孔独立中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="吉隆坡尊孔独立中学" data-en="Chung Kwo High School">吉隆坡尊孔独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>10 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="10 页" data-en="10 pages">10 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-foonyew-kulai-II.html" data-year="2026" data-level="II">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 II</span></div>
-      <h3>宽柔中学古来分校</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="宽柔中学古来分校" data-en="Foon Yew Kulai">宽柔中学古来分校</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>14 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="14 页" data-en="14 pages">14 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-peihua.html" data-year="2026" data-level="AM">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学</span></div>
-      <h3>利丰港培华独立中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="利丰港培华独立中学" data-en="Pei Hua High School">利丰港培华独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>8 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="8 页" data-en="8 pages">8 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-payfong.html" data-year="2026" data-level="AM">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学</span></div>
-      <h3>马六甲培风中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="马六甲培风中学" data-en="Pay Fong High School">马六甲培风中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>5 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="5 页" data-en="5 pages">5 页</span>
         <span class="badge ok" data-zh="已录入 32 题 · 带提示" data-en="32 questions · with hints">已录入 32 题 · 带提示</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-payfong-II.html" data-year="2026" data-level="II">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 II</span></div>
-      <h3>马六甲培风中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="马六甲培风中学" data-en="Pay Fong High School">马六甲培风中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>6 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="6 页" data-en="6 pages">6 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-peimin.html" data-year="2026" data-level="AM">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学</span></div>
-      <h3>美里培民中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="美里培民中学" data-en="Pei Min High School">美里培民中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>8 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="8 页" data-en="8 pages">8 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-wongngiesiong-I.html" data-year="2026" data-level="I">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 I</span></div>
-      <h3>诗巫黄乃裳中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="诗巫黄乃裳中学" data-en="Wong Ngie Siong">诗巫黄乃裳中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>4 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="4 页" data-en="4 pages">4 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-wongngiesiong-II.html" data-year="2026" data-level="II">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学 II</span></div>
-      <h3>诗巫黄乃裳中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="诗巫黄乃裳中学" data-en="Wong Ngie Siong">诗巫黄乃裳中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>4 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="4 页" data-en="4 pages">4 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2026-sinmin.html" data-year="2026" data-level="AM">
-      <div class="row1"><span>2026</span><span>·</span><span>高级数学</span></div>
-      <h3>双溪大年新民独立中学</h3>
+      <div class="row1"><span>2026</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="双溪大年新民独立中学" data-en="Sin Min High School">双溪大年新民独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>9 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="9 页" data-en="9 pages">9 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2025-chung-hwa-klang.html" data-year="2025" data-level="AM">
-      <div class="row1"><span>2025</span><span>·</span><span>高级数学</span></div>
-      <h3>巴生中华独立中学</h3>
+      <div class="row1"><span>2025</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="巴生中华独立中学" data-en="Chung Hwa Klang">巴生中华独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>6 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="6 页" data-en="6 pages">6 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2025-jitsin.html" data-year="2025" data-level="AM">
-      <div class="row1"><span>2025</span><span>·</span><span>高级数学</span></div>
-      <h3>大山脚日新独立中学</h3>
+      <div class="row1"><span>2025</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>8 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="8 页" data-en="8 pages">8 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2025-jitsin-I.html" data-year="2025" data-level="I">
-      <div class="row1"><span>2025</span><span>·</span><span>高级数学 I</span></div>
-      <h3>大山脚日新独立中学</h3>
+      <div class="row1"><span>2025</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>8 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="8 页" data-en="8 pages">8 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2025-jitsin-II.html" data-year="2025" data-level="II">
-      <div class="row1"><span>2025</span><span>·</span><span>高级数学 II</span></div>
-      <h3>大山脚日新独立中学</h3>
+      <div class="row1"><span>2025</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>7 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="7 页" data-en="7 pages">7 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2025-kuen-cheng-I-pre.html" data-year="2025" data-level="I">
-      <div class="row1"><span>2025</span><span>·</span><span>高级数学 I</span></div>
-      <h3>吉隆坡坤成中学</h3>
+      <div class="row1"><span>2025</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="吉隆坡坤成中学" data-en="Kuen Cheng High School">吉隆坡坤成中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>10 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="10 页" data-en="10 pages">10 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2025-kuen-cheng-pre.html" data-year="2025" data-level="AM">
-      <div class="row1"><span>2025</span><span>·</span><span>高级数学</span></div>
-      <h3>吉隆坡坤成中学</h3>
+      <div class="row1"><span>2025</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="吉隆坡坤成中学" data-en="Kuen Cheng High School">吉隆坡坤成中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>16 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="16 页" data-en="16 pages">16 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2025-chung-hwa-pre.html" data-year="2025" data-level="AM">
-      <div class="row1"><span>2025</span><span>·</span><span>高级数学</span></div>
-      <h3>吉隆坡中华独立中学</h3>
+      <div class="row1"><span>2025</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="吉隆坡中华独立中学" data-en="Chung Hwa High School">吉隆坡中华独立中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>10 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="10 页" data-en="10 pages">10 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2025-peimin.html" data-year="2025" data-level="AM">
-      <div class="row1"><span>2025</span><span>·</span><span>高级数学</span></div>
-      <h3>美里培民中学</h3>
+      <div class="row1"><span>2025</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="美里培民中学" data-en="Pei Min High School">美里培民中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>7 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="7 页" data-en="7 pages">7 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-pinhua-I.html" data-year="2024" data-level="I">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 I</span></div>
-      <h3>巴生滨华中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="巴生滨华中学" data-en="Pin Hua High School">巴生滨华中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>18 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="18 页" data-en="18 pages">18 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-pinhua-II.html" data-year="2024" data-level="II">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 II</span></div>
-      <h3>巴生滨华中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="巴生滨华中学" data-en="Pin Hua High School">巴生滨华中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>16 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="16 页" data-en="16 pages">16 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-hinhua-II.html" data-year="2024" data-level="II">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 II</span></div>
-      <h3>巴生兴华中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="巴生兴华中学" data-en="Hin Hua High School">巴生兴华中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>8 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="8 页" data-en="8 pages">8 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-hinhua-II-ans.html" data-year="2024" data-level="II">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 II</span></div>
-      <h3>巴生兴华中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="巴生兴华中学" data-en="Hin Hua High School">巴生兴华中学</h3>
       <div class="row2">
-        <span>毕业考 · 含答案</span><span>·</span><span>9 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        <span>·</span><span data-zh="含答案" data-en="with answers">含答案</span>
+        <span>·</span><span data-zh="9 页" data-en="9 pages">9 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-hinhua-II-pre.html" data-year="2024" data-level="II">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 II</span></div>
-      <h3>巴生兴华中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="巴生兴华中学" data-en="Hin Hua High School">巴生兴华中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>8 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="8 页" data-en="8 pages">8 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-hinhua-II-pre-ans.html" data-year="2024" data-level="II">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 II</span></div>
-      <h3>巴生兴华中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="巴生兴华中学" data-en="Hin Hua High School">巴生兴华中学</h3>
       <div class="row2">
-        <span>预考 · 含答案</span><span>·</span><span>18 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        <span>·</span><span data-zh="含答案" data-en="with answers">含答案</span>
+        <span>·</span><span data-zh="18 页" data-en="18 pages">18 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-pei-chun-II.html" data-year="2024" data-level="II">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 II</span></div>
-      <h3>笨珍培群独立中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="笨珍培群独立中学" data-en="Pei Chun High School">笨珍培群独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>7 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="7 页" data-en="7 pages">7 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-jitsin.html" data-year="2024" data-level="AM">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学</span></div>
-      <h3>大山脚日新独立中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>8 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="8 页" data-en="8 pages">8 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-kuen-cheng-pre.html" data-year="2024" data-level="AM">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学</span></div>
-      <h3>吉隆坡坤成中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="吉隆坡坤成中学" data-en="Kuen Cheng High School">吉隆坡坤成中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>7 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="7 页" data-en="7 pages">7 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-tsunjin-I-pre.html" data-year="2024" data-level="I">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 I</span></div>
-      <h3>吉隆坡循人中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="吉隆坡循人中学" data-en="Tsun Jin High School">吉隆坡循人中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>6 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="6 页" data-en="6 pages">6 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-tsunjin-pre.html" data-year="2024" data-level="AM">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学</span></div>
-      <h3>吉隆坡循人中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="吉隆坡循人中学" data-en="Tsun Jin High School">吉隆坡循人中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>9 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="9 页" data-en="9 pages">9 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-chungkwo.html" data-year="2024" data-level="AM">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学</span></div>
-      <h3>吉隆坡尊孔独立中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="吉隆坡尊孔独立中学" data-en="Chung Kwo High School">吉隆坡尊孔独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>11 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="11 页" data-en="11 pages">11 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-peiyuan.html" data-year="2024" data-level="AM">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学</span></div>
-      <h3>金宝培元独中</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="金宝培元独中" data-en="Pei Yuan High School">金宝培元独中</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>9 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="9 页" data-en="9 pages">9 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-peihua-I.html" data-year="2024" data-level="I">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 I</span></div>
-      <h3>利丰港培华独立中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="利丰港培华独立中学" data-en="Pei Hua High School">利丰港培华独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>6 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="6 页" data-en="6 pages">6 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-peihua-II.html" data-year="2024" data-level="II">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 II</span></div>
-      <h3>利丰港培华独立中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="利丰港培华独立中学" data-en="Pei Hua High School">利丰港培华独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>8 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="8 页" data-en="8 pages">8 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-tshung-tsin-I-pre.html" data-year="2024" data-level="I">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 I</span></div>
-      <h3>沙巴崇正中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="沙巴崇正中学" data-en="Tshung Tsin Sabah">沙巴崇正中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>9 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="9 页" data-en="9 pages">9 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2024-tshung-tsin-II.html" data-year="2024" data-level="II">
-      <div class="row1"><span>2024</span><span>·</span><span>高级数学 II</span></div>
-      <h3>沙巴崇正中学</h3>
+      <div class="row1"><span>2024</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="沙巴崇正中学" data-en="Tshung Tsin Sabah">沙巴崇正中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>7 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="7 页" data-en="7 pages">7 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-pinhua.html" data-year="2023" data-level="AM">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学</span></div>
-      <h3>巴生滨华中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="巴生滨华中学" data-en="Pin Hua High School">巴生滨华中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>9 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="9 页" data-en="9 pages">9 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-pinhua-pre.html" data-year="2023" data-level="AM">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学</span></div>
-      <h3>巴生滨华中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="巴生滨华中学" data-en="Pin Hua High School">巴生滨华中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>12 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="12 页" data-en="12 pages">12 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-jitsin.html" data-year="2023" data-level="AM">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学</span></div>
-      <h3>大山脚日新独立中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>4 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="4 页" data-en="4 pages">4 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-jitsin-pre.html" data-year="2023" data-level="AM">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学</span></div>
-      <h3>大山脚日新独立中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="大山脚日新独立中学" data-en="Jit Sin High School">大山脚日新独立中学</h3>
       <div class="row2">
-        <span>预考</span><span>·</span><span>3 页</span>
+        <span data-zh="预考" data-en="Mock exam">预考</span>
+        
+        <span>·</span><span data-zh="3 页" data-en="3 pages">3 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-tsunjin-I-ans.html" data-year="2023" data-level="I">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学 I</span></div>
-      <h3>吉隆坡循人中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学 I" data-en="Advanced Maths I">高级数学 I</span></div>
+      <h3 data-zh="吉隆坡循人中学" data-en="Tsun Jin High School">吉隆坡循人中学</h3>
       <div class="row2">
-        <span>毕业考 · 含答案</span><span>·</span><span>10 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        <span>·</span><span data-zh="含答案" data-en="with answers">含答案</span>
+        <span>·</span><span data-zh="10 页" data-en="10 pages">10 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-tsunjin-II-ans.html" data-year="2023" data-level="II">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学 II</span></div>
-      <h3>吉隆坡循人中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学 II" data-en="Advanced Maths II">高级数学 II</span></div>
+      <h3 data-zh="吉隆坡循人中学" data-en="Tsun Jin High School">吉隆坡循人中学</h3>
       <div class="row2">
-        <span>毕业考 · 含答案</span><span>·</span><span>17 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        <span>·</span><span data-zh="含答案" data-en="with answers">含答案</span>
+        <span>·</span><span data-zh="17 页" data-en="17 pages">17 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-chungkwo.html" data-year="2023" data-level="AM">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学</span></div>
-      <h3>吉隆坡尊孔独立中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="吉隆坡尊孔独立中学" data-en="Chung Kwo High School">吉隆坡尊孔独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>4 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="4 页" data-en="4 pages">4 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-peimin.html" data-year="2023" data-level="AM">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学</span></div>
-      <h3>美里培民中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="美里培民中学" data-en="Pei Min High School">美里培民中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>6 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="6 页" data-en="6 pages">6 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-yuk-choy.html" data-year="2023" data-level="AM">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学</span></div>
-      <h3>霹雳育才独立中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="霹雳育才独立中学" data-en="Yuk Choy High School">霹雳育才独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>6 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="6 页" data-en="6 pages">6 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a>
     <a class="pcard" href="papers/2023-keat-hwa.html" data-year="2023" data-level="AM">
-      <div class="row1"><span>2023</span><span>·</span><span>高级数学</span></div>
-      <h3>亚罗士打吉华独立中学</h3>
+      <div class="row1"><span>2023</span><span>·</span><span data-zh="高级数学" data-en="Advanced Maths">高级数学</span></div>
+      <h3 data-zh="亚罗士打吉华独立中学" data-en="Keat Hwa High School">亚罗士打吉华独立中学</h3>
       <div class="row2">
-        <span>毕业考</span><span>·</span><span>9 页</span>
+        <span data-zh="毕业考" data-en="Final exam">毕业考</span>
+        
+        <span>·</span><span data-zh="9 页" data-en="9 pages">9 页</span>
         <span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>
       </div>
     </a></div>
@@ -615,7 +717,7 @@ document.querySelectorAll(".fbtn").forEach(btn=>{
 const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{el.textContent=el.dataset.zh?el.dataset[l]:el.dataset[l];});};
-document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.setLang)));
-if(new URLSearchParams(location.search).get("lang")==="en")setLang("en");
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);localStorage.setItem("uecmath-lang",b.dataset.setLang);}));
+const ql=new URLSearchParams(location.search).get("lang");const saved=localStorage.getItem("uecmath-lang");setLang(ql||saved||"en");
 </script>
 </body></html>
