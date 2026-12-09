@@ -10,7 +10,10 @@ const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const papers = read("data/papers.json")
   .slice()
   .sort((a, b) => b.year - a.year || a.school.localeCompare(b.school, "zh") || a.slug.localeCompare(b.slug));
-const qfiles = ["data/questions-2026-payfong.json"].filter((f) => existsSync(join(ROOT, f)));
+import { readdirSync } from "node:fs";
+const qfiles = readdirSync(join(ROOT, "data"))
+  .filter((f) => /^questions-.*\.json$/.test(f))
+  .map((f) => "data/" + f);
 const qmap = new Map();
 for (const f of qfiles) {
   const d = read(f);
@@ -33,6 +36,16 @@ const renderText = (s) =>
     .split("\u0000").join(CONJ);
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+/* 提示/另解：中英各一段，按 data-lang 切换；只给中文时两边都显示中文 */
+const biText = (zh, en) =>
+  en && en !== zh
+    ? `<span data-lang="zh">${renderText(zh)}</span><span data-lang="en">${renderText(en)}</span>`
+    : renderText(zh);
+const altTitle = (alt, lang) =>
+  typeof alt === "string" ? "" : " · " + (lang === "zh" ? alt.title || "" : alt.titleEn || alt.title || "");
+const altBody = (alt, lang) =>
+  typeof alt === "string" ? alt : (lang === "zh" ? alt.body : alt.bodyEn || alt.body) || "";
 
 /* 显示用文件名：「试卷一+二」统一改成「试卷一和试卷二」 */
 const prettyFile = (s) =>
@@ -324,8 +337,8 @@ const qcard = (q, p) => {
           </table>` : "";
   const sol = (q.solution || []).map((s) => `
             <div class="srow">
-              ${s.label ? `<span class="slabel">${renderText(s.label)}</span>` : ""}
-              <div class="stext">${renderText(s.text)}</div>
+              ${s.label ? `<span class="slabel"${s.labelEn ? ` data-zh="${esc(s.label)}" data-en="${esc(s.labelEn)}"` : ""}>${renderText(s.label)}</span>` : ""}
+              <div class="stext">${biText(s.text, s.textEn)}</div>
             </div>`).join("");
   const badge = q.status === "checked"
     ? `<span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>`
@@ -344,7 +357,7 @@ const qcard = (q, p) => {
         <div class="qbody">
           ${q.en ? `<p class="stem" data-lang="en">${renderText(q.en)}</p>
           <p class="stem" data-lang="zh">${renderText(q.zh || q.en)}</p>` : ""}
-          ${q.issue ? `<p class="issue">${renderText(q.issue)}</p>` : ""}
+          ${q.issue ? `<p class="issue">${biText(q.issue, q.issueEn)}</p>` : ""}
           ${table}${parts}
           ${q.options ? `<ol class="opts">${opts}</ol>` : ""}
           ${q.figure ? `<details class="fold fig">
@@ -356,11 +369,11 @@ const qcard = (q, p) => {
           </details>` : ""}
           ${q.hint ? `<details class="fold hint">
             <summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint · open only if stuck">提示 · 卡住了再看</span><span class="fchev"></span></summary>
-            <div class="fold-body">${renderText(q.hint)}</div>
+            <div class="fold-body">${biText(q.hint, q.hintEn)}</div>
           </details>` : ""}
           ${q.alt ? `<details class="fold alt">
-            <summary><span class="fico">↯</span><span class="ftitle">另解 · ${renderText(q.alt.title)}</span><span class="fchev"></span></summary>
-            <div class="fold-body">${renderText(q.alt.body)}</div>
+            <summary><span class="fico">↯</span><span class="ftitle" data-zh="另解${altTitle(q.alt, "zh")}" data-en="Alt${esc(altTitle(q.alt, "en"))}">另解${altTitle(q.alt, "zh")}</span><span class="fchev"></span></summary>
+            <div class="fold-body">${biText(altBody(q.alt, "zh"), altBody(q.alt, "en"))}</div>
           </details>` : ""}
           ${sol ? `<details class="fold sol">
             <summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span><span class="fchev"></span></summary>
@@ -373,6 +386,7 @@ const qcard = (q, p) => {
 const SECTIONS = {
   p2a: { zh: "试卷二 · A 组（必答，五题全做）", en: "Paper 2 · Section A (compulsory)" },
   p2b: { zh: "试卷二 · B 组（七选四）", en: "Paper 2 · Section B (any four)" },
+  p2: { zh: "试卷二 · 作答题", en: "Paper 2 · Written questions" },
   "": { zh: "试卷一 · 选择题", en: "Paper 1 · Multiple choice" }
 };
 
@@ -475,9 +489,9 @@ writeFileSync(join(ROOT, "data", "review.csv"), "\ufeff" + rows.map((r) => r.map
 /* 只渲染某一组题的预览页：ONLY=p2a,p2b node build.mjs → _preview.html */
 if (process.env.ONLY) {
   const keys = process.env.ONLY.split(",").map((s) => s.trim());
-  const target = papers.find((p) => p.slug === "2026-payfong");
+  const target = papers.find((p) => p.slug === (process.env.PAPER || "2026-payfong"));
   const d = qmap.get(target.slug);
-  const html = paperHtml({ ...target, slug: "2026-payfong" })
+  const html = paperHtml(target)
     .replace(/<article[\s\S]*?<\/article>/g, "")
     .replace(/<h2 class="sech"[\s\S]*?<\/h2>/g, "");
   const picked = d.questions.filter((q) => keys.includes(q.section || ""));

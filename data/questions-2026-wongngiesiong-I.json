@@ -1,0 +1,867 @@
+{
+  "paper": "2026-wongngiesiong-I",
+  "section": "",
+  "note": "2026 年黄乃裳中学第一次模拟考 · 高级数学（I）· 试卷一 选择题（中文卷）。原卷为中文命题，此处英文为本站翻译。",
+  "questions": [
+    {
+      "no": 1,
+      "page": 1,
+      "topic": "remainder-theorem",
+      "topicZh": "余式定理",
+      "topicEn": "Remainder theorem",
+      "en": "When the polynomial $p(x)$ is divided by $x^{2}+3x-2$, the quotient is $2x-1$ and the remainder is $3x+1$. Find $p\\left(\\dfrac{1}{2}\\right)$.",
+      "zh": "当多项式 $p(x)$ 除以 $x^{2}+3x-2$ 时，得商式 $2x-1$ 及余式 $3x+1$。求 $p\\left(\\dfrac{1}{2}\\right)$ 的值。",
+      "options": [
+        "$-\\dfrac{5}{3}$",
+        "$-\\dfrac{1}{2}$",
+        "$0$",
+        "$\\dfrac{5}{2}$"
+      ],
+      "answer": 3,
+      "status": "checked",
+      "hint": "先写出除法原理 $p(x)=D(x)Q(x)+R(x)$。注意 $x=\\dfrac{1}{2}$ 正是让商式 $2x-1$ 变成 $0$ 的那个值——不是巧合。",
+      "hintEn": "Write the division identity $p(x)=D(x)Q(x)+R(x)$. Note that $x=\\dfrac{1}{2}$ is exactly the value that makes the quotient $2x-1$ zero — not a coincidence."
+    },
+    {
+      "no": 2,
+      "page": 1,
+      "topic": "vieta",
+      "topicZh": "根与系数",
+      "topicEn": "Sum and product of roots",
+      "en": "The roots of the equation $ax^{2}+bx-10=0$ are $\\dfrac{4}{3}$ and $-\\dfrac{5}{2}$. Find $\\alpha+\\beta$, where $\\alpha,\\beta$ are the two roots.",
+      "zh": "已知 $\\dfrac{4}{3}$ 及 $-\\dfrac{5}{2}$ 是方程式 $ax^{2}+bx-10=0$ 的两根，求 $\\alpha+\\beta$ 的值。",
+      "options": [
+        "$-\\dfrac{7}{6}$",
+        "$-\\dfrac{1}{2}$",
+        "$\\dfrac{13}{2}$",
+        "$13$"
+      ],
+      "answer": 0,
+      "status": "checked",
+      "hint": "两根之积 $=\\dfrac{c}{a}$ 里只有 $a$ 一个未知数，先求 $a$；再用两根之和 $=-\\dfrac{b}{a}$。",
+      "hintEn": "The product of the roots $=\\dfrac{c}{a}$ contains only one unknown, $a$ — get it first, then use sum $=-\\dfrac{b}{a}$."
+    },
+    {
+      "no": 3,
+      "page": 1,
+      "topic": "sigma",
+      "topicZh": "级数求和",
+      "topicEn": "Summation",
+      "en": "$\\displaystyle\\sum_{k=1}^{50}(3k+1)^{2}=$ ?",
+      "zh": "$\\displaystyle\\sum_{k=1}^{50}(3k+1)^{2}=$ ?",
+      "options": [
+        "$74{,}000$",
+        "$202{,}775$",
+        "$206{,}550$",
+        "$394{,}025$"
+      ],
+      "answer": 3,
+      "status": "checked",
+      "hint": "先把 $(3k+1)^{2}$ 展开成 $9k^{2}+6k+1$，再分三项求和；$\\sum k^{2}=\\dfrac{n(n+1)(2n+1)}{6}$。",
+      "alt": {
+        "title": "估算量级",
+        "titleEn": "Estimate the order",
+        "body": "若只想选答案，可估阶：$\\sum(3k)^{2}\\approx 9\\int_{0}^{50}k^{2}\\,dk=9\\cdot\\dfrac{125000}{3}\\approx 375{,}000$，只有 D 落在这个量级。",
+        "bodyEn": "To pick the answer only, estimate: $\\sum(3k)^{2}\\approx 9\\int_{0}^{50}k^{2}\\,dk=9\\cdot\\dfrac{125000}{3}\\approx 375{,}000$; only D is in that range."
+      },
+      "hintEn": "Expand $(3k+1)^{2}$ into $9k^{2}+6k+1$ and sum term by term; $\\sum k^{2}=\\dfrac{n(n+1)(2n+1)}{6}$."
+    },
+    {
+      "no": 4,
+      "page": 1,
+      "topic": "trig-ratio",
+      "topicZh": "三角比",
+      "topicEn": "Trigonometric ratios",
+      "en": "If $a>0$, $b>0$ and $\\sin 20^{\\circ}=\\dfrac{a}{b}$, then $\\tan 160^{\\circ}=$ ?",
+      "zh": "若 $a>0,b>0$ 且 $\\sin 20^{\\circ}=\\dfrac{a}{b}$，则 $\\tan 160^{\\circ}=$ ?",
+      "options": [
+        "$\\dfrac{a}{\\sqrt{a^{2}+b^{2}}}$",
+        "$\\dfrac{b}{\\sqrt{a^{2}+b^{2}}}$",
+        "$-\\dfrac{b}{\\sqrt{a^{2}-b^{2}}}$",
+        "$-\\dfrac{a}{\\sqrt{b^{2}-a^{2}}}$"
+      ],
+      "answer": 3,
+      "status": "checked",
+      "hint": "$160^{\\circ}=180^{\\circ}-20^{\\circ}$，所以 $\\tan 160^{\\circ}=-\\tan 20^{\\circ}$。再用 $\\tan=\\dfrac{\\sin}{\\cos}$，而 $\\cos 20^{\\circ}$ 由直角三角形第三边得到。",
+      "alt": {
+        "title": "画三角形",
+        "titleEn": "Draw the triangle",
+        "body": "直接画直角三角形：斜边 $b$、$20^{\\circ}$ 的对边 $a$、邻边 $\\sqrt{b^{2}-a^{2}}$，$\\tan 20^{\\circ}$ 立刻读出，再补一个负号。",
+        "bodyEn": "Draw the right triangle: hypotenuse $b$, opposite side $a$, adjacent side $\\sqrt{b^{2}-a^{2}}$. $\\tan 20^{\\circ}$ reads off at once; then add the minus sign."
+      },
+      "hintEn": "$160^{\\circ}=180^{\\circ}-20^{\\circ}$, so $\\tan 160^{\\circ}=-\\tan 20^{\\circ}$. Then $\\tan=\\dfrac{\\sin}{\\cos}$, with $\\cos 20^{\\circ}$ from a right triangle."
+    },
+    {
+      "no": 5,
+      "page": 1,
+      "topic": "coordinate-area",
+      "topicZh": "坐标面积",
+      "topicEn": "Area by coordinates",
+      "en": "The four points $(3,0)$, $(3,5)$, $(0,-4)$ and $(x,0)$ form a convex quadrilateral of area $36$. Find the possible values of $x$.",
+      "zh": "已知 $(3,0)$、$(3,5)$、$(0,-4)$ 及 $(x,0)$ 四个点构成一个面积为 $36$ 的凸四边形，求 $x$ 的可能值。",
+      "options": [
+        "$-5$@@或$-11$",
+        "$5$@@或$-11$",
+        "$-5$",
+        "$-5$@@或$11$"
+      ],
+      "answer": 3,
+      "status": "checked",
+      "studentMark": 3,
+      "hint": "别按题面顺序代 shoelace——四个点在凸四边形的顺序是 $(0,-4)\\to(3,0)\\to(3,5)\\to(x,0)$。顺序排错，面积会算成另一种图形的面积。",
+      "hintEn": "Do not feed the points into the shoelace formula in the order printed — the convex order is $(0,-4)\\to(3,0)\\to(3,5)\\to(x,0)$. A wrong order measures a different quadrilateral."
+    },
+    {
+      "no": 6,
+      "page": 1,
+      "topic": "expectation",
+      "topicZh": "期望值",
+      "topicEn": "Expectation",
+      "en": "An investment has only two outcomes: a profit of RM 500 or a loss of RM 150. If the expected profit is RM 32, find the probability of gaining RM 500.",
+      "zh": "某项交易只有两种可能：获利 RM 500 或亏损 RM 150。若该项交易的期望利润为 RM 32，求获利 RM 500 的概率。",
+      "options": [
+        "$0.06$",
+        "$0.28$",
+        "$0.34$",
+        "$0.52$"
+      ],
+      "answer": 1,
+      "status": "checked",
+      "hint": "设获利概率为 $p$，则亏损概率是 $1-p$；亏损要带负号：$500p-150(1-p)=32$。",
+      "hintEn": "Let $p$ be the probability of the gain; the loss has probability $1-p$ and carries a minus sign: $500p-150(1-p)=32$."
+    },
+    {
+      "no": 7,
+      "page": 1,
+      "topic": "implicit-diff",
+      "topicZh": "隐函数求导",
+      "topicEn": "Implicit differentiation",
+      "en": "Find the gradient of the tangent to the curve $x^{3}-xy+y^{2}=3$ at the point $(1,2)$.",
+      "zh": "求曲线 $x^{3}-xy+y^{2}=3$ 在点 $(1,2)$ 处的切线斜率。",
+      "options": [
+        "$-\\dfrac{1}{3}$",
+        "$-\\dfrac{5}{3}$",
+        "$-\\dfrac{13}{5}$",
+        "$-1$"
+      ],
+      "answer": 0,
+      "status": "checked",
+      "hint": "两边对 $x$ 求导，$y$ 是 $y(x)$；$xy$ 那一项要用乘积法则，别漏掉 $y$。代点之前先把 $y'$ 集中到一边。",
+      "alt": {
+        "title": "偏导公式",
+        "titleEn": "Gradient formula",
+        "body": "令 $F(x,y)=x^{3}-xy+y^{2}-3$，斜率 $=-\\dfrac{F_{x}}{F_{y}}=-\\dfrac{3x^{2}-y}{-x+2y}$，代 $(1,2)$ 得 $-\\dfrac{1}{3}$。",
+        "bodyEn": "Let $F(x,y)=x^{3}-xy+y^{2}-3$; the gradient is $-\\dfrac{F_{x}}{F_{y}}=-\\dfrac{3x^{2}-y}{-x+2y}$, which is $-\\dfrac{1}{3}$ at $(1,2)$."
+      },
+      "hintEn": "Differentiate both sides with respect to $x$, treating $y$ as $y(x)$; the $xy$ term needs the product rule. Collect $y'$ before substituting."
+    },
+    {
+      "no": 8,
+      "page": 1,
+      "topic": "definite-substitution",
+      "topicZh": "定积分换元",
+      "topicEn": "Substitution in a definite integral",
+      "en": "Given $\\displaystyle\\int_{0}^{1}f(x)\\,dx=3\\pi$, find $\\displaystyle\\int_{0}^{1/\\pi}f(\\pi x)\\,dx$.",
+      "zh": "已知 $\\displaystyle\\int_{0}^{1}f(x)\\,dx=3\\pi$，求 $\\displaystyle\\int_{0}^{1/\\pi}f(\\pi x)\\,dx$。",
+      "options": [
+        "$\\dfrac{3}{\\pi}$",
+        "$3$",
+        "$3\\pi$",
+        "$3\\pi^{2}$"
+      ],
+      "answer": 1,
+      "status": "checked",
+      "hint": "令 $u=\\pi x$，则 $dx=\\dfrac{du}{\\pi}$，上下限也一起换：$x=0\\to u=0$，$x=\\dfrac{1}{\\pi}\\to u=1$。",
+      "hintEn": "Let $u=\\pi x$, so $dx=\\dfrac{du}{\\pi}$, and change the limits too: $x=0\\to u=0$, $x=\\dfrac{1}{\\pi}\\to u=1$."
+    },
+    {
+      "no": 9,
+      "page": 2,
+      "topic": "piecewise-composite",
+      "topicZh": "分段函数复合",
+      "topicEn": "Composite piecewise function",
+      "en": "Given $f(x)=\\begin{cases}x+1, & x\\le 2\\\\ 1, & x>2\\end{cases}$, find $f^{3}(0)$, i.e. $f\\big(f(f(0))\\big)$.",
+      "zh": "已知 $f(x)=\\begin{cases}x+1, & x\\le 2\\\\ 1, & x>2\\end{cases}$，求 $f^{3}(0)$［即 $f\\big(f(f(0))\\big)$］的值。",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "answer": 3,
+      "status": "checked",
+      "hint": "从最里面往外算，每算完一层都要重新判断题中的 $x$ 落在哪一段——$x\\le 2$ 还是 $x>2$。",
+      "hintEn": "Work from the inside out, re-checking at every step which piece the value falls into: $x\\le 2$ or $x>2$."
+    },
+    {
+      "no": 10,
+      "page": 2,
+      "topic": "range-radical",
+      "topicZh": "根式函数值域",
+      "topicEn": "Range of a radical function",
+      "en": "Find the range of the function $f(x)=\\sqrt{2x-1}+4$ for $x\\ge 1$.",
+      "zh": "求函数 $f(x)=\\sqrt{2x-1}+4\\ (x\\ge 1)$ 的值域。",
+      "options": [
+        "$\\{y\\mid y\\ge 4\\}$",
+        "$\\{y\\mid y\\ge 1\\}$",
+        "$\\{y\\mid y\\ge 5\\}$",
+        "$\\mathbb{R}$"
+      ],
+      "answer": 2,
+      "status": "checked",
+      "hint": "$\\sqrt{\\ }$ 是递增的，最小值只能在区间的左端点 $x=1$ 取到；根号本身的值域从 $0$ 开始，但这里限制 $x\\ge 1$，起点不是 $0$。",
+      "hintEn": "$\\sqrt{\\ }$ is increasing, so the minimum sits at the left end $x=1$; the square root starts at $0$ only when the domain allows it."
+    },
+    {
+      "no": 11,
+      "page": 2,
+      "topic": "determinant",
+      "topicZh": "行列式",
+      "topicEn": "Determinant",
+      "en": "Given that the matrix $\\begin{pmatrix}1&x&x^{2}\\\\ 0&1&x\\\\ 4&2&1\\end{pmatrix}$ has no inverse, find $x$.",
+      "zh": "已知矩阵 $\\begin{pmatrix}1&x&x^{2}\\\\ 0&1&x\\\\ 4&2&1\\end{pmatrix}$ 的逆矩阵不存在，求 $x$ 的值。",
+      "options": [
+        "$\\dfrac{1}{2}$@@或$-\\dfrac{1}{2}$",
+        "$-\\dfrac{1}{2}$",
+        "$\\dfrac{1}{2}$",
+        "$-1$@@或$0$"
+      ],
+      "answer": 2,
+      "status": "checked",
+      "hint": "逆矩阵不存在 $\\Leftrightarrow$ 行列式 $=0$。按第一行展开，你会发现 $x^{2}$ 那一项和另一项互相抵消了——所以只有一个解。",
+      "hintEn": "No inverse $\\Leftrightarrow$ determinant $=0$. Expanding along the first row, the $x^{2}$ terms cancel — so there is only one solution."
+    },
+    {
+      "no": 12,
+      "page": 2,
+      "topic": "geometric-series",
+      "topicZh": "无穷等比级数",
+      "topicEn": "Infinite geometric series",
+      "en": "The sum of an infinite geometric series with first term $5$ cannot fall into which of the following intervals?",
+      "zh": "首项为 $5$ 的无穷等比级数之和不可能落在以下哪个区间？",
+      "options": [
+        "$[-5,5]$",
+        "$\\left(-\\infty,\\dfrac{5}{2}\\right]$",
+        "$(-\\infty,5]$",
+        "$[5,\\infty)$"
+      ],
+      "answer": 1,
+      "status": "checked",
+      "hint": "和 $S=\\dfrac{5}{1-r}$，$r\\in(-1,1)$。先问：$S$ 实际能取到哪些值？$r\\to-1^{+}$ 和 $r\\to1^{-}$ 分别给出两端。",
+      "hintEn": "The sum is $S=\\dfrac{5}{1-r}$ with $r\\in(-1,1)$. First find which values $S$ can take: the ends come from $r\\to-1^{+}$ and $r\\to1^{-}$."
+    },
+    {
+      "no": 13,
+      "page": 2,
+      "topic": "mean",
+      "topicZh": "平均数",
+      "topicEn": "Mean",
+      "en": "The mean score of $n$ students is $m$. It is later found that one question was marked wrongly: $10$ students should each receive $2$ marks more, and every other student $2$ marks less. What is the new mean?",
+      "zh": "某班 $n$ 个学生的数学平均计算得分为 $m$。后来发现其中一题的答案有误，有 $10$ 位同学每位应多得 $2$ 分，其他同学的分数每位应减少 $2$ 分。调整后的班级平均分数是多少？",
+      "options": [
+        "$m-2+\\dfrac{20}{n}$",
+        "$m-2+\\dfrac{40}{n}$",
+        "$m+2-\\dfrac{20}{n}$",
+        "$m+2-\\dfrac{40}{n}$"
+      ],
+      "answer": 1,
+      "status": "checked",
+      "hint": "先算总分净变化：$10$ 人各 $+2$、$n-10$ 人各 $-2$，合起来不是 $+20$，中间那 $10$ 人先被减了。",
+      "alt": {
+        "title": "分两步",
+        "titleEn": "Two steps",
+        "body": "先全体每人 $-2$，平均变 $m-2$；再把那 $10$ 人每人补回 $4$ 分，平均多 $\\dfrac{40}{n}$。",
+        "bodyEn": "Subtract $2$ from everyone first: the mean becomes $m-2$. Then give those $10$ students $4$ marks each back: the mean rises by $\\dfrac{40}{n}$."
+      },
+      "hintEn": "Work out the net change of the total first: $10$ students at $+2$ and $n-10$ at $-2$ — the middle $10$ are subtracted before being added back."
+    },
+    {
+      "no": 14,
+      "page": 2,
+      "topic": "limit",
+      "topicZh": "极限",
+      "topicEn": "Limits",
+      "en": "$\\displaystyle\\lim_{x\\to\\pi}\\dfrac{\\sin^{2}x}{x-\\pi}=$ ?",
+      "zh": "$\\displaystyle\\lim_{x\\to\\pi}\\dfrac{\\sin^{2}x}{x-\\pi}=$ ?",
+      "options": [
+        "$0$",
+        "$\\dfrac{\\pi}{2}$",
+        "$-\\dfrac{\\pi}{2}$",
+        "$1$"
+      ],
+      "answer": 0,
+      "status": "checked",
+      "hint": "令 $t=x-\\pi$，则 $\\sin x=\\sin(t+\\pi)=-\\sin t$，分子变成 $\\sin^{2}t$，分母是 $t$——现在只剩一个熟悉的极限。",
+      "hintEn": "Put $t=x-\\pi$; then $\\sin x=-\\sin t$, so the numerator is $\\sin^{2}t$ over $t$ — a familiar limit."
+    },
+    {
+      "no": 15,
+      "page": 2,
+      "topic": "ftc",
+      "topicZh": "微积分基本定理",
+      "topicEn": "Fundamental theorem",
+      "en": "Given $f(x)=\\sqrt{x^{2}+x+1}$, find $\\displaystyle\\int_{0}^{3}f'(x)\\,dx$.",
+      "zh": "已知 $f(x)=\\sqrt{x^{2}+x+1}$，求 $\\displaystyle\\int_{0}^{3}f'(x)\\,dx$。",
+      "options": [
+        "$10$",
+        "$11$",
+        "$\\sqrt{13}-1$",
+        "$\\sqrt{13}$"
+      ],
+      "answer": 2,
+      "status": "checked",
+      "hint": "被积函数正好是 $f'(x)$，直接用 $\\int_{a}^{b}f'(x)\\,dx=f(b)-f(a)$。真的去求导再积分，是把自己绕回原点。",
+      "hintEn": "The integrand is exactly $f'(x)$, so use $\\int_{a}^{b}f'(x)\\,dx=f(b)-f(a)$. Differentiating first takes you round in a circle."
+    },
+    {
+      "no": 16,
+      "label": "1",
+      "page": 3,
+      "section": "p2",
+      "marks": "4%",
+      "topic": "radical-equation",
+      "topicZh": "无理方程",
+      "topicEn": "Radical equation",
+      "en": "Solve the equation $\\sqrt{x+1}=x$.",
+      "zh": "解方程：$\\sqrt{x+1}=x$。",
+      "hint": "平方之前先写定义域：左边是根号，右边是 $x$，所以 $x\\ge 0$ 是硬条件。平方之后得到的二次方程会多出一个不满足 $x\\ge0$ 的根。",
+      "hintEn": "Fix the domain before squaring: the left side is non-negative, so $x\\ge 0$ is mandatory. After squaring, one of the two roots will violate it.",
+      "solution": [
+        {
+          "label": "平方",
+          "labelEn": "Square",
+          "text": "由 $\\sqrt{x+1}=x$ 知 $x\\ge 0$。两边平方：$x+1=x^{2}$，即 $x^{2}-x-1=0$。",
+          "textEn": "Since the left side is non-negative, $x\\ge 0$. Squaring gives $x+1=x^{2}$, i.e. $x^{2}-x-1=0$."
+        },
+        {
+          "label": "取舍",
+          "labelEn": "Check",
+          "text": "$x=\\dfrac{1\\pm\\sqrt{5}}{2}$，其中 $\\dfrac{1-\\sqrt{5}}{2}<0$ 不合，舍去。",
+          "textEn": "$x=\\dfrac{1\\pm\\sqrt{5}}{2}$; the root $\\dfrac{1-\\sqrt{5}}{2}$ is negative and is rejected."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$x=\\dfrac{1+\\sqrt{5}}{2}\\approx 1.618$",
+          "textEn": "$x=\\dfrac{1+\\sqrt{5}}{2}\\approx 1.618$"
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 17,
+      "label": "2",
+      "page": 3,
+      "section": "p2",
+      "marks": "4%",
+      "topic": "log-equation",
+      "topicZh": "对数方程",
+      "topicEn": "Logarithmic equation",
+      "en": "Solve the equation $\\log_{5}x-6\\log_{x}5=1$.",
+      "zh": "解方程式 $\\log_{5}x-6\\log_{x}5=1$。",
+      "hint": "两个对数底数互为倒数，$\\log_{x}5=\\dfrac{1}{\\log_{5}x}$。令 $t=\\log_{5}x$ 就变成一元二次方程；最后别忘了换回 $x$，并且 $x>0$、$x\\neq1$。",
+      "hintEn": "The two bases are reciprocals: $\\log_{x}5=\\dfrac{1}{\\log_{5}x}$. Put $t=\\log_{5}x$ to get a quadratic, then convert back to $x$ (with $x>0$, $x\\ne 1$).",
+      "solution": [
+        {
+          "label": "换元",
+          "labelEn": "Substitute",
+          "text": "令 $t=\\log_{5}x$，则 $\\log_{x}5=\\dfrac{1}{t}$，原式化为 $t-\\dfrac{6}{t}=1$，即 $t^{2}-t-6=0$。",
+          "textEn": "Let $t=\\log_{5}x$; then $\\log_{x}5=\\dfrac{1}{t}$ and the equation becomes $t-\\dfrac{6}{t}=1$, i.e. $t^{2}-t-6=0$."
+        },
+        {
+          "label": "求解",
+          "labelEn": "Solve",
+          "text": "$(t-3)(t+2)=0$，得 $t=3$ 或 $t=-2$。",
+          "textEn": "$(t-3)(t+2)=0$, so $t=3$ or $t=-2$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$x=5^{3}=125$ 或 $x=5^{-2}=\\dfrac{1}{25}$",
+          "textEn": "$x=5^{3}=125$ or $x=5^{-2}=\\dfrac{1}{25}$"
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 18,
+      "label": "3",
+      "page": 3,
+      "section": "p2",
+      "marks": "4%",
+      "topic": "locus",
+      "topicZh": "垂直平分线",
+      "topicEn": "Perpendicular bisector",
+      "en": "The coordinates of $P$ and $Q$ are $(0,k)$ and $(h,0)$. If the perpendicular bisector of $PQ$ is $x-2y+4=0$, find the possible value of $h$.",
+      "zh": "已知点 $P,Q$ 的坐标分别为 $(0,k)$ 及 $(h,0)$。若线段 $PQ$ 的垂直平分线方程为 $x-2y+4=0$，求 $h$ 的可能值。",
+      "hint": "垂直平分线有两个条件可用：过中点，且斜率与 $PQ$ 互为负倒数。先用斜率那个条件把 $k$ 换成 $h$。",
+      "hintEn": "A perpendicular bisector gives two facts: it passes the midpoint, and its gradient is the negative reciprocal of $PQ$'s. Use the gradient condition first to express $k$ in terms of $h$.",
+      "solution": [
+        {
+          "label": "斜率",
+          "labelEn": "Gradient",
+          "text": "$PQ$ 的斜率 $=-\\dfrac{k}{h}$，故垂直平分线斜率 $=\\dfrac{h}{k}$；而 $x-2y+4=0$ 的斜率为 $\\dfrac{1}{2}$，所以 $k=2h$。",
+          "textEn": "The gradient of $PQ$ is $-\\dfrac{k}{h}$, so the bisector has gradient $\\dfrac{h}{k}$. Since $x-2y+4=0$ has gradient $\\dfrac{1}{2}$, we get $k=2h$."
+        },
+        {
+          "label": "中点",
+          "labelEn": "Midpoint",
+          "text": "中点 $\\left(\\dfrac{h}{2},\\dfrac{k}{2}\\right)$ 在直线上：$\\dfrac{h}{2}-k+4=0$。",
+          "textEn": "The midpoint $\\left(\\dfrac{h}{2},\\dfrac{k}{2}\\right)$ lies on the line: $\\dfrac{h}{2}-k+4=0$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "代入 $k=2h$：$\\dfrac{h}{2}-2h+4=0$，得 $h=\\dfrac{8}{3}$。",
+          "textEn": "Substituting $k=2h$: $\\dfrac{h}{2}-2h+4=0$, giving $h=\\dfrac{8}{3}$."
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 19,
+      "label": "4",
+      "page": 3,
+      "section": "p2",
+      "marks": "4%",
+      "topic": "max-min",
+      "topicZh": "闭区间最值",
+      "topicEn": "Extrema on a closed interval",
+      "en": "Find the maximum and minimum values of $y=x^{3}-2x$ on the closed interval $[-1,2]$.",
+      "zh": "求 $y=x^{3}-2x$ 在闭区间 $[-1,2]$ 上的最大值与最小值。",
+      "hint": "闭区间最值要同时比三类值：两个端点，加上区间内的驻点。只求驻点、忘了端点，是最常见的丢分点。",
+      "hintEn": "On a closed interval you must compare three kinds of values: both endpoints plus every stationary point inside. Checking only the stationary points is the usual way to lose marks.",
+      "solution": [
+        {
+          "label": "驻点",
+          "labelEn": "Stationary points",
+          "text": "$y'=3x^{2}-2=0\\Rightarrow x=\\pm\\sqrt{\\dfrac{2}{3}}$，两个都在 $[-1,2]$ 内。",
+          "textEn": "$y'=3x^{2}-2=0\\Rightarrow x=\\pm\\sqrt{\\dfrac{2}{3}}$, both inside $[-1,2]$."
+        },
+        {
+          "label": "比较",
+          "labelEn": "Compare",
+          "text": "$y(-1)=1$，$y(2)=4$，$y\\left(-\\sqrt{\\dfrac{2}{3}}\\right)=\\dfrac{4\\sqrt{6}}{9}\\approx 1.09$，$y\\left(\\sqrt{\\dfrac{2}{3}}\\right)=-\\dfrac{4\\sqrt{6}}{9}\\approx-1.09$。",
+          "textEn": "$y(-1)=1$, $y(2)=4$, $y\\left(-\\sqrt{\\dfrac{2}{3}}\\right)=\\dfrac{4\\sqrt{6}}{9}\\approx 1.09$, $y\\left(\\sqrt{\\dfrac{2}{3}}\\right)=-\\dfrac{4\\sqrt{6}}{9}\\approx-1.09$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "最大值 $4$（$x=2$），最小值 $-\\dfrac{4\\sqrt{6}}{9}$（$x=\\sqrt{\\dfrac{2}{3}}$）。",
+          "textEn": "Maximum $4$ at $x=2$; minimum $-\\dfrac{4\\sqrt{6}}{9}$ at $x=\\sqrt{\\dfrac{2}{3}}$."
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 20,
+      "label": "5",
+      "page": 3,
+      "section": "p2",
+      "marks": "4%",
+      "topic": "exponential-inverse",
+      "topicZh": "指数函数与反函数",
+      "topicEn": "Exponential and inverse",
+      "en": "Given $f(x)=1-2^{x-1}$, find:",
+      "zh": "已知函数 $f(x)=1-2^{x-1}$，求：",
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": "1%",
+          "en": "the domain of $f$;",
+          "zh": "的定义域；"
+        },
+        {
+          "label": "(b)",
+          "marks": "1%",
+          "en": "the expression for $f(2x)$;",
+          "zh": "$f(2x)$ 的表达式；"
+        },
+        {
+          "label": "(c)",
+          "marks": "2%",
+          "en": "$f^{-1}(x)$.",
+          "zh": "$f^{-1}(x)$。"
+        }
+      ],
+      "hint": "求反函数就是解方程：把 $y=1-2^{x-1}$ 反解成 $x=\\cdots$，然后互换 $x,y$。反函数的定义域要看原来函数的值域。",
+      "hintEn": "Finding an inverse is solving $y=1-2^{x-1}$ for $x$, then swapping $x$ and $y$. The domain of the inverse is the range of the original.",
+      "solution": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "指数函数对一切实数有定义，定义域 $=\\mathbb{R}$。",
+          "textEn": "The exponential is defined for all reals, so the domain is $\\mathbb{R}$."
+        },
+        {
+          "label": "(b)",
+          "labelEn": "(b)",
+          "text": "把 $x$ 换成 $2x$：$f(2x)=1-2^{2x-1}$。",
+          "textEn": "Replace $x$ by $2x$: $f(2x)=1-2^{2x-1}$."
+        },
+        {
+          "label": "(c)",
+          "labelEn": "(c)",
+          "text": "$y=1-2^{x-1}\\Rightarrow 2^{x-1}=1-y\\Rightarrow x=1+\\log_{2}(1-y)$，故 $f^{-1}(x)=1+\\log_{2}(1-x)$，定义域 $x<1$。",
+          "textEn": "$y=1-2^{x-1}\\Rightarrow 2^{x-1}=1-y\\Rightarrow x=1+\\log_{2}(1-y)$, so $f^{-1}(x)=1+\\log_{2}(1-x)$ with domain $x<1$."
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 21,
+      "label": "6",
+      "page": 3,
+      "section": "p2",
+      "marks": "6%",
+      "topic": "probability-normal",
+      "topicZh": "概率与正态分布",
+      "topicEn": "Probability and normal distribution",
+      "en": "Answer both parts.",
+      "zh": "回答以下两部分。",
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": "3%",
+          "en": "A box contains 4 red, 5 yellow and 8 blue balls. Two balls are drawn at random. Find the probability that the two balls are of different colours.",
+          "zh": "一个盒内有 4 粒红球、5 粒黄球及 8 粒蓝球。若从中随机拿出两粒球，求这两粒球不同颜色的概率。"
+        },
+        {
+          "label": "(b)",
+          "marks": "3%",
+          "en": "A random variable $X$ is normally distributed with $P(X>120)=0.1151$ and $P(X>95)=0.9032$. Find the mean $\\mu$ and standard deviation $\\sigma$ of $X$.",
+          "zh": "已知随机变量 $X$ 服从正态分布，且 $P(X>120)=0.1151$，$P(X>95)=0.9032$。求 $X$ 的平均数 $\\mu$ 与标准差 $\\sigma$。"
+        }
+      ],
+      "hint": "(a) 反着算更快：先算「同色」的概率，再用 $1$ 减。(b) 两个概率都要先转成 $z$ 值；$P(X>95)>0.5$，说明 $95$ 在平均数右边，它的 $z$ 是负数。",
+      "hintEn": "(a) Count the complement: find the probability of the same colour first, then subtract from $1$. (b) Convert both probabilities to $z$ scores; since $P(X>95)>0.5$, the $z$ for $95$ is negative.",
+      "solution": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "总数 $\\dbinom{17}{2}=136$，同色的取法 $\\dbinom{4}{2}+\\dbinom{5}{2}+\\dbinom{8}{2}=6+10+28=44$，故 $P=1-\\dfrac{44}{136}=\\dfrac{23}{34}\\approx 0.676$。",
+          "textEn": "There are $\\dbinom{17}{2}=136$ pairs, of which $\\dbinom{4}{2}+\\dbinom{5}{2}+\\dbinom{8}{2}=44$ are single-coloured. Hence $P=1-\\dfrac{44}{136}=\\dfrac{23}{34}\\approx 0.676$."
+        },
+        {
+          "label": "(b)",
+          "labelEn": "(b)",
+          "text": "$P(X>120)=0.1151\\Rightarrow \\dfrac{120-\\mu}{\\sigma}=1.2$；$P(X>95)=0.9032\\Rightarrow \\dfrac{95-\\mu}{\\sigma}=-1.3$。",
+          "textEn": "$P(X>120)=0.1151\\Rightarrow \\dfrac{120-\\mu}{\\sigma}=1.2$; $P(X>95)=0.9032\\Rightarrow \\dfrac{95-\\mu}{\\sigma}=-1.3$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "两式相减：$25=2.5\\sigma\\Rightarrow\\sigma=10$，$\\mu=108$。",
+          "textEn": "Subtracting: $25=2.5\\sigma\\Rightarrow\\sigma=10$ and $\\mu=108$."
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 22,
+      "label": "7",
+      "page": 3,
+      "section": "p2",
+      "marks": "6%",
+      "topic": "inequality-binomial",
+      "topicZh": "不等式与二项展开",
+      "topicEn": "Inequality and binomial expansion",
+      "en": "Answer both parts.",
+      "zh": "回答以下两部分。",
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": "3%",
+          "en": "Solve the inequality $(x^{2}-4)^{2}(x^{2}+3x)>0$.",
+          "zh": "解不等式 $(x^{2}-4)^{2}(x^{2}+3x)>0$。"
+        },
+        {
+          "label": "(b)",
+          "marks": "3%",
+          "en": "Write down the first three terms of the expansion of $(x-2)^{10}$ in ascending powers of $x$.",
+          "zh": "按 $x$ 的升幂次序，写出 $(x-2)^{10}$ 展开式中的首三项。"
+        }
+      ],
+      "hint": "(a) 平方项永远非负，只可能等于 $0$，所以它不决定符号——真正决定正负的是 $x^{2}+3x$，但要把它等于零的点挖掉。(b) 升幂是 $x$ 的次数从小到大，也就是从常数项开始，$(-2)$ 的指数要从 $10$ 往下减。",
+      "hintEn": "(a) A square is never negative and is zero only at $x=\\pm 2$, so the sign comes entirely from $x^{2}+3x$ — but punch out the zeros. (b) Ascending powers start at the constant term, so the power of $-2$ starts at $10$ and counts down.",
+      "solution": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "$(x^{2}-4)^{2}\\ge 0$，仅 $x=\\pm2$ 时为 $0$；故需 $x^{2}+3x=x(x+3)>0$，即 $x<-3$ 或 $x>0$，再去掉 $x=2$。",
+          "textEn": "$(x^{2}-4)^{2}\\ge 0$, zero only at $x=\\pm 2$. So we need $x^{2}+3x=x(x+3)>0$, i.e. $x<-3$ or $x>0$, excluding $x=2$."
+        },
+        {
+          "label": "(a) 答案",
+          "labelEn": "(a) Answer",
+          "text": "$x<-3$ 或 $0<x<2$ 或 $x>2$",
+          "textEn": "$x<-3$ or $0<x<2$ or $x>2$"
+        },
+        {
+          "label": "(b)",
+          "labelEn": "(b)",
+          "text": "$(x-2)^{10}=\\dbinom{10}{0}x^{0}(-2)^{10}+\\dbinom{10}{1}x(-2)^{9}+\\dbinom{10}{2}x^{2}(-2)^{8}+\\cdots=1024-5120x+11520x^{2}-\\cdots$",
+          "textEn": "$(x-2)^{10}=\\dbinom{10}{0}x^{0}(-2)^{10}+\\dbinom{10}{1}x(-2)^{9}+\\dbinom{10}{2}x^{2}(-2)^{8}+\\cdots=1024-5120x+11520x^{2}-\\cdots$"
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 23,
+      "label": "8",
+      "page": 4,
+      "section": "p2",
+      "marks": "6%",
+      "topic": "line-parabola",
+      "topicZh": "直线与抛物线",
+      "topicEn": "Line and parabola",
+      "en": "The line $y=mx-4$ meets the curve $y=4x^{2}$ at $P(x_{1},y_{1})$ and $Q(x_{2},y_{2})$. Prove that:",
+      "zh": "已知直线 $y=mx-4$ 与曲线 $y=4x^{2}$ 相交于 $P(x_{1},y_{1})$ 及 $Q(x_{2},y_{2})$，证明：",
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": "4%",
+          "en": "$m<-8$ or $m>8$;",
+          "zh": "$m<-8$ 或 $m>8$；"
+        },
+        {
+          "label": "(b)",
+          "marks": "2%",
+          "en": "$m=4x_{1}+4x_{2}$.",
+          "zh": "$m=4x_{1}+4x_{2}$。"
+        }
+      ],
+      "hint": "把直线代入抛物线，得到的是关于 $x$ 的二次方程，而 $x_{1},x_{2}$ 就是它的两个根。(a) 「相交于两点」就是判别式 $>0$；(b) 直接用两根之和。",
+      "hintEn": "Substituting the line into the parabola gives a quadratic in $x$ whose roots are $x_{1},x_{2}$. Part (a) is just $\\Delta>0$; part (b) is the sum of roots.",
+      "solution": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "$4x^{2}=mx-4\\Rightarrow 4x^{2}-mx+4=0$。两个不同交点 $\\Leftrightarrow \\Delta=m^{2}-64>0$，故 $m<-8$ 或 $m>8$。",
+          "textEn": "$4x^{2}=mx-4\\Rightarrow 4x^{2}-mx+4=0$. Two distinct intersections $\\Leftrightarrow \\Delta=m^{2}-64>0$, i.e. $m<-8$ or $m>8$."
+        },
+        {
+          "label": "(b)",
+          "labelEn": "(b)",
+          "text": "由根与系数，$x_{1}+x_{2}=\\dfrac{m}{4}$，故 $m=4(x_{1}+x_{2})=4x_{1}+4x_{2}$。",
+          "textEn": "By Vieta, $x_{1}+x_{2}=\\dfrac{m}{4}$, hence $m=4(x_{1}+x_{2})=4x_{1}+4x_{2}$."
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 24,
+      "label": "9",
+      "page": 4,
+      "section": "p2",
+      "marks": "6%",
+      "topic": "linear-programming",
+      "topicZh": "线性规划",
+      "topicEn": "Linear inequalities",
+      "en": "Consider the system of inequalities $y\\ge -2x$, $y<x$, $2x-y\\le 5$.",
+      "zh": "考虑不等式组 $y\\ge -2x$，$y<x$，$2x-y\\le 5$。",
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": "4%",
+          "en": "On graph paper, draw and shade the region satisfying the system, and label it $R$.",
+          "zh": "在图解纸上画出表示上述不等式组的区域，并用 $R$ 标示之。"
+        },
+        {
+          "label": "(b)",
+          "marks": "2%",
+          "en": "Mark clearly the point in $R$ closest to $(5,0)$, and state its coordinates.",
+          "zh": "在 $R$ 内清楚标示出与点 $(5,0)$ 最近的点，并写出其坐标。"
+        }
+      ],
+      "hint": "三条边界围成一个三角形，先求三组两两交点，画出三角形。(b) 「最近的点」未必是顶点——先看 $(5,0)$ 到三条边的距离，取最小的那条上的垂足。",
+      "hintEn": "The three boundary lines enclose a triangle: find the three pairwise intersections and draw it. For (b) the closest point need not be a vertex — check the perpendicular distance from $(5,0)$ to each edge.",
+      "solution": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "三条边界交点：$y=x$ 与 $y=2x-5$ 交于 $(5,5)$；$y=-2x$ 与 $y=2x-5$ 交于 $\\left(\\dfrac{5}{4},-\\dfrac{5}{2}\\right)$；$y=-2x$ 与 $y=x$ 交于 $(0,0)$。区域为这三点围成的三角形（含边界 $y=-2x$、$y=2x-5$，不含 $y=x$）。",
+          "textEn": "Vertices: $y=x$ meets $y=2x-5$ at $(5,5)$; $y=-2x$ meets $y=2x-5$ at $\\left(\\dfrac{5}{4},-\\dfrac{5}{2}\\right)$; $y=-2x$ meets $y=x$ at $(0,0)$. The region is that triangle, including $y=-2x$ and $y=2x-5$ but excluding $y=x$."
+        },
+        {
+          "label": "(b)",
+          "labelEn": "(b)",
+          "text": "$(5,0)$ 到三边的距离分别为 $\\dfrac{10}{\\sqrt{5}}\\approx4.47$、$\\dfrac{5}{\\sqrt{2}}\\approx3.54$、$\\dfrac{5}{\\sqrt{5}}=\\sqrt{5}\\approx2.24$，最小的是到 $y=2x-5$ 的距离，垂足为 $(3,1)$。",
+          "textEn": "Distances from $(5,0)$ to the three edges are $\\dfrac{10}{\\sqrt{5}}\\approx4.47$, $\\dfrac{5}{\\sqrt{2}}\\approx3.54$ and $\\dfrac{5}{\\sqrt{5}}=\\sqrt{5}\\approx2.24$. The smallest is to $y=2x-5$, whose foot is $(3,1)$."
+        },
+        {
+          "label": "(b) 答案",
+          "labelEn": "(b) Answer",
+          "text": "$(3,1)$，距离 $\\sqrt{5}$。",
+          "textEn": "$(3,1)$, at a distance of $\\sqrt{5}$."
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 25,
+      "label": "10",
+      "page": 4,
+      "section": "p2",
+      "marks": "6%",
+      "topic": "cosine-rule-trig-equation",
+      "topicZh": "余弦定理与三角方程",
+      "topicEn": "Cosine rule and trig equation",
+      "en": "Answer both parts.",
+      "zh": "回答以下两部分。",
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": "3%",
+          "en": "In $\\triangle ABC$, $a=3.5$, $b=4$, $c=5$. Find $\\angle C$ and determine whether $\\triangle ABC$ is acute-angled.",
+          "zh": "在 $\\triangle ABC$ 中，$a=3.5$，$b=4$，$c=5$。求 $\\angle C$ 并判断 $\\triangle ABC$ 是否为锐角三角形。"
+        },
+        {
+          "label": "(b)",
+          "marks": "3%",
+          "en": "Solve $\\tan(2x+\\pi)=1$ for $-\\pi\\le x\\le\\pi$.",
+          "zh": "在 $-\\pi\\le x\\le\\pi$ 的范围内，解方程式 $\\tan(2x+\\pi)=1$。"
+        }
+      ],
+      "hint": "(a) 求 $c$ 所对的角用余弦定理；判断锐角只需看最大边所对的角——最大边是 $c=5$。(b) $\\tan$ 的周期是 $\\pi$，所以 $\\tan(2x+\\pi)=\\tan 2x$；解出 $2x$ 后要按 $x$ 的范围逐一代 $k$。",
+      "hintEn": "(a) Use the cosine rule for the angle opposite $c$, and test only the angle opposite the longest side, $c=5$. (b) $\\tan$ has period $\\pi$, so $\\tan(2x+\\pi)=\\tan 2x$; solve for $2x$, then step through integer $k$ within the range of $x$.",
+      "solution": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "$\\cos C=\\dfrac{a^{2}+b^{2}-c^{2}}{2ab}=\\dfrac{12.25+16-25}{28}=\\dfrac{13}{112}\\approx0.116$，$\\angle C\\approx83.3^{\\circ}$。最长边 $c$ 所对角为锐角，故三角形为锐角三角形。",
+          "textEn": "$\\cos C=\\dfrac{a^{2}+b^{2}-c^{2}}{2ab}=\\dfrac{12.25+16-25}{28}=\\dfrac{13}{112}\\approx0.116$, so $\\angle C\\approx83.3^{\\circ}$. The angle opposite the longest side $c$ is acute, so the triangle is acute-angled."
+        },
+        {
+          "label": "(b)",
+          "labelEn": "(b)",
+          "text": "$\\tan 2x=1\\Rightarrow 2x=\\dfrac{\\pi}{4}+k\\pi\\Rightarrow x=\\dfrac{\\pi}{8}+\\dfrac{k\\pi}{2}$。取 $k=-2,-1,0,1$ 得 $x=-\\dfrac{7\\pi}{8},-\\dfrac{3\\pi}{8},\\dfrac{\\pi}{8},\\dfrac{5\\pi}{8}$。",
+          "textEn": "$\\tan 2x=1\\Rightarrow 2x=\\dfrac{\\pi}{4}+k\\pi\\Rightarrow x=\\dfrac{\\pi}{8}+\\dfrac{k\\pi}{2}$. With $k=-2,-1,0,1$: $x=-\\dfrac{7\\pi}{8},-\\dfrac{3\\pi}{8},\\dfrac{\\pi}{8},\\dfrac{5\\pi}{8}$."
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 26,
+      "label": "11",
+      "page": 4,
+      "section": "p2",
+      "marks": "10%",
+      "topic": "line-circle",
+      "topicZh": "直线与圆",
+      "topicEn": "Lines and circles",
+      "en": "Answer all three parts.",
+      "zh": "回答以下三部分。",
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": "3%",
+          "en": "The perpendicular from $P(3,-2)$ to a line $L$ meets $L$ at $R$, and the midpoint of $PR$ is $Q(5,0)$. Find the equation of $L$.",
+          "zh": "已知点 $P(3,-2)$ 到直线 $L$ 的垂线与 $L$ 相交于 $R$，且线段 $PR$ 的中点为 $Q(5,0)$。求直线 $L$ 的方程式。"
+        },
+        {
+          "label": "(b)",
+          "marks": "4%",
+          "en": "Find the equation of the circle passing through $(2,3)$, $(2,7)$ and $(-3,8)$.",
+          "zh": "经过相关三点 $(2,3)$、$(2,7)$ 及 $(-3,8)$ 的圆的方程式。"
+        },
+        {
+          "label": "(c)",
+          "marks": "3%",
+          "en": "Find the shortest and longest distances from the circle $x^{2}+y^{2}-4x+14y=28$ to the line $3x-2y=7$.",
+          "zh": "求圆 $x^{2}+y^{2}-4x+14y=28$ 到直线 $3x-2y=7$ 的最短及最长距离。"
+        }
+      ],
+      "hint": "(a) 先由中点公式反求 $R$；$L\\perp PR$，用负倒数斜率。(b) 前两点横坐标相同，圆心一定在 $y=5$ 上，只剩一个未知数。(c) 最短/最长 = 半径 $\\mp$ 圆心到直线的距离。",
+      "hintEn": "(a) Recover $R$ from the midpoint, then use the negative reciprocal gradient since $L\\perp PR$. (b) The first two points share an $x$-coordinate, so the centre lies on $y=5$ — only one unknown left. (c) Shortest/longest $=r\\mp$ distance from the centre to the line.",
+      "solution": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "$R=2Q-P=(7,2)$；$PR$ 斜率 $=\\dfrac{2-(-2)}{7-3}=1$，故 $L$ 斜率 $=-1$，$L:y-2=-(x-7)$，即 $x+y-9=0$。",
+          "textEn": "$R=2Q-P=(7,2)$; the gradient of $PR$ is $1$, so $L$ has gradient $-1$ and $L:y-2=-(x-7)$, i.e. $x+y-9=0$."
+        },
+        {
+          "label": "(b)",
+          "labelEn": "(b)",
+          "text": "圆心在 $y=5$ 上，设 $(h,5)$：$(h-2)^{2}+2^{2}=(h+3)^{2}+3^{2}$，解得 $h=-1$，$r^{2}=13$。圆：$(x+1)^{2}+(y-5)^{2}=13$。",
+          "textEn": "The centre is on $y=5$, say $(h,5)$: $(h-2)^{2}+2^{2}=(h+3)^{2}+3^{2}$ gives $h=-1$, $r^{2}=13$. Circle: $(x+1)^{2}+(y-5)^{2}=13$."
+        },
+        {
+          "label": "(c)",
+          "labelEn": "(c)",
+          "text": "圆心 $(2,-7)$，$r=\\sqrt{4+49+28}=9$；到 $3x-2y-7=0$ 的距离 $=\\dfrac{|6+14-7|}{\\sqrt{13}}=\\sqrt{13}$。最短 $9-\\sqrt{13}$，最长 $9+\\sqrt{13}$。",
+          "textEn": "Centre $(2,-7)$, $r=\\sqrt{4+49+28}=9$; distance to $3x-2y-7=0$ is $\\dfrac{|6+14-7|}{\\sqrt{13}}=\\sqrt{13}$. Shortest $9-\\sqrt{13}$, longest $9+\\sqrt{13}$."
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "no": 27,
+      "label": "12",
+      "page": 4,
+      "section": "p2",
+      "marks": "10%",
+      "topic": "partial-fraction-rate",
+      "topicZh": "部分分式与相关变化率",
+      "topicEn": "Partial fractions and rates of change",
+      "en": "Answer both parts.",
+      "zh": "回答以下两部分。",
+      "parts": [
+        {
+          "label": "(a)(i)",
+          "marks": "1%",
+          "en": "Given $\\dfrac{x^{2}+8x+9}{x^{2}+3x+2}=1+\\dfrac{3}{x+2}+\\dfrac{A}{x+1}$ where $A$ is a constant, find $A$.",
+          "zh": "已知 $\\dfrac{x^{2}+8x+9}{x^{2}+3x+2}=1+\\dfrac{3}{x+2}+\\dfrac{A}{x+1}$，其中 $A$ 为常数，求 $A$ 的值。"
+        },
+        {
+          "label": "(a)(ii)",
+          "marks": "3%",
+          "en": "Hence find $\\displaystyle\\int\\dfrac{x^{2}+8x+9}{x^{2}+3x+2}\\,dx$.",
+          "zh": "由此求 $\\displaystyle\\int\\dfrac{x^{2}+8x+9}{x^{2}+3x+2}\\,dx$。"
+        },
+        {
+          "label": "(b)(i)",
+          "marks": "3%",
+          "en": "The volume of a cube of side $x$ is $V=x^{3}$. Use differentiation to find the approximate increase in volume when the side grows from 2 cm to 2.01 cm.",
+          "zh": "已知边长为 $x$ 的立方体的体积 $V=x^{3}$。利用微分法，求边长从 2 cm 增加到 2.01 cm 时体积的近似增量。"
+        },
+        {
+          "label": "(b)(ii)",
+          "marks": "3%",
+          "en": "The side of the cube increases at 2 cm/s. Find the rate at which the volume increases when the volume is 27 cm³.",
+          "zh": "设立方体的边长以 2 cm/s 的速率增加。当体积为 27 cm³ 时，求立方体体积增加的速率。"
+        }
+      ],
+      "hint": "(a) 通分后比较分子各项系数，一次就能定出 $A$；积分时逐项积，别忘了 $\\ln$ 要加绝对值。(b)(i) 用 $dV\\approx V'(x)\\,dx$；(b)(ii) 是链式法则 $\\dfrac{dV}{dt}=\\dfrac{dV}{dx}\\cdot\\dfrac{dx}{dt}$，先由体积求边长。",
+      "hintEn": "(a) Put everything over the common denominator and compare coefficients — $A$ falls out at once. Integrate term by term, keeping absolute values inside the logs. (b)(i) Use $dV\\approx V'(x)\\,dx$. (b)(ii) Chain rule: $\\dfrac{dV}{dt}=\\dfrac{dV}{dx}\\cdot\\dfrac{dx}{dt}$, recovering the side from the volume first.",
+      "solution": [
+        {
+          "label": "(a)(i)",
+          "labelEn": "(a)(i)",
+          "text": "通分：$x^{2}+8x+9=(x+1)(x+2)+3(x+1)+A(x+2)=x^{2}+(6+A)x+(5+2A)$。比较 $x$ 的系数：$6+A=8\\Rightarrow A=2$（常数项 $5+4=9$ 吻合）。",
+          "textEn": "Over a common denominator: $x^{2}+8x+9=x^{2}+(6+A)x+(5+2A)$. Comparing coefficients of $x$: $6+A=8\\Rightarrow A=2$ (the constant checks: $5+4=9$)."
+        },
+        {
+          "label": "(a)(ii)",
+          "labelEn": "(a)(ii)",
+          "text": "$\\displaystyle\\int\\left(1+\\dfrac{3}{x+2}+\\dfrac{2}{x+1}\\right)dx=x+3\\ln|x+2|+2\\ln|x+1|+C$",
+          "textEn": "$\\displaystyle\\int\\left(1+\\dfrac{3}{x+2}+\\dfrac{2}{x+1}\\right)dx=x+3\\ln|x+2|+2\\ln|x+1|+C$"
+        },
+        {
+          "label": "(b)(i)",
+          "labelEn": "(b)(i)",
+          "text": "$dV\\approx3x^{2}\\,dx=3(2)^{2}(0.01)=0.12$ cm³。",
+          "textEn": "$dV\\approx3x^{2}\\,dx=3(2)^{2}(0.01)=0.12$ cm³."
+        },
+        {
+          "label": "(b)(ii)",
+          "labelEn": "(b)(ii)",
+          "text": "$V=27\\Rightarrow x=3$；$\\dfrac{dV}{dt}=3x^{2}\\dfrac{dx}{dt}=27\\times2=54$ cm³/s。",
+          "textEn": "$V=27\\Rightarrow x=3$; $\\dfrac{dV}{dt}=3x^{2}\\dfrac{dx}{dt}=27\\times2=54$ cm³/s."
+        }
+      ],
+      "status": "checked"
+    }
+  ]
+}
