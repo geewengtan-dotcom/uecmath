@@ -1,0 +1,870 @@
+{
+ "paper": "2023-chungkwo",
+ "section": "2023 年度吉隆坡尊孔独立中学 高级数学 毕业考（试卷二）",
+ "note": "本卷仅有试卷二：甲组 5 题必答（20%）、乙组 7 题选答 4 题（20%）。原卷只提供题目，答案与解答为自行计算并逐题复核。",
+ "questions": [
+  {
+   "no": 1,
+   "label": "1",
+   "page": 1,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "quadratic-roots",
+   "topicZh": "根与系数的关系",
+   "topicEn": "Sum and product of roots",
+   "zh": "已知方程式 $x^{2}+mx+2=0$ 的二根为 $\\alpha$ 与 $\\beta$，另一方程式 $4x^{2}+3x+4=0$ 的二根为 $\\dfrac{\\alpha}{\\beta}$ 及 $\\dfrac{\\beta}{\\alpha}$。求 $m$ 的可能值。",
+   "en": "The roots of $x^{2}+mx+2=0$ are $\\alpha$ and $\\beta$, while the roots of $4x^{2}+3x+4=0$ are $\\dfrac{\\alpha}{\\beta}$ and $\\dfrac{\\beta}{\\alpha}$. Find the possible values of $m$.",
+   "hint": "先用第一式的根与系数写出 $\\alpha+\\beta=-m$、$\\alpha\\beta=2$；再把 $\\frac{\\alpha}{\\beta}+\\frac{\\beta}{\\alpha}$ 化成只含 $(\\alpha+\\beta)$ 与 $\\alpha\\beta$ 的式子，与 $-3/4$ 对照。",
+   "hintEn": "From the first equation write $\\alpha+\\beta=-m$ and $\\alpha\\beta=2$; then express $\\frac{\\alpha}{\\beta}+\\frac{\\beta}{\\alpha}$ in terms of $\\alpha+\\beta$ and $\\alpha\\beta$ and equate it to $-3/4$.",
+   "solution": [
+    {
+     "label": "根与系数",
+     "labelEn": "Sum and product",
+     "text": "$\\alpha+\\beta=-m$，$\\alpha\\beta=2$。",
+     "textEn": "$\\alpha+\\beta=-m$ and $\\alpha\\beta=2$."
+    },
+    {
+     "label": "两式相加",
+     "labelEn": "Sum of the new roots",
+     "text": "$\\dfrac{\\alpha}{\\beta}+\\dfrac{\\beta}{\\alpha}=\\dfrac{\\alpha^{2}+\\beta^{2}}{\\alpha\\beta}=\\dfrac{(\\alpha+\\beta)^{2}-2\\alpha\\beta}{\\alpha\\beta}=\\dfrac{m^{2}-4}{2}$。",
+     "textEn": "$\\dfrac{\\alpha}{\\beta}+\\dfrac{\\beta}{\\alpha}=\\dfrac{\\alpha^{2}+\\beta^{2}}{\\alpha\\beta}=\\dfrac{(\\alpha+\\beta)^{2}-2\\alpha\\beta}{\\alpha\\beta}=\\dfrac{m^{2}-4}{2}$."
+    },
+    {
+     "label": "解 m",
+     "labelEn": "Solve for $m$",
+     "text": "$\\dfrac{m^{2}-4}{2}=-\\dfrac34\\Rightarrow m^{2}-4=-\\dfrac32\\Rightarrow m^{2}=\\dfrac52$，故 $m=\\pm\\dfrac{\\sqrt{10}}{2}$。",
+     "textEn": "$\\dfrac{m^{2}-4}{2}=-\\dfrac34$ gives $m^{2}-4=-\\dfrac32$, so $m^{2}=\\dfrac52$ and $m=\\pm\\dfrac{\\sqrt{10}}{2}$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "Check",
+     "text": "此时两式的判别式分别为 $m^{2}-8<0$、$9-64<0$，两根都是共轭复数，但根与系数的关系照样成立，故两个值都可取。",
+     "textEn": "The discriminants are then $m^{2}-8<0$ and $9-64<0$, so both equations have conjugate complex roots; Vieta's relations still hold, so both values are admissible."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 2,
+   "label": "2",
+   "page": 1,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "solid-geometry",
+   "topicZh": "立体中的线面角与面面角",
+   "topicEn": "Angle between a line and a plane, and between two planes",
+   "zh": "图 1 所示 $ABCD$、$BFEA$ 及 $CDHG$ 为长方形。平面 $ABCD$ 垂直于平面 $BFEA$ 及平面 $CDHG$。已知 $AB=3$ cm，$AE=4$ cm，$BC=5$ cm 及 $CG=8$ cm。",
+   "en": "In Figure 1, $ABCD$, $BFEA$ and $CDHG$ are rectangles, and the plane $ABCD$ is perpendicular to the planes $BFEA$ and $CDHG$. Given $AB=3$ cm, $AE=4$ cm, $BC=5$ cm and $CG=8$ cm:",
+   "hint": "以 $ABCD$ 为水平面建坐标：$AB$ 沿 $x$ 轴、$BC$ 沿 $y$ 轴、竖直方向沿 $z$ 轴。$AE$、$CG$ 都垂直于底面，所以 $E$ 在 $A$ 正上方、$G$ 在 $C$ 正上方。",
+   "hintEn": "Take $ABCD$ horizontal with $AB$ along $x$, $BC$ along $y$ and the vertical along $z$. Since $AE$ and $CG$ are perpendicular to the base, $E$ is directly above $A$ and $G$ directly above $C$.",
+   "solution": [
+    {
+     "label": "建坐标",
+     "labelEn": "Coordinates",
+     "text": "$A(0,0,0)$、$B(3,0,0)$、$C(3,5,0)$、$D(0,5,0)$；$E(0,0,4)$、$F(3,0,4)$、$G(3,5,8)$、$H(0,5,8)$。",
+     "textEn": "$A(0,0,0)$, $B(3,0,0)$, $C(3,5,0)$, $D(0,5,0)$; $E(0,0,4)$, $F(3,0,4)$, $G(3,5,8)$, $H(0,5,8)$."
+    },
+    {
+     "label": "(a) 投影",
+     "labelEn": "(a) Projection",
+     "text": "$\\overrightarrow{CE}=(-3,-5,4)$，在底面 $ABCD$ 上的投影长 $\\sqrt{3^{2}+5^{2}}=\\sqrt{34}$，竖直分量 $4$。",
+     "textEn": "$\\overrightarrow{CE}=(-3,-5,4)$; its projection on $ABCD$ has length $\\sqrt{3^{2}+5^{2}}=\\sqrt{34}$ and its vertical component is $4$."
+    },
+    {
+     "label": "(a) 结论",
+     "labelEn": "(a) Answer",
+     "text": "$\\tan\\theta=\\dfrac{4}{\\sqrt{34}}=0.6860$，$\\theta=34.44^{\\circ}$（即 $34^{\\circ}27'$）。",
+     "textEn": "$\\tan\\theta=\\dfrac{4}{\\sqrt{34}}=0.6860$, so $\\theta=34.44^{\\circ}$ ($34^{\\circ}27'$)."
+    },
+    {
+     "label": "(b) 法向量",
+     "labelEn": "(b) Normals",
+     "text": "平面 $BFEA$ 是 $y=0$，法向量 $(0,1,0)$；平面 $ABGH$ 含 $\\overrightarrow{AB}=(3,0,0)$、$\\overrightarrow{AH}=(0,5,8)$，法向量 $(0,-24,15)$。",
+     "textEn": "The plane $BFEA$ is $y=0$ with normal $(0,1,0)$; the plane $ABGH$ contains $\\overrightarrow{AB}=(3,0,0)$ and $\\overrightarrow{AH}=(0,5,8)$, giving normal $(0,-24,15)$."
+    },
+    {
+     "label": "(b) 结论",
+     "labelEn": "(b) Answer",
+     "text": "$\\cos\\theta=\\dfrac{24}{\\sqrt{576+225}}=\\dfrac{24}{\\sqrt{801}}=0.8475$，$\\theta=32.08^{\\circ}$（即 $32^{\\circ}5'$）。",
+     "textEn": "$\\cos\\theta=\\dfrac{24}{\\sqrt{576+225}}=\\dfrac{24}{\\sqrt{801}}=0.8475$, so $\\theta=32.08^{\\circ}$ ($32^{\\circ}5'$)."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "1%",
+     "zh": "写出直线 $CE$ 与平面 $ABCD$ 所成的角。",
+     "en": "Write down the angle between the line $CE$ and the plane $ABCD$."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "求平面 $ABGH$ 与平面 $BFEA$ 所成的角。（答案准确至 $0.01^{\\circ}$）",
+     "en": "Find the angle between the planes $ABGH$ and $BFEA$, correct to $0.01^{\\circ}$."
+    }
+   ],
+   "figure": {
+    "src": "fig-q1.svg",
+    "alt": "三个互相垂直的长方形构成的立体",
+    "caption": "图 1：$ABCD$、$BFEA$、$CDHG$ 三个长方形",
+    "captionEn": "Figure 1: the rectangles $ABCD$, $BFEA$ and $CDHG$"
+   }
+  },
+  {
+   "no": 3,
+   "label": "3",
+   "page": 1,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "permutation",
+   "topicZh": "有重复元素的排列",
+   "topicEn": "Arrangements with repeated letters",
+   "zh": "将「MALAYSIA MADANI」一词的所有字母全取排列，问：",
+   "en": "All the letters of the word MALAYSIA MADANI are arranged. Find",
+   "hint": "先把字母清点好：M 两个、A 五个、I 两个，其余 L、Y、S、D、N 各一个，共 14 个；相同时要除以重复字母的阶乘。",
+   "hintEn": "First count: M twice, A five times, I twice and L, Y, S, D, N once each, 14 letters in all; divide by the factorials of the repeated letters.",
+   "solution": [
+    {
+     "label": "字母清点",
+     "labelEn": "Count the letters",
+     "text": "MALAYSIA：M,A,L,A,Y,S,I,A；MADANI：M,A,D,A,N,I。合计 M$\\times$2、A$\\times$5、I$\\times$2、L、Y、S、D、N 各 $1$。",
+     "textEn": "MALAYSIA gives M,A,L,A,Y,S,I,A and MADANI gives M,A,D,A,N,I, so M$\\times$2, A$\\times$5, I$\\times$2 and one each of L, Y, S, D, N."
+    },
+    {
+     "label": "(a) 计算",
+     "labelEn": "(a) Compute",
+     "text": "$\\dfrac{14!}{2!\\,5!\\,2!}=\\dfrac{87178291200}{480}=181621440$ 种。",
+     "textEn": "$\\dfrac{14!}{2!\\,5!\\,2!}=\\dfrac{87178291200}{480}=181621440$ arrangements."
+    },
+    {
+     "label": "(b) 固定两端",
+     "labelEn": "(b) Fix both ends",
+     "text": "两个 M 在最前面、两个 I 在最后，位置只有一种；中间 10 个位置由 A$\\times$5、L、Y、S、D、N 排：$\\dfrac{10!}{5!}=30240$。",
+     "textEn": "With the two M at the front and the two I at the back their places are forced; the middle 10 places hold A$\\times$5, L, Y, S, D, N: $\\dfrac{10!}{5!}=30240$."
+    },
+    {
+     "label": "(b) 结论",
+     "labelEn": "(b) Answer",
+     "text": "共 $30240$ 种排法。",
+     "textEn": "$30240$ arrangements."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "zh": "没有任何条件的排法有多少种？",
+     "en": "How many arrangements are there with no restriction?"
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "zh": "两个字母「M」一定要排在最前面，而两个字母「I」则要排在最后面的排法有多少种？",
+     "en": "How many arrangements have the two letters M at the very front and the two letters I at the very end?"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "label": "4",
+   "page": 1,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "concavity",
+   "topicZh": "凸向区间与拐点",
+   "topicEn": "Concavity and points of inflexion",
+   "zh": "已知函数 $f(x)=2x^{3}-9x^{2}-24x-12$，求凸向区间及拐点坐标。",
+   "en": "Given $f(x)=2x^{3}-9x^{2}-24x-12$, find the intervals of concavity and the coordinates of the point of inflexion.",
+   "hint": "凸向看二阶导数：$f''>0$ 凹向上、$f''<0$ 凹向下；$f''=0$ 且变号处是拐点。",
+   "hintEn": "Concavity is decided by the second derivative: $f''>0$ concave upwards, $f''<0$ concave downwards; a sign change at $f''=0$ gives a point of inflexion.",
+   "solution": [
+    {
+     "label": "求二阶导",
+     "labelEn": "Second derivative",
+     "text": "$f'(x)=6x^{2}-18x-24$，$f''(x)=12x-18$。",
+     "textEn": "$f'(x)=6x^{2}-18x-24$ and $f''(x)=12x-18$."
+    },
+    {
+     "label": "临界",
+     "labelEn": "Critical value",
+     "text": "$12x-18=0\\Rightarrow x=\\dfrac32$。",
+     "textEn": "$12x-18=0$ gives $x=\\dfrac32$."
+    },
+    {
+     "label": "判号",
+     "labelEn": "Sign",
+     "text": "$x<\\dfrac32$ 时 $f''<0$，曲线凹向下；$x>\\dfrac32$ 时 $f''>0$，曲线凹向上。",
+     "textEn": "For $x<\\dfrac32$, $f''<0$ and the curve is concave downwards; for $x>\\dfrac32$, $f''>0$ and it is concave upwards."
+    },
+    {
+     "label": "拐点",
+     "labelEn": "Point of inflexion",
+     "text": "$f\\left(\\dfrac32\\right)=2\\cdot\\dfrac{27}{8}-9\\cdot\\dfrac94-36-12=\\dfrac{27}{4}-\\dfrac{81}{4}-48=-\\dfrac{123}{2}$，拐点为 $\\left(\\dfrac32,-\\dfrac{123}{2}\\right)$。",
+     "textEn": "$f\\left(\\dfrac32\\right)=2\\cdot\\dfrac{27}{8}-9\\cdot\\dfrac94-36-12=\\dfrac{27}{4}-\\dfrac{81}{4}-48=-\\dfrac{123}{2}$, so the point is $\\left(\\dfrac32,-\\dfrac{123}{2}\\right)$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 5,
+   "label": "5",
+   "page": 1,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "coordinate-geometry",
+   "topicZh": "中垂线与定比分点",
+   "topicEn": "A perpendicular bisector and a section ratio",
+   "zh": "图 2 所示风筝形 $PQRS$，$P$ 及 $R$ 的坐标分别为 $(2,3)$ 及 $(7,2)$。点 $Q$ 落在 $x$ 轴上，且直线 $QS$ 是直线 $PR$ 的中垂线，并相交于点 $M$。已知 $QM:MS=2:5$ 及 $QS$ 的方程式为 $y=5x-20$。",
+   "en": "In the kite $PQRS$ of Figure 2, $P$ and $R$ are $(2,3)$ and $(7,2)$. The point $Q$ lies on the $x$-axis, and the line $QS$ is the perpendicular bisector of $PR$, meeting it at $M$. Given $QM:MS=2:5$ and that $QS$ has equation $y=5x-20$:",
+   "hint": "(a) $Q$ 同时满足「在 $x$ 轴上」与「在 $QS$ 上」；$M$ 是 $PR$ 的中点，可用来验算。(b) 用 $QM:MS$ 的比例沿 $QS$ 方向延长即可。",
+   "hintEn": "(a) $Q$ is both on the $x$-axis and on $QS$; $M$ is the midpoint of $PR$, which checks the line. (b) Extend along $QS$ using the ratio $QM:MS$.",
+   "solution": [
+    {
+     "label": "(a) 求 Q",
+     "labelEn": "(a) Find $Q$",
+     "text": "令 $y=0$：$5x-20=0\\Rightarrow x=4$，故 $Q(4,0)$。",
+     "textEn": "Put $y=0$: $5x-20=0$, so $x=4$ and $Q(4,0)$."
+    },
+    {
+     "label": "(a) 求 M",
+     "labelEn": "(a) Find $M$",
+     "text": "$M$ 为 $PR$ 中点：$\\left(\\dfrac{2+7}{2},\\dfrac{3+2}{2}\\right)=\\left(\\dfrac92,\\dfrac52\\right)$；代回 $QS$：$5\\cdot\\dfrac92-20=\\dfrac52$ ✓。",
+     "textEn": "$M$ is the midpoint of $PR$: $\\left(\\dfrac{2+7}{2},\\dfrac{3+2}{2}\\right)=\\left(\\dfrac92,\\dfrac52\\right)$, and $5\\cdot\\dfrac92-20=\\dfrac52$ ✓."
+    },
+    {
+     "label": "(b) 比例",
+     "labelEn": "(b) The ratio",
+     "text": "$\\overrightarrow{QM}=\\left(\\dfrac12,\\dfrac52\\right)$，$MS=\\dfrac52QM$。",
+     "textEn": "$\\overrightarrow{QM}=\\left(\\dfrac12,\\dfrac52\\right)$ and $MS=\\dfrac52\\,QM$."
+    },
+    {
+     "label": "(b) 结论",
+     "labelEn": "(b) Answer",
+     "text": "$S=M+\\dfrac52\\overrightarrow{QM}=\\left(\\dfrac92+\\dfrac54,\\dfrac52+\\dfrac{25}{4}\\right)=\\left(\\dfrac{23}{4},\\dfrac{35}{4}\\right)$。",
+     "textEn": "$S=M+\\dfrac52\\overrightarrow{QM}=\\left(\\dfrac92+\\dfrac54,\\dfrac52+\\dfrac{25}{4}\\right)=\\left(\\dfrac{23}{4},\\dfrac{35}{4}\\right)$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "1.5%",
+     "zh": "求 $Q$ 及 $M$ 的坐标。",
+     "en": "Find the coordinates of $Q$ and $M$."
+    },
+    {
+     "label": "(b)",
+     "marks": "2.5%",
+     "zh": "求 $S$ 的坐标。",
+     "en": "Find the coordinates of $S$."
+    }
+   ],
+   "figure": {
+    "src": "fig-q5.svg",
+    "alt": "风筝形 PQRS 与直线 QS",
+    "caption": "图 2：风筝形 $PQRS$ 及中垂线 $QS$",
+    "captionEn": "Figure 2: the kite $PQRS$ with the perpendicular bisector $QS$"
+   }
+  },
+  {
+   "no": 6,
+   "label": "6",
+   "page": 2,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "geometric-series",
+   "topicZh": "等比数列与三角形面积",
+   "topicEn": "A geometric series and a triangle's area",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 第 3 项是第 6 项的 8 倍 ⇒ $r^{3}=1/8$，先定公比再求首项。(b) 直角三角形面积 $=\\frac12\\times AB\\times BC=x^{2}$，化简后开方。(c) 先求 $g^{-1}$，再解 $f(y)=-1$。",
+   "hintEn": "(a) The third term is 8 times the sixth, so $r^{3}=1/8$; find the ratio first, then the first term. (b) The area is $\\frac12\\times AB\\times BC=x^{2}$; simplify and take the root. (c) Find $g^{-1}$ first, then solve $f(y)=-1$.",
+   "solution": [
+    {
+     "label": "(a)(i) 公比",
+     "labelEn": "(a)(i) Ratio",
+     "text": "$ar^{2}=8ar^{5}\\Rightarrow r^{3}=\\dfrac18\\Rightarrow r=\\dfrac12$。",
+     "textEn": "$ar^{2}=8ar^{5}$ gives $r^{3}=\\dfrac18$, so $r=\\dfrac12$."
+    },
+    {
+     "label": "(a)(i) 首项",
+     "labelEn": "(a)(i) First term",
+     "text": "$S_{6}=\\dfrac{a(1-r^{6})}{1-r}=\\dfrac{a\\left(1-\\frac1{64}\\right)}{\\frac12}=\\dfrac{63a}{32}=31\\dfrac12=\\dfrac{63}{2}$，故 $a=16$。",
+     "textEn": "$S_{6}=\\dfrac{a(1-r^{6})}{1-r}=\\dfrac{a\\left(1-\\frac1{64}\\right)}{\\frac12}=\\dfrac{63a}{32}=\\dfrac{63}{2}$, so $a=16$."
+    },
+    {
+     "label": "(a)(ii) 无穷和",
+     "labelEn": "(a)(ii) Sum to infinity",
+     "text": "$S_{\\infty}=\\dfrac{16}{1-\\frac12}=32$。",
+     "textEn": "$S_{\\infty}=\\dfrac{16}{1-\\frac12}=32$."
+    },
+    {
+     "label": "(b) 面积",
+     "labelEn": "(b) Area",
+     "text": "$x^{2}=\\dfrac12\\times4\\times(11-2\\sqrt{10})=22-4\\sqrt{10}$。",
+     "textEn": "$x^{2}=\\dfrac12\\times4\\times(11-2\\sqrt{10})=22-4\\sqrt{10}$."
+    },
+    {
+     "label": "(b) 开方",
+     "labelEn": "(b) Root",
+     "text": "设 $22-4\\sqrt{10}=(a-b)^{2}=a^{2}+b^{2}-2ab$，得 $ab=2\\sqrt{10}$、$a^{2}b^{2}=40$，解 $t^{2}-22t+40=0$ 得 $20$ 与 $2$，故 $x=2\\sqrt{5}-\\sqrt{2}$。",
+     "textEn": "Write $22-4\\sqrt{10}=(a-b)^{2}=a^{2}+b^{2}-2ab$, so $ab=2\\sqrt{10}$ and $a^{2}b^{2}=40$; solving $t^{2}-22t+40=0$ gives $20$ and $2$, hence $x=2\\sqrt{5}-\\sqrt{2}$."
+    },
+    {
+     "label": "(c) 反函数",
+     "labelEn": "(c) Inverse",
+     "text": "$g^{-1}(x)=\\dfrac{x-1}{2}$；$fg^{-1}\\left(\\dfrac p2\\right)=-1\\Rightarrow g^{-1}\\left(\\dfrac p2\\right)-3=-1\\Rightarrow g^{-1}\\left(\\dfrac p2\\right)=2$。",
+     "textEn": "$g^{-1}(x)=\\dfrac{x-1}{2}$; $fg^{-1}\\left(\\dfrac p2\\right)=-1$ gives $g^{-1}\\left(\\dfrac p2\\right)-3=-1$, so $g^{-1}\\left(\\dfrac p2\\right)=2$."
+    },
+    {
+     "label": "(c) 结论",
+     "labelEn": "(c) Answer",
+     "text": "$\\dfrac{\\frac p2-1}{2}=2\\Rightarrow\\dfrac p2=5\\Rightarrow p=10$。",
+     "textEn": "$\\dfrac{\\frac p2-1}{2}=2$ gives $\\dfrac p2=5$, so $p=10$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "zh": "已知一等比数列的第 $3$ 项是第 $6$ 项的 $8$ 倍，且首 $6$ 项之和为 $31\\dfrac12$。(i) 求首项；(ii) 求无穷等比级数之和 $S_{\\infty}$。",
+     "en": "The third term of a geometric series is 8 times the sixth term and the sum of the first 6 terms is $31\\dfrac12$. (i) Find the first term. (ii) Find the sum to infinity $S_{\\infty}$."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "已知一直角三角形 $ABC$ 的直角边 $AB$ 与 $BC$ 分别为 $(11-2\\sqrt{10})$ cm 与 $4$ cm，且其面积为 $x^{2}$ cm$^{2}$。求 $x$ 的值。（答案以根式表示）",
+     "en": "In a right triangle $ABC$, the legs $AB$ and $BC$ are $(11-2\\sqrt{10})$ cm and $4$ cm and its area is $x^{2}$ cm$^{2}$. Find $x$ in surd form."
+    },
+    {
+     "label": "(c)",
+     "marks": "3%",
+     "zh": "已知函数 $f(x)=x-3$ 及 $g(x)=2x+1$，若 $fg^{-1}\\left(\\dfrac p2\\right)=-1$，求 $p$ 的值。",
+     "en": "Given $f(x)=x-3$ and $g(x)=2x+1$, if $fg^{-1}\\left(\\dfrac p2\\right)=-1$, find $p$."
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "label": "7",
+   "page": 2,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "logarithm",
+   "topicZh": "对数与联立方程",
+   "topicEn": "Logarithms and simultaneous equations",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 把 $2\\log_{9}y$ 换成 $\\log_{3}y$，再把对数合并成 $\\log_{3}(xy)=2$。联立时第二式就是 $xy=9$，与第一式化简出的 $2x+y=9$ 配对。(b) 分别取 $x^{3}$ 的系数。(c) 由题给的两个式子先解出 $x$、$y$，再代第三式求 $m$。",
+   "hintEn": "(a) Convert $2\\log_{9}y$ to $\\log_{3}y$ and combine into $\\log_{3}(xy)=2$; the second equation is just $xy=9$, to pair with $2x+y=9$ from the first. (b) Compare the coefficients of $x^{3}$. (c) Use the two given equations to find $x$, $y$, then substitute into the third.",
+   "solution": [
+    {
+     "label": "(a) 证明",
+     "labelEn": "(a) Proof",
+     "text": "$2\\log_{9}y=2\\cdot\\dfrac{\\log_{3}y}{\\log_{3}9}=\\log_{3}y$，故 $\\log_{3}x+\\log_{3}y=\\log_{3}(xy)=2$，即 $xy=9$。",
+     "textEn": "$2\\log_{9}y=2\\cdot\\dfrac{\\log_{3}y}{\\log_{3}9}=\\log_{3}y$, so $\\log_{3}x+\\log_{3}y=\\log_{3}(xy)=2$, i.e. $xy=9$."
+    },
+    {
+     "label": "(a) 联立",
+     "labelEn": "(a) Simultaneous",
+     "text": "$\\log_{2}(2x+y-1)=3\\Rightarrow2x+y-1=8\\Rightarrow2x+y=9$。与 $xy=9$ 联立：$y=9-2x$，$x(9-2x)=9\\Rightarrow2x^{2}-9x+9=0$。",
+     "textEn": "$\\log_{2}(2x+y-1)=3$ gives $2x+y-1=8$, i.e. $2x+y=9$. With $xy=9$: $y=9-2x$ and $x(9-2x)=9$, so $2x^{2}-9x+9=0$."
+    },
+    {
+     "label": "(a) 结论",
+     "labelEn": "(a) Answer",
+     "text": "$x=\\dfrac{9\\pm3}{4}=3$ 或 $\\dfrac32$，对应 $y=3$ 或 $6$：$(x,y)=(3,3)$ 或 $\\left(\\dfrac32,6\\right)$。",
+     "textEn": "$x=\\dfrac{9\\pm3}{4}=3$ or $\\dfrac32$, giving $y=3$ or $6$: $(x,y)=(3,3)$ or $\\left(\\dfrac32,6\\right)$."
+    },
+    {
+     "label": "(b) 系数",
+     "labelEn": "(b) Coefficients",
+     "text": "$(1-3x)^{6}$ 的 $x^{3}$ 项系数 $=\\binom63(-3)^{3}=20\\times(-27)=-540$；$(1+ax)^{5}$ 的为 $\\binom53a^{3}=10a^{3}$。",
+     "textEn": "The $x^{3}$ coefficient of $(1-3x)^{6}$ is $\\binom63(-3)^{3}=20\\times(-27)=-540$; that of $(1+ax)^{5}$ is $\\binom53a^{3}=10a^{3}$."
+    },
+    {
+     "label": "(b) 结论",
+     "labelEn": "(b) Answer",
+     "text": "$-540+10a^{3}=100\\Rightarrow a^{3}=64\\Rightarrow a=4$。",
+     "textEn": "$-540+10a^{3}=100$ gives $a^{3}=64$, so $a=4$."
+    },
+    {
+     "label": "(c) 由 z=3",
+     "labelEn": "(c) Use $z=3$",
+     "text": "$x+3y-3=-2\\Rightarrow x+3y=1$；$3x+6y-6=-5\\Rightarrow x+2y=\\dfrac13$。相减得 $y=\\dfrac23$，$x=-1$。",
+     "textEn": "$x+3y-3=-2$ gives $x+3y=1$; $3x+6y-6=-5$ gives $x+2y=\\dfrac13$. Subtracting, $y=\\dfrac23$ and $x=-1$."
+    },
+    {
+     "label": "(c) 结论",
+     "labelEn": "(c) Answer",
+     "text": "$m=2x+4y+z=-2+\\dfrac83+3=\\dfrac{11}{3}$。",
+     "textEn": "$m=2x+4y+z=-2+\\dfrac83+3=\\dfrac{11}{3}$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "zh": "已知 $\\log_{3}x+2\\log_{9}y=2$，证明 $xy=9$。据此，解联立方程组 $\\begin{cases}\\log_{2}(2x+y-1)=3\\\\ \\log_{3}x+2\\log_{9}y=2\\end{cases}$。",
+     "en": "Given $\\log_{3}x+2\\log_{9}y=2$, prove that $xy=9$. Hence solve $\\begin{cases}\\log_{2}(2x+y-1)=3\\\\ \\log_{3}x+2\\log_{9}y=2\\end{cases}$."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "若 $(1-3x)^{6}+(1+ax)^{5}$ 的展开式中的 $x^{3}$ 项系数为 $100$，求 $a$ 的值。",
+     "en": "If the coefficient of $x^{3}$ in the expansion of $(1-3x)^{6}+(1+ax)^{5}$ is $100$, find $a$."
+    },
+    {
+     "label": "(c)",
+     "marks": "3%",
+     "zh": "解三元一次方程组 $\\begin{cases}x+3y-z=-2\\\\ 3x+6y-2z=-5\\\\ 2x+4y+z=m\\end{cases}$ 时，得 $z=3$。试以克兰姆法则求 $m$ 的值。",
+     "en": "When solving $\\begin{cases}x+3y-z=-2\\\\ 3x+6y-2z=-5\\\\ 2x+4y+z=m\\end{cases}$ it is given that $z=3$. Use Cramer's rule to find $m$."
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "label": "8",
+   "page": 2,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "circle",
+   "topicZh": "圆与直线的交点、切线",
+   "topicEn": "A circle, a chord and a tangent",
+   "zh": "一圆的方程式为 $x^{2}+y^{2}-4x-6y-12=0$。",
+   "en": "A circle has equation $x^{2}+y^{2}-4x-6y-12=0$.",
+   "hint": "(a) 配方成标准式。(b) 把 $y=5-2x$ 代入圆方程解交点，$x$ 为整数者就是 $N$。(c) 切线垂直于切点处的半径。",
+   "hintEn": "(a) Complete the square. (b) Substitute $y=5-2x$ and solve; the integer $x$ gives $N$. (c) The tangent is perpendicular to the radius at the point of contact.",
+   "solution": [
+    {
+     "label": "(a) 配方",
+     "labelEn": "(a) Complete the square",
+     "text": "$(x-2)^{2}+(y-3)^{2}=12+4+9=25$，圆心 $(2,3)$，半径 $5$。",
+     "textEn": "$(x-2)^{2}+(y-3)^{2}=12+4+9=25$, so the centre is $(2,3)$ and the radius is $5$."
+    },
+    {
+     "label": "(b) 代入",
+     "labelEn": "(b) Substitute",
+     "text": "$x^{2}+(5-2x)^{2}-4x-6(5-2x)-12=0\\Rightarrow5x^{2}-12x-17=0$。",
+     "textEn": "$x^{2}+(5-2x)^{2}-4x-6(5-2x)-12=0$ simplifies to $5x^{2}-12x-17=0$."
+    },
+    {
+     "label": "(b) 结论",
+     "labelEn": "(b) Answer",
+     "text": "$(5x-17)(x+1)=0\\Rightarrow x=\\dfrac{17}{5}$ 或 $-1$。$N$ 的 $x$ 为整数，故 $N(-1,7)$，$M\\left(\\dfrac{17}{5},-\\dfrac95\\right)$。",
+     "textEn": "$(5x-17)(x+1)=0$ gives $x=\\dfrac{17}{5}$ or $-1$. Since $N$ has an integer $x$, $N(-1,7)$ and $M\\left(\\dfrac{17}{5},-\\dfrac95\\right)$."
+    },
+    {
+     "label": "(c) 切线",
+     "labelEn": "(c) Tangent",
+     "text": "半径 $CN$ 的方向为 $(-3,4)$，切线法向量取 $(3,-4)$：$-3(x+1)+4(y-7)=0$。",
+     "textEn": "The radius $CN$ has direction $(-3,4)$, so the tangent has normal $(3,-4)$: $-3(x+1)+4(y-7)=0$."
+    },
+    {
+     "label": "(c) 结论",
+     "labelEn": "(c) Answer",
+     "text": "化简得 $3x-4y+31=0$。",
+     "textEn": "Simplifying gives $3x-4y+31=0$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "zh": "求此圆的圆心及半径。",
+     "en": "Find the centre and radius of the circle."
+    },
+    {
+     "label": "(b)",
+     "marks": "4%",
+     "zh": "若直线 $y=5-2x$ 与此圆相交于点 $M$ 及点 $N$，其中 $N$ 的 $x$ 坐标为整数。求点 $M$ 及点 $N$ 的坐标。",
+     "en": "The line $y=5-2x$ meets the circle at $M$ and $N$, where $N$ has an integer $x$-coordinate. Find the coordinates of $M$ and $N$."
+    },
+    {
+     "label": "(c)",
+     "marks": "4%",
+     "zh": "求在点 $N$ 的切线方程式。",
+     "en": "Find the equation of the tangent at $N$."
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "label": "9",
+   "page": 3,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "triangle-circles",
+   "topicZh": "余弦定理与扇形面积",
+   "topicEn": "The cosine rule and sector areas",
+   "zh": "图 3 所示一 $\\triangle ABC$，且 $AB=7$ cm，$AC=5$ cm 及 $BC=6$ cm。以点 $A$、$B$ 及 $C$ 为中心的三个圆的半径，分别为 $3$ cm、$4$ cm 及 $2$ cm。此三圆彼此相切于点 $E$、$F$ 及 $G$，且分别落在直线 $AB$、$AC$ 及 $BC$ 上。",
+   "en": "Figure 3 shows a triangle $ABC$ with $AB=7$ cm, $AC=5$ cm and $BC=6$ cm. Three circles centred at $A$, $B$ and $C$ have radii $3$ cm, $4$ cm and $2$ cm. The circles touch one another at $E$, $F$ and $G$, which lie on the lines $AB$, $AC$ and $BC$ respectively.",
+   "hint": "(a) 三边都已知，三个角都用余弦定理。(b) 扇形面积 $=\\frac12r^{2}\\theta$，$\\theta$ 用弧度。(c) 阴影 = 三角形面积（海伦公式）减三个扇形。",
+   "hintEn": "(a) All three sides are known, so use the cosine rule for each angle. (b) A sector has area $\\frac12r^{2}\\theta$ with $\\theta$ in radians. (c) Shaded area = triangle (Heron) minus the three sectors.",
+   "solution": [
+    {
+     "label": "(a) 角 B",
+     "labelEn": "(a) Angle $B$",
+     "text": "$\\cos B=\\dfrac{7^{2}+6^{2}-5^{2}}{2\\times7\\times6}=\\dfrac{60}{84}=\\dfrac57$，$B=0.7752$ rad（$44.42^{\\circ}$）。",
+     "textEn": "$\\cos B=\\dfrac{7^{2}+6^{2}-5^{2}}{2\\times7\\times6}=\\dfrac{60}{84}=\\dfrac57$, so $B=0.7752$ rad ($44.42^{\\circ}$)."
+    },
+    {
+     "label": "(a) 角 C",
+     "labelEn": "(a) Angle $C$",
+     "text": "$\\cos C=\\dfrac{6^{2}+5^{2}-7^{2}}{2\\times6\\times5}=\\dfrac{12}{60}=0.2$，$C=1.3694$ rad（$78.46^{\\circ}$）。",
+     "textEn": "$\\cos C=\\dfrac{6^{2}+5^{2}-7^{2}}{2\\times6\\times5}=\\dfrac{12}{60}=0.2$, so $C=1.3694$ rad ($78.46^{\\circ}$)."
+    },
+    {
+     "label": "(a) 角 A",
+     "labelEn": "(a) Angle $A$",
+     "text": "$\\cos A=\\dfrac{7^{2}+5^{2}-6^{2}}{2\\times7\\times5}=\\dfrac{38}{70}=0.5429$，$A=0.9957$ rad（$57.05^{\\circ}$）。",
+     "textEn": "$\\cos A=\\dfrac{7^{2}+5^{2}-6^{2}}{2\\times7\\times5}=\\dfrac{38}{70}=0.5429$, so $A=0.9957$ rad ($57.05^{\\circ}$)."
+    },
+    {
+     "label": "(b) 扇形 AEF",
+     "labelEn": "(b) Sector $AEF$",
+     "text": "$\\dfrac12(3)^{2}(0.9957)=4.4806$ cm$^{2}$。",
+     "textEn": "$\\dfrac12(3)^{2}(0.9957)=4.4806$ cm$^{2}$."
+    },
+    {
+     "label": "(b) 扇形 BEG",
+     "labelEn": "(b) Sector $BEG$",
+     "text": "$\\dfrac12(4)^{2}(0.7752)=6.2015$ cm$^{2}$。",
+     "textEn": "$\\dfrac12(4)^{2}(0.7752)=6.2015$ cm$^{2}$."
+    },
+    {
+     "label": "(b) 扇形 CFG",
+     "labelEn": "(b) Sector $CFG$",
+     "text": "$\\dfrac12(2)^{2}(1.3694)=2.7389$ cm$^{2}$。",
+     "textEn": "$\\dfrac12(2)^{2}(1.3694)=2.7389$ cm$^{2}$."
+    },
+    {
+     "label": "(c) 三角形",
+     "labelEn": "(c) Triangle",
+     "text": "$s=9$，面积 $=\\sqrt{9\\times4\\times3\\times2}=\\sqrt{216}=14.6969$ cm$^{2}$。",
+     "textEn": "With $s=9$, area $=\\sqrt{9\\times4\\times3\\times2}=\\sqrt{216}=14.6969$ cm$^{2}$."
+    },
+    {
+     "label": "(c) 结论",
+     "labelEn": "(c) Answer",
+     "text": "$14.6969-(4.4806+6.2015+2.7389)=1.2759\\approx1.28$ cm$^{2}$。",
+     "textEn": "$14.6969-(4.4806+6.2015+2.7389)=1.2759\\approx1.28$ cm$^{2}$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "zh": "求 $\\angle ABC$、$\\angle BCA$ 及 $\\angle GAB$。（答案以弧度表示及准确至 $4$ 位小数）",
+     "en": "Find $\\angle ABC$, $\\angle BCA$ and $\\angle GAB$ in radians, correct to 4 decimal places."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "求扇形 $AEF$、扇形 $BEG$ 及扇形 $CFG$ 的面积。（答案准确至 $4$ 位小数）",
+     "en": "Find the areas of the sectors $AEF$, $BEG$ and $CFG$, correct to 4 decimal places."
+    },
+    {
+     "label": "(c)",
+     "marks": "3%",
+     "zh": "求阴影部分面积。（答案准确至 $2$ 位小数）",
+     "en": "Find the area of the shaded region, correct to 2 decimal places."
+    }
+   ],
+   "figure": {
+    "src": "fig-q9.svg",
+    "alt": "三角形的三边上有三个彼此相切的圆",
+    "caption": "图 3：三个半径 3、4、2 的圆与三角形 $ABC$",
+    "captionEn": "Figure 3: three circles of radii 3, 4, 2 and the triangle $ABC$"
+   }
+  },
+  {
+   "no": 10,
+   "label": "10",
+   "page": 3,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "probability-statistics",
+   "topicZh": "二项分布与标准差",
+   "topicEn": "The binomial distribution and standard deviation",
+   "zh": "在干旱的季节，遇到烟霾日的概率为 $0.55$。",
+   "en": "In the dry season the probability of a hazy day is $0.55$.",
+   "hint": "(a) 一周按 $7$ 天算，$p=0.55$；「至少 2 天」用 $1-P(0)-P(1)$ 更快。(b) 标准差 $=\\sqrt{\\frac{\\Sigma x^{2}}{n}-\\bar x^{2}}$，变异系数 $=\\frac{\\sigma}{\\bar x}$。",
+   "hintEn": "(a) Take a week as 7 days with $p=0.55$; use $1-P(0)-P(1)$ for at least 2. (b) Standard deviation $=\\sqrt{\\frac{\\Sigma x^{2}}{n}-\\bar x^{2}}$ and coefficient of variation $=\\frac{\\sigma}{\\bar x}$.",
+   "solution": [
+    {
+     "label": "(a)(i) 恰 3 天",
+     "labelEn": "(a)(i) Exactly 3",
+     "text": "$\\binom73(0.55)^{3}(0.45)^{4}=35\\times0.166375\\times0.041006=0.2388$。",
+     "textEn": "$\\binom73(0.55)^{3}(0.45)^{4}=35\\times0.166375\\times0.041006=0.2388$."
+    },
+    {
+     "label": "(a)(ii) 至少 2 天",
+     "labelEn": "(a)(ii) At least 2",
+     "text": "$1-(0.45)^{7}-7(0.55)(0.45)^{6}=1-0.003737-0.031970=0.9643$。",
+     "textEn": "$1-(0.45)^{7}-7(0.55)(0.45)^{6}=1-0.003737-0.031970=0.9643$."
+    },
+    {
+     "label": "(b)(i) 男标准差",
+     "labelEn": "(b)(i) Boys",
+     "text": "$\\sigma_x^{2}=\\dfrac{113840}{40}-53^{2}=2846-2809=37$，$m=\\sqrt{37}=6.08$。",
+     "textEn": "$\\sigma_x^{2}=\\dfrac{113840}{40}-53^{2}=2846-2809=37$, so $m=\\sqrt{37}=6.08$."
+    },
+    {
+     "label": "(b)(i) 女标准差",
+     "labelEn": "(b)(i) Girls",
+     "text": "$\\sigma_y^{2}=\\dfrac{135570}{30}-67^{2}=4519-4489=30$，$f=\\sqrt{30}=5.48$。",
+     "textEn": "$\\sigma_y^{2}=\\dfrac{135570}{30}-67^{2}=4519-4489=30$, so $f=\\sqrt{30}=5.48$."
+    },
+    {
+     "label": "(b)(ii) 变异系数",
+     "labelEn": "(b)(ii) Coefficients",
+     "text": "$v_x=\\dfrac{6.08}{53}=0.1148$（$11.48\\%$），$v_y=\\dfrac{5.48}{67}=0.0818$（$8.18\\%$）。",
+     "textEn": "$v_x=\\dfrac{6.08}{53}=0.1148$ ($11.48\\%$) and $v_y=\\dfrac{5.48}{67}=0.0818$ ($8.18\\%$)."
+    },
+    {
+     "label": "(b)(iii) 比较",
+     "labelEn": "(b)(iii) Comparison",
+     "text": "女生平均分较高（$67>53$），但男生的变异系数较大，即分数较分散；若论「表现较优异」看平均分，是女生；若论稳定则女生也较集中。故女生的表现较优异。",
+     "textEn": "The girls score higher on average ($67>53$) and their coefficient of variation is also smaller, so their results are both better and more consistent: the girls performed better."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "2%",
+     "zh": "遇到 $3$ 天烟霾日的概率。",
+     "en": "the probability of exactly 3 hazy days;"
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "2%",
+     "zh": "遇到至少 $2$ 天烟霾日的概率。（所有答案准确至 $4$ 位小数）",
+     "en": "the probability of at least 2 hazy days (all answers correct to 4 decimal places)."
+    },
+    {
+     "label": "(b)(i)",
+     "marks": "2%",
+     "zh": "求 $m$ 与 $f$ 的值。（答案准确至 $2$ 位小数）",
+     "en": "Find $m$ and $f$, correct to 2 decimal places.",
+     "table": {
+      "head": [
+       "",
+       {
+        "zh": "平均数",
+        "en": "Mean"
+       },
+       {
+        "zh": "分数的平方和",
+        "en": "Sum of squares"
+       },
+       {
+        "zh": "标准差",
+        "en": "Standard deviation"
+       },
+       {
+        "zh": "变异系数",
+        "en": "Coefficient of variation"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "zh": "男学生, $x$",
+         "en": "Boys, $x$"
+        },
+        "$\\bar x=53$",
+        "$\\sum x^{2}=113840$",
+        "$\\sigma_x=m$",
+        "$v_x$"
+       ],
+       [
+        {
+         "zh": "女学生, $y$",
+         "en": "Girls, $y$"
+        },
+        "$\\bar y=67$",
+        "$\\sum y^{2}=135570$",
+        "$\\sigma_y=f$",
+        "$v_y$"
+       ]
+      ]
+     }
+    },
+    {
+     "label": "(b)(ii)",
+     "marks": "2%",
+     "zh": "求 $v_x$ 与 $v_y$ 的值。（答案准确至 $2$ 位小数）",
+     "en": "Find $v_x$ and $v_y$, correct to 2 decimal places."
+    },
+    {
+     "label": "(b)(iii)",
+     "marks": "2%",
+     "zh": "根据 (ii) 的答案，比较哪一组学生的表现较优异？并说明原因。",
+     "en": "Using your answers in (ii), which group performed better? Give a reason."
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "label": "11",
+   "page": 4,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "limits-derivatives",
+   "topicZh": "极限、求导与相关变率",
+   "topicEn": "A limit, a derivative and a related rate",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 分子有理化：上下同乘 $\\sqrt{x+3}+2$。(b) 用乘积法则。(c) $V=\\pi r^{2}h$ 对 $t$ 求导，$r$ 固定。",
+   "hintEn": "(a) Rationalise by multiplying by $\\sqrt{x+3}+2$. (b) Use the product rule. (c) Differentiate $V=\\pi r^{2}h$ with respect to $t$, keeping $r$ constant.",
+   "solution": [
+    {
+     "label": "(a) 有理化",
+     "labelEn": "(a) Rationalise",
+     "text": "$\\dfrac{x^{3}-1}{\\sqrt{x+3}-2}\\cdot\\dfrac{\\sqrt{x+3}+2}{\\sqrt{x+3}+2}=\\dfrac{(x^{3}-1)(\\sqrt{x+3}+2)}{x-1}$。",
+     "textEn": "$\\dfrac{x^{3}-1}{\\sqrt{x+3}-2}\\cdot\\dfrac{\\sqrt{x+3}+2}{\\sqrt{x+3}+2}=\\dfrac{(x^{3}-1)(\\sqrt{x+3}+2)}{x-1}$."
+    },
+    {
+     "label": "(a) 结论",
+     "labelEn": "(a) Answer",
+     "text": "$x^{3}-1=(x-1)(x^{2}+x+1)$，约去 $x-1$ 后取 $x=1$：$(1+1+1)(2+2)=3\\times4=12$。",
+     "textEn": "$x^{3}-1=(x-1)(x^{2}+x+1)$; cancelling $x-1$ and putting $x=1$ gives $(1+1+1)(2+2)=3\\times4=12$."
+    },
+    {
+     "label": "(b) 求导",
+     "labelEn": "(b) Differentiate",
+     "text": "$\\dfrac{dy}{dx}=\\dfrac15\\left[5x^{4}e^{3x+1}+x^{5}\\cdot3e^{3x+1}\\right]=x^{4}e^{3x+1}\\left(1+\\dfrac{3x}{5}\\right)$。",
+     "textEn": "$\\dfrac{dy}{dx}=\\dfrac15\\left[5x^{4}e^{3x+1}+x^{5}\\cdot3e^{3x+1}\\right]=x^{4}e^{3x+1}\\left(1+\\dfrac{3x}{5}\\right)$."
+    },
+    {
+     "label": "(c) 列式",
+     "labelEn": "(c) Set up",
+     "text": "$V=\\pi(20)^{2}h=400\\pi h$，故 $\\dfrac{dV}{dt}=400\\pi\\dfrac{dh}{dt}$。",
+     "textEn": "$V=\\pi(20)^{2}h=400\\pi h$, so $\\dfrac{dV}{dt}=400\\pi\\dfrac{dh}{dt}$."
+    },
+    {
+     "label": "(c) 结论",
+     "labelEn": "(c) Answer",
+     "text": "$\\dfrac{dh}{dt}=\\dfrac{-500}{400\\pi}=-\\dfrac{5}{4\\pi}\\approx-0.398$ cm/s，即水深以 $\\dfrac{5}{4\\pi}$ cm/s 减少。",
+     "textEn": "$\\dfrac{dh}{dt}=\\dfrac{-500}{400\\pi}=-\\dfrac{5}{4\\pi}\\approx-0.398$ cm/s, i.e. the depth decreases at $\\dfrac{5}{4\\pi}$ cm/s."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "zh": "求 $\\displaystyle\\lim_{x\\to1}\\dfrac{x^{3}-1}{\\sqrt{x+3}-2}$ 之值。",
+     "en": "Evaluate $\\displaystyle\\lim_{x\\to1}\\dfrac{x^{3}-1}{\\sqrt{x+3}-2}$."
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "zh": "已知 $y=\\dfrac15x^{5}e^{3x+1}$，求 $\\dfrac{dy}{dx}$。",
+     "en": "Given $y=\\dfrac15x^{5}e^{3x+1}$, find $\\dfrac{dy}{dx}$."
+    },
+    {
+     "label": "(c)",
+     "marks": "4%",
+     "zh": "图 4 所示一个直圆柱体的水箱，其半径为 $20$ cm，且水流出水箱的变率为 $500$ cm$^{3}$s$^{-1}$。求此水箱的水深的变率。（答案以 $\\pi$ 表示）（提示：圆柱体的体积 $V=\\pi r^{2}h$）",
+     "en": "Figure 4 shows a cylindrical tank of radius $20$ cm from which water flows out at $500$ cm$^{3}$s$^{-1}$. Find the rate of change of the water depth, giving the answer in terms of $\\pi$. (Hint: $V=\\pi r^{2}h$)"
+    }
+   ],
+   "figure": {
+    "src": "fig-q11.svg",
+    "alt": "半径 20 cm 的圆柱形水箱",
+    "caption": "图 4：直圆柱体水箱（半径 $20$ cm，水深 $h$ cm）",
+    "captionEn": "Figure 4: the cylindrical tank (radius $20$ cm, depth $h$ cm)"
+   }
+  },
+  {
+   "no": 12,
+   "label": "12",
+   "page": 4,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "integration",
+   "topicZh": "二次积分与旋转体体积",
+   "topicEn": "Double integration and a volume of revolution",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 先积 $y''$ 得 $y'$，用「$x=2$ 处极小值 $40$」给出 $y'(2)=0$，再积一次用 $y(2)=40$ 定常数。(b) 椭圆 $x^{2}+4y^{2}=16$ 解出 $y^{2}$ 后绕 $x$ 轴用 $\\pi\\int y^{2}dx$。",
+   "hintEn": "(a) Integrate $y''$ for $y'$ and use $y'(2)=0$ from the extremum at $x=2$, then integrate again and use $y(2)=40$. (b) Solve $x^{2}+4y^{2}=16$ for $y^{2}$ and use $\\pi\\int y^{2}dx$.",
+   "solution": [
+    {
+     "label": "(a)(i) 求 y'",
+     "labelEn": "(a)(i) Find $y'$",
+     "text": "$\\dfrac{dy}{dx}=\\displaystyle\\int-5x^{2}dx=-\\dfrac53x^{3}+C$；由 $x=2$ 时取极值得 $y'(2)=0$：$-\\dfrac{40}{3}+C=0\\Rightarrow C=\\dfrac{40}{3}$。",
+     "textEn": "$\\dfrac{dy}{dx}=\\displaystyle\\int-5x^{2}dx=-\\dfrac53x^{3}+C$; the extremum at $x=2$ gives $y'(2)=0$, so $-\\dfrac{40}{3}+C=0$ and $C=\\dfrac{40}{3}$."
+    },
+    {
+     "label": "(a)(ii) 求 y",
+     "labelEn": "(a)(ii) Find $y$",
+     "text": "$y=\\displaystyle\\int\\left(-\\dfrac53x^{3}+\\dfrac{40}{3}\\right)dx=-\\dfrac{5}{12}x^{4}+\\dfrac{40}{3}x+D$；$y(2)=-\\dfrac{20}{3}+\\dfrac{80}{3}+D=40\\Rightarrow D=20$。",
+     "textEn": "$y=\\displaystyle\\int\\left(-\\dfrac53x^{3}+\\dfrac{40}{3}\\right)dx=-\\dfrac{5}{12}x^{4}+\\dfrac{40}{3}x+D$; $y(2)=-\\dfrac{20}{3}+\\dfrac{80}{3}+D=40$ gives $D=20$."
+    },
+    {
+     "label": "(a)(ii) 结论",
+     "labelEn": "(a)(ii) Answer",
+     "text": "$y=-\\dfrac{5}{12}x^{4}+\\dfrac{40}{3}x+20$。",
+     "textEn": "$y=-\\dfrac{5}{12}x^{4}+\\dfrac{40}{3}x+20$."
+    },
+    {
+     "label": "(b) 解 y²",
+     "labelEn": "(b) Solve for $y^{2}$",
+     "text": "$y^{2}=\\dfrac{16-x^{2}}{4}$，$x$ 从 $0$ 到 $4$。",
+     "textEn": "$y^{2}=\\dfrac{16-x^{2}}{4}$ with $x$ from $0$ to $4$."
+    },
+    {
+     "label": "(b) 积分",
+     "labelEn": "(b) Integrate",
+     "text": "$V=\\pi\\displaystyle\\int_{0}^{4}\\dfrac{16-x^{2}}{4}dx=\\dfrac{\\pi}{4}\\left[16x-\\dfrac{x^{3}}{3}\\right]_{0}^{4}=\\dfrac{\\pi}{4}\\left(64-\\dfrac{64}{3}\\right)$。",
+     "textEn": "$V=\\pi\\displaystyle\\int_{0}^{4}\\dfrac{16-x^{2}}{4}dx=\\dfrac{\\pi}{4}\\left[16x-\\dfrac{x^{3}}{3}\\right]_{0}^{4}=\\dfrac{\\pi}{4}\\left(64-\\dfrac{64}{3}\\right)$."
+    },
+    {
+     "label": "(b) 结论",
+     "labelEn": "(b) Answer",
+     "text": "$V=\\dfrac{\\pi}{4}\\cdot\\dfrac{128}{3}=\\dfrac{32\\pi}{3}$ 立方单位。",
+     "textEn": "$V=\\dfrac{\\pi}{4}\\cdot\\dfrac{128}{3}=\\dfrac{32\\pi}{3}$ cubic units."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "2.5%",
+     "zh": "求 $\\dfrac{dy}{dx}$。",
+     "en": "Find $\\dfrac{dy}{dx}$."
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "3.5%",
+     "zh": "求曲线方程式。",
+     "en": "Find the equation of the curve."
+    },
+    {
+     "label": "(b)",
+     "marks": "4%",
+     "zh": "求阴影部分绕 $x$ 轴旋转一周所形成的旋转体的体积。",
+     "en": "Find the volume formed when the shaded region is rotated through one revolution about the $x$-axis."
+    }
+   ],
+   "figure": {
+    "src": "fig-q12.svg",
+    "alt": "椭圆 x²+4y²=16 的第一象限阴影",
+    "caption": "图 5：椭圆 $x^{2}+4y^{2}=16$（阴影部分为第一象限内的区域）",
+    "captionEn": "Figure 5: the ellipse $x^{2}+4y^{2}=16$ (shaded part in the first quadrant)"
+   },
+   "issue": "原卷写「在 $x=2$ 时其极小值为 $40$」，但由 $\\dfrac{d^2y}{dx^2}=-5x^{2}$ 得 $y''(2)=-20<0$，该点是极大值点。仍按原卷的 $y'(2)=0$、$y(2)=40$ 计算。",
+   "issueEn": "The paper says the curve has a minimum value 40 at $x=2$, but $y''(2)=-20<0$, so it is a maximum. The computation still uses $y'(2)=0$ and $y(2)=40$ as given."
+  }
+ ]
+}
