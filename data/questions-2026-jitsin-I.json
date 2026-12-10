@@ -20,7 +20,27 @@
       "answer": 0,
       "status": "checked",
       "hint": "要 $f(3)$，就让括号里等于 $3$：$x-1=3$，即 $x=4$，直接代右边。不必先求出 $f(x)$。",
-      "hintEn": "For $f(3)$ you need the bracket to equal $3$: put $x=4$ on the right. No need to find the formula of $f$ first."
+      "hintEn": "For $f(3)$ you need the bracket to equal $3$: put $x=4$ on the right. No need to find the formula of $f$ first.",
+      "solution": [
+        {
+          "label": "凑括号",
+          "labelEn": "Match the input",
+          "text": "令 $x-1=3\\Rightarrow x=4$。",
+          "textEn": "$x-1=3$ gives $x=4$."
+        },
+        {
+          "label": "代入",
+          "labelEn": "Substitute",
+          "text": "$f(3)=2(16)-5(4)+3=32-20+3$。",
+          "textEn": "$=32-20+3$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{15}$（A）。",
+          "textEn": "$\\boxed{15}$ (A)."
+        }
+      ]
     },
     {
       "no": 2,
@@ -39,7 +59,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "先写出 $k\\underline{a}+\\underline{b}=(3k-2,\\;4k+6)$，再用「两个向量平行 ⇒ 分量成比例」列方程，交叉相乘即可。",
-      "hintEn": "Write $k\\underline{a}+\\underline{b}=(3k-2,4k+6)$; parallel vectors have proportional components, so cross-multiply."
+      "hintEn": "Write $k\\underline{a}+\\underline{b}=(3k-2,4k+6)$; parallel vectors have proportional components, so cross-multiply.",
+      "solution": [
+        {
+          "label": "合并",
+          "labelEn": "Combine",
+          "text": "$k\\underline a+\\underline b=(3k-2,\\ 4k+6)$。",
+          "textEn": "$(3k-2,4k+6)$."
+        },
+        {
+          "label": "平行",
+          "labelEn": "Parallel",
+          "text": "$\\dfrac{3k-2}{2}=\\dfrac{4k+6}{3}\\Rightarrow9k-6=8k+12$。",
+          "textEn": "$9k-6=8k+12$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$k=\\boxed{18}$（B）。",
+          "textEn": "$k=18$ (B)."
+        }
+      ]
     },
     {
       "no": 3,
@@ -58,7 +98,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "除以二次式，余式设为 $ax+b$。需要两个条件：$f(-1)$ 可直接由旧余式读出（$2(-1)-1$），$f(3)$ 题目已给。",
-      "hintEn": "The remainder has the form $ax+b$. Two conditions: $f(-1)$ read off from the old remainder, and the given $f(3)$."
+      "hintEn": "The remainder has the form $ax+b$. Two conditions: $f(-1)$ read off from the old remainder, and the given $f(3)$.",
+      "solution": [
+        {
+          "label": "读 $f(-1)$",
+          "labelEn": "$f(-1)$",
+          "text": "除以 $(x+1)$ 的余数 = 旧余式在 $x=-1$ 的值：$2(-1)-1=-3$。",
+          "textEn": "$f(-1)=2(-1)-1=-3$."
+        },
+        {
+          "label": "设余式",
+          "labelEn": "Set up",
+          "text": "余式 $ax+b$：$-a+b=-3$，$3a+b=5$。",
+          "textEn": "$-a+b=-3$, $3a+b=5$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$a=2,\\ b=-1$，余式 $\\boxed{2x-1}$（C）。",
+          "textEn": "$\\boxed{2x-1}$ (C)."
+        }
+      ]
     },
     {
       "no": 4,
@@ -79,7 +139,27 @@
       "issue": "按原卷数据重算，新方程式应为 $4x^{2}-20x+1=0$，四个选项都不符；D $4x^{2}-18x+1=0$ 只对应把 $\\alpha^{2}+\\beta^{2}$ 算成 $16+2$ 的情况（应为 $16+4$）。建议核对原卷题目或选项。",
       "issueEn": "Recomputing from the printed data gives $4x^{2}-20x+1=0$, which is not among the options; option D corresponds to taking $\\alpha^{2}+\\beta^{2}=16+2$ instead of $16+4$. The question or its options look misprinted — worth checking the paper.",
       "hint": "$\\alpha+\\beta=4$，$\\alpha\\beta=-2$。新两根的和 $=\\dfrac{\\alpha^{2}+\\beta^{2}}{(\\alpha\\beta)^{2}}$，积 $=\\dfrac{1}{(\\alpha\\beta)^{2}}$。注意 $\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta$，第二项是减不是加。",
-      "hintEn": "$\\alpha+\\beta=4$, $\\alpha\\beta=-2$. The new sum is $\\dfrac{\\alpha^{2}+\\beta^{2}}{(\\alpha\\beta)^{2}}$ and the new product is $\\dfrac{1}{(\\alpha\\beta)^{2}}$, with $\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta$ — note the minus."
+      "hintEn": "$\\alpha+\\beta=4$, $\\alpha\\beta=-2$. The new sum is $\\dfrac{\\alpha^{2}+\\beta^{2}}{(\\alpha\\beta)^{2}}$ and the new product is $\\dfrac{1}{(\\alpha\\beta)^{2}}$, with $\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta$ — note the minus.",
+      "solution": [
+        {
+          "label": "和与积",
+          "labelEn": "Sum and product",
+          "text": "$\\alpha+\\beta=4$，$\\alpha\\beta=-2$。",
+          "textEn": "$\\alpha+\\beta=4$, $\\alpha\\beta=-2$."
+        },
+        {
+          "label": "新根",
+          "labelEn": "New roots",
+          "text": "和 $=\\dfrac{(\\alpha+\\beta)^{2}-2\\alpha\\beta}{(\\alpha\\beta)^{2}}=\\dfrac{16+4}{4}=5$；积 $=\\dfrac{1}{4}$。",
+          "textEn": "Sum $=5$, product $=\\dfrac14$."
+        },
+        {
+          "label": "说明",
+          "labelEn": "Note",
+          "text": "所以方程是 $x^{2}-5x+\\dfrac14=0$，即 $\\boxed{4x^{2}-20x+1=0}$，四个选项都不符合（选项里的 $-9$、$-18$ 对不上 $5$），故本题标为待核对。",
+          "textEn": "$4x^{2}-20x+1=0$ matches none of the options, hence flagged."
+        }
+      ]
     },
     {
       "no": 5,
@@ -98,7 +178,27 @@
       "answer": 0,
       "status": "checked",
       "hint": "先化简通项：$a_{k}=k^{2}-2k-1$，再用 $\\sum k^{2}$、$\\sum k$ 的标准公式。上限是 $50$、下限是 $11$，别把项数当成 $50$ 项。",
-      "hintEn": "Simplify first: $a_{k}=k^{2}-2k-1$, then use the standard sums. The range runs from $11$ to $50$ — forty terms, not fifty."
+      "hintEn": "Simplify first: $a_{k}=k^{2}-2k-1$, then use the standard sums. The range runs from $11$ to $50$ — forty terms, not fifty.",
+      "solution": [
+        {
+          "label": "化简",
+          "labelEn": "Simplify",
+          "text": "$a_{k}=k^{2}-1-2k=k^{2}-2k-1$。",
+          "textEn": "$a_k=k^{2}-2k-1$."
+        },
+        {
+          "label": "分组求和",
+          "labelEn": "Sum in parts",
+          "text": "$\\sum_{11}^{50}k^{2}=42925-385=42540$；$\\sum_{11}^{50}k=1275-55=1220$；共 $40$ 项。",
+          "textEn": "$42540-2(1220)-40$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$42540-2440-40=\\boxed{40060}$（A）。",
+          "textEn": "$40060$ (A)."
+        }
+      ]
     },
     {
       "no": 6,
@@ -117,7 +217,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "第一行有两个零，直接按第一行展开，剩下的二阶行列式算出来是一个完全平方。",
-      "hintEn": "The first row has two zeros, so expand along it; the remaining $2\\times2$ determinant is a perfect square."
+      "hintEn": "The first row has two zeros, so expand along it; the remaining $2\\times2$ determinant is a perfect square.",
+      "solution": [
+        {
+          "label": "展开",
+          "labelEn": "Expand",
+          "text": "按第一行：$(x+1)\\begin{vmatrix}1&-1\\\\-x&-1\\end{vmatrix}=(x+1)(-1-x)$。",
+          "textEn": "$(x+1)(-1-x)=-(x+1)^{2}$."
+        },
+        {
+          "label": "解",
+          "labelEn": "Solve",
+          "text": "$-(x+1)^{2}=-4\\Rightarrow(x+1)^{2}=4\\Rightarrow x+1=\\pm2$。",
+          "textEn": "$(x+1)^2=4$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$x=\\boxed{-3\\ \\text{或}\\ 1}$（C）。",
+          "textEn": "$x=-3$ or $1$ (C)."
+        }
+      ]
     },
     {
       "no": 7,
@@ -136,7 +256,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "$\\begin{pmatrix}2&3\\\\ 1&2\\end{pmatrix}$ 的行列式是 $1$，逆矩阵几乎不用算就能写出来（换对角线、变号）。",
-      "hintEn": "The coefficient matrix has determinant $1$, so its inverse is immediate: swap the diagonal and change the signs of the off-diagonal entries."
+      "hintEn": "The coefficient matrix has determinant $1$, so its inverse is immediate: swap the diagonal and change the signs of the off-diagonal entries.",
+      "solution": [
+        {
+          "label": "逆矩阵",
+          "labelEn": "Inverse",
+          "text": "$A^{-1}=\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}$（行列式为 $1$）。",
+          "textEn": "$A^{-1}=\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}$."
+        },
+        {
+          "label": "相乘",
+          "labelEn": "Multiply",
+          "text": "$X=A^{-1}B=\\begin{pmatrix}6-3&26-24\\\\-3+2&-13+16\\end{pmatrix}$。",
+          "textEn": "$X=\\begin{pmatrix}3&2\\\\-1&3\\end{pmatrix}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{\\begin{pmatrix}3&2\\\\-1&3\\end{pmatrix}}$（B）。",
+          "textEn": "$\\boxed{\\text{B}}$."
+        }
+      ]
     },
     {
       "no": 8,
@@ -155,7 +295,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "第 $r+1$ 项的次数是 $12-3r$，令它等于 $0$ 得 $r=4$；系数里别忘了 $\\left(-\\dfrac12\\right)^{4}$ 是正数。",
-      "hintEn": "The $(r+1)$-th term has degree $12-3r$; setting it to zero gives $r=4$. Remember $\\left(-\\tfrac12\\right)^{4}$ is positive."
+      "hintEn": "The $(r+1)$-th term has degree $12-3r$; setting it to zero gives $r=4$. Remember $\\left(-\\tfrac12\\right)^{4}$ is positive.",
+      "solution": [
+        {
+          "label": "通项",
+          "labelEn": "General term",
+          "text": "$C_{r}^{6}(x^{2})^{6-r}\\left(-\\dfrac{1}{2x}\\right)^{r}$，次数 $12-3r$。",
+          "textEn": "Degree $12-3r$."
+        },
+        {
+          "label": "定 $r$",
+          "labelEn": "Find $r$",
+          "text": "$r=4$。",
+          "textEn": "$r=4$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$C_{4}^{6}\\left(\\dfrac{1}{2}\\right)^{4}=\\dfrac{15}{16}$，即 $\\boxed{\\dfrac{15}{16}}$（D）。",
+          "textEn": "$\\dfrac{15}{16}$ (D)."
+        }
+      ]
     },
     {
       "no": 9,
@@ -174,7 +334,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "千万不要直接乘 $x-2$（不知正负）。全部移到一边、通分成一个分式，再列出所有零点与断点画符号表。",
-      "hintEn": "Do not multiply by $x-2$. Move everything to one side, combine into a single fraction, then use a sign chart with every zero and the pole."
+      "hintEn": "Do not multiply by $x-2$. Move everything to one side, combine into a single fraction, then use a sign chart with every zero and the pole.",
+      "solution": [
+        {
+          "label": "通分",
+          "labelEn": "Combine",
+          "text": "$\\dfrac{15-(3x-2)(x-2)}{x-2}<0\\Rightarrow\\dfrac{-3x^{2}+8x+11}{x-2}<0$。",
+          "textEn": "$\\dfrac{-3x^{2}+8x+11}{x-2}<0$."
+        },
+        {
+          "label": "标根",
+          "labelEn": "Sign chart",
+          "text": "乘 $-1$ 反向：$\\dfrac{(3x-11)(x+1)}{x-2}>0$，临界点 $-1,2,\\dfrac{11}{3}$。",
+          "textEn": "Critical points $-1,2,\\dfrac{11}{3}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{-1<x<2\\ \\text{或}\\ x>\\dfrac{11}{3}}$（B）。",
+          "textEn": "$\\boxed{\\text{B}}$."
+        }
+      ]
     },
     {
       "no": 10,
@@ -193,7 +373,27 @@
       "answer": 0,
       "status": "checked",
       "hint": "关键是先把 $\\log x$ 用 $a,b$ 表示：由换底得 $\\log 2=\\dfrac{\\log x}{a}$、$\\log 5=\\dfrac{\\log x}{b}$，而 $\\log2+\\log5=1$。最后 $\\log(100x)=2+\\log x$。",
-      "hintEn": "Express $\\log x$ through $a,b$: $\\log2=\\dfrac{\\log x}{a}$, $\\log5=\\dfrac{\\log x}{b}$, and $\\log2+\\log5=1$. Then $\\log(100x)=2+\\log x$."
+      "hintEn": "Express $\\log x$ through $a,b$: $\\log2=\\dfrac{\\log x}{a}$, $\\log5=\\dfrac{\\log x}{b}$, and $\\log2+\\log5=1$. Then $\\log(100x)=2+\\log x$.",
+      "solution": [
+        {
+          "label": "换底",
+          "labelEn": "Change of base",
+          "text": "$\\log2=\\dfrac{\\log x}{a}$，$\\log5=\\dfrac{\\log x}{b}$，两者相加为 $1$。",
+          "textEn": "$\\log2+\\log5=1$."
+        },
+        {
+          "label": "解 $\\log x$",
+          "labelEn": "Solve",
+          "text": "$\\log x\\left(\\dfrac1a+\\dfrac1b\\right)=1\\Rightarrow\\log x=\\dfrac{ab}{a+b}$。",
+          "textEn": "$\\log x=\\dfrac{ab}{a+b}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\log(100x)=2+\\dfrac{ab}{a+b}=\\dfrac{2(a+b)+ab}{a+b}$，即 $\\boxed{\\text{A}}$。",
+          "textEn": "$\\boxed{\\text{A}}$."
+        }
+      ]
     },
     {
       "no": 11,
@@ -212,7 +412,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "两次化简：$\\cot130^{\\circ}=\\cot(180^{\\circ}-50^{\\circ})=-\\cot50^{\\circ}$，再画一个 $50^{\\circ}$ 的直角三角形，把 $\\cos50^{\\circ}=\\dfrac{a}{b}$ 当成邻边比斜边。",
-      "hintEn": "Two steps: $\\cot130^{\\circ}=-\\cot50^{\\circ}$, then draw a right triangle with adjacent $a$, hypotenuse $b$."
+      "hintEn": "Two steps: $\\cot130^{\\circ}=-\\cot50^{\\circ}$, then draw a right triangle with adjacent $a$, hypotenuse $b$.",
+      "solution": [
+        {
+          "label": "化角",
+          "labelEn": "Reduce",
+          "text": "$\\cot130^{\\circ}=-\\cot50^{\\circ}$。",
+          "textEn": "$\\cot130^{\\circ}=-\\cot50^{\\circ}$."
+        },
+        {
+          "label": "三角形",
+          "labelEn": "Triangle",
+          "text": "邻边 $a$、斜边 $b$，则对边 $\\sqrt{b^{2}-a^{2}}$，$\\cot50^{\\circ}=\\dfrac{a}{\\sqrt{b^{2}-a^{2}}}$。",
+          "textEn": "$\\cot50^{\\circ}=\\dfrac{a}{\\sqrt{b^{2}-a^{2}}}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{-\\dfrac{a}{\\sqrt{b^{2}-a^{2}}}}$（C）。",
+          "textEn": "$\\boxed{\\text{C}}$."
+        }
+      ]
     },
     {
       "no": 12,
@@ -231,7 +451,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "用倍角公式把右边写成只含 $\\sin 2x$ 的形式：$\\cos4x=1-2\\sin^{2}2x$，函数关系就出来了。再注意 $\\cos\\dfrac{\\pi}{3}=\\dfrac12$。",
-      "hintEn": "Rewrite the right side in terms of $\\sin 2x$: $\\cos4x=1-2\\sin^{2}2x$. Then use $\\cos\\dfrac{\\pi}{3}=\\dfrac12$."
+      "hintEn": "Rewrite the right side in terms of $\\sin 2x$: $\\cos4x=1-2\\sin^{2}2x$. Then use $\\cos\\dfrac{\\pi}{3}=\\dfrac12$.",
+      "solution": [
+        {
+          "label": "倍角",
+          "labelEn": "Double angle",
+          "text": "$\\cos4x=1-2\\sin^{2}2x\\Rightarrow f(t)=1-2t^{2}$。",
+          "textEn": "$f(t)=1-2t^{2}$."
+        },
+        {
+          "label": "代入",
+          "labelEn": "Substitute",
+          "text": "$t=\\cos\\dfrac{\\pi}{3}=\\dfrac12$，$f=1-2\\cdot\\dfrac14=\\dfrac12$。",
+          "textEn": "$f\\left(\\tfrac12\\right)=\\tfrac12$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{\\dfrac12}$（D）。",
+          "textEn": "$\\boxed{\\tfrac12}$ (D)."
+        }
+      ]
     },
     {
       "no": 13,
@@ -250,7 +490,27 @@
       "answer": 0,
       "status": "checked",
       "hint": "最大角对着最长边。余弦定理算出来的 $\\cos C$ 是负数，说明这个角大于 $90^{\\circ}$，可以先把 $90^{\\circ}$ 以下的选项排除。",
-      "hintEn": "The largest angle faces the longest side. The cosine comes out negative, so the angle exceeds $90^{\\circ}$ — that removes the smaller options at once."
+      "hintEn": "The largest angle faces the longest side. The cosine comes out negative, so the angle exceeds $90^{\\circ}$ — that removes the smaller options at once.",
+      "solution": [
+        {
+          "label": "余弦定理",
+          "labelEn": "Cosine rule",
+          "text": "最大角对 $32$：$\\cos C=\\dfrac{16^{2}+21^{2}-32^{2}}{2\\cdot16\\cdot21}$。",
+          "textEn": "$\\cos C=\\dfrac{256+441-1024}{672}$."
+        },
+        {
+          "label": "算",
+          "labelEn": "Compute",
+          "text": "$\\cos C=-\\dfrac{327}{672}\\approx-0.4866$。",
+          "textEn": "$\\approx-0.4866$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$C\\approx\\boxed{119.12^{\\circ}}$（A）。负余弦说明是钝角，B、C、D 都比 $120^{\\circ}$ 更钝，可先排除。",
+          "textEn": "$C\\approx119.12^{\\circ}$ (A)."
+        }
+      ]
     },
     {
       "no": 14,
@@ -275,7 +535,27 @@
         "titleEn": "Complement",
         "body": "总排法 $(6-1)!=120$，减去两男相邻（把两男捆成一组再内部排列）$2\\times(5-1)!=48$，得 $72$。",
         "bodyEn": "Total $(6-1)!=120$ minus the $2\\times(5-1)!=48$ seatings where the men are together: $72$."
-      }
+      },
+      "solution": [
+        {
+          "label": "排女士",
+          "labelEn": "Seat women",
+          "text": "$4$ 位女士围圆：$(4-1)!=6$。",
+          "textEn": "$3!=6$."
+        },
+        {
+          "label": "插男士",
+          "labelEn": "Insert men",
+          "text": "桌上 $4$ 个空位，两位男士进去并讲顺序：$4\\times3=12$。",
+          "textEn": "$4\\times3=12$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$6\\times12=\\boxed{72}$（B）。",
+          "textEn": "$72$ (B)."
+        }
+      ]
     },
     {
       "no": 15,
@@ -294,7 +574,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "先把直线写成 $3x-4y+5=0$，分母是 $\\sqrt{3^{2}+(-4)^{2}}=5$。绝对值方程要拆成两个，漏一个就少一半答案。",
-      "hintEn": "Write the line as $3x-4y+5=0$; the denominator is $\\sqrt{3^{2}+4^{2}}=5$. Split the absolute-value equation into two cases."
+      "hintEn": "Write the line as $3x-4y+5=0$; the denominator is $\\sqrt{3^{2}+4^{2}}=5$. Split the absolute-value equation into two cases.",
+      "solution": [
+        {
+          "label": "标准式",
+          "labelEn": "Standard form",
+          "text": "$3x-4y+5=0$，分母 $\\sqrt{3^{2}+4^{2}}=5$。",
+          "textEn": "$\\dfrac{|3x-4y+5|}{5}$."
+        },
+        {
+          "label": "代点",
+          "labelEn": "Substitute",
+          "text": "$\\dfrac{|6-4k+5|}{5}=\\dfrac15\\Rightarrow|11-4k|=1$。",
+          "textEn": "$|11-4k|=1$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$4k=10$ 或 $12$，$k=\\boxed{\\dfrac52\\ \\text{或}\\ 3}$（C）。",
+          "textEn": "$k=\\dfrac52$ or $3$ (C)."
+        }
+      ]
     },
     {
       "no": 16,
@@ -313,7 +613,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "共线就是斜率相等：先算 $AC$ 的斜率（两个坐标都已知），再让 $BC$（或 $AB$）的斜率等于它。",
-      "hintEn": "Collinear means equal gradients: compute the gradient of $AC$, then equate with that of $BC$."
+      "hintEn": "Collinear means equal gradients: compute the gradient of $AC$, then equate with that of $BC$.",
+      "solution": [
+        {
+          "label": "斜率 $AC$",
+          "labelEn": "Slope $AC$",
+          "text": "$m_{AC}=\\dfrac{1-7}{1+8}=-\\dfrac23$。",
+          "textEn": "$m_{AC}=-\\dfrac23$."
+        },
+        {
+          "label": "$BC$ 相等",
+          "labelEn": "Slope $BC$",
+          "text": "$\\dfrac{p}{-p-1}=-\\dfrac23\\Rightarrow-3p=-2p-2$。",
+          "textEn": "$p=2$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$p=\\boxed{2}$（D）。",
+          "textEn": "$p=2$ (D)."
+        }
+      ]
     },
     {
       "no": 17,
@@ -332,7 +652,21 @@
       "answer": 2,
       "status": "checked",
       "hint": "分子有理化：上下同乘 $\\sqrt{x+16}+4$，分子变成 $x$，正好和分母约掉。也可用 $\\dfrac{1}{2\\sqrt{16}}$ 这条公式秒杀。",
-      "hintEn": "Multiply top and bottom by $\\sqrt{x+16}+4$; the numerator becomes $x$ and cancels. Equivalently use $\\dfrac{1}{2\\sqrt{16}}$."
+      "hintEn": "Multiply top and bottom by $\\sqrt{x+16}+4$; the numerator becomes $x$ and cancels. Equivalently use $\\dfrac{1}{2\\sqrt{16}}$.",
+      "solution": [
+        {
+          "label": "有理化",
+          "labelEn": "Rationalise",
+          "text": "$\\dfrac{x}{x(\\sqrt{x+16}+4)}=\\dfrac{1}{\\sqrt{x+16}+4}$。",
+          "textEn": "$\\dfrac{1}{\\sqrt{x+16}+4}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$x\\to0$ 时 $=\\dfrac{1}{8}$，即 $\\boxed{\\dfrac18}$（C）。",
+          "textEn": "$\\dfrac18$ (C)."
+        }
+      ]
     },
     {
       "no": 18,
@@ -357,7 +691,27 @@
         "titleEn": "Differentiate back",
         "body": "考场上来不及积，可以对选项求导：只有 $\\dfrac16\\sin6x+\\dfrac12\\sin2x$ 求导后得到 $\\cos6x+\\cos2x$，正好等于被积函数。",
         "bodyEn": "If time is short, differentiate the options: only $\\dfrac16\\sin6x+\\dfrac12\\sin2x$ gives $\\cos6x+\\cos2x$, which is the integrand."
-      }
+      },
+      "solution": [
+        {
+          "label": "积化和差",
+          "labelEn": "Product to sum",
+          "text": "$2\\cos4x\\cos2x=\\cos6x+\\cos2x$。",
+          "textEn": "$=\\cos6x+\\cos2x$."
+        },
+        {
+          "label": "积分",
+          "labelEn": "Integrate",
+          "text": "$\\displaystyle\\int\\cos6x\\,dx=\\dfrac{\\sin6x}{6}$，$\\displaystyle\\int\\cos2x\\,dx=\\dfrac{\\sin2x}{2}$。",
+          "textEn": "$\\dfrac{\\sin6x}{6}+\\dfrac{\\sin2x}{2}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{\\dfrac16\\sin6x+\\dfrac12\\sin2x+C}$（A）。",
+          "textEn": "$\\boxed{\\text{A}}$."
+        }
+      ]
     },
     {
       "no": 19,
@@ -376,7 +730,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "$S=4\\pi r^{2}$，两边对时间求导得 $\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}$，再代 $r=5$。",
-      "hintEn": "Differentiate $S=4\\pi r^{2}$ with respect to time: $\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}$, then substitute $r=5$."
+      "hintEn": "Differentiate $S=4\\pi r^{2}$ with respect to time: $\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}$, then substitute $r=5$.",
+      "solution": [
+        {
+          "label": "求导",
+          "labelEn": "Differentiate",
+          "text": "$S=4\\pi r^{2}\\Rightarrow\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}$。",
+          "textEn": "$\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}$."
+        },
+        {
+          "label": "代入",
+          "labelEn": "Substitute",
+          "text": "$5=8\\pi(5)\\dfrac{dr}{dt}$。",
+          "textEn": "$5=40\\pi\\dfrac{dr}{dt}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\dfrac{dr}{dt}=\\boxed{\\dfrac{1}{8\\pi}}\\ \\text{cm s}^{-1}$（B）。",
+          "textEn": "$\\dfrac{1}{8\\pi}$ (B)."
+        }
+      ]
     },
     {
       "no": 20,
@@ -395,7 +769,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "令 $u=\\pi x$，则 $dx=\\dfrac{du}{\\pi}$，上限跟着变：$x=\\dfrac{2}{\\pi}$ 对应 $u=2$。别忘了分母那个 $\\pi$ 要进到答案里。",
-      "hintEn": "Put $u=\\pi x$, so $dx=\\dfrac{du}{\\pi}$ and the limits become $0$ to $2$. The extra $\\pi$ decides between the options."
+      "hintEn": "Put $u=\\pi x$, so $dx=\\dfrac{du}{\\pi}$ and the limits become $0$ to $2$. The extra $\\pi$ decides between the options.",
+      "solution": [
+        {
+          "label": "换元",
+          "labelEn": "Substitute",
+          "text": "$u=\\pi x$，$dx=\\dfrac{du}{\\pi}$，$x:\\ 0\\to\\dfrac{2}{\\pi}$ 即 $u:\\ 0\\to2$。",
+          "textEn": "$u=0\\to2$."
+        },
+        {
+          "label": "代入",
+          "labelEn": "Apply",
+          "text": "原式 $=\\dfrac{1}{\\pi}\\displaystyle\\int_{0}^{2}f(u)\\,du$。",
+          "textEn": "$=\\dfrac1\\pi\\int_0^2 f$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$=\\dfrac{4\\pi}{\\pi}=\\boxed{4}$（D）。",
+          "textEn": "$=4$ (D)."
+        }
+      ]
     },
     {
       "no": 21,

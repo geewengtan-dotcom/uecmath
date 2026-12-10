@@ -20,7 +20,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "先把 $z$ 化成 $a+bi$：分母乘 $1-i$ 即可，结果会落在虚轴上。再算 20 次方时用 $i^{4}=1$。",
-      "hintEn": "Simplify $z$ first by multiplying by $1-i$; it lands on the imaginary axis. Then use $i^{4}=1$ for the 20th power."
+      "hintEn": "Simplify $z$ first by multiplying by $1-i$; it lands on the imaginary axis. Then use $i^{4}=1$ for the 20th power.",
+      "solution": [
+        {
+          "label": "化简",
+          "labelEn": "Simplify",
+          "text": "$z=\\dfrac{(1-i)^{2}}{(1+i)(1-i)}=\\dfrac{-2i}{2}=-i$。",
+          "textEn": "$z=-i$."
+        },
+        {
+          "label": "求幂",
+          "labelEn": "Power",
+          "text": "$(-i)^{20}=i^{20}=(i^{4})^{5}=1$。",
+          "textEn": "$i^{20}=1$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{1}$（B）。",
+          "textEn": "$\\boxed{1}$ (B)."
+        }
+      ]
     },
     {
       "no": 2,
@@ -39,7 +59,21 @@
       "answer": 3,
       "status": "checked",
       "hint": "平行就是两个分量成同一比例：$\\dfrac{k}{-1}=\\dfrac{2}{4}$。",
-      "hintEn": "Parallel means the components share one ratio: $\\dfrac{k}{-1}=\\dfrac{2}{4}$."
+      "hintEn": "Parallel means the components share one ratio: $\\dfrac{k}{-1}=\\dfrac{2}{4}$.",
+      "solution": [
+        {
+          "label": "平行",
+          "labelEn": "Parallel",
+          "text": "$\\dfrac{k}{2}=\\dfrac{-1}{4}$。",
+          "textEn": "$\\dfrac{k}{2}=\\dfrac{-1}{4}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$k=\\boxed{-0.5}$（D）。",
+          "textEn": "$k=-0.5$ (D)."
+        }
+      ]
     },
     {
       "no": 3,
@@ -58,7 +92,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "先看象限：第三象限，所以 $\\theta$ 在 $\\pi$ 与 $\\dfrac{3\\pi}{2}$ 之间。$(-1,-1)$ 与 $45^{\\circ}$ 的等分线正好相差 $\\pi$。",
-      "hintEn": "Third quadrant, so $\\theta$ lies between $\\pi$ and $\\dfrac{3\\pi}{2}$: it is $\\pi$ plus $\\dfrac{\\pi}{4}$."
+      "hintEn": "Third quadrant, so $\\theta$ lies between $\\pi$ and $\\dfrac{3\\pi}{2}$: it is $\\pi$ plus $\\dfrac{\\pi}{4}$.",
+      "solution": [
+        {
+          "label": "半径",
+          "labelEn": "Radius",
+          "text": "$r=\\sqrt{1+1}=\\sqrt2$。",
+          "textEn": "$r=\\sqrt2$."
+        },
+        {
+          "label": "象限",
+          "labelEn": "Quadrant",
+          "text": "第三象限，$\\tan\\theta=1$ 且 $\\theta\\in(\\pi,\\tfrac{3\\pi}{2})$。",
+          "textEn": "Third quadrant: $\\theta=\\pi+\\tfrac\\pi4$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\theta=\\boxed{\\dfrac{5\\pi}{4}}$（C）。",
+          "textEn": "$\\theta=\\tfrac{5\\pi}{4}$ (C)."
+        }
+      ]
     },
     {
       "no": 4,
@@ -77,7 +131,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "代换关系是 $x=x'+h$、$y=y'+k$。把新方程里的 $+1$、$-2$ 对照这两个式子就知道 $h,k$ 的正负号——这里最容易写反。",
-      "hintEn": "Substitute $x=x'+h$, $y=y'+k$ into $y^{2}=4x$ and compare with the given form; the signs of $h,k$ are where most slips happen."
+      "hintEn": "Substitute $x=x'+h$, $y=y'+k$ into $y^{2}=4x$ and compare with the given form; the signs of $h,k$ are where most slips happen.",
+      "solution": [
+        {
+          "label": "代换",
+          "labelEn": "Substitution",
+          "text": "$x=x'+h$，$y=y'+k$，代入 $y^{2}=4x$ 得 $(y'+k)^{2}=4(x'+h)$。",
+          "textEn": "$(y'+k)^{2}=4(x'+h)$."
+        },
+        {
+          "label": "对照",
+          "labelEn": "Compare",
+          "text": "与 $(y'+1)^{2}=4(x'-2)$ 比：$k=1$，$h=-2$。",
+          "textEn": "$k=1$, $h=-2$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$(h,k)=\\boxed{(-2,1)}$（B）。",
+          "textEn": "$(-2,1)$ (B)."
+        }
+      ]
     },
     {
       "no": 5,
@@ -96,7 +170,21 @@
       "answer": 0,
       "status": "checked",
       "hint": "两层：外层 $\\cos$ 求导出 $-\\sin$，内层 $e^{x}$ 求导还是 $e^{x}$，两个都要乘上。",
-      "hintEn": "Two layers: the derivative of $\\cos$ gives $-\\sin$, and the inner $e^{x}$ contributes $e^{x}$."
+      "hintEn": "Two layers: the derivative of $\\cos$ gives $-\\sin$, and the inner $e^{x}$ contributes $e^{x}$.",
+      "solution": [
+        {
+          "label": "链式",
+          "labelEn": "Chain rule",
+          "text": "$y'=-\\sin(e^{x})\\cdot e^{x}$。",
+          "textEn": "$-\\sin(e^{x})e^{x}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{-e^{x}\\sin(e^{x})}$（A）。",
+          "textEn": "$\\boxed{\\text{A}}$."
+        }
+      ]
     },
     {
       "no": 6,
@@ -115,7 +203,21 @@
       "answer": 0,
       "status": "checked",
       "hint": "把 $2h$ 看成新的增量：$\\dfrac{f(a+2h)-f(a)}{2h}\\to f'(a)$，但分母还差一个因子 $2$。",
-      "hintEn": "Treat $2h$ as the increment: the quotient over $2h$ tends to $f'(a)$, and the extra factor $2$ has to be accounted for."
+      "hintEn": "Treat $2h$ as the increment: the quotient over $2h$ tends to $f'(a)$, and the extra factor $2$ has to be accounted for.",
+      "solution": [
+        {
+          "label": "凑增量",
+          "labelEn": "Rescale",
+          "text": "$\\dfrac{f(a+2h)-f(a)}{h}=2\\cdot\\dfrac{f(a+2h)-f(a)}{2h}$。",
+          "textEn": "$=2\\cdot\\dfrac{f(a+2h)-f(a)}{2h}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\to2f'(a)=2(2)=\\boxed{4}$（A）。",
+          "textEn": "$=4$ (A)."
+        }
+      ]
     },
     {
       "no": 7,
@@ -134,7 +236,21 @@
       "answer": 0,
       "status": "checked",
       "hint": "分部积分，取 $u=\\ln x$、$dv=dx$；也可以用「求导验证法」直接对四个选项求导筛。",
-      "hintEn": "Integrate by parts with $u=\\ln x$, $dv=dx$ — or differentiate the four options and see which gives $\\ln x$."
+      "hintEn": "Integrate by parts with $u=\\ln x$, $dv=dx$ — or differentiate the four options and see which gives $\\ln x$.",
+      "solution": [
+        {
+          "label": "分部积分",
+          "labelEn": "By parts",
+          "text": "$u=\\ln x$、$dv=dx$：$\\displaystyle\\int\\ln x\\,dx=x\\ln x-\\int1\\,dx$。",
+          "textEn": "$x\\ln x-\\int dx$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{x\\ln x-x+C}$（A）。",
+          "textEn": "$\\boxed{\\text{A}}$."
+        }
+      ]
     },
     {
       "no": 8,
@@ -153,7 +269,27 @@
       "answer": 0,
       "status": "checked",
       "hint": "先求交点（$0$ 与 $1$），在这段上 $x>x^{2}$，所以是 $\\displaystyle\\int_{0}^{1}(x-x^{2})dx$。",
-      "hintEn": "Intersections at $0$ and $1$, with $x>x^{2}$ there, so integrate $x-x^{2}$."
+      "hintEn": "Intersections at $0$ and $1$, with $x>x^{2}$ there, so integrate $x-x^{2}$.",
+      "solution": [
+        {
+          "label": "交点",
+          "labelEn": "Intersections",
+          "text": "$x^{2}=x\\Rightarrow x=0,1$，且 $x>x^{2}$。",
+          "textEn": "$x=0,1$."
+        },
+        {
+          "label": "积分",
+          "labelEn": "Integrate",
+          "text": "$\\displaystyle\\int_{0}^{1}(x-x^{2})dx=\\dfrac12-\\dfrac13$。",
+          "textEn": "$=\\dfrac12-\\dfrac13$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$=\\boxed{\\dfrac16}$（A）。",
+          "textEn": "$\\dfrac16$ (A)."
+        }
+      ]
     },
     {
       "no": 9,
@@ -172,7 +308,21 @@
       "answer": 0,
       "status": "checked",
       "hint": "分离变量：$y\\,dy=x\\,dx$，两边积分后把常数写成一个即可；注意 $y^{2}-x^{2}$ 与 $x^{2}-y^{2}$ 只差符号，都属于同一族。",
-      "hintEn": "Separate: $y\\,dy=x\\,dx$, then integrate. Note $y^{2}-x^{2}=C$ and $x^{2}-y^{2}=C$ are the same family up to sign."
+      "hintEn": "Separate: $y\\,dy=x\\,dx$, then integrate. Note $y^{2}-x^{2}=C$ and $x^{2}-y^{2}=C$ are the same family up to sign.",
+      "solution": [
+        {
+          "label": "分离变量",
+          "labelEn": "Separate",
+          "text": "$y\\,dy=x\\,dx\\Rightarrow\\dfrac{y^{2}}{2}=\\dfrac{x^{2}}{2}+c$。",
+          "textEn": "$y^{2}/2=x^{2}/2+c$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$y^{2}-x^{2}=\\boxed{C}$，即 $\\boxed{y^{2}-x^{2}=C}$（A）。",
+          "textEn": "$y^{2}-x^{2}=C$ (A)."
+        }
+      ]
     },
     {
       "no": 10,
@@ -193,7 +343,27 @@
       "issue": "按 $y'=-y$，通解是 $y=Ce^{-x}$，四个选项都不满足：$e^{x}$ 满足的是 $y'=y$，$\\cos x$ 满足的是 $y''=-y$。原卷疑有笔误（可能漏了负号或写成了二阶导），待核对。",
       "issueEn": "For $y'=-y$ the general solution is $y=Ce^{-x}$, which is not offered: $e^{x}$ solves $y'=y$ and $\\cos x$ solves $y''=-y$. The question looks misprinted — worth checking the paper.",
       "hint": "逐个代进去验：$e^{x}$ 求导还是 $e^{x}$（符号不对），$\\cos x$ 求导是 $-\\sin x$（函数都变了）。四个都不对时，说明题目本身有问题。",
-      "hintEn": "Test each one: $e^{x}$ differentiates to itself (wrong sign) and $\\cos x$ to $-\\sin x$ (a different function). If none works, the question itself is off."
+      "hintEn": "Test each one: $e^{x}$ differentiates to itself (wrong sign) and $\\cos x$ to $-\\sin x$ (a different function). If none works, the question itself is off.",
+      "solution": [
+        {
+          "label": "通解",
+          "labelEn": "General solution",
+          "text": "$y'=-y\\Rightarrow y=Ce^{-x}$。",
+          "textEn": "$y=Ce^{-x}$."
+        },
+        {
+          "label": "逐项核对",
+          "labelEn": "Check options",
+          "text": "$\\cos x$ 的导数是 $-\\sin x$（函数变了）；$e^{x}$ 的导数是 $e^{x}$（符号不对）；$x^{2}$、$\\ln x$ 更不符。",
+          "textEn": "None of $\\cos x$, $e^{x}$, $x^{2}$, $\\ln x$ solves it."
+        },
+        {
+          "label": "说明",
+          "labelEn": "Note",
+          "text": "正确答案应为 $y=Ce^{-x}$ 这一族，四个选项都不对，故此题的选项待核对。",
+          "textEn": "Correct family is $y=Ce^{-x}$; the options are faulty."
+        }
+      ]
     },
     {
       "no": 11,
@@ -212,7 +382,21 @@
       "answer": 0,
       "status": "checked",
       "hint": "上限是 $x^{2}$ 不是 $x$，所以除了代进去，还要乘上限的导数 $2x$——这正是最容易漏的一步。",
-      "hintEn": "The upper limit is $x^{2}$, so besides substituting you must multiply by its derivative $2x$."
+      "hintEn": "The upper limit is $x^{2}$, so besides substituting you must multiply by its derivative $2x$.",
+      "solution": [
+        {
+          "label": "变上限",
+          "labelEn": "Variable upper limit",
+          "text": "$\\dfrac{d}{dx}\\displaystyle\\int_{1}^{x^{2}}\\sin t\\,dt=\\sin(x^{2})\\cdot(x^{2})'$。",
+          "textEn": "$=\\sin(x^{2})\\cdot2x$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{2x\\sin(x^{2})}$（A）。",
+          "textEn": "$\\boxed{\\text{A}}$."
+        }
+      ]
     },
     {
       "no": 12,
@@ -237,7 +421,21 @@
         "titleEn": "Complement",
         "body": "奇×奇才得奇：奇数有 $1,3,5$，共 $\\dbinom32=3$ 种；总数十 $\\dbinom52=10$。故所求 $1-\\dfrac{3}{10}=0.7$。",
         "bodyEn": "Only odd×odd is odd: $\\dbinom32=3$ of $\\dbinom52=10$, so the answer is $1-0.3=0.7$."
-      }
+      },
+      "solution": [
+        {
+          "label": "反面",
+          "labelEn": "Complement",
+          "text": "积为奇数 ⟺ 两数皆奇：$\\dfrac{\\binom32}{\\binom52}=\\dfrac{3}{10}$。",
+          "textEn": "$\\dfrac{3}{10}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$P(\\text{偶})=1-0.3=\\boxed{0.7}$（A）。",
+          "textEn": "$0.7$ (A)."
+        }
+      ]
     },
     {
       "no": 13,
@@ -256,7 +454,33 @@
       "answer": 1,
       "status": "checked",
       "hint": "焦点在 $y$ 轴上，说明长轴是 $y$ 方向，因此 $b$ 才大于 $a$。另外 $|PF_{1}|+|PF_{2}|$ 等于长轴全长 $2b$，而 $4$ 是焦距 $2c$，两者不是一回事。",
-      "hintEn": "Foci on the $y$-axis means the major axis is vertical, so $b>a$. Also $|PF_{1}|+|PF_{2}|=2b$, while $4=2c$ is the focal distance — not the same thing."
+      "hintEn": "Foci on the $y$-axis means the major axis is vertical, so $b>a$. Also $|PF_{1}|+|PF_{2}|=2b$, while $4=2c$ is the focal distance — not the same thing.",
+      "solution": [
+        {
+          "label": "焦点位置",
+          "labelEn": "Foci",
+          "text": "$c=2$，焦点在 $y$ 轴上 $\\Rightarrow$ 长轴沿 $y$，$b>a$，故 I 错。",
+          "textEn": "$b>a$: I false."
+        },
+        {
+          "label": "II",
+          "labelEn": "II",
+          "text": "只知道 $c=2$，$a,b$ 有无穷多组，II 对。",
+          "textEn": "II true."
+        },
+        {
+          "label": "III",
+          "labelEn": "III",
+          "text": "$|PF_{1}|+|PF_{2}|=2b\\ne4$（$4=2c$ 是焦距的两倍），III 错。",
+          "textEn": "III false."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "只有 II 正确，即 $\\boxed{\\text{B}}$。",
+          "textEn": "$\\boxed{\\text{B}}$."
+        }
+      ]
     },
     {
       "no": 14,
@@ -275,7 +499,27 @@
       "answer": 0,
       "status": "checked",
       "hint": "互斥 ⇒ $P(A\\cap B)=0$。条件概率的分母 $P(B)$ 不为零，所以分子为零就够判定了，别把 $P(A)$、$P(B)$ 拿去相乘。",
-      "hintEn": "Mutually exclusive means $P(A\\cap B)=0$, and $P(B)\\ne0$, so the conditional probability is $0$."
+      "hintEn": "Mutually exclusive means $P(A\\cap B)=0$, and $P(B)\\ne0$, so the conditional probability is $0$.",
+      "solution": [
+        {
+          "label": "互斥",
+          "labelEn": "Exclusive",
+          "text": "$A$、$B$ 互斥 $\\Rightarrow P(A\\cap B)=0$。",
+          "textEn": "$P(A\\cap B)=0$."
+        },
+        {
+          "label": "条件概率",
+          "labelEn": "Conditional",
+          "text": "$P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}=0$。",
+          "textEn": "$=0$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{0}$（A）。",
+          "textEn": "$\\boxed{0}$ (A)."
+        }
+      ]
     },
     {
       "no": 15,
@@ -294,7 +538,21 @@
       "answer": 0,
       "status": "checked",
       "hint": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$，上下各自对 $t$ 求导再相除，不要直接把 $y$ 除以 $x$。",
-      "hintEn": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$ — differentiate each with respect to $t$ and divide."
+      "hintEn": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}$ — differentiate each with respect to $t$ and divide.",
+      "solution": [
+        {
+          "label": "参数式",
+          "labelEn": "Parametric",
+          "text": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{2}{2t}$。",
+          "textEn": "$=\\dfrac{2}{2t}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$=\\boxed{\\dfrac1t}$（A）。",
+          "textEn": "$\\dfrac1t$ (A)."
+        }
+      ]
     },
     {
       "no": 16,

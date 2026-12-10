@@ -20,7 +20,27 @@
       "answer": 0,
       "status": "checked",
       "hint": "先写 $\\alpha+\\beta=-2$、$\\alpha\\beta=5$，再用 $\\alpha^{3}+\\beta^{3}=(\\alpha+\\beta)^{3}-3\\alpha\\beta(\\alpha+\\beta)$。当心：$\\alpha\\beta>0$ 而 $\\alpha+\\beta<0$，两个 $\\alpha^{3}$ 都是正数。",
-      "hintEn": "Use $\\alpha+\\beta=-2$, $\\alpha\\beta=5$ and $\\alpha^{3}+\\beta^{3}=(\\alpha+\\beta)^{3}-3\\alpha\\beta(\\alpha+\\beta)$."
+      "hintEn": "Use $\\alpha+\\beta=-2$, $\\alpha\\beta=5$ and $\\alpha^{3}+\\beta^{3}=(\\alpha+\\beta)^{3}-3\\alpha\\beta(\\alpha+\\beta)$.",
+      "solution": [
+        {
+          "label": "和与积",
+          "labelEn": "Sum and product",
+          "text": "$\\alpha+\\beta=-2$，$\\alpha\\beta=5$。",
+          "textEn": "$\\alpha+\\beta=-2$, $\\alpha\\beta=5$."
+        },
+        {
+          "label": "立方和",
+          "labelEn": "Sum of cubes",
+          "text": "$\\alpha^{3}+\\beta^{3}=(-2)^{3}-3(5)(-2)$。",
+          "textEn": "$=-8+30$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$=\\boxed{22}$（A）。两根为共轭复数，但立方和是实数。",
+          "textEn": "$22$ (A); the roots are complex conjugates but the sum is real."
+        }
+      ]
     },
     {
       "no": 2,
@@ -39,7 +59,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "不用求 $f(x)$ 本身：把 $Q(x)=(x-1)h(x)+5$ 代回 $f(x)=(x+1)(x+2)Q(x)+(3x-2)$，展开后凡是含 $(x-1)(x+1)(x+2)$ 的项都是余式以外的部分，剩下的就是答案（二次式）。",
-      "hintEn": "Substitute $Q(x)=(x-1)h(x)+5$ into $f(x)=(x+1)(x+2)Q(x)+(3x-2)$; everything containing $(x-1)(x+1)(x+2)$ drops out and a quadratic remainder is left."
+      "hintEn": "Substitute $Q(x)=(x-1)h(x)+5$ into $f(x)=(x+1)(x+2)Q(x)+(3x-2)$; everything containing $(x-1)(x+1)(x+2)$ drops out and a quadratic remainder is left.",
+      "solution": [
+        {
+          "label": "回代 $Q$",
+          "labelEn": "Back-substitute",
+          "text": "$f(x)=(x+1)(x+2)\\left[(x-1)h(x)+5\\right]+3x-2$。",
+          "textEn": "$f=(x+1)(x+2)[(x-1)h+5]+3x-2$."
+        },
+        {
+          "label": "分出去",
+          "labelEn": "Separate",
+          "text": "含 $h$ 的项 $=(x^{2}-1)(x+2)h(x)$，正好是除式的倍数。",
+          "textEn": "Terms with $h$ are multiples of $(x^{2}-1)(x+2)$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "余式 $=5(x^{2}+3x+2)+3x-2=\\boxed{5x^{2}+18x+8}$（D）。",
+          "textEn": "$5x^{2}+18x+8$ (D)."
+        }
+      ]
     },
     {
       "no": 3,
@@ -58,7 +98,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "通项 $\\binom{8}{r}\\left(\\dfrac{x}{2}\\right)^{8-r}\\left(-x^{-1/3}\\right)^{r}$，指数是 $(8-r)-\\dfrac{r}{3}$；令它为零得 $r=6$，别忘了系数里的 $\\dfrac{1}{2^{2}}$ 和 $(-1)^{6}$。",
-      "hintEn": "General term has $x$-power $(8-r)-\\dfrac{r}{3}$; setting it to zero gives $r=6$, then keep the factors $\\dfrac{1}{2^{2}}$ and $(-1)^{6}$."
+      "hintEn": "General term has $x$-power $(8-r)-\\dfrac{r}{3}$; setting it to zero gives $r=6$, then keep the factors $\\dfrac{1}{2^{2}}$ and $(-1)^{6}$.",
+      "solution": [
+        {
+          "label": "次数",
+          "labelEn": "Exponent",
+          "text": "$(8-r)-\\dfrac{r}{3}=0\\Rightarrow r=6$。",
+          "textEn": "$r=6$."
+        },
+        {
+          "label": "系数",
+          "labelEn": "Coefficient",
+          "text": "$C_{6}^{8}\\left(\\dfrac12\\right)^{2}(-1)^{6}=\\dfrac{28}{4}$。",
+          "textEn": "$=\\dfrac{28}{4}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$=\\boxed{7}$（C）。",
+          "textEn": "$7$ (C)."
+        }
+      ]
     },
     {
       "no": 4,
@@ -77,7 +137,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "令 $u=\\log_{3}x$，则 $\\log_{x}3=\\dfrac{1}{u}$，方程变成二次式 $u^{2}-6u+8=0$。根是 $u=2,4$，而题目问的是「指数」$s,t$ 的积。",
-      "hintEn": "Put $u=\\log_{3}x$, then $\\log_{x}3=\\dfrac1u$ and $u^{2}-6u+8=0$, so $u=2,4$ — those exponents are exactly $s$ and $t$."
+      "hintEn": "Put $u=\\log_{3}x$, then $\\log_{x}3=\\dfrac1u$ and $u^{2}-6u+8=0$, so $u=2,4$ — those exponents are exactly $s$ and $t$.",
+      "solution": [
+        {
+          "label": "换元",
+          "labelEn": "Substitute",
+          "text": "$u=\\log_{3}x$：$u+\\dfrac8u=6\\Rightarrow u^{2}-6u+8=0$。",
+          "textEn": "$u^{2}-6u+8=0$."
+        },
+        {
+          "label": "根",
+          "labelEn": "Roots",
+          "text": "$u=2,\\ 4$，即 $x=3^{2}$、$3^{4}$，故 $s=2$、$t=4$。",
+          "textEn": "$s=2$, $t=4$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$st=\\boxed{8}$（D）。问的是指数的积，不是 $u$ 的和。",
+          "textEn": "$st=8$ (D)."
+        }
+      ]
     },
     {
       "no": 5,
@@ -96,7 +176,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "这是「否定后件」：$p\\Rightarrow q$ 与 $\\lnot q$ 合起来只能推出 $\\lnot p$。反方向（由 $q$ 推 $p$）是常见错误。",
-      "hintEn": "This is modus tollens: from $p\\Rightarrow q$ and $\\lnot q$ you get $\\lnot p$ — the converse is the usual trap."
+      "hintEn": "This is modus tollens: from $p\\Rightarrow q$ and $\\lnot q$ you get $\\lnot p$ — the converse is the usual trap.",
+      "solution": [
+        {
+          "label": "形式",
+          "labelEn": "Form",
+          "text": "记 $p$：去吉隆坡；$q$：去槟城。已知 $p\\Rightarrow q$ 与 $\\lnot q$。",
+          "textEn": "$p\\Rightarrow q$ and $\\lnot q$."
+        },
+        {
+          "label": "否定后件",
+          "labelEn": "Modus tollens",
+          "text": "由 $p\\Rightarrow q$ 与 $\\lnot q$ 只能推出 $\\lnot p$。",
+          "textEn": "Hence $\\lnot p$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "小明没有去吉隆坡，即 $\\boxed{\\text{B}}$。由 $q$ 反推 $p$ 是常见的错误。",
+          "textEn": "$\\boxed{\\text{B}}$."
+        }
+      ]
     },
     {
       "no": 6,
@@ -115,7 +215,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "设 $A(a,0)$、$B(0,b)$，内分点公式 $P=\\dfrac{3A+5B}{8}$（离 $A$ 近的那端配大系数），先解出 $a,b$，再用截距式 $\\dfrac{x}{a}+\\dfrac{y}{b}=1$。",
-      "hintEn": "Write $A(a,0)$, $B(0,b)$ and use $P=\\dfrac{3A+5B}{8}$ to get $a,b$, then $\\dfrac{x}{a}+\\dfrac{y}{b}=1$."
+      "hintEn": "Write $A(a,0)$, $B(0,b)$ and use $P=\\dfrac{3A+5B}{8}$ to get $a,b$, then $\\dfrac{x}{a}+\\dfrac{y}{b}=1$.",
+      "solution": [
+        {
+          "label": "内分点",
+          "labelEn": "Section formula",
+          "text": "$P=\\dfrac{3A+5B}{8}$，$A(a,0)$、$B(0,b)$。",
+          "textEn": "$P=\\dfrac{3A+5B}{8}$."
+        },
+        {
+          "label": "解截距",
+          "labelEn": "Intercepts",
+          "text": "$\\dfrac{3a}{8}=-4\\Rightarrow a=-\\dfrac{32}{3}$；$\\dfrac{5b}{8}=3\\Rightarrow b=\\dfrac{24}{5}$。",
+          "textEn": "$a=-\\dfrac{32}{3}$, $b=\\dfrac{24}{5}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\dfrac{x}{a}+\\dfrac{y}{b}=1$ 化简为 $\\boxed{9x-20y+96=0}$（D）。",
+          "textEn": "$9x-20y+96=0$ (D)."
+        }
+      ]
     },
     {
       "no": 7,
@@ -134,7 +254,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "配方得圆心 $(5,-1)$、半径 $6$；最远距离是「$Q$ 到圆心的距离 $+$ 半径」，不是减。选项里的 $13$ 就是只算到圆心的距离。",
-      "hintEn": "Complete the square: centre $(5,-1)$, radius $6$. The farthest point gives $d+r$, not $d-r$ — $13$ is the trap answer."
+      "hintEn": "Complete the square: centre $(5,-1)$, radius $6$. The farthest point gives $d+r$, not $d-r$ — $13$ is the trap answer.",
+      "solution": [
+        {
+          "label": "化圆",
+          "labelEn": "Circle",
+          "text": "$(x-5)^{2}+(y+1)^{2}=36$，圆心 $(5,-1)$、$r=6$。",
+          "textEn": "Centre $(5,-1)$, $r=6$."
+        },
+        {
+          "label": "距离",
+          "labelEn": "Distance",
+          "text": "$|QO|=\\sqrt{12^{2}+5^{2}}=13$。",
+          "textEn": "$=13$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "最远 $=13+6=\\boxed{19}$（D）。$13$ 只是到圆心的距离，是选项 C 的陷阱。",
+          "textEn": "$=19$ (D)."
+        }
+      ]
     },
     {
       "no": 8,
@@ -153,7 +293,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "「至少 $3$ 件」用补事件最省：$1-P(X=0)-P(X=1)-P(X=2)$，其中 $X\\sim B(50,0.03)$。",
-      "hintEn": "Use the complement: $1-P(0)-P(1)-P(2)$ with $X\\sim B(50,0.03)$."
+      "hintEn": "Use the complement: $1-P(0)-P(1)-P(2)$ with $X\\sim B(50,0.03)$.",
+      "solution": [
+        {
+          "label": "补事件",
+          "labelEn": "Complement",
+          "text": "$1-P(X\\le2)$，$X\\sim B(50,0.03)$。",
+          "textEn": "$1-P(X\\le2)$."
+        },
+        {
+          "label": "三项",
+          "labelEn": "Three terms",
+          "text": "$P_{0}=0.97^{50}\\approx0.2181$，$P_{1}\\approx0.3373$，$P_{2}\\approx0.2556$。",
+          "textEn": "$0.2181+0.3373+0.2556$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$1-0.8110\\approx\\boxed{0.1892}$（B）。",
+          "textEn": "$\\approx0.1892$ (B)."
+        }
+      ]
     },
     {
       "no": 9,
@@ -172,7 +332,27 @@
       "answer": 0,
       "status": "checked",
       "hint": "分三类：不用 $6$/$9$；含 $6$ 不含 $9$；含 $9$ 不含 $6$（$6$ 只有一张，所以同一个数里 $6$ 与 $9$ 不能并存）。每类再注意首位不能为 $0$。",
-      "hintEn": "Split into three cases: no $6$ or $9$; contains $6$ but no $9$; contains $9$ but no $6$ (one card cannot play both). In each case the leading digit must not be $0$."
+      "hintEn": "Split into three cases: no $6$ or $9$; contains $6$ but no $9$; contains $9$ but no $6$ (one card cannot play both). In each case the leading digit must not be $0$.",
+      "solution": [
+        {
+          "label": "不含 6",
+          "labelEn": "No 6",
+          "text": "从 $0,1,2,3,4,5,7,8$ 取三个：$8\\cdot7\\cdot6-7\\cdot6=294$。",
+          "textEn": "$336-42=294$."
+        },
+        {
+          "label": "含 6",
+          "labelEn": "With 6",
+          "text": "另两张从其余 8 张取：$C_{2}^{8}\\cdot3!=168$，减去首位为 0 的 $14$ 个，得 $154$；$6$ 可作 $9$，故 $154\\times2=308$。",
+          "textEn": "$154$ arrangements, doubled to $308$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$294+308=\\boxed{602}$（A）。同一张卡只有一个 $6$，所以 $6$ 与 $9$ 不会同时出现在同一个数里。",
+          "textEn": "$602$ (A)."
+        }
+      ]
     },
     {
       "no": 10,
@@ -191,7 +371,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "$60$ 与 $80$ 各离平均数一个标准差，即 $P(-1<Z<1)=1-2Q(1)$。附表给的是 $Q(1)=0.1587$，所以是 $68\\%$。",
-      "hintEn": "Both limits are one standard deviation from the mean: $1-2Q(1)$ with $Q(1)=0.1587$, giving $68\\%$."
+      "hintEn": "Both limits are one standard deviation from the mean: $1-2Q(1)$ with $Q(1)=0.1587$, giving $68\\%$.",
+      "solution": [
+        {
+          "label": "标准化",
+          "labelEn": "Standardise",
+          "text": "$60$、$80$ 各距平均数一个标准差。",
+          "textEn": "$\\pm1$ s.d."
+        },
+        {
+          "label": "查表",
+          "labelEn": "Table",
+          "text": "$P(-1<Z<1)=1-2(0.1587)=0.6826$。",
+          "textEn": "$=0.6826$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "约 $\\boxed{68\\%}$（C）。",
+          "textEn": "$\\approx68\\%$ (C)."
+        }
+      ]
     },
     {
       "no": 11,
@@ -210,7 +410,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "先平方：$(\\cos\\alpha-\\sin\\alpha)^{2}=1-2\\sin\\alpha\\cos\\alpha=\\dfrac34$，所以答案是 $\\pm\\dfrac{\\sqrt3}{2}$。再用区间定符号——$\\alpha>\\dfrac{\\pi}{4}$ 时 $\\sin\\alpha>\\cos\\alpha$，差为负。",
-      "hintEn": "Square first: $(\\cos\\alpha-\\sin\\alpha)^{2}=1-2\\sin\\alpha\\cos\\alpha=\\dfrac34$, then the range $\\alpha>\\dfrac{\\pi}{4}$ fixes the negative sign."
+      "hintEn": "Square first: $(\\cos\\alpha-\\sin\\alpha)^{2}=1-2\\sin\\alpha\\cos\\alpha=\\dfrac34$, then the range $\\alpha>\\dfrac{\\pi}{4}$ fixes the negative sign.",
+      "solution": [
+        {
+          "label": "平方",
+          "labelEn": "Square",
+          "text": "$(\\cos\\alpha-\\sin\\alpha)^{2}=1-2\\cdot\\dfrac18=\\dfrac34$。",
+          "textEn": "$=\\dfrac34$."
+        },
+        {
+          "label": "定符号",
+          "labelEn": "Sign",
+          "text": "$\\alpha>\\dfrac{\\pi}{4}\\Rightarrow\\sin\\alpha>\\cos\\alpha$，取负。",
+          "textEn": "Negative on the given interval."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\cos\\alpha-\\sin\\alpha=\\boxed{-\\dfrac{\\sqrt3}{2}}$（B）。",
+          "textEn": "$-\\dfrac{\\sqrt3}{2}$ (B)."
+        }
+      ]
     },
     {
       "no": 12,
@@ -229,7 +449,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "把 $a=2$ 单独看（此时是竖直线 $x=\\dfrac15$，只过第一、四象限，合格）。$a\\ne2$ 时写成斜截式，直线不进第二象限 $\\Leftrightarrow$ 斜率非负且 $y$ 截距 $\\le0$。别漏掉 $a=2$ 这个端点。",
-      "hintEn": "Check $a=2$ separately (vertical line $x=\\dfrac15$, so it works). Otherwise the line misses the second quadrant exactly when slope $\\ge0$ and $y$-intercept $\\le0$."
+      "hintEn": "Check $a=2$ separately (vertical line $x=\\dfrac15$, so it works). Otherwise the line misses the second quadrant exactly when slope $\\ge0$ and $y$-intercept $\\le0$.",
+      "solution": [
+        {
+          "label": "单看 $a=2$",
+          "labelEn": "Case $a=2$",
+          "text": "得 $0=5x-1$，即 $x=\\dfrac15$ 的竖直线，不过第二象限，合格。",
+          "textEn": "$x=\\dfrac15$: acceptable."
+        },
+        {
+          "label": "斜截式",
+          "labelEn": "Slope form",
+          "text": "$a\\ne2$ 时斜率 $\\dfrac{3a-1}{a-2}\\ge0$ 且截距 $-\\dfrac{1}{a-2}\\le0$，后者给 $a>2$（此时斜率条件自动满足）。",
+          "textEn": "Intercept $\\le0$ gives $a>2$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "合并得 $\\boxed{a\\ge2}$（D）。",
+          "textEn": "$a\\ge2$ (D)."
+        }
+      ]
     },
     {
       "no": 13,
@@ -248,7 +488,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "两边对 $x$ 求导：$2x+y+xy'=0$，解出 $y'=-\\dfrac{2x+y}{x}$。代 $(2,-1)$ 得斜率 $-\\dfrac32$。",
-      "hintEn": "Differentiate implicitly: $2x+y+xy'=0$, so $y'=-\\dfrac{2x+y}{x}=-\\dfrac32$ at $(2,-1)$."
+      "hintEn": "Differentiate implicitly: $2x+y+xy'=0$, so $y'=-\\dfrac{2x+y}{x}=-\\dfrac32$ at $(2,-1)$.",
+      "solution": [
+        {
+          "label": "求导",
+          "labelEn": "Differentiate",
+          "text": "$2x+y+xy'=0\\Rightarrow y'=-\\dfrac{2x+y}{x}$。",
+          "textEn": "$y'=-\\dfrac{2x+y}{x}$."
+        },
+        {
+          "label": "代点",
+          "labelEn": "At the point",
+          "text": "$(2,-1)$：$y'=-\\dfrac{4-1}{2}=-\\dfrac32$。",
+          "textEn": "$=-\\dfrac32$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$y+1=-\\dfrac32(x-2)$，即 $\\boxed{3x+2y-4=0}$（D）。",
+          "textEn": "$3x+2y-4=0$ (D)."
+        }
+      ]
     },
     {
       "no": 14,
@@ -267,7 +527,27 @@
       "answer": 0,
       "status": "checked",
       "hint": "令 $u=f(2x)$，则 $du=2f'(2x)dx$，分子上少一个 $2$，所以要补 $\\dfrac12$——这正是选项 B 的陷阱。",
-      "hintEn": "With $u=f(2x)$, $du=2f'(2x)dx$, so a factor $\\dfrac12$ is needed — option B is the trap."
+      "hintEn": "With $u=f(2x)$, $du=2f'(2x)dx$, so a factor $\\dfrac12$ is needed — option B is the trap.",
+      "solution": [
+        {
+          "label": "换元",
+          "labelEn": "Substitute",
+          "text": "$u=f(2x)$，$du=2f'(2x)\\,dx$。",
+          "textEn": "$du=2f'(2x)dx$."
+        },
+        {
+          "label": "积分",
+          "labelEn": "Integrate",
+          "text": "原式 $=\\dfrac12\\displaystyle\\int\\dfrac{du}{u}=\\dfrac12\\ln|u|+C$。",
+          "textEn": "$=\\dfrac12\\ln|f(2x)|+C$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{\\dfrac12\\ln\\left|f(2x)\\right|+C}$（A）。",
+          "textEn": "$\\boxed{\\text{A}}$."
+        }
+      ]
     },
     {
       "no": 15,
@@ -286,7 +566,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "先化简求导：$f'(x)=\\dfrac{8x}{(x^{2}+1)^{2}}$，再算 $f''(x)=\\dfrac{8(1-3x^{2})}{(x^{2}+1)^{3}}$，令其为零得 $x=\\pm\\dfrac{1}{\\sqrt3}$；注意 $x=0$ 是极值点不是拐点。",
-      "hintEn": "$f'(x)=\\dfrac{8x}{(x^{2}+1)^{2}}$ and $f''(x)=\\dfrac{8(1-3x^{2})}{(x^{2}+1)^{3}}$, so $x=\\pm\\dfrac{1}{\\sqrt3}$; $x=0$ is an extremum, not an inflexion point."
+      "hintEn": "$f'(x)=\\dfrac{8x}{(x^{2}+1)^{2}}$ and $f''(x)=\\dfrac{8(1-3x^{2})}{(x^{2}+1)^{3}}$, so $x=\\pm\\dfrac{1}{\\sqrt3}$; $x=0$ is an extremum, not an inflexion point.",
+      "solution": [
+        {
+          "label": "二阶导",
+          "labelEn": "Second derivative",
+          "text": "$f'=\\dfrac{8x}{(x^{2}+1)^{2}}$，$f''=\\dfrac{8(1-3x^{2})}{(x^{2}+1)^{3}}$。",
+          "textEn": "$f''=\\dfrac{8(1-3x^{2})}{(x^{2}+1)^{3}}$."
+        },
+        {
+          "label": "取点",
+          "labelEn": "Evaluate",
+          "text": "$x=\\pm\\dfrac{1}{\\sqrt3}$，$f=4\\cdot\\dfrac13\\div\\dfrac43=1$。",
+          "textEn": "$f=1$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\left(\\pm\\dfrac{1}{\\sqrt3},1\\right)$，即 $\\boxed{\\text{C}}$。$x=0$ 处 $f''$ 不变号，是极小点不是拐点。",
+          "textEn": "$\\boxed{\\text{C}}$; $x=0$ is a minimum."
+        }
+      ]
     },
     {
       "no": 16,

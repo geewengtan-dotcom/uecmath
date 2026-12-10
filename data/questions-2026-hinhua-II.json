@@ -26,7 +26,27 @@
         "titleEn": "Test two values",
         "body": "$f(1)=\\log(1+\\sqrt2)\\approx0.881$，$f(-1)=\\log(\\sqrt2-1)\\approx-0.881$。一正一负且互为相反数，偶函数与「两者皆是」立刻排除。",
         "bodyEn": "$f(1)=\\log(1+\\sqrt2)\\approx0.881$ and $f(-1)=\\log(\\sqrt2-1)\\approx-0.881$: opposite values, so even and \"both\" are out at once."
-      }
+      },
+      "solution": [
+        {
+          "label": "代 $-x$",
+          "labelEn": "Substitute $-x$",
+          "text": "$f(-x)=\\log\\left(-x+\\sqrt{x^{2}+1}\\right)$。",
+          "textEn": "$f(-x)=\\log(-x+\\sqrt{x^{2}+1})$."
+        },
+        {
+          "label": "有理化",
+          "labelEn": "Rationalise",
+          "text": "$-x+\\sqrt{x^{2}+1}=\\dfrac{1}{x+\\sqrt{x^{2}+1}}$，故 $f(-x)=-f(x)$。",
+          "textEn": "$-x+\\sqrt{x^{2}+1}=\\dfrac{1}{x+\\sqrt{x^{2}+1}}$, so $f(-x)=-f(x)$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{\\text{奇函数}}$（A）。定义域为全体实数，$f(0)=0$ 也对得上。",
+          "textEn": "$\\boxed{\\text{A}}$ odd."
+        }
+      ]
     },
     {
       "no": 2,
@@ -45,7 +65,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "$\\dfrac{1}{(1-x)^{2}}=\\sum_{k\\ge0}(k+1)x^{k}$，再乘上 $(1+x)$：$x^{n}$ 的系数来自两项，$n+1$ 与 $n$。",
-      "hintEn": "$\\dfrac{1}{(1-x)^{2}}=\\sum_{k\\ge0}(k+1)x^{k}$. Multiplying by $(1+x)$, the $x^{n}$ coefficient collects $n+1$ and $n$."
+      "hintEn": "$\\dfrac{1}{(1-x)^{2}}=\\sum_{k\\ge0}(k+1)x^{k}$. Multiplying by $(1+x)$, the $x^{n}$ coefficient collects $n+1$ and $n$.",
+      "solution": [
+        {
+          "label": "拆开",
+          "labelEn": "Split",
+          "text": "$\\dfrac{1+x}{(1-x)^{2}}=(1+x)\\displaystyle\\sum_{k\\ge0}(k+1)x^{k}$。",
+          "textEn": "$(1+x)\\sum(k+1)x^{k}$."
+        },
+        {
+          "label": "凑 $x^{n}$",
+          "labelEn": "Coefficient",
+          "text": "$x^{n}$ 来自 $1\\cdot(n+1)x^{n}$ 与 $x\\cdot n x^{n-1}$，两系数相加。",
+          "textEn": "$(n+1)+n$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$2n+1$，即 $\\boxed{2n+1}$（D）。",
+          "textEn": "$\\boxed{\\text{D}}$."
+        }
+      ]
     },
     {
       "no": 3,
@@ -64,7 +104,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "先把 $p$、$q$ 的真值定死：$\\sim p$ 真说明 $p$ 假；$p\\lor q$ 真、而 $p$ 假，于是 $q$ 必真。之后逐项代入。",
-      "hintEn": "Pin down the truth values first: $\\sim p$ true means $p$ is false; then $p\\lor q$ true forces $q$ true. Substitute into each option."
+      "hintEn": "Pin down the truth values first: $\\sim p$ true means $p$ is false; then $p\\lor q$ true forces $q$ true. Substitute into each option.",
+      "solution": [
+        {
+          "label": "定真值",
+          "labelEn": "Truth values",
+          "text": "$\\sim p$ 真 $\\Rightarrow p$ 假；$p\\lor q$ 真而 $p$ 假 $\\Rightarrow q$ 真。",
+          "textEn": "$p$ false, $q$ true."
+        },
+        {
+          "label": "逐项",
+          "labelEn": "Check",
+          "text": "$q$ 真；$\\sim p\\lor\\sim q$ 真；$\\sim p\\land q$ 真；$p\\land q$ 假。",
+          "textEn": "Only $p\\land q$ is false."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{p\\land q}$（C）。",
+          "textEn": "$\\boxed{\\text{C}}$."
+        }
+      ]
     },
     {
       "no": 4,
@@ -89,7 +149,21 @@
         "titleEn": "Column operation",
         "body": "把第 2、第 3 列都加到第 1 列，第 1 列全变成 $0$，行列式立刻为 $0$。",
         "bodyEn": "Add columns 2 and 3 to column 1; it becomes all zeros, so the determinant is $0$."
-      }
+      },
+      "solution": [
+        {
+          "label": "行和",
+          "labelEn": "Row sums",
+          "text": "每行和 $=(a-b)+(b-c)+(c-a)=0$，三行线性相关。",
+          "textEn": "Each row sums to $0$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "行列式 $\\boxed{0}$（A）。也可用「把后两列都加到第一列，第一列全为 0」。",
+          "textEn": "$\\boxed{0}$: add columns 2 and 3 to column 1."
+        }
+      ]
     },
     {
       "no": 5,
@@ -114,7 +188,27 @@
         "titleEn": "One substitution",
         "body": "设 $A=a\\sin(4\\pi+\\alpha)+b\\cos(4\\pi-\\beta)$，则 $f(4)=A+2=3$，即 $A=1$；而 $f(7)$ 的两项正好是 $-A$，故 $f(7)=-1+2=1$。",
         "bodyEn": "Let $A=f(4)-2=1$. At $x=7$ both trig terms are exactly negated, so $f(7)=-A+2=1$."
-      }
+      },
+      "solution": [
+        {
+          "label": "看周期",
+          "labelEn": "Period",
+          "text": "$x$ 加 $3$，角加 $3\\pi$：$\\sin$ 与 $\\cos$ 都变号。",
+          "textEn": "Adding 3 to $x$ adds $3\\pi$: both terms change sign."
+        },
+        {
+          "label": "接起来",
+          "labelEn": "Relate",
+          "text": "$f(7)-2=-(f(4)-2)$。",
+          "textEn": "$f(7)-2=-(f(4)-2)$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$f(7)=2-(3-2)=\\boxed{1}$（B）。",
+          "textEn": "$f(7)=1$ (B)."
+        }
+      ]
     },
     {
       "no": 6,
@@ -133,7 +227,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "周长 $=2r+r\\theta=20$，把 $r$ 解成 $\\theta$ 的函数代进面积 $\\dfrac{1}{2}r^{2}\\theta$，面积就只剩一个变量。",
-      "hintEn": "Perimeter gives $r=\\dfrac{20}{2+\\theta}$; substitute into $\\dfrac{1}{2}r^{2}\\theta$ so the area depends on $\\theta$ alone."
+      "hintEn": "Perimeter gives $r=\\dfrac{20}{2+\\theta}$; substitute into $\\dfrac{1}{2}r^{2}\\theta$ so the area depends on $\\theta$ alone.",
+      "solution": [
+        {
+          "label": "消 $r$",
+          "labelEn": "Eliminate $r$",
+          "text": "$2r+r\\theta=20\\Rightarrow r=\\dfrac{20}{2+\\theta}$。",
+          "textEn": "$r=\\dfrac{20}{2+\\theta}$."
+        },
+        {
+          "label": "面积",
+          "labelEn": "Area",
+          "text": "$A=\\dfrac12r^{2}\\theta=\\dfrac{200\\theta}{(2+\\theta)^{2}}$，求导：分子给 $\\theta=2$ 时最大。",
+          "textEn": "$A=\\dfrac{200\\theta}{(2+\\theta)^{2}}$ is maximised at $\\theta=2$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\theta=\\boxed{2}$ 弧度（B），此时 $r=5$，正是半圆。",
+          "textEn": "$\\theta=2$ rad (B) — a semicircle."
+        }
+      ]
     },
     {
       "no": 7,
@@ -152,7 +266,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "先算叉积 $\\underline{d}=(-5,5,5)$，再用 $\\underline{c}\\cdot\\underline{d}=0$ 解 $x$。",
-      "hintEn": "Compute $\\underline{d}=(-5,5,5)$ first, then solve $\\underline{c}\\cdot\\underline{d}=0$."
+      "hintEn": "Compute $\\underline{d}=(-5,5,5)$ first, then solve $\\underline{c}\\cdot\\underline{d}=0$.",
+      "solution": [
+        {
+          "label": "叉积",
+          "labelEn": "Cross product",
+          "text": "$\\underline d=(2,-1,3)\\times(1,2,-1)=(-5,5,5)$。",
+          "textEn": "$\\underline d=(-5,5,5)$."
+        },
+        {
+          "label": "垂直",
+          "labelEn": "Perpendicular",
+          "text": "$\\underline c\\cdot\\underline d=-5+5x-10=0\\Rightarrow x=3$。",
+          "textEn": "$-5+5x-10=0$, $x=3$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{3}$（C）。",
+          "textEn": "$\\boxed{3}$ (C)."
+        }
+      ]
     },
     {
       "no": 8,
@@ -176,7 +310,27 @@
         "caption": "原卷 图（一）"
       },
       "hint": "建系最省事：以 $A$ 为原点，$AB$、$AD$、$AE$ 分别沿三轴。求出来的是 $AM$ 与平面法向量的夹角余弦，题问的是与平面的夹角，两个角互余。",
-      "hintEn": "Set up coordinates at $A$ along $AB$, $AD$, $AE$. What the dot product gives is the angle with the normal, so the angle with the plane is its complement."
+      "hintEn": "Set up coordinates at $A$ along $AB$, $AD$, $AE$. What the dot product gives is the angle with the normal, so the angle with the plane is its complement.",
+      "solution": [
+        {
+          "label": "建系",
+          "labelEn": "Coordinates",
+          "text": "$A(0,0,0)$、$B(13,0,0)$、$D(0,5,0)$、$E(0,0,3)$；$M=(9,5,3)$。",
+          "textEn": "$A(0,0,0)$, $B(13,0,0)$, $D(0,5,0)$, $E(0,0,3)$, $M(9,5,3)$."
+        },
+        {
+          "label": "法向量",
+          "labelEn": "Normal",
+          "text": "平面 $ADHE$ 是 $x=0$，法向量 $(1,0,0)$；$\\overrightarrow{AM}=(9,5,3)$，$|AM|=\\sqrt{115}$。",
+          "textEn": "Normal $(1,0,0)$, $|\\overrightarrow{AM}|=\\sqrt{115}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\sin\\theta=\\dfrac{9}{\\sqrt{115}}\\Rightarrow\\theta\\approx\\boxed{57.06^{\\circ}}$（C）。（$\\arccos\\frac{9}{\\sqrt{115}}$ 是与法向量的夹角，$90^{\\circ}$ 减一下才是与平面的角。）",
+          "textEn": "$\\theta\\approx57.06^{\\circ}$ (C)."
+        }
+      ]
     },
     {
       "no": 9,
@@ -201,7 +355,27 @@
         "titleEn": "Check the options",
         "body": "焦点是 $(0,a)$，$a>0$；距离随 $a$ 单调增加，而最小值 $6$ 对应 $a+5-1=6$，直接得 $a=2$，四个选项里只有 D 合理。",
         "bodyEn": "The focus is $(0,a)$ with $a>0$; the distance grows with $a$, and $a+5-1=6$ gives $a=2$ directly."
-      }
+      },
+      "solution": [
+        {
+          "label": "化圆",
+          "labelEn": "Circle",
+          "text": "$C_{2}$：$x^{2}+(y+5)^{2}=1$，圆心 $(0,-5)$、半径 $1$。",
+          "textEn": "Centre $(0,-5)$, $r=1$."
+        },
+        {
+          "label": "焦点",
+          "labelEn": "Focus",
+          "text": "$x^{2}=4ay$ 的焦点 $F(0,a)$，到圆心距离 $a+5$。",
+          "textEn": "$F(0,a)$, distance $a+5$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$(a+5)-1=6\\Rightarrow a=\\boxed{2}$（D）。",
+          "textEn": "$a=2$ (D)."
+        }
+      ]
     },
     {
       "no": 10,
@@ -220,7 +394,21 @@
       "answer": 0,
       "status": "checked",
       "hint": "五个孩子里挑两个是男孩：$\\dbinom{5}{2}\\left(\\dfrac12\\right)^{5}$。",
-      "hintEn": "Choose which two of the five are boys: $\\dbinom{5}{2}\\left(\\dfrac12\\right)^{5}$."
+      "hintEn": "Choose which two of the five are boys: $\\dbinom{5}{2}\\left(\\dfrac12\\right)^{5}$.",
+      "solution": [
+        {
+          "label": "选男孩",
+          "labelEn": "Choose boys",
+          "text": "$\\dbinom52\\left(\\dfrac12\\right)^{5}$。",
+          "textEn": "$\\dbinom52\\left(\\tfrac12\\right)^5$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$10\\cdot\\dfrac1{32}=\\dfrac{5}{16}$，即 $\\boxed{\\dfrac{5}{16}}$（A）。",
+          "textEn": "$\\dfrac{5}{16}$ (A)."
+        }
+      ]
     },
     {
       "no": 11,
@@ -239,7 +427,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "平均数跟着整条式子变换；标准差只乘斜率的绝对值 $|-3|=3$——标准差不会变成负数，这一条就能排除两个选项。",
-      "hintEn": "The mean follows the whole formula; the standard deviation is multiplied by $|-3|=3$ only, and can never be negative — that alone removes two options."
+      "hintEn": "The mean follows the whole formula; the standard deviation is multiplied by $|-3|=3$ only, and can never be negative — that alone removes two options.",
+      "solution": [
+        {
+          "label": "平均",
+          "labelEn": "Mean",
+          "text": "$\\bar y=-3(60)+185=5$。",
+          "textEn": "$\\bar y=5$."
+        },
+        {
+          "label": "标准差",
+          "labelEn": "s.d.",
+          "text": "$\\sigma_{y}=|-3|\\sigma_{x}=15$。",
+          "textEn": "$\\sigma_y=15$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\bar y=5,\\ \\sigma_y=15$，即 $\\boxed{\\bar y=5,\\ \\sigma_y=15}$（D）。标准差不能为负，B、C 直接排除。",
+          "textEn": "$\\boxed{\\text{D}}$; a deviation can never be negative."
+        }
+      ]
     },
     {
       "no": 12,
@@ -258,7 +466,27 @@
       "answer": 1,
       "status": "checked",
       "hint": "极限是有限数，根号那一项的量级是 $x$，所以 $ax$ 必须正好抵消它：$a=-1$。若 $a=1$，整体趋于 $+\\infty$。",
-      "hintEn": "The limit is finite while the root grows like $x$, so $ax$ must cancel it: $a=-1$. With $a=1$ the expression diverges."
+      "hintEn": "The limit is finite while the root grows like $x$, so $ax$ must cancel it: $a=-1$. With $a=1$ the expression diverges.",
+      "solution": [
+        {
+          "label": "展开",
+          "labelEn": "Expand",
+          "text": "$\\sqrt{x^{2}-2x+4}=x\\sqrt{1-\\dfrac2x+\\dfrac{4}{x^{2}}}\\approx x-1$。",
+          "textEn": "$\\approx x-1$."
+        },
+        {
+          "label": "消去",
+          "labelEn": "Cancel",
+          "text": "要使极限有限，$x$ 的一次项必须抵销：$1+a=0\\Rightarrow a=-1$（此时 $b=-1$，极限为 0）。",
+          "textEn": "$1+a=0$, so $a=-1$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$\\boxed{-1}$（B）。",
+          "textEn": "$\\boxed{-1}$ (B)."
+        }
+      ]
     },
     {
       "no": 13,
@@ -279,7 +507,27 @@
       "issue": "原卷积分上限印作 $\\log_{e}e$（即 $1$），本站按此理解作答得 $6$。若原意是 $\\ln10$，则所给条件用不上，题目不成立——建议核对原卷。",
       "issueEn": "The upper limit is printed as $\\log_{e}e$ (=1) on the original paper; the answer 6 follows that reading. If it was meant to be $\\ln10$, the given condition is unusable — worth checking the paper.",
       "hint": "令 $u=\\log x$，则 $\\dfrac{dx}{x}=du$，上限 $x=e$ 对应 $u=1$，下限 $x=1$ 对应 $u=0$。再看题给的 $\\log_{e}e$ 等于多少。",
-      "hintEn": "Put $u=\\log x$; then $\\dfrac{dx}{x}=du$ and the limits become $0$ to $1$. Note that $\\log_{e}e=1$."
+      "hintEn": "Put $u=\\log x$; then $\\dfrac{dx}{x}=du$ and the limits become $0$ to $1$. Note that $\\log_{e}e=1$.",
+      "solution": [
+        {
+          "label": "换元",
+          "labelEn": "Substitute",
+          "text": "$u=\\log x$ 时 $du=\\dfrac{dx}{x}$，$x:1\\to e$ 对应 $u:0\\to1$，故所求 $=\\displaystyle\\int_{0}^{1}f(u)\\,du$。",
+          "textEn": "$u=\\log x$ turns the integral into $\\displaystyle\\int_0^1 f(u)\\,du$."
+        },
+        {
+          "label": "对照",
+          "labelEn": "Compare",
+          "text": "题给 $\\displaystyle\\int_{0}^{\\log_e e}f=6$，而 $\\log_e e=1$，即 $\\displaystyle\\int_0^1 f=6$。",
+          "textEn": "$\\log_e e=1$, so the given integral is $\\int_0^1 f=6$."
+        },
+        {
+          "label": "说明",
+          "labelEn": "Note",
+          "text": "按原卷印法答案为 $\\boxed{6}$。若原意是 $\\log_e 10$，则所给条件用不上、题目不成立，故此题的印刷值待核对。",
+          "textEn": "Answer $6$ as printed; if it meant $\\ln 10$ the question breaks down."
+        }
+      ]
     },
     {
       "no": 14,
@@ -298,7 +546,27 @@
       "answer": 3,
       "status": "checked",
       "hint": "这是一阶线性方程：$y'-3y=e^{4x}$，两边乘积分因子 $e^{-3x}$，左边就变成一个乘积的导数。",
-      "hintEn": "It is linear: $y'-3y=e^{4x}$. Multiply by the integrating factor $e^{-3x}$ so the left side collapses into a single derivative."
+      "hintEn": "It is linear: $y'-3y=e^{4x}$. Multiply by the integrating factor $e^{-3x}$ so the left side collapses into a single derivative.",
+      "solution": [
+        {
+          "label": "积分因子",
+          "labelEn": "Integrating factor",
+          "text": "$y'-3y=e^{4x}$，乘 $e^{-3x}$：$(ye^{-3x})'=e^{x}$。",
+          "textEn": "$(ye^{-3x})'=e^{x}$."
+        },
+        {
+          "label": "通解",
+          "labelEn": "General solution",
+          "text": "$ye^{-3x}=e^{x}+C\\Rightarrow y=e^{4x}+Ce^{3x}$；用 $(0,-3)$ 得 $1+C=-3\\Rightarrow C=-4$。",
+          "textEn": "$y=e^{4x}-4e^{3x}$."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "$y=0$：$e^{4x}=4e^{3x}\\Rightarrow e^{x}=4\\Rightarrow k=\\boxed{\\ln4}$（D）。",
+          "textEn": "$k=\\ln 4$ (D)."
+        }
+      ]
     },
     {
       "no": 15,
@@ -317,7 +585,27 @@
       "answer": 2,
       "status": "checked",
       "hint": "两根 $-4$ 与 $8$ 关于 $x=2$ 对称，所以整个图形关于 $x=2$ 对称。C 的积分区间 $[-4,0]$ 只覆盖了左半边的**一部分**，不是一半。",
-      "hintEn": "The roots $-4$ and $8$ are symmetric about $x=2$, so the whole figure is. Option C integrates only over $[-4,0]$, part of the left half, not half the area."
+      "hintEn": "The roots $-4$ and $8$ are symmetric about $x=2$, so the whole figure is. Option C integrates only over $[-4,0]$, part of the left half, not half the area.",
+      "solution": [
+        {
+          "label": "对称",
+          "labelEn": "Symmetry",
+          "text": "两根 $-4,8$ 关于 $x=2$ 对称，顶点在 $x=2$，整图关于 $x=2$ 对称。",
+          "textEn": "The graph is symmetric about $x=2$."
+        },
+        {
+          "label": "逐项",
+          "labelEn": "Check each",
+          "text": "A、B、D 都能由对称性验证成立；C 的 $\\displaystyle\\int_{-4}^{0}f$ 只覆盖左半边的一段 $[-4,0]$，并非一半。",
+          "textEn": "A, B, D hold by symmetry; C covers only part of the left half."
+        },
+        {
+          "label": "答案",
+          "labelEn": "Answer",
+          "text": "错误的叙述是 $\\boxed{\\text{C}}$，正确应为 $2\\displaystyle\\int_{-4}^{2}f(x)\\,dx$。",
+          "textEn": "$\\boxed{\\text{C}}$; the area is $2\\int_{-4}^{2}f$."
+        }
+      ]
     },
     {
       "no": 16,
