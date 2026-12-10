@@ -321,20 +321,22 @@ const qcard = (q, p) => {
           <span class="opt-body">${renderText(o)}</span>
           ${i === ans ? '<span class="tag-ans" data-zh="答案" data-en="Key">答案</span>' : ""}
         </li>`).join("");
+  const tableHtml = (t) => `
+          <table class="ftab">
+            <thead><tr>${t.head.map((h) => `<th>${renderText(h)}</th>`).join("")}</tr></thead>
+            <tbody>${t.rows.map((r) => `<tr>${r.map((c, i) => i === 0 ? `<th scope="row">${renderText(c)}</th>` : `<td>${renderText(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+          </table>`;
   const parts = (q.parts || []).map((pt) => `
           <div class="part">
             <span class="plabel">${pt.label}</span>
             <div class="pbody">
               <p class="stem" data-lang="en">${renderText(pt.en)}</p>
               <p class="stem" data-lang="zh">${renderText(pt.zh || pt.en)}</p>
+              ${pt.table ? tableHtml(pt.table) : ""}
             </div>
             ${pt.marks ? `<span class="pm">(${pt.marks})</span>` : ""}
           </div>`).join("");
-  const table = q.table ? `
-          <table class="ftab">
-            <thead><tr>${q.table.head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead>
-            <tbody>${q.table.rows.map((r) => `<tr>${r.map((c, i) => i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>
-          </table>` : "";
+  const table = q.table ? tableHtml(q.table) : "";
   const sol = (q.solution || []).map((s) => `
             <div class="srow">
               ${s.label ? `<span class="slabel"${s.labelEn ? ` data-zh="${esc(s.label)}" data-en="${esc(s.labelEn)}"` : ""}>${renderText(s.label)}</span>` : ""}
@@ -386,6 +388,10 @@ const qcard = (q, p) => {
 const SECTIONS = {
   p2a: { zh: "试卷二 · A 组（必答，五题全做）", en: "Paper 2 · Section A (compulsory)" },
   p2b: { zh: "试卷二 · B 组（七选四）", en: "Paper 2 · Section B (any four)" },
+  p2t: { zh: "试卷二 · 甲组 三角学（选 1–2 题）", en: "Paper 2 · Group A, Trigonometry (choose 1–2)" },
+  p2g: { zh: "试卷二 · 乙组 代数（选 1–2 题）", en: "Paper 2 · Group B, Algebra (choose 1–2)" },
+  p2c: { zh: "试卷二 · 丙组 解析几何（选 1–2 题）", en: "Paper 2 · Group C, Coordinate geometry (choose 1–2)" },
+  p2d: { zh: "试卷二 · 丁组 微积分（选 1–2 题）", en: "Paper 2 · Group D, Calculus (choose 1–2)" },
   p2: { zh: "试卷二 · 作答题", en: "Paper 2 · Written questions" },
   "": { zh: "试卷一 · 选择题", en: "Paper 1 · Multiple choice" }
 };
