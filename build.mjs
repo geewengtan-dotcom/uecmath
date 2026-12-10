@@ -366,7 +366,7 @@ const qcard = (q, p) => {
             <summary><span class="fico">▣</span><span class="ftitle" data-zh="图 · 展开看原卷图形" data-en="Figure">图 · 展开看原卷图形</span><span class="fchev"></span></summary>
             <div class="fold-body figbox">
               <img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}" loading="lazy">
-              ${q.figure.caption ? `<span class="figcap">${esc(q.figure.caption)}</span>` : ""}
+              ${q.figure.caption ? `<span class="figcap">${biText(q.figure.caption, q.figure.captionEn)}</span>` : ""}
             </div>
           </details>` : ""}
           ${q.hint ? `<details class="fold hint">
@@ -392,6 +392,9 @@ const SECTIONS = {
   p2g: { zh: "试卷二 · 乙组 代数（选 1–2 题）", en: "Paper 2 · Group B, Algebra (choose 1–2)" },
   p2c: { zh: "试卷二 · 丙组 解析几何（选 1–2 题）", en: "Paper 2 · Group C, Coordinate geometry (choose 1–2)" },
   p2d: { zh: "试卷二 · 丁组 微积分（选 1–2 题）", en: "Paper 2 · Group D, Calculus (choose 1–2)" },
+  p2jia: { zh: "试卷二 · 甲组（必答，五题全做）", en: "Paper 2 · Group A (compulsory, all five)" },
+  p2yi: { zh: "试卷二 · 乙组（必答，五题全做）", en: "Paper 2 · Group B (compulsory, all five)" },
+  p2bing: { zh: "试卷二 · 丙组（必答，两题全做）", en: "Paper 2 · Group C (compulsory, both)" },
   p2: { zh: "试卷二 · 作答题", en: "Paper 2 · Written questions" },
   "": { zh: "试卷一 · 选择题", en: "Paper 1 · Multiple choice" }
 };
