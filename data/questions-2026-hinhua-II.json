@@ -12,10 +12,22 @@
       "en": "Which statement about the function $f(x)=\\log\\left(x+\\sqrt{x^{2}+1}\\right)$ is correct?",
       "zh": "下列有关函数 $f(x)=\\log\\left(x+\\sqrt{x^{2}+1}\\right)$ 的叙述，何者正确？",
       "options": [
-        "$f(x)$ 是奇函数 / odd",
-        "$f(x)$ 无奇偶性 / neither",
-        "$f(x)$ 是偶函数 / even",
-        "既是奇函数，也是偶函数 / both"
+        {
+          "zh": "$f(x)$ 是奇函数",
+          "en": "$f(x)$ is odd"
+        },
+        {
+          "zh": "$f(x)$ 既非奇函数也非偶函数",
+          "en": "$f(x)$ is neither even nor odd"
+        },
+        {
+          "zh": "$f(x)$ 是偶函数",
+          "en": "$f(x)$ is even"
+        },
+        {
+          "zh": "$f(x)$ 既是奇函数也是偶函数",
+          "en": "$f(x)$ is both odd and even"
+        }
       ],
       "answer": 0,
       "status": "checked",
@@ -32,19 +44,19 @@
           "label": "代 $-x$",
           "labelEn": "Substitute $-x$",
           "text": "$f(-x)=\\log\\left(-x+\\sqrt{x^{2}+1}\\right)$。",
-          "textEn": "$f(-x)=\\log(-x+\\sqrt{x^{2}+1})$."
+          "textEn": "Substitute $-x$: $f(-x)=\\log\\left(-x+\\sqrt{x^{2}+1}\\right)$."
         },
         {
           "label": "有理化",
           "labelEn": "Rationalise",
           "text": "$-x+\\sqrt{x^{2}+1}=\\dfrac{1}{x+\\sqrt{x^{2}+1}}$，故 $f(-x)=-f(x)$。",
-          "textEn": "$-x+\\sqrt{x^{2}+1}=\\dfrac{1}{x+\\sqrt{x^{2}+1}}$, so $f(-x)=-f(x)$."
+          "textEn": "Rationalise the argument: $-x+\\sqrt{x^{2}+1}=\\dfrac{1}{x+\\sqrt{x^{2}+1}}$, so $f(-x)=\\log\\dfrac{1}{x+\\sqrt{x^{2}+1}}=-f(x)$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{\\text{奇函数}}$（A）。定义域为全体实数，$f(0)=0$ 也对得上。",
-          "textEn": "$\\boxed{\\text{A}}$ odd."
+          "textEn": "So $f$ is an $\\boxed{\\text{odd}}$ function (A). Its domain is all real $x$, and $f(0)=0$ checks out too."
         }
       ]
     },
@@ -71,19 +83,19 @@
           "label": "拆开",
           "labelEn": "Split",
           "text": "$\\dfrac{1+x}{(1-x)^{2}}=(1+x)\\displaystyle\\sum_{k\\ge0}(k+1)x^{k}$。",
-          "textEn": "$(1+x)\\sum(k+1)x^{k}$."
+          "textEn": "Split the fraction: $\\dfrac{1+x}{(1-x)^{2}}=(1+x)\\displaystyle\\sum_{k\\geq0}(k+1)x^{k}$."
         },
         {
           "label": "凑 $x^{n}$",
           "labelEn": "Coefficient",
           "text": "$x^{n}$ 来自 $1\\cdot(n+1)x^{n}$ 与 $x\\cdot n x^{n-1}$，两系数相加。",
-          "textEn": "$(n+1)+n$."
+          "textEn": "The $x^{n}$ term comes from $1\\cdot(n+1)x^{n}$ and from $x\\cdot nx^{n-1}$, so the coefficient is $(n+1)+n$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$2n+1$，即 $\\boxed{2n+1}$（D）。",
-          "textEn": "$\\boxed{\\text{D}}$."
+          "textEn": "That is $2n+1$, i.e. $\\boxed{2n+1}$ (D)."
         }
       ]
     },
@@ -219,10 +231,22 @@
       "en": "The perimeter of a sector is $20\\text{ cm}$. When its area is a maximum, the central angle is",
       "zh": "已知一扇形的周长为 $20\\text{ cm}$。当该扇形的面积达到最大值时，求其圆心角的值。",
       "options": [
-        "$1$ 弧度 / rad",
-        "$2$ 弧度 / rad",
-        "$3$ 弧度 / rad",
-        "$4$ 弧度 / rad"
+        {
+          "zh": "$1$ 弧度",
+          "en": "$1$ rad"
+        },
+        {
+          "zh": "$2$ 弧度",
+          "en": "$2$ rad"
+        },
+        {
+          "zh": "$3$ 弧度",
+          "en": "$3$ rad"
+        },
+        {
+          "zh": "$4$ 弧度",
+          "en": "$4$ rad"
+        }
       ],
       "answer": 1,
       "status": "checked",
@@ -316,19 +340,19 @@
           "label": "建系",
           "labelEn": "Coordinates",
           "text": "$A(0,0,0)$、$B(13,0,0)$、$D(0,5,0)$、$E(0,0,3)$；$M=(9,5,3)$。",
-          "textEn": "$A(0,0,0)$, $B(13,0,0)$, $D(0,5,0)$, $E(0,0,3)$, $M(9,5,3)$."
+          "textEn": "Take $A(0,0,0)$ as origin with $AB$, $AD$, $AE$ along the axes: $B(13,0,0)$, $D(0,5,0)$, $E(0,0,3)$. Since $GM=4$ and $HG=13$, $M=(9,5,3)$."
         },
         {
           "label": "法向量",
           "labelEn": "Normal",
           "text": "平面 $ADHE$ 是 $x=0$，法向量 $(1,0,0)$；$\\overrightarrow{AM}=(9,5,3)$，$|AM|=\\sqrt{115}$。",
-          "textEn": "Normal $(1,0,0)$, $|\\overrightarrow{AM}|=\\sqrt{115}$."
+          "textEn": "The plane $ADHE$ is $x=0$, so its normal is $(1,0,0)$. The vector $\\overrightarrow{AM}=(9,5,3)$ has length $|AM|=\\sqrt{81+25+9}=\\sqrt{115}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\sin\\theta=\\dfrac{9}{\\sqrt{115}}\\Rightarrow\\theta\\approx\\boxed{57.06^{\\circ}}$（C）。（$\\arccos\\frac{9}{\\sqrt{115}}$ 是与法向量的夹角，$90^{\\circ}$ 减一下才是与平面的角。）",
-          "textEn": "$\\theta\\approx57.06^{\\circ}$ (C)."
+          "textEn": "$\\sin\\theta=\\dfrac{\\overrightarrow{AM}\\cdot(1,0,0)}{|AM|}=\\dfrac{9}{\\sqrt{115}}$, so $\\theta\\approx\\boxed{57.06^{\\circ}}$ (C). Note $\\arccos\\dfrac{9}{\\sqrt{115}}$ is the angle with the normal; the $90^{\\circ}$ complement is the angle with the plane."
         }
       ]
     },
@@ -400,13 +424,13 @@
           "label": "选男孩",
           "labelEn": "Choose boys",
           "text": "$\\dbinom52\\left(\\dfrac12\\right)^{5}$。",
-          "textEn": "$\\dbinom52\\left(\\tfrac12\\right)^5$."
+          "textEn": "Choose which $2$ of the $5$ children are boys: $\\dbinom52\\left(\\dfrac12\\right)^{5}$, since every sequence of $5$ births has probability $\\left(\\dfrac12\\right)^{5}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$10\\cdot\\dfrac1{32}=\\dfrac{5}{16}$，即 $\\boxed{\\dfrac{5}{16}}$（A）。",
-          "textEn": "$\\dfrac{5}{16}$ (A)."
+          "textEn": "$=10\\cdot\\dfrac{1}{32}=\\dfrac{5}{16}$, i.e. $\\boxed{\\dfrac{5}{16}}$ (A)."
         }
       ]
     },
@@ -472,13 +496,13 @@
           "label": "展开",
           "labelEn": "Expand",
           "text": "$\\sqrt{x^{2}-2x+4}=x\\sqrt{1-\\dfrac2x+\\dfrac{4}{x^{2}}}\\approx x-1$。",
-          "textEn": "$\\approx x-1$."
+          "textEn": "Factor out $x$: $\\sqrt{x^{2}-2x+4}=x\\sqrt{1-\\dfrac2x+\\dfrac{4}{x^{2}}}\\approx x\\left(1-\\dfrac1x+\\cdots\\right)=x-1$."
         },
         {
           "label": "消去",
           "labelEn": "Cancel",
           "text": "要使极限有限，$x$ 的一次项必须抵销：$1+a=0\\Rightarrow a=-1$（此时 $b=-1$，极限为 0）。",
-          "textEn": "$1+a=0$, so $a=-1$."
+          "textEn": "For the limit to be finite the linear terms must cancel: $(1+a)x=0$, so $a=-1$ (then $b=-1$ and the limit is exactly $0$)."
         },
         {
           "label": "答案",
@@ -552,19 +576,19 @@
           "label": "积分因子",
           "labelEn": "Integrating factor",
           "text": "$y'-3y=e^{4x}$，乘 $e^{-3x}$：$(ye^{-3x})'=e^{x}$。",
-          "textEn": "$(ye^{-3x})'=e^{x}$."
+          "textEn": "Rewrite as $y'-3y=e^{4x}$ (linear) and multiply by the integrating factor $e^{-3x}$: $\\left(ye^{-3x}\\right)'=e^{x}$."
         },
         {
           "label": "通解",
           "labelEn": "General solution",
           "text": "$ye^{-3x}=e^{x}+C\\Rightarrow y=e^{4x}+Ce^{3x}$；用 $(0,-3)$ 得 $1+C=-3\\Rightarrow C=-4$。",
-          "textEn": "$y=e^{4x}-4e^{3x}$."
+          "textEn": "Integrating: $ye^{-3x}=e^{x}+C$, so $y=e^{4x}+Ce^{3x}$. The point $(0,-3)$ gives $1+C=-3$, hence $C=-4$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$y=0$：$e^{4x}=4e^{3x}\\Rightarrow e^{x}=4\\Rightarrow k=\\boxed{\\ln4}$（D）。",
-          "textEn": "$k=\\ln 4$ (D)."
+          "textEn": "Setting $y=0$: $e^{4x}=4e^{3x}$, so $e^{x}=4$ and $k=\\boxed{\\ln4}$ (D)."
         }
       ]
     },
@@ -579,8 +603,14 @@
       "options": [
         "$\\displaystyle\\int_{0}^{2}f(x)\\,dx=\\int_{2}^{4}f(x)\\,dx$",
         "$\\displaystyle\\int_{2}^{8}f(x)\\,dx>\\int_{2}^{9}f(x)\\,dx$",
-        "Area enclosed with the $x$-axis $=2\\displaystyle\\int_{-4}^{0}f(x)\\,dx$",
-        "Volume from rotating the region about the $x$-axis $=2\\pi\\displaystyle\\int_{2}^{8}[f(x)]^{2}\\,dx$"
+        {
+          "zh": "与 $x$ 轴围成的面积 $=2\\displaystyle\\int_{-4}^{0}f(x)\\,dx$",
+          "en": "Area enclosed with the $x$-axis $=2\\displaystyle\\int_{-4}^{0}f(x)\\,dx$"
+        },
+        {
+          "zh": "绕 $x$ 轴旋转所得体积 $=2\\pi\\displaystyle\\int_{2}^{8}[f(x)]^{2}\\,dx$",
+          "en": "Volume from rotating the region about the $x$-axis $=2\\pi\\displaystyle\\int_{2}^{8}[f(x)]^{2}\\,dx$"
+        }
       ],
       "answer": 2,
       "status": "checked",

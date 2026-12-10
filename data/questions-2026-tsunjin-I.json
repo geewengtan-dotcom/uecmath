@@ -143,19 +143,19 @@
           "label": "换元",
           "labelEn": "Substitute",
           "text": "$u=\\log_{3}x$：$u+\\dfrac8u=6\\Rightarrow u^{2}-6u+8=0$。",
-          "textEn": "$u^{2}-6u+8=0$."
+          "textEn": "Let $u=\\log_{3}x$; then $\\log_{x}3=\\dfrac1u$ and the equation becomes $u+\\dfrac8u=6$, i.e. $u^{2}-6u+8=0$."
         },
         {
           "label": "根",
           "labelEn": "Roots",
           "text": "$u=2,\\ 4$，即 $x=3^{2}$、$3^{4}$，故 $s=2$、$t=4$。",
-          "textEn": "$s=2$, $t=4$."
+          "textEn": "$u=2$ or $u=4$, so $x=3^{2}$ or $x=3^{4}$, giving $s=2$ and $t=4$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$st=\\boxed{8}$（D）。问的是指数的积，不是 $u$ 的和。",
-          "textEn": "$st=8$ (D)."
+          "textEn": "$st=\\boxed{8}$ (D). The question asks for the product of the exponents, not the sum of the $u$'s."
         }
       ]
     },
@@ -168,10 +168,22 @@
       "en": "Given: \"If Xiao Ming goes to Kuala Lumpur, then Xiao Wang goes to Penang.\" and \"Xiao Wang did not go to Penang.\" What can be deduced?",
       "zh": "已知：「如果小明去吉隆坡，那么小王去槟城。」「小王没有去槟城。」可以推出：",
       "options": [
-        "Xiao Ming went to Kuala Lumpur",
-        "Xiao Ming did not go to Kuala Lumpur",
-        "Xiao Ming went to Penang",
-        "Xiao Wang went to Kuala Lumpur"
+        {
+          "zh": "小明去了吉隆坡",
+          "en": "Xiao Ming went to Kuala Lumpur"
+        },
+        {
+          "zh": "小明没去吉隆坡",
+          "en": "Xiao Ming did not go to Kuala Lumpur"
+        },
+        {
+          "zh": "小明去了槟城",
+          "en": "Xiao Ming went to Penang"
+        },
+        {
+          "zh": "小王去了吉隆坡",
+          "en": "Xiao Wang went to Kuala Lumpur"
+        }
       ],
       "answer": 1,
       "status": "checked",
@@ -182,19 +194,19 @@
           "label": "形式",
           "labelEn": "Form",
           "text": "记 $p$：去吉隆坡；$q$：去槟城。已知 $p\\Rightarrow q$ 与 $\\lnot q$。",
-          "textEn": "$p\\Rightarrow q$ and $\\lnot q$."
+          "textEn": "Let $p$: Xiao Ming goes to Kuala Lumpur; $q$: Xiao Wang goes to Penang. The premises are $p\\Rightarrow q$ and $\\lnot q$."
         },
         {
           "label": "否定后件",
           "labelEn": "Modus tollens",
           "text": "由 $p\\Rightarrow q$ 与 $\\lnot q$ 只能推出 $\\lnot p$。",
-          "textEn": "Hence $\\lnot p$."
+          "textEn": "From $p\\Rightarrow q$ together with $\\lnot q$, modus tollens gives $\\lnot p$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "小明没有去吉隆坡，即 $\\boxed{\\text{B}}$。由 $q$ 反推 $p$ 是常见的错误。",
-          "textEn": "$\\boxed{\\text{B}}$."
+          "textEn": "So Xiao Ming did not go to Kuala Lumpur, i.e. $\\boxed{\\text{B}}$. Arguing backwards from $q$ to $p$ is the common mistake here."
         }
       ]
     },
@@ -221,19 +233,19 @@
           "label": "内分点",
           "labelEn": "Section formula",
           "text": "$P=\\dfrac{3A+5B}{8}$，$A(a,0)$、$B(0,b)$。",
-          "textEn": "$P=\\dfrac{3A+5B}{8}$."
+          "textEn": "Let $A(a,0)$ and $B(0,b)$. Since $P$ divides $AB$ internally in $5:3$, $P=\\dfrac{3A+5B}{3+5}=\\dfrac{3A+5B}{8}$."
         },
         {
           "label": "解截距",
           "labelEn": "Intercepts",
           "text": "$\\dfrac{3a}{8}=-4\\Rightarrow a=-\\dfrac{32}{3}$；$\\dfrac{5b}{8}=3\\Rightarrow b=\\dfrac{24}{5}$。",
-          "textEn": "$a=-\\dfrac{32}{3}$, $b=\\dfrac{24}{5}$."
+          "textEn": "Matching coordinates: $\\dfrac{3a}{8}=-4$, so $a=-\\dfrac{32}{3}$; and $\\dfrac{5b}{8}=3$, so $b=\\dfrac{24}{5}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\dfrac{x}{a}+\\dfrac{y}{b}=1$ 化简为 $\\boxed{9x-20y+96=0}$（D）。",
-          "textEn": "$9x-20y+96=0$ (D)."
+          "textEn": "From $\\dfrac xa+\\dfrac yb=1$ this simplifies to $\\boxed{9x-20y+96=0}$ (D)."
         }
       ]
     },
@@ -260,19 +272,19 @@
           "label": "化圆",
           "labelEn": "Circle",
           "text": "$(x-5)^{2}+(y+1)^{2}=36$，圆心 $(5,-1)$、$r=6$。",
-          "textEn": "Centre $(5,-1)$, $r=6$."
+          "textEn": "Complete the squares: $(x-5)^{2}+(y+1)^{2}=10+25+1=36$, so the centre is $(5,-1)$ with radius $6$."
         },
         {
           "label": "距离",
           "labelEn": "Distance",
           "text": "$|QO|=\\sqrt{12^{2}+5^{2}}=13$。",
-          "textEn": "$=13$."
+          "textEn": "Distance from $Q(-7,4)$ to the centre: $|QO|=\\sqrt{12^{2}+5^{2}}=13$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "最远 $=13+6=\\boxed{19}$（D）。$13$ 只是到圆心的距离，是选项 C 的陷阱。",
-          "textEn": "$=19$ (D)."
+          "textEn": "The greatest distance is $13+6=\\boxed{19}$ (D). The value $13$ alone is only the distance to the centre — that is option C, the trap."
         }
       ]
     },
@@ -338,19 +350,19 @@
           "label": "不含 6",
           "labelEn": "No 6",
           "text": "从 $0,1,2,3,4,5,7,8$ 取三个：$8\\cdot7\\cdot6-7\\cdot6=294$。",
-          "textEn": "$336-42=294$."
+          "textEn": "Without the card $6$: three cards from $0,1,2,3,4,5,7,8$ give $8\\cdot7\\cdot6-7\\cdot6=336-42=294$ valid three-digit numbers (the subtraction removes those starting with $0$)."
         },
         {
           "label": "含 6",
           "labelEn": "With 6",
           "text": "另两张从其余 8 张取：$C_{2}^{8}\\cdot3!=168$，减去首位为 0 的 $14$ 个，得 $154$；$6$ 可作 $9$，故 $154\\times2=308$。",
-          "textEn": "$154$ arrangements, doubled to $308$."
+          "textEn": "With the card $6$: the other two come from the remaining $8$ cards, giving $C_{2}^{8}\\cdot3!=168$; removing the $14$ starting with $0$ leaves $154$, and since the $6$ may be read as $9$ this doubles to $308$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$294+308=\\boxed{602}$（A）。同一张卡只有一个 $6$，所以 $6$ 与 $9$ 不会同时出现在同一个数里。",
-          "textEn": "$602$ (A)."
+          "textEn": "Total $294+308=\\boxed{602}$ (A). There is only one $6$ card, so a single number can never contain both a $6$ and a $9$."
         }
       ]
     },
@@ -377,19 +389,19 @@
           "label": "标准化",
           "labelEn": "Standardise",
           "text": "$60$、$80$ 各距平均数一个标准差。",
-          "textEn": "$\\pm1$ s.d."
+          "textEn": "Both $60$ and $80$ lie one standard deviation from the mean of $70$, so the required probability is $P(-1<Z<1)$."
         },
         {
           "label": "查表",
           "labelEn": "Table",
           "text": "$P(-1<Z<1)=1-2(0.1587)=0.6826$。",
-          "textEn": "$=0.6826$."
+          "textEn": "From the table $P(Z>1)=0.1587$, so $P(-1<Z<1)=1-2(0.1587)=0.6826$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "约 $\\boxed{68\\%}$（C）。",
-          "textEn": "$\\approx68\\%$ (C)."
+          "textEn": "That is about $\\boxed{68\\%}$ (C)."
         }
       ]
     },
@@ -405,7 +417,10 @@
         "$\\dfrac{\\sqrt3}{2}$",
         "$-\\dfrac{\\sqrt3}{2}$",
         "$\\pm\\dfrac{\\sqrt3}{2}$",
-        "None of the above"
+        {
+          "zh": "以上皆非",
+          "en": "None of the above"
+        }
       ],
       "answer": 1,
       "status": "checked",
@@ -441,9 +456,15 @@
       "en": "The line $(a-2)y=(3a-1)x-1$ does not pass through the second quadrant. Find the range of $a$.",
       "zh": "已知直线 $(a-2)y=(3a-1)x-1$ 不经过第二象限，求 $a$ 的取值范围。",
       "options": [
-        "$a<\\dfrac13$ or $a>2$",
+        {
+          "zh": "$a<\\dfrac13$ 或 $a>2$",
+          "en": "$a<\\dfrac13$ or $a>2$"
+        },
         "$a>2$",
-        "$a<\\dfrac13$ or $a\\ge2$",
+        {
+          "zh": "$a<\\dfrac13$ 或 $a\\ge2$",
+          "en": "$a<\\dfrac13$ or $a\\ge2$"
+        },
         "$a\\ge2$"
       ],
       "answer": 3,
@@ -494,19 +515,19 @@
           "label": "求导",
           "labelEn": "Differentiate",
           "text": "$2x+y+xy'=0\\Rightarrow y'=-\\dfrac{2x+y}{x}$。",
-          "textEn": "$y'=-\\dfrac{2x+y}{x}$."
+          "textEn": "Differentiate implicitly: $2x+y+xy'=0$, so $y'=-\\dfrac{2x+y}{x}$."
         },
         {
           "label": "代点",
           "labelEn": "At the point",
           "text": "$(2,-1)$：$y'=-\\dfrac{4-1}{2}=-\\dfrac32$。",
-          "textEn": "$=-\\dfrac32$."
+          "textEn": "At $(2,-1)$: $y'=-\\dfrac{4-1}{2}=-\\dfrac32$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$y+1=-\\dfrac32(x-2)$，即 $\\boxed{3x+2y-4=0}$（D）。",
-          "textEn": "$3x+2y-4=0$ (D)."
+          "textEn": "$y+1=-\\dfrac32(x-2)$, i.e. $\\boxed{3x+2y-4=0}$ (D)."
         }
       ]
     },
@@ -533,19 +554,19 @@
           "label": "换元",
           "labelEn": "Substitute",
           "text": "$u=f(2x)$，$du=2f'(2x)\\,dx$。",
-          "textEn": "$du=2f'(2x)dx$."
+          "textEn": "Let $u=f(2x)$; then $du=2f'(2x)\\,dx$, so $f'(2x)\\,dx=\\dfrac12du$."
         },
         {
           "label": "积分",
           "labelEn": "Integrate",
           "text": "原式 $=\\dfrac12\\displaystyle\\int\\dfrac{du}{u}=\\dfrac12\\ln|u|+C$。",
-          "textEn": "$=\\dfrac12\\ln|f(2x)|+C$."
+          "textEn": "The integral becomes $\\dfrac12\\displaystyle\\int\\dfrac{du}{u}=\\dfrac12\\ln|u|+C=\\dfrac12\\ln\\left|f(2x)\\right|+C$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{\\dfrac12\\ln\\left|f(2x)\\right|+C}$（A）。",
-          "textEn": "$\\boxed{\\text{A}}$."
+          "textEn": "So the answer is $\\boxed{\\dfrac12\\ln\\left|f(2x)\\right|+C}$ (A)."
         }
       ]
     },

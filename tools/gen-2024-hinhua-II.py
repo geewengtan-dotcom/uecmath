@@ -206,7 +206,7 @@ mcq(14, 4, "ellipse-rectangle", "椭圆中的定值", "A constant product in an 
 mcq(15, 4, "limit-ln", "对数极限", "A limit with a logarithm",
     r"Find $\lim\limits_{x\to2}\dfrac{(x-2)^{2}(2x+1)}{\ln(x^{2}-4x+5)}$.",
     r"求 $\lim\limits_{x\to2}\dfrac{(x-2)^{2}(2x+1)}{\ln(x^{2}-4x+5)}$ 的值。",
-    [r"$0$", r"$5$", r"$10$", r"does not exist / 不存在"], 1,
+    [r"$0$", r"$5$", r"$10$", {"zh": "不存在", "en": "does not exist"}], 1,
     r"换元 $u=x-2$，指数里的式子会变成 $u^{2}+1$，于是分子分母同时出现 $u^{2}$，用 $\ln(1+u^{2})\sim u^{2}$ 一步收掉。",
     r"Put $u=x-2$: the log becomes $\ln(1+u^{2})$, so use $\ln(1+u^{2})\sim u^{2}$ and cancel.",
     [("换元", "Substitute", r"$u=x-2$：分子 $=u^{2}(2u+5)$，分母 $=\ln(u^{2}+1)$。", r"$u^{2}(2u+5)/\ln(1+u^{2})$."),
@@ -416,8 +416,8 @@ p2(26, "6", 8, "p2g", "10%", "range-induction", "函数值域与数学归纳法"
 # ---------------- 试卷二 丙组 解析几何 ----------------
 
 p2(27, "7", 8, "p2c", "10%", "parabola-focal-chord-normal", "抛物线与法线", "A parabola, its focal chord and a normal",
-   r"",
-   r"",
+   r"A conic has parametric equations $x=t^{2}-3$, $y=\sqrt{8}\,t+2$, where $t$ is a parameter.",
+   r"一圆锥曲线的参数方程为 $\begin{cases}x=t^{2}-3\\ y=\sqrt{8}\,t+2\end{cases}$，其中 $t$ 是参数。",
    r"(a)(i) 由 $x=t^{2}-3$ 反解 $t$，平方后得 $(y-2)^{2}=8(x+3)$，是开口向右的抛物线，$4p=8$ 得 $p=2$。(ii) 焦弦的两个端点可以写成 $(\frac{y^{2}}{8}\cdots)$ 的形式，利用「以焦点为端点的弦」的斜率相等消去参数，最后会剩 $(b-a)(ab+2)=0$。(b) 设切点 $(2t,\frac2t)$，写出法线，再要求它过 $(4,4)$。",
    r"(a)(i) Solve $x=t^{2}-3$ for $t$ and square to get $(y-2)^{2}=8(x+3)$; $4p=8$ gives $p=2$. (ii) Equate slopes for the focal chord and factor out $(b-a)$. (b) Let the point be $(2t,\frac2t)$ and force the normal through $(4,4)$.",
    [("(a)(i) 消参", "(a)(i) Eliminate", r"$t=\dfrac{y-2}{\sqrt8}\Rightarrow x+3=\dfrac{(y-2)^{2}}{8}$，即 $(y-2)^{2}=8(x+3)$，抛物线。", r"$(y-2)^{2}=8(x+3)$."),

@@ -302,25 +302,25 @@
           "label": "设模",
           "labelEn": "Let the lengths be",
           "text": "设 $|\\underline b|=k$，则 $|\\underline a|=3k$，$|\\underline a+2\\underline b|=3k$。",
-          "textEn": "$|\\underline b|=k$, $|\\underline a|=3k$, $|\\underline a+2\\underline b|=3k$."
+          "textEn": "Let $|\\underline b|=k$. Then $|\\underline a|=3k$ and $|\\underline a+2\\underline b|=3k$."
         },
         {
           "label": "平方",
           "labelEn": "Square",
           "text": "$|\\underline a|^{2}+4\\,\\underline a\\cdot\\underline b+4|\\underline b|^{2}=9k^{2}$。",
-          "textEn": "$|\\underline a|^{2}+4\\underline a\\cdot\\underline b+4|\\underline b|^{2}=9k^{2}$."
+          "textEn": "Squaring the last equation: $|\\underline a|^{2}+4\\,\\underline a\\cdot\\underline b+4|\\underline b|^{2}=9k^{2}$."
         },
         {
           "label": "代入",
           "labelEn": "Substitute",
           "text": "$9k^{2}+4(3k)(k)\\cos\\theta+4k^{2}=9k^{2}\\Rightarrow12k^{2}\\cos\\theta=-4k^{2}$。",
-          "textEn": "$12k^{2}\\cos\\theta=-4k^{2}$."
+          "textEn": "Substituting the lengths and $\\underline a\\cdot\\underline b=(3k)(k)\\cos\\theta$: $9k^{2}+12k^{2}\\cos\\theta+4k^{2}=9k^{2}$, so $12k^{2}\\cos\\theta=-4k^{2}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\cos\\theta=-\\dfrac13$，$\\boxed{\\text{B}}$。",
-          "textEn": "$\\cos\\theta=-\\frac13$: $\\boxed{\\text{B}}$."
+          "textEn": "Since $k\\neq0$, $\\cos\\theta=-\\dfrac13$, i.e. $\\boxed{\\text{B}}$."
         }
       ]
     },
@@ -601,19 +601,19 @@
           "label": "不变量",
           "labelEn": "Invariant",
           "text": "旋转前后 $OP=O'P'$。",
-          "textEn": "$OP=O'P'$."
+          "textEn": "Rotating the axes does not move the point, so its distance from the origin is unchanged: $OP=O'P'$."
         },
         {
           "label": "列式",
           "labelEn": "Equation",
           "text": "$9+49=22+k^{2}$。",
-          "textEn": "$9+49=22+k^{2}$."
+          "textEn": "Hence $(-3)^{2}+7^{2}=\\left(\\sqrt{22}\\right)^{2}+k^{2}$, i.e. $9+49=22+k^{2}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$k^{2}=36\\Rightarrow k=\\boxed{\\pm6}$（D）。",
-          "textEn": "$k=\\boxed{\\pm6}$ (D)."
+          "textEn": "$k^{2}=36$, so $k=\\boxed{\\pm6}$ (D) — both signs are possible, depending on the angle of rotation."
         }
       ],
       "alt": {
@@ -730,19 +730,19 @@
           "label": "一阶",
           "labelEn": "First",
           "text": "$\\dfrac{dy}{dt}=-e^{-t}$，$\\dfrac{dx}{dt}=e^{t}+e^{-t}$，故 $\\dfrac{dy}{dx}=-\\dfrac{e^{-t}}{e^{t}+e^{-t}}=-\\dfrac{1}{e^{2t}+1}$。",
-          "textEn": "$\\frac{dy}{dx}=-\\frac{1}{e^{2t}+1}$."
+          "textEn": "$\\dfrac{dy}{dt}=-e^{-t}$ and $\\dfrac{dx}{dt}=e^{t}+e^{-t}$, so $\\dfrac{dy}{dx}=\\dfrac{-e^{-t}}{e^{t}+e^{-t}}=-\\dfrac{1}{e^{2t}+1}$."
         },
         {
           "label": "再求导",
           "labelEn": "Again",
           "text": "$\\dfrac{d}{dt}\\left(\\dfrac{dy}{dx}\\right)=\\dfrac{2e^{2t}}{\\left(e^{2t}+1\\right)^{2}}$。",
-          "textEn": "$\\frac{d}{dt}\\left(\\frac{dy}{dx}\\right)=\\frac{2e^{2t}}{(e^{2t}+1)^{2}}$."
+          "textEn": "Differentiate that with respect to $t$: $\\dfrac{d}{dt}\\left(\\dfrac{dy}{dx}\\right)=\\dfrac{2e^{2t}}{\\left(e^{2t}+1\\right)^{2}}$."
         },
         {
           "label": "相除",
           "labelEn": "Divide",
           "text": "$\\dfrac{d^{2}y}{dx^{2}}=\\dfrac{2e^{2t}}{\\left(e^{2t}+1\\right)^{2}}\\cdot\\dfrac{1}{e^{t}+e^{-t}}=\\dfrac{2}{\\left(e^{t}+e^{-t}\\right)^{3}}$。",
-          "textEn": "$=\\frac{2}{(e^{t}+e^{-t})^{3}}$."
+          "textEn": "Divide by $\\dfrac{dx}{dt}=e^{t}+e^{-t}$: $\\dfrac{d^{2}y}{dx^{2}}=\\dfrac{2e^{2t}}{\\left(e^{2t}+1\\right)^{2}}\\cdot\\dfrac{1}{e^{t}+e^{-t}}=\\dfrac{2}{\\left(e^{t}+e^{-t}\\right)^{3}}$."
         },
         {
           "label": "答案",
@@ -775,13 +775,13 @@
           "label": "定 a",
           "labelEn": "Find a",
           "text": "洛必达：$\\lim\\dfrac{2x-a}{1}=6-a=10\\Rightarrow a=-4$。",
-          "textEn": "$6-a=10\\Rightarrow a=-4$."
+          "textEn": "The limit is finite while the denominator tends to $0$, so the numerator must also vanish at $x=3$; the quotient is a $\\dfrac00$ form and L'Hôpital applies: $\\lim\\dfrac{2x-a}{1}=6-a=10$, giving $a=-4$."
         },
         {
           "label": "定 b",
           "labelEn": "Find b",
           "text": "分子在 $x=3$ 为零：$9+12+b=0\\Rightarrow b=-21$。",
-          "textEn": "$9+12+b=0\\Rightarrow b=-21$."
+          "textEn": "For the numerator to vanish at $x=3$: $9-3a+b=0$, i.e. $9+12+b=0$, so $b=-21$."
         },
         {
           "label": "答案",
@@ -814,25 +814,25 @@
           "label": "拆分",
           "labelEn": "Split",
           "text": "$\\displaystyle\\int\\dfrac{2x}{x^{2}+4}dx-\\int\\dfrac{1}{x^{2}+4}dx$。",
-          "textEn": "$\\int\\frac{2x}{x^{2}+4}dx-\\int\\frac{1}{x^{2}+4}dx$."
+          "textEn": "Split into two standard integrals: $\\displaystyle\\int\\dfrac{2x-1}{x^{2}+4}dx=\\int\\dfrac{2x}{x^{2}+4}dx-\\int\\dfrac{1}{x^{2}+4}dx$."
         },
         {
           "label": "第一项",
           "labelEn": "First",
           "text": "$=\\ln\\left(x^{2}+4\\right)$（$x^{2}+4>0$，绝对值可省）。",
-          "textEn": "$=\\ln(x^{2}+4)$."
+          "textEn": "The first piece is a log form: $\\displaystyle\\int\\dfrac{2x}{x^{2}+4}dx=\\ln\\left(x^{2}+4\\right)$ — no modulus needed, since $x^{2}+4>0$."
         },
         {
           "label": "第二项",
           "labelEn": "Second",
           "text": "$x=2u$：$\\displaystyle\\int\\dfrac{dx}{x^{2}+4}=\\dfrac12\\tan^{-1}\\dfrac x2$。",
-          "textEn": "$\\frac12\\tan^{-1}\\frac x2$."
+          "textEn": "For the second, substitute $x=2u$: $\\displaystyle\\int\\dfrac{dx}{x^{2}+4}=\\dfrac12\\tan^{-1}\\dfrac x2$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{\\ln\\left|x^{2}+4\\right|-\\dfrac12\\tan^{-1}\\dfrac x2+C}$（C）。",
-          "textEn": "$\\boxed{\\text{C}}$."
+          "textEn": "So the answer is $\\boxed{\\ln\\left(x^{2}+4\\right)-\\dfrac12\\tan^{-1}\\dfrac x2+C}$ (C)."
         }
       ],
       "alt": {
@@ -926,31 +926,31 @@
           "label": "(a) 左式",
           "labelEn": "(a) Left side",
           "text": "$\\sec2x+\\tan2x=\\dfrac{1+\\sin2x}{\\cos2x}=\\dfrac{(\\sin x+\\cos x)^{2}}{(\\cos x-\\sin x)(\\cos x+\\sin x)}=\\dfrac{1+\\tan x}{1-\\tan x}=\\tan\\left(\\dfrac\\pi4+x\\right)$。",
-          "textEn": "$\\frac{1+\\sin2x}{\\cos2x}=\\frac{1+\\tan x}{1-\\tan x}=\\tan\\left(\\frac\\pi4+x\\right)$."
+          "textEn": "Put the left side over one denominator: $\\sec2x+\\tan2x=\\dfrac{1+\\sin2x}{\\cos2x}=\\dfrac{(\\sin x+\\cos x)^{2}}{(\\cos x-\\sin x)(\\cos x+\\sin x)}=\\dfrac{\\cos x+\\sin x}{\\cos x-\\sin x}=\\dfrac{1+\\tan x}{1-\\tan x}=\\tan\\left(\\dfrac\\pi4+x\\right)$."
         },
         {
           "label": "(a) 方程",
           "labelEn": "(a) Equation",
           "text": "原方程即 $\\tan\\left(\\frac\\pi4+x\\right)=\\sin\\left(\\frac\\pi4+x\\right)$，故 $\\sin\\left(\\frac\\pi4+x\\right)=0$ 或 $\\cos\\left(\\frac\\pi4+x\\right)=1$。",
-          "textEn": "$\\sin\\left(\\frac\\pi4+x\\right)=0$ or $\\cos\\left(\\frac\\pi4+x\\right)=1$."
+          "textEn": "The equation becomes $\\tan\\left(\\dfrac\\pi4+x\\right)=\\sin\\left(\\dfrac\\pi4+x\\right)$, so either $\\sin\\left(\\dfrac\\pi4+x\\right)=0$, or, after dividing it out, $\\cos\\left(\\dfrac\\pi4+x\\right)=1$."
         },
         {
           "label": "(a) 答案",
           "labelEn": "(a) Answer",
           "text": "$x=n\\pi-\\dfrac\\pi4$ 或 $x=2n\\pi-\\dfrac\\pi4$，$n\\in\\mathbb{Z}$。",
-          "textEn": "$x=n\\pi-\\frac\\pi4$ or $x=2n\\pi-\\frac\\pi4$, $n\\in\\mathbb{Z}$."
+          "textEn": "Thus $x=n\\pi-\\dfrac\\pi4$ or $x=2n\\pi-\\dfrac\\pi4$, $n\\in\\mathbb{Z}$."
         },
         {
           "label": "(b) 高",
           "labelEn": "(b) Height",
           "text": "底面中线 $CM=\\sqrt3$，$CO=\\frac{2\\sqrt3}{3}$，$DO=\\sqrt{4-\\frac43}=\\sqrt{\\frac83}\\approx\\boxed{1.63}$ m。",
-          "textEn": "$DO=\\sqrt{\\frac83}\\approx\\boxed{1.63}$ m."
+          "textEn": "The centroid divides each median in the ratio $2:1$. The median of the equilateral base is $CM=\\sqrt3$, so $CO=\\dfrac{2\\sqrt3}{3}$, and $DO=\\sqrt{2^{2}-\\dfrac43}=\\sqrt{\\dfrac83}\\approx\\boxed{1.63}$ m."
         },
         {
           "label": "(b) 二面角",
           "labelEn": "(b) Dihedral angle",
           "text": "$AN=CN=\\sqrt3$，$AC=2$，$\\cos\\angle ANC=\\frac{3+3-4}{2\\cdot3}=\\frac13$，故 $\\angle ANC\\approx\\boxed{70.53^{\\circ}}$。",
-          "textEn": "$\\cos\\angle ANC=\\frac13$, so $\\angle ANC\\approx\\boxed{70.53^\\circ}$."
+          "textEn": "Let $N$ be the midpoint of $BD$. Then $AN=CN=\\sqrt3$ (heights of the equilateral faces) with $AC=2$, so $\\cos\\angle ANC=\\dfrac{3+3-4}{2\\cdot3}=\\dfrac13$ and $\\angle ANC\\approx\\boxed{70.53^{\\circ}}$."
         }
       ]
     },
@@ -1005,37 +1005,37 @@
           "label": "(a) 取正切",
           "labelEn": "(a) Take tan",
           "text": "$\\dfrac{x+(1-x)}{1-x(1-x)}=\\dfrac{2\\sqrt{x-x^{2}}}{1-(x-x^{2})}\\Rightarrow1=2\\sqrt{x-x^{2}}$。",
-          "textEn": "$1=2\\sqrt{x-x^{2}}$."
+          "textEn": "Take the tangent of both sides, using $\\tan^{-1}p+\\tan^{-1}q=\\tan^{-1}\\dfrac{p+q}{1-pq}$: $\\dfrac{x+(1-x)}{1-x(1-x)}=\\dfrac{2\\sqrt{x-x^{2}}}{1-(x-x^{2})}$, which reduces to $1=2\\sqrt{x-x^{2}}$."
         },
         {
           "label": "(a) 解",
           "labelEn": "(a) Solve",
           "text": "$4x^{2}-4x+1=0\\Rightarrow(2x-1)^{2}=0$。",
-          "textEn": "$(2x-1)^{2}=0$."
+          "textEn": "Squaring: $4x^{2}-4x+1=0$, i.e. $(2x-1)^{2}=0$."
         },
         {
           "label": "(a) 答案",
           "labelEn": "(a) Answer",
           "text": "$x=\\boxed{\\dfrac12}$（代回检验成立）。",
-          "textEn": "$x=\\boxed{\\frac12}$."
+          "textEn": "So $x=\\boxed{\\dfrac12}$; substituting back confirms both sides agree."
         },
         {
           "label": "(b)(i)",
           "labelEn": "(b)(i)",
           "text": "$BC^{2}=17.89^{2}+35.78^{2}-2(17.89)(35.78)\\cos36.87^{\\circ}\\Rightarrow BC\\approx\\boxed{24}$ m。",
-          "textEn": "$BC\\approx\\boxed{24}$ m."
+          "textEn": "By the cosine rule, $BC^{2}=17.89^{2}+35.78^{2}-2(17.89)(35.78)\\cos36.87^{\\circ}$, giving $BC\\approx\\boxed{24}$ m."
         },
         {
           "label": "(b)(ii)",
           "labelEn": "(b)(ii)",
           "text": "$\\dfrac{24}{\\sin36.87^{\\circ}}=2R\\Rightarrow R\\approx\\boxed{20}$ m。",
-          "textEn": "$R\\approx\\boxed{20}$ m."
+          "textEn": "The three points lie on the circle of maximum range, so $\\dfrac{24}{\\sin36.87^{\\circ}}=2R$ and $R\\approx\\boxed{20}$ m."
         },
         {
           "label": "(b)(iii)",
           "labelEn": "(b)(iii)",
           "text": "$P=\\dfrac{\\pi(20)^{2}}{100\\times60}\\approx\\boxed{0.2094}$。",
-          "textEn": "$P\\approx\\boxed{0.2094}$."
+          "textEn": "$P=\\dfrac{\\pi(20)^{2}}{100\\times60}=\\dfrac{400\\pi}{6000}\\approx\\boxed{0.2094}$."
         }
       ]
     },
@@ -1293,37 +1293,37 @@
           "label": "(a) 定 c",
           "labelEn": "(a) c",
           "text": "$2c=4\\Rightarrow c=2$；又 $|AF_{1}|=4$ 且 $|AF_{1}|=\\sqrt{b^{2}+c^{2}}$，故 $b^{2}=16-4=12$。",
-          "textEn": "$c=2$, $b^{2}=12$."
+          "textEn": "$\\triangle AF_{1}F_{2}$ is equilateral with side $4$, so $2c=4$ and $c=2$. Also $|AF_{1}|=4$ and $|AF_{1}|=\\sqrt{b^{2}+c^{2}}$, so $b^{2}=16-4=12$."
         },
         {
           "label": "(a) 定 a",
           "labelEn": "(a) a",
           "text": "$c^{2}=a^{2}-b^{2}\\Rightarrow4=a^{2}-12\\Rightarrow a=4$。",
-          "textEn": "$a=4$."
+          "textEn": "From $c^{2}=a^{2}-b^{2}$: $4=a^{2}-12$, so $a=4$ (the ellipse has $a>b$)."
         },
         {
           "label": "(a) 答案",
           "labelEn": "(a) Answer",
           "text": "正焦弦 $=\\dfrac{2b^{2}}{a}=\\dfrac{24}{4}=\\boxed{6}$。",
-          "textEn": "$\\frac{2b^{2}}{a}=\\boxed{6}$."
+          "textEn": "The latus rectum is $\\dfrac{2b^{2}}{a}=\\dfrac{24}{4}=\\boxed{6}$."
         },
         {
           "label": "(b)(i)",
           "labelEn": "(b)(i)",
           "text": "设 $(x+2y)(x-2y)=c$，代 $(-5,2)$：$(-1)(-9)=9$，故 $\\boxed{x^{2}-4y^{2}=9}$。",
-          "textEn": "$\\boxed{x^{2}-4y^{2}=9}$."
+          "textEn": "With asymptotes $y=\\pm\\dfrac x2$, write the hyperbola as $(x+2y)(x-2y)=c$. Substituting $(-5,2)$ gives $(-1)(-9)=9$, so $\\boxed{x^{2}-4y^{2}=9}$."
         },
         {
           "label": "(b)(ii)",
           "labelEn": "(b)(ii)",
           "text": "$y=-2x+c$ 代入得 $15x^{2}-16cx+4c^{2}+9=0$，$\\Delta=0\\Rightarrow4c^{2}=135$。",
-          "textEn": "$\\Delta=0\\Rightarrow4c^{2}=135$."
+          "textEn": "A tangent parallel to $2x+y=5$ has the form $y=-2x+c$. Substituting into the hyperbola gives $15x^{2}-16cx+4c^{2}+9=0$; tangency means $\\Delta=0$, i.e. $256c^{2}-60(4c^{2}+9)=0$, so $4c^{2}=135$."
         },
         {
           "label": "(b)(ii) 答案",
           "labelEn": "(b)(ii) Answer",
           "text": "$y=-2x\\pm\\dfrac{3\\sqrt{15}}{2}$。",
-          "textEn": "$y=-2x\\pm\\frac{3\\sqrt{15}}{2}$."
+          "textEn": "Hence $c=\\pm\\dfrac{3\\sqrt{15}}{2}$ and the tangents are $y=-2x\\pm\\dfrac{3\\sqrt{15}}{2}$."
         }
       ]
     },
@@ -1530,37 +1530,37 @@
           "label": "(a) 函数值",
           "labelEn": "(a) Values",
           "text": "$y_{0}=2$，$y_{1}=1.9720$，$y_{2}=1.8856$，$y_{3}=1.7321$，$y_{4}=1.4907$，$y_{5}=1.1055$，$y_{6}=0$。",
-          "textEn": "$2,\\ 1.9720,\\ 1.8856,\\ 1.7321,\\ 1.4907,\\ 1.1055,\\ 0$."
+          "textEn": "With six strips on $[0,2]$, $h=\\dfrac13$. Evaluating $y=\\sqrt{4-x^{2}}$ gives $y_{0}=2$, $y_{1}=1.9720$, $y_{2}=1.8856$, $y_{3}=1.7321$, $y_{4}=1.4907$, $y_{5}=1.1055$, $y_{6}=0$."
         },
         {
           "label": "(a) 梯形法",
           "labelEn": "(a) Trapezoidal",
           "text": "$A\\approx\\dfrac{1/3}{2}\\left[2+0+2(1.9720+1.8856+1.7321+1.4907+1.1055)\\right]$。",
-          "textEn": "$A\\approx\\frac{1/3}{2}\\left[2+2(8.1859)\\right]$."
+          "textEn": "Trapezoidal rule: $A\\approx\\dfrac{1/3}{2}\\left[2+0+2(1.9720+1.8856+1.7321+1.4907+1.1055)\\right]=\\dfrac{1/3}{2}\\left[2+2(8.1859)\\right]$."
         },
         {
           "label": "(a) 答案",
           "labelEn": "(a) Answer",
           "text": "$\\approx\\boxed{3.062}$（与实际 $\\pi\\approx3.142$ 相比偏小，梯形法内接）。",
-          "textEn": "$\\approx\\boxed{3.062}$."
+          "textEn": "$A\\approx\\boxed{3.062}$. It falls short of the true quarter-circle area $\\pi\\approx3.142$ because the chords lie inside the arc."
         },
         {
           "label": "(b) 交点",
           "labelEn": "(b) Intersection",
           "text": "$\\sqrt3\\sin\\theta=\\cos\\theta\\Rightarrow\\tan\\theta=\\sqrt3\\Rightarrow\\theta=\\dfrac\\pi3$。",
-          "textEn": "$\\theta=\\frac\\pi3$."
+          "textEn": "At the intersection $\\sqrt3\\sin\\theta=3\\cos\\theta$, so $\\tan\\theta=\\sqrt3$ and $\\theta=\\dfrac\\pi3$."
         },
         {
           "label": "(b) 列式",
           "labelEn": "(b) Set up",
           "text": "$A=\\dfrac12\\displaystyle\\int_{0}^{\\pi/3}3\\sin^{2}\\theta\\,d\\theta+\\dfrac12\\int_{\\pi/3}^{\\pi/2}9\\cos^{2}\\theta\\,d\\theta$。",
-          "textEn": "$A=\\frac12\\int_0^{\\pi/3}3\\sin^2\\theta\\,d\\theta+\\frac12\\int_{\\pi/3}^{\\pi/2}9\\cos^2\\theta\\,d\\theta$."
+          "textEn": "Split the region at the intersection: $A=\\dfrac12\\displaystyle\\int_{0}^{\\pi/3}3\\sin^{2}\\theta\\,d\\theta+\\dfrac12\\int_{\\pi/3}^{\\pi/2}9\\cos^{2}\\theta\\,d\\theta$."
         },
         {
           "label": "(b) 答案",
           "labelEn": "(b) Answer",
           "text": "$=\\dfrac{5\\pi}{8}-\\dfrac{3\\sqrt3}{4}\\approx\\boxed{0.665}$。",
-          "textEn": "$=\\frac{5\\pi}{8}-\\frac{3\\sqrt3}{4}\\approx\\boxed{0.665}$."
+          "textEn": "Using $\\sin^{2}\\theta=\\dfrac{1-\\cos2\\theta}{2}$ and $\\cos^{2}\\theta=\\dfrac{1+\\cos2\\theta}{2}$ gives $A=\\dfrac{5\\pi}{8}-\\dfrac{3\\sqrt3}{4}\\approx\\boxed{0.665}$."
         }
       ]
     },

@@ -270,19 +270,19 @@
           "label": "通项",
           "labelEn": "General term",
           "text": "$T_{r+1}={}_{9}C_{r}\\,4^{9-r}(-3)^{r}x^{9-3r}$。",
-          "textEn": "$T_{r+1}={}_{9}C_{r}4^{9-r}(-3)^{r}x^{9-3r}$."
+          "textEn": "General term: $T_{r+1}={}_{9}C_{r}(4x)^{9-r}\\left(-\\dfrac{3}{x^{2}}\\right)^{r}={}_{9}C_{r}4^{9-r}(-3)^{r}x^{9-3r}$."
         },
         {
           "label": "定 $r$",
           "labelEn": "Find $r$",
           "text": "$9-3r=0\\Rightarrow r=3$。",
-          "textEn": "$9-3r=0$ gives $r=3$."
+          "textEn": "For a constant term the power of $x$ must vanish: $9-3r=0$, so $r=3$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$T_{4}={}_{9}C_{3}4^{6}(-3)^{3}=\\boxed{-{}_{9}C_{3}4^{6}\\times3^{3}}$（A）。$r$ 为奇数时整体带负号。",
-          "textEn": "$T_{4}=-{}_{9}C_{3}4^{6}3^{3}$: $\\boxed{\\text{A}}$."
+          "textEn": "$T_{4}={}_{9}C_{3}4^{6}(-3)^{3}=-\\;{}_{9}C_{3}4^{6}\\times3^{3}$, i.e. $\\boxed{\\text{A}}$ — an odd $r$ makes the whole term negative."
         }
       ]
     },
@@ -459,19 +459,19 @@
           "label": "求 $\\theta$",
           "labelEn": "Find $\\theta$",
           "text": "$12\\theta=4\\pi\\Rightarrow\\theta=\\dfrac{\\pi}{3}$。",
-          "textEn": "$12\\theta=4\\pi$, so $\\theta=\\dfrac{\\pi}{3}$."
+          "textEn": "The difference of the two arc lengths equals $AC\\cdot\\theta$: $10\\pi-6\\pi=12\\theta$, so $12\\theta=4\\pi$ and $\\theta=\\dfrac{\\pi}{3}$."
         },
         {
           "label": "求半径",
           "labelEn": "Radii",
           "text": "$r=\\dfrac{6\\pi}{\\pi/3}=18$，外圆 $R=30$。",
-          "textEn": "$r=18$, $R=30$."
+          "textEn": "From $r\\theta=6\\pi$: $r=\\dfrac{6\\pi}{\\pi/3}=18$ cm, and the outer radius is $R=18+12=30$ cm."
         },
         {
           "label": "面积",
           "labelEn": "Area",
           "text": "$\\dfrac12\\theta(R^{2}-r^{2})=\\dfrac12\\cdot\\dfrac{\\pi}{3}(900-324)=96\\pi$，即 $\\boxed{96\\pi}$（C）。",
-          "textEn": "$\\dfrac12\\theta(R^{2}-r^{2})=96\\pi$: $\\boxed{\\text{C}}$."
+          "textEn": "The area between the arcs is $\\dfrac12\\theta\\left(R^{2}-r^{2}\\right)=\\dfrac12\\cdot\\dfrac{\\pi}{3}(900-324)=96\\pi$, i.e. $\\boxed{96\\pi}$ (C)."
         }
       ],
       "alt": {
@@ -543,13 +543,13 @@
           "label": "到圆心",
           "labelEn": "To centre",
           "text": "$d=\\sqrt{(7-2)^{2}+(9+3)^{2}}=\\sqrt{25+144}=13$。",
-          "textEn": "$d=\\sqrt{25+144}=13$."
+          "textEn": "The centre is $(2,-3)$ with radius $5$. Distance from $(7,9)$ to the centre: $d=\\sqrt{(7-2)^{2}+(9+3)^{2}}=\\sqrt{25+144}=13$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$13-5=\\boxed{8}$（C）。（最长距离是 $13+5=18$，不是本题所问。）",
-          "textEn": "$13-5=8$: $\\boxed{\\text{C}}$."
+          "textEn": "The shortest distance is $13-5=\\boxed{8}$ (C). (The longest would be $13+5=18$, which is not what is asked.)"
         }
       ]
     },
@@ -665,7 +665,10 @@
         "$\\dfrac16$",
         "$\\dfrac13$",
         "$0$",
-        "极限不存在 / does not exist"
+        {
+          "zh": "极限不存在",
+          "en": "does not exist"
+        }
       ],
       "answer": 1,
       "status": "checked",
@@ -676,13 +679,13 @@
           "label": "有理化",
           "labelEn": "Rationalise",
           "text": "$\\dfrac{2x+1-9}{(x-4)(\\sqrt{2x+1}+3)}=\\dfrac{2(x-4)}{(x-4)(\\sqrt{2x+1}+3)}=\\dfrac{2}{\\sqrt{2x+1}+3}$。",
-          "textEn": "$\\dfrac{2(x-4)}{(x-4)(\\sqrt{2x+1}+3)}=\\dfrac{2}{\\sqrt{2x+1}+3}$."
+          "textEn": "Multiply by the conjugate: $\\dfrac{2x+1-9}{(x-4)\\left(\\sqrt{2x+1}+3\\right)}=\\dfrac{2(x-4)}{(x-4)\\left(\\sqrt{2x+1}+3\\right)}=\\dfrac{2}{\\sqrt{2x+1}+3}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$x\\to4$ 时 $=\\dfrac{2}{3+3}=\\boxed{\\dfrac13}$（B）。",
-          "textEn": "$\\dfrac{2}{6}=\\dfrac13$: $\\boxed{\\text{B}}$."
+          "textEn": "Letting $x\\to4$: $\\dfrac{2}{3+3}=\\boxed{\\dfrac13}$ (B)."
         }
       ],
       "alt": {
@@ -1081,19 +1084,19 @@
           "label": "(a)",
           "labelEn": "(a)",
           "text": "$-3<x<3$；第二式整理得 $x^{2}+x-2>0\\Rightarrow(x+2)(x-1)>0\\Rightarrow x<-2$ 或 $x>1$。取交：$\\boxed{(-3,-2)\\cup(1,3)}$。",
-          "textEn": "$-3<x<3$ with $x<-2$ or $x>1$: $\\boxed{(-3,-2)\\cup(1,3)}$."
+          "textEn": "$x^{2}<9$ gives $-3<x<3$; the second inequality rearranges to $x^{2}+x-2>0$, i.e. $(x+2)(x-1)>0$, so $x<-2$ or $x>1$. Intersecting: $\\boxed{(-3,-2)\\cup(1,3)}$."
         },
         {
           "label": "(b)",
           "labelEn": "(b)",
           "text": "$A=\\begin{pmatrix}6&1\\\\17&3\\end{pmatrix}$，$\\det A=1$，$A^{-1}=\\begin{pmatrix}3&-1\\\\-17&6\\end{pmatrix}$。$\\dbinom{x}{y}=A^{-1}\\dbinom{11}{31}=\\dbinom{33-31}{-187+186}=\\dbinom{2}{-1}$，即 $\\boxed{x=2,\\ y=-1}$。",
-          "textEn": "$\\dbinom{x}{y}=\\begin{pmatrix}3&-1\\\\-17&6\\end{pmatrix}\\dbinom{11}{31}=\\dbinom{2}{-1}$."
+          "textEn": "$A=\\begin{pmatrix}6&1\\\\17&3\\end{pmatrix}$ has $\\det A=18-17=1$, so $A^{-1}=\\begin{pmatrix}3&-1\\\\-17&6\\end{pmatrix}$. Then $\\dbinom xy=A^{-1}\\dbinom{11}{31}=\\dbinom{33-31}{-187+186}=\\dbinom{2}{-1}$, i.e. $\\boxed{x=2,\\ y=-1}$."
         },
         {
           "label": "(c)",
           "labelEn": "(c)",
           "text": "$\\sqrt{7-4\\sqrt3}=\\sqrt{(2-\\sqrt3)^{2}}=2-\\sqrt3$（正数）。故原式 $=\\dfrac{\\sqrt6}{2-\\sqrt3}=\\sqrt6(2+\\sqrt3)=\\boxed{2\\sqrt6+3\\sqrt2}$。",
-          "textEn": "$=\\sqrt6(2+\\sqrt3)=2\\sqrt6+3\\sqrt2$."
+          "textEn": "$\\sqrt{7-4\\sqrt3}=\\sqrt{(2-\\sqrt3)^{2}}=2-\\sqrt3$ (positive). Hence $\\dfrac{\\sqrt6}{2-\\sqrt3}=\\sqrt6\\left(2+\\sqrt3\\right)=\\boxed{2\\sqrt6+3\\sqrt2}$."
         }
       ]
     },
@@ -1265,25 +1268,25 @@
           "label": "(a)",
           "labelEn": "(a)",
           "text": "男生圆排列 $4!=24$；5 个空隙放 4 个女生 $={}_{5}P_{4}=120$。共 $24\\times120=\\boxed{2880}$。",
-          "textEn": "$4!\\times{}_{5}P_{4}=24\\times120=2880$."
+          "textEn": "Seat the boys first: $(5-1)!=4!=24$ circular arrangements. The $4$ girls go into $4$ of the $5$ gaps, order mattering: ${}_{5}P_{4}=120$. Total $=24\\times120=\\boxed{2880}$."
         },
         {
           "label": "(b)",
           "labelEn": "(b)",
           "text": "RM1 的有 74 个。$E=\\dfrac{1(1000)+5(100)+20(10)+74(1)}{100}=\\dfrac{1774}{100}=\\boxed{\\text{RM}17.74}$。",
-          "textEn": "$E=\\dfrac{1774}{100}=\\text{RM}17.74$."
+          "textEn": "There are $100-1-5-20=74$ prizes of RM1, so $E=\\dfrac{1(1000)+5(100)+20(10)+74(1)}{100}=\\dfrac{1774}{100}=\\boxed{\\text{RM}17.74}$."
         },
         {
           "label": "(c)(i)",
           "labelEn": "(c)(i)",
           "text": "$\\sum fx=2(57)+3(62)+15(67)+10(72)+7(77)+9(82)+4(87)=3650$，$\\bar x=\\dfrac{3650}{50}=\\boxed{73.00}$。",
-          "textEn": "$\\bar x=3650/50=73.00$."
+          "textEn": "Taking class mid-points $57,62,67,72,77,82,87$: $\\sum fx=114+186+1005+720+539+738+348=3650$, so $\\bar x=\\dfrac{3650}{50}=\\boxed{73.00}$."
         },
         {
           "label": "(c)(ii)",
           "labelEn": "(c)(ii)",
           "text": "用偏差平方：$\\sum f(x-\\bar x)^{2}=3050$，方差 $=\\dfrac{3050}{50}=61$，标准差 $=\\sqrt{61}\\approx\\boxed{7.81}$。",
-          "textEn": "Variance $=3050/50=61$, s.d. $=\\sqrt{61}\\approx7.81$."
+          "textEn": "Using squared deviations, $\\sum f(x-\\bar x)^{2}=3050$, so the variance is $\\dfrac{3050}{50}=61$ and the standard deviation is $\\sqrt{61}\\approx\\boxed{7.81}$."
         }
       ]
     },
@@ -1320,19 +1323,19 @@
           "label": "(a)",
           "labelEn": "(a)",
           "text": "$y'=6x-6=6\\Rightarrow x=2$，$y=12-12+2=2$，故 $P(2,2)$。法线斜率 $=-\\dfrac16$：$y-2=-\\dfrac16(x-2)$，即 $\\boxed{x+6y-14=0}$。",
-          "textEn": "$P(2,2)$; normal: $x+6y-14=0$."
+          "textEn": "$y'=6x-6=6$ gives $x=2$, and $y=12-12+2=2$, so $P(2,2)$. The normal has gradient $-\\dfrac16$: $y-2=-\\dfrac16(x-2)$, i.e. $\\boxed{x+6y-14=0}$."
         },
         {
           "label": "(b) 证明",
           "labelEn": "(b) Proof",
           "text": "$y'=\\sqrt{4+2x^{2}}+\\dfrac{2x^{2}}{\\sqrt{4+2x^{2}}}=\\dfrac{4+2x^{2}+2x^{2}}{\\sqrt{4+2x^{2}}}=\\dfrac{4(1+x^{2})}{\\sqrt{4+2x^{2}}}$。",
-          "textEn": "$y'=\\dfrac{4+4x^{2}}{\\sqrt{4+2x^{2}}}$."
+          "textEn": "By the product rule, $y'=\\sqrt{4+2x^{2}}+x\\cdot\\dfrac{2x}{\\sqrt{4+2x^{2}}}=\\dfrac{4+2x^{2}+2x^{2}}{\\sqrt{4+2x^{2}}}=\\dfrac{4\\left(1+x^{2}\\right)}{\\sqrt{4+2x^{2}}}$."
         },
         {
           "label": "(b) 积分",
           "labelEn": "(b) Integral",
           "text": "由证明得 $\\dfrac{1+x^{2}}{\\sqrt{4+2x^{2}}}=\\dfrac14 y'$，故原式 $=\\dfrac14\\left[x\\sqrt{4+2x^{2}}\\right]_{0}^{4}=\\dfrac14\\left(4\\sqrt{36}-0\\right)=\\boxed{6}$。",
-          "textEn": "$\\dfrac14\\left[4\\sqrt{36}\\right]=6$."
+          "textEn": "The proof shows $\\dfrac{1+x^{2}}{\\sqrt{4+2x^{2}}}=\\dfrac14y'$, so the integral is $\\dfrac14\\left[x\\sqrt{4+2x^{2}}\\right]_{0}^{4}=\\dfrac14\\left(4\\sqrt{36}-0\\right)=\\boxed{6}$."
         }
       ]
     },

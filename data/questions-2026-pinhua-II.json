@@ -866,25 +866,25 @@
      "label": "代换",
      "labelEn": "Substitute",
      "text": "$x=\\sin\\theta$，$dx=\\cos\\theta\\,d\\theta$，$\\sqrt{1-x^2}=\\cos\\theta$。",
-     "textEn": "$x=\\sin\\theta$, $\\sqrt{1-x^2}=\\cos\\theta$."
+     "textEn": "Substitute $x=\\sin\\theta$, so $dx=\\cos\\theta\\,d\\theta$ and $\\sqrt{1-x^{2}}=\\cos\\theta$."
     },
     {
      "label": "化简",
      "labelEn": "Simplify",
      "text": "$\\displaystyle\\int\\frac{(\\sin\\theta+2)\\cos\\theta}{\\sin^2\\theta\\cos\\theta}d\\theta=\\int\\left(\\csc\\theta+2\\csc^2\\theta\\right)d\\theta$。",
-     "textEn": "$=\\displaystyle\\int\\left(\\csc\\theta+2\\csc^2\\theta\\right)d\\theta$."
+     "textEn": "The integrand becomes $\\dfrac{(\\sin\\theta+2)\\cos\\theta}{\\sin^{2}\\theta\\cos\\theta}=\\csc\\theta+2\\csc^{2}\\theta$."
     },
     {
      "label": "积分",
      "labelEn": "Integrate",
      "text": "$=\\ln\\left|\\csc\\theta-\\cot\\theta\\right|-2\\cot\\theta+C$。",
-     "textEn": "$=\\ln\\left|\\csc\\theta-\\cot\\theta\\right|-2\\cot\\theta+C$."
+     "textEn": "Integrating: $\\ln\\left|\\csc\\theta-\\cot\\theta\\right|-2\\cot\\theta+C$."
     },
     {
      "label": "回代",
      "labelEn": "Back-substitute",
      "text": "$\\csc\\theta=\\dfrac1x$，$\\cot\\theta=\\dfrac{\\sqrt{1-x^2}}{x}$，故 $\\boxed{\\ln\\left|\\dfrac{1-\\sqrt{1-x^2}}{x}\\right|-\\dfrac{2\\sqrt{1-x^2}}{x}+C}$。",
-     "textEn": "$\\boxed{\\ln\\left|\\dfrac{1-\\sqrt{1-x^2}}{x}\\right|-\\dfrac{2\\sqrt{1-x^2}}{x}+C}$."
+     "textEn": "Since $\\csc\\theta=\\dfrac1x$ and $\\cot\\theta=\\dfrac{\\sqrt{1-x^{2}}}{x}$, the answer is $\\boxed{\\ln\\left|\\dfrac{1-\\sqrt{1-x^{2}}}{x}\\right|-\\dfrac{2\\sqrt{1-x^{2}}}{x}+C}$."
     }
    ]
   },
@@ -968,13 +968,13 @@
      "label": "(a) 静止时刻",
      "labelEn": "(a) Rest",
      "text": "$\\sin t=0\\Rightarrow t=\\pi$（$t>0$ 的第一个解）。",
-     "textEn": "$t=\\pi$."
+     "textEn": "At rest means $v=0$: $e^{t}\\sin t=0$ with $e^{t}>0$, so $\\sin t=0$ and the first positive solution is $t=\\pi$."
     },
     {
      "label": "(a) 加速度",
      "labelEn": "(a) Acceleration",
      "text": "$a=v'=e^{t}(\\sin t+\\cos t)$，$a(\\pi)=e^{\\pi}(0-1)=-e^{\\pi}\\approx-23.14\\ \\mathrm{m/s^2}$（方向沿 $x$ 轴负向）。",
-     "textEn": "$a(\\pi)=-e^{\\pi}\\approx-23.14\\ \\mathrm{m/s^2}$."
+     "textEn": "$a=v'=e^{t}(\\sin t+\\cos t)$, so $a(\\pi)=e^{\\pi}(0-1)=-e^{\\pi}\\approx-23.14\\ \\mathrm{m/s^2}$, directed along the negative $x$-axis."
     },
     {
      "label": "(b) 原函数",
@@ -986,19 +986,19 @@
      "label": "(b) 位移",
      "labelEn": "(b) Displacement",
      "text": "$\\left[\\dfrac{e^{t}(\\sin t-\\cos t)}{2}\\right]_0^{2\\pi}=\\dfrac{0-e^{2\\pi}}{2}-\\dfrac{-1}{2}=\\dfrac{1-e^{2\\pi}}{2}\\approx-267.25\\ \\mathrm{m}$（沿 $x$ 轴负向）。",
-     "textEn": "$=\\dfrac{1-e^{2\\pi}}{2}\\approx-267.25\\ \\mathrm{m}$."
+     "textEn": "Displacement $=\\left[\\dfrac{e^{t}(\\sin t-\\cos t)}{2}\\right]_{0}^{2\\pi}=\\dfrac{0-e^{2\\pi}}{2}-\\dfrac{-1}{2}=\\dfrac{1-e^{2\\pi}}{2}\\approx-267.25\\ \\mathrm{m}$, i.e. along the negative $x$-axis."
     },
     {
      "label": "(b) 分段",
      "labelEn": "(b) Split",
      "text": "$v>0$ 于 $(0,\\pi)$，$v<0$ 于 $(\\pi,2\\pi)$：$\\displaystyle\\int_0^{\\pi}v=\\dfrac{e^{\\pi}+1}{2}\\approx12.07$，$\\displaystyle\\int_{\\pi}^{2\\pi}v=-\\dfrac{e^{2\\pi}+e^{\\pi}}{2}\\approx-279.32$。",
-     "textEn": "$\\int_0^{\\pi}v\\approx12.07$, $\\int_{\\pi}^{2\\pi}v\\approx-279.32$."
+     "textEn": "$v>0$ on $(0,\\pi)$ and $v<0$ on $(\\pi,2\\pi)$, so the motion reverses: $\\displaystyle\\int_{0}^{\\pi}v=\\dfrac{e^{\\pi}+1}{2}\\approx12.07$ and $\\displaystyle\\int_{\\pi}^{2\\pi}v=-\\dfrac{e^{2\\pi}+e^{\\pi}}{2}\\approx-279.32$."
     },
     {
      "label": "(b) 路程",
      "labelEn": "(b) Distance",
      "text": "路程 $=12.07+279.32\\approx291.39\\ \\mathrm{m}$。",
-     "textEn": "Distance $\\approx291.39\\ \\mathrm{m}$."
+     "textEn": "Distance is the sum of the magnitudes: $12.07+279.32\\approx291.39\\ \\mathrm{m}$."
     }
    ]
   },
@@ -1237,8 +1237,8 @@
    "topic": "geometric-series-model",
    "topicZh": "等比级数建模",
    "topicEn": "A geometric-series model",
-   "en": "",
-   "zh": "",
+   "en": "A theme park's pirate-ship ride, after its motor cuts out, is slowed down by a mechanical damper until it stops. Suppose the arc length of the ride's first swing is $30$ metres. Because of the damper, the arc length of each following swing is $\\cos\\theta$ times that of the previous swing, where $\\theta$ is the damping angle set by the engineers ($0<\\theta<\\dfrac{\\pi}{2}$).",
+   "zh": "某游乐园区的「海盗船」设施在结束运转并失去动力后，会透过底部的「机械阻尼器」来逐渐减速直到停止。假设海盗船第一次摆盪的弧长为 $30$ 公尺。因为阻尼器的作用，之后每一次摆盪的弧长，都会是前一次摆盪弧长的 $\\cos\\theta$ 倍。其中 $\\theta$ 为工程师设定的「阻尼角」（$0<\\theta<\\dfrac{\\pi}{2}$）。",
    "status": "checked",
    "parts": [
     {

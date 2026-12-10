@@ -104,19 +104,19 @@
           "label": "读 $f(-1)$",
           "labelEn": "$f(-1)$",
           "text": "除以 $(x+1)$ 的余数 = 旧余式在 $x=-1$ 的值：$2(-1)-1=-3$。",
-          "textEn": "$f(-1)=2(-1)-1=-3$."
+          "textEn": "The remainder on division by $(x+1)$ is the old remainder evaluated at $x=-1$: $2(-1)-1=-3$, so $f(-1)=-3$."
         },
         {
           "label": "设余式",
           "labelEn": "Set up",
           "text": "余式 $ax+b$：$-a+b=-3$，$3a+b=5$。",
-          "textEn": "$-a+b=-3$, $3a+b=5$."
+          "textEn": "Let the new remainder be $ax+b$. Then $-a+b=-3$ (from $x=-1$) and $3a+b=5$ (from $f(3)=5$)."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$a=2,\\ b=-1$，余式 $\\boxed{2x-1}$（C）。",
-          "textEn": "$\\boxed{2x-1}$ (C)."
+          "textEn": "Solving: $4a=8$, so $a=2$ and $b=-1$. The remainder is $\\boxed{2x-1}$ (C)."
         }
       ]
     },
@@ -184,19 +184,19 @@
           "label": "化简",
           "labelEn": "Simplify",
           "text": "$a_{k}=k^{2}-1-2k=k^{2}-2k-1$。",
-          "textEn": "$a_k=k^{2}-2k-1$."
+          "textEn": "Expand the general term: $a_{k}=(k+1)(k-1)-2k=k^{2}-1-2k=k^{2}-2k-1$."
         },
         {
           "label": "分组求和",
           "labelEn": "Sum in parts",
           "text": "$\\sum_{11}^{50}k^{2}=42925-385=42540$；$\\sum_{11}^{50}k=1275-55=1220$；共 $40$ 项。",
-          "textEn": "$42540-2(1220)-40$."
+          "textEn": "Sum term by term. $\\sum_{k=11}^{50}k^{2}=42925-385=42540$, $\\sum_{k=11}^{50}k=1275-55=1220$, and the constant $-1$ is taken $40$ times."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$42540-2440-40=\\boxed{40060}$（A）。",
-          "textEn": "$40060$ (A)."
+          "textEn": "So the sum is $42540-2(1220)-40=42540-2440-40=\\boxed{40060}$ (A)."
         }
       ]
     },
@@ -209,10 +209,22 @@
       "en": "If $\\begin{vmatrix}x+1&0&0\\\\ x+1&1&-1\\\\ -1&-x&-1\\end{vmatrix}=-4$, find the possible values of $x$.",
       "zh": "若行列式 $\\begin{vmatrix}x+1&0&0\\\\ x+1&1&-1\\\\ -1&-x&-1\\end{vmatrix}=-4$，求 $x$ 的可能值。",
       "options": [
-        "$3$ 或 $1$ / $3$ or $1$",
-        "$3$ 或 $-1$ / $3$ or $-1$",
-        "$-3$ 或 $1$ / $-3$ or $1$",
-        "$-3$ 或 $-1$ / $-3$ or $-1$"
+        {
+          "zh": "$3$ 或 $1$",
+          "en": "$3$ or $1$"
+        },
+        {
+          "zh": "$3$ 或 $-1$",
+          "en": "$3$ or $-1$"
+        },
+        {
+          "zh": "$-3$ 或 $1$",
+          "en": "$-3$ or $1$"
+        },
+        {
+          "zh": "$-3$ 或 $-1$",
+          "en": "$-3$ or $-1$"
+        }
       ],
       "answer": 2,
       "status": "checked",
@@ -262,19 +274,19 @@
           "label": "逆矩阵",
           "labelEn": "Inverse",
           "text": "$A^{-1}=\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}$（行列式为 $1$）。",
-          "textEn": "$A^{-1}=\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}$."
+          "textEn": "The determinant of $A=\\begin{pmatrix}2&3\\\\1&2\\end{pmatrix}$ is $1$, so $A^{-1}=\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}$."
         },
         {
           "label": "相乘",
           "labelEn": "Multiply",
           "text": "$X=A^{-1}B=\\begin{pmatrix}6-3&26-24\\\\-3+2&-13+16\\end{pmatrix}$。",
-          "textEn": "$X=\\begin{pmatrix}3&2\\\\-1&3\\end{pmatrix}$."
+          "textEn": "$X=A^{-1}B=\\begin{pmatrix}2&-3\\\\-1&2\\end{pmatrix}\\begin{pmatrix}3&13\\\\1&8\\end{pmatrix}=\\begin{pmatrix}6-3&26-24\\\\-3+2&-13+16\\end{pmatrix}=\\begin{pmatrix}3&2\\\\-1&3\\end{pmatrix}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{\\begin{pmatrix}3&2\\\\-1&3\\end{pmatrix}}$（B）。",
-          "textEn": "$\\boxed{\\text{B}}$."
+          "textEn": "$\\boxed{\\begin{pmatrix}3&2\\\\-1&3\\end{pmatrix}}$ (B)."
         }
       ]
     },
@@ -379,19 +391,19 @@
           "label": "换底",
           "labelEn": "Change of base",
           "text": "$\\log2=\\dfrac{\\log x}{a}$，$\\log5=\\dfrac{\\log x}{b}$，两者相加为 $1$。",
-          "textEn": "$\\log2+\\log5=1$."
+          "textEn": "Changing base: $\\log2=\\dfrac{\\log x}{\\log_{2}x}=\\dfrac{\\log x}{a}$ and $\\log5=\\dfrac{\\log x}{b}$."
         },
         {
           "label": "解 $\\log x$",
           "labelEn": "Solve",
           "text": "$\\log x\\left(\\dfrac1a+\\dfrac1b\\right)=1\\Rightarrow\\log x=\\dfrac{ab}{a+b}$。",
-          "textEn": "$\\log x=\\dfrac{ab}{a+b}$."
+          "textEn": "Since $\\log2+\\log5=\\log10=1$, we get $\\log x\\left(\\dfrac1a+\\dfrac1b\\right)=1$, so $\\log x=\\dfrac{ab}{a+b}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\log(100x)=2+\\dfrac{ab}{a+b}=\\dfrac{2(a+b)+ab}{a+b}$，即 $\\boxed{\\text{A}}$。",
-          "textEn": "$\\boxed{\\text{A}}$."
+          "textEn": "$\\log(100x)=2+\\log x=\\dfrac{2(a+b)+ab}{a+b}$, i.e. $\\boxed{\\text{A}}$."
         }
       ]
     },
@@ -418,19 +430,19 @@
           "label": "化角",
           "labelEn": "Reduce",
           "text": "$\\cot130^{\\circ}=-\\cot50^{\\circ}$。",
-          "textEn": "$\\cot130^{\\circ}=-\\cot50^{\\circ}$."
+          "textEn": "$130^{\\circ}$ is in the second quadrant, so $\\cot130^{\\circ}=-\\cot50^{\\circ}$."
         },
         {
           "label": "三角形",
           "labelEn": "Triangle",
           "text": "邻边 $a$、斜边 $b$，则对边 $\\sqrt{b^{2}-a^{2}}$，$\\cot50^{\\circ}=\\dfrac{a}{\\sqrt{b^{2}-a^{2}}}$。",
-          "textEn": "$\\cot50^{\\circ}=\\dfrac{a}{\\sqrt{b^{2}-a^{2}}}$."
+          "textEn": "From $\\cos50^{\\circ}=\\dfrac ab$ in a right triangle, the adjacent side is $a$ and the hypotenuse $b$, so the opposite side is $\\sqrt{b^{2}-a^{2}}$ and $\\cot50^{\\circ}=\\dfrac{a}{\\sqrt{b^{2}-a^{2}}}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{-\\dfrac{a}{\\sqrt{b^{2}-a^{2}}}}$（C）。",
-          "textEn": "$\\boxed{\\text{C}}$."
+          "textEn": "Hence $\\cot130^{\\circ}=\\boxed{-\\dfrac{a}{\\sqrt{b^{2}-a^{2}}}}$ (C)."
         }
       ]
     },
@@ -496,19 +508,19 @@
           "label": "余弦定理",
           "labelEn": "Cosine rule",
           "text": "最大角对 $32$：$\\cos C=\\dfrac{16^{2}+21^{2}-32^{2}}{2\\cdot16\\cdot21}$。",
-          "textEn": "$\\cos C=\\dfrac{256+441-1024}{672}$."
+          "textEn": "The largest angle faces the longest side $32$: $\\cos C=\\dfrac{16^{2}+21^{2}-32^{2}}{2\\cdot16\\cdot21}=\\dfrac{256+441-1024}{672}$."
         },
         {
           "label": "算",
           "labelEn": "Compute",
           "text": "$\\cos C=-\\dfrac{327}{672}\\approx-0.4866$。",
-          "textEn": "$\\approx-0.4866$."
+          "textEn": "$\\cos C=-\\dfrac{327}{672}\\approx-0.4866$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$C\\approx\\boxed{119.12^{\\circ}}$（A）。负余弦说明是钝角，B、C、D 都比 $120^{\\circ}$ 更钝，可先排除。",
-          "textEn": "$C\\approx119.12^{\\circ}$ (A)."
+          "textEn": "$C\\approx\\boxed{119.12^{\\circ}}$ (A). A negative cosine means an obtuse angle; options B, C and D are all blunter than $120^{\\circ}$ and can be ruled out at once."
         }
       ]
     },
@@ -541,19 +553,19 @@
           "label": "排女士",
           "labelEn": "Seat women",
           "text": "$4$ 位女士围圆：$(4-1)!=6$。",
-          "textEn": "$3!=6$."
+          "textEn": "Seat the four women first: $(4-1)!=3!=6$ circular arrangements."
         },
         {
           "label": "插男士",
           "labelEn": "Insert men",
           "text": "桌上 $4$ 个空位，两位男士进去并讲顺序：$4\\times3=12$。",
-          "textEn": "$4\\times3=12$."
+          "textEn": "This leaves $4$ gaps, and the two men must take two different gaps with order mattering: $4\\times3=12$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$6\\times12=\\boxed{72}$（B）。",
-          "textEn": "$72$ (B)."
+          "textEn": "Total $=6\\times12=\\boxed{72}$ (B)."
         }
       ]
     },
@@ -566,10 +578,22 @@
       "en": "The distance from the point $(2,k)$ to the line $3x+5=4y$ is $\\dfrac{1}{5}$. Find the value of $k$.",
       "zh": "若由点 $(2,k)$ 到直线 $3x+5=4y$ 的距离是 $\\dfrac{1}{5}$，求 $k$ 的值。",
       "options": [
-        "$3$ 或 $-\\dfrac{5}{2}$ / $3$ or $-\\dfrac52$",
-        "$-3$ 或 $\\dfrac{5}{2}$ / $-3$ or $\\dfrac52$",
-        "$3$ 或 $\\dfrac{5}{2}$ / $3$ or $\\dfrac52$",
-        "$-3$ 或 $-\\dfrac{5}{2}$ / $-3$ or $-\\dfrac52$"
+        {
+          "zh": "$3$ 或 $-\\dfrac{5}{2}$",
+          "en": "$3$ or $-\\dfrac52$"
+        },
+        {
+          "zh": "$-3$ 或 $\\dfrac{5}{2}$",
+          "en": "$-3$ or $\\dfrac52$"
+        },
+        {
+          "zh": "$3$ 或 $\\dfrac{5}{2}$",
+          "en": "$3$ or $\\dfrac52$"
+        },
+        {
+          "zh": "$-3$ 或 $-\\dfrac{5}{2}$",
+          "en": "$-3$ or $-\\dfrac52$"
+        }
       ],
       "answer": 2,
       "status": "checked",
@@ -658,13 +682,13 @@
           "label": "有理化",
           "labelEn": "Rationalise",
           "text": "$\\dfrac{x}{x(\\sqrt{x+16}+4)}=\\dfrac{1}{\\sqrt{x+16}+4}$。",
-          "textEn": "$\\dfrac{1}{\\sqrt{x+16}+4}$."
+          "textEn": "Multiply by the conjugate: $\\dfrac{\\sqrt{x+16}-4}{x}\\cdot\\dfrac{\\sqrt{x+16}+4}{\\sqrt{x+16}+4}=\\dfrac{x}{x\\left(\\sqrt{x+16}+4\\right)}=\\dfrac{1}{\\sqrt{x+16}+4}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$x\\to0$ 时 $=\\dfrac{1}{8}$，即 $\\boxed{\\dfrac18}$（C）。",
-          "textEn": "$\\dfrac18$ (C)."
+          "textEn": "Letting $x\\to0$ gives $\\dfrac{1}{4+4}=\\dfrac18$, i.e. $\\boxed{\\dfrac18}$ (C)."
         }
       ]
     },
@@ -697,19 +721,19 @@
           "label": "积化和差",
           "labelEn": "Product to sum",
           "text": "$2\\cos4x\\cos2x=\\cos6x+\\cos2x$。",
-          "textEn": "$=\\cos6x+\\cos2x$."
+          "textEn": "Product to sum: $2\\cos4x\\cos2x=\\cos(4x+2x)+\\cos(4x-2x)=\\cos6x+\\cos2x$."
         },
         {
           "label": "积分",
           "labelEn": "Integrate",
           "text": "$\\displaystyle\\int\\cos6x\\,dx=\\dfrac{\\sin6x}{6}$，$\\displaystyle\\int\\cos2x\\,dx=\\dfrac{\\sin2x}{2}$。",
-          "textEn": "$\\dfrac{\\sin6x}{6}+\\dfrac{\\sin2x}{2}$."
+          "textEn": "Integrate each term: $\\displaystyle\\int\\cos6x\\,dx=\\dfrac{\\sin6x}{6}$ and $\\displaystyle\\int\\cos2x\\,dx=\\dfrac{\\sin2x}{2}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{\\dfrac16\\sin6x+\\dfrac12\\sin2x+C}$（A）。",
-          "textEn": "$\\boxed{\\text{A}}$."
+          "textEn": "So the answer is $\\boxed{\\dfrac16\\sin6x+\\dfrac12\\sin2x+C}$ (A)."
         }
       ]
     },
@@ -775,19 +799,19 @@
           "label": "换元",
           "labelEn": "Substitute",
           "text": "$u=\\pi x$，$dx=\\dfrac{du}{\\pi}$，$x:\\ 0\\to\\dfrac{2}{\\pi}$ 即 $u:\\ 0\\to2$。",
-          "textEn": "$u=0\\to2$."
+          "textEn": "Substitute $u=\\pi x$, so $dx=\\dfrac{du}{\\pi}$; as $x$ runs from $0$ to $\\dfrac{2}{\\pi}$, $u$ runs from $0$ to $2$."
         },
         {
           "label": "代入",
           "labelEn": "Apply",
           "text": "原式 $=\\dfrac{1}{\\pi}\\displaystyle\\int_{0}^{2}f(u)\\,du$。",
-          "textEn": "$=\\dfrac1\\pi\\int_0^2 f$."
+          "textEn": "The integral becomes $\\dfrac{1}{\\pi}\\displaystyle\\int_{0}^{2}f(u)\\,du$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$=\\dfrac{4\\pi}{\\pi}=\\boxed{4}$（D）。",
-          "textEn": "$=4$ (D)."
+          "textEn": "$=\\dfrac{4\\pi}{\\pi}=\\boxed{4}$ (D)."
         }
       ]
     },

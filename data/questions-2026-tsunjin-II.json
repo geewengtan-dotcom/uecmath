@@ -1,0 +1,1600 @@
+{
+ "paper": "2026-tsunjin-II",
+ "section": "吉隆坡循人中学 2026 高数 II 期末考兼统考预考",
+ "note": "试卷一 15 题选择题（30%，每题 2%）+ 试卷二 12 题作答题（70%）。这卷没有官方答案卷，答案全部自行计算并数值核对。原卷试卷二第 1 题未印配分，其余合计 66%，按 4% 计以补足 70%。",
+ "questions": [
+  {
+   "no": 1,
+   "page": 6,
+   "topic": "proof-by-contradiction",
+   "topicZh": "反证法的反设",
+   "topicEn": "Setting up a contradiction",
+   "en": "When proving by contradiction the statement 'if the quadratic equation $ax^2+bx+c=0$ $(a\\ne0)$ with integer coefficients has a rational root, then at least one of $a,b,c$ is even', which assumption is correct?",
+   "zh": "用反证法证明命题「若整系数一元二次方程 $ax^2+bx+c=0$ $(a\\ne0)$ 有有理数根，那么 $a,b,c$ 中至少有一个是偶数」时，下列哪个假设正确？",
+   "options": [
+    {
+     "zh": "假设 $a,b,c$ 至多有一个偶数",
+     "en": "Assume at most one of $a,b,c$ is even"
+    },
+    {
+     "zh": "假设 $a,b,c$ 至多有两个偶数",
+     "en": "Assume at most two of $a,b,c$ are even"
+    },
+    {
+     "zh": "假设 $a,b,c$ 都是偶数",
+     "en": "Assume $a,b,c$ are all even"
+    },
+    {
+     "zh": "假设 $a,b,c$ 都不是偶数",
+     "en": "Assume none of $a,b,c$ is even"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "反证法要否定的是「至少有一个」，它的否定是「一个也没有」——不是「至多一个」。",
+   "hintEn": "What contradiction must be assumed is the negation of 'at least one', and the negation of 'at least one' is 'none at all' — not 'at most one'.",
+   "solution": [
+    {
+     "label": "否定结论",
+     "labelEn": "Negate",
+     "text": "命题的结论是「$a,b,c$ 中至少有一个是偶数」。",
+     "textEn": "At the end of the proof only one line is needed to conclude the result. To do that the proof must start from the exact opposite of the conclusion, so the first task is to write the conclusion down clearly and then negate it word by word."
+    },
+    {
+     "label": "逐字取否定",
+     "labelEn": "Word by word",
+     "text": "「至少一个」的否定是「一个也不是」，即 $a,b,c$ 都不是偶数。",
+     "textEn": "The conclusion is 'at least one of $a,b,c$ is even'. Its negation is 'not even one', that is, $a,b,c$ are all odd. Option C ('all even') is not a negation at all — it is a stronger statement, and assuming it would prove something else entirely."
+    },
+    {
+     "label": "排除干扰项",
+     "labelEn": "Rule out",
+     "text": "A、B 仍允许有一个或两个偶数，等于没有否定原结论。",
+     "textEn": "Options A and B still allow one or two even numbers, so the original conclusion is not contradicted; a contradiction proof started from those assumptions proves nothing about the case that is actually being excluded."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "（D）。",
+     "textEn": "D: assume none of $a,b,c$ is even. (D)."
+    }
+   ],
+   "alt": {
+    "title": "用「至少／至多」的互补关系判断",
+    "titleEn": "use the at-most / at-least duality",
+    "body": "「至少一个」↔「至多零个」，四个选项里只有 D 说的是「零个」（都不是偶数）；A、B 都还允许有一个或两个偶数，等于没有否定原结论。",
+    "bodyEn": "'At least one' pairs with 'at most zero' even numbers. Among the four options only D says 'zero' (none of them is even); A and B still admit one or two even numbers, so neither of them denies the conclusion at all."
+   }
+  },
+  {
+   "no": 2,
+   "page": 6,
+   "topic": "complex-conjugate-symmetry",
+   "topicZh": "关于 y 轴对称的复数",
+   "topicEn": "Complex numbers symmetric about the y-axis",
+   "en": "If the points representing the complex numbers $z_1,z_2$ are symmetric about the $y$-axis and $z_1=2-i$, then $\\dfrac{z_1}{z_2}=$ ___.",
+   "zh": "若复数 $z_1,z_2$ 在复平面内对应的点关于 $y$ 轴对称，且 $z_1=2-i$，求复数 $\\dfrac{z_1}{z_2}$。",
+   "options": [
+    "$-\\dfrac35+\\dfrac45 i$",
+    "$\\dfrac35-\\dfrac45 i$",
+    "$-1$",
+    "$1$"
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "关于 $y$ 轴对称是把实部变号、虚部保留：$z_2=-2-i$。分子分母同乘 $(-2+i)$ 就分母实数化。",
+   "hintEn": "Symmetry about the $y$-axis flips the real part and keeps the imaginary part: $z_2=-2-i$. Multiply top and bottom by $(-2+i)$ to make the denominator real.",
+   "solution": [
+    {
+     "label": "写出 z₂",
+     "labelEn": "Find $z_2$",
+     "text": "关于 $y$ 轴对称的点 $(x,y)\\mapsto(-x,y)$，所以 $z_1=2-i$ 的对称点是 $-2-i$，即 $z_2=-2-i$。",
+     "textEn": "Reflecting $(x,y)$ in the $y$-axis sends it to $(-x,y)$, so the partner of $2-i$ is $-2-i$, i.e. $z_2=-2-i$. Note the imaginary part is unchanged and only the real part changes sign."
+    },
+    {
+     "label": "分母实数化",
+     "labelEn": "Rationalise",
+     "text": "$\\dfrac{2-i}{-2-i}=\\dfrac{(2-i)(-2+i)}{(-2)^2+1^2}=\\dfrac{-4+2i+2i-i^2}{5}$。",
+     "textEn": "Multiply numerator and denominator by the conjugate of the denominator, $-2+i$: $\\dfrac{(2-i)(-2+i)}{(-2)^2+1^2}=\\dfrac{-4+2i+2i-i^2}{5}$."
+    },
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "分子 $=-4+4i+1=-3+4i$，故商为 $\\dfrac{-3+4i}{5}$。",
+     "textEn": "The numerator is $-4+2i+2i-i^2=-4+4i+1=-3+4i$, so the quotient is $\\dfrac{-3+4i}{5}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$-\\dfrac35+\\dfrac45 i$（A）。",
+     "textEn": "$-\\dfrac35+\\dfrac45 i$ (A)."
+    }
+   ],
+   "alt": {
+    "title": "用模与辐角一步到位",
+    "titleEn": "modulus and argument in one step",
+    "body": "$|z_1|=|z_2|=\\sqrt5$，所以商的模是 $1$；对称于 $y$ 轴相当于把辐角换成 $\\pi-\\theta$，商的角度是 $\\theta-(\\pi-\\theta)=2\\theta-\\pi$。$\\theta=\\tan^{-1}\\left(-\\frac12\\right)$，落在第四象限附近，只有 A 的模为 $1$ 且实部为负。",
+    "bodyEn": "$|z_1|=|z_2|=\\sqrt5$, so the quotient has modulus $1$. Reflecting in the $y$-axis replaces the argument $\\theta$ by $\\pi-\\theta$, so the quotient has argument $2\\theta-\\pi$ with $\\theta$ in the fourth quadrant; only A has modulus $1$ and a negative real part."
+   }
+  },
+  {
+   "no": 3,
+   "page": 6,
+   "topic": "partition-counting",
+   "topicZh": "分组计数",
+   "topicEn": "Splitting books into groups",
+   "en": "Twelve different books are divided into three groups, two containing 5 books and one containing 2. If the order within a group does not matter and the two 5-book groups are not distinguished, how many ways are there?",
+   "zh": "有 12 本不同的书，将它们分成三组，其中两组各有 5 本，另一组有 2 本。若组内书本的排列顺序不计，且两个 5 本的组不作区分，共有多少种不同的分法？",
+   "options": [
+    "$16632$",
+    "$8316$",
+    "$2772$",
+    "$2079$"
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "先当成有序的三组：$\\binom{12}{5}\\binom75\\binom22$，再除掉两个 5 本组的 $2!$ 种交换。$2$ 本组不必除。",
+   "hintEn": "First count ordered groups, $\\binom{12}{5}\\binom75\\binom22$, then divide by the $2!$ ways of swapping the two equal 5-book groups. The 2-book group needs no division.",
+   "solution": [
+    {
+     "label": "有序分组",
+     "labelEn": "Ordered groups",
+     "text": "先给三组贴上「第一组、第二组、第三组」的标签：$\\binom{12}{5}\\binom75\\binom22=792\\times21\\times1=16632$。",
+     "textEn": "Give the three groups temporary labels and choose in turn: $\\binom{12}{5}\\binom75\\binom22=792\\times21\\times1=16632$."
+    },
+    {
+     "label": "去除重复",
+     "labelEn": "Remove the overcount",
+     "text": "两个 5 本组互换后是同一个分法，而我们算了 $2!=2$ 次：$\\dfrac{16632}{2}=8316$。",
+     "textEn": "Swapping the two 5-book groups gives the same splitting, and the labelled count used each splitting twice, so divide by $2!=2$: $\\dfrac{16632}{2}=8316$."
+    },
+    {
+     "label": "确认 2 本组",
+     "labelEn": "The pair",
+     "text": "$2$ 本组只有一组，不存在交换，不必再除。",
+     "textEn": "The 2-book group is unique, so no further division is needed for it."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$8316$（B）。",
+     "textEn": "$8316$ (B)."
+    }
+   ],
+   "alt": {
+    "title": "先挑 2 本，再拆成两组",
+    "titleEn": "pick the pair first",
+    "body": "先选 2 本成一组：$\\binom{12}{2}=66$；剩下 10 本分两组各 5 本且不可区分：$\\dfrac{\\binom{10}{5}}{2}=126$。$66\\times126=8316$，而且分母里那个 $2$ 的来源一目了然。",
+    "bodyEn": "Choose the pair first: $\\binom{12}{2}=66$. The remaining ten books split into two indistinguishable groups of five: $\\dfrac{\\binom{10}{5}}{2}=126$. Then $66\\times126=8316$, and the reason for the factor $2$ is obvious at every step."
+   }
+  },
+  {
+   "no": 4,
+   "page": 6,
+   "topic": "binomial-negative-power",
+   "topicZh": "二项式展开",
+   "topicEn": "Expanding a quotient by the binomial series",
+   "en": "The coefficient of $x^2$ in the expansion of $\\dfrac{(1+x)^3}{\\sqrt{1-2x}}$ is ___.",
+   "zh": "求 $\\dfrac{(1+x)^3}{\\sqrt{1-2x}}$ 展开式中 $x^2$ 项的系数。",
+   "options": [
+    "$\\dfrac32$",
+    "$\\dfrac92$",
+    "$\\dfrac{15}{2}$",
+    "$\\dfrac{21}{2}$"
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "分母写成 $(1-2x)^{-1/2}$，用二项式级数展开到 $x^2$：$1+x+\\dfrac32 x^2$；再与分子 $1+3x+3x^2$ 相乘，只捞 $x^2$ 的三个来源。",
+   "hintEn": "Write the denominator as $(1-2x)^{-1/2}$ and expand it to $x^2$: $1+x+\\dfrac32x^2$. Multiplying by $1+3x+3x^2$, only three pairs contribute to $x^2$.",
+   "solution": [
+    {
+     "label": "展开分母",
+     "labelEn": "Expand the denominator",
+     "text": "$(1-2x)^{-1/2}=1+\\left(-\\dfrac12\\right)(-2x)+\\dfrac{\\left(-\\frac12\\right)\\left(-\\frac32\\right)}{2}(-2x)^2+\\cdots=1+x+\\dfrac32x^2$。",
+     "textEn": "Using $(1+u)^n=1+nu+\\dfrac{n(n-1)}{2}u^2+\\cdots$ with $n=-\\dfrac12$, $u=-2x$: $1+x+\\dfrac{-1/2\\cdot-3/2}{2}\\cdot4x^2=1+x+\\dfrac32x^2$."
+    },
+    {
+     "label": "展开分子",
+     "labelEn": "Expand the numerator",
+     "text": "$(1+x)^3=1+3x+3x^2+x^3$。",
+     "textEn": "$(1+x)^3=1+3x+3x^2+x^3$."
+    },
+    {
+     "label": "配对 x²",
+     "labelEn": "Collect $x^2$",
+     "text": "三项来源：$1\\cdot\\dfrac32x^2$、$3x\\cdot x$、$3x^2\\cdot1$，合计 $\\dfrac32+3+3=\\dfrac{15}{2}$。",
+     "textEn": "Three products give $x^2$: $1\\cdot\\dfrac32x^2$, $3x\\cdot x$ and $3x^2\\cdot1$. Adding: $\\dfrac32+3+3=\\dfrac{15}{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\dfrac{15}{2}$（C）。",
+     "textEn": "$\\dfrac{15}{2}$ (C)."
+    }
+   ],
+   "alt": {
+    "title": "只记一个公式，其余靠乘",
+    "titleEn": "one series, the rest by hand",
+    "body": "只要记住 $(1+u)^{n}=1+nu+\\dfrac{n(n-1)}{2}u^2$ 就够了：$n=-\\frac12$、$u=-2x$ 给出 $1+x+\\frac32x^2$，乘开时按「$x^2$、$x\\cdot x$、$1\\cdot x^2$」三种配对，不会漏项。",
+    "bodyEn": "Only the series $(1+u)^n=1+nu+\\frac{n(n-1)}{2}u^2$ is needed. With $n=-\\frac12$ and $u=-2x$ it gives $1+x+\\frac32x^2$, and the three ways of forming an $x^2$ term are easy to enumerate, so nothing gets lost."
+   }
+  },
+  {
+   "no": 5,
+   "page": 6,
+   "topic": "prism-angle-vectors",
+   "topicZh": "直三棱柱中的夹角",
+   "topicEn": "An angle inside a right prism",
+   "en": "As shown in Figure 1, $ABC$–$DEF$ is a right triangular prism with $\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$ and $CA=CF=2CB$. Find the cosine of the angle between the lines $BF$ and $AE$.",
+   "zh": "图 1 所示为一直三棱柱，其中 $\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$，且 $CA=CF=2CB$，求直线 $BF$ 与直线 $AE$ 夹角的余弦值。",
+   "options": [
+    "$\\dfrac{\\sqrt5}{3}$",
+    "$\\dfrac{\\sqrt5}{5}$",
+    "$\\dfrac{2\\sqrt5}{5}$",
+    "$\\dfrac35$"
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "$\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$ 说明可以在 $C$ 建正交坐标系：取 $CB=1$，则 $CA=CF=2$，把 $B,F,A,E$ 全部写成坐标，剩下只是点积除以两个模。",
+   "hintEn": "$\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$ means the three edges at $C$ are mutually perpendicular, so put orthogonal axes at $C$. Take $CB=1$, then $CA=CF=2$; write down $B,F,A,E$ and finish with a dot product.",
+   "solution": [
+    {
+     "label": "建立坐标系",
+     "labelEn": "Set up axes",
+     "text": "以 $C$ 为原点，$\\overrightarrow{CB}$、$\\overrightarrow{CA}$、$\\overrightarrow{CF}$ 依次为 $x,y,z$ 轴。取 $CB=1$，则 $CA=CF=2$。",
+     "textEn": "Put the origin at $C$ with $\\overrightarrow{CB},\\overrightarrow{CA},\\overrightarrow{CF}$ along the three mutually perpendicular axes. Take $CB=1$, so $CA=CF=2$."
+    },
+    {
+     "label": "写出坐标",
+     "labelEn": "Coordinates",
+     "text": "$C(0,0,0)$，$B(1,0,0)$，$A(0,2,0)$，$F(0,0,2)$，$E(1,0,2)$。",
+     "textEn": "$C(0,0,0)$, $B(1,0,0)$, $A(0,2,0)$, $F(0,0,2)$, $E(1,0,2)$."
+    },
+    {
+     "label": "两个方向向量",
+     "labelEn": "Direction vectors",
+     "text": "$\\overrightarrow{BF}=(0,-1,2)$，$\\overrightarrow{AE}=(-2,1,2)$。",
+     "textEn": "$\\overrightarrow{BF}=F-B=(0,-1,2)$ and $\\overrightarrow{AE}=E-A=(-2,1,2)$."
+    },
+    {
+     "label": "点积与模",
+     "labelEn": "Dot product and lengths",
+     "text": "$\\overrightarrow{BF}\\cdot\\overrightarrow{AE}=0-1+4=3$；$|\\overrightarrow{BF}|=\\sqrt5$，$|\\overrightarrow{AE}|=\\sqrt{4+1+4}=3$。",
+     "textEn": "$\\overrightarrow{BF}\\cdot\\overrightarrow{AE}=0-1+4=3$, $|\\overrightarrow{BF}|=\\sqrt5$ and $|\\overrightarrow{AE}|=\\sqrt{4+1+4}=3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\cos\\theta=\\dfrac{3}{3\\sqrt5}=\\dfrac{\\sqrt5}{5}$（B）。",
+     "textEn": "$\\cos\\theta=\\dfrac{3}{3\\sqrt5}=\\dfrac{\\sqrt5}{5}$ (B)."
+    }
+   ],
+   "figure": {
+    "src": "fig-q5-1.webp",
+    "alt": "直三棱柱 ABC-DEF，含棱 BF 与面对角线 AE",
+    "caption": "图 1：直三棱柱 $ABC$–$DEF$（$CA\\perp CB$）",
+    "captionEn": "Figure 1: the right prism $ABC$–$DEF$ with $CA\\perp CB$"
+   },
+   "alt": {
+    "title": "取 CB=1 是本题的关键",
+    "titleEn": "scaling to CB = 1 is the key",
+    "body": "题给的是比例 $CA=CF=2CB$，夹角与整体缩放无关，所以直接令 $CB=1$，所有坐标变成整数，点积是 $3$、模是 $\\sqrt5$ 与 $3$——不必带字母 $a$ 一路算到底。",
+    "bodyEn": "The data are a ratio, $CA=CF=2CB$, and an angle is unchanged by scaling, so set $CB=1$ immediately. Every coordinate then becomes an integer and the whole computation reduces to $3/(\\sqrt5\\cdot3)$ instead of dragging a parameter $a$ to the end."
+   }
+  },
+  {
+   "no": 6,
+   "page": 6,
+   "topic": "cauchy-minimum",
+   "topicZh": "柯西不等式与最小值",
+   "topicEn": "A minimum value and Cauchy's inequality",
+   "en": "Given that $x,y,a,b$ are positive numbers, $a+b=10$, $\\dfrac ax+\\dfrac by=1$ and the minimum value of $x+y$ is $16$, find $a$ and $b$.",
+   "zh": "已知 $x,y,a,b$ 为正数，且 $a+b=10$，$\\dfrac ax+\\dfrac by=1$，$x+y$ 的最小值为 $16$，求 $a$ 与 $b$ 的值。",
+   "options": [
+    {
+     "zh": "$a=1,\\ b=9$",
+     "en": "$a=1,\\ b=9$"
+    },
+    {
+     "zh": "$a=4,\\ b=6$",
+     "en": "$a=4,\\ b=6$"
+    },
+    {
+     "zh": "$a=1,\\ b=9$ 或 $a=9,\\ b=1$",
+     "en": "$a=1,\\ b=9$ or $a=9,\\ b=1$"
+    },
+    {
+     "zh": "$a=4,\\ b=6$ 或 $a=6,\\ b=4$",
+     "en": "$a=4,\\ b=6$ or $a=6,\\ b=4$"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "柯西不等式：$\\left(\\dfrac ax+\\dfrac by\\right)(x+y)\\ge(\\sqrt a+\\sqrt b)^2$，所以最小值就是 $(\\sqrt a+\\sqrt b)^2=16$，配 $a+b=10$ 解出 $ab$。",
+   "hintEn": "By Cauchy, $\\left(\\dfrac ax+\\dfrac by\\right)(x+y)\\ge(\\sqrt a+\\sqrt b)^2$, so the minimum of $x+y$ is $(\\sqrt a+\\sqrt b)^2=16$. Together with $a+b=10$ this fixes $ab$.",
+   "solution": [
+    {
+     "label": "套柯西",
+     "labelEn": "Apply Cauchy",
+     "text": "$\\left(\\dfrac ax+\\dfrac by\\right)(x+y)\\ge(\\sqrt a+\\sqrt b)^2$，左边第一因子为 $1$，故 $x+y\\ge(\\sqrt a+\\sqrt b)^2$。",
+     "textEn": "$\\left(\\dfrac ax+\\dfrac by\\right)(x+y)\\ge(\\sqrt a+\\sqrt b)^2$; the first factor equals $1$, so $x+y\\ge(\\sqrt a+\\sqrt b)^2$."
+    },
+    {
+     "label": "用最小值",
+     "labelEn": "Use the minimum",
+     "text": "最小值为 $16$，故 $(\\sqrt a+\\sqrt b)^2=16$，即 $\\sqrt a+\\sqrt b=4$。",
+     "textEn": "The minimum is $16$, so $(\\sqrt a+\\sqrt b)^2=16$, i.e. $\\sqrt a+\\sqrt b=4$."
+    },
+    {
+     "label": "解 ab",
+     "labelEn": "Find $ab$",
+     "text": "平方：$a+b+2\\sqrt{ab}=16$，代入 $a+b=10$ 得 $2\\sqrt{ab}=6$，$ab=9$。",
+     "textEn": "Squaring gives $a+b+2\\sqrt{ab}=16$; with $a+b=10$ we get $2\\sqrt{ab}=6$, hence $ab=9$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a,b$ 是 $t^2-10t+9=0$ 的两根：$1$ 与 $9$，次序可交换（C）。",
+     "textEn": "$a,b$ are the roots of $t^2-10t+9=0$, namely $1$ and $9$, in either order (C)."
+    }
+   ],
+   "alt": {
+    "title": "从等号成立条件反推",
+    "titleEn": "reverse-engineer from equality",
+    "body": "柯西取等要求 $\\dfrac{x}{\\sqrt a}=\\dfrac{y}{\\sqrt b}$。若 $a=1,b=9$，则 $x:y=1:3$，配 $x+y=16$ 得 $x=4,y=12$，回代 $\\frac1{4}+\\frac9{12}=1$ ✓；若 $a=4,b=6$，$x:y=2:\\sqrt6$，$\\sqrt a+\\sqrt b=2+\\sqrt6\\ne4$，最小值不是 $16$，直接排除。",
+    "bodyEn": "Equality in Cauchy needs $\\dfrac{x}{\\sqrt a}=\\dfrac{y}{\\sqrt b}$. For $a=1,b=9$ we get $x:y=1:3$, and $x+y=16$ gives $x=4,y=12$, which satisfies $\\frac14+\\frac9{12}=1$. For $a=4,b=6$, $\\sqrt a+\\sqrt b=2+\\sqrt6\\ne4$, so the minimum is not $16$ and that option dies at once."
+   }
+  },
+  {
+   "no": 7,
+   "page": 7,
+   "topic": "amplitude-max",
+   "topicZh": "辅助角公式与最大值",
+   "topicEn": "Amplitude and the maximum value",
+   "en": "If the maximum value of $y=m\\sin x+12\\cos x$ is $13$, all possible values of $m$ are ___.",
+   "zh": "已知 $y=m\\sin x+12\\cos x$ 的最大值为 $13$，求 $m$ 的所有可能值。",
+   "options": [
+    "$\\pm5$",
+    "$\\pm25$",
+    "$5$",
+    "$25$"
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "$m\\sin x+12\\cos x$ 的振幅是 $\\sqrt{m^2+144}$，令它等于 $13$；注意平方后 $m$ 有正负两个解，题目问的是「所有可能值」。",
+   "hintEn": "The amplitude of $m\\sin x+12\\cos x$ is $\\sqrt{m^2+144}$; set it equal to $13$. Squaring gives two signs of $m$, and the question asks for all of them.",
+   "solution": [
+    {
+     "label": "合成一个正弦",
+     "labelEn": "Combine",
+     "text": "$m\\sin x+12\\cos x=\\sqrt{m^2+144}\\sin(x+\\varphi)$，其中 $\\tan\\varphi=\\dfrac{12}{m}$。",
+     "textEn": "$m\\sin x+12\\cos x=\\sqrt{m^2+144}\\sin(x+\\varphi)$ with $\\tan\\varphi=\\dfrac{12}{m}$."
+    },
+    {
+     "label": "用最大值",
+     "labelEn": "Use the maximum",
+     "text": "最大值是振幅：$\\sqrt{m^2+144}=13$。",
+     "textEn": "The maximum equals the amplitude: $\\sqrt{m^2+144}=13$."
+    },
+    {
+     "label": "解 m",
+     "labelEn": "Solve",
+     "text": "$m^2+144=169\\Rightarrow m^2=25\\Rightarrow m=\\pm5$。",
+     "textEn": "$m^2+144=169$, so $m^2=25$ and $m=\\pm5$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\pm5$（A）。",
+     "textEn": "$\\pm5$ (A)."
+    }
+   ],
+   "alt": {
+    "title": "先看 5-12-13",
+    "titleEn": "spot the 5-12-13 triple",
+    "body": "$13$ 与 $12$ 摆在一起就是勾股数 $5,12,13$：$|m|=\\sqrt{13^2-12^2}=5$。这题真正考的是「$m$ 可为负」，漏掉负号就会选 C。",
+    "bodyEn": "$13$ and $12$ together are the $5$-$12$-$13$ triple, so $|m|=\\sqrt{13^2-12^2}=5$. What is really being tested is that $m$ may be negative: forgetting the minus sign leads straight to option C."
+   }
+  },
+  {
+   "no": 8,
+   "page": 7,
+   "topic": "sine-rule-perimeter",
+   "topicZh": "正弦定理与周长",
+   "topicEn": "Perimeter via the sine rule",
+   "en": "In $\\triangle ABC$, $A=\\dfrac\\pi3$ and $BC=2$. The perimeter of $\\triangle ABC$ is ___.",
+   "zh": "在 $\\triangle ABC$ 中，$A=\\dfrac\\pi3$，$BC=2$，求 $\\triangle ABC$ 的周长。",
+   "options": [
+    "$2+4\\sin\\left(B+\\dfrac\\pi3\\right)$",
+    "$2+2\\sqrt3\\sin\\left(B+\\dfrac\\pi6\\right)$",
+    "$2+2\\sqrt3\\sin\\left(B+\\dfrac\\pi3\\right)$",
+    "$2+4\\sin\\left(B+\\dfrac\\pi6\\right)$"
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "$2R=\\dfrac{BC}{\\sin A}=\\dfrac{4}{\\sqrt3}$，于是 $AB+AC=2R(\\sin C+\\sin B)$，再用和差化积把 $C=\\dfrac{2\\pi}{3}-B$ 收成一个正弦。",
+   "hintEn": "$2R=\\dfrac{BC}{\\sin A}=\\dfrac{4}{\\sqrt3}$, hence $AB+AC=2R(\\sin C+\\sin B)$. With $C=\\dfrac{2\\pi}3-B$, use product-to-sum to collapse it into a single sine.",
+   "solution": [
+    {
+     "label": "外接圆直径",
+     "labelEn": "Circumdiameter",
+     "text": "由正弦定理 $2R=\\dfrac{BC}{\\sin A}=\\dfrac{2}{\\sin\\frac\\pi3}=\\dfrac{4}{\\sqrt3}$。",
+     "textEn": "Sine rule: $2R=\\dfrac{BC}{\\sin A}=\\dfrac{2}{\\sin\\frac\\pi3}=\\dfrac{4}{\\sqrt3}$."
+    },
+    {
+     "label": "两边之和",
+     "labelEn": "Two sides",
+     "text": "$AB=2R\\sin C$、$AC=2R\\sin B$，故 $AB+AC=2R\\left[\\sin\\left(\\dfrac{2\\pi}{3}-B\\right)+\\sin B\\right]$。",
+     "textEn": "$AB=2R\\sin C$ and $AC=2R\\sin B$ with $C=\\dfrac{2\\pi}3-B$, so $AB+AC=2R\\left[\\sin\\left(\\dfrac{2\\pi}3-B\\right)+\\sin B\\right]$."
+    },
+    {
+     "label": "和差化积",
+     "labelEn": "Product to sum",
+     "text": "$\\sin P+\\sin Q=2\\sin\\dfrac{P+Q}{2}\\cos\\dfrac{P-Q}{2}$，得 $2\\sin\\dfrac\\pi3\\cos\\left(B-\\dfrac\\pi3\\right)=\\sqrt3\\cos\\left(B-\\dfrac\\pi3\\right)$，故 $AB+AC=4\\cos\\left(B-\\dfrac\\pi3\\right)$。",
+     "textEn": "$\\sin P+\\sin Q=2\\sin\\frac{P+Q}{2}\\cos\\frac{P-Q}{2}$ gives $2\\sin\\frac\\pi3\\cos\\left(B-\\frac\\pi3\\right)=\\sqrt3\\cos\\left(B-\\frac\\pi3\\right)$, so $AB+AC=4\\cos\\left(B-\\dfrac\\pi3\\right)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "周长 $=2+4\\cos\\left(B-\\dfrac\\pi3\\right)=2+4\\sin\\left(B+\\dfrac\\pi6\\right)$（D）。",
+     "textEn": "Perimeter $=2+4\\cos\\left(B-\\dfrac\\pi3\\right)=2+4\\sin\\left(B+\\dfrac\\pi6\\right)$ (D)."
+    }
+   ],
+   "alt": {
+    "title": "取特殊三角形验证",
+    "titleEn": "test an equilateral triangle",
+    "body": "令 $B=C=\\frac\\pi3$，则三角形为边长 $2$ 的正三角形，周长 $6$。把 $B=\\frac\\pi3$ 代入四个选项：只有 D 给出 $2+4\\sin\\frac\\pi2=6$。选择题用特殊值最快。",
+    "bodyEn": "Take $B=C=\\frac\\pi3$: the triangle is equilateral with side $2$, so the perimeter is $6$. Substituting $B=\\frac\\pi3$ into the four options, only D gives $2+4\\sin\\frac\\pi2=6$ — the fastest way to settle a multiple choice item."
+   }
+  },
+  {
+   "no": 9,
+   "page": 7,
+   "topic": "translation-of-axes",
+   "topicZh": "坐标平移",
+   "topicEn": "Translation of axes",
+   "en": "After a translation of axes, the point $(-1,-3)$ has new coordinates $(2,-5)$. What is the equation of the curve $x^2+6x-y+11=0$ in the new coordinate system?",
+   "zh": "当坐标轴平移后，点 $(-1,-3)$ 的新坐标为 $(2,-5)$。问曲线 $x^2+6x-y+11=0$ 在新的坐标系中的方程式是什么？",
+   "options": [
+    "$x'^2=y'$",
+    "$x'^2=y'-4$",
+    "$(x'+6)^2=y'+14$",
+    "$(x'+3)^2=y'-15$"
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "先用一点定平移量：$x'=x-h$、$y'=y-k$，代入 $(-1,-3)\\mapsto(2,-5)$ 得 $h=-3$、$k=2$。再配方，把 $x=x'-h$、$y=y'-k$ 代回。",
+   "hintEn": "Fix the shift from the point: $x'=x-h$, $y'=y-k$ with $(-1,-3)\\mapsto(2,-5)$ gives $h=-3$, $k=2$. Complete the square, then substitute $x=x'-h$, $y=y'-k$.",
+   "solution": [
+    {
+     "label": "定平移量",
+     "labelEn": "Fix the shift",
+     "text": "$2=-1-h\\Rightarrow h=-3$；$-5=-3-k\\Rightarrow k=2$，即新坐标为 $x'=x+3$，$y'=y-2$。",
+     "textEn": "$2=-1-h$ gives $h=-3$ and $-5=-3-k$ gives $k=2$, so $x'=x+3$ and $y'=y-2$, i.e. $x=x'-3$, $y=y'+2$."
+    },
+    {
+     "label": "移项配方",
+     "labelEn": "Complete the square",
+     "text": "$x^2+6x-y+11=0\\Rightarrow y=x^2+6x+11=(x+3)^2+2$。",
+     "textEn": "$x^2+6x-y+11=0$ gives $y=x^2+6x+11=(x+3)^2+2$."
+    },
+    {
+     "label": "代回",
+     "labelEn": "Substitute",
+     "text": "$y'+2=x'^2+2\\Rightarrow x'^2=y'$（A）。",
+     "textEn": "$y'+2=x'^2+2$, hence $x'^2=y'$ (A)."
+    }
+   ],
+   "alt": {
+    "title": "先看顶点",
+    "titleEn": "look at the vertex",
+    "body": "抛物线顶点是 $(-3,2)$，而平移把 $(-1,-3)$ 送到 $(2,-5)$，也就是把 $(-3,2)$ 送到 $(0,0)$——顶点正好落在新原点，所以新方程没有一次项，只能是 $x'^2=y'$ 这一类。",
+    "bodyEn": "The vertex of the parabola is $(-3,2)$. The same translation sends $(-3,2)$ to $(0,0)$, so the vertex lands exactly on the new origin; a parabola with vertex at the origin and vertical axis has no linear terms, leaving only $x'^2=y'$ among the options."
+   }
+  },
+  {
+   "no": 10,
+   "page": 7,
+   "topic": "polar-distance",
+   "topicZh": "极坐标下的距离",
+   "topicEn": "Distance in polar coordinates",
+   "en": "The polar coordinates of $A$ and $B$ are $\\left(8,\\dfrac{2\\pi}{3}\\right)$ and $\\left(-5,\\dfrac{\\pi}{3}\\right)$. Find the length of $AB$.",
+   "zh": "已知 $A,B$ 两点的极坐标分别为 $\\left(8,\\dfrac{2\\pi}{3}\\right)$、$\\left(-5,\\dfrac{\\pi}{3}\\right)$，求 $AB$ 的长。",
+   "options": [
+    "$\\sqrt{89}$",
+    "$\\sqrt{129}$",
+    "$3$",
+    "$13$"
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "$r=-5$ 意味着方向要反 $180^\\circ$，先把两点化成直角坐标再算距离，别直接套余弦定理（角度差会差一个 $\\pi$）。",
+   "hintEn": "$r=-5$ means the direction is reversed by $180^\\circ$. Convert both points to Cartesian before taking the distance instead of applying the cosine rule blindly.",
+   "solution": [
+    {
+     "label": "化 A",
+     "labelEn": "Convert $A$",
+     "text": "$A=\\left(8\\cos\\dfrac{2\\pi}{3},8\\sin\\dfrac{2\\pi}{3}\\right)=(-4,4\\sqrt3)$。",
+     "textEn": "$A=\\left(8\\cos\\dfrac{2\\pi}{3},8\\sin\\dfrac{2\\pi}{3}\\right)=(-4,4\\sqrt3)$."
+    },
+    {
+     "label": "化 B",
+     "labelEn": "Convert $B$",
+     "text": "$B=\\left(-5\\cos\\dfrac\\pi3,-5\\sin\\dfrac\\pi3\\right)=\\left(-\\dfrac52,-\\dfrac{5\\sqrt3}{2}\\right)$。",
+     "textEn": "$B=\\left(-5\\cos\\dfrac\\pi3,-5\\sin\\dfrac\\pi3\\right)=\\left(-\\dfrac52,-\\dfrac{5\\sqrt3}{2}\\right)$; the negative $r$ is kept as it is, which is exactly what produces the reversal."
+    },
+    {
+     "label": "算距离",
+     "labelEn": "Distance",
+     "text": "$AB^2=\\left(-\\dfrac32\\right)^2+\\left(\\dfrac{13\\sqrt3}{2}\\right)^2=\\dfrac94+\\dfrac{507}{4}=129$，故 $AB=\\sqrt{129}$。",
+     "textEn": "$AB^2=\\left(-\\dfrac32\\right)^2+\\left(\\dfrac{13\\sqrt3}{2}\\right)^2=\\dfrac94+\\dfrac{507}{4}=129$, so $AB=\\sqrt{129}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\sqrt{129}$（B）。",
+     "textEn": "$\\sqrt{129}$ (B)."
+    }
+   ],
+   "alt": {
+    "title": "极坐标距离公式照样可用",
+    "titleEn": "the polar distance formula still works",
+    "body": "$AB^2=r_1^2+r_2^2-2r_1r_2\\cos(\\theta_1-\\theta_2)=64+25-2(8)(-5)\\cos\\dfrac\\pi3=89+40=129$。负的 $r$ 会被公式自动吃进去，不必先转直角坐标——但要记得 $\\cos\\frac\\pi3=+\\frac12$。",
+    "bodyEn": "$AB^2=r_1^2+r_2^2-2r_1r_2\\cos(\\theta_1-\\theta_2)=64+25+80\\cdot\\frac12=129$. The formula absorbs the negative $r$ automatically, so no conversion is needed, but do remember $\\cos\\frac\\pi3=+\\frac12$."
+   }
+  },
+  {
+   "no": 11,
+   "page": 7,
+   "topic": "parabola-midpoint",
+   "topicZh": "抛物线的中点条件",
+   "topicEn": "A midpoint condition on a parabola",
+   "en": "$F$ is the focus of the parabola $y^2=8x$ and $M$ is a point on it. The extension of $FM$ meets the $y$-axis at $N$. If $M$ is also the midpoint of $FN$, find $FN$.",
+   "zh": "已知 $F$ 是抛物线 $y^2=8x$ 的焦点，$M$ 是抛物线上一点，$FM$ 的延长线交 $y$ 轴于点 $N$。若 $M$ 也是 $FN$ 的中点，求 $FN$ 的长。",
+   "options": [
+    "$3$",
+    "$6$",
+    "$8$",
+    "$10$"
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "$F(2,0)$，$N(0,n)$。$M$ 是中点，故 $M\\left(1,\\dfrac n2\\right)$；把它代回抛物线定 $n$，$FN$ 直接是两点距离。",
+   "hintEn": "$F(2,0)$ and $N(0,n)$. Since $M$ is the midpoint, $M\\left(1,\\dfrac n2\\right)$; put it on the parabola to fix $n$, then $FN$ is just a distance between two points.",
+   "solution": [
+    {
+     "label": "设坐标",
+     "labelEn": "Coordinates",
+     "text": "$y^2=8x$ 中 $2p=8$，焦点 $F(2,0)$；设 $N(0,n)$。",
+     "textEn": "From $y^2=8x$ we get $2p=8$, so $F(2,0)$; write $N(0,n)$."
+    },
+    {
+     "label": "中点",
+     "labelEn": "Midpoint",
+     "text": "$M$ 是 $FN$ 中点：$M\\left(\\dfrac{2+0}{2},\\dfrac{0+n}{2}\\right)=\\left(1,\\dfrac n2\\right)$。",
+     "textEn": "$M$ is the midpoint of $FN$: $M\\left(1,\\dfrac n2\\right)$."
+    },
+    {
+     "label": "代入抛物线",
+     "labelEn": "On the parabola",
+     "text": "$\\left(\\dfrac n2\\right)^2=8\\Rightarrow n^2=32$，$n=\\pm4\\sqrt2$，即 $M(1,\\pm2\\sqrt2)$。",
+     "textEn": "$\\left(\\dfrac n2\\right)^2=8$ gives $n^2=32$, so $n=\\pm4\\sqrt2$ and $M(1,\\pm2\\sqrt2)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$FN=\\sqrt{2^2+(4\\sqrt2)^2}=\\sqrt{36}=6$（B）。",
+     "textEn": "$FN=\\sqrt{2^2+(4\\sqrt2)^2}=6$ (B)."
+    }
+   ],
+   "alt": {
+    "title": "用焦半径一步算",
+    "titleEn": "one step with the focal radius",
+    "body": "$M$ 在抛物线上，焦半径 $FM=x_M+\\dfrac p2=1+2=3$；而 $M$ 是中点，所以 $FN=2FM=6$——连 $n$ 都不必求。",
+    "bodyEn": "For a point on $y^2=8x$ the focal radius is $FM=x_M+\\dfrac p2=1+2=3$, and $M$ is the midpoint of $FN$, so $FN=2FM=6$ without ever finding $n$."
+   }
+  },
+  {
+   "no": 12,
+   "page": 7,
+   "topic": "limit-taylor",
+   "topicZh": "泰勒展开求极限",
+   "topicEn": "A limit by series",
+   "en": "Evaluate $\\displaystyle\\lim_{x\\to0}\\frac{\\sin2x-2x\\cos2x}{x^3}$.",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to0}\\frac{\\sin2x-2x\\cos2x}{x^3}$ 的值。",
+   "options": [
+    "$-\\dfrac83$",
+    "$0$",
+    "$\\dfrac43$",
+    "$\\dfrac83$"
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "三阶以下全部抵消，展开到 $x^3$：$\\sin2x=2x-\\dfrac{4}{3}x^3+\\cdots$，$2x\\cos2x=2x-4x^3+\\cdots$。洛必达要做三次，太慢。",
+   "hintEn": "Everything below order three cancels, so expand to $x^3$: $\\sin2x=2x-\\dfrac43x^3+\\cdots$ and $2x\\cos2x=2x-4x^3+\\cdots$. L'Hôpital would have to be applied three times.",
+   "solution": [
+    {
+     "label": "展开 sin",
+     "labelEn": "Expand sine",
+     "text": "$\\sin2x=2x-\\dfrac{(2x)^3}{6}+\\cdots=2x-\\dfrac43x^3+\\cdots$。",
+     "textEn": "$\\sin2x=2x-\\dfrac{(2x)^3}{6}+\\cdots=2x-\\dfrac43x^3+\\cdots$."
+    },
+    {
+     "label": "展开另一项",
+     "labelEn": "Expand the other term",
+     "text": "$\\cos2x=1-\\dfrac{(2x)^2}{2}+\\cdots$，故 $2x\\cos2x=2x-4x^3+\\cdots$。",
+     "textEn": "$\\cos2x=1-\\dfrac{(2x)^2}{2}+\\cdots$, so $2x\\cos2x=2x-4x^3+\\cdots$."
+    },
+    {
+     "label": "相减",
+     "labelEn": "Subtract",
+     "text": "分子 $=\\left(-\\dfrac43+4\\right)x^3+\\cdots=\\dfrac83x^3+\\cdots$。",
+     "textEn": "Numerator $=\\left(-\\dfrac43+4\\right)x^3+\\cdots=\\dfrac83x^3+\\cdots$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "极限 $\\dfrac83$（D）。",
+     "textEn": "The limit is $\\dfrac83$ (D)."
+    }
+   ],
+   "alt": {
+    "title": "先提 2x 再看结构",
+    "titleEn": "factor out 2x first",
+    "body": "分子 $=2x\\left(\\dfrac{\\sin2x}{2x}-\\cos2x\\right)$。括号里两项都在 $x\\to0$ 时趋于 $1$，差是二阶小量；用 $\\sin u-u\\cos u\\sim\\frac{u^3}{3}$（$u=2x$）一步得到 $\\frac{8x^3}{3}$。",
+    "bodyEn": "The numerator is $2x\\left(\\dfrac{\\sin2x}{2x}-\\cos2x\\right)$; both terms in the bracket tend to $1$, so their difference is of order two. Using $\\sin u-u\\cos u\\sim\\dfrac{u^3}{3}$ with $u=2x$ gives $\\dfrac{8x^3}{3}$ in one line."
+   }
+  },
+  {
+   "no": 13,
+   "page": 7,
+   "topic": "inflexion-candidates",
+   "topicZh": "拐点的判定",
+   "topicEn": "Which zeros of the second derivative are inflexions",
+   "en": "Find the $x$-coordinates of the points of inflexion of $f(x)=e^{-x}x^4$.",
+   "zh": "求函数 $f(x)=e^{-x}x^4$ 的拐点 $x$ 坐标。",
+   "options": [
+    "$0$",
+    "$0,\\ 2$",
+    "$2,\\ 6$",
+    "$0,\\ 2,\\ 6$"
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "$f''=e^{-x}x^2(x-2)(x-6)$，零点有三个，但 $x=0$ 处 $x^2$ 不变号——拐点要求凹凸性真的改变，所以只有 $2$ 和 $6$。",
+   "hintEn": "$f''=e^{-x}x^2(x-2)(x-6)$ has three zeros, but the factor $x^2$ does not change sign at $0$. An inflexion requires the concavity to change, so only $2$ and $6$ qualify.",
+   "solution": [
+    {
+     "label": "一阶导",
+     "labelEn": "First derivative",
+     "text": "$f'=4x^3e^{-x}-x^4e^{-x}=e^{-x}x^3(4-x)$。",
+     "textEn": "$f'=4x^3e^{-x}-x^4e^{-x}=e^{-x}x^3(4-x)$."
+    },
+    {
+     "label": "二阶导",
+     "labelEn": "Second derivative",
+     "text": "$f''=e^{-x}\\left[x^3(4-x)\\right]'=e^{-x}x^2(x^2-8x+12)=e^{-x}x^2(x-2)(x-6)$。",
+     "textEn": "$f''=e^{-x}\\left[x^3(4-x)\\right]'=e^{-x}x^2(x^2-8x+12)=e^{-x}x^2(x-2)(x-6)$."
+    },
+    {
+     "label": "看变号",
+     "labelEn": "Check sign changes",
+     "text": "$x=2$、$x=6$ 两侧 $f''$ 变号；$x=0$ 两侧 $f''$ 都是正的（凹向上），不是拐点。",
+     "textEn": "$f''$ changes sign at $x=2$ and $x=6$. Around $x=0$ it stays positive on both sides (concave up), so there is no inflexion there."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$2,\\ 6$（C）。",
+     "textEn": "$2,6$ (C)."
+    }
+   ],
+   "alt": {
+    "title": "用凹凸性一句话排除 0",
+    "titleEn": "kill x = 0 with convexity",
+    "body": "$x^4$ 在 $0$ 附近是「碗形」，乘上恒正的 $e^{-x}$ 后依然处处凹向上，$x=0$ 只是 $f''$ 的一个零点（曲线在这里极平），不是拐点。选项里含 $0$ 的 A、B、D 全部排除。",
+    "bodyEn": "Near $0$ the factor $x^4$ is a bowl and $e^{-x}$ is positive, so the curve stays concave up; $x=0$ is merely a zero of $f''$ where the curve is extremely flat, not an inflexion. Every option containing $0$ is therefore wrong."
+   }
+  },
+  {
+   "no": 14,
+   "page": 8,
+   "topic": "accumulated-area-graph",
+   "topicZh": "变上限积分的图像",
+   "topicEn": "The graph of an accumulated area",
+   "en": "As shown in Figure 2, the graph of $y=\\sin x$, $x\\in[0,\\pi]$, together with the $x$-axis and the line $x=t$ $(t\\in[0,\\pi])$ encloses a region of area $S$. Which graph shows $S=f(t)$?",
+   "zh": "如图 2 所示，函数 $y=\\sin x$，$x\\in[0,\\pi]$ 的图像与 $x$ 轴及直线 $x=t$（$t\\in[0,\\pi]$）围成封闭图形（阴影部分）的面积为 $S$。下列哪个图像可表示 $S$ 关于 $t$ 的函数关系 $S=f(t)$？",
+   "options": [
+    {
+     "zh": "图像 A",
+     "en": "Graph A"
+    },
+    {
+     "zh": "图像 B",
+     "en": "Graph B"
+    },
+    {
+     "zh": "图像 C",
+     "en": "Graph C"
+    },
+    {
+     "zh": "图像 D",
+     "en": "Graph D"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "$S(t)=\\displaystyle\\int_0^t\\sin x\\,dx=1-\\cos t$，从 $0$ 单调升到 $2$，且 $S'(t)=\\sin t$：开始在 $0$ 处平、中间最陡、到 $\\pi$ 又变平——正是 C 的 S 形。",
+   "hintEn": "$S(t)=\\displaystyle\\int_0^t\\sin x\\,dx=1-\\cos t$ rises monotonically from $0$ to $2$, and $S'(t)=\\sin t$: flat at $0$, steepest in the middle, flat again at $\\pi$ — exactly the S-shape of C.",
+   "solution": [
+    {
+     "label": "写出函数",
+     "labelEn": "Write $S(t)$",
+     "text": "$S(t)=\\displaystyle\\int_0^t\\sin x\\,dx=\\left[-\\cos x\\right]_0^t=1-\\cos t$。",
+     "textEn": "$S(t)=\\displaystyle\\int_0^t\\sin x\\,dx=\\left[-\\cos x\\right]_0^t=1-\\cos t$."
+    },
+    {
+     "label": "端点与单调性",
+     "labelEn": "Endpoints and monotonicity",
+     "text": "$S(0)=0$，$S(\\pi)=2$，且 $S'=\\sin t>0$ 于 $(0,\\pi)$，故单调递增——不含负值的图像（B、D）直接排除。",
+     "textEn": "$S(0)=0$ and $S(\\pi)=2$, and $S'=\\sin t>0$ on $(0,\\pi)$, so $S$ increases throughout; graphs with negative values (B and D) are out at once."
+    },
+    {
+     "label": "看斜率",
+     "labelEn": "Read the slope",
+     "text": "$S'=\\sin t$ 在 $t=0,\\pi$ 处为 $0$，在 $t=\\dfrac\\pi2$ 处最大：先平缓、中间最陡、末尾再平缓，A 的振荡形态不符。",
+     "textEn": "$S'=\\sin t$ vanishes at $0$ and $\\pi$ and peaks at $\\dfrac\\pi2$: slowly, then fastest, then slowly again. Graph A undulates and does not match."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "只有 C 符合（C）。",
+     "textEn": "Only C matches (C)."
+    }
+   ],
+   "figure": {
+    "src": "fig-q14-1.webp",
+    "alt": "图 2 的阴影区域与 A、B、C、D 四个候选图像",
+    "caption": "图 2：$y=\\sin x$ 与 $x=t$ 围成的区域，以及四个候选图像",
+    "captionEn": "Figure 2: the region enclosed by $y=\\sin x$ and $x=t$, with the four candidate graphs"
+   },
+   "alt": {
+    "title": "不看公式，只看「先平后陡再平」",
+    "titleEn": "read the slope, not the formula",
+    "body": "$t$ 刚离开 $0$ 时 $\\sin x$ 几乎为 $0$，面积几乎不长（切线水平）；到 $t=\\frac\\pi2$ 时高度最大、面积长得最快；接近 $\\pi$ 又慢下来。四张图里只有 C 是「水平—最陡—水平」的 S 形，B、D 一开始就往下掉，A 还跑到负的。",
+    "bodyEn": "Just after $0$ the height $\\sin x$ is nearly zero, so the area hardly grows; the growth is fastest at $t=\\frac\\pi2$; near $\\pi$ it slows down again. Only C shows that flat–steep–flat S-shape, while B and D fall from the start and A even goes negative."
+   }
+  },
+  {
+   "no": 15,
+   "page": 8,
+   "topic": "newton-cooling",
+   "topicZh": "牛顿冷却定律",
+   "topicEn": "Newton's law of cooling",
+   "en": "A hot object's rate of temperature change is proportional to the temperature difference from its surroundings. Food at $250^\\circ$C is taken out of a microwave and after 20 minutes has cooled to $80^\\circ$C. If the room is at $30^\\circ$C, how long until it cools to $40^\\circ$C? (to the nearest 0.1 minute)",
+   "zh": "根据牛顿的冷却定律，一热的物体其温度变化的速率与温差成正比。将食物从 $250^\\circ$C 的微波炉中拿出来，20 分钟后冷却到 $80^\\circ$C。若室温是 $30^\\circ$C，要多久才会冷却至 $40^\\circ$C？（时间取至最接近的 0.1 分钟）",
+   "options": [
+    "$9.6$",
+    "$24.7$",
+    "$32.2$",
+    "$41.7$"
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "用「比室温高多少」作变量：$\\theta=T-30$，$\\theta=\\theta_0e^{-kt}$，$\\theta_0=220$。由 $t=20$ 时 $\\theta=50$ 定 $k$，再解 $\\theta=10$。别把 $250$ 直接当 $\\theta_0$。",
+   "hintEn": "Work with the excess over room temperature: $\\theta=T-30$, so $\\theta=\\theta_0e^{-kt}$ with $\\theta_0=220$. The 20-minute reading fixes $k$, then solve for $\\theta=10$. Do not use $250$ as $\\theta_0$.",
+   "solution": [
+    {
+     "label": "列模型",
+     "labelEn": "Model",
+     "text": "$\\dfrac{d\\theta}{dt}=-k\\theta$，解得 $\\theta=220e^{-kt}$，即 $T=30+220e^{-kt}$。",
+     "textEn": "$\\dfrac{d\\theta}{dt}=-k\\theta$ gives $\\theta=220e^{-kt}$, i.e. $T=30+220e^{-kt}$."
+    },
+    {
+     "label": "定 k",
+     "labelEn": "Find $k$",
+     "text": "$t=20$ 时 $T=80$：$80=30+220e^{-20k}\\Rightarrow e^{-20k}=\\dfrac5{22}\\Rightarrow k=\\dfrac{\\ln(22/5)}{20}\\approx0.07408$。",
+     "textEn": "At $t=20$, $T=80$: $80=30+220e^{-20k}$, so $e^{-20k}=\\dfrac5{22}$ and $k=\\dfrac{\\ln(22/5)}{20}\\approx0.07408$."
+    },
+    {
+     "label": "求时间",
+     "labelEn": "Solve for $t$",
+     "text": "$T=40$：$40=30+220e^{-kt}\\Rightarrow e^{-kt}=\\dfrac1{22}\\Rightarrow t=\\dfrac{\\ln22}{k}\\approx\\dfrac{3.0910}{0.07408}\\approx41.7$。",
+     "textEn": "$T=40$ gives $e^{-kt}=\\dfrac1{22}$, so $t=\\dfrac{\\ln22}{k}\\approx\\dfrac{3.0910}{0.07408}\\approx41.7$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "约 $41.7$ 分钟（D）。",
+     "textEn": "About $41.7$ minutes (D)."
+    }
+   ],
+   "alt": {
+    "title": "用「温差比」避开求 k",
+    "titleEn": "use ratios and skip k",
+    "body": "温差从 $220$ 降到 $50$ 用 $20$ 分钟，从 $50$ 再降到 $10$ 只需再乘同一个比例 $e^{-kt}$。设所求为 $\\Delta t$，则 $\\dfrac{10}{50}=\\left(\\dfrac{50}{220}\\right)^{\\Delta t/20}$，取对数得 $\\Delta t=20\\dfrac{\\ln5}{\\ln4.4}\\approx21.7$，总时间 $20+21.7=41.7$ 分钟。",
+    "bodyEn": "The excess falls from $220$ to $50$ in $20$ minutes and then from $50$ to $10$ by the same factor. With $\\Delta t$ the extra time, $\\dfrac{10}{50}=\\left(\\dfrac{50}{220}\\right)^{\\Delta t/20}$, giving $\\Delta t=20\\dfrac{\\ln5}{\\ln4.4}\\approx21.7$ and a total of $41.7$ minutes — no need for $k$ at all."
+   }
+  },
+  {
+   "no": 16,
+   "label": "1",
+   "page": 14,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "induction-factorial",
+   "topicZh": "阶乘和的归纳证明",
+   "topicEn": "Induction on a factorial sum",
+   "en": "Use mathematical induction to prove that for every positive integer $n$, $$1\\times1!+2\\times2!+3\\times3!+\\cdots+n\\times n!=(n+1)!-1$$",
+   "zh": "用数学归纳法证明对于所有正整数 $n$，以下等式恒成立：$$1\\times1!+2\\times2!+3\\times3!+\\cdots+n\\times n!=(n+1)!-1$$",
+   "status": "checked",
+   "alt": {
+    "title": "先看出每一项都能拆",
+    "titleEn": "each term telescopes",
+    "body": "$k\\times k!=(k+1)!-k!$ 是关键恒等式：整个和就是 $(2!-1!)+(3!-2!)+\\cdots+((n+1)!-n!)$，相邻项首尾相消，只剩 $(n+1)!-1!$。用它检查归纳结果，也解释了为什么右边长得这么「干净」。",
+    "bodyEn": "The key identity is $k\\cdot k!=(k+1)!-k!$, so the whole sum is $(2!-1!)+(3!-2!)+\\cdots+((n+1)!-n!)$, which telescopes to $(n+1)!-1!$. This both checks the induction result and explains why the right-hand side is so clean."
+   },
+   "hint": "奠基 $n=1$：$1=2!-1$。递推的关键是把 $(n+1)(n+1)!$ 加到 $(n+1)!-1$ 上，提出公因式 $(n+1)!$ 就得到 $(n+2)!-1$。",
+   "hintEn": "Base case $n=1$: $1=2!-1$. The step is to add $(n+1)(n+1)!$ to $(n+1)!-1$ and factor out $(n+1)!$, which turns it into $(n+2)!-1$.",
+   "solution": [
+    {
+     "label": "奠基",
+     "labelEn": "Base",
+     "text": "$n=1$：左 $=1\\times1!=1$，右 $=2!-1=1$，两边相等，命题成立。",
+     "textEn": "For $n=1$ the left side is $1\\times1!=1$ and the right side is $2!-1=1$; they agree, so the statement holds."
+    },
+    {
+     "label": "假设",
+     "labelEn": "Assumption",
+     "text": "设 $n=k$（$k$ 为正整数）时命题成立，即 $1\\times1!+2\\times2!+\\cdots+k\\times k!=(k+1)!-1$。",
+     "textEn": "Assume the statement is true for $n=k$, that is $1\\times1!+2\\times2!+\\cdots+k\\times k!=(k+1)!-1$."
+    },
+    {
+     "label": "加第 k+1 项",
+     "labelEn": "Add the next term",
+     "text": "两边同加 $(k+1)(k+1)!$：左边变成前 $k+1$ 项之和，右边为 $(k+1)!-1+(k+1)(k+1)!$。",
+     "textEn": "Add $(k+1)(k+1)!$ to both sides: the left side becomes the sum of the first $k+1$ terms and the right side becomes $(k+1)!-1+(k+1)(k+1)!$."
+    },
+    {
+     "label": "因式分解",
+     "labelEn": "Factorise",
+     "text": "提出 $(k+1)!$：$(k+1)![1+(k+1)]-1=(k+1)!(k+2)-1=(k+2)!-1$。",
+     "textEn": "Factor out $(k+1)!$: $(k+1)![1+(k+1)]-1=(k+1)!(k+2)-1=(k+2)!-1$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "这就是 $n=k+1$ 时的命题形式。由数学归纳法，等式对所有正整数 $n$ 成立。",
+     "textEn": "This is exactly the statement for $n=k+1$. By the principle of mathematical induction the identity holds for every positive integer $n$."
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "label": "2",
+   "page": 14,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "quartic-trig-identity",
+   "topicZh": "四次三角恒等式",
+   "topicEn": "A quartic trigonometric identity",
+   "en": "",
+   "zh": "",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "",
+     "en": "Prove the identity $\\sin^4\\theta+\\cos^4\\theta=\\dfrac34+\\dfrac14\\cos4\\theta$.",
+     "zh": "证明恒等式 $\\sin^4\\theta+\\cos^4\\theta=\\dfrac34+\\dfrac14\\cos4\\theta$。"
+    },
+    {
+     "label": "(b)",
+     "marks": "",
+     "en": "Hence, or otherwise, find the general solution of $\\sin^4\\theta+\\cos^4\\theta=\\dfrac78$.",
+     "zh": "据此，或其他方法，求 $\\sin^4\\theta+\\cos^4\\theta=\\dfrac78$ 的一般解。"
+    }
+   ],
+   "alt": {
+    "title": "用倍角公式正面推",
+    "titleEn": "push through double angles",
+    "body": "$\\sin^4+\\cos^4=(\\sin^2+\\cos^2)^2-2\\sin^2\\cos^2=1-\\frac12\\sin^22\\theta$ 是最短路径；若从 $\\sin^2\\theta=\\frac{1-\\cos2\\theta}2$ 硬展开，会得到同样结果但多绕两行。",
+    "bodyEn": "$1-\\frac12\\sin^22\\theta$ is the shortest route. Expanding from $\\sin^2\\theta=\\frac{1-\\cos2\\theta}{2}$ gives the same answer but costs two extra lines."
+   },
+   "hint": "(a) 用 $\\sin^2\\theta+\\cos^2\\theta=1$ 与 $\\sin2\\theta=2\\sin\\theta\\cos\\theta$，再用倍角公式 $\\sin^22\\theta=\\dfrac{1-\\cos4\\theta}{2}$，把式子压成「常数 + $\\cos4\\theta$」。(b) 得到 $4\\theta=2k\\pi\\pm\\dfrac\\pi3$ 后，四个象限都要写出来，除以 $4$ 时别漏 $\\dfrac{k\\pi}{2}$。",
+   "hintEn": "(a) Use $\\sin^2\\theta+\\cos^2\\theta=1$ and $\\sin2\\theta=2\\sin\\theta\\cos\\theta$, then the double-angle form $\\sin^22\\theta=\\dfrac{1-\\cos4\\theta}{2}$, to reduce everything to a constant plus $\\cos4\\theta$. (b) From $4\\theta=2k\\pi\\pm\\dfrac\\pi3$ write out all four quadrants; dividing by $4$ produces the $\\dfrac{k\\pi}{2}$ term.",
+   "solution": [
+    {
+     "label": "(a) 配方",
+     "labelEn": "(a) Complete",
+     "text": "$\\sin^4\\theta+\\cos^4\\theta=(\\sin^2\\theta+\\cos^2\\theta)^2-2\\sin^2\\theta\\cos^2\\theta=1-\\dfrac12\\sin^22\\theta$。",
+     "textEn": "$\\sin^4\\theta+\\cos^4\\theta=(\\sin^2\\theta+\\cos^2\\theta)^2-2\\sin^2\\theta\\cos^2\\theta=1-\\dfrac12\\sin^22\\theta$."
+    },
+    {
+     "label": "(a) 降次",
+     "labelEn": "(a) Reduce the power",
+     "text": "$\\sin^22\\theta=\\dfrac{1-\\cos4\\theta}{2}$，故原式 $=1-\\dfrac{1-\\cos4\\theta}{4}=\\dfrac34+\\dfrac14\\cos4\\theta$，得证。",
+     "textEn": "$\\sin^22\\theta=\\dfrac{1-\\cos4\\theta}{2}$, so the expression equals $1-\\dfrac{1-\\cos4\\theta}{4}=\\dfrac34+\\dfrac14\\cos4\\theta$, as required."
+    },
+    {
+     "label": "(b) 代条件",
+     "labelEn": "(b) Substitute",
+     "text": "$\\dfrac34+\\dfrac14\\cos4\\theta=\\dfrac78\\Rightarrow\\dfrac14\\cos4\\theta=\\dfrac18\\Rightarrow\\cos4\\theta=\\dfrac12$。",
+     "textEn": "$\\dfrac34+\\dfrac14\\cos4\\theta=\\dfrac78$ gives $\\dfrac14\\cos4\\theta=\\dfrac18$, hence $\\cos4\\theta=\\dfrac12$."
+    },
+    {
+     "label": "(b) 通解",
+     "labelEn": "(b) General solution",
+     "text": "$4\\theta=2k\\pi\\pm\\dfrac\\pi3$，除以 $4$：$\\theta=\\dfrac{k\\pi}{2}\\pm\\dfrac{\\pi}{12}$，$k\\in\\mathbb Z$。",
+     "textEn": "$4\\theta=2k\\pi\\pm\\dfrac\\pi3$, so $\\theta=\\dfrac{k\\pi}{2}\\pm\\dfrac{\\pi}{12}$ with $k\\in\\mathbb Z$."
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "label": "3",
+   "page": 14,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "rotation-of-axes",
+   "topicZh": "转轴公式",
+   "topicEn": "Rotation of axes",
+   "en": "After rotating the coordinate axes anticlockwise through an angle $\\theta$ $(0^\\circ<\\theta<360^\\circ)$, the point $(23,-7)$ has coordinates $(17,b)$ in the new system, where $b>0$. Without drawing a graph, find $b$ and $\\theta$ (give $\\theta$ correct to two decimal places).",
+   "zh": "将坐标轴按逆时针方向旋转 $\\theta(0^\\circ<\\theta<360^\\circ)$ 角后，点 $(23,-7)$ 在新坐标系中的坐标为 $(17,b)$，其中 $b>0$。不许用图解法，求 $b$ 及 $\\theta$ 的值。（$\\theta$ 的答案准确至两位小数）",
+   "status": "checked",
+   "alt": {
+    "title": "把两次旋转看成一次复数乘法",
+    "titleEn": "see it as one complex multiplication",
+    "body": "新坐标 $(17,b)$ 相当于复数 $17+bi$，旧坐标 $-7+23i$ 由它乘 $e^{i\\theta}$ 得到。取模得 $|17+bi|=|{-7}+23i|=\\sqrt{578}$，立刻 $b=17$；再算商 $\\dfrac{-7+23i}{17+17i}=\\dfrac{8}{17}-\\dfrac{15}{17}i$，实部虚部直接就是 $\\cos\\theta$、$\\sin\\theta$，$\\theta\\approx-61.93^\\circ$。",
+    "bodyEn": "The new coordinates form $17+bi$ and the old ones $-7+23i$, with $e^{i\\theta}(17+17i)=-7+23i$. Taking moduli gives $b=17$ at once, and the quotient $\\dfrac{-7+23i}{17+17i}=\\dfrac8{17}-\\dfrac{15}{17}i$ hands you $\\cos\\theta$ and $\\sin\\theta$ directly."
+   },
+   "hint": "旋转不改变点到原点的距离：$23^2+7^2=17^2+b^2$，直接解出 $b=17$。再用两条方程 $23=17\\cos\\theta-17\\sin\\theta$、$-7=17\\sin\\theta+17\\cos\\theta$ 相加相减，得到 $\\cos\\theta=\\frac{8}{17}$、$\\sin\\theta=-\\frac{15}{17}$。",
+   "hintEn": "Rotation preserves the distance from the origin: $23^2+7^2=17^2+b^2$ gives $b=17$. Adding and subtracting $23=17\\cos\\theta-17\\sin\\theta$ and $-7=17\\sin\\theta+17\\cos\\theta$ gives $\\cos\\theta=\\frac8{17}$ and $\\sin\\theta=-\\frac{15}{17}$.",
+   "solution": [
+    {
+     "label": "利用不变量",
+     "labelEn": "Invariant",
+     "text": "旋转不改变长度：$23^2+(-7)^2=578=17^2+b^2\\Rightarrow b^2=289$；又 $b>0$，故 $b=17$。",
+     "textEn": "Rotation preserves length: $23^2+(-7)^2=578=17^2+b^2$, so $b^2=289$; since $b>0$, $b=17$."
+    },
+    {
+     "label": "写转轴公式",
+     "labelEn": "Rotation formulae",
+     "text": "$x=x'\\cos\\theta-y'\\sin\\theta$，$y=x'\\sin\\theta+y'\\cos\\theta$，代入 $(x',y')=(17,b)=(17,17)$：$23=17\\cos\\theta-17\\sin\\theta$，$-7=17\\sin\\theta+17\\cos\\theta$。",
+     "textEn": "$x=x'\\cos\\theta-y'\\sin\\theta$ and $y=x'\\sin\\theta+y'\\cos\\theta$ with $(x',y')=(17,17)$ give $23=17(\\cos\\theta-\\sin\\theta)$ and $-7=17(\\sin\\theta+\\cos\\theta)$."
+    },
+    {
+     "label": "相加相减",
+     "labelEn": "Add and subtract",
+     "text": "相加：$16=34\\cos\\theta\\Rightarrow\\cos\\theta=\\dfrac{8}{17}$；相减：$-30=34\\sin\\theta\\Rightarrow\\sin\\theta=-\\dfrac{15}{17}$。",
+     "textEn": "Adding: $16=34\\cos\\theta$, so $\\cos\\theta=\\dfrac8{17}$. Subtracting: $-30=34\\sin\\theta$, so $\\sin\\theta=-\\dfrac{15}{17}$."
+    },
+    {
+     "label": "定角",
+     "labelEn": "Fix the angle",
+     "text": "$\\cos\\theta>0$、$\\sin\\theta<0$ 说明 $\\theta$ 在第四象限：$\\tan^{-1}\\dfrac{15}{8}\\approx61.93^\\circ$，故 $\\theta\\approx360^\\circ-61.93^\\circ=\\boxed{298.07^\\circ}$。",
+     "textEn": "$\\cos\\theta>0$ and $\\sin\\theta<0$ put $\\theta$ in the fourth quadrant: $\\tan^{-1}\\frac{15}{8}\\approx61.93^\\circ$, hence $\\theta\\approx360^\\circ-61.93^\\circ=\\boxed{298.07^\\circ}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$b=17$，$\\theta\\approx298.07^\\circ$（与 $-61.93^\\circ$ 相差 $360^\\circ$，落在题目要求范围内）。",
+     "textEn": "$b=17$ and $\\theta\\approx298.07^\\circ$, which differs from $-61.93^\\circ$ by $360^\\circ$ and therefore lies in the required range."
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "label": "4",
+   "page": 14,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "bayes-default",
+   "topicZh": "贝氏定理",
+   "topicEn": "Bayes' theorem on loan defaults",
+   "en": "A bank classifies loan applicants as 'good credit' or 'ordinary credit'; good-credit applicants make up 65% of all applicants. Past data show that 3% of good-credit applicants and 20% of ordinary-credit applicants eventually default. One applicant is chosen at random and is found to have defaulted. Find the probability that this applicant belongs to the ordinary-credit class, and explain briefly why 20% cannot be used directly as the answer.",
+   "zh": "某银行受理的贷款申请人分为「信用良好」与「信用一般」两类，其中信用良好者占 65%。根据历史数据，信用良好的申请人中有 3% 最终违约，而信用一般的申请人中有 20% 最终违约。随机抽取一位申请人。若已知该申请人最终违约，求他属于「信用一般」类别的概率，并简要说明为什么不能直接使用 20% 作为答案。",
+   "status": "checked",
+   "alt": {
+    "title": "用「每万人」数格子",
+    "titleEn": "count a population of 10,000",
+    "body": "设 $10000$ 人：信用良好 $6500$ 人，违约 $6500\\times3\\%=195$ 人；信用一般 $3500$ 人，违约 $3500\\times20\\%=700$ 人。违约者共 $895$ 人，其中属于信用一般的是 $\\dfrac{700}{895}\\approx78.2\\%$——不写公式也能一次看清，而且顺带看到「违约者大多数来自信用一般」这一反直觉的结论。",
+    "bodyEn": "Take 10,000 applicants: 6,500 good with 195 defaults and 3,500 ordinary with 700 defaults. There are 895 defaults in all and $700/895\\approx78.2\\%$ of them come from the ordinary class — no formula needed, and the counter-intuitive conclusion becomes obvious."
+   },
+   "hint": "20% 是「信用一般者会违约」的概率，方向是「类别→违约」；题目问的是反方向「违约→类别」，必须用贝氏定理。先用全概率算出整体违约率 $0.65\\times0.03+0.35\\times0.20=0.0895$，再把「违约且信用一般」的 $0.07$ 从这 $0.0895$ 里分出来。",
+   "hintEn": "20% is $P(D\\mid O)$, from class to default, while the question asks the reverse. Use the total-probability law first: $0.65(0.03)+0.35(0.20)=0.0895$ is the overall default rate, and the ordinary-credit share of it is $0.07$.",
+   "solution": [
+    {
+     "label": "设事件",
+     "labelEn": "Name the events",
+     "text": "$G$：信用良好，$O$：信用一般，$D$：最终违约。已知 $P(G)=0.65$，$P(O)=0.35$，$P(D\\mid G)=0.03$，$P(D\\mid O)=0.20$。",
+     "textEn": "Let $G$ be good credit, $O$ ordinary credit and $D$ default. Then $P(G)=0.65$, $P(O)=0.35$, $P(D\\mid G)=0.03$ and $P(D\\mid O)=0.20$."
+    },
+    {
+     "label": "全概率",
+     "labelEn": "Total probability",
+     "text": "$P(D)=P(G)P(D\\mid G)+P(O)P(D\\mid O)=0.65(0.03)+0.35(0.20)=0.0195+0.0700=0.0895$。",
+     "textEn": "$P(D)=P(G)P(D\\mid G)+P(O)P(D\\mid O)=0.65(0.03)+0.35(0.20)=0.0195+0.0700=0.0895$."
+    },
+    {
+     "label": "贝氏定理",
+     "labelEn": "Bayes",
+     "text": "$P(O\\mid D)=\\dfrac{P(O)P(D\\mid O)}{P(D)}=\\dfrac{0.07}{0.0895}\\approx\\boxed{0.782}$，约 $78.2\\%$。",
+     "textEn": "$P(O\\mid D)=\\dfrac{P(O)P(D\\mid O)}{P(D)}=\\dfrac{0.07}{0.0895}\\approx\\boxed{0.782}$, about $78.2\\%$."
+    },
+    {
+     "label": "为什么不是 20%",
+     "labelEn": "Why not 20%",
+     "text": "$20\\%=P(D\\mid O)$ 是「已知信用一般，违约的概率」；所求 $P(O\\mid D)$ 是「已知违约，属于信用一般的概率」。条件与被条件的对象相反，一般不相等：本题中信用一般只占 $35\\%$，却贡献了 $0.07/0.0895\\approx78\\%$ 的违约者。",
+     "textEn": "$20\\%=P(D\\mid O)$ is 'probability of default given ordinary credit', whereas $P(O\\mid D)$ is 'probability of ordinary credit given default'. The two conditionals run in opposite directions and are generally unequal: ordinary-credit applicants are only 35% of the pool but supply about 78% of all defaults."
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "label": "5",
+   "page": 14,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "linear-ode-secx",
+   "topicZh": "一阶线性微分方程",
+   "topicEn": "A first-order linear ODE",
+   "en": "Every point $(x,y)$ on a curve $y=f(x)$ satisfies $\\dfrac{dy}{dx}+y\\tan x=2\\sec x$. If the curve passes through $(0,4)$, find its equation.",
+   "zh": "已知一曲线 $y=f(x)$ 上任何一点 $(x,y)$ 都满足方程式 $\\dfrac{dy}{dx}+y\\tan x=2\\sec x$。若该曲线经过点 $(0,4)$，求该曲线的方程式。",
+   "status": "checked",
+   "alt": {
+    "title": "先猜正弦与余弦的组合",
+    "titleEn": "guess a sine-cosine combination",
+    "body": "右边只有 $\\sec x$、左边系数是 $\\tan x$，都是三角函数；试 $y=A\\sin x+B\\cos x$ 代入：$y'+y\\tan x=\\dfrac{A\\cos^2x-B\\sin x\\cos x+A\\sin^2x+B\\cos x\\sin x}{\\cos x}=\\dfrac{A}{\\cos x}$，故 $A=2$；再由 $y(0)=4$ 得 $B=4$。比积分因子快，而且不用记 $\\int\\tan x\\,dx$。",
+    "bodyEn": "Everything is trigonometric, so try $y=A\\sin x+B\\cos x$. Then $y'+y\\tan x=\\dfrac{A}{\\cos x}$, giving $A=2$, and $y(0)=4$ gives $B=4$. Faster than the integrating factor and it never requires $\\int\\tan x\\,dx$."
+   },
+   "hint": "积分因子是 $e^{\\int\\tan x\\,dx}=\\sec x$：两边乘 $\\sec x$ 后左边正好是 $(y\\sec x)'$，右边是 $2\\sec^2x$，逐项积分再代初值。",
+   "hintEn": "The integrating factor is $e^{\\int\\tan x\\,dx}=\\sec x$. Multiplying through makes the left side exactly $(y\\sec x)'$ and the right side $2\\sec^2x$; integrate and use the initial point.",
+   "solution": [
+    {
+     "label": "积分因子",
+     "labelEn": "Integrating factor",
+     "text": "$P(x)=\\tan x$，$e^{\\int P\\,dx}=e^{-\\ln|\\cos x|}=\\sec x$。",
+     "textEn": "With $P(x)=\\tan x$, the factor is $e^{\\int P\\,dx}=e^{-\\ln|\\cos x|}=\\sec x$."
+    },
+    {
+     "label": "改写为导数",
+     "labelEn": "Rewrite as a derivative",
+     "text": "两边乘 $\\sec x$：$y'\\sec x+y\\sec x\\tan x=2\\sec^2x$，即 $(y\\sec x)'=2\\sec^2x$。",
+     "textEn": "Multiplying by $\\sec x$ gives $y'\\sec x+y\\sec x\\tan x=2\\sec^2x$, that is $(y\\sec x)'=2\\sec^2x$."
+    },
+    {
+     "label": "积分",
+     "labelEn": "Integrate",
+     "text": "$y\\sec x=\\displaystyle\\int2\\sec^2x\\,dx=2\\tan x+C$。",
+     "textEn": "$y\\sec x=\\displaystyle\\int2\\sec^2x\\,dx=2\\tan x+C$."
+    },
+    {
+     "label": "代初值",
+     "labelEn": "Initial condition",
+     "text": "$x=0$、$y=4$：$4\\cdot1=0+C\\Rightarrow C=4$。",
+     "textEn": "At $x=0$, $y=4$: $4\\cdot1=0+C$, so $C=4$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$y=\\dfrac{2\\tan x+4}{\\sec x}=2\\sin x+4\\cos x$。",
+     "textEn": "$y=\\dfrac{2\\tan x+4}{\\sec x}=2\\sin x+4\\cos x$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "Check",
+     "text": "$y'=2\\cos x-4\\sin x$，$y'+y\\tan x=2\\cos x-4\\sin x+(2\\sin x+4\\cos x)\\dfrac{\\sin x}{\\cos x}=\\dfrac{2\\cos^2x+2\\sin^2x}{\\cos x}=2\\sec x$ ✓。",
+     "textEn": "$y'=2\\cos x-4\\sin x$, so $y'+y\\tan x=\\dfrac{2\\cos^2x+2\\sin^2x}{\\cos x}=2\\sec x$, as required."
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "label": "6",
+   "page": 14,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "stationary-log-quadratic",
+   "topicZh": "对数二次函数的极值",
+   "topicEn": "Extremes of a log-plus-quadratic function",
+   "en": "Given that $x=3$ is a stationary point of the function $f(x)=a\\ln(1+x)+x^2-10x$, where $a$ is a constant:",
+   "zh": "已知 $x=3$ 是函数 $f(x)=a\\ln(1+x)+x^2-10x$ 的一个驻点，其中 $a$ 为常数：",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "en": "Find the value of $a$.",
+     "zh": "求 $a$ 的值。"
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "en": "Determine the intervals on which $f(x)$ is increasing and those on which it is decreasing.",
+     "zh": "判断函数 $f(x)$ 在哪个区间内递增或递减。"
+    },
+    {
+     "label": "(c)",
+     "marks": "2%",
+     "en": "Find the local maximum and the local minimum of $f(x)$.",
+     "zh": "求 $f(x)$ 的极大值与极小值。"
+    }
+   ],
+   "alt": {
+    "title": "别忘了定义域 x > -1",
+    "titleEn": "remember the domain x > -1",
+    "body": "$\\ln(1+x)$ 只在 $x>-1$ 有定义，而 $f'$ 的分母 $1+x$ 也正好在 $x=-1$ 变号——若忽略定义域，容易在 $x<-1$ 上多写一段「递减」，$x=-1$ 附近还会被误判为极值点。",
+    "bodyEn": "$\\ln(1+x)$ is defined only for $x>-1$, and the denominator $1+x$ of $f'$ changes sign exactly at $x=-1$. Ignoring the domain tempts you to add a decreasing branch on $x<-1$ and to mistreat $x=-1$ as an extreme point."
+   },
+   "hint": "(a) 「驻点」就是 $f'(x)=0$，代入 $x=3$ 解 $a$。(b) 把 $a=16$ 代回，$f'(x)=\\dfrac{2(x-1)(x-3)}{1+x}$，注意定义域 $x>-1$，再列表看符号。(c) 极大值在 $x=1$，极小值在 $x=3$。",
+   "hintEn": "(a) A stationary point means $f'(3)=0$, which fixes $a$. (b) With $a=16$, $f'(x)=\\dfrac{2(x-1)(x-3)}{1+x}$ on the domain $x>-1$; tabulate the signs. (c) Local maximum at $x=1$, local minimum at $x=3$.",
+   "solution": [
+    {
+     "label": "(a) 求导",
+     "labelEn": "(a) Differentiate",
+     "text": "$f'(x)=\\dfrac{a}{1+x}+2x-10$。",
+     "textEn": "$f'(x)=\\dfrac{a}{1+x}+2x-10$."
+    },
+    {
+     "label": "(a) 驻点条件",
+     "labelEn": "(a) Stationary condition",
+     "text": "$f'(3)=\\dfrac a4+6-10=0\\Rightarrow\\dfrac a4=4\\Rightarrow a=16$。",
+     "textEn": "$f'(3)=\\dfrac a4+6-10=0$, so $\\dfrac a4=4$ and $a=16$."
+    },
+    {
+     "label": "(b) 通分",
+     "labelEn": "(b) Common denominator",
+     "text": "$f'(x)=\\dfrac{16+(2x-10)(1+x)}{1+x}=\\dfrac{2x^2-8x+6}{1+x}=\\dfrac{2(x-1)(x-3)}{1+x}$。",
+     "textEn": "$f'(x)=\\dfrac{16+(2x-10)(1+x)}{1+x}=\\dfrac{2x^2-8x+6}{1+x}=\\dfrac{2(x-1)(x-3)}{1+x}$."
+    },
+    {
+     "label": "(b) 单调区间",
+     "labelEn": "(b) Intervals",
+     "text": "定义域 $x>-1$。$-1<x<1$：$f'>0$，递增；$1<x<3$：$f'<0$，递减；$x>3$：$f'>0$，递增。",
+     "textEn": "On the domain $x>-1$: $f'>0$ for $-1<x<1$ (increasing), $f'<0$ for $1<x<3$ (decreasing) and $f'>0$ for $x>3$ (increasing)."
+    },
+    {
+     "label": "(c) 极大值",
+     "labelEn": "(c) Local maximum",
+     "text": "$x=1$ 处由增转减：$f(1)=16\\ln2+1-10=16\\ln2-9\\approx2.090$。",
+     "textEn": "At $x=1$ the function turns from increasing to decreasing: $f(1)=16\\ln2+1-10=16\\ln2-9\\approx2.090$."
+    },
+    {
+     "label": "(c) 极小值",
+     "labelEn": "(c) Local minimum",
+     "text": "$x=3$ 处由减转增：$f(3)=32\\ln2+9-30=32\\ln2-21\\approx1.181$。",
+     "textEn": "At $x=3$ it turns from decreasing to increasing: $f(3)=32\\ln2+9-30=32\\ln2-21\\approx1.181$."
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "label": "7",
+   "page": 14,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "ln-integral-trapezoidal",
+   "topicZh": "对数函数的定积分与梯形法",
+   "topicEn": "Integrating ln x and the trapezoidal rule",
+   "en": "Given $f(x)=\\ln x$:",
+   "zh": "已知 $f(x)=\\ln x$：",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "3%",
+     "en": "Evaluate $\\displaystyle\\int_1^2 f(x)\\,dx$.",
+     "zh": "求 $\\displaystyle\\int_1^2 f(x)\\,dx$。"
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "en": "Using the trapezoidal rule with $n=4$, find an approximate value of $\\displaystyle\\int_1^2 f(x)\\,dx$ (correct to four decimal places).",
+     "zh": "利用梯形法，取 $n=4$，求 $\\displaystyle\\int_1^2 f(x)\\,dx$ 的近似值（答案准确至四位小数）。"
+    }
+   ],
+   "alt": {
+    "title": "用真值检查近似值的方向",
+    "titleEn": "check the direction of the error",
+    "body": "$\\ln x$ 在 $[1,2]$ 上凹向下，梯形法把曲线下方补成直线，一定**低估**：真值 $0.3863$，近似值 $0.3837$ 略小，方向对。若算出比真值大，说明函数值或系数抄错了。",
+    "bodyEn": "$\\ln x$ is concave on $[1,2]$, so joining the sampled points by straight lines sits below the curve and the estimate must be too small: $0.3837<0.3863$ is the right direction, and a value above the true one would signal a copying error."
+   },
+   "hint": "(a) $\\int\\ln x\\,dx=x\\ln x-x+C$，代上下限得 $2\\ln2-1$。(b) $h=0.25$，取 $x=1,1.25,1.5,1.75,2$ 五个函数值，套 $\\dfrac h2\\left[y_0+y_4+2(y_1+y_2+y_3)\\right]$，结果略小于真值（$\\ln x$ 是凹函数，梯形法低估）。",
+   "hintEn": "(a) $\\int\\ln x\\,dx=x\\ln x-x+C$ gives $2\\ln2-1$. (b) With $h=0.25$ use the five values at $x=1,1.25,1.5,1.75,2$ in $\\dfrac h2\\left[y_0+y_4+2(y_1+y_2+y_3)\\right]$; the result is slightly below the true value because $\\ln x$ is concave.",
+   "solution": [
+    {
+     "label": "(a) 原函数",
+     "labelEn": "(a) Antiderivative",
+     "text": "分部积分：$\\displaystyle\\int\\ln x\\,dx=x\\ln x-\\int x\\cdot\\dfrac1x\\,dx=x\\ln x-x+C$。",
+     "textEn": "Integrating by parts, $\\displaystyle\\int\\ln x\\,dx=x\\ln x-\\int x\\cdot\\dfrac1x\\,dx=x\\ln x-x+C$."
+    },
+    {
+     "label": "(a) 代上下限",
+     "labelEn": "(a) Evaluate",
+     "text": "$\\left[x\\ln x-x\\right]_1^2=(2\\ln2-2)-(0-1)=\\boxed{2\\ln2-1}\\approx0.3863$。",
+     "textEn": "$\\left[x\\ln x-x\\right]_1^2=(2\\ln2-2)-(0-1)=\\boxed{2\\ln2-1}\\approx0.3863$."
+    },
+    {
+     "label": "(b) 步长",
+     "labelEn": "(b) Step",
+     "text": "$h=\\dfrac{2-1}{4}=0.25$，节点 $x=1,1.25,1.5,1.75,2$。",
+     "textEn": "$h=\\dfrac{2-1}{4}=0.25$ with nodes $x=1,1.25,1.5,1.75,2$."
+    },
+    {
+     "label": "(b) 函数值",
+     "labelEn": "(b) Function values",
+     "text": "$y_0,\\dots,y_4=0,\\ 0.2231,\\ 0.4055,\\ 0.5596,\\ 0.6931$。",
+     "textEn": "$y_0,\\dots,y_4=0,\\ 0.2231,\\ 0.4055,\\ 0.5596,\\ 0.6931$."
+    },
+    {
+     "label": "(b) 求和",
+     "labelEn": "(b) Sum",
+     "text": "$y_0+y_4=0.6931$；$y_1+y_2+y_3=1.1882$。",
+     "textEn": "$y_0+y_4=0.6931$ and $y_1+y_2+y_3=1.1882$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$\\dfrac{0.25}{2}\\left[0.6931+2(1.1882)\\right]=0.125\\times3.0695\\approx\\boxed{0.3837}$。",
+     "textEn": "$\\dfrac{0.25}{2}\\left[0.6931+2(1.1882)\\right]=0.125\\times3.0695\\approx\\boxed{0.3837}$."
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "label": "8",
+   "page": 14,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "volume-partial-fraction",
+   "topicZh": "部分分式求旋转体体积",
+   "topicEn": "A volume via partial fractions",
+   "en": "As shown in Figure 1, the region $R$ is bounded by the curve $y=\\dfrac{1}{x^2+5x+6}$, the lines $x=0$, $x=1$ and the $x$-axis. Find the volume of the solid generated when $R$ is rotated through one revolution about the $x$-axis.",
+   "zh": "如图 1 所示，曲线 $y=\\dfrac{1}{x^2+5x+6}$、直线 $x=0$、$x=1$ 与 $x$ 轴所围成区域为 $R$。求区域 $R$ 绕 $x$ 轴旋转一周所得的旋转体体积。",
+   "status": "checked",
+   "figure": {
+    "src": "fig-p2q8-1.webp",
+    "alt": "曲线 y=1/(x²+5x+6)、x=0、x=1 与 x 轴围成的区域 R",
+    "caption": "图 1：区域 $R$（$0\\le x\\le1$，$0\\le y\\le\\dfrac{1}{x^2+5x+6}$）",
+    "captionEn": "Figure 1: the region $R$, $0\\le x\\le1$, $0\\le y\\le\\dfrac{1}{x^2+5x+6}$"
+   },
+   "alt": {
+    "title": "先估个大小再算",
+    "titleEn": "estimate before you integrate",
+    "body": "$y$ 在 $[0,1]$ 上从 $\\frac16$ 降到 $\\frac1{12}$，所以体积介于 $\\pi\\cdot\\frac1{36}\\approx0.09$ 与 $\\pi\\cdot\\frac1{144}\\approx0.02$ 之间。算出 $0.045$ 落在区间内，说明没有漏项；若得到 $0.4$ 之类，立刻回头检查平方。",
+    "bodyEn": "On $[0,1]$ the height falls from $\\frac16$ to $\\frac1{12}$, so the volume must lie between about $0.02$ and $0.09$. The computed $0.045$ sits inside that window, confirming no term was lost; an answer like $0.4$ would send you straight back to the squaring step."
+   },
+   "hint": "圆盘法 $V=\\pi\\displaystyle\\int_0^1\\frac{dx}{(x^2+5x+6)^2}$，而 $\\dfrac{1}{x^2+5x+6}=\\dfrac{1}{x+2}-\\dfrac{1}{x+3}$；平方后再拆，三项都能直接积分。",
+   "hintEn": "Disc method: $V=\\pi\\displaystyle\\int_0^1\\dfrac{dx}{(x^2+5x+6)^2}$, and $\\dfrac1{x^2+5x+6}=\\dfrac1{x+2}-\\dfrac1{x+3}$. Square it, split again, and every term integrates directly.",
+   "solution": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "圆盘法：$V=\\pi\\displaystyle\\int_0^1y^2\\,dx=\\pi\\int_0^1\\frac{dx}{(x^2+5x+6)^2}$。",
+     "textEn": "Disc method: $V=\\pi\\displaystyle\\int_0^1y^2\\,dx=\\pi\\int_0^1\\dfrac{dx}{(x^2+5x+6)^2}$."
+    },
+    {
+     "label": "拆项",
+     "labelEn": "Partial fractions",
+     "text": "$\\dfrac{1}{x^2+5x+6}=\\dfrac{1}{(x+2)(x+3)}=\\dfrac{1}{x+2}-\\dfrac{1}{x+3}$。",
+     "textEn": "$\\dfrac{1}{x^2+5x+6}=\\dfrac{1}{(x+2)(x+3)}=\\dfrac{1}{x+2}-\\dfrac{1}{x+3}$."
+    },
+    {
+     "label": "平方",
+     "labelEn": "Square",
+     "text": "被积函数 $=\\dfrac{1}{(x+2)^2}-\\dfrac{2}{(x+2)(x+3)}+\\dfrac{1}{(x+3)^2}$。",
+     "textEn": "The integrand becomes $\\dfrac1{(x+2)^2}-\\dfrac2{(x+2)(x+3)}+\\dfrac1{(x+3)^2}$."
+    },
+    {
+     "label": "分别积分",
+     "labelEn": "Integrate term by term",
+     "text": "$\\displaystyle\\int_0^1\\frac{dx}{(x+2)^2}=\\dfrac16$；$\\displaystyle\\int_0^1\\frac{dx}{(x+3)^2}=\\dfrac1{12}$；$\\displaystyle\\int_0^1\\frac{2\\,dx}{(x+2)(x+3)}=2\\left[\\ln\\dfrac{x+2}{x+3}\\right]_0^1=2\\ln\\dfrac98$。",
+     "textEn": "$\\displaystyle\\int_0^1\\dfrac{dx}{(x+2)^2}=\\dfrac16$, $\\displaystyle\\int_0^1\\dfrac{dx}{(x+3)^2}=\\dfrac1{12}$ and $\\displaystyle\\int_0^1\\dfrac{2\\,dx}{(x+2)(x+3)}=2\\left[\\ln\\dfrac{x+2}{x+3}\\right]_0^1=2\\ln\\dfrac98$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$V=\\pi\\left(\\dfrac16+\\dfrac1{12}-2\\ln\\dfrac98\\right)=\\pi\\left(\\dfrac14-2\\ln\\dfrac98\\right)\\approx\\boxed{0.0453}$。",
+     "textEn": "$V=\\pi\\left(\\dfrac16+\\dfrac1{12}-2\\ln\\dfrac98\\right)=\\pi\\left(\\dfrac14-2\\ln\\dfrac98\\right)\\approx\\boxed{0.0453}$."
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "label": "9",
+   "page": 15,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "ellipse-tangent-circle",
+   "topicZh": "椭圆参数点与外切圆",
+   "topicEn": "Parametric ellipse and an externally tangent circle",
+   "en": "In the Cartesian plane, the point $P(3\\cos t,\\,2\\sin t)$ lies on the curve $C_1$, where $t$ is a parameter and $t\\in[0,2\\pi)$.",
+   "zh": "在平面直角坐标系中，点 $P(3\\cos t,\\,2\\sin t)$ 是曲线 $C_1$ 上一点，其中 $t$ 是参数，且 $t\\in[0,2\\pi)$。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "en": "Find the Cartesian equation of $C_1$ and state what kind of curve it is.",
+     "zh": "求曲线 $C_1$ 的卡氏方程，并说明它是什么图形。"
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "en": "Take $P$ as centre and draw a circle of radius 2. When this circle is externally tangent to the circle $(x-5)^2+y^2=1$, find the value of $\\cos t$.",
+     "zh": "以 $P$ 为圆心，作一半径为 $2$ 的圆。当此圆与另一圆 $(x-5)^2+y^2=1$ 外切时，求 $\\cos t$ 的值。"
+    },
+    {
+     "label": "(c)",
+     "marks": "1%",
+     "en": "Under the condition in (b), with $t\\in[0,2\\pi)$, how many different positions can $P$ take? Explain.",
+     "zh": "在 (b) 题的条件下，当 $t\\in[0,2\\pi)$ 时，满足条件的点 $P$ 共有多少个不同的位置？说明理由。"
+    }
+   ],
+   "alt": {
+    "title": "把 P 换成「弦长 3」的几何图像",
+    "titleEn": "think of a circle of radius 3",
+    "body": "条件 $|PC|=3$ 说明 $P$ 落在以 $(5,0)$ 为圆心、半径 $3$ 的圆上；这个圆与椭圆的交点就是答案。两个二次曲线最多交于四点，而本题只有两个——所以 (c) 不必解完全部参数也能回答 $2$。",
+    "bodyEn": "$|PC|=3$ places $P$ on the circle centred at $(5,0)$ with radius $3$; the answers are the intersections of that circle with the ellipse. Two conics meet in at most four points, and here only two occur, so part (c) can be answered before solving anything."
+   },
+   "hint": "(a) 由 $\\cos t=\\frac x3$、$\\sin t=\\frac y2$ 消参得 $\\frac{x^2}9+\\frac{y^2}4=1$，是椭圆。(b) 外切即圆心距等于半径和 $2+1=3$：$P$ 到 $(5,0)$ 的距离为 $3$，平方后得 $5\\cos^2t-30\\cos t+20=0$，只要 $3-\\sqrt5$ 这一支。(c) 每个 $\\cos t$ 值给出两个对称点。",
+   "hintEn": "(a) Eliminate $t$ with $\\cos t=\\frac x3$, $\\sin t=\\frac y2$ to get $\\frac{x^2}9+\\frac{y^2}4=1$, an ellipse. (b) External tangency means the centre distance is $2+1=3$: solve $|PC|=3$ and keep $3-\\sqrt5$. (c) Each admissible $\\cos t$ gives two symmetric points.",
+   "solution": [
+    {
+     "label": "(a) 消参",
+     "labelEn": "(a) Eliminate the parameter",
+     "text": "$\\cos t=\\dfrac x3$、$\\sin t=\\dfrac y2$，平方相加：$\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$，是以原点为中心、半长轴 $3$、半短轴 $2$ 的椭圆。",
+     "textEn": "From $\\cos t=\\dfrac x3$ and $\\sin t=\\dfrac y2$, squaring and adding gives $\\dfrac{x^2}9+\\dfrac{y^2}4=1$: an ellipse centred at the origin with semi-axes $3$ and $2$."
+    },
+    {
+     "label": "(b) 相切条件",
+     "labelEn": "(b) Tangency condition",
+     "text": "已知圆圆心 $(5,0)$、半径 $1$；外切时圆心距等于半径之和：$|PC|=2+1=3$。",
+     "textEn": "The given circle has centre $(5,0)$ and radius $1$; external tangency means the distance between centres equals $2+1=3$, so $|PC|=3$."
+    },
+    {
+     "label": "(b) 列方程",
+     "labelEn": "(b) Equation",
+     "text": "$(3\\cos t-5)^2+(2\\sin t)^2=9\\Rightarrow9\\cos^2t-30\\cos t+25+4-4\\cos^2t=9$，即 $5\\cos^2t-30\\cos t+20=0$，${\\cos^2t-6\\cos t+4=0}$。",
+     "textEn": "$(3\\cos t-5)^2+(2\\sin t)^2=9$ expands to $5\\cos^2t-30\\cos t+20=0$, i.e. $\\cos^2t-6\\cos t+4=0$."
+    },
+    {
+     "label": "(b) 解方程",
+     "labelEn": "(b) Solve",
+     "text": "$\\cos t=3\\pm\\sqrt5$；$3+\\sqrt5\\approx5.24$ 不合（$|\\cos t|\\le1$），故 $\\cos t=3-\\sqrt5\\approx0.7639$，$t\\approx\\pm40.19^\\circ$。",
+     "textEn": "$\\cos t=3\\pm\\sqrt5$; the value $3+\\sqrt5\\approx5.24$ is impossible since $|\\cos t|\\le1$, leaving $\\cos t=3-\\sqrt5\\approx0.7639$, i.e. $t\\approx\\pm40.19^\\circ$."
+    },
+    {
+     "label": "(c) 计数",
+     "labelEn": "(c) Count the positions",
+     "text": "$t\\approx40.19^\\circ$ 与 $t\\approx319.81^\\circ$ 给出 $P\\approx(2.29,\\pm1.29)$，$y$ 一正一负是两个不同的点，所以共有 $\\boxed{2}$ 个。",
+     "textEn": "$t\\approx40.19^\\circ$ and $t\\approx319.81^\\circ$ give $P\\approx(2.29,\\pm1.29)$; one has $y>0$ and the other $y<0$, so they are two distinct points and the answer is $\\boxed{2}$."
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "label": "10",
+   "page": 15,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "quintic-complex-roots",
+   "topicZh": "复系数多项式求根",
+   "topicEn": "Solving a quintic with a given complex root",
+   "en": "In the complex number system $\\mathbb C$, the equation $x^5-2x^4+2x^3-8x^2+16x-16=0$ is known to have a root $1+i$. Solve the equation.",
+   "zh": "在复数集 $\\mathbb C$ 中，已知方程式 $x^5-2x^4+2x^3-8x^2+16x-16=0$ 有一个根是 $1+i$。解此方程式。",
+   "status": "checked",
+   "alt": {
+    "title": "用韦达先定剩下三根的和",
+    "titleEn": "use Vieta to guess the cubic",
+    "body": "五个根之和 $=2$，已知的两根之和也是 $2$，所以其余三根之和为 $0$；常数项 $-16$ 与首项系数 $1$ 给出五根之积 $16$，而已知两根之积为 $2$，故其余三根之积为 $8$。和为 $0$、积为 $8$ 且实系数，最自然的就是 $2,\\ -1\\pm\\sqrt3 i$——正好是 $x^3=8$ 的三个根。",
+    "bodyEn": "The sum of the five roots is $2$ and the two known roots already sum to $2$, so the remaining three sum to $0$; their product is $16/2=8$. Three roots with sum $0$ and product $8$ point immediately at $2$ and $-1\\pm\\sqrt3i$, the cube roots of $8$."
+   },
+   "hint": "实系数多项式的复根成共轭出现，所以 $1-i$ 也是根，$(x-1-i)(x-1+i)=x^2-2x+2$ 整除原式；做一次多项式除法得到三次式，再看能不能提公因式。",
+   "hintEn": "Real coefficients force the conjugate root $1-i$, so $x^2-2x+2$ divides the quintic. Divide once to get a cubic, then factor what remains.",
+   "solution": [
+    {
+     "label": "共轭根",
+     "labelEn": "Conjugate root",
+     "text": "多项式系数全为实数，故 $1-i$ 也是根。",
+     "textEn": "All coefficients are real, so $1-i$ is also a root."
+    },
+    {
+     "label": "二次因式",
+     "labelEn": "Quadratic factor",
+     "text": "$(x-1-i)(x-1+i)=(x-1)^2+1=x^2-2x+2$。",
+     "textEn": "$(x-1-i)(x-1+i)=(x-1)^2+1=x^2-2x+2$."
+    },
+    {
+     "label": "长除法",
+     "labelEn": "Long division",
+     "text": "$(x^5-2x^4+2x^3-8x^2+16x-16)\\div(x^2-2x+2)=x^3-8$（余 $0$）。",
+     "textEn": "Dividing gives $x^5-2x^4+2x^3-8x^2+16x-16=(x^2-2x+2)(x^3-8)$ with zero remainder."
+    },
+    {
+     "label": "解三次式",
+     "labelEn": "Solve the cubic",
+     "text": "$x^3=8\\Rightarrow x=2$，或 $x=2\\omega$、$2\\omega^2$，其中 $\\omega=\\cos120^\\circ+i\\sin120^\\circ$，即 $-1\\pm\\sqrt3\\,i$。",
+     "textEn": "$x^3=8$ gives $x=2$ and $x=2\\omega,2\\omega^2$ with $\\omega=\\cos120^\\circ+i\\sin120^\\circ$, i.e. $-1\\pm\\sqrt3i$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "五个根：$x=1\\pm i,\\ 2,\\ -1\\pm\\sqrt3\\,i$。",
+     "textEn": "The five roots are $x=1\\pm i,\\ 2,\\ -1\\pm\\sqrt3i$."
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "label": "11",
+   "page": 15,
+   "section": "p2",
+   "marks": "10%",
+   "topic": "work-plane-intersection",
+   "topicZh": "功、平面方程与交点",
+   "topicEn": "Work, a plane equation and an intersection",
+   "en": "A fixed coordinate system is set up in space, with lengths measured in metres. A drone moves from the point $A(1,1,4)$ to the point $B(4,7,4)$ under the action of the force $\\vec F=\\begin{pmatrix}3\\\\1\\\\0\\end{pmatrix}$ N. A ground control centre has set up a safety-check plane $\\pi$ passing through the three points $P(0,0,0)$, $Q(2,1,0)$ and $R(0,1,2)$.",
+   "zh": "空间中取一固定坐标系，长度单位为米（m）。某无人机在力 $\\vec F=\\begin{pmatrix}3\\\\1\\\\0\\end{pmatrix}$ N 的作用下从点 $A(1,1,4)$ 飞向点 $B(4,7,4)$。地面控制中心设置了一个安全检测平面 $\\pi$，该平面经过三个点 $P(0,0,0)$、$Q(2,1,0)$、$R(0,1,2)$。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "en": "Find the work done by the force on the drone (in joules).",
+     "zh": "求此无人机所作的功（焦耳为单位）。"
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "en": "Find the equation of the plane $\\pi$.",
+     "zh": "求平面 $\\pi$ 的方程。"
+    },
+    {
+     "label": "(c)",
+     "marks": "2%",
+     "en": "Determine whether the flight path $AB$ is perpendicular to the plane $\\pi$.",
+     "zh": "判断此无人机的飞行路径 $AB$ 是否与平面 $\\pi$ 垂直。"
+    },
+    {
+     "label": "(d)",
+     "marks": "3%",
+     "en": "Find the point where the path $AB$ meets the plane $\\pi$.",
+     "zh": "求无人机沿路径 $AB$ 飞行时，它与平面 $\\pi$ 的交点。"
+    }
+   ],
+   "alt": {
+    "title": "面积法交叉验算法向量",
+    "titleEn": "cross-check the normal",
+    "body": "算完 $(1,-2,1)$ 后随手验证：$P,Q,R$ 都应满足 $x-2y+z=0$——$0$、$2-2=0$、$0-2+2=0$ 全部成立。这一步能抓住符号写反的错误，比重新算一次叉积快。",
+    "bodyEn": "Check that all three given points satisfy $x-2y+z=0$: $0$, $2-2=0$ and $0-2+2=0$. This one-line test catches a sign error faster than recomputing the cross product."
+   },
+   "hint": "(a) 功是力与位移的点积：$W=\\vec F\\cdot\\overrightarrow{AB}$。(b) 平面的法向量取 $\\overrightarrow{PQ}\\times\\overrightarrow{PR}$，再用点 $P$ 写点法式。(c) $\\overrightarrow{AB}$ 与法向量平行才垂直，比较分量比例即可。(d) 把 $AB$ 的参数式代入平面方程解参数。",
+   "hintEn": "(a) Work is $\\vec F\\cdot\\overrightarrow{AB}$. (b) Take $\\overrightarrow{PQ}\\times\\overrightarrow{PR}$ as the normal, then use the point $P$. (c) $AB\\perp\\pi$ only if $\\overrightarrow{AB}$ is parallel to the normal — compare the ratios of components. (d) Substitute the parametric form of $AB$ into the plane equation.",
+   "solution": [
+    {
+     "label": "(a) 位移",
+     "labelEn": "(a) Displacement",
+     "text": "$\\overrightarrow{AB}=B-A=(3,6,0)$。",
+     "textEn": "$\\overrightarrow{AB}=B-A=(3,6,0)$."
+    },
+    {
+     "label": "(a) 功",
+     "labelEn": "(a) Work",
+     "text": "$W=\\vec F\\cdot\\overrightarrow{AB}=3(3)+1(6)+0(0)=15$ J。",
+     "textEn": "$W=\\vec F\\cdot\\overrightarrow{AB}=3(3)+1(6)+0(0)=15$ J."
+    },
+    {
+     "label": "(b) 两个边向量",
+     "labelEn": "(b) Two edge vectors",
+     "text": "$\\overrightarrow{PQ}=(2,1,0)$，$\\overrightarrow{PR}=(0,1,2)$。",
+     "textEn": "$\\overrightarrow{PQ}=(2,1,0)$ and $\\overrightarrow{PR}=(0,1,2)$."
+    },
+    {
+     "label": "(b) 法向量",
+     "labelEn": "(b) Normal",
+     "text": "$\\overrightarrow{PQ}\\times\\overrightarrow{PR}=(1\\cdot2-0\\cdot1,\\ 0\\cdot0-2\\cdot2,\\ 2\\cdot1-1\\cdot0)=(2,-4,2)\\parallel(1,-2,1)$。",
+     "textEn": "$\\overrightarrow{PQ}\\times\\overrightarrow{PR}=(2,-4,2)$, which is parallel to $(1,-2,1)$."
+    },
+    {
+     "label": "(b) 平面方程",
+     "labelEn": "(b) Plane",
+     "text": "过 $P(0,0,0)$：$x-2y+z=0$。",
+     "textEn": "Through $P(0,0,0)$: $x-2y+z=0$."
+    },
+    {
+     "label": "(c) 判断垂直",
+     "labelEn": "(c) Perpendicular?",
+     "text": "$\\overrightarrow{AB}=3(1,2,0)$，与法向量 $(1,-2,1)$ 不成比例，故 $AB$ 不垂直于 $\\pi$。",
+     "textEn": "$\\overrightarrow{AB}=3(1,2,0)$ is not a multiple of $(1,-2,1)$, so $AB$ is not perpendicular to $\\pi$."
+    },
+    {
+     "label": "(d) 求交点",
+     "labelEn": "(d) Intersection",
+     "text": "$AB$：$(x,y,z)=(1+3t,\\ 1+6t,\\ 4)$。代入平面：$(1+3t)-2(1+6t)+4=3-9t=0\\Rightarrow t=\\dfrac13$，交点为 $\\boxed{(2,3,4)}$。",
+     "textEn": "The line is $(1+3t,\\,1+6t,\\,4)$. Substituting into the plane: $(1+3t)-2(1+6t)+4=3-9t=0$, so $t=\\dfrac13$ and the point is $\\boxed{(2,3,4)}$."
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "label": "12",
+   "page": 15,
+   "section": "p2",
+   "marks": "10%",
+   "topic": "hyperbola-tangent-area",
+   "topicZh": "双曲线、切线与面积",
+   "topicEn": "Hyperbola, tangent line and area",
+   "en": "A research team sets up two acoustic monitoring stations $F_1(-3,1)$ and $F_2(5,1)$ in a mangrove wetland, with coordinates in kilometres. Two mutually perpendicular coastal roads cross at the origin $O$, and the $x$-axis and $y$-axis are taken along these roads. At a certain moment the team receives a signal from a positioning device on a migratory bird. Because the bird is at different distances from the two stations, the signal arrives at the two stations at different times; after processing, the difference between the distances from the signal source to $F_1$ and to $F_2$ is always $4$ km. At that moment the bird is at $P(5,7)$.",
+   "zh": "某科研团队在一片红树林湿地设置两个声波监测站 $F_1(-3,1)$、$F_2(5,1)$，其中坐标单位为公里（km）。科研人员将两条互相垂直的海岸公路交叉处设为坐标原点 $O$，并规定 $x$ 轴和 $y$ 轴分别沿两条公路方向。某时刻，科研人员接收到一只候鸟身上定位装置发出的声波信号。由于候鸟与两个监测站的距离不同，两站接收到信号的时间存在差异。经换算，信号到 $F_1$ 与 $F_2$ 的距离之差恒为 $4$ km。已知此刻候鸟位于 $P(5,7)$ 处。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "en": "Let $C$ be the hyperbola consisting of all possible positions of the bird. Find the equation of $C$.",
+     "zh": "设候鸟所有可能的位置构成双曲线 $C$。求此双曲线 $C$ 的方程。"
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "en": "After leaving $P(5,7)$ the bird flies along a straight line $l$, which is the tangent to $C$ at $P$. Find the equation of $l$.",
+     "zh": "候鸟离开 $P(5,7)$ 后，沿直线 $l$ 飞行。已知直线 $l$ 是双曲线 $C$ 在 $P$ 点的切线，求直线 $l$ 的方程。"
+    },
+    {
+     "label": "(c)",
+     "marks": "3%",
+     "en": "The line $l$ meets the $x$-axis and $y$-axis at $A$ and $B$ respectively, and the team plans to use the triangular region $OAB$ as a temporary ecological buffer zone. (i) Find the coordinates of $A$ and $B$. (ii) Find the area of the buffer zone.",
+     "zh": "直线 $l$ 分别与 $x$ 轴及 $y$ 轴相交于 $A$ 和 $B$。科研团队计划将三角形 $OAB$ 所围成的区域划为临时生态缓冲区。(i) 求点 $A$ 和 $B$ 的坐标。(ii) 求生态缓冲区的面积。"
+    }
+   ],
+   "alt": {
+    "title": "先定「哪一支」再写方程",
+    "titleEn": "decide the branch first",
+    "body": "双曲线两支都满足「到两焦点距离之差为 $\\pm4$」。用 $P(5,7)$ 验算：$PF_1=10$、$PF_2=6$，差为 $+4$，说明鸟始终离 $F_1$ 更远，即取右支（$x\\ge3$）。若漏掉这一步，方程写成整条双曲线，与「只在这一段上」含义不同。",
+    "bodyEn": "Both branches satisfy 'difference of distances $=\\pm4$'. Testing $P$ gives $PF_1-PF_2=+4$, so the bird stays on the right branch $x\\ge3$; without this check the equation would describe the whole hyperbola instead of the actual path."
+   },
+   "hint": "(a) 两焦点中点给出中心，$c=4$；距离之差恒为 $4$ 说明 $2a=4$，$a=2$，$b^2=c^2-a^2=12$。用 $P$ 判断取哪一支。(b) 代点斜式：$\\dfrac{(x_0-1)(x-1)}{4}-\\dfrac{(y_0-1)(y-1)}{12}=1$。(c) 令 $y=0$、$x=0$ 得截距，面积 $\\frac12|x_Ay_B|$。",
+   "hintEn": "(a) The centre is the midpoint of the foci and $c=4$; the constant difference $2a=4$ gives $a=2$ and $b^2=12$. Use $P$ to decide the branch. (b) Use the tangent form of the hyperbola. (c) Read off the intercepts and take $\\frac12|x_Ay_B|$.",
+   "solution": [
+    {
+     "label": "(a) 中心与 c",
+     "labelEn": "(a) Centre and $c$",
+     "text": "$F_1(-3,1)$、$F_2(5,1)$ 的中点 $C(1,1)$ 为双曲线中心，$c=\\dfrac{|F_1F_2|}{2}=4$。",
+     "textEn": "The centre is the midpoint $C(1,1)$ of the foci, and $c=\\dfrac{|F_1F_2|}{2}=4$."
+    },
+    {
+     "label": "(a) a 与 b",
+     "labelEn": "(a) $a$ and $b$",
+     "text": "距离之差恒为 $4$，故 $2a=4$，$a=2$，$b^2=c^2-a^2=16-4=12$。",
+     "textEn": "The constant difference is $2a=4$, so $a=2$ and $b^2=c^2-a^2=16-4=12$."
+    },
+    {
+     "label": "(a) 方程与支",
+     "labelEn": "(a) Equation and branch",
+     "text": "$\\dfrac{(x-1)^2}{4}-\\dfrac{(y-1)^2}{12}=1$。$P$ 处 $PF_1=10$、$PF_2=6$，$PF_1-PF_2=4>0$，故鸟在靠近 $F_2$ 的一支，即 $x\\ge3$。",
+     "textEn": "$\\dfrac{(x-1)^2}{4}-\\dfrac{(y-1)^2}{12}=1$. At $P$, $PF_1=10$ and $PF_2=6$, so $PF_1-PF_2>0$ and the bird stays on the branch nearer $F_2$, i.e. $x\\ge3$."
+    },
+    {
+     "label": "(b) 切线",
+     "labelEn": "(b) Tangent",
+     "text": "把 $P(5,7)$ 代入切线式 $\\dfrac{(x_0-1)(x-1)}{4}-\\dfrac{(y_0-1)(y-1)}{12}=1$：$(x-1)-\\dfrac{y-1}{2}=1$，即 $2x-y=3$。",
+     "textEn": "Substituting $P(5,7)$ into $\\dfrac{(x_0-1)(x-1)}{4}-\\dfrac{(y_0-1)(y-1)}{12}=1$ gives $(x-1)-\\dfrac{y-1}{2}=1$, i.e. $2x-y=3$."
+    },
+    {
+     "label": "(c)(i) 截距",
+     "labelEn": "(c)(i) Intercepts",
+     "text": "$y=0$：$A\\left(\\dfrac32,0\\right)$；$x=0$：$B(0,-3)$。",
+     "textEn": "$y=0$ gives $A\\left(\\dfrac32,0\\right)$ and $x=0$ gives $B(0,-3)$."
+    },
+    {
+     "label": "(c)(ii) 面积",
+     "labelEn": "(c)(ii) Area",
+     "text": "$S_{\\triangle OAB}=\\dfrac12\\cdot\\dfrac32\\cdot3=\\dfrac94=2.25$ km$^2$。",
+     "textEn": "$S_{\\triangle OAB}=\\dfrac12\\cdot\\dfrac32\\cdot3=\\dfrac94=2.25$ km$^2$."
+    }
+   ]
+  }
+ ]
+}

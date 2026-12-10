@@ -65,19 +65,19 @@
           "label": "求 $a$",
           "labelEn": "Find $a$",
           "text": "两根之积 $\\dfrac{-10}{a}=\\dfrac43\\cdot\\left(-\\dfrac52\\right)=-\\dfrac{10}{3}\\Rightarrow a=3$。",
-          "textEn": "$a=3$."
+          "textEn": "Product of roots: $\\dfrac{-10}{a}=\\dfrac43\\cdot\\left(-\\dfrac52\\right)=-\\dfrac{10}{3}$, so $a=3$."
         },
         {
           "label": "求和",
           "labelEn": "Sum",
           "text": "$\\alpha+\\beta=\\dfrac43-\\dfrac52=\\dfrac{8-15}{6}$。",
-          "textEn": "$=\\dfrac{8-15}{6}$."
+          "textEn": "Sum of roots: $\\alpha+\\beta=\\dfrac43-\\dfrac52=\\dfrac{8-15}{6}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$=\\boxed{-\\dfrac76}$（A）。",
-          "textEn": "$\\boxed{-\\tfrac76}$ (A)."
+          "textEn": "$=\\boxed{-\\dfrac76}$ (A)."
         }
       ]
     },
@@ -318,19 +318,19 @@
           "label": "换元",
           "labelEn": "Substitute",
           "text": "$u=\\pi x$，$dx=\\dfrac{du}{\\pi}$，$x:0\\to\\dfrac1\\pi$ 对应 $u:0\\to1$。",
-          "textEn": "$u:0\\to1$."
+          "textEn": "Substitute $u=\\pi x$, so $dx=\\dfrac{du}{\\pi}$; as $x$ goes from $0$ to $\\dfrac1\\pi$, $u$ goes from $0$ to $1$."
         },
         {
           "label": "代入",
           "labelEn": "Apply",
           "text": "原式 $=\\dfrac{1}{\\pi}\\displaystyle\\int_{0}^{1}f(u)\\,du=\\dfrac{3\\pi}{\\pi}$。",
-          "textEn": "$=\\dfrac{3\\pi}{\\pi}$."
+          "textEn": "The integral becomes $\\dfrac{1}{\\pi}\\displaystyle\\int_{0}^{1}f(u)\\,du=\\dfrac{3\\pi}{\\pi}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$=\\boxed{3}$（B）。",
-          "textEn": "$\\boxed{3}$ (B)."
+          "textEn": "$=\\boxed{3}$ (B)."
         }
       ]
     },
@@ -357,19 +357,19 @@
           "label": "内层",
           "labelEn": "Innermost",
           "text": "$0\\le2\\Rightarrow f(0)=1$。",
-          "textEn": "$f(0)=1$."
+          "textEn": "Since $0\\leq2$, the first piece applies: $f(0)=0+1=1$."
         },
         {
           "label": "第二层",
           "labelEn": "Second",
           "text": "$1\\le2\\Rightarrow f(1)=2$。",
-          "textEn": "$f(1)=2$."
+          "textEn": "Since $1\\leq2$, again the first piece: $f(1)=1+1=2$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$2\\le2\\Rightarrow f(2)=3$，即 $\\boxed{3}$（D）。",
-          "textEn": "$f(2)=3$ (D)."
+          "textEn": "Finally $2\\leq2$, so $f(2)=2+1=3$: the value is $\\boxed{3}$ (D)."
         }
       ]
     },
@@ -435,19 +435,19 @@
           "label": "展开行列式",
           "labelEn": "Determinant",
           "text": "$1(1-2x)-x(0-4x)+x^{2}(0-4)=1-2x+4x^{2}-4x^{2}$。",
-          "textEn": "$=1-2x$."
+          "textEn": "Expand along the first row: $1(1-2x)-x(0-4x)+x^{2}(0-4)=1-2x+4x^{2}-4x^{2}$."
         },
         {
           "label": "令为 0",
           "labelEn": "Set to zero",
           "text": "$1-2x=0$。",
-          "textEn": "$1-2x=0$."
+          "textEn": "The $x^{2}$ terms cancel, leaving the determinant $1-2x$. No inverse means the determinant is zero: $1-2x=0$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$x=\\boxed{\\dfrac12}$（C）。$x^{2}$ 项恰好抵销，所以只有一个解。",
-          "textEn": "$x=\\tfrac12$ (C)."
+          "textEn": "Hence $x=\\boxed{\\dfrac12}$ (C) — a single solution, precisely because the quadratic terms vanished."
         }
       ]
     },
@@ -474,19 +474,19 @@
           "label": "和函数",
           "labelEn": "Sum",
           "text": "$S=\\dfrac{5}{1-r}$，$r\\in(-1,1)$。",
-          "textEn": "$S=\\dfrac{5}{1-r}$, $r\\in(-1,1)$."
+          "textEn": "For $|r|<1$ the sum is $S=\\dfrac{5}{1-r}$ with $r\\in(-1,1)$."
         },
         {
           "label": "值域",
           "labelEn": "Range",
           "text": "$r\\to1^{-}$ 时 $S\\to+\\infty$；$r\\to-1^{+}$ 时 $S\\to\\dfrac52$，故 $S>\\dfrac52$。",
-          "textEn": "$S\\in\\left(\\tfrac52,\\infty\\right)$."
+          "textEn": "As $r\\to1^{-}$, $S\\to+\\infty$; as $r\\to-1^{+}$, $S\\to\\dfrac52$. So every possible sum satisfies $S>\\dfrac52$, i.e. $S\\in\\left(\\dfrac52,\\infty\\right)$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$S$ 不可能落在 $(-\\infty,\\dfrac52]$，即 $\\boxed{\\text{B}}$。",
-          "textEn": "$\\boxed{\\text{B}}$."
+          "textEn": "Thus $S$ can never lie in $\\left(-\\infty,\\dfrac52\\right]$, which is $\\boxed{\\text{B}}$."
         }
       ]
     },
@@ -519,19 +519,19 @@
           "label": "净变化",
           "labelEn": "Net change",
           "text": "$10(+2)+(n-10)(-2)=20-2n+20=40-2n$。",
-          "textEn": "$=40-2n$."
+          "textEn": "The $10$ students gain $2$ each and the other $n-10$ lose $2$ each, so the total change is $10(+2)+(n-10)(-2)=40-2n$."
         },
         {
           "label": "平均",
           "labelEn": "Mean",
           "text": "平均每人的变化 $=\\dfrac{40}{n}-2$。",
-          "textEn": "$\\dfrac{40}{n}-2$."
+          "textEn": "Dividing by $n$, the average changes by $\\dfrac{40-2n}{n}=\\dfrac{40}{n}-2$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "新平均 $=m-2+\\dfrac{40}{n}$，即 $\\boxed{\\text{B}}$。",
-          "textEn": "$\\boxed{\\text{B}}$."
+          "textEn": "Hence the new mean is $m-2+\\dfrac{40}{n}$, i.e. $\\boxed{\\text{B}}$."
         }
       ]
     },
@@ -558,19 +558,19 @@
           "label": "换元",
           "labelEn": "Substitute",
           "text": "令 $t=x-\\pi$，$\\sin x=-\\sin t$。",
-          "textEn": "$t=x-\\pi$, $\\sin x=-\\sin t$."
+          "textEn": "Put $t=x-\\pi$, so $x\\to\\pi$ means $t\\to0$ and $\\sin x=\\sin(t+\\pi)=-\\sin t$."
         },
         {
           "label": "化简",
           "labelEn": "Simplify",
           "text": "$\\dfrac{\\sin^{2}t}{t}=\\sin t\\cdot\\dfrac{\\sin t}{t}$。",
-          "textEn": "$=\\sin t\\cdot\\dfrac{\\sin t}{t}$."
+          "textEn": "The expression becomes $\\dfrac{\\sin^{2}t}{t}=\\sin t\\cdot\\dfrac{\\sin t}{t}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$t\\to0$ 时为 $0\\cdot1=0$，即 $\\boxed{0}$（A）。",
-          "textEn": "$\\boxed{0}$ (A)."
+          "textEn": "As $t\\to0$ this tends to $0\\cdot1=0$, i.e. $\\boxed{0}$ (A)."
         }
       ]
     },

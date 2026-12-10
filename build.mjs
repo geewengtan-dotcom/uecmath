@@ -239,7 +239,11 @@ const ql=new URLSearchParams(location.search).get("lang");const saved=localStora
 /* ---------- 首页 ---------- */
 const levelLabel = (p) => (p.level ? `高级数学 ${p.level}` : "高级数学");
 const levelLabelEn = (p) => (p.level ? `Advanced Maths ${p.level}` : "Advanced Maths");
-const paperEn = (p) => ({ 毕业考: "Final exam", 预考: "Mock exam" }[p.paper] || p.paper);
+const paperEn = (p) => ({
+  毕业考: "Final exam",
+  预考: "Mock exam",
+  "期末考兼统考预考": "Final exam & mock unified exam",
+}[p.paper] || p.paper);
 const qCount = (p) => (qmap.get(p.slug)?.questions.length ?? 0);
 
 const card = (p) => `
@@ -313,12 +317,17 @@ ${LANGJS}
 </body></html>`;
 
 /* ---------- 单份试卷页 ---------- */
+/* 选项可写字符串（中英通用）或 {zh,en} 双语对象 */
+const optBody = (o) =>
+  typeof o === "string"
+    ? renderText(o)
+    : `<span data-lang="zh">${renderText(o.zh)}</span><span data-lang="en">${renderText(o.en || o.zh)}</span>`;
 const qcard = (q, p) => {
   const ans = q.answer;
   const opts = (q.options || []).map((o, i) => `
         <li class="opt${i === ans ? " is-answer" : ""}">
           <span class="mark">${"ABCD"[i]}</span>
-          <span class="opt-body">${renderText(o)}</span>
+          <span class="opt-body">${optBody(o)}</span>
           ${i === ans ? '<span class="tag-ans" data-zh="答案" data-en="Key">答案</span>' : ""}
         </li>`).join("");
   const tableHtml = (t) => `
@@ -346,7 +355,7 @@ const qcard = (q, p) => {
     ? `<span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>`
     : `<span class="badge wait" data-zh="待核对" data-en="Needs review">待核对</span>`;
   return `
-      <article class="qcard" id="q${q.no}">
+      <article class="qcard" id="${q.section ? `q${q.section}-` : "q"}${q.no}">
         <header class="qhead">
           <span class="qno">${q.label ?? q.no}</span>
           <span class="chip" data-zh="${q.topicZh}" data-en="${q.topicEn}">${q.topicZh}</span>

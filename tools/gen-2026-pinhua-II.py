@@ -484,8 +484,8 @@ p2(25, "10", 14, "p2yi", "6%", "radioactive-decay", "放射性衰变与半衰期
         "bodyEn": r"$5\%$ lies between $1/16$ and $1/32$, i.e. about $4.32$ half-lives: $4.32\times139\approx600$ days."})
 
 p2(26, "11", 15, "p2bing", "10%", "geometric-series-model", "等比级数建模", "A geometric-series model",
-   r"",
-   r"",
+   r"A theme park's pirate-ship ride, after its motor cuts out, is slowed down by a mechanical damper until it stops. Suppose the arc length of the ride's first swing is $30$ metres. Because of the damper, the arc length of each following swing is $\cos\theta$ times that of the previous swing, where $\theta$ is the damping angle set by the engineers ($0<\theta<\dfrac{\pi}{2}$).",
+   r"某游乐园区的「海盗船」设施在结束运转并失去动力后，会透过底部的「机械阻尼器」来逐渐减速直到停止。假设海盗船第一次摆盪的弧长为 $30$ 公尺。因为阻尼器的作用，之后每一次摆盪的弧长，都会是前一次摆盪弧长的 $\cos\theta$ 倍。其中 $\theta$ 为工程师设定的「阻尼角」（$0<\theta<\dfrac{\pi}{2}$）。",
    r"(a) 无穷等比级数 $S=\dfrac{a}{1-r}$，这里 $a=30$、$r=\cos\theta$，且 $0<\theta<\dfrac\pi2$ 保证 $0<\cos\theta<1$，级数收敛。(b) 解 $S\le60$ 就是解 $\cos\theta\le\dfrac12$，别忘 $\theta<\dfrac\pi2$。(c) 由 $\sin^2\theta+\cos^2\theta=1$ 且 $\theta$ 为锐角定 $\cos\theta>0$，再代回 (a)。",
    r"(a) $S=\dfrac{a}{1-r}$ with $a=30$, $r=\cos\theta$; $0<\theta<\dfrac\pi2$ guarantees convergence. (b) $S\le60$ means $\cos\theta\le\dfrac12$, with $\theta<\dfrac\pi2$. (c) Use $\sin^2+\cos^2=1$ with $\cos\theta>0$, then reuse (a).",
    [("(a) 列式", "(a) Set up", r"弧长依次为 $30,30\cos\theta,30\cos^2\theta,\dots$，公比 $r=\cos\theta$。",

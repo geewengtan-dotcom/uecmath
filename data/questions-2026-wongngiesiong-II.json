@@ -137,19 +137,19 @@
           "label": "代换",
           "labelEn": "Substitution",
           "text": "$x=x'+h$，$y=y'+k$，代入 $y^{2}=4x$ 得 $(y'+k)^{2}=4(x'+h)$。",
-          "textEn": "$(y'+k)^{2}=4(x'+h)$."
+          "textEn": "Write $x=x'+h$ and $y=y'+k$. Substituting into $y^{2}=4x$ gives $(y'+k)^{2}=4(x'+h)$."
         },
         {
           "label": "对照",
           "labelEn": "Compare",
           "text": "与 $(y'+1)^{2}=4(x'-2)$ 比：$k=1$，$h=-2$。",
-          "textEn": "$k=1$, $h=-2$."
+          "textEn": "Comparing with $(y'+1)^{2}=4(x'-2)$: $k=1$ and $h=-2$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$(h,k)=\\boxed{(-2,1)}$（B）。",
-          "textEn": "$(-2,1)$ (B)."
+          "textEn": "So $(h,k)=\\boxed{(-2,1)}$ (B)."
         }
       ]
     },
@@ -176,13 +176,13 @@
           "label": "链式",
           "labelEn": "Chain rule",
           "text": "$y'=-\\sin(e^{x})\\cdot e^{x}$。",
-          "textEn": "$-\\sin(e^{x})e^{x}$."
+          "textEn": "By the chain rule, $y'=-\\sin\\left(e^{x}\\right)\\cdot e^{x}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{-e^{x}\\sin(e^{x})}$（A）。",
-          "textEn": "$\\boxed{\\text{A}}$."
+          "textEn": "So $\\boxed{-e^{x}\\sin\\left(e^{x}\\right)}$ (A)."
         }
       ]
     },
@@ -242,13 +242,13 @@
           "label": "分部积分",
           "labelEn": "By parts",
           "text": "$u=\\ln x$、$dv=dx$：$\\displaystyle\\int\\ln x\\,dx=x\\ln x-\\int1\\,dx$。",
-          "textEn": "$x\\ln x-\\int dx$."
+          "textEn": "Integrate by parts with $u=\\ln x$, $dv=dx$: $\\displaystyle\\int\\ln x\\,dx=x\\ln x-\\int x\\cdot\\dfrac1x\\,dx=x\\ln x-\\int1\\,dx$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{x\\ln x-x+C}$（A）。",
-          "textEn": "$\\boxed{\\text{A}}$."
+          "textEn": "So the answer is $\\boxed{x\\ln x-x+C}$ (A)."
         }
       ]
     },
@@ -275,19 +275,19 @@
           "label": "交点",
           "labelEn": "Intersections",
           "text": "$x^{2}=x\\Rightarrow x=0,1$，且 $x>x^{2}$。",
-          "textEn": "$x=0,1$."
+          "textEn": "Intersections: $x^{2}=x$ gives $x=0$ or $x=1$, and on $(0,1)$ the line $y=x$ lies above $y=x^{2}$."
         },
         {
           "label": "积分",
           "labelEn": "Integrate",
           "text": "$\\displaystyle\\int_{0}^{1}(x-x^{2})dx=\\dfrac12-\\dfrac13$。",
-          "textEn": "$=\\dfrac12-\\dfrac13$."
+          "textEn": "Area $=\\displaystyle\\int_{0}^{1}\\left(x-x^{2}\\right)dx=\\dfrac12-\\dfrac13$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$=\\boxed{\\dfrac16}$（A）。",
-          "textEn": "$\\dfrac16$ (A)."
+          "textEn": "$=\\boxed{\\dfrac16}$ (A)."
         }
       ]
     },
@@ -314,13 +314,13 @@
           "label": "分离变量",
           "labelEn": "Separate",
           "text": "$y\\,dy=x\\,dx\\Rightarrow\\dfrac{y^{2}}{2}=\\dfrac{x^{2}}{2}+c$。",
-          "textEn": "$y^{2}/2=x^{2}/2+c$."
+          "textEn": "Separate the variables: $y\\,dy=x\\,dx$, so $\\dfrac{y^{2}}{2}=\\dfrac{x^{2}}{2}+c$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$y^{2}-x^{2}=\\boxed{C}$，即 $\\boxed{y^{2}-x^{2}=C}$（A）。",
-          "textEn": "$y^{2}-x^{2}=C$ (A)."
+          "textEn": "Multiplying by $2$ and absorbing constants, $y^{2}-x^{2}=C$, i.e. $\\boxed{y^{2}-x^{2}=C}$ (A)."
         }
       ]
     },
@@ -388,13 +388,13 @@
           "label": "变上限",
           "labelEn": "Variable upper limit",
           "text": "$\\dfrac{d}{dx}\\displaystyle\\int_{1}^{x^{2}}\\sin t\\,dt=\\sin(x^{2})\\cdot(x^{2})'$。",
-          "textEn": "$=\\sin(x^{2})\\cdot2x$."
+          "textEn": "With a variable upper limit, differentiate the integrand at that limit and multiply by its derivative: $\\dfrac{d}{dx}\\displaystyle\\int_{1}^{x^{2}}\\sin t\\,dt=\\sin\\left(x^{2}\\right)\\cdot2x$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{2x\\sin(x^{2})}$（A）。",
-          "textEn": "$\\boxed{\\text{A}}$."
+          "textEn": "So the answer is $\\boxed{2x\\sin\\left(x^{2}\\right)}$ (A)."
         }
       ]
     },
@@ -427,13 +427,13 @@
           "label": "反面",
           "labelEn": "Complement",
           "text": "积为奇数 ⟺ 两数皆奇：$\\dfrac{\\binom32}{\\binom52}=\\dfrac{3}{10}$。",
-          "textEn": "$\\dfrac{3}{10}$."
+          "textEn": "Work by complement: the product is odd exactly when both numbers are odd, with probability $\\dfrac{\\binom32}{\\binom52}=\\dfrac{3}{10}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$P(\\text{偶})=1-0.3=\\boxed{0.7}$（A）。",
-          "textEn": "$0.7$ (A)."
+          "textEn": "Hence $P(\\text{even})=1-0.3=\\boxed{0.7}$ (A)."
         }
       ]
     },
@@ -460,25 +460,25 @@
           "label": "焦点位置",
           "labelEn": "Foci",
           "text": "$c=2$，焦点在 $y$ 轴上 $\\Rightarrow$ 长轴沿 $y$，$b>a$，故 I 错。",
-          "textEn": "$b>a$: I false."
+          "textEn": "Here $c=2$ with the foci on the $y$-axis, so the major axis is along $y$ and $b>a>0$: statement I is false."
         },
         {
           "label": "II",
           "labelEn": "II",
           "text": "只知道 $c=2$，$a,b$ 有无穷多组，II 对。",
-          "textEn": "II true."
+          "textEn": "Knowing only $c=2$ leaves infinitely many pairs $(a,b)$, so the equation is not unique: statement II is true."
         },
         {
           "label": "III",
           "labelEn": "III",
           "text": "$|PF_{1}|+|PF_{2}|=2b\\ne4$（$4=2c$ 是焦距的两倍），III 错。",
-          "textEn": "III false."
+          "textEn": "The focal property gives $|PF_{1}|+|PF_{2}|=2b$, not $4$ — the value $4$ equals $2c$, twice the focal distance: statement III is false."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "只有 II 正确，即 $\\boxed{\\text{B}}$。",
-          "textEn": "$\\boxed{\\text{B}}$."
+          "textEn": "Only II is correct, i.e. $\\boxed{\\text{B}}$."
         }
       ]
     },
@@ -505,13 +505,13 @@
           "label": "互斥",
           "labelEn": "Exclusive",
           "text": "$A$、$B$ 互斥 $\\Rightarrow P(A\\cap B)=0$。",
-          "textEn": "$P(A\\cap B)=0$."
+          "textEn": "Mutually exclusive means they cannot occur together: $P(A\\cap B)=0$."
         },
         {
           "label": "条件概率",
           "labelEn": "Conditional",
           "text": "$P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}=0$。",
-          "textEn": "$=0$."
+          "textEn": "Then $P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}=\\dfrac{0}{0.5}=0$."
         },
         {
           "label": "答案",

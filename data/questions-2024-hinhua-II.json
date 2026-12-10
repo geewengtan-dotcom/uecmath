@@ -77,13 +77,13 @@
           "label": "相加",
           "labelEn": "Add",
           "text": "$a+b=(\\cos^{-1}x+\\sin^{-1}x)+(\\sin^{-1}y-\\cos^{-1}y)=\\frac{\\pi}{2}+\\left(2\\sin^{-1}y-\\frac{\\pi}{2}\\right)=2\\sin^{-1}y$。",
-          "textEn": "$a+b=2\\sin^{-1}y$."
+          "textEn": "Adding the two given equations: $a+b=(\\cos^{-1}x+\\sin^{-1}x)+(\\sin^{-1}y-\\cos^{-1}y)=\\dfrac{\\pi}{2}+\\left(2\\sin^{-1}y-\\dfrac{\\pi}{2}\\right)=2\\sin^{-1}y$."
         },
         {
           "label": "展开",
           "labelEn": "Expand",
           "text": "$\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b=ab+\\sqrt{1-a^{2}}\\sqrt{1-b^{2}}$（$a,b$ 为锐角时取正根）。",
-          "textEn": "$=ab+\\sqrt{(1-a^{2})(1-b^{2})}$."
+          "textEn": "So the required value is $\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b=ab+\\sqrt{1-a^{2}}\\sqrt{1-b^{2}}$, taking the positive roots since $x,y>0$ make both angles acute."
         },
         {
           "label": "答案",
@@ -157,19 +157,19 @@
           "label": "邻边",
           "labelEn": "Adjacent",
           "text": "底面中心到边中点 $=\\dfrac{230.37}{2}=115.185$ m。",
-          "textEn": "$115.185$ m."
+          "textEn": "The centre of the base is $\\dfrac{230.37}{2}=115.185$ m from the midpoint of each edge; this is the horizontal leg."
         },
         {
           "label": "正切",
           "labelEn": "Tangent",
           "text": "$\\tan\\theta=\\dfrac{146.59}{115.185}=1.2726$。",
-          "textEn": "$\\tan\\theta=1.2726$."
+          "textEn": "The slant face rises $146.59$ m over that run, so $\\tan\\theta=\\dfrac{146.59}{115.185}=1.2726$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\theta=51.843^{\\circ}=51^{\\circ}50'$，即 $\\boxed{\\text{D}}$。",
-          "textEn": "$\\theta=51^{\\circ}50'$: $\\boxed{\\text{D}}$."
+          "textEn": "$\\theta=51.843^{\\circ}=51^{\\circ}50'$, i.e. $\\boxed{\\text{D}}$."
         }
       ]
     },
@@ -280,19 +280,19 @@
           "label": "二项系数",
           "labelEn": "Coefficient",
           "text": "$\\binom{1/2}{3}=\\dfrac{\\frac12\\left(-\\frac12\\right)\\left(-\\frac32\\right)}{6}=\\dfrac{1}{16}$。",
-          "textEn": "$\\binom{1/2}{3}=\\frac{1}{16}$."
+          "textEn": "The fourth term uses $r=3$: $\\dbinom{1/2}{3}=\\dfrac{\\frac12\\left(-\\frac12\\right)\\left(-\\frac32\\right)}{6}=\\dfrac{1}{16}$."
         },
         {
           "label": "第四项",
           "labelEn": "Fourth term",
           "text": "系数 $=\\dfrac{1}{16}\\left(-\\dfrac{3}{a}\\right)^{3}\\sqrt a=-\\dfrac{27}{16a^{5/2}}$。",
-          "textEn": "$=-\\frac{27}{16a^{5/2}}$."
+          "textEn": "With $\\sqrt{a-3x}=\\sqrt a\\left(1-\\dfrac{3x}{a}\\right)^{1/2}$, the fourth term's coefficient is $\\dfrac{1}{16}\\left(-\\dfrac{3}{a}\\right)^{3}\\sqrt a=-\\dfrac{27}{16a^{5/2}}$."
         },
         {
           "label": "解",
           "labelEn": "Solve",
           "text": "$\\dfrac{27}{16a^{5/2}}=\\dfrac{27}{512}\\Rightarrow a^{5/2}=32\\Rightarrow a=32^{2/5}=4$。",
-          "textEn": "$a=32^{2/5}=4$."
+          "textEn": "Equating magnitudes: $\\dfrac{27}{16a^{5/2}}=\\dfrac{27}{512}$, so $a^{5/2}=32$ and $a=32^{2/5}=4$."
         },
         {
           "label": "答案",
@@ -376,13 +376,13 @@
           "label": "代 $x=1$",
           "labelEn": "Put $x=1$",
           "text": "左 $=\\dfrac{5-2}{(1+1+1)(3)}=\\dfrac{3}{9}=\\dfrac13$；右 $=\\dfrac{A+B}{3}+\\dfrac{C}{3}$。",
-          "textEn": "$\\frac13=\\frac{A+B+C}{3}$."
+          "textEn": "Substituting $x=1$: the left side is $\\dfrac{5-2}{(1+1+1)(2+1)}=\\dfrac{3}{9}=\\dfrac13$, while the right side is $\\dfrac{A+B}{3}+\\dfrac{C}{3}=\\dfrac{A+B+C}{3}$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{A+B+C=1}$（A）。",
-          "textEn": "$\\boxed{1}$ (A)."
+          "textEn": "Hence $A+B+C=3\\times\\dfrac13=\\boxed{1}$ (A). One substitution is enough — there is no need to solve for $A$, $B$ and $C$ separately."
         }
       ],
       "alt": {
@@ -415,13 +415,13 @@
           "label": "读方程",
           "labelEn": "Read the equation",
           "text": "$x$ 是高二人数，$\\frac{3000}{x}$ 是高二的人均捐款；$3500$ 那一项的分母 $(1-20\\%)x$ 就是高三人数。",
-          "textEn": "$(1-20\\%)x$ is the Year-3 count."
+          "textEn": "Here $x$ is the number of Year-2 students, so $\\dfrac{3000}{x}$ is the average donation of a Year-2 student. In the second term the denominator $(1-20\\%)x$ therefore must be the number of Year-3 students."
         },
         {
           "label": "对应",
           "labelEn": "Match",
           "text": "即 $N_{3}=0.8N_{2}$，也就是「高三人数比高二人数少 20%」，选项 C。",
-          "textEn": "$N_{3}=0.8N_{2}$: option C."
+          "textEn": "That means $N_{3}=0.8N_{2}$, i.e. 'the number of Year-3 students is $20\\%$ fewer than the number of Year-2 students' — option C."
         },
         {
           "label": "答案",
@@ -454,19 +454,19 @@
           "label": "斜率",
           "labelEn": "Slopes",
           "text": "两直线化为 $y=\\frac43x+\\cdots$、$y=-\\frac43x+\\cdots$，故 $\\frac{b}{a}=\\frac43$。",
-          "textEn": "$b/a=4/3$."
+          "textEn": "Rewrite the two lines as $y=\\dfrac43x+\\cdots$ and $y=-\\dfrac43x+\\cdots$; comparing with the asymptotes $y=\\pm\\dfrac{b}{a}x$ of the hyperbola gives $\\dfrac{b}{a}=\\dfrac43$."
         },
         {
           "label": "离心率",
           "labelEn": "Eccentricity",
           "text": "$e=\\sqrt{1+\\frac{16}{9}}=\\frac{5}{3}$。",
-          "textEn": "$e=\\frac53$."
+          "textEn": "$e=\\sqrt{1+\\dfrac{b^{2}}{a^{2}}}=\\sqrt{1+\\dfrac{16}{9}}=\\dfrac53$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{\\dfrac53}$（D）。",
-          "textEn": "$\\boxed{\\frac53}$ (D)."
+          "textEn": "$\\boxed{\\dfrac53}$ (D)."
         }
       ]
     },
@@ -493,19 +493,19 @@
           "label": "定 $a,c$",
           "labelEn": "Find $a,c$",
           "text": "$2a=1.2$ m $\\Rightarrow a=0.6$ m；$2c=0.8$ m $\\Rightarrow c=0.4$ m。",
-          "textEn": "$a=0.6$, $c=0.4$."
+          "textEn": "The string is the constant sum of focal distances, so $2a=1.2$ m and $a=0.6$ m. The two fixed ends are the foci, so $2c=0.8$ m and $c=0.4$ m."
         },
         {
           "label": "离心率",
           "labelEn": "Eccentricity",
           "text": "$e=\\dfrac{c}{a}=\\dfrac{0.4}{0.6}=\\dfrac23$。",
-          "textEn": "$e=\\frac23$."
+          "textEn": "$e=\\dfrac{c}{a}=\\dfrac{0.4}{0.6}=\\dfrac23$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{\\dfrac23}$（B）。",
-          "textEn": "$\\boxed{\\frac23}$ (B)."
+          "textEn": "$\\boxed{\\dfrac23}$ (B)."
         }
       ]
     },
@@ -532,19 +532,19 @@
           "label": "点",
           "labelEn": "Point",
           "text": "$x=\\frac12$，$y=3-2=1$，即 $\\left(\\frac12,1\\right)$。",
-          "textEn": "$\\left(\\frac12,1\\right)$."
+          "textEn": "At $\\theta=\\dfrac{\\pi}{4}$: $x=\\cos^{2}\\dfrac{\\pi}{4}=\\dfrac12$ and $y=3\\tan\\dfrac{\\pi}{4}-2=1$, so the point is $\\left(\\dfrac12,1\\right)$."
         },
         {
           "label": "斜率",
           "labelEn": "Slope",
           "text": "$\\frac{dx}{d\\theta}=-2\\sin\\theta\\cos\\theta$，$\\frac{dy}{d\\theta}=3\\sec^{2}\\theta$；在 $\\theta=\\frac{\\pi}{4}$ 处 $\\frac{dx}{d\\theta}=-1$、$\\frac{dy}{d\\theta}=6$，故 $\\frac{dy}{dx}=-6$。",
-          "textEn": "$\\frac{dy}{dx}=-6$."
+          "textEn": "$\\dfrac{dx}{d\\theta}=-2\\sin\\theta\\cos\\theta$ and $\\dfrac{dy}{d\\theta}=3\\sec^{2}\\theta$. At $\\theta=\\dfrac{\\pi}{4}$ these are $-1$ and $6$, so $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}=-6$."
         },
         {
           "label": "切线",
           "labelEn": "Tangent",
           "text": "$y-1=-6\\left(x-\\frac12\\right)\\Rightarrow 6x+y-4=0$。",
-          "textEn": "$6x+y-4=0$."
+          "textEn": "$y-1=-6\\left(x-\\dfrac12\\right)$, i.e. $6x+y-4=0$."
         },
         {
           "label": "答案",
@@ -577,19 +577,19 @@
           "label": "切线",
           "labelEn": "Tangent",
           "text": "设 $P(x_{1},y_{1})$，切线 $\\dfrac{xx_{1}}{144}+\\dfrac{yy_{1}}{25}=1$。",
-          "textEn": "$\\frac{xx_{1}}{144}+\\frac{yy_{1}}{25}=1$."
+          "textEn": "Let $P(x_{1},y_{1})$ lie on the ellipse. The tangent at $P$ is $\\dfrac{xx_{1}}{144}+\\dfrac{yy_{1}}{25}=1$."
         },
         {
           "label": "截距",
           "labelEn": "Intercepts",
           "text": "令 $x=0$ 得 $OT=\\left|\\dfrac{25}{y_{1}}\\right|$；而 $M=(0,y_{1})$，$OM=|y_{1}|$。",
-          "textEn": "$OT=\\left|\\frac{25}{y_{1}}\\right|$, $OM=|y_{1}|$."
+          "textEn": "Putting $x=0$ gives the $y$-intercept $OT=\\left|\\dfrac{25}{y_{1}}\\right|$, while $M=(0,y_{1})$ gives $OM=|y_{1}|$."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$OM\\times OT=25$，即 $\\boxed{\\text{C}}$（与 $P$ 的位置无关）。",
-          "textEn": "$OM\\times OT=25$: $\\boxed{\\text{C}}$."
+          "textEn": "Multiplying, $OM\\times OT=|y_{1}|\\cdot\\left|\\dfrac{25}{y_{1}}\\right|=25$, independent of where $P$ sits: $\\boxed{\\text{C}}$."
         }
       ]
     },
@@ -605,7 +605,10 @@
         "$0$",
         "$5$",
         "$10$",
-        "does not exist / 不存在"
+        {
+          "zh": "不存在",
+          "en": "does not exist"
+        }
       ],
       "answer": 1,
       "status": "checked",
@@ -655,19 +658,19 @@
           "label": "求导",
           "labelEn": "Differentiate",
           "text": "$\\dfrac{dV}{dh}=9h^{2}-2h+9$，$h=6$ 时为 $324-12+9=321$。",
-          "textEn": "$\\left.\\frac{dV}{dh}\\right|_{6}=321$."
+          "textEn": "Differentiate the volume with respect to depth: $\\dfrac{dV}{dh}=9h^{2}-2h+9$, which at $h=6$ equals $324-12+9=321$."
         },
         {
           "label": "链式",
           "labelEn": "Chain rule",
           "text": "$3=321\\dfrac{dh}{dt}\\Rightarrow\\dfrac{dh}{dt}=\\dfrac{1}{107}$ m/s。",
-          "textEn": "$\\frac{dh}{dt}=\\frac{1}{107}$."
+          "textEn": "By the chain rule $\\dfrac{dV}{dt}=\\dfrac{dV}{dh}\\cdot\\dfrac{dh}{dt}$, so $3=321\\dfrac{dh}{dt}$ and $\\dfrac{dh}{dt}=\\dfrac{1}{107}$ m/s."
         },
         {
           "label": "答案",
           "labelEn": "Answer",
           "text": "$\\boxed{\\dfrac{1}{107}}$（A）。",
-          "textEn": "$\\boxed{\\frac{1}{107}}$ (A)."
+          "textEn": "$\\boxed{\\dfrac{1}{107}}$ (A)."
         }
       ]
     },
@@ -824,19 +827,19 @@
           "label": "分离",
           "labelEn": "Separate",
           "text": "$\\cot y\\,dy=\\dfrac{2\\,dx}{\\sqrt{1-4x^{2}}}$。",
-          "textEn": "$\\cot y\\,dy=\\frac{2dx}{\\sqrt{1-4x^{2}}}$."
+          "textEn": "Separate the variables: $\\cot y\\,dy=\\dfrac{2\\,dx}{\\sqrt{1-4x^{2}}}$."
         },
         {
           "label": "积分",
           "labelEn": "Integrate",
           "text": "$\\ln|\\sin y|=\\sin^{-1}2x+c$。",
-          "textEn": "$\\ln|\\sin y|=\\sin^{-1}2x+c$."
+          "textEn": "Integrating both sides: $\\ln|\\sin y|=\\sin^{-1}2x+c$, since $\\displaystyle\\int\\dfrac{2\\,dx}{\\sqrt{1-4x^{2}}}=\\sin^{-1}2x$."
         },
         {
           "label": "化形",
           "labelEn": "Rearrange",
           "text": "取指数得 $\\sin y=Ke^{\\sin^{-1}2x}$，把常数写成 $\\frac1k$ 即 $k\\sin y=e^{\\sin^{-1}2x}$。",
-          "textEn": "$\\sin y=Ke^{\\sin^{-1}2x}$, i.e. $k\\sin y=e^{\\sin^{-1}2x}$."
+          "textEn": "Taking exponentials gives $\\sin y=Ke^{\\sin^{-1}2x}$; writing the constant as $\\dfrac1k$ gives $k\\sin y=e^{\\sin^{-1}2x}$."
         },
         {
           "label": "答案",
@@ -884,43 +887,43 @@
           "label": "射影定理",
           "labelEn": "Projection",
           "text": "$a\\cos B+b\\cos A=c$，故 $c=2c-18\\Rightarrow c=18$。",
-          "textEn": "$a\\cos B+b\\cos A=c$, so $c=18$."
+          "textEn": "By the projection formula $a\\cos B+b\\cos A=c$, so the condition becomes $c=2c-18$ and $c=18$."
         },
         {
           "label": "正弦定理",
           "labelEn": "Sine rule",
           "text": "$\\sin C=\\dfrac{c}{2R}=\\dfrac{18}{12\\sqrt3}=\\dfrac{\\sqrt3}{2}$，$C=60^{\\circ}$ 或 $120^{\\circ}$。",
-          "textEn": "$\\sin C=\\frac{\\sqrt3}{2}$: $C=60^\\circ$ or $120^\\circ$."
+          "textEn": "By the sine rule $\\sin C=\\dfrac{c}{2R}=\\dfrac{18}{12\\sqrt3}=\\dfrac{\\sqrt3}{2}$, so $C=60^{\\circ}$ or $120^{\\circ}$."
         },
         {
           "label": "取舍",
           "labelEn": "Choose",
           "text": "$C=60^{\\circ}$ 时 $A+B=120^{\\circ}$、$A=75^{\\circ}$，则 $a>c$，与 $c>a$ 矛盾；故 $C=120^{\\circ}$，$A=45^{\\circ}$，$B=15^{\\circ}$。",
-          "textEn": "$C=120^\\circ$, $A=45^\\circ$, $B=15^\\circ$."
+          "textEn": "If $C=60^{\\circ}$ then $A+B=120^{\\circ}$, and with $A-B=30^{\\circ}$ we get $A=75^{\\circ}$, which makes $a>c$ — contradicting $c>a$. Hence $C=120^{\\circ}$, $A=45^{\\circ}$, $B=15^{\\circ}$."
         },
         {
           "label": "(a) 答案",
           "labelEn": "(a) Answer",
           "text": "$b=2R\\sin B=12\\sqrt3\\cdot\\dfrac{\\sqrt6-\\sqrt2}{4}=9\\sqrt2-3\\sqrt6\\approx7.38$。",
-          "textEn": "$b=9\\sqrt2-3\\sqrt6\\approx7.38$."
+          "textEn": "$b=2R\\sin B=12\\sqrt3\\cdot\\dfrac{\\sqrt6-\\sqrt2}{4}=9\\sqrt2-3\\sqrt6\\approx7.38$."
         },
         {
           "label": "(b) 定长",
           "labelEn": "(b) Fixed parts",
           "text": "图中 $AB=8$、$AC=6$、$BC=10$，故 $\\angle BAC=90^{\\circ}$；$VB=\\sqrt{5^{2}+8^{2}}=\\sqrt{89}\\approx9.434$，$VC=\\sqrt{25+36}=\\sqrt{61}\\approx7.810$，与 $M$ 无关。",
-          "textEn": "$VB=\\sqrt{89}=9.434$, $VC=\\sqrt{61}=7.810$."
+          "textEn": "From the figure $AB=8$, $AC=6$, $BC=10$, so $8^{2}+6^{2}=10^{2}$ and $\\angle BAC=90^{\\circ}$. Then $VB=\\sqrt{5^{2}+8^{2}}=\\sqrt{89}\\approx9.434$ and $VC=\\sqrt{25+36}=\\sqrt{61}\\approx7.810$, both independent of $M$."
         },
         {
           "label": "(b) 最小",
           "labelEn": "(b) Minimum",
           "text": "$AM\\perp BC$ 时 $AM=\\dfrac{6\\times8}{10}=4.8$，$VM=\\sqrt{25+4.8^{2}}\\approx6.931$，故最小值 $\\approx24.18$ m。",
-          "textEn": "$AM=4.8$, $VM=6.931$, sum $24.18$."
+          "textEn": "Only $VM$ varies, and it is shortest when $AM\\perp BC$, where $AM=\\dfrac{6\\times8}{10}=4.8$. Then $VM=\\sqrt{25+4.8^{2}}\\approx6.931$, so the minimum total is $9.434+7.810+6.931\\approx24.18$ m."
         },
         {
           "label": "(b) 角度",
           "labelEn": "(b) Angle",
           "text": "$\\tan\\angle VMA=\\dfrac{AV}{AM}=\\dfrac{5}{4.8}\\Rightarrow\\angle VMA\\approx46.17^{\\circ}$。",
-          "textEn": "$\\angle VMA\\approx46.17^\\circ$."
+          "textEn": "$\\tan\\angle VMA=\\dfrac{AV}{AM}=\\dfrac{5}{4.8}$, so $\\angle VMA\\approx46.17^{\\circ}$."
         }
       ]
     },
@@ -1068,31 +1071,31 @@
           "label": "(a) 第一段",
           "labelEn": "(a) First case",
           "text": "$7-2x<0$ 即 $x>\\frac72$ 时，左边 $\\sqrt{x-3}\\ge0>$ 右边，全部成立。",
-          "textEn": "For $x>\\frac72$ it holds automatically."
+          "textEn": "If $7-2x<0$, i.e. $x>\\dfrac72$, then the left side $\\sqrt{x-3}\\geq0$ already exceeds the negative right side, so every such $x$ works."
         },
         {
           "label": "(a) 第二段",
           "labelEn": "(a) Second case",
           "text": "$3\\le x\\le\\frac72$ 时平方：$x-3\\ge49-28x+4x^{2}\\Rightarrow4x^{2}-29x+52\\le0\\Rightarrow(4x-13)(x-4)\\le0\\Rightarrow\\frac{13}{4}\\le x\\le4$，与 $x\\le\\frac72$ 取交得 $\\frac{13}{4}\\le x\\le\\frac72$。",
-          "textEn": "$\\frac{13}{4}\\le x\\le\\frac72$."
+          "textEn": "If $3\\leq x\\leq\\dfrac72$ the right side is non-negative and squaring is safe: $x-3\\geq49-28x+4x^{2}$, i.e. $4x^{2}-29x+52\\leq0$, $(4x-13)(x-4)\\leq0$, so $\\dfrac{13}{4}\\leq x\\leq4$. Intersecting with $x\\leq\\dfrac72$ leaves $\\dfrac{13}{4}\\leq x\\leq\\dfrac72$."
         },
         {
           "label": "(a) 答案",
           "labelEn": "(a) Answer",
           "text": "合并得 $\\boxed{x\\ge\\dfrac{13}{4}}$。",
-          "textEn": "$\\boxed{x\\ge\\frac{13}{4}}$."
+          "textEn": "Combining both cases: $\\boxed{x\\geq\\dfrac{13}{4}}$."
         },
         {
           "label": "(b)(i)",
           "labelEn": "(b)(i)",
           "text": "母亲为 $I^{A}I^{A}$（概率 $\\frac12$）时孩子必为 A 型；为 $I^{A}I^{O}$（概率 $\\frac12$）时孩子 A 型的概率为 $\\frac12$。故 $P=\\frac12(1)+\\frac12\\left(\\frac12\\right)=\\frac34$。",
-          "textEn": "$\\frac12(1)+\\frac12\\left(\\frac12\\right)=\\frac34$."
+          "textEn": "The mother must be $I^{A}I^{A}$ (probability $\\frac12$), giving a type A child for sure, or $I^{A}I^{O}$ (probability $\\frac12$), giving a type A child with probability $\\frac12$. Thus $P=\\frac12(1)+\\frac12\\left(\\frac12\\right)=\\frac34$."
         },
         {
           "label": "(b)(ii)",
           "labelEn": "(b)(ii)",
           "text": "按官方答案：$P(\\text{子 O})=\\frac49$，$P(\\text{父 O}\\cap\\text{子 O})=\\frac29$，故 $P(\\text{父 O}\\mid\\text{子 O})=\\dfrac{2/9}{4/9}=\\frac12$。",
-          "textEn": "$\\frac{2/9}{4/9}=\\frac12$."
+          "textEn": "Following the official answer: $P(\\text{child O})=\\dfrac49$ and $P(\\text{father O}\\cap\\text{child O})=\\dfrac29$, so $P(\\text{father O}\\mid\\text{child O})=\\dfrac{2/9}{4/9}=\\dfrac12$."
         }
       ]
     },
@@ -1275,37 +1278,37 @@
           "label": "(a) 整理",
           "labelEn": "(a) Rearrange",
           "text": "$y(2x^{2}-3x+9)=x^{2}-3x+1\\Rightarrow(2y-1)x^{2}+(3-3y)x+(9y-1)=0$。",
-          "textEn": "$(2y-1)x^{2}+(3-3y)x+(9y-1)=0$."
+          "textEn": "Let $y$ be a value in the range and clear the denominator: $y(2x^{2}-3x+9)=x^{2}-3x+1$, i.e. $(2y-1)x^{2}+(3-3y)x+(9y-1)=0$."
         },
         {
           "label": "(a) 判别式",
           "labelEn": "(a) Discriminant",
           "text": "$(3-3y)^{2}-4(2y-1)(9y-1)\\ge0\\Rightarrow-63y^{2}+26y+5\\ge0\\Rightarrow(7y+1)(9y-5)\\le0$。",
-          "textEn": "$(7y+1)(9y-5)\\le0$."
+          "textEn": "For a real $x$ to exist, the discriminant must be non-negative: $(3-3y)^{2}-4(2y-1)(9y-1)\\geq0$, which simplifies to $-63y^{2}+26y+5\\geq0$, i.e. $(7y+1)(9y-5)\\leq0$."
         },
         {
           "label": "(a) 答案",
           "labelEn": "(a) Answer",
           "text": "值域为 $\\left[-\\dfrac17,\\dfrac59\\right]$。",
-          "textEn": "$\\left[-\\frac17,\\frac59\\right]$."
+          "textEn": "So the range is $\\left[-\\dfrac17,\\dfrac59\\right]$."
         },
         {
           "label": "(b) 奠基",
           "labelEn": "(b) Base",
           "text": "$n=2$：左 $=1+\\frac14=\\frac54$，右 $=2-\\frac12=\\frac32$，$\\frac54<\\frac32$ 成立。",
-          "textEn": "$n=2$: $\\frac54<\\frac32$."
+          "textEn": "Base case $n=2$: the left side is $1+\\dfrac14=\\dfrac54$ and the right side $2-\\dfrac12=\\dfrac32$, and $\\dfrac54<\\dfrac32$ holds."
         },
         {
           "label": "(b) 归纳",
           "labelEn": "(b) Induction",
           "text": "设 $n=k$ 成立，则 $1+\\cdots+\\frac{1}{k^{2}}+\\frac{1}{(k+1)^{2}}<2-\\frac1k+\\frac{1}{(k+1)^{2}}<2-\\frac1k+\\frac1k-\\frac1{k+1}=2-\\frac{1}{k+1}$。",
-          "textEn": "$<2-\\frac1k+\\left(\\frac1k-\\frac1{k+1}\\right)=2-\\frac1{k+1}$."
+          "textEn": "Assume it holds for $n=k$. Then $1+\\cdots+\\dfrac{1}{k^{2}}+\\dfrac{1}{(k+1)^{2}}<2-\\dfrac1k+\\dfrac{1}{(k+1)^{2}}$. Using the given inequality $\\dfrac{1}{(k+1)^{2}}<\\dfrac1k-\\dfrac1{k+1}$, the right side is below $2-\\dfrac1k+\\dfrac1k-\\dfrac1{k+1}=2-\\dfrac{1}{k+1}$."
         },
         {
           "label": "(b) 结论",
           "labelEn": "(b) Conclusion",
           "text": "由数学归纳法，对一切 $n\\ge2$ 成立。",
-          "textEn": "Holds for all $n\\ge2$."
+          "textEn": "By mathematical induction the statement holds for all $n\\geq2$."
         }
       ]
     },
@@ -1318,8 +1321,8 @@
       "topic": "parabola-focal-chord-normal",
       "topicZh": "抛物线与法线",
       "topicEn": "A parabola, its focal chord and a normal",
-      "en": "",
-      "zh": "",
+      "en": "A conic has parametric equations $x=t^{2}-3$, $y=\\sqrt{8}\\,t+2$, where $t$ is a parameter.",
+      "zh": "一圆锥曲线的参数方程为 $\\begin{cases}x=t^{2}-3\\\\ y=\\sqrt{8}\\,t+2\\end{cases}$，其中 $t$ 是参数。",
       "status": "checked",
       "parts": [
         {
@@ -1476,25 +1479,25 @@
           "label": "(a) 求导",
           "labelEn": "(a) Differentiate",
           "text": "$y'=e^{3x}(3\\cos2x-2\\sin2x)$，$y''=e^{3x}(5\\cos2x-12\\sin2x)$。",
-          "textEn": "$y''=e^{3x}(5\\cos2x-12\\sin2x)$."
+          "textEn": "Differentiate twice: $y'=e^{3x}(3\\cos2x-2\\sin2x)$ and $y''=e^{3x}(5\\cos2x-12\\sin2x)$."
         },
         {
           "label": "(a) 比较",
           "labelEn": "(a) Compare",
           "text": "$y''+ay'+by=0$ 对一切 $x$ 成立，比较 $\\cos2x$、$\\sin2x$ 的系数得 $\\boxed{a=-6,\\ b=13}$。",
-          "textEn": "$\\boxed{a=-6,\\ b=13}$."
+          "textEn": "Since $y''+ay'+by=0$ holds for all $x$, comparing the coefficients of $\\cos2x$ and $\\sin2x$ gives $\\boxed{a=-6,\\ b=13}$."
         },
         {
           "label": "(b) 分部",
           "labelEn": "(b) By parts",
           "text": "$\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx=\\left[x^{2}\\cot^{-1}x\\right]_{-1}^{1}+\\int_{-1}^{1}\\frac{x^{2}}{1+x^{2}}dx$。",
-          "textEn": "$=\\left[x^{2}\\cot^{-1}x\\right]_{-1}^{1}+\\int_{-1}^{1}\\frac{x^{2}}{1+x^{2}}dx$."
+          "textEn": "Integrate by parts with $u=\\cot^{-1}x$, $dv=2x\\,dx$: $\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx=\\left[x^{2}\\cot^{-1}x\\right]_{-1}^{1}+\\int_{-1}^{1}\\frac{x^{2}}{1+x^{2}}\\,dx$."
         },
         {
           "label": "(b) 计算",
           "labelEn": "(b) Evaluate",
           "text": "$=\\left(\\frac{\\pi}{4}-\\frac{3\\pi}{4}\\right)+\\left(2-\\frac{\\pi}{2}\\right)=\\boxed{2-\\pi}$。",
-          "textEn": "$=-\\frac{\\pi}{2}+2-\\frac{\\pi}{2}=\\boxed{2-\\pi}$."
+          "textEn": "Now $\\left[x^{2}\\cot^{-1}x\\right]_{-1}^{1}=\\dfrac{\\pi}{4}-\\dfrac{3\\pi}{4}=-\\dfrac{\\pi}{2}$ and $\\displaystyle\\int_{-1}^{1}\\frac{x^{2}}{1+x^{2}}dx=\\int_{-1}^{1}\\left(1-\\frac{1}{1+x^{2}}\\right)dx=2-\\frac{\\pi}{2}$, so the value is $\\boxed{2-\\pi}$."
         }
       ]
     },
@@ -1531,31 +1534,31 @@
           "label": "(a) 函数值",
           "labelEn": "(a) Table",
           "text": "$\\Delta x=0.5$；$y_{0}=-0.1762$，$y_{1}=-1.3326$，$y_{2}=-2.2428$，$y_{3}=-2.6457$，$y_{4}=-2.3975$，$y_{5}=-1.5177$，$y_{6}=-0.1934$。",
-          "textEn": "$y_{0}=-0.1762$, $y_{1}=-1.3326$, $y_{2}=-2.2428$, $y_{3}=-2.6457$, $y_{4}=-2.3975$, $y_{5}=-1.5177$, $y_{6}=-0.1934$."
+          "textEn": "With $6$ strips on $[9.5,12.5]$, $\\Delta x=0.5$. Evaluating $y=\\sqrt{x-4}\\sin x$ at the seven ordinates: $y_{0}=-0.1762$, $y_{1}=-1.3326$, $y_{2}=-2.2428$, $y_{3}=-2.6457$, $y_{4}=-2.3975$, $y_{5}=-1.5177$, $y_{6}=-0.1934$."
         },
         {
           "label": "(a) 辛普森",
           "labelEn": "(a) Simpson",
           "text": "$\\dfrac{0.5}{3}\\left[(-0.1762-0.1934)+4(-1.3326-2.6457-1.5177)+2(-2.2428-2.3975)\\right]\\approx-5.272$。",
-          "textEn": "$\\approx-5.272$."
+          "textEn": "Simpson's rule: $\\dfrac{0.5}{3}\\left[(-0.1762-0.1934)+4(-1.3326-2.6457-1.5177)+2(-2.2428-2.3975)\\right]\\approx-5.272$."
         },
         {
           "label": "(a) 答案",
           "labelEn": "(a) Answer",
           "text": "面积取正值，$\\boxed{5.272}$ 平方单位。",
-          "textEn": "Area $\\boxed{5.272}$."
+          "textEn": "An area is positive, so the answer is $\\boxed{5.272}$ square units."
         },
         {
           "label": "(b) 求导",
           "labelEn": "(b) Differentiate",
           "text": "$\\left[f(\\tan^{-1}2x)\\right]'=f'(\\tan^{-1}2x)\\cdot\\dfrac{2}{1+4x^{2}}$，右边求导得 $\\dfrac{1}{(1+4x^{2})^{3/2}}$。",
-          "textEn": "$f'(\\tan^{-1}2x)\\cdot\\frac{2}{1+4x^{2}}$."
+          "textEn": "Differentiate both sides with respect to $x$: $f'(\\tan^{-1}2x)\\cdot\\dfrac{2}{1+4x^{2}}$, while the right side $\\dfrac{x}{\\sqrt{1+4x^{2}}}$ differentiates to $\\dfrac{1}{(1+4x^{2})^{3/2}}$."
         },
         {
           "label": "(b) 答案",
           "labelEn": "(b) Answer",
           "text": "令 $x=0$：$f'(0)\\cdot2=1\\Rightarrow f'(0)=\\dfrac12$。",
-          "textEn": "$f'(0)=\\frac12$."
+          "textEn": "Putting $x=0$: $f'(0)\\cdot2=1$, so $f'(0)=\\dfrac12$."
         }
       ]
     },
