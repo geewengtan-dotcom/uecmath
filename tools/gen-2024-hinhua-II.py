@@ -258,7 +258,7 @@ mcq(19, 5, "polar-area", "极坐标面积", "Area in polar coordinates",
      ("一片", "One petal", r"$\frac12\displaystyle\int_{\pi/12}^{5\pi/12}(2-4\cos4\theta)d\theta=\frac12\left[2\theta-\sin4\theta\right]_{\pi/12}^{5\pi/12}=\frac12\left(\frac{2\pi}{3}+\sqrt3\right)$。", r"$=\frac12\left(\frac{2\pi}{3}+\sqrt3\right)$."),
      ("总面积", "Total", r"$\times4$ 得 $\dfrac{4\pi}{3}+2\sqrt3$。", r"$=\frac{4\pi}{3}+2\sqrt3$."),
      ("答案", "Answer", r"$\boxed{\text{B}}$。", r"$\boxed{\text{B}}$.")],
-    figure={"src": "fig-q19-1.webp",
+    figure={"src": "fig-q19-1.svg",
             "alt": "极坐标四叶玫瑰线，四条花瓣位于四个象限之间，标出 π/12 与 5π/12 两条射线",
             "caption": "原卷图：四片花瓣，两条射线分别切出一片。"})
 
@@ -294,7 +294,7 @@ p2(21, "1", 7, "p2t", "10%", "triangle-projection-3d", "三角学与三维距离
           {"label": "(b)", "marks": "4%",
            "en": r"As shown, $A$, $B$ and $C$ are three points on the ground and a flagpole stands vertically at $A$ with $AV=5$ m. Ropes $VB$, $VC$ and $VM$ are to be stretched from $V$, where $M$ lies on $BC$ between $B$ and $C$. Find the minimum value of $VM+VB+VC$, and find $\angle VMA$. (From the figure, $AB=8$ m, $AC=6$ m, $BC=10$ m. Give your answers correct to 2 decimal places.)",
            "zh": r"如图所示，$A$、$B$ 及 $C$ 是地上三点，一旗杆垂直立在 $AV$ 处，旗杆 $AV=5$ m。现在要从 $V$ 处拉三条绳 $VB$、$VC$、$VM$，其中 $M$ 在直线 $BC$ 之间，求 $VM+VB+VC$ 的最小值，并求 $\angle VMA$。（图中 $AB=8$ m，$AC=6$ m，$BC=10$ m。答案准确到小数二位）"}],
-   figure={"src": "fig-p2q1-1.webp",
+   figure={"src": "fig-p2q1-1.svg",
            "alt": "三维图：V 为顶点，AV 垂直立于地面，A 在中间，B、C 在两侧，AB 标 8m、AC 标 6m、BC 标 10m，虚线 VA 与 AM",
            "caption": "原卷图一：旗杆 AV 垂直立于地面，AB = 8 m，AC = 6 m，BC = 10 m，M 在 BC 上。"})
 

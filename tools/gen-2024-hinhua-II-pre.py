@@ -472,7 +472,7 @@ p2(28, "10", 8, "p2d", "10%", "area-tangent-log-derivative", "面积、切线斜
           {"label": "(b)", "marks": "3%",
            "en": r"Given $e^{2\ln y}=(\cos x)^{x}$, find $\dfrac{dy}{dx}$.",
            "zh": r"已知 $e^{2\ln y}=(\cos x)^{x}$，求 $\dfrac{dy}{dx}$。"}],
-   figure={"src": "fig-p2q10-1.webp",
+   figure={"src": "fig-p2q10-1.svg",
            "alt": "抛物线 y=x²+1 与其上两点 A(−1,2)、B(2,5) 连成的弦，弦与曲线之间为所求区域",
            "caption": "原卷图 3：曲线 $y=x^{2}+1$ 与弦 $AB$。",
            "captionEn": "Figure 3: the curve $y=x^{2}+1$ and the chord $AB$."})
@@ -494,7 +494,7 @@ p2(29, "11", 8, "p2d", "10%", "trapezoidal-polar-area", "梯形法与极坐标�
           {"label": "(b)", "marks": "5%",
            "en": r"Find the area of the shaded region bounded by $r=\sqrt3\sin\theta$ and $r=3\cos\theta$.",
            "zh": r"如图 4，求曲线 $r=\sqrt3\sin\theta$ 与 $r=3\cos\theta$ 所围成阴影部分的面积。"}],
-   figure={"src": "fig-p2q11-1.webp",
+   figure={"src": "fig-p2q11-1.svg",
            "alt": "极坐标图：两个圆 r=√3 sinθ 与 r=3cosθ 相交，交集处涂黑为阴影",
            "caption": r"原卷图 4：$r=\sqrt3\sin\theta$ 与 $r=3\cos\theta$，阴影为两圆公共部分。",
            "captionEn": r"Figure 4: $r=\sqrt3\sin\theta$ and $r=3\cos\theta$; the shaded part is their common region."})

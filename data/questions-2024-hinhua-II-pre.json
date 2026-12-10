@@ -1445,9 +1445,9 @@
         }
       ],
       "figure": {
-        "src": "fig-p2q10-1.webp",
+        "src": "fig-p2q10-1.svg",
         "alt": "抛物线 y=x²+1 与其上两点 A(−1,2)、B(2,5) 连成的弦，弦与曲线之间为所求区域",
-        "caption": "原卷图 3：曲线 $y=x^{2}+1$ 与弦 $AB$。",
+        "caption": "题图 3：曲线 $y=x^{2}+1$ 与弦 $AB$。",
         "captionEn": "Figure 3: the curve $y=x^{2}+1$ and the chord $AB$."
       },
       "hint": "(a)(i) 弦 $AB$ 是直线 $y=x+3$，面积写成「梯形减曲边」：$\\int_{-1}^{2}\\left[(x+3)-(x^{2}+1)\\right]dx$。(ii) 切线平行 $AB$ 即 $y'=1$，$y'=2x$ 得 $x=\\frac12$。(b) 两边取自然对数，$e^{2\\ln y}=y^{2}$，于是 $2\\ln y=x\\ln\\cos x$，再隐函数求导。",
@@ -1518,9 +1518,9 @@
         }
       ],
       "figure": {
-        "src": "fig-p2q11-1.webp",
+        "src": "fig-p2q11-1.svg",
         "alt": "极坐标图：两个圆 r=√3 sinθ 与 r=3cosθ 相交，交集处涂黑为阴影",
-        "caption": "原卷图 4：$r=\\sqrt3\\sin\\theta$ 与 $r=3\\cos\\theta$，阴影为两圆公共部分。",
+        "caption": "题图 4：$r=\\sqrt3\\sin\\theta$ 与 $r=3\\cos\\theta$，阴影为两圆公共部分。",
         "captionEn": "Figure 4: $r=\\sqrt3\\sin\\theta$ and $r=3\\cos\\theta$; the shaded part is their common region."
       },
       "hint": "(a) $\\Delta x=\\frac{2-0}{6}=\\frac13$，逐点取 $y=\\sqrt{4-x^{2}}$（$x=0,\\frac13,\\ldots,2$），套梯形公式 $\\frac{\\Delta x}{2}\\left[y_{0}+y_{6}+2(y_{1}+\\cdots+y_{5})\\right]$。(b) 先求交点：$\\sqrt3\\sin\\theta=\\cos\\theta\\Rightarrow\\theta=\\frac\\pi3$；阴影由两条曲线各贡献一段，分界就是这条射线，两段分别用 $\\frac12\\int r^{2}d\\theta$。",

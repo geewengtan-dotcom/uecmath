@@ -195,7 +195,7 @@ mcq(10, 7, "hexagon-triangle-probability", "六点取三点的三角形", "Trian
       r"Only $\{A,C,E\}$ and $\{B,D,F\}$ (equilateral, $120^\circ$ arcs) are acute."),
      ("答案", "Answer", r"非锐角 $=20-2=18$，概率 $\dfrac{18}{20}=\dfrac9{10}$（B）。",
       r"$18$ non-acute out of $20$: $\dfrac9{10}$ (B).")],
-    figure={"src": "fig-q10-1.webp",
+    figure={"src": "fig-q10-1.svg",
             "alt": "圆上六等分的 A 到 F 六点",
             "caption": "图一：圆上 $A,B,C,D,E,F$ 六等分",
             "captionEn": "Figure 1: the six equally spaced points on the circle"},

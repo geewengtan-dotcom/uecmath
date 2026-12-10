@@ -372,7 +372,7 @@ const qcard = (q, p) => {
           ${table}${parts}
           ${q.options ? `<ol class="opts">${opts}</ol>` : ""}
           ${q.figure ? `<details class="fold fig">
-            <summary><span class="fico">▣</span><span class="ftitle" data-zh="图 · 展开看原卷图形" data-en="Figure">图 · 展开看原卷图形</span><span class="fchev"></span></summary>
+            <summary><span class="fico">▣</span><span class="ftitle" data-zh="图 · 展开看题图" data-en="Figure">图 · 展开看题图</span><span class="fchev"></span></summary>
             <div class="fold-body figbox">
               <img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}" loading="lazy">
               ${q.figure.caption ? `<span class="figcap">${biText(q.figure.caption, q.figure.captionEn)}</span>` : ""}

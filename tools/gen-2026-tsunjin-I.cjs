@@ -280,7 +280,7 @@ Q.push({
   hint: "这类题只有两步：先找垂足（$A$ 在底面的投影），再在直角三角形里用 $\\tan\\theta=\\dfrac{\\text{高度}}{\\text{水平投影长度}}$。本题的数据对不上，所以先想清楚哪个长度才是高、哪个是水平距离。",
   hintEn: "Two steps: locate the foot of the perpendicular from $A$, then use $\\tan\\theta=\\dfrac{\\text{height}}{\\text{horizontal projection}}$. Here the data do not fit, so first decide which length is the height.",
   figure: {
-    src: "fig-q10-1.webp",
+    src: "fig-q10-1.svg",
     alt: "Roof solid: base rectangle BCEF, vertical triangle DEF, ridge AD",
     caption: "原卷立体图 / Figure from the paper"
   },

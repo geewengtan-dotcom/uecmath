@@ -799,9 +799,9 @@
         }
       ],
       "figure": {
-        "src": "fig-q19-1.webp",
+        "src": "fig-q19-1.svg",
         "alt": "极坐标四叶玫瑰线，四条花瓣位于四个象限之间，标出 π/12 与 5π/12 两条射线",
-        "caption": "原卷图：四片花瓣，两条射线分别切出一片。"
+        "caption": "题图：四片花瓣，两条射线分别切出一片。"
       }
     },
     {
@@ -876,9 +876,9 @@
         }
       ],
       "figure": {
-        "src": "fig-p2q1-1.webp",
+        "src": "fig-p2q1-1.svg",
         "alt": "三维图：V 为顶点，AV 垂直立于地面，A 在中间，B、C 在两侧，AB 标 8m、AC 标 6m、BC 标 10m，虚线 VA 与 AM",
-        "caption": "原卷图一：旗杆 AV 垂直立于地面，AB = 8 m，AC = 6 m，BC = 10 m，M 在 BC 上。"
+        "caption": "题图：旗杆 AV 垂直立于地面，AB = 8 m，AC = 6 m，BC = 10 m，M 在 BC 上。"
       },
       "hint": "(a) 用射影定理把 $a\\cos B+b\\cos A$ 换成 $c$，先得 $c$；再用正弦定理得 $\\sin C$，会有 $60^{\\circ}$ 与 $120^{\\circ}$ 两个候选，靠 $c>a$ 淘汰一个。(b) $VB$、$VC$ 与 $M$ 无关，只有 $VM$ 随 $M$ 变——让 $AM\\perp BC$ 即可。",
       "hintEn": "(a) $a\\cos B+b\\cos A=c$ by projection, so $c$ is immediate; then the sine rule gives two candidates for $C$ and $c>a$ kills one. (b) $VB$ and $VC$ are fixed, so only $VM$ varies: take $AM\\perp BC$.",

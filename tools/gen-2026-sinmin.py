@@ -191,7 +191,7 @@ mc(9, 2, "pyramid", "棱锥的高", "Height of a pyramid",
        r"$VO$ is perpendicular to the base, so $VO^{2}=VA^{2}-OA^{2}=17^{2}-15^{2}=289-225=64$."),
     st(r"答案", r"Answer", r"$\boxed{VO=8\text{ cm}}$（A）。",
        r"$\boxed{VO=8\text{ cm}}$, i.e. option A.")],
-   figure={"src": "fig-q9-1.webp",
+   figure={"src": "fig-q9-1.svg",
            "alt": "正四棱锥 VABCD：底矩形 AD=BC=24 cm、AB=CD=18 cm，斜棱标 17 cm，高 VO 用直角符号标出",
            "caption": "原卷图 1：正四棱锥 $VABCD$（底为矩形，$O$ 为对角线交点）。"})
 
@@ -616,7 +616,7 @@ p2(29, "9", 7, "p2b", "10%", "pyramid-factor", "棱锥与余式定理", "Pyramid
     st(r"(b)(ii) 余数", r"(b)(ii) Remainder",
        r"余数 $=f(1)=4+8-1-2=9$。",
        r"Remainder $=f(1)=4+8-1-2=9$.")],
-   figure={"src": "fig-p2q9-1.webp",
+   figure={"src": "fig-p2q9-1.svg",
            "alt": "正棱锥 TABCD：底 ABCD 为边长 4 cm 的正方形，O 为对角线交点，TO 为高，侧棱标 4 cm",
            "caption": "原卷图 1：正棱锥 $TABCD$（底为边长 4 cm 的正方形，侧面为等边三角形）。"})
 
@@ -709,7 +709,7 @@ p2(32, "12", 9, "p2b", "10%", "area-volume", "定积分求面积与旋转体体�
     st(r"(b) 答案", r"(b) Answer",
        r"$=\pi\left[\dfrac{x^{5}}{5}-4x^{3}+8x^{2}\right]_{0}^{2}=\pi\left(\dfrac{32}{5}-32+32\right)=\boxed{\dfrac{32\pi}{5}\approx20.1}$ 立方单位。",
        r"$=\pi\left[\frac{x^{5}}{5}-4x^{3}+8x^{2}\right]_{0}^{2}=\pi\left(\frac{32}{5}-32+32\right)=\boxed{\frac{32\pi}{5}\approx20.1}$ cubic units.")],
-   figure={"src": "fig-p2q12-1.webp",
+   figure={"src": "fig-p2q12-1.svg",
            "alt": "上图：抛物线与直线交于 x=0 与 x=3；下图：开口向下的抛物线与直线交于 x=0 与 x=2，阴影在两者之间",
            "caption": "原卷图 2（上）与图 3（下）。"})
 

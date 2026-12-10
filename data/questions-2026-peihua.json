@@ -895,9 +895,9 @@
       "zh": "如右图所示，求未知数 $x$、$y$ 的值。",
       "status": "checked",
       "figure": {
-        "src": "fig-p2q3-1.webp",
+        "src": "fig-p2q3-1.svg",
         "alt": "三角形 T-L-F-R，TL=7、TF=5、LF=3，底边另一段为 y，顶点角 50°",
-        "caption": "原卷图形：左侧三角形三边 7、5、3，$x$ 标在底边上该分点的角，顶点处角为 $50^{\\circ}$，底边另段为 $y$。"
+        "caption": "题图：左侧三角形三边 7、5、3，$x$ 标在底边上该分点的角，顶点处角为 $50^{\\circ}$，底边另段为 $y$。"
       },
       "hint": "$7,5,3$ 三边落在同一个三角形里——先对这个三角形用余弦定理求 $x$（注意 $x$ 是钝角，$\\cos x$ 应为负）。求出 $x$ 后，相邻那个角是 $180^{\\circ}-x$，再在右边三角形用正弦定理求 $y$。",
       "hintEn": "Use the cosine rule on the 7-5-3 triangle for $x$ (it is obtuse). The adjacent angle is $180^{\\circ}-x$; then the sine rule in the right-hand triangle gives $y$.",
@@ -1166,9 +1166,9 @@
       "zh": "如图所示，$ABCD$ 为一梯形，$AB\\parallel CD$。",
       "status": "checked",
       "figure": {
-        "src": "fig-p2q9-1.webp",
+        "src": "fig-p2q9-1.svg",
         "alt": "梯形 ABCD，A 在直线 x+2y-16=0 上，B(10,p)，C(4,1)，D(k,2)，A、D 两处有直角标记",
-        "caption": "原卷图形：$A$ 在 $x+2y-16=0$ 上，$B(10,p)$、$C(4,1)$、$D(k,2)$；$A$ 处与 $D$ 处各有一个直角标记（$AD\\perp AB$、$AD\\perp DC$）。"
+        "caption": "题图：$A$ 在 $x+2y-16=0$ 上，$B(10,p)$、$C(4,1)$、$D(k,2)$；$A$ 处与 $D$ 处各有一个直角标记（$AD\\perp AB$、$AD\\perp DC$）。"
       },
       "parts": [
         {
@@ -1350,9 +1350,9 @@
       "topicEn": "Differential equation, definite integral, area",
       "status": "checked",
       "figure": {
-        "src": "fig-p2q12-1.webp",
+        "src": "fig-p2q12-1.svg",
         "alt": "直线 y=x 与抛物线 y=x(4-x) 围成的阴影区域",
-        "caption": "原卷图形：$y=x$ 与 $y=x(4-x)$ 交于 $O(0,0)$ 与 $(3,3)$，阴影在两线之间。"
+        "caption": "题图：$y=x$ 与 $y=x(4-x)$ 交于 $O(0,0)$ 与 $(3,3)$，阴影在两线之间。"
       },
       "parts": [
         {

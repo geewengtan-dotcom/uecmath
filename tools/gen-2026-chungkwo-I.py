@@ -135,7 +135,7 @@ mcq(10, 3, "cuboid-angles", "长方体中的角", "Angles in a cuboid",
      ("对角线", "Diagonal", "$\\tan30^{\\circ}=\\dfrac{CG}{AC}\\Rightarrow AC=h\\sqrt3$，而 $AC^{2}=10^{2}+h^{2}$。", "$AC=h\\sqrt3$ and $AC^{2}=100+h^{2}$."),
      ("解", "Solve", "$100+h^{2}=3h^{2}\\Rightarrow h^{2}=50$，体积 $=10\\cdot h\\cdot h=500$。", "$h^{2}=50$, volume $=500$."),
      ("答案", "Answer", "$\\boxed{500}$（D）。", "$\\boxed{500}$ (D).")],
-    figure={"src": "fig-q10-1.webp",
+    figure={"src": "fig-q10-1.svg",
             "alt": "长方体 ABCDEFGH，A 在左下前、B 在右下前，AB 标 10cm，虚线 AG、AC、BG，A 处标 30°、B 处标 45°",
             "caption": "原卷图 1：长方体的底 $ABCD$，$AB=10$ cm，$\\angle CBG=45^{\\circ}$、$\\angle CAG=30^{\\circ}$。"})
 
@@ -215,7 +215,7 @@ p2(2, "2", 5, "4%", "sine-rule-proof", "正弦定理与面积", "Sine rule and a
     ("正弦定理", "Sine rule", "$\\dfrac{AC}{\\sin75^{\\circ}}=\\dfrac{AB}{\\sin45^{\\circ}}=\\dfrac{\\sqrt3}{\\frac{\\sqrt2}{2}}=\\sqrt6$，故 $AC=\\sqrt6\\sin75^{\\circ}$。", "$AC=\\sqrt6\\sin75^\\circ$."),
     ("面积", "Area", "$\\dfrac12(\\sqrt3)(\\sqrt6\\sin75^{\\circ})\\sin60^{\\circ}=\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}$。", "$=\\frac{3\\sqrt6}{4}\\sin75^\\circ$."),
     ("解", "Solve", "$\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{4}\\Rightarrow \\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{3\\sqrt6}=\\dfrac{\\sqrt6+\\sqrt2}{6}$。", "$\\sin75^\\circ=\\frac{3+\\sqrt3}{3\\sqrt6}=\\frac{\\sqrt6+\\sqrt2}{6}$.")],
-   figure={"src": "fig-p2q2-1.webp",
+   figure={"src": "fig-p2q2-1.svg",
            "alt": "三角形 ABC，A 在顶端，角 A 标 60°，角 B 标 75°，边 AB 标根号 3",
            "caption": "原卷图 1：$\\triangle ABC$，$AB=\\sqrt3$，$\\angle BAC=60^{\\circ}$，$\\angle ABC=75^{\\circ}$。"})
 
@@ -287,7 +287,7 @@ p2(8, "8", 6, "6%", "tangent-circle", "圆的切线", "Tangent to a circle",
     ("(b) 面积", "(b) Area", "$38.4+25.46=\\boxed{63.9\\ \\text{cm}^{2}}$。", "$\\boxed{63.9\\ \\text{cm}^{2}}$.")],
    parts=[("(a)", "3%", "The perimeter of the shaded region.", "阴影部分的周长。"),
           ("(b)", "3%", "The area of the shaded region.", "阴影部分的面积。")],
-   figure={"src": "fig-p2q8-1.webp",
+   figure={"src": "fig-p2q8-1.svg",
            "alt": "圆 O 半径 6cm，切线 AB 于 B 点相切，AB=8cm，直线 AOC 穿过圆心，阴影为 AB、弧 BC 与 AC 之间的区域",
            "caption": "原卷图 2：圆 $O$ 半径 $6$ cm，$AB$ 切于 $B$，$AB=8$ cm，$AOC$ 为直线。"})
 

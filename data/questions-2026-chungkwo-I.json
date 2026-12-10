@@ -389,9 +389,9 @@
         }
       ],
       "figure": {
-        "src": "fig-q10-1.webp",
+        "src": "fig-q10-1.svg",
         "alt": "长方体 ABCDEFGH，A 在左下前、B 在右下前，AB 标 10cm，虚线 AG、AC、BG，A 处标 30°、B 处标 45°",
-        "caption": "原卷图 1：长方体的底 $ABCD$，$AB=10$ cm，$\\angle CBG=45^{\\circ}$、$\\angle CAG=30^{\\circ}$。"
+        "caption": "题图 1：长方体的底 $ABCD$，$AB=10$ cm，$\\angle CBG=45^{\\circ}$、$\\angle CAG=30^{\\circ}$。"
       }
     },
     {
@@ -642,9 +642,9 @@
       "zh": "图 1 显示 $\\triangle ABC$，且 $AB=\\sqrt{3}$，$\\angle BAC=60^{\\circ}$ 及 $\\angle ABC=75^{\\circ}$。若 $\\triangle ABC$ 的面积为 $\\dfrac{3+\\sqrt{3}}{4}$，证明 $\\sin75^{\\circ}=\\dfrac{\\sqrt{6}+\\sqrt{2}}{6}$。",
       "status": "checked",
       "figure": {
-        "src": "fig-p2q2-1.webp",
+        "src": "fig-p2q2-1.svg",
         "alt": "三角形 ABC，A 在顶端，角 A 标 60°，角 B 标 75°，边 AB 标根号 3",
-        "caption": "原卷图 1：$\\triangle ABC$，$AB=\\sqrt3$，$\\angle BAC=60^{\\circ}$，$\\angle ABC=75^{\\circ}$。"
+        "caption": "题图 1：$\\triangle ABC$，$AB=\\sqrt3$，$\\angle BAC=60^{\\circ}$，$\\angle ABC=75^{\\circ}$。"
       },
       "hint": "面积公式 $=\\dfrac12\\cdot AB\\cdot AC\\cdot\\sin60^{\\circ}$ 里只有 $AC$ 未知，而 $AC$ 可由正弦定理用 $AB$ 与两个角表示。把 $AC$ 换成含 $\\sin75^{\\circ}$ 的式子，整条方程就只剩 $\\sin75^{\\circ}$。",
       "hintEn": "Only $AC$ is unknown in the area formula; get $AC$ from the sine rule in terms of $\\sin75^\\circ$, then solve.",
@@ -953,9 +953,9 @@
         }
       ],
       "figure": {
-        "src": "fig-p2q8-1.webp",
+        "src": "fig-p2q8-1.svg",
         "alt": "圆 O 半径 6 cm，AB 于 B 相切且 AB=8 cm，AOC 为过圆心的直线，C 在圆上；阴影为 AC 下方的整个半圆，加上 A 端由 AB、弧 BD 围成的圆外小楔",
-        "caption": "原卷图 2：圆 $O$ 半径 $6$ cm，$AB$ 切于 $B$，$AB=8$ cm，$AOC$ 为直线。"
+        "caption": "题图 2：圆 $O$ 半径 $6$ cm，$AB$ 切于 $B$，$AB=8$ cm，$AOC$ 为直线。"
       },
       "hint": "$OB\\perp AB$ 给 $AO=10$、$AC=16$。阴影 ＝ 以 $AC$ 为直径的**整个半圆** ＋ $AB$、$AD$ 与弧 $BD$ 围成的**圆外小楔**（$D$ 为近侧交点），两块不重叠；别把三角形和整圆相加再减半圆，那会把重叠部分算两次。弧长用 $\\angle BOC=180^{\\circ}-\\angle AOB$。",
       "hintEn": "$OB\\perp AB$ gives $AO=10$ and $AC=16$. The shaded region is the whole semicircle on diameter $AC$ plus the small piece outside the circle bounded by $AB$, $AD$ and arc $BD$ ($D$ = nearer intersection); the two do not overlap — do not add the triangle to the whole circle and then subtract a semicircle, that counts the overlap twice. For the arc use $\\angle BOC=180^{\\circ}-\\angle AOB$.",

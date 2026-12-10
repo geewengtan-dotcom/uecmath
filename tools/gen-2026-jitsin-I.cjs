@@ -405,7 +405,7 @@ Q.push({
 Q.push({
   no: 32, label: "12", page: 7, section: "p2b", status: "checked", marks: "10%",
   topic: "area-volume", topicZh: "面积与旋转体体积", topicEn: "Area and volume of revolution",
-  figure: { src: "fig-q12-1.webp", alt: "图 1：y=2cosπx 与 y=3x 所围阴影区域", caption: "原卷 图 1" },
+  figure: { src: "fig-q12-1.svg", alt: "图 1：y=2cosπx 与 y=3x 所围阴影区域", caption: "原卷 图 1" },
   en: "Figure 1 shows the region bounded by the curve $y=2\\cos\\pi x$ and the line $y=3x$.",
   zh: "图 1 所示由曲线 $y=2\\cos\\pi x$ 及直线 $y=3x$ 所围成的面积。",
   parts: [
