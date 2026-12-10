@@ -1,0 +1,10 @@
+import json
+p = r"C:\Users\Owner\.opencode-deepseek\uec-math\data\papers.json"
+d = json.load(open(p, encoding="utf-8"))
+ps = d["papers"] if isinstance(d, dict) else d
+for x in ps:
+    if x["slug"] == "2024-kuen-cheng-pre":
+        x["status"] = "题目完成"
+with open(p, "w", encoding="utf-8", newline="\n") as f:
+    json.dump(d, f, ensure_ascii=False, indent=2)
+print("marked")
