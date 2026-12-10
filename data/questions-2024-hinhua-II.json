@@ -1,1700 +1,1843 @@
 {
-  "paper": "2024-hinhua-II",
-  "section": "巴生兴华中学 2024 高数 II 毕业考",
-  "note": "试卷一 20 题选择题（40%）+ 试卷二 12 题作答题（60%）。试卷二分甲（三角）、乙（代数）、丙（解析几何）、丁（微积分）四组，每组至少选 1 题、最多 2 题，共 6 题，每题约 10%。选择题答案取自本校官方答案卷。",
-  "questions": [
+ "paper": "2024-hinhua-II",
+ "section": "巴生兴华中学 2024 年度毕业考 高中理科 高级数学(II)",
+ "note": "试卷一 20 题选择题（每题 2%，全做 40%）；试卷二 12 题作答题（60%），分四组：甲组三角学 2 题、乙组代数 4 题、丙组解析几何 2 题、丁组微积分 4 题，每组最少选 1 题、最多选 2 题，共答 6 题，每题 10%。答案与原卷答案卷逐题核对。",
+ "questions": [
+  {
+   "no": 1,
+   "page": 3,
+   "topic": "trig-max",
+   "topicZh": "三角函数最值",
+   "topicEn": "Extreme value of a trigonometric expression",
+   "zh": "求 $\\left|2\\cos(x+60^{\\circ})-3\\sqrt{3}\\sin x-4\\right|$ 的最大值。",
+   "en": "Find the greatest value of $\\left|2\\cos(x+60^{\\circ})-3\\sqrt{3}\\sin x-4\\right|$.",
+   "options": [
     {
-      "no": 1,
-      "page": 3,
-      "topic": "trig-maximum",
-      "topicZh": "三角函数的最值",
-      "topicEn": "Maximum of a trig expression",
-      "en": "Find the maximum value of $\\left|2\\cos(x+60^{\\circ})-3\\sqrt3\\sin x-4\\right|$.",
-      "zh": "求 $\\left|2\\cos(x+60^{\\circ})-3\\sqrt3\\sin x-4\\right|$ 的最大值。",
-      "options": [
-        "$6$",
-        "$4+3\\sqrt3$",
-        "$11$",
-        "$5+4\\sqrt3$"
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "先把 $2\\cos(x+60^{\\circ})$ 展开，绝对值里的三项都是 $\\cos x$ 与 $\\sin x$ 的组合，合并成单一的 $R\\cos(x+\\alpha)$，再让它跑到最负的位置。",
-      "hintEn": "Expand $2\\cos(x+60^\\circ)$ first: everything inside the modulus becomes one $R\\cos(x+\\alpha)$, and you push it to the negative end of its range.",
-      "solution": [
-        {
-          "label": "展开",
-          "labelEn": "Expand",
-          "text": "$2\\cos(x+60^{\\circ})=\\cos x-\\sqrt3\\sin x$，故绝对值内为 $\\cos x-4\\sqrt3\\sin x-4$。",
-          "textEn": "$2\\cos(x+60^\\circ)=\\cos x-\\sqrt3\\sin x$."
-        },
-        {
-          "label": "合并",
-          "labelEn": "Combine",
-          "text": "$R=\\sqrt{1+48}=7$，即 $\\cos x-4\\sqrt3\\sin x=7\\cos(x+\\alpha)$，范围 $[-7,7]$。",
-          "textEn": "$R=\\sqrt{1+48}=7$, range $[-7,7]$."
-        },
-        {
-          "label": "取最大",
-          "labelEn": "Maximise",
-          "text": "$\\cos(x+\\alpha)=-1$ 时得 $|-7-4|=11$。",
-          "textEn": "At $\\cos(x+\\alpha)=-1$: $|-7-4|=11$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{11}$（C）。",
-          "textEn": "$\\boxed{11}$ (C)."
-        }
-      ],
-      "alt": {
-        "title": "看成向量内积",
-        "titleEn": "read it as a dot product",
-        "body": "$\\cos x-4\\sqrt3\\sin x$ 是向量 $(1,4\\sqrt3)$ 与单位向量 $(\\cos x,\\sin x)$ 的内积，最小值直接就是 $-\\sqrt{1+48}=-7$，连 $\\alpha$ 都不必求。",
-        "bodyEn": "$\\cos x-4\\sqrt3\\sin x$ is the dot product of $(1,4\\sqrt3)$ with the unit vector $(\\cos x,\\sin x)$, so its minimum is $-\\sqrt{1+48}=-7$ without finding $\\alpha$."
-      }
+     "zh": "6",
+     "en": "6"
     },
     {
-      "no": 2,
-      "page": 3,
-      "topic": "inverse-trig-identity",
-      "topicZh": "反三角恒等式",
-      "topicEn": "Inverse trigonometric identities",
-      "en": "Given $x,y>0$ such that $\\cos^{-1}x+\\sin^{-1}y=a$ and $\\sin^{-1}x-\\cos^{-1}y=b$, find $\\sin\\left(2\\sin^{-1}y\\right)$.",
-      "zh": "已知 $x,y>0$ 且 $\\cos^{-1}x+\\sin^{-1}y=a$，$\\sin^{-1}x-\\cos^{-1}y=b$，求 $\\sin\\left(2\\sin^{-1}y\\right)$。",
-      "options": [
-        "$ab+\\sqrt{(1-a^{2})(1-b^{2})}$",
-        "$a+b$",
-        "$a\\sqrt{1-b^{2}}+b\\sqrt{1-a^{2}}$",
-        "$2ab$"
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "把两式相加。注意 $\\cos^{-1}x+\\sin^{-1}x=\\frac{\\pi}{2}$、$\\sin^{-1}y+\\cos^{-1}y=\\frac{\\pi}{2}$，两对都「互补」，加完只剩 $2\\sin^{-1}y$。",
-      "hintEn": "Add the two equations: each inverse pair sums to $\\frac{\\pi}{2}$, so what is left is $a+b=2\\sin^{-1}y$.",
-      "solution": [
-        {
-          "label": "相加",
-          "labelEn": "Add",
-          "text": "$a+b=(\\cos^{-1}x+\\sin^{-1}x)+(\\sin^{-1}y-\\cos^{-1}y)=\\frac{\\pi}{2}+\\left(2\\sin^{-1}y-\\frac{\\pi}{2}\\right)=2\\sin^{-1}y$。",
-          "textEn": "Adding the two given equations: $a+b=(\\cos^{-1}x+\\sin^{-1}x)+(\\sin^{-1}y-\\cos^{-1}y)=\\dfrac{\\pi}{2}+\\left(2\\sin^{-1}y-\\dfrac{\\pi}{2}\\right)=2\\sin^{-1}y$."
-        },
-        {
-          "label": "展开",
-          "labelEn": "Expand",
-          "text": "$\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b=ab+\\sqrt{1-a^{2}}\\sqrt{1-b^{2}}$（$a,b$ 为锐角时取正根）。",
-          "textEn": "So the required value is $\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b=ab+\\sqrt{1-a^{2}}\\sqrt{1-b^{2}}$, taking the positive roots since $x,y>0$ make both angles acute."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\text{A}}$。",
-          "textEn": "$\\boxed{\\text{A}}$."
-        }
-      ],
-      "issue": "原题没有限定 $a,b$ 的范围。若 $a$ 落在 $\\frac{\\pi}{2}$ 之后，$\\cos a$ 会取负根，答案不唯一；官方答案按 $0\\le a,b\\le\\frac{\\pi}{2}$ 处理。",
-      "issueEn": "The paper does not state the ranges of $a$ and $b$. If $a$ goes beyond $\\frac{\\pi}{2}$, $\\cos a$ changes sign and the answer is no longer unique; the official key assumes $0\\le a,b\\le\\frac{\\pi}{2}$."
+     "zh": "$4+3\\sqrt{3}$",
+     "en": "$4+3\\sqrt{3}$"
     },
     {
-      "no": 3,
-      "page": 3,
-      "topic": "trig-graphical-solutions",
-      "topicZh": "三角方程的图象解法",
-      "topicEn": "Trigonometric equations by graphs",
-      "en": "Find the number of solutions of $\\cot x=3\\sin 2x-1$ for $x\\in[0,\\pi]$.",
-      "zh": "求 $\\cot x=3\\sin(2x)-1$ 在 $x\\in[0,\\pi]$ 的解的个数。",
-      "options": [
-        "$2$",
-        "$3$",
-        "$4$",
-        "$5$"
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "硬解会掉进四次方程。改成看两条曲线：$y=\\cot x$ 在 $(0,\\pi)$ 上从 $+\\infty$ 单调掉到 $-\\infty$，$y=3\\sin2x-1$ 在 $[-4,2]$ 之间来回摆，数交点即可。",
-      "hintEn": "Do not expand into a quartic. Sketch $y=\\cot x$, which falls monotonically from $+\\infty$ to $-\\infty$, against $y=3\\sin2x-1$, which oscillates in $[-4,2]$, and count intersections.",
-      "solution": [
-        {
-          "label": "图象",
-          "labelEn": "Graph",
-          "text": "$y=\\cot x$ 在 $(0,\\pi)$ 上严格递减，端点分别趋向 $+\\infty$ 与 $-\\infty$。",
-          "textEn": "$\\cot x$ decreases strictly on $(0,\\pi)$."
-        },
-        {
-          "label": "定位",
-          "labelEn": "Locate",
-          "text": "逐段验算得三个交点分别在 $\\left(30^{\\circ},45^{\\circ}\\right)$、$\\left(75^{\\circ},85^{\\circ}\\right)$、$\\left(150^{\\circ},170^{\\circ}\\right)$。",
-          "textEn": "Roots lie in $(30^\\circ,45^\\circ)$, $(75^\\circ,85^\\circ)$, $(150^\\circ,170^\\circ)$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{3}$ 个（B）。$x=0,\\pi$ 处 $\\cot x$ 无定义，不计。",
-          "textEn": "$\\boxed{3}$ (B). $\\cot x$ is undefined at $0$ and $\\pi$."
-        }
-      ]
+     "zh": "11",
+     "en": "11"
     },
     {
-      "no": 4,
-      "page": 3,
-      "topic": "pyramid-inclination",
-      "topicZh": "棱锥的坡度角",
-      "topicEn": "Inclination of a pyramid face",
-      "en": "The Great Pyramid is a pyramid with a square base, height $146.59$ m and base side $230.37$ m. Find the angle of inclination of its faces.",
-      "zh": "胡夫金字塔是底面为正方形的棱锥体，其高为 $146.59$ 米，底面边长为 $230.37$ 米，求其坡度。",
-      "options": [
-        "$41^{\\circ}59'$",
-        "$38^{\\circ}0'$",
-        "$48^{\\circ}1'$",
-        "$51^{\\circ}50'$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "坡度角藏在「顶点 $V$、底边中点 $M$、底面中心 $O$」的直角三角形里：对边是高，邻边是底边的一半。别把整条底边当成邻边。",
-      "hintEn": "The angle lives in the right triangle formed by the apex, the midpoint of a base edge and the centre of the base: opposite side is the height, adjacent side is half the base edge.",
-      "solution": [
-        {
-          "label": "邻边",
-          "labelEn": "Adjacent",
-          "text": "底面中心到边中点 $=\\dfrac{230.37}{2}=115.185$ m。",
-          "textEn": "The centre of the base is $\\dfrac{230.37}{2}=115.185$ m from the midpoint of each edge; this is the horizontal leg."
-        },
-        {
-          "label": "正切",
-          "labelEn": "Tangent",
-          "text": "$\\tan\\theta=\\dfrac{146.59}{115.185}=1.2726$。",
-          "textEn": "The slant face rises $146.59$ m over that run, so $\\tan\\theta=\\dfrac{146.59}{115.185}=1.2726$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\theta=51.843^{\\circ}=51^{\\circ}50'$，即 $\\boxed{\\text{D}}$。",
-          "textEn": "$\\theta=51.843^{\\circ}=51^{\\circ}50'$, i.e. $\\boxed{\\text{D}}$."
-        }
-      ]
-    },
-    {
-      "no": 5,
-      "page": 3,
-      "topic": "vector-angle",
-      "topicZh": "向量的夹角",
-      "topicEn": "Angle between vectors",
-      "en": "In $\\triangle ABC$, $\\overrightarrow{AB}=\\binom{4}{-3}$ and $\\overrightarrow{AC}=-6\\underline{i}-\\underline{j}$. Find $\\angle A$.",
-      "zh": "在 $\\triangle ABC$ 中，$\\overrightarrow{AB}=\\binom{4}{-3}$，$\\overrightarrow{AC}=-6\\underline{i}-\\underline{j}$，求 $\\angle A$。",
-      "options": [
-        "$46.33^{\\circ}$",
-        "$43.67^{\\circ}$",
-        "$136.33^{\\circ}$",
-        "$133.67^{\\circ}$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "用 $\\cos A=\\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|AB||AC|}$。点积是负数——说明是钝角，若算出 $46.33^{\\circ}$ 就掉进了补角的陷阱。",
-      "hintEn": "Use $\\cos A=\\frac{\\vec{AB}\\cdot\\vec{AC}}{|AB||AC|}$. The dot product is negative, so the angle is obtuse; $46.33^\\circ$ is the trap (it is the supplement).",
-      "solution": [
-        {
-          "label": "点积",
-          "labelEn": "Dot product",
-          "text": "$(4)(-6)+(-3)(-1)=-24+3=-21$。",
-          "textEn": "$=-21$."
-        },
-        {
-          "label": "模长",
-          "labelEn": "Lengths",
-          "text": "$|AB|=5$，$|AC|=\\sqrt{36+1}=\\sqrt{37}$。",
-          "textEn": "$5$ and $\\sqrt{37}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\cos A=\\dfrac{-21}{5\\sqrt{37}}=-0.6906$，$A=133.67^{\\circ}$，$\\boxed{\\text{D}}$。",
-          "textEn": "$A=133.67^\\circ$: $\\boxed{\\text{D}}$."
-        }
-      ]
-    },
-    {
-      "no": 6,
-      "page": 3,
-      "topic": "counting-matches",
-      "topicZh": "计数与赛程",
-      "topicEn": "Counting matches",
-      "en": "In the Paris Olympics badminton singles, each category is split into 13 groups: in the men's draw two groups have 4 players and the other 11 have 3; in the women's draw every group has 3. In the group stage every player plays each opponent in the same group once. The 13 group winners then enter a 16-player knockout, in which the top three seeds receive a bye into the quarter-finals. How many matches are played in all, from the group stage to the final (third-place match included)?",
-      "zh": "巴黎奥运会羽毛球赛单打分成男单及女单两种组别，每一组别都分有 13 个小组，其中男单有两组是 4 名选手，其余 11 组每组 3 名选手，女单每组都是 3 名选手。在小组赛，每位选手必须与同一小组的对手各对打一次，然后各小组的第一名共 13 人参加 16 强淘汰赛，其中第一、第二及第三种子的选手在淘汰赛的首轮轮空，直接晋级 8 强。问从小组赛到分出冠亚季军，单打羽毛球赛事总共进行了多少场比赛？",
-      "options": [
-        "$108$",
-        "$110$",
-        "$114$",
-        "$116$"
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "分两段数。小组赛用组合数（每组 $C(n,2)$ 场）；淘汰赛先只算一个组别：13 人进 16 强、3 人轮空，所以首轮只打 5 场，再接 4+2+1+1。最后别忘了男单女单要各算一次。",
-      "hintEn": "Count in two stages. Groups: $C(n,2)$ per group. Knockout, per category: 13 players with 3 byes means only 5 first-round matches, then 4+2+1+1. Remember there are two categories.",
-      "solution": [
-        {
-          "label": "男单小组赛",
-          "labelEn": "Men's groups",
-          "text": "$2\\times C_{2}^{4}+11\\times C_{2}^{3}=2(6)+11(3)=45$ 场。",
-          "textEn": "$45$ matches."
-        },
-        {
-          "label": "女单小组赛",
-          "labelEn": "Women's groups",
-          "text": "$13\\times C_{2}^{3}=39$ 场，小组赛共 $84$ 场。",
-          "textEn": "$39$; group stage total $84$."
-        },
-        {
-          "label": "淘汰赛",
-          "labelEn": "Knockout",
-          "text": "每个组别：首轮 5 场（3 人轮空）、8 强 4 场、半决赛 2 场、决赛 1 场、季军赛 1 场，共 13 场；两个组别 $26$ 场。",
-          "textEn": "$13$ per category, $26$ in all."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$84+26=\\boxed{110}$（B）。",
-          "textEn": "$\\boxed{110}$ (B)."
-        }
-      ]
-    },
-    {
-      "no": 7,
-      "page": 3,
-      "topic": "binomial-expansion",
-      "topicZh": "二项式展开",
-      "topicEn": "Binomial expansion",
-      "en": "In the expansion of $\\sqrt{a-3x}$, the coefficient of the fourth term is $-\\dfrac{27}{512}$. Find the constant $a$.",
-      "zh": "展开 $\\sqrt{a-3x}$，其第四项的系数为 $-\\dfrac{27}{512}$，求常数 $a$ 的值。",
-      "options": [
-        "$4$",
-        "$\\sqrt[3]{32}$",
-        "$\\sqrt[3]{100}$",
-        "$2$"
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "先提出 $\\sqrt a$，括号里是 $\\left(1-\\frac{3x}{a}\\right)^{1/2}$。第四项对应 $r=3$，二项系数 $\\binom{1/2}{3}=\\frac{1}{16}$，别把它算成 $\\frac12\\cdot\\frac12\\cdot\\frac12$。",
-      "hintEn": "Factor out $\\sqrt a$ to get $\\left(1-\\frac{3x}{a}\\right)^{1/2}$. The fourth term uses $r=3$ with $\\binom{1/2}{3}=\\frac{1}{16}$.",
-      "solution": [
-        {
-          "label": "二项系数",
-          "labelEn": "Coefficient",
-          "text": "$\\binom{1/2}{3}=\\dfrac{\\frac12\\left(-\\frac12\\right)\\left(-\\frac32\\right)}{6}=\\dfrac{1}{16}$。",
-          "textEn": "The fourth term uses $r=3$: $\\dbinom{1/2}{3}=\\dfrac{\\frac12\\left(-\\frac12\\right)\\left(-\\frac32\\right)}{6}=\\dfrac{1}{16}$."
-        },
-        {
-          "label": "第四项",
-          "labelEn": "Fourth term",
-          "text": "系数 $=\\dfrac{1}{16}\\left(-\\dfrac{3}{a}\\right)^{3}\\sqrt a=-\\dfrac{27}{16a^{5/2}}$。",
-          "textEn": "With $\\sqrt{a-3x}=\\sqrt a\\left(1-\\dfrac{3x}{a}\\right)^{1/2}$, the fourth term's coefficient is $\\dfrac{1}{16}\\left(-\\dfrac{3}{a}\\right)^{3}\\sqrt a=-\\dfrac{27}{16a^{5/2}}$."
-        },
-        {
-          "label": "解",
-          "labelEn": "Solve",
-          "text": "$\\dfrac{27}{16a^{5/2}}=\\dfrac{27}{512}\\Rightarrow a^{5/2}=32\\Rightarrow a=32^{2/5}=4$。",
-          "textEn": "Equating magnitudes: $\\dfrac{27}{16a^{5/2}}=\\dfrac{27}{512}$, so $a^{5/2}=32$ and $a=32^{2/5}=4$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{4}$（A）。",
-          "textEn": "$\\boxed{4}$ (A)."
-        }
-      ]
-    },
-    {
-      "no": 8,
-      "page": 3,
-      "topic": "complex-roots-of-unity",
-      "topicZh": "单位根",
-      "topicEn": "Cube roots of unity",
-      "en": "Given that $\\omega$ is a cube root of unity and $\\omega\\ne1$, simplify $\\left(2-3\\omega+2\\omega^{2}\\right)\\left(2\\omega^{2023}-3\\omega^{2024}+2\\omega^{2025}\\right)$.",
-      "zh": "已知 $\\omega$ 是 $1$ 的立方根，且 $\\omega\\ne1$。化简 $\\left(2-3\\omega+2\\omega^{2}\\right)\\left(2\\omega^{2023}-3\\omega^{2024}+2\\omega^{2025}\\right)$。",
-      "options": [
-        "$5+5\\omega$",
-        "$10$",
-        "$-25$",
-        "$25$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "先把 $\\omega^{2023}$ 之类的降次：指数除以 $3$ 看余数。再用 $1+\\omega+\\omega^{2}=0$ 把每个括号压成单项，乘积会落在 $\\omega^{3}=1$ 上。",
-      "hintEn": "Reduce the high powers modulo $3$ first, then use $1+\\omega+\\omega^{2}=0$ to collapse each bracket into a single term; the product lands on $\\omega^{3}=1$.",
-      "solution": [
-        {
-          "label": "降次",
-          "labelEn": "Reduce",
-          "text": "$2023\\equiv1$、$2024\\equiv2$、$2025\\equiv0\\pmod 3$，故第二个括号 $=2\\omega-3\\omega^{2}+2$。",
-          "textEn": "Second bracket $=2\\omega-3\\omega^{2}+2$."
-        },
-        {
-          "label": "压成单项",
-          "labelEn": "Collapse",
-          "text": "用 $\\omega^{2}=-1-\\omega$：第一个括号 $=2-3\\omega+2(-1-\\omega)=-5\\omega$；第二个 $=2-3(-1-\\omega)+2\\omega=-5\\omega^{2}$。",
-          "textEn": "$-5\\omega$ and $-5\\omega^{2}$."
-        },
-        {
-          "label": "相乘",
-          "labelEn": "Multiply",
-          "text": "$(-5\\omega)(-5\\omega^{2})=25\\omega^{3}=25$。",
-          "textEn": "$25\\omega^{3}=25$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{25}$（D）。",
-          "textEn": "$\\boxed{25}$ (D)."
-        }
-      ],
-      "alt": {
-        "title": "看成共轭相乘",
-        "titleEn": "spot the conjugate pair",
-        "body": "第二个括号正好是把第一个括号里的 $\\omega$ 换成 $\\omega^{2}$，也就是它的共轭。所以乘积 $=|2-3\\omega+2\\omega^{2}|^{2}$；而 $2-3\\omega+2\\omega^{2}=-5\\omega$ 的模是 $5$，平方即 $25$，不必真的展开两个括号。",
-        "bodyEn": "The second bracket is the first one with $\\omega$ replaced by $\\omega^{2}$, i.e. its conjugate. The product is $|2-3\\omega+2\\omega^{2}|^{2}$, and $2-3\\omega+2\\omega^{2}=-5\\omega$ has modulus $5$, so the answer is $25$."
-      }
-    },
-    {
-      "no": 9,
-      "page": 3,
-      "topic": "partial-fractions",
-      "topicZh": "部分分式",
-      "topicEn": "Partial fractions",
-      "en": "If $\\dfrac{5x-2}{(x^{2}+x+1)(2x+1)}\\equiv\\dfrac{Ax+B}{x^{2}+x+1}+\\dfrac{C}{2x+1}$, find $A+B+C$.",
-      "zh": "若 $\\dfrac{5x-2}{(x^{2}+x+1)(2x+1)}\\equiv\\dfrac{Ax+B}{x^{2}+x+1}+\\dfrac{C}{2x+1}$，求 $A+B+C$ 之值。",
-      "options": [
-        "$1$",
-        "$3$",
-        "$6$",
-        "$9$"
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "题目只问 $A+B+C$，那就别把三个系数都解出来：代 $x=1$，右边变成 $\\frac{A+B}{3}+\\frac{C}{3}$，左边是一个数，一步到位。",
-      "hintEn": "Only $A+B+C$ is wanted, so do not solve for all three: put $x=1$, the right side becomes $\\frac{A+B}{3}+\\frac{C}{3}$ and the left side is a single number.",
-      "solution": [
-        {
-          "label": "代 $x=1$",
-          "labelEn": "Put $x=1$",
-          "text": "左 $=\\dfrac{5-2}{(1+1+1)(3)}=\\dfrac{3}{9}=\\dfrac13$；右 $=\\dfrac{A+B}{3}+\\dfrac{C}{3}$。",
-          "textEn": "Substituting $x=1$: the left side is $\\dfrac{5-2}{(1+1+1)(2+1)}=\\dfrac{3}{9}=\\dfrac13$, while the right side is $\\dfrac{A+B}{3}+\\dfrac{C}{3}=\\dfrac{A+B+C}{3}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{A+B+C=1}$（A）。",
-          "textEn": "Hence $A+B+C=3\\times\\dfrac13=\\boxed{1}$ (A). One substitution is enough — there is no need to solve for $A$, $B$ and $C$ separately."
-        }
-      ],
-      "alt": {
-        "title": "想求 C 就代 x = −½",
-        "titleEn": "to get C, substitute x = -1/2",
-        "body": "想知道三个值也不难：$x=-\\frac12$ 时右边只剩 $C$，得 $C=\\dfrac{5(-\\frac12)-2}{\\frac14-\\frac12+1}=-6$；再比 $x^{2}$ 系数得 $2A+C=0\\Rightarrow A=3$；比常数项得 $B+C=-2\\Rightarrow B=4$。三个加起来仍是 $1$。",
-        "bodyEn": "Substituting $x=-\\frac12$ isolates $C=-6$; comparing $x^{2}$ coefficients gives $A=3$, and constants give $B=4$. They sum to $1$ as well."
-      }
-    },
-    {
-      "no": 10,
-      "page": 4,
-      "topic": "modelling-percentage",
-      "topicZh": "百分比的建模",
-      "topicEn": "Modelling with percentages",
-      "en": "A student's script is partly covered by ink: Year-2 and Year-3 students raised RM3000 and RM3500 respectively, and each Year-3 student donated RM2.50 more than each Year-2 student. The working begins ``Let the number of Year-2 students be $x$, then $\\dfrac{3500}{(1-20\\%)x}-\\dfrac{3000}{x}=2.5$''. Which of the four missing statements makes the equation correct? (In the options $N_{2}$ and $N_{3}$ are the numbers of Year-2 and Year-3 students.)",
-      "zh": "以下是一学生的数学考卷中呈现的画面：某独中学生到兴华进行募捐，活动结束后统计得知高二和高三的学生分别捐了 RM3000 及 RM3500 且高三比高二人均多捐了 RM2.50，……求高二生的人数。解：设高二生人数为 $x$，则可得方程 $\\dfrac{3500}{(1-20\\%)x}-\\dfrac{3000}{x}=2.5$。题目中被墨水痕迹覆盖掉的缺失条件是下列何者？（选项中 $N_{2}$、$N_{3}$ 分别表示高二、高三的人数。）",
-      "options": [
-        "$N_{2}=0.8N_{3}$",
-        "$N_{2}=1.2N_{3}$",
-        "$N_{3}=0.8N_{2}$",
-        "$N_{3}=1.2N_{2}$"
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "看分母：$3000$ 属于高二、以 $x$ 为分母，$3500$ 属于高三却以 $(1-20\\%)x$ 为分母——所以高三人数是高二的 $0.8$ 倍。原卷四句话依次是「高二比高三少 20%」「高二是高三的 120%」「高三比高二少 20%」「高三是高二的 120%」。",
-      "hintEn": "Read the denominators: RM3000 over $x$ (Year-2), RM3500 over $(1-20\\%)x$ — so the Year-3 count is $0.8$ times the Year-2 count. The four printed statements were: Year-2 is 20% fewer than Year-3; Year-2 is 120% of Year-3; Year-3 is 20% fewer than Year-2; Year-3 is 120% of Year-2.",
-      "solution": [
-        {
-          "label": "读方程",
-          "labelEn": "Read the equation",
-          "text": "$x$ 是高二人数，$\\frac{3000}{x}$ 是高二的人均捐款；$3500$ 那一项的分母 $(1-20\\%)x$ 就是高三人数。",
-          "textEn": "Here $x$ is the number of Year-2 students, so $\\dfrac{3000}{x}$ is the average donation of a Year-2 student. In the second term the denominator $(1-20\\%)x$ therefore must be the number of Year-3 students."
-        },
-        {
-          "label": "对应",
-          "labelEn": "Match",
-          "text": "即 $N_{3}=0.8N_{2}$，也就是「高三人数比高二人数少 20%」，选项 C。",
-          "textEn": "That means $N_{3}=0.8N_{2}$, i.e. 'the number of Year-3 students is $20\\%$ fewer than the number of Year-2 students' — option C."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\text{C}}$。",
-          "textEn": "$\\boxed{\\text{C}}$."
-        }
-      ]
-    },
-    {
-      "no": 11,
-      "page": 4,
-      "topic": "hyperbola-eccentricity",
-      "topicZh": "双曲线的离心率",
-      "topicEn": "Eccentricity of a hyperbola",
-      "en": "The asymptotes of the hyperbola $\\dfrac{(x-3)^{2}}{a^{2}}-\\dfrac{(y+1)^{2}}{b^{2}}=k$ are $4x-3y+c_{1}=0$ and $4x+3y+c_{2}=0$, where $k>0$ and $c_{1},c_{2}$ are constants. Find its eccentricity.",
-      "zh": "已知双曲线 $\\dfrac{(x-3)^{2}}{a^{2}}-\\dfrac{(y+1)^{2}}{b^{2}}=k$ 的渐近线为 $4x-3y+c_{1}=0$ 及 $4x+3y+c_{2}=0$，$k>0$ 且 $c_{1},c_{2}$ 为常数，求此双曲线的离心率。",
-      "options": [
-        "$\\dfrac{25}{4}$",
-        "$\\dfrac{\\sqrt7}{3}$",
-        "$\\dfrac{5}{4}$",
-        "$\\dfrac{5}{3}$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "渐近线的斜率是 $\\pm\\frac{b}{a}$：把两条直线写成 $y=\\frac43x+\\cdots$ 与 $y=-\\frac43x+\\cdots$，就得到 $\\frac{b}{a}=\\frac43$，剩下交给 $e=\\sqrt{1+\\frac{b^{2}}{a^{2}}}$。",
-      "hintEn": "The asymptote slopes are $\\pm\\frac{b}{a}$; rewriting the two lines gives $\\frac{b}{a}=\\frac43$, then $e=\\sqrt{1+\\frac{b^{2}}{a^{2}}}$.",
-      "solution": [
-        {
-          "label": "斜率",
-          "labelEn": "Slopes",
-          "text": "两直线化为 $y=\\frac43x+\\cdots$、$y=-\\frac43x+\\cdots$，故 $\\frac{b}{a}=\\frac43$。",
-          "textEn": "Rewrite the two lines as $y=\\dfrac43x+\\cdots$ and $y=-\\dfrac43x+\\cdots$; comparing with the asymptotes $y=\\pm\\dfrac{b}{a}x$ of the hyperbola gives $\\dfrac{b}{a}=\\dfrac43$."
-        },
-        {
-          "label": "离心率",
-          "labelEn": "Eccentricity",
-          "text": "$e=\\sqrt{1+\\frac{16}{9}}=\\frac{5}{3}$。",
-          "textEn": "$e=\\sqrt{1+\\dfrac{b^{2}}{a^{2}}}=\\sqrt{1+\\dfrac{16}{9}}=\\dfrac53$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\dfrac53}$（D）。",
-          "textEn": "$\\boxed{\\dfrac53}$ (D)."
-        }
-      ]
-    },
-    {
-      "no": 12,
-      "page": 4,
-      "topic": "ellipse-eccentricity",
-      "topicZh": "椭圆的离心率",
-      "topicEn": "Eccentricity of an ellipse",
-      "en": "A carpenter makes an elliptical table by fixing the two ends of a $1.2$ m string $80$ cm apart and tracing the curve with the string taut, as shown. Find the eccentricity of the ellipse.",
-      "zh": "一木匠要做一个椭圆形的桌子，他将一长 $1.2$ m 的绳子两端固定，拉紧绳后将椭圆画出，如右图所示。已知被固定的两端相距 $80$ cm，求此椭圆形的离心率。",
-      "options": [
-        "$0.015$",
-        "$\\dfrac23$",
-        "$0.8$",
-        "$\\dfrac34$"
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "绳长就是 $2a$，两个焦点相距就是 $2c$——图里那两个固定点正是焦点。单位先统一成米或厘米。",
-      "hintEn": "The string length is $2a$ and the distance between the two fixed points is $2c$; those pins are exactly the foci. Keep the units consistent.",
-      "solution": [
-        {
-          "label": "定 $a,c$",
-          "labelEn": "Find $a,c$",
-          "text": "$2a=1.2$ m $\\Rightarrow a=0.6$ m；$2c=0.8$ m $\\Rightarrow c=0.4$ m。",
-          "textEn": "The string is the constant sum of focal distances, so $2a=1.2$ m and $a=0.6$ m. The two fixed ends are the foci, so $2c=0.8$ m and $c=0.4$ m."
-        },
-        {
-          "label": "离心率",
-          "labelEn": "Eccentricity",
-          "text": "$e=\\dfrac{c}{a}=\\dfrac{0.4}{0.6}=\\dfrac23$。",
-          "textEn": "$e=\\dfrac{c}{a}=\\dfrac{0.4}{0.6}=\\dfrac23$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\dfrac23}$（B）。",
-          "textEn": "$\\boxed{\\dfrac23}$ (B)."
-        }
-      ]
-    },
-    {
-      "no": 13,
-      "page": 4,
-      "topic": "parametric-tangent",
-      "topicZh": "参数方程的切线",
-      "topicEn": "Tangent to a parametric curve",
-      "en": "The curve is given parametrically by $x=\\cos^{2}\\theta$, $y=3\\tan\\theta-2$, where $\\theta$ is a parameter. Find the equation of the tangent at $\\theta=\\dfrac{\\pi}{4}$.",
-      "zh": "已知 $\\begin{cases}x=\\cos^{2}\\theta\\\\ y=3\\tan\\theta-2\\end{cases}$，其中 $\\theta$ 是参数，求在 $\\theta=\\dfrac{\\pi}{4}$ 处的切线方程。",
-      "options": [
-        "$6x-y-2=0$",
-        "$6x+y+2=0$",
-        "$6x+y-4=0$",
-        "$x-6y-9=0$"
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "参数曲线的斜率是 $\\dfrac{dy/d\\theta}{dx/d\\theta}$，不是 $\\dfrac{dy}{d\\theta}$。算完别忘了先求 $\\theta=\\frac{\\pi}{4}$ 对应的点坐标。",
-      "hintEn": "The slope is $\\frac{dy/d\\theta}{dx/d\\theta}$, not $dy/d\\theta$ alone; also find the point at $\\theta=\\frac{\\pi}{4}$ first.",
-      "solution": [
-        {
-          "label": "点",
-          "labelEn": "Point",
-          "text": "$x=\\frac12$，$y=3-2=1$，即 $\\left(\\frac12,1\\right)$。",
-          "textEn": "At $\\theta=\\dfrac{\\pi}{4}$: $x=\\cos^{2}\\dfrac{\\pi}{4}=\\dfrac12$ and $y=3\\tan\\dfrac{\\pi}{4}-2=1$, so the point is $\\left(\\dfrac12,1\\right)$."
-        },
-        {
-          "label": "斜率",
-          "labelEn": "Slope",
-          "text": "$\\frac{dx}{d\\theta}=-2\\sin\\theta\\cos\\theta$，$\\frac{dy}{d\\theta}=3\\sec^{2}\\theta$；在 $\\theta=\\frac{\\pi}{4}$ 处 $\\frac{dx}{d\\theta}=-1$、$\\frac{dy}{d\\theta}=6$，故 $\\frac{dy}{dx}=-6$。",
-          "textEn": "$\\dfrac{dx}{d\\theta}=-2\\sin\\theta\\cos\\theta$ and $\\dfrac{dy}{d\\theta}=3\\sec^{2}\\theta$. At $\\theta=\\dfrac{\\pi}{4}$ these are $-1$ and $6$, so $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}=-6$."
-        },
-        {
-          "label": "切线",
-          "labelEn": "Tangent",
-          "text": "$y-1=-6\\left(x-\\frac12\\right)\\Rightarrow 6x+y-4=0$。",
-          "textEn": "$y-1=-6\\left(x-\\dfrac12\\right)$, i.e. $6x+y-4=0$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\text{C}}$。",
-          "textEn": "$\\boxed{\\text{C}}$."
-        }
-      ]
-    },
-    {
-      "no": 14,
-      "page": 4,
-      "topic": "ellipse-rectangle",
-      "topicZh": "椭圆中的定值",
-      "topicEn": "A constant product in an ellipse",
-      "en": "$P$ is any point on the ellipse $\\dfrac{x^{2}}{144}+\\dfrac{y^{2}}{25}=1$ other than a vertex. $M$ is the foot of the perpendicular from $P$ to the minor axis, and $T$ is the $y$-intercept of the tangent at $P$. Find $OM\\times OT$, where $O$ is the origin.",
-      "zh": "$P$ 是椭圆 $\\dfrac{x^{2}}{144}+\\dfrac{y^{2}}{25}=1$ 上非顶点的任意点，$M$ 是 $P$ 到短轴上的垂足，$T$ 是过 $P$ 点的切线与 $y$ 轴的交点，求 $OM\\times OT$，其中 $O$ 为原点。",
-      "options": [
-        "$13$",
-        "$144$",
-        "$25$",
-        "$169$"
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "这题不必设角度。切线方程 $\\frac{xx_{1}}{144}+\\frac{yy_{1}}{25}=1$ 里令 $x=0$ 马上得到 $OT$，而 $OM$ 就是 $|y_{1}|$，两个 $y_{1}$ 恰好互相约掉。",
-      "hintEn": "No angle needed: in $\\frac{xx_{1}}{144}+\\frac{yy_{1}}{25}=1$ put $x=0$ to get $OT$; $OM=|y_{1}|$ and the $y_{1}$ cancel.",
-      "solution": [
-        {
-          "label": "切线",
-          "labelEn": "Tangent",
-          "text": "设 $P(x_{1},y_{1})$，切线 $\\dfrac{xx_{1}}{144}+\\dfrac{yy_{1}}{25}=1$。",
-          "textEn": "Let $P(x_{1},y_{1})$ lie on the ellipse. The tangent at $P$ is $\\dfrac{xx_{1}}{144}+\\dfrac{yy_{1}}{25}=1$."
-        },
-        {
-          "label": "截距",
-          "labelEn": "Intercepts",
-          "text": "令 $x=0$ 得 $OT=\\left|\\dfrac{25}{y_{1}}\\right|$；而 $M=(0,y_{1})$，$OM=|y_{1}|$。",
-          "textEn": "Putting $x=0$ gives the $y$-intercept $OT=\\left|\\dfrac{25}{y_{1}}\\right|$, while $M=(0,y_{1})$ gives $OM=|y_{1}|$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$OM\\times OT=25$，即 $\\boxed{\\text{C}}$（与 $P$ 的位置无关）。",
-          "textEn": "Multiplying, $OM\\times OT=|y_{1}|\\cdot\\left|\\dfrac{25}{y_{1}}\\right|=25$, independent of where $P$ sits: $\\boxed{\\text{C}}$."
-        }
-      ]
-    },
-    {
-      "no": 15,
-      "page": 4,
-      "topic": "limit-ln",
-      "topicZh": "对数极限",
-      "topicEn": "A limit with a logarithm",
-      "en": "Find $\\lim\\limits_{x\\to2}\\dfrac{(x-2)^{2}(2x+1)}{\\ln(x^{2}-4x+5)}$.",
-      "zh": "求 $\\lim\\limits_{x\\to2}\\dfrac{(x-2)^{2}(2x+1)}{\\ln(x^{2}-4x+5)}$ 的值。",
-      "options": [
-        "$0$",
-        "$5$",
-        "$10$",
-        {
-          "zh": "不存在",
-          "en": "does not exist"
-        }
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "换元 $u=x-2$，指数里的式子会变成 $u^{2}+1$，于是分子分母同时出现 $u^{2}$，用 $\\ln(1+u^{2})\\sim u^{2}$ 一步收掉。",
-      "hintEn": "Put $u=x-2$: the log becomes $\\ln(1+u^{2})$, so use $\\ln(1+u^{2})\\sim u^{2}$ and cancel.",
-      "solution": [
-        {
-          "label": "换元",
-          "labelEn": "Substitute",
-          "text": "$u=x-2$：分子 $=u^{2}(2u+5)$，分母 $=\\ln(u^{2}+1)$。",
-          "textEn": "$u^{2}(2u+5)/\\ln(1+u^{2})$."
-        },
-        {
-          "label": "等价",
-          "labelEn": "Equivalence",
-          "text": "$\\ln(1+u^{2})\\sim u^{2}$，商 $\\to 2u+5$。",
-          "textEn": "Ratio $\\to 2u+5$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$u\\to0$ 得 $\\boxed{5}$（B）。",
-          "textEn": "$\\boxed{5}$ (B)."
-        }
-      ]
-    },
-    {
-      "no": 16,
-      "page": 5,
-      "topic": "related-rates",
-      "topicZh": "相关变化率",
-      "topicEn": "Related rates",
-      "en": "The volume of a pool is $V=3h^{3}-h^{2}+9h$ m$^{3}$, where $h$ m is the depth of the water. Water is pumped in at $3$ m$^{3}$/s. Find the rate at which the water level rises when $h=6$ m.",
-      "zh": "一水池的体积 $V$（m$^{3}$）与高度 $h$（m）的关系为 $V=3h^{3}-h^{2}+9h$。一人将水以 $3$ m$^{3}$/s 的速度注入水池中，求在水池高度 $6$ m 时，水面的升高速度（m/s）。",
-      "options": [
-        "$\\dfrac{1}{107}$",
-        "$107$",
-        "$3$",
-        "$\\dfrac{1}{301}$"
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "对时间求导：$\\dfrac{dV}{dt}=\\dfrac{dV}{dh}\\cdot\\dfrac{dh}{dt}$。先算 $\\dfrac{dV}{dh}$ 在 $h=6$ 的值，再除以它——不是乘。",
-      "hintEn": "Differentiate in time: $\\frac{dV}{dt}=\\frac{dV}{dh}\\cdot\\frac{dh}{dt}$. Evaluate $\\frac{dV}{dh}$ at $h=6$ and divide by it.",
-      "solution": [
-        {
-          "label": "求导",
-          "labelEn": "Differentiate",
-          "text": "$\\dfrac{dV}{dh}=9h^{2}-2h+9$，$h=6$ 时为 $324-12+9=321$。",
-          "textEn": "Differentiate the volume with respect to depth: $\\dfrac{dV}{dh}=9h^{2}-2h+9$, which at $h=6$ equals $324-12+9=321$."
-        },
-        {
-          "label": "链式",
-          "labelEn": "Chain rule",
-          "text": "$3=321\\dfrac{dh}{dt}\\Rightarrow\\dfrac{dh}{dt}=\\dfrac{1}{107}$ m/s。",
-          "textEn": "By the chain rule $\\dfrac{dV}{dt}=\\dfrac{dV}{dh}\\cdot\\dfrac{dh}{dt}$, so $3=321\\dfrac{dh}{dt}$ and $\\dfrac{dh}{dt}=\\dfrac{1}{107}$ m/s."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\dfrac{1}{107}}$（A）。",
-          "textEn": "$\\boxed{\\dfrac{1}{107}}$ (A)."
-        }
-      ]
-    },
-    {
-      "no": 17,
-      "page": 5,
-      "topic": "integration-substitution",
-      "topicZh": "换元积分",
-      "topicEn": "Integration by substitution",
-      "en": "Find $\\displaystyle\\int\\dfrac{\\sqrt{x^{2}-4}}{x^{8}}\\,dx$. (In the options $C$ is the constant of integration.)",
-      "zh": "求 $\\displaystyle\\int\\dfrac{\\sqrt{x^{2}-4}}{x^{8}}\\,dx$。（选项中的 $C$ 为积分常数）",
-      "options": [
-        "$\\dfrac{3}{16}\\sqrt{1-\\dfrac{4}{x^{2}}}+C$",
-        "$\\dfrac18\\sqrt{\\left(1-\\dfrac{4}{x^{2}}\\right)^{3}}+C$",
-        "$\\left(\\dfrac{32}{x^{5}}-\\dfrac{7}{x^{3}}\\right)\\sqrt{\\dfrac{1}{x^{2}}-4}+C$",
-        "$\\dfrac1{12}\\sqrt{\\left(1-\\dfrac{4}{x^{2}}\\right)^{3}}+C$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "四个选项都含 $\\sqrt{1-\\frac{4}{x^{2}}}$，说明该令 $u=1-\\frac{4}{x^{2}}$。求 $du$ 之后看能不能把被积函数整条换掉——若对不上，多半是原卷的幂次印错。",
-      "hintEn": "Every option contains $\\sqrt{1-\\frac{4}{x^{2}}}$, so try $u=1-\\frac{4}{x^{2}}$; if the $du$ does not match the integrand, the printed power is probably wrong.",
-      "solution": [
-        {
-          "label": "求导验算",
-          "labelEn": "Differentiate back",
-          "text": "$\\dfrac{d}{dx}\\left[\\dfrac1{12}\\left(1-\\dfrac4{x^{2}}\\right)^{3/2}\\right]=\\dfrac1{12}\\cdot\\dfrac32\\left(1-\\dfrac4{x^{2}}\\right)^{1/2}\\cdot\\dfrac{8}{x^{3}}=\\dfrac{\\sqrt{x^{2}-4}}{x^{4}}$。",
-          "textEn": "$=\\frac{\\sqrt{x^{2}-4}}{x^{4}}$."
-        },
-        {
-          "label": "对照",
-          "labelEn": "Compare",
-          "text": "与选项 D 完全吻合，但分母是 $x^{4}$ 而不是题目印的 $x^{8}$。",
-          "textEn": "Matches D with $x^{4}$, not the printed $x^{8}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "按选项作答取 $\\boxed{\\text{D}}$。",
-          "textEn": "By the options: $\\boxed{\\text{D}}$."
-        }
-      ],
-      "issue": "原卷被积函数的分母印作 $x^{8}$，但四个选项无一匹配；若按 $x^{4}$ 读，选项 D 的导数恰好等于被积函数。按选项作答取 D，建议核对原卷。",
-      "issueEn": "The paper prints the denominator as $x^{8}$, but none of the four options matches; reading it as $x^{4}$ makes option D differentiate back exactly. Answering by the options gives D — worth checking the paper."
-    },
-    {
-      "no": 18,
-      "page": 5,
-      "topic": "ftc-derivative",
-      "topicZh": "微积分基本定理",
-      "topicEn": "Fundamental theorem of calculus",
-      "en": "Given $f(x)=\\displaystyle\\int_{3}^{x}\\left(\\sqrt{\\ln(t+e^{4})}-\\cos 2t\\right)dt$, find $f'(0)$.",
-      "zh": "已知 $f(x)=\\displaystyle\\int_{3}^{x}\\left(\\sqrt{\\ln(t+e^{4})}-\\cos 2t\\right)dt$，求 $f'(0)$。",
-      "options": [
-        "$4$",
-        "$2$",
-        "$1$",
-        "$0$"
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "变上限定积分求导就是把上限代入被积函数（下限是常数，直接消失）。剩下只是把 $x=0$ 代进去算一个数，注意 $e^{4}$ 与 $\\ln$ 会互相抵消一部分。",
-      "hintEn": "Differentiating a variable-upper-limit integral just substitutes the upper limit; the constant lower limit disappears. Then evaluate at $x=0$.",
-      "solution": [
-        {
-          "label": "求导",
-          "labelEn": "Differentiate",
-          "text": "$f'(x)=\\sqrt{\\ln(x+e^{4})}-\\cos 2x$。",
-          "textEn": "$f'(x)=\\sqrt{\\ln(x+e^{4})}-\\cos2x$."
-        },
-        {
-          "label": "代入",
-          "labelEn": "Substitute",
-          "text": "$f'(0)=\\sqrt{\\ln(1+e^{4})}-1$，而 $\\ln(1+e^{4})=4+\\ln(1+e^{-4})\\approx4.0183$，故 $f'(0)\\approx2.0046-1\\approx1.0046$。",
-          "textEn": "$f'(0)\\approx2.0046-1=1.0046$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "最接近 $\\boxed{1}$（C）。",
-          "textEn": "Closest to $\\boxed{1}$ (C)."
-        }
-      ]
-    },
-    {
-      "no": 19,
-      "page": 5,
-      "topic": "polar-area",
-      "topicZh": "极坐标面积",
-      "topicEn": "Area in polar coordinates",
-      "en": "The figure shows the graph of $r=\\sqrt{2-4\\cos 4\\theta}$. Find the area enclosed by the graph.",
-      "zh": "右图所示为 $r=\\sqrt{2-4\\cos(4\\theta)}$ 的图像，求此图像所围成的面积。",
-      "options": [
-        "$4\\pi$",
-        "$\\dfrac{4\\pi}{3}+2\\sqrt3$",
-        "$2\\pi$",
-        "$2\\sqrt{3}-\\dfrac{2\\pi}{3}$"
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "先看 $r^{2}=2-4\\cos4\\theta\\ge0$ 的范围，才知道一片花瓣张在哪个角度区间；再算一片，乘上花瓣数。$r^{2}$ 的周期是 $\\frac{\\pi}{2}$，但满足条件的只是一段。",
-      "hintEn": "First find where $r^{2}=2-4\\cos4\\theta\\ge0$ to see the angular span of one petal; compute one petal and multiply. Note $r^{2}$ has period $\\frac{\\pi}{2}$ but only part of it is allowed.",
-      "solution": [
-        {
-          "label": "范围",
-          "labelEn": "Range",
-          "text": "$\\cos4\\theta\\le\\frac12\\Rightarrow4\\theta\\in\\left[\\frac{\\pi}{3}+2k\\pi,\\frac{5\\pi}{3}+2k\\pi\\right]$，一片花瓣为 $\\theta\\in\\left[\\frac{\\pi}{12},\\frac{5\\pi}{12}\\right]$，共 4 片。",
-          "textEn": "One petal: $\\theta\\in\\left[\\frac{\\pi}{12},\\frac{5\\pi}{12}\\right]$; four petals."
-        },
-        {
-          "label": "一片",
-          "labelEn": "One petal",
-          "text": "$\\frac12\\displaystyle\\int_{\\pi/12}^{5\\pi/12}(2-4\\cos4\\theta)d\\theta=\\frac12\\left[2\\theta-\\sin4\\theta\\right]_{\\pi/12}^{5\\pi/12}=\\frac12\\left(\\frac{2\\pi}{3}+\\sqrt3\\right)$。",
-          "textEn": "$=\\frac12\\left(\\frac{2\\pi}{3}+\\sqrt3\\right)$."
-        },
-        {
-          "label": "总面积",
-          "labelEn": "Total",
-          "text": "$\\times4$ 得 $\\dfrac{4\\pi}{3}+2\\sqrt3$。",
-          "textEn": "$=\\frac{4\\pi}{3}+2\\sqrt3$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\text{B}}$。",
-          "textEn": "$\\boxed{\\text{B}}$."
-        }
-      ],
-      "figure": {
-        "src": "fig-q19-1.svg",
-        "alt": "极坐标四叶玫瑰线，四条花瓣位于四个象限之间，标出 π/12 与 5π/12 两条射线",
-        "caption": "题图：四片花瓣，两条射线分别切出一片。"
-      }
-    },
-    {
-      "no": 20,
-      "page": 5,
-      "topic": "differential-equation",
-      "topicZh": "一阶微分方程",
-      "topicEn": "First-order differential equation",
-      "en": "Given $\\sqrt{1-4x^{2}}\\dfrac{dy}{dx}-2\\tan y=0$, find its general solution. ($k$ is a constant.)",
-      "zh": "若 $\\sqrt{1-4x^{2}}\\dfrac{dy}{dx}-2\\tan y=0$，求其通解。（答案中的 $k$ 为常数）",
-      "options": [
-        "$k\\sqrt{\\sin y}=\\dfrac{\\sin^{-1}2x}{2}$",
-        "$\\ln\\csc^{2}y=\\sin^{-1}2x+k$",
-        "$k\\sin^{2}y=\\sqrt{e^{\\sin^{-1}2x}}$",
-        "$k\\sin y=e^{\\sin^{-1}2x}$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "先分离变量：把 $\\tan y$ 移到右边变成 $\\cot y\\,dy$，$x$ 那边是 $\\frac{2\\,dx}{\\sqrt{1-4x^{2}}}$——这个积分正好是 $\\sin^{-1}2x$。",
-      "hintEn": "Separate: $\\cot y\\,dy=\\frac{2\\,dx}{\\sqrt{1-4x^{2}}}$, and that $x$-integral is exactly $\\sin^{-1}2x$.",
-      "solution": [
-        {
-          "label": "分离",
-          "labelEn": "Separate",
-          "text": "$\\cot y\\,dy=\\dfrac{2\\,dx}{\\sqrt{1-4x^{2}}}$。",
-          "textEn": "Separate the variables: $\\cot y\\,dy=\\dfrac{2\\,dx}{\\sqrt{1-4x^{2}}}$."
-        },
-        {
-          "label": "积分",
-          "labelEn": "Integrate",
-          "text": "$\\ln|\\sin y|=\\sin^{-1}2x+c$。",
-          "textEn": "Integrating both sides: $\\ln|\\sin y|=\\sin^{-1}2x+c$, since $\\displaystyle\\int\\dfrac{2\\,dx}{\\sqrt{1-4x^{2}}}=\\sin^{-1}2x$."
-        },
-        {
-          "label": "化形",
-          "labelEn": "Rearrange",
-          "text": "取指数得 $\\sin y=Ke^{\\sin^{-1}2x}$，把常数写成 $\\frac1k$ 即 $k\\sin y=e^{\\sin^{-1}2x}$。",
-          "textEn": "Taking exponentials gives $\\sin y=Ke^{\\sin^{-1}2x}$; writing the constant as $\\dfrac1k$ gives $k\\sin y=e^{\\sin^{-1}2x}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\text{D}}$。",
-          "textEn": "$\\boxed{\\text{D}}$."
-        }
-      ]
-    },
-    {
-      "no": 21,
-      "label": "1",
-      "page": 7,
-      "section": "p2t",
-      "marks": "10%",
-      "topic": "triangle-projection-3d",
-      "topicZh": "三角学与三维距离",
-      "topicEn": "Triangle geometry and a 3-D distance problem",
-      "en": "In $\\triangle ABC$ the circumradius is $6\\sqrt3$, $a\\cos B+b\\cos A=2c-18$ and $A-B=30^{\\circ}$, with $c>a$.",
-      "zh": "$\\triangle ABC$ 外接一个半径为 $6\\sqrt{3}$ 的圆，且 $a\\cos B+b\\cos A=2c-18$，$A-B=30^{\\circ}$，$c>a$。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "6%",
-          "en": "Find the side $b$, leaving surds in your answer.",
-          "zh": "求边长 $b$。（答案以根号表示）"
-        },
-        {
-          "label": "(b)",
-          "marks": "4%",
-          "en": "As shown, $A$, $B$ and $C$ are three points on the ground and a flagpole stands vertically at $A$ with $AV=5$ m. Ropes $VB$, $VC$ and $VM$ are to be stretched from $V$, where $M$ lies on $BC$ between $B$ and $C$. Find the minimum value of $VM+VB+VC$, and find $\\angle VMA$. (From the figure, $AB=8$ m, $AC=6$ m, $BC=10$ m. Give your answers correct to 2 decimal places.)",
-          "zh": "如图所示，$A$、$B$ 及 $C$ 是地上三点，一旗杆垂直立在 $AV$ 处，旗杆 $AV=5$ m。现在要从 $V$ 处拉三条绳 $VB$、$VC$、$VM$，其中 $M$ 在直线 $BC$ 之间，求 $VM+VB+VC$ 的最小值，并求 $\\angle VMA$。（图中 $AB=8$ m，$AC=6$ m，$BC=10$ m。答案准确到小数二位）"
-        }
-      ],
-      "figure": {
-        "src": "fig-p2q1-1.svg",
-        "alt": "三维图：V 为顶点，AV 垂直立于地面，A 在中间，B、C 在两侧，AB 标 8m、AC 标 6m、BC 标 10m，虚线 VA 与 AM",
-        "caption": "题图：旗杆 AV 垂直立于地面，AB = 8 m，AC = 6 m，BC = 10 m，M 在 BC 上。"
-      },
-      "hint": "(a) 用射影定理把 $a\\cos B+b\\cos A$ 换成 $c$，先得 $c$；再用正弦定理得 $\\sin C$，会有 $60^{\\circ}$ 与 $120^{\\circ}$ 两个候选，靠 $c>a$ 淘汰一个。(b) $VB$、$VC$ 与 $M$ 无关，只有 $VM$ 随 $M$ 变——让 $AM\\perp BC$ 即可。",
-      "hintEn": "(a) $a\\cos B+b\\cos A=c$ by projection, so $c$ is immediate; then the sine rule gives two candidates for $C$ and $c>a$ kills one. (b) $VB$ and $VC$ are fixed, so only $VM$ varies: take $AM\\perp BC$.",
-      "solution": [
-        {
-          "label": "射影定理",
-          "labelEn": "Projection",
-          "text": "$a\\cos B+b\\cos A=c$，故 $c=2c-18\\Rightarrow c=18$。",
-          "textEn": "By the projection formula $a\\cos B+b\\cos A=c$, so the condition becomes $c=2c-18$ and $c=18$."
-        },
-        {
-          "label": "正弦定理",
-          "labelEn": "Sine rule",
-          "text": "$\\sin C=\\dfrac{c}{2R}=\\dfrac{18}{12\\sqrt3}=\\dfrac{\\sqrt3}{2}$，$C=60^{\\circ}$ 或 $120^{\\circ}$。",
-          "textEn": "By the sine rule $\\sin C=\\dfrac{c}{2R}=\\dfrac{18}{12\\sqrt3}=\\dfrac{\\sqrt3}{2}$, so $C=60^{\\circ}$ or $120^{\\circ}$."
-        },
-        {
-          "label": "取舍",
-          "labelEn": "Choose",
-          "text": "$C=60^{\\circ}$ 时 $A+B=120^{\\circ}$、$A=75^{\\circ}$，则 $a>c$，与 $c>a$ 矛盾；故 $C=120^{\\circ}$，$A=45^{\\circ}$，$B=15^{\\circ}$。",
-          "textEn": "If $C=60^{\\circ}$ then $A+B=120^{\\circ}$, and with $A-B=30^{\\circ}$ we get $A=75^{\\circ}$, which makes $a>c$ — contradicting $c>a$. Hence $C=120^{\\circ}$, $A=45^{\\circ}$, $B=15^{\\circ}$."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "$b=2R\\sin B=12\\sqrt3\\cdot\\dfrac{\\sqrt6-\\sqrt2}{4}=9\\sqrt2-3\\sqrt6\\approx7.38$。",
-          "textEn": "$b=2R\\sin B=12\\sqrt3\\cdot\\dfrac{\\sqrt6-\\sqrt2}{4}=9\\sqrt2-3\\sqrt6\\approx7.38$."
-        },
-        {
-          "label": "(b) 定长",
-          "labelEn": "(b) Fixed parts",
-          "text": "图中 $AB=8$、$AC=6$、$BC=10$，故 $\\angle BAC=90^{\\circ}$；$VB=\\sqrt{5^{2}+8^{2}}=\\sqrt{89}\\approx9.434$，$VC=\\sqrt{25+36}=\\sqrt{61}\\approx7.810$，与 $M$ 无关。",
-          "textEn": "From the figure $AB=8$, $AC=6$, $BC=10$, so $8^{2}+6^{2}=10^{2}$ and $\\angle BAC=90^{\\circ}$. Then $VB=\\sqrt{5^{2}+8^{2}}=\\sqrt{89}\\approx9.434$ and $VC=\\sqrt{25+36}=\\sqrt{61}\\approx7.810$, both independent of $M$."
-        },
-        {
-          "label": "(b) 最小",
-          "labelEn": "(b) Minimum",
-          "text": "$AM\\perp BC$ 时 $AM=\\dfrac{6\\times8}{10}=4.8$，$VM=\\sqrt{25+4.8^{2}}\\approx6.931$，故最小值 $\\approx24.18$ m。",
-          "textEn": "Only $VM$ varies, and it is shortest when $AM\\perp BC$, where $AM=\\dfrac{6\\times8}{10}=4.8$. Then $VM=\\sqrt{25+4.8^{2}}\\approx6.931$, so the minimum total is $9.434+7.810+6.931\\approx24.18$ m."
-        },
-        {
-          "label": "(b) 角度",
-          "labelEn": "(b) Angle",
-          "text": "$\\tan\\angle VMA=\\dfrac{AV}{AM}=\\dfrac{5}{4.8}\\Rightarrow\\angle VMA\\approx46.17^{\\circ}$。",
-          "textEn": "$\\tan\\angle VMA=\\dfrac{AV}{AM}=\\dfrac{5}{4.8}$, so $\\angle VMA\\approx46.17^{\\circ}$."
-        }
-      ]
-    },
-    {
-      "no": 22,
-      "label": "2",
-      "page": 7,
-      "section": "p2t",
-      "marks": "10%",
-      "topic": "trig-equation-navigation",
-      "topicZh": "三角方程与航海",
-      "topicEn": "A trigonometric equation and navigation",
-      "en": "",
-      "zh": "",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "4%",
-          "en": "Find the general solution of $\\cos x+2\\sin 2x-\\cos 3x=\\sin x+1$.",
-          "zh": "求 $\\cos x+2\\sin 2x-\\cos 3x=\\sin x+1$ 的一般解。"
-        },
-        {
-          "label": "(b)",
-          "marks": "",
-          "en": "A boat sails $50$ km from $A$ on a bearing of $035^{\\circ}$ to $B$, then $60$ km on a bearing of $145^{\\circ}$ to $C$. (Give your answers correct to 2 decimal places.)",
-          "zh": "一艘船自 $A$ 地往 $035^{\\circ}$ 的方向航行了 $50$ km 到 $B$ 地，休整后再往 $145^{\\circ}$ 的方向航行 $60$ km 到 $C$ 地。（答案准确到小数二位）"
-        },
-        {
-          "label": "(i)",
-          "marks": "3%",
-          "en": "Find the distance $AC$.",
-          "zh": "求 $AC$ 的距离；"
-        },
-        {
-          "label": "(ii)",
-          "marks": "3%",
-          "en": "A whirlpool of radius $10$ km forms inside $\\triangle ABC$. To sail safely a boat must keep at least $5$ km away from its edge. Can the boat still sail in straight lines along $AB$, $BC$ and $CA$? Give your reasons.",
-          "zh": "若在 $\\triangle ABC$ 内形成了一个半径为 $10$ km 的漩涡，船如果要安全航行必须远离漩涡边缘至少 $5$ km，问船只是否还有可能分别沿着 $AB$、$BC$、$CA$ 作直线航行？请说出你的理由。"
-        }
-      ],
-      "hint": "(a) 见到 $\\cos x-\\cos3x$ 就用和差化积，整条方程会因式分解成 $(\\sin x+1)(2\\sin2x-1)=0$。(b) 方位角的差就是 $\\angle ABC$；第二问要的是「内切圆半径」——到三边的距离都是 $r$，所以只需比较 $r-10$ 与 $5$。",
-      "hintEn": "(a) Use the sum-to-product identity on $\\cos x-\\cos3x$; the equation factorises. (b) The difference of the bearings is $\\angle ABC$; the clearance to every side is the inradius, so compare $r-10$ with $5$.",
-      "solution": [
-        {
-          "label": "(a) 和差化积",
-          "labelEn": "(a) Factorise",
-          "text": "$\\cos x-\\cos3x=2\\sin2x\\sin x$，方程化为 $2\\sin2x(\\sin x+1)=\\sin x+1$，即 $(\\sin x+1)(2\\sin2x-1)=0$。",
-          "textEn": "$(\\sin x+1)(2\\sin2x-1)=0$."
-        },
-        {
-          "label": "(a) 解",
-          "labelEn": "(a) Solve",
-          "text": "$\\sin x=-1\\Rightarrow x=n\\pi+(-1)^{n}\\left(-\\dfrac{\\pi}{2}\\right)$；$\\sin2x=\\dfrac12\\Rightarrow x=\\dfrac{n\\pi}{2}+(-1)^{n}\\dfrac{\\pi}{12}$。",
-          "textEn": "$x=n\\pi+(-1)^{n}\\left(-\\frac{\\pi}{2}\\right)$ or $x=\\frac{n\\pi}{2}+(-1)^{n}\\frac{\\pi}{12}$."
-        },
-        {
-          "label": "(b)(i) 夹角",
-          "labelEn": "(b)(i) Angle",
-          "text": "$BA$ 的方位角为 $215^{\\circ}$，$\\angle ABC=215^{\\circ}-145^{\\circ}=70^{\\circ}$。",
-          "textEn": "$\\angle ABC=70^\\circ$."
-        },
-        {
-          "label": "(b)(i) 答案",
-          "labelEn": "(b)(i) Answer",
-          "text": "$AC^{2}=50^{2}+60^{2}-2(50)(60)\\cos70^{\\circ}=4048\\Rightarrow AC\\approx63.62$ km。",
-          "textEn": "$AC\\approx63.62$ km."
-        },
-        {
-          "label": "(b)(ii) 半径",
-          "labelEn": "(b)(ii) Inradius",
-          "text": "面积 $=\\frac12(50)(60)\\sin70^{\\circ}\\approx1409.54$，$s=\\frac{50+60+63.62}{2}\\approx86.81$，$r=\\frac{A}{s}\\approx16.24$ km。",
-          "textEn": "$r\\approx16.24$ km."
-        },
-        {
-          "label": "(b)(ii) 结论",
-          "labelEn": "(b)(ii) Conclusion",
-          "text": "到各边的最近距离为 $16.24-10=6.24$ km $>5$ km，故三条边都还能安全直线航行。",
-          "textEn": "Clearance $6.24>5$ km, so all three legs are safe."
-        }
-      ]
-    },
-    {
-      "no": 23,
-      "label": "3",
-      "page": 7,
-      "section": "p2g",
-      "marks": "10%",
-      "topic": "surd-inequality-bloodtype",
-      "topicZh": "根式不等式与概率",
-      "topicEn": "A surd inequality and genetics probability",
-      "en": "",
-      "zh": "",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "5%",
-          "en": "Find the solution of $\\sqrt{x-3}+2x\\ge7$.",
-          "zh": "求 $\\sqrt{x-3}+2x\\ge7$ 的解。"
-        },
-        {
-          "label": "(b)",
-          "marks": "",
-          "en": "Human blood type is determined by two genes chosen from $I^{A}$, $I^{B}$ and $I^{O}$, as shown in the table. A child's genes are formed by taking one gene from each parent.",
-          "zh": "人类的血型基因有 $I^{A}$、$I^{B}$ 及 $I^{O}$ 三种，血型的表现由两个血型基因组成，如下表所示。而孩子的血型基因是从父母的血型基因各取一个组合而成。",
-          "table": {
-            "head": [
-              "血型 Blood type",
-              "A",
-              "B",
-              "AB",
-              "O"
-            ],
-            "rows": [
-              [
-                "基因组合 Genotype",
-                "$I^{A}I^{A}$ or $I^{A}I^{O}$",
-                "$I^{B}I^{B}$ or $I^{B}I^{O}$",
-                "$I^{A}I^{B}$",
-                "$I^{O}I^{O}$"
-              ]
-            ]
-          }
-        },
-        {
-          "label": "(i)",
-          "marks": "2%",
-          "en": "The father is type O and the mother is type A. Find the probability that the child is type A.",
-          "zh": "父亲的血型是 O 型，母亲的血型是 A 型，求孩子的血型是 A 型的概率。"
-        },
-        {
-          "label": "(ii)",
-          "marks": "3%",
-          "en": "Given that the child is type O, find the probability that the father is also type O.",
-          "zh": "已知孩子的血型是 O 型，求父亲的血型也是 O 型的概率。"
-        }
-      ],
-      "issue": "原题没有说明母亲的两种基因组合各占多少比例，第 (ii) 问还牵涉到人群基因频率。官方答案按两种组合各 $\\frac12$、并按给定的概率模型计算；换一套假设答案会变。",
-      "issueEn": "The paper never states how likely the mother's two genotypes are, and part (ii) also depends on population gene frequencies. The official key assumes $\\frac12$ each; a different assumption changes the answer.",
-      "hint": "(a) 先看 $7-2x$ 的符号：$x\\ge\\frac72$ 时右端已非正，不等式自动成立；剩下 $3\\le x<\\frac72$ 才平方，解出 $\\left[\\frac{13}{4},4\\right]$ 后再与区间求交。(b) 父亲 O 型基因固定，只有母亲的基因组合要讨论——官方答案假设母亲的两种组合各占一半。",
-      "hintEn": "(a) Split at $7-2x=0$: for $x\\ge\\frac72$ it is automatic, and only $3\\le x<\\frac72$ needs squaring. (b) The father is fixed at $I^{O}I^{O}$; only the mother's genotype is in doubt, and the official answer takes the two possibilities as equally likely.",
-      "solution": [
-        {
-          "label": "(a) 第一段",
-          "labelEn": "(a) First case",
-          "text": "$7-2x<0$ 即 $x>\\frac72$ 时，左边 $\\sqrt{x-3}\\ge0>$ 右边，全部成立。",
-          "textEn": "If $7-2x<0$, i.e. $x>\\dfrac72$, then the left side $\\sqrt{x-3}\\geq0$ already exceeds the negative right side, so every such $x$ works."
-        },
-        {
-          "label": "(a) 第二段",
-          "labelEn": "(a) Second case",
-          "text": "$3\\le x\\le\\frac72$ 时平方：$x-3\\ge49-28x+4x^{2}\\Rightarrow4x^{2}-29x+52\\le0\\Rightarrow(4x-13)(x-4)\\le0\\Rightarrow\\frac{13}{4}\\le x\\le4$，与 $x\\le\\frac72$ 取交得 $\\frac{13}{4}\\le x\\le\\frac72$。",
-          "textEn": "If $3\\leq x\\leq\\dfrac72$ the right side is non-negative and squaring is safe: $x-3\\geq49-28x+4x^{2}$, i.e. $4x^{2}-29x+52\\leq0$, $(4x-13)(x-4)\\leq0$, so $\\dfrac{13}{4}\\leq x\\leq4$. Intersecting with $x\\leq\\dfrac72$ leaves $\\dfrac{13}{4}\\leq x\\leq\\dfrac72$."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "合并得 $\\boxed{x\\ge\\dfrac{13}{4}}$。",
-          "textEn": "Combining both cases: $\\boxed{x\\geq\\dfrac{13}{4}}$."
-        },
-        {
-          "label": "(b)(i)",
-          "labelEn": "(b)(i)",
-          "text": "母亲为 $I^{A}I^{A}$（概率 $\\frac12$）时孩子必为 A 型；为 $I^{A}I^{O}$（概率 $\\frac12$）时孩子 A 型的概率为 $\\frac12$。故 $P=\\frac12(1)+\\frac12\\left(\\frac12\\right)=\\frac34$。",
-          "textEn": "The mother must be $I^{A}I^{A}$ (probability $\\frac12$), giving a type A child for sure, or $I^{A}I^{O}$ (probability $\\frac12$), giving a type A child with probability $\\frac12$. Thus $P=\\frac12(1)+\\frac12\\left(\\frac12\\right)=\\frac34$."
-        },
-        {
-          "label": "(b)(ii)",
-          "labelEn": "(b)(ii)",
-          "text": "按官方答案：$P(\\text{子 O})=\\frac49$，$P(\\text{父 O}\\cap\\text{子 O})=\\frac29$，故 $P(\\text{父 O}\\mid\\text{子 O})=\\dfrac{2/9}{4/9}=\\frac12$。",
-          "textEn": "Following the official answer: $P(\\text{child O})=\\dfrac49$ and $P(\\text{father O}\\cap\\text{child O})=\\dfrac29$, so $P(\\text{father O}\\mid\\text{child O})=\\dfrac{2/9}{4/9}=\\dfrac12$."
-        }
-      ]
-    },
-    {
-      "no": 24,
-      "label": "4",
-      "page": 7,
-      "section": "p2g",
-      "marks": "10%",
-      "topic": "vectors-collinear-indices",
-      "topicZh": "向量与指数方程",
-      "topicEn": "Vectors and an exponential equation",
-      "en": "In $\\triangle OAB$, $\\overrightarrow{OA}=12\\underline{a}$ and $\\overrightarrow{OB}=12\\underline{b}$. Points $P$ and $Q$ lie on $OA$ and $OB$ respectively, with $\\overrightarrow{OA}=3\\overrightarrow{OP}$ and $\\overrightarrow{OB}=3\\overrightarrow{OQ}$.",
-      "zh": "$\\triangle OAB$ 中，$\\overrightarrow{OA}=12\\underline{a}$，$\\overrightarrow{OB}=12\\underline{b}$。$P$、$Q$ 分别是 $OA$ 及 $OB$ 上的点，使 $\\overrightarrow{OA}=3\\overrightarrow{OP}$，$\\overrightarrow{OB}=3\\overrightarrow{OQ}$。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)(i)",
-          "marks": "1.5%",
-          "en": "Express $\\overrightarrow{PQ}$ in terms of $\\underline{a}$ and $\\underline{b}$.",
-          "zh": "以 $\\underline{a}$、$\\underline{b}$ 表示向量 $\\overrightarrow{PQ}$。"
-        },
-        {
-          "label": "(a)(ii)",
-          "marks": "5.5%",
-          "en": "A point $X$ satisfies $\\overrightarrow{PB}=4\\overrightarrow{PX}$. Express $\\overrightarrow{BP}$, $\\overrightarrow{AX}$ and $\\overrightarrow{XQ}$ in terms of $\\underline{a}$ and $\\underline{b}$. Hence prove that $Q$, $X$ and $A$ are collinear.",
-          "zh": "一点 $X$ 满足 $\\overrightarrow{PB}=4\\overrightarrow{PX}$，试以 $\\underline{a}$、$\\underline{b}$ 表示向量 $\\overrightarrow{BP}$、$\\overrightarrow{AX}$ 和 $\\overrightarrow{XQ}$。据此，证明 $Q$、$X$、$A$ 三点共线。"
-        },
-        {
-          "label": "(b)",
-          "marks": "3%",
-          "en": "If $4^{x+1}-3\\times2^{x+2}+5=0$, find the value of $x$.",
-          "zh": "若 $4^{x+1}-3\\times2^{x+2}+5=0$，求 $x$ 的值。"
-        }
-      ],
-      "hint": "$P$、$Q$ 都在三分点处：$\\overrightarrow{OP}=4\\underline a$、$\\overrightarrow{OQ}=4\\underline b$，所以 (a)(i) 几乎一眼可读。(ii) 用 $\\overrightarrow{PB}=4\\overrightarrow{PX}$ 反解 $\\overrightarrow{PX}=\\frac14\\overrightarrow{PB}$，再把 $AX$ 拆成 $\\overrightarrow{AP}+\\overrightarrow{PX}$。共线只要 $\\overrightarrow{AX}=k\\overrightarrow{XQ}$。(b) 令 $u=2^{x}$，注意 $4^{x+1}=4u^{2}$、$3\\times2^{x+2}=12u$。",
-      "hintEn": "$P$ and $Q$ are the trisecting points: $\\overrightarrow{OP}=4a$, $\\overrightarrow{OQ}=4b$. For (ii) use $\\overrightarrow{PX}=\\frac14\\overrightarrow{PB}$ and split $\\overrightarrow{AX}=\\overrightarrow{AP}+\\overrightarrow{PX}$; collinearity needs $\\overrightarrow{AX}=k\\overrightarrow{XQ}$. In (b) put $u=2^{x}$.",
-      "solution": [
-        {
-          "label": "(a)(i)",
-          "labelEn": "(a)(i)",
-          "text": "$\\overrightarrow{OP}=\\frac13\\overrightarrow{OA}=4\\underline a$，$\\overrightarrow{OQ}=4\\underline b$，故 $\\overrightarrow{PQ}=\\overrightarrow{PO}+\\overrightarrow{OQ}=4\\underline b-4\\underline a$。",
-          "textEn": "$\\overrightarrow{PQ}=4b-4a$."
-        },
-        {
-          "label": "(a)(ii) BP",
-          "labelEn": "(a)(ii) BP",
-          "text": "$\\overrightarrow{BP}=\\overrightarrow{BO}+\\overrightarrow{OP}=-12\\underline b+4\\underline a$。",
-          "textEn": "$4a-12b$."
-        },
-        {
-          "label": "(a)(ii) AX",
-          "labelEn": "(a)(ii) AX",
-          "text": "$\\overrightarrow{PX}=\\frac14\\overrightarrow{PB}$，$\\overrightarrow{AX}=\\overrightarrow{AP}+\\overrightarrow{PX}=-\\frac23\\overrightarrow{OA}-\\frac14\\overrightarrow{BP}=3\\underline b-9\\underline a$。",
-          "textEn": "$3b-9a$."
-        },
-        {
-          "label": "(a)(ii) XQ",
-          "labelEn": "(a)(ii) XQ",
-          "text": "$\\overrightarrow{XQ}=\\overrightarrow{XA}+\\overrightarrow{AO}+\\overrightarrow{OQ}=3\\underline a-3\\underline b-12\\underline a+4\\underline b=\\underline b-3\\underline a$。",
-          "textEn": "$b-3a$."
-        },
-        {
-          "label": "(a)(ii) 共线",
-          "labelEn": "(a)(ii) Collinear",
-          "text": "$\\overrightarrow{AX}=3\\underline b-9\\underline a=3(\\underline b-3\\underline a)=3\\overrightarrow{XQ}$，故 $Q$、$X$、$A$ 三点共线。",
-          "textEn": "$\\overrightarrow{AX}=3\\overrightarrow{XQ}$, hence collinear."
-        },
-        {
-          "label": "(b)",
-          "labelEn": "(b)",
-          "text": "$4(2^{x})^{2}-12(2^{x})+5=0$，即 $(2\\cdot2^{x}-1)(2\\cdot2^{x}-5)=0$，故 $2^{x}=\\frac12$ 或 $\\frac52$，$x=-1$ 或 $\\log_{2}\\dfrac52$。",
-          "textEn": "$x=-1$ or $\\log_{2}\\frac52$."
-        }
-      ]
-    },
-    {
-      "no": 25,
-      "label": "5",
-      "page": 7,
-      "section": "p2g",
-      "marks": "10%",
-      "topic": "de-moivre-factor-theorem",
-      "topicZh": "棣美弗定理与因式定理",
-      "topicEn": "De Moivre's theorem and the factor theorem",
-      "en": "",
-      "zh": "",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "4%",
-          "en": "Given $z=\\cos\\theta+i\\sin\\theta$, prove that $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$ for $n\\in\\mathbb{N}$. Hence, or otherwise, simplify $\\left(\\dfrac{1}{\\sqrt2}-\\dfrac{i}{\\sqrt2}\\right)^{100}+\\left(-\\dfrac{\\sqrt3}{2}-\\dfrac i2\\right)^{50}+\\left(\\dfrac{\\sqrt2}{1-i}\\right)^{100}+\\left(-\\dfrac{2}{\\sqrt3+i}\\right)^{50}$.",
-          "zh": "已知 $z=\\cos\\theta+i\\sin\\theta$，证明 $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$，其中 $n\\in\\mathbb{N}$。据此或用其他方法化简 $\\left(\\dfrac{1}{\\sqrt2}-\\dfrac{i}{\\sqrt2}\\right)^{100}+\\left(-\\dfrac{\\sqrt3}{2}-\\dfrac i2\\right)^{50}+\\left(\\dfrac{\\sqrt2}{1-i}\\right)^{100}+\\left(-\\dfrac{2}{\\sqrt3+i}\\right)^{50}$。"
-        },
-        {
-          "label": "(b)",
-          "marks": "",
-          "en": "Given that $x-9$ is a factor of $f(x)=4x^{3}-41x^{2}+ax-9$.",
-          "zh": "已知 $x-9$ 是 $f(x)=4x^{3}-41x^{2}+ax-9$ 的一个因式。"
-        },
-        {
-          "label": "(i)",
-          "marks": "2%",
-          "en": "Find $a$ and factorise $f(x)$ completely.",
-          "zh": "求 $a$ 的值，并因式分解 $f(x)$。"
-        },
-        {
-          "label": "(ii)",
-          "marks": "4%",
-          "en": "Hence, or otherwise, solve $9x^{6}-46x^{4}+41x^{2}-4=0$.",
-          "zh": "据此或用其他方法求 $9x^{6}-46x^{4}+41x^{2}-4=0$ 的解。"
-        }
-      ],
-      "hint": "(a) $z^{n}+z^{-n}$ 的证明只要把 $\\frac{1}{z^{n}}$ 有理化成 $\\cos n\\theta-i\\sin n\\theta$。化简要先把四个底数都写成 $\\cos\\theta+i\\sin\\theta$（模长都是 1）；两个括号分别以 $100$ 与 $50$ 次方放大角度，再套公式。(b) 先用因式定理 $f(9)=0$ 求 $a$，长除法得二次式；把 $x^{2}=u$ 代进第二个方程，会发现它正好由同一个三次式变形而来。",
-      "hintEn": "(a) Rationalise $\\frac{1}{z^{n}}$ to get $\\cos n\\theta-i\\sin n\\theta$, and write all four bases in polar form (moduli are $1$). (b) $f(9)=0$ gives $a$; for (ii) substitute $u=x^{2}$ and the equation turns out to be a disguised version of the same cubic.",
-      "solution": [
-        {
-          "label": "(a) 证明",
-          "labelEn": "(a) Proof",
-          "text": "$z^{n}+\\dfrac{1}{z^{n}}=(\\cos n\\theta+i\\sin n\\theta)+(\\cos n\\theta-i\\sin n\\theta)=2\\cos n\\theta$。",
-          "textEn": "$=2\\cos n\\theta$."
-        },
-        {
-          "label": "(a) 化极式",
-          "labelEn": "(a) Polar form",
-          "text": "$\\dfrac{1}{\\sqrt2}-\\dfrac{i}{\\sqrt2}=\\cos(-45^{\\circ})+i\\sin(-45^{\\circ})$；$-\\dfrac{\\sqrt3}{2}-\\dfrac i2=\\cos210^{\\circ}+i\\sin210^{\\circ}$；$\\dfrac{\\sqrt2}{1-i}=\\cos45^{\\circ}+i\\sin45^{\\circ}$；$-\\dfrac{2}{\\sqrt3+i}=\\cos150^{\\circ}+i\\sin150^{\\circ}$。",
-          "textEn": "Angles: $-45^\\circ$, $210^\\circ$, $45^\\circ$, $150^\\circ$."
-        },
-        {
-          "label": "(a) 结果",
-          "labelEn": "(a) Result",
-          "text": "原式 $=2\\cos(-4500^{\\circ})+2\\cos(10500^{\\circ})=2(-1)+2\\left(\\frac12\\right)=-1$。",
-          "textEn": "$=2(-1)+2(\\frac12)=-1$."
-        },
-        {
-          "label": "(b)(i)",
-          "labelEn": "(b)(i)",
-          "text": "$f(9)=4(729)-41(81)+9a-9=0\\Rightarrow a=46$；长除得 $f(x)=(x-9)(4x^{2}-5x+1)=(x-9)(4x-1)(x-1)$。",
-          "textEn": "$a=46$, $f(x)=(x-9)(4x-1)(x-1)$."
-        },
-        {
-          "label": "(b)(ii)",
-          "labelEn": "(b)(ii)",
-          "text": "令 $u=x^{2}$：$9u^{3}-46u^{2}+41u-4=0\\Rightarrow(u-4)(9u-1)(u-1)=0$，故 $u=4,\\frac19,1$，$x=\\pm2$、$\\pm\\frac13$、$\\pm1$。",
-          "textEn": "$x=\\pm2$, $\\pm\\frac13$, $\\pm1$."
-        }
-      ]
-    },
-    {
-      "no": 26,
-      "label": "6",
-      "page": 8,
-      "section": "p2g",
-      "marks": "10%",
-      "topic": "range-induction",
-      "topicZh": "函数值域与数学归纳法",
-      "topicEn": "Range of a function and induction",
-      "en": "",
-      "zh": "",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "4%",
-          "en": "Find the range of $f(x)=\\dfrac{x^{2}-3x+1}{2x^{2}-3x+9}$.",
-          "zh": "求 $f(x)=\\dfrac{x^{2}-3x+1}{2x^{2}-3x+9}$ 的值域。"
-        },
-        {
-          "label": "(b)",
-          "marks": "6%",
-          "en": "Given that for $n\\ge2$, $\\dfrac{1}{n^{2}}<\\dfrac{1}{n-1}-\\dfrac{1}{n}$, use mathematical induction to prove that $1+\\dfrac{1}{2^{2}}+\\dfrac{1}{3^{2}}+\\cdots+\\dfrac{1}{n^{2}}<2-\\dfrac{1}{n}$ for $n\\ge2$.",
-          "zh": "已知 $n\\ge2$ 时，$\\dfrac{1}{n^{2}}<\\dfrac{1}{n-1}-\\dfrac{1}{n}$。应用数学归纳法证明 $1+\\dfrac{1}{2^{2}}+\\dfrac{1}{3^{2}}+\\cdots+\\dfrac{1}{n^{2}}<2-\\dfrac{1}{n}$，其中 $n\\ge2$。"
-        }
-      ],
-      "hint": "(a) 值域题的标准套路：令 $y=f(x)$，整理成关于 $x$ 的二次方程，因 $x$ 有实数解，判别式必须 $\\ge0$——得到一条关于 $y$ 的二次不等式。(b) 归纳步要把 $\\frac{1}{(k+1)^{2}}$ 用题目给的不等式放大成 $\\frac1k-\\frac1{k+1}$，正好与已有的 $-\\frac1k$ 抵消。",
-      "hintEn": "(a) Write $y=f(x)$ as a quadratic in $x$; real $x$ forces the discriminant $\\ge0$, giving an inequality in $y$. (b) In the induction step bound $\\frac{1}{(k+1)^{2}}<\\frac1k-\\frac1{k+1}$ so the $-\\frac1k$ cancels.",
-      "solution": [
-        {
-          "label": "(a) 整理",
-          "labelEn": "(a) Rearrange",
-          "text": "$y(2x^{2}-3x+9)=x^{2}-3x+1\\Rightarrow(2y-1)x^{2}+(3-3y)x+(9y-1)=0$。",
-          "textEn": "Let $y$ be a value in the range and clear the denominator: $y(2x^{2}-3x+9)=x^{2}-3x+1$, i.e. $(2y-1)x^{2}+(3-3y)x+(9y-1)=0$."
-        },
-        {
-          "label": "(a) 判别式",
-          "labelEn": "(a) Discriminant",
-          "text": "$(3-3y)^{2}-4(2y-1)(9y-1)\\ge0\\Rightarrow-63y^{2}+26y+5\\ge0\\Rightarrow(7y+1)(9y-5)\\le0$。",
-          "textEn": "For a real $x$ to exist, the discriminant must be non-negative: $(3-3y)^{2}-4(2y-1)(9y-1)\\geq0$, which simplifies to $-63y^{2}+26y+5\\geq0$, i.e. $(7y+1)(9y-5)\\leq0$."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "值域为 $\\left[-\\dfrac17,\\dfrac59\\right]$。",
-          "textEn": "So the range is $\\left[-\\dfrac17,\\dfrac59\\right]$."
-        },
-        {
-          "label": "(b) 奠基",
-          "labelEn": "(b) Base",
-          "text": "$n=2$：左 $=1+\\frac14=\\frac54$，右 $=2-\\frac12=\\frac32$，$\\frac54<\\frac32$ 成立。",
-          "textEn": "Base case $n=2$: the left side is $1+\\dfrac14=\\dfrac54$ and the right side $2-\\dfrac12=\\dfrac32$, and $\\dfrac54<\\dfrac32$ holds."
-        },
-        {
-          "label": "(b) 归纳",
-          "labelEn": "(b) Induction",
-          "text": "设 $n=k$ 成立，则 $1+\\cdots+\\frac{1}{k^{2}}+\\frac{1}{(k+1)^{2}}<2-\\frac1k+\\frac{1}{(k+1)^{2}}<2-\\frac1k+\\frac1k-\\frac1{k+1}=2-\\frac{1}{k+1}$。",
-          "textEn": "Assume it holds for $n=k$. Then $1+\\cdots+\\dfrac{1}{k^{2}}+\\dfrac{1}{(k+1)^{2}}<2-\\dfrac1k+\\dfrac{1}{(k+1)^{2}}$. Using the given inequality $\\dfrac{1}{(k+1)^{2}}<\\dfrac1k-\\dfrac1{k+1}$, the right side is below $2-\\dfrac1k+\\dfrac1k-\\dfrac1{k+1}=2-\\dfrac{1}{k+1}$."
-        },
-        {
-          "label": "(b) 结论",
-          "labelEn": "(b) Conclusion",
-          "text": "由数学归纳法，对一切 $n\\ge2$ 成立。",
-          "textEn": "By mathematical induction the statement holds for all $n\\geq2$."
-        }
-      ]
-    },
-    {
-      "no": 27,
-      "label": "7",
-      "page": 8,
-      "section": "p2c",
-      "marks": "10%",
-      "topic": "parabola-focal-chord-normal",
-      "topicZh": "抛物线与法线",
-      "topicEn": "A parabola, its focal chord and a normal",
-      "en": "A conic has parametric equations $x=t^{2}-3$, $y=\\sqrt{8}\\,t+2$, where $t$ is a parameter.",
-      "zh": "一圆锥曲线的参数方程为 $\\begin{cases}x=t^{2}-3\\\\ y=\\sqrt{8}\\,t+2\\end{cases}$，其中 $t$ 是参数。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)(i)",
-          "marks": "2.5%",
-          "en": "Determine the type of conic and find its focus.",
-          "zh": "判断其为何种曲线，并求其焦点。"
-        },
-        {
-          "label": "(a)(ii)",
-          "marks": "2.5%",
-          "en": "$AB$ is a focal chord of the curve with $y_{A}=\\sqrt{8a}+2$ and $y_{B}=\\sqrt{8b}+2$. Prove that $ab=-2$.",
-          "zh": "$AB$ 是曲线的焦弦，且 $y_{A}=\\sqrt{8a}+2$，$y_{B}=\\sqrt{8b}+2$，证明 $ab=-2$。"
-        },
-        {
-          "label": "(b)",
-          "marks": "5%",
-          "en": "Find the equation of the normal to $xy=4$ that passes through the point $(4,4)$.",
-          "zh": "求过点 $(4,4)$ 且是 $xy=4$ 的法线方程式。"
-        }
-      ],
-      "hint": "(a)(i) 由 $x=t^{2}-3$ 反解 $t$，平方后得 $(y-2)^{2}=8(x+3)$，是开口向右的抛物线，$4p=8$ 得 $p=2$。(ii) 焦弦的两个端点可以写成 $(\\frac{y^{2}}{8}\\cdots)$ 的形式，利用「以焦点为端点的弦」的斜率相等消去参数，最后会剩 $(b-a)(ab+2)=0$。(b) 设切点 $(2t,\\frac2t)$，写出法线，再要求它过 $(4,4)$。",
-      "hintEn": "(a)(i) Solve $x=t^{2}-3$ for $t$ and square to get $(y-2)^{2}=8(x+3)$; $4p=8$ gives $p=2$. (ii) Equate slopes for the focal chord and factor out $(b-a)$. (b) Let the point be $(2t,\\frac2t)$ and force the normal through $(4,4)$.",
-      "solution": [
-        {
-          "label": "(a)(i) 消参",
-          "labelEn": "(a)(i) Eliminate",
-          "text": "$t=\\dfrac{y-2}{\\sqrt8}\\Rightarrow x+3=\\dfrac{(y-2)^{2}}{8}$，即 $(y-2)^{2}=8(x+3)$，抛物线。",
-          "textEn": "$(y-2)^{2}=8(x+3)$."
-        },
-        {
-          "label": "(a)(i) 焦点",
-          "labelEn": "(a)(i) Focus",
-          "text": "顶点 $(-3,2)$，$4p=8\\Rightarrow p=2$，焦点 $(-1,2)$，准线 $x=-5$。",
-          "textEn": "Focus $(-1,2)$, directrix $x=-5$."
-        },
-        {
-          "label": "(a)(ii)",
-          "labelEn": "(a)(ii)",
-          "text": "$A\\left(a^{2}-3,\\sqrt{8a}+2\\right)$、$B\\left(b^{2}-3,\\sqrt{8b}+2\\right)$ 与焦点 $(-1,2)$ 共线，比较斜率：$\\dfrac{a}{a^{2}-2}=\\dfrac{b}{b^{2}-2}$，交叉相乘得 $ab(b-a)=-2(b-a)$，因 $a\\ne b$ 故 $ab=-2$。",
-          "textEn": "$ab=-2$."
-        },
-        {
-          "label": "(b) 法线",
-          "labelEn": "(b) Normal",
-          "text": "$y=\\dfrac4x$，$\\dfrac{dy}{dx}=-\\dfrac{4}{x^{2}}$；在 $\\left(2t,\\dfrac2t\\right)$ 处切线斜率 $-\\dfrac{1}{t^{2}}$，法线斜率 $t^{2}$。",
-          "textEn": "Normal slope $t^{2}$ at $(2t,\\frac2t)$."
-        },
-        {
-          "label": "(b) 过点",
-          "labelEn": "(b) Through $(4,4)$",
-          "text": "$4-\\dfrac2t=t^{2}(4-2t)\\Rightarrow t^{4}-2t^{3}+2t-1=0\\Rightarrow(t-1)(t+1)(t^{2}-2t+2)=0$，故 $t=\\pm1$，斜率 $t^{2}=1$。",
-          "textEn": "$t=\\pm1$, slope $1$."
-        },
-        {
-          "label": "(b) 答案",
-          "labelEn": "(b) Answer",
-          "text": "所求法线为 $y-4=1(x-4)$，即 $\\boxed{y=x}$。",
-          "textEn": "$\\boxed{y=x}$."
-        }
-      ]
-    },
-    {
-      "no": 28,
-      "label": "8",
-      "page": 8,
-      "section": "p2c",
-      "marks": "10%",
-      "topic": "tangent-ellipse-circle",
-      "topicZh": "椭圆切线与圆",
-      "topicEn": "Tangents to an ellipse and a circle",
-      "en": "",
-      "zh": "",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "6%",
-          "en": "A line through $(6,3)$ is tangent to the ellipse $2x^{2}+7y^{2}=30$. Find their points of contact.",
-          "zh": "一直线经过点 $(6,3)$ 且与椭圆 $2x^{2}+7y^{2}=30$ 相切，求它们的交点。"
-        },
-        {
-          "label": "(b)",
-          "marks": "4%",
-          "en": "A circle passes through $(1,-2)$, its centre lies on $x-2y+5=0$, and it cuts the circle $x^{2}+y^{2}-6x+2y-5=0$ orthogonally. Find the equation of this circle.",
-          "zh": "一圆过点 $(1,-2)$ 且其圆心落在 $x-2y+5=0$ 上，此圆也与圆 $x^{2}+y^{2}-6x+2y-5=0$ 正交，求此圆的方程式。"
-        }
-      ],
-      "hint": "(a) 椭圆上一点 $(a,b)$ 的切线是 $2ax+7by=30$，把 $(6,3)$ 代进去得到一条关于 $a,b$ 的线性关系，与 $2a^{2}+7b^{2}=30$ 联立即可。注意联立后是 $b$ 的二次式，别漏根。(b) 圆一般式 $x^{2}+y^{2}+2gx+2fy+c=0$ 有三个条件：过定点、圆心在直线上、与已知圆正交（圆心距平方 $=r_{1}^{2}+r_{2}^{2}$，即 $2gg'+2ff'=c+c'$）。",
-      "hintEn": "(a) The tangent at $(a,b)$ is $2ax+7by=30$; substituting $(6,3)$ plus $2a^{2}+7b^{2}=30$ gives both points. (b) Use the general circle and the orthogonality condition $2gg'+2ff'=c+c'$.",
-      "solution": [
-        {
-          "label": "(a) 切线",
-          "labelEn": "(a) Tangent",
-          "text": "切点为 $(a,b)$ 时切线 $2ax+7by=30$，过 $(6,3)$ 得 $12a+21b=30$，即 $4a+7b=10$。",
-          "textEn": "$4a+7b=10$."
-        },
-        {
-          "label": "(a) 联立",
-          "labelEn": "(a) Solve",
-          "text": "$a=\\dfrac{10-7b}{4}$ 代入 $2a^{2}+7b^{2}=30$：$105b^{2}-140b-140=0\\Rightarrow3b^{2}-4b-4=0\\Rightarrow b=-\\dfrac23$ 或 $2$。",
-          "textEn": "$b=-\\frac23$ or $2$."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "切点为 $\\left(\\dfrac{11}{3},-\\dfrac23\\right)$ 与 $(-1,2)$。",
-          "textEn": "$\\left(\\frac{11}{3},-\\frac23\\right)$ and $(-1,2)$."
-        },
-        {
-          "label": "(b) 列式",
-          "labelEn": "(b) Set up",
-          "text": "设圆 $x^{2}+y^{2}+2gx+2fy+c=0$：过 $(1,-2)$ 得 $2g-4f+c=-5$；圆心 $(-g,-f)$ 在 $x-2y+5=0$ 上得 $-g+2f=-5$；与 $x^{2}+y^{2}-6x+2y-5=0$ 正交得 $6g-2f=c-5$。",
-          "textEn": "Three equations in $g,f,c$."
-        },
-        {
-          "label": "(b) 答案",
-          "labelEn": "(b) Answer",
-          "text": "解得 $g=3$，$f=-1$，$c=-15$，故 $\\boxed{x^{2}+y^{2}+6x-2y-15=0}$。",
-          "textEn": "$x^{2}+y^{2}+6x-2y-15=0$."
-        }
-      ]
-    },
-    {
-      "no": 29,
-      "label": "9",
-      "page": 8,
-      "section": "p2d",
-      "marks": "10%",
-      "topic": "ode-constant-integration-by-parts",
-      "topicZh": "二阶方程定常数与分部积分",
-      "topicEn": "Constants in a differential equation, and integration by parts",
-      "en": "",
-      "zh": "",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "5%",
-          "en": "Given $y=e^{3x}\\cos 2x$ and $y''+ay'+by=0$, find the constants $a$ and $b$.",
-          "zh": "已知 $y=e^{3x}\\cos 2x$ 且 $y''+ay'+by=0$，求常数 $a,b$ 的值。"
-        },
-        {
-          "label": "(b)",
-          "marks": "5%",
-          "en": "Find $\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx$.",
-          "zh": "求 $\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx$。"
-        }
-      ],
-      "hint": "(a) 老老实实求两次导再代进方程比较系数即可；注意 $\\cos2x$ 求导会生出 $\\sin2x$，所以 $y''$ 里两项都有。(b) 取 $u=\\cot^{-1}x$、$dv=2x\\,dx$，分部后剩下的 $\\dfrac{x^{2}}{1+x^{2}}$ 写成 $1-\\dfrac{1}{1+x^{2}}$ 就能积出来。",
-      "hintEn": "(a) Differentiate twice and compare coefficients. (b) Take $u=\\cot^{-1}x$, $dv=2x\\,dx$; write $\\frac{x^{2}}{1+x^{2}}=1-\\frac{1}{1+x^{2}}$.",
-      "solution": [
-        {
-          "label": "(a) 求导",
-          "labelEn": "(a) Differentiate",
-          "text": "$y'=e^{3x}(3\\cos2x-2\\sin2x)$，$y''=e^{3x}(5\\cos2x-12\\sin2x)$。",
-          "textEn": "Differentiate twice: $y'=e^{3x}(3\\cos2x-2\\sin2x)$ and $y''=e^{3x}(5\\cos2x-12\\sin2x)$."
-        },
-        {
-          "label": "(a) 比较",
-          "labelEn": "(a) Compare",
-          "text": "$y''+ay'+by=0$ 对一切 $x$ 成立，比较 $\\cos2x$、$\\sin2x$ 的系数得 $\\boxed{a=-6,\\ b=13}$。",
-          "textEn": "Since $y''+ay'+by=0$ holds for all $x$, comparing the coefficients of $\\cos2x$ and $\\sin2x$ gives $\\boxed{a=-6,\\ b=13}$."
-        },
-        {
-          "label": "(b) 分部",
-          "labelEn": "(b) By parts",
-          "text": "$\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx=\\left[x^{2}\\cot^{-1}x\\right]_{-1}^{1}+\\int_{-1}^{1}\\frac{x^{2}}{1+x^{2}}dx$。",
-          "textEn": "Integrate by parts with $u=\\cot^{-1}x$, $dv=2x\\,dx$: $\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx=\\left[x^{2}\\cot^{-1}x\\right]_{-1}^{1}+\\int_{-1}^{1}\\frac{x^{2}}{1+x^{2}}\\,dx$."
-        },
-        {
-          "label": "(b) 计算",
-          "labelEn": "(b) Evaluate",
-          "text": "$=\\left(\\frac{\\pi}{4}-\\frac{3\\pi}{4}\\right)+\\left(2-\\frac{\\pi}{2}\\right)=\\boxed{2-\\pi}$。",
-          "textEn": "Now $\\left[x^{2}\\cot^{-1}x\\right]_{-1}^{1}=\\dfrac{\\pi}{4}-\\dfrac{3\\pi}{4}=-\\dfrac{\\pi}{2}$ and $\\displaystyle\\int_{-1}^{1}\\frac{x^{2}}{1+x^{2}}dx=\\int_{-1}^{1}\\left(1-\\frac{1}{1+x^{2}}\\right)dx=2-\\frac{\\pi}{2}$, so the value is $\\boxed{2-\\pi}$."
-        }
-      ]
-    },
-    {
-      "no": 30,
-      "label": "10",
-      "page": 8,
-      "section": "p2d",
-      "marks": "10%",
-      "topic": "simpson-chain-rule",
-      "topicZh": "辛普森法与链式法则",
-      "topicEn": "Simpson's rule and the chain rule",
-      "en": "",
-      "zh": "",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "6%",
-          "en": "Divide $[9.5,12.5]$ into 6 equal parts and use Simpson's rule to find the area bounded by $y=\\sqrt{x-4}\\sin x$, the $x$-axis and the lines $x=9.5$, $x=12.5$. (Give your answer correct to 3 decimal places.)",
-          "zh": "把 $[9.5,12.5]$ 分成 $6$ 等分，用辛普森法求 $y=\\sqrt{x-4}\\sin x$ 与 $x$ 轴及 $x=9.5$、$x=12.5$ 所围成的面积。（答案准确到小数 3 位）"
-        },
-        {
-          "label": "(b)",
-          "marks": "4%",
-          "en": "Given $f(\\tan^{-1}2x)=\\dfrac{x}{\\sqrt{1+4x^{2}}}$, find $f'(0)$.",
-          "zh": "已知 $f(\\tan^{-1}2x)=\\dfrac{x}{\\sqrt{1+4x^{2}}}$，求 $f'(0)$。"
-        }
-      ],
-      "hint": "(a) 先算 $\\Delta x=\\frac{12.5-9.5}{6}=0.5$，逐点列表（角度用弧度），再套 $\\frac{\\Delta x}{3}\\left[y_{0}+y_{6}+4(y_{1}+y_{3}+y_{5})+2(y_{2}+y_{4})\\right]$。函数在这个区间取负值，面积要取绝对值。(b) 两边对 $x$ 求导，左边要用链式法则，得到 $f'(\\tan^{-1}2x)$ 的方程后令 $x=0$。",
-      "hintEn": "(a) $\\Delta x=0.5$; tabulate the values (radians) and apply Simpson. The integrand is negative here, so take the absolute value. (b) Differentiate both sides in $x$ and put $x=0$.",
-      "solution": [
-        {
-          "label": "(a) 函数值",
-          "labelEn": "(a) Table",
-          "text": "$\\Delta x=0.5$；$y_{0}=-0.1762$，$y_{1}=-1.3326$，$y_{2}=-2.2428$，$y_{3}=-2.6457$，$y_{4}=-2.3975$，$y_{5}=-1.5177$，$y_{6}=-0.1934$。",
-          "textEn": "With $6$ strips on $[9.5,12.5]$, $\\Delta x=0.5$. Evaluating $y=\\sqrt{x-4}\\sin x$ at the seven ordinates: $y_{0}=-0.1762$, $y_{1}=-1.3326$, $y_{2}=-2.2428$, $y_{3}=-2.6457$, $y_{4}=-2.3975$, $y_{5}=-1.5177$, $y_{6}=-0.1934$."
-        },
-        {
-          "label": "(a) 辛普森",
-          "labelEn": "(a) Simpson",
-          "text": "$\\dfrac{0.5}{3}\\left[(-0.1762-0.1934)+4(-1.3326-2.6457-1.5177)+2(-2.2428-2.3975)\\right]\\approx-5.272$。",
-          "textEn": "Simpson's rule: $\\dfrac{0.5}{3}\\left[(-0.1762-0.1934)+4(-1.3326-2.6457-1.5177)+2(-2.2428-2.3975)\\right]\\approx-5.272$."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "面积取正值，$\\boxed{5.272}$ 平方单位。",
-          "textEn": "An area is positive, so the answer is $\\boxed{5.272}$ square units."
-        },
-        {
-          "label": "(b) 求导",
-          "labelEn": "(b) Differentiate",
-          "text": "$\\left[f(\\tan^{-1}2x)\\right]'=f'(\\tan^{-1}2x)\\cdot\\dfrac{2}{1+4x^{2}}$，右边求导得 $\\dfrac{1}{(1+4x^{2})^{3/2}}$。",
-          "textEn": "Differentiate both sides with respect to $x$: $f'(\\tan^{-1}2x)\\cdot\\dfrac{2}{1+4x^{2}}$, while the right side $\\dfrac{x}{\\sqrt{1+4x^{2}}}$ differentiates to $\\dfrac{1}{(1+4x^{2})^{3/2}}$."
-        },
-        {
-          "label": "(b) 答案",
-          "labelEn": "(b) Answer",
-          "text": "令 $x=0$：$f'(0)\\cdot2=1\\Rightarrow f'(0)=\\dfrac12$。",
-          "textEn": "Putting $x=0$: $f'(0)\\cdot2=1$, so $f'(0)=\\dfrac12$."
-        }
-      ]
-    },
-    {
-      "no": 31,
-      "label": "11",
-      "page": 8,
-      "section": "p2d",
-      "marks": "10%",
-      "topic": "optimisation-ode",
-      "topicZh": "最值与一阶线性方程",
-      "topicEn": "Optimisation and a linear ODE",
-      "en": "",
-      "zh": "",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "5%",
-          "en": "A closed cylinder has height $h$ and radius $r$. For a fixed amount of material, what value of $\\dfrac hr$ gives the largest possible volume? ($V=\\pi r^{2}h$, $S=2\\pi r^{2}+2\\pi rh$)",
-          "zh": "若圆柱体的高为 $h$，半径是 $r$，问 $\\dfrac hr$ 是多少时，可用同样多的材料做出有盖圆柱体的最大体积？（$V=\\pi r^{2}h$，$S=2\\pi r^{2}+2\\pi rh$）"
-        },
-        {
-          "label": "(b)",
-          "marks": "5%",
-          "en": "Given $\\dfrac{dy}{dx}-\\dfrac{3y}{x}=4x^{4}e^{x^{2}}$ and $y(1)=2e+3$, find the particular solution.",
-          "zh": "若 $\\dfrac{dy}{dx}-\\dfrac{3y}{x}=4x^{4}e^{x^{2}}$，且 $y(1)=2e+3$，求其特解。"
-        }
-      ],
-      "hint": "(a) 材料固定就是表面积 $S$ 固定，把 $h$ 用 $r$ 表示后代入体积，变成单变量极值；求出 $r$ 后回代看 $h$。(b) 这是一阶线性方程，积分因子 $e^{\\int-\\frac3x dx}=\\frac{1}{x^{3}}$，左边立刻成为 $\\left(\\frac{y}{x^{3}}\\right)'$。",
-      "hintEn": "(a) Fixed material means fixed $S$; eliminate $h$ and maximise $V(r)$. (b) The integrating factor is $e^{\\int-\\frac3x dx}=\\frac{1}{x^{3}}$, so the left side becomes $\\left(\\frac{y}{x^{3}}\\right)'$.",
-      "solution": [
-        {
-          "label": "(a) 消元",
-          "labelEn": "(a) Eliminate",
-          "text": "$h=\\dfrac{S-2\\pi r^{2}}{2\\pi r}$，$V=\\pi r^{2}h=\\dfrac{Sr}{2}-\\pi r^{3}$。",
-          "textEn": "$V=\\frac{Sr}{2}-\\pi r^{3}$."
-        },
-        {
-          "label": "(a) 求极值",
-          "labelEn": "(a) Optimise",
-          "text": "$\\dfrac{dV}{dr}=\\dfrac S2-3\\pi r^{2}=0\\Rightarrow S=6\\pi r^{2}$，且 $\\dfrac{d^{2}V}{dr^{2}}=-6\\pi r<0$ 为极大。",
-          "textEn": "$S=6\\pi r^{2}$, a maximum."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "回代得 $h=2r$，故 $\\boxed{\\dfrac hr=2}$。",
-          "textEn": "$\\boxed{\\frac hr=2}$."
-        },
-        {
-          "label": "(b) 积分因子",
-          "labelEn": "(b) IF",
-          "text": "$\\mu=e^{\\int-\\frac3x dx}=\\dfrac{1}{x^{3}}$，方程化为 $\\left(\\dfrac{y}{x^{3}}\\right)'=4xe^{x^{2}}$。",
-          "textEn": "$\\left(\\frac{y}{x^{3}}\\right)'=4xe^{x^{2}}$."
-        },
-        {
-          "label": "(b) 积分",
-          "labelEn": "(b) Integrate",
-          "text": "$\\dfrac{y}{x^{3}}=2e^{x^{2}}+C$。",
-          "textEn": "$y=x^{3}\\left(2e^{x^{2}}+C\\right)$."
-        },
-        {
-          "label": "(b) 定常数",
-          "labelEn": "(b) Constant",
-          "text": "$y(1)=2e+3\\Rightarrow2e+C=2e+3\\Rightarrow C=3$，故 $\\boxed{y=2x^{3}e^{x^{2}}+3x^{3}}$。",
-          "textEn": "$\\boxed{y=2x^{3}e^{x^{2}}+3x^{3}}$."
-        }
-      ]
-    },
-    {
-      "no": 32,
-      "label": "12",
-      "page": 8,
-      "section": "p2d",
-      "marks": "10%",
-      "topic": "inflexion-asymptote-volume",
-      "topicZh": "拐点、渐近线与旋转体",
-      "topicEn": "Points of inflexion, asymptotes and volumes of revolution",
-      "en": "",
-      "zh": "",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "5%",
-          "en": "Find the point of inflexion and the asymptotes of the curve $y=\\dfrac{x-2}{(x-4)^{2}}$.",
-          "zh": "求曲线 $y=\\dfrac{x-2}{(x-4)^{2}}$ 的拐点和渐近线。"
-        },
-        {
-          "label": "(b)",
-          "marks": "5%",
-          "en": "The region bounded by $y=\\sin\\dfrac x2$, $x=\\dfrac{\\pi}{3}$, $x=\\dfrac{3\\pi}{2}$ and the $x$-axis is rotated through one revolution about $y=-2$. Find the volume of the solid formed. (Give your answer correct to 2 decimal places.)",
-          "zh": "求 $y=\\sin\\dfrac x2$ 与 $x=\\dfrac{\\pi}{3}$、$x=\\dfrac{3\\pi}{2}$ 及 $x$ 轴所围成的图形绕 $y=-2$ 旋转一周的旋转体体积。（答案准确到小数二位）"
-        }
-      ],
-      "hint": "(a) 用商法则求 $y'$，再求 $y''$；注意 $y''$ 的分子只剩 $2x+4$，所以拐点只有一个，还要看 $y''$ 在 $x=-2$ 两侧确实变号。(b) 绕 $y=-2$ 旋转，薄片的外半径是 $\\sin\\frac x2+2$、内半径是 $2$，所以 $V=\\pi\\int\\left[\\left(\\sin\\frac x2+2\\right)^{2}-4\\right]dx$。",
-      "hintEn": "(a) Quotient rule twice; the numerator of $y''$ is $2x+4$, so there is one inflexion and the sign must actually change. (b) About $y=-2$ the washer has outer radius $\\sin\\frac x2+2$ and inner radius $2$.",
-      "solution": [
-        {
-          "label": "(a) 一阶",
-          "labelEn": "(a) First derivative",
-          "text": "$y'=\\dfrac{(x-4)^{2}-(x-2)\\cdot2(x-4)}{(x-4)^{4}}=-\\dfrac{x}{(x-4)^{3}}$。",
-          "textEn": "$y'=-\\frac{x}{(x-4)^{3}}$."
-        },
-        {
-          "label": "(a) 二阶",
-          "labelEn": "(a) Second derivative",
-          "text": "$y''=\\dfrac{2x+4}{(x-4)^{4}}$，故 $x=-2$ 时 $y''=0$ 且左右变号。",
-          "textEn": "$y''=\\frac{2x+4}{(x-4)^{4}}$."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "拐点 $\\left(-2,-\\dfrac19\\right)$；垂直渐近线 $x=4$，水平渐近线 $y=0$。",
-          "textEn": "Inflexion $\\left(-2,-\\frac19\\right)$; asymptotes $x=4$, $y=0$."
-        },
-        {
-          "label": "(b) 体积式",
-          "labelEn": "(b) Integral",
-          "text": "$V=\\pi\\displaystyle\\int_{\\pi/3}^{3\\pi/2}\\left[\\left(\\sin\\dfrac x2+2\\right)^{2}-4\\right]dx=\\pi\\int_{\\pi/3}^{3\\pi/2}\\left(\\sin^{2}\\dfrac x2+4\\sin\\dfrac x2\\right)dx$。",
-          "textEn": "$V=\\pi\\int_{\\pi/3}^{3\\pi/2}\\left(\\sin^{2}\\frac x2+4\\sin\\frac x2\\right)dx$."
-        },
-        {
-          "label": "(b) 积分",
-          "labelEn": "(b) Integrate",
-          "text": "$=\\pi\\left[\\dfrac x2-\\dfrac{\\sin x}{2}-8\\cos\\dfrac x2\\right]_{\\pi/3}^{3\\pi/2}$。",
-          "textEn": "$=\\pi\\left[\\frac x2-\\frac{\\sin x}{2}-8\\cos\\frac x2\\right]_{\\pi/3}^{3\\pi/2}$."
-        },
-        {
-          "label": "(b) 答案",
-          "labelEn": "(b) Answer",
-          "text": "$\\approx\\boxed{48.23}$ 立方单位。",
-          "textEn": "$\\approx\\boxed{48.23}$."
-        }
-      ]
+     "zh": "$5+4\\sqrt{3}$",
+     "en": "$5+4\\sqrt{3}$"
     }
-  ]
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "先用和角公式把 $\\cos(x+60^{\\circ})$ 拆开，把 $\\cos x$ 与 $\\sin x$ 并成一项，再看振幅。",
+   "hintEn": "Expand $\\cos(x+60^{\\circ})$ first, combine the $\\cos x$ and $\\sin x$ terms, then read off the amplitude.",
+   "solution": [
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$2\\cos(x+60^{\\circ})=\\cos x-\\sqrt{3}\\sin x$，故绝对值内为 $\\cos x-4\\sqrt{3}\\sin x-4$。",
+     "textEn": "$2\\cos(x+60^{\\circ})=\\cos x-\\sqrt{3}\\sin x$, so the expression inside the modulus is $\\cos x-4\\sqrt{3}\\sin x-4$."
+    },
+    {
+     "label": "振幅",
+     "labelEn": "Amplitude",
+     "text": "$\\cos x-4\\sqrt{3}\\sin x$ 的振幅为 $\\sqrt{1^{2}+(4\\sqrt{3})^{2}}=7$，取值范围为 $[-7,7]$。",
+     "textEn": "The amplitude of $\\cos x-4\\sqrt{3}\\sin x$ is $\\sqrt{1^{2}+(4\\sqrt{3})^{2}}=7$, so it ranges over $[-7,7]$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "整个括号取值 $[-11,3]$，绝对值的最大值为 $11$，选 C。",
+     "textEn": "Thus the bracket ranges over $[-11,3]$ and the greatest modulus is $11$, option C."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "page": 3,
+   "topic": "inverse-trig",
+   "topicZh": "反三角函数",
+   "topicEn": "Inverse trigonometric functions",
+   "zh": "已知 $x,y>0$ 且 $\\cos\\left(\\cos^{-1}x+\\sin^{-1}y\\right)=a$，$\\sin\\left(\\sin^{-1}x-\\cos^{-1}y\\right)=b$，求 $\\sin\\left(2\\sin^{-1}y\\right)$。",
+   "en": "Given $x,y>0$, $\\cos\\left(\\cos^{-1}x+\\sin^{-1}y\\right)=a$ and $\\sin\\left(\\sin^{-1}x-\\cos^{-1}y\\right)=b$, find $\\sin\\left(2\\sin^{-1}y\\right)$.",
+   "options": [
+    {
+     "zh": "$ab+\\sqrt{(1-a^{2})(1-b^{2})}$",
+     "en": "$ab+\\sqrt{(1-a^{2})(1-b^{2})}$"
+    },
+    {
+     "zh": "$a+b$",
+     "en": "$a+b$"
+    },
+    {
+     "zh": "$a\\sqrt{1-b^{2}}+b\\sqrt{1-a^{2}}$",
+     "en": "$a\\sqrt{1-b^{2}}+b\\sqrt{1-a^{2}}$"
+    },
+    {
+     "zh": "$2ab$",
+     "en": "$2ab$"
+    }
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "设 $\\alpha=\\cos^{-1}x+\\sin^{-1}y$、$\\beta=\\sin^{-1}x-\\cos^{-1}y$，注意 $\\cos^{-1}x+\\sin^{-1}x=\\dfrac{\\pi}{2}$，可得 $\\alpha+\\beta=2\\sin^{-1}y$。",
+   "hintEn": "Let $\\alpha=\\cos^{-1}x+\\sin^{-1}y$ and $\\beta=\\sin^{-1}x-\\cos^{-1}y$; since $\\cos^{-1}x+\\sin^{-1}x=\\dfrac{\\pi}{2}$, you get $\\alpha+\\beta=2\\sin^{-1}y$.",
+   "solution": [
+    {
+     "label": "凑和",
+     "labelEn": "Build the sum",
+     "text": "$\\alpha+\\beta=\\left(\\cos^{-1}x+\\sin^{-1}x\\right)+\\left(\\sin^{-1}y-\\cos^{-1}y\\right)$，前一个括号为 $\\dfrac{\\pi}{2}$，而后 $\\sin^{-1}y-\\cos^{-1}y=\\sin^{-1}y-\\left(\\dfrac{\\pi}{2}-\\sin^{-1}y\\right)=2\\sin^{-1}y-\\dfrac{\\pi}{2}$，故 $\\alpha+\\beta=2\\sin^{-1}y$。",
+     "textEn": "$\\alpha+\\beta=\\left(\\cos^{-1}x+\\sin^{-1}x\\right)+\\left(\\sin^{-1}y-\\cos^{-1}y\\right)$; the first bracket is $\\dfrac{\\pi}{2}$ and $\\sin^{-1}y-\\cos^{-1}y=2\\sin^{-1}y-\\dfrac{\\pi}{2}$, so $\\alpha+\\beta=2\\sin^{-1}y$."
+    },
+    {
+     "label": "展开",
+     "labelEn": "Expand",
+     "text": "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$，其中 $\\cos\\alpha=a$，$\\sin\\beta=b$，$\\sin\\alpha=\\sqrt{1-a^{2}}$，$\\cos\\beta=\\sqrt{1-b^{2}}$。",
+     "textEn": "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$ with $\\cos\\alpha=a$, $\\sin\\beta=b$, $\\sin\\alpha=\\sqrt{1-a^{2}}$, $\\cos\\beta=\\sqrt{1-b^{2}}$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$\\sin\\left(2\\sin^{-1}y\\right)=\\sqrt{1-a^{2}}\\cdot\\sqrt{1-b^{2}}+ab$，选 A。",
+     "textEn": "$\\sin\\left(2\\sin^{-1}y\\right)=\\sqrt{1-a^{2}}\\cdot\\sqrt{1-b^{2}}+ab$, option A."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "page": 3,
+   "topic": "trig-equation",
+   "topicZh": "三角方程解的个数",
+   "topicEn": "Number of solutions of a trigonometric equation",
+   "zh": "求 $\\cot x=3\\sin(2x)-1$ 在 $x\\in[0,\\pi]$ 的解的个数。",
+   "en": "Find the number of solutions of $\\cot x=3\\sin(2x)-1$ for $x\\in[0,\\pi]$.",
+   "options": [
+    {
+     "zh": "2",
+     "en": "2"
+    },
+    {
+     "zh": "3",
+     "en": "3"
+    },
+    {
+     "zh": "4",
+     "en": "4"
+    },
+    {
+     "zh": "5",
+     "en": "5"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "在同一坐标系画出 $y=\\cot x$ 与 $y=3\\sin2x-1$；或令 $f(x)=\\cot x-3\\sin2x+1$，在几处特殊点看正负。",
+   "hintEn": "Sketch $y=\\cot x$ and $y=3\\sin2x-1$ together; or set $f(x)=\\cot x-3\\sin2x+1$ and test signs at convenient points.",
+   "solution": [
+    {
+     "label": "符号",
+     "labelEn": "Signs",
+     "text": "令 $f(x)=\\cot x-3\\sin2x+1$。$x\\to0^{+}$ 时 $f\\to+\\infty$；$f\\!\\left(\\dfrac{\\pi}{4}\\right)=1-3+1=-1<0$；$f\\!\\left(\\dfrac{\\pi}{2}\\right)=0-0+1=1>0$。",
+     "textEn": "Let $f(x)=\\cot x-3\\sin2x+1$. As $x\\to0^{+}$, $f\\to+\\infty$; $f\\!\\left(\\dfrac{\\pi}{4}\\right)=1-3+1=-1<0$; $f\\!\\left(\\dfrac{\\pi}{2}\\right)=0-0+1=1>0$."
+    },
+    {
+     "label": "另一段",
+     "labelEn": "The other branch",
+     "text": "$f\\!\\left(\\dfrac{3\\pi}{4}\\right)=-1+3+1=3>0$，而 $x\\to\\pi^{-}$ 时 $f\\to-\\infty$，故在 $\\left(\\dfrac{3\\pi}{4},\\pi\\right)$ 内还有一个根。",
+     "textEn": "$f\\!\\left(\\dfrac{3\\pi}{4}\\right)=-1+3+1=3>0$ while $f\\to-\\infty$ as $x\\to\\pi^{-}$, so there is another root in $\\left(\\dfrac{3\\pi}{4},\\pi\\right)$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "在 $\\left(0,\\dfrac{\\pi}{4}\\right)$、$\\left(\\dfrac{\\pi}{4},\\dfrac{\\pi}{2}\\right)$、$\\left(\\dfrac{3\\pi}{4},\\pi\\right)$ 各有一根，共 $3$ 个解（图像也是三个交点），选 B。",
+     "textEn": "One root in each of $\\left(0,\\dfrac{\\pi}{4}\\right)$, $\\left(\\dfrac{\\pi}{4},\\dfrac{\\pi}{2}\\right)$, $\\left(\\dfrac{3\\pi}{4},\\pi\\right)$ — three solutions in all (the graphs meet at three points), option B."
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "page": 3,
+   "topic": "pyramid-slope",
+   "topicZh": "棱锥的坡度",
+   "topicEn": "Slope of a pyramid face",
+   "zh": "胡夫金字塔是底面为正方形的棱锥体，其高为 $146.59$ 米，底面边长为 $230.37$ 米，求其坡度（侧面与底面的夹角）。",
+   "en": "The Great Pyramid of Khufu is a pyramid with a square base, height $146.59$ m and base side $230.37$ m. Find the slope of its faces (the angle between a lateral face and the base).",
+   "options": [
+    {
+     "zh": "$41^{\\circ}59^{\\prime}$",
+     "en": "$41^{\\circ}59^{\\prime}$"
+    },
+    {
+     "zh": "$38^{\\circ}9^{\\prime}$",
+     "en": "$38^{\\circ}9^{\\prime}$"
+    },
+    {
+     "zh": "$48^{\\circ}1^{\\prime}$",
+     "en": "$48^{\\circ}1^{\\prime}$"
+    },
+    {
+     "zh": "$51^{\\circ}50^{\\prime}$",
+     "en": "$51^{\\circ}50^{\\prime}$"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "坡度角的正切等于「高 ÷ 底边之半」，因为斜高在底面的投影是底边中点到中心的那一段。",
+   "hintEn": "The tangent of the slope equals height divided by half the base side, since the projection of the slant height is the segment from an edge midpoint to the centre.",
+   "solution": [
+    {
+     "label": "取直角三角形",
+     "labelEn": "Right triangle",
+     "text": "从顶点作底面中心 $O$ 的垂线，再从 $O$ 作底边中点的连线，长度各为 $h=146.59$ 与 $\\dfrac{230.37}{2}=115.185$。",
+     "textEn": "Take the vertical from the apex to the centre $O$ of the base and the segment from $O$ to a midpoint of a side: lengths $h=146.59$ and $\\dfrac{230.37}{2}=115.185$."
+    },
+    {
+     "label": "求角",
+     "labelEn": "Find the angle",
+     "text": "$\\tan\\theta=\\dfrac{146.59}{115.185}\\approx1.2727$，故 $\\theta\\approx51^{\\circ}50^{\\prime}$，选 D。",
+     "textEn": "$\\tan\\theta=\\dfrac{146.59}{115.185}\\approx1.2727$, so $\\theta\\approx51^{\\circ}50^{\\prime}$, option D."
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "page": 3,
+   "topic": "vector-angle",
+   "topicZh": "向量夹角",
+   "topicEn": "Angle between vectors",
+   "zh": "在 $\\triangle ABC$ 中，$\\overrightarrow{AB}=\\begin{pmatrix}4\\\\-3\\end{pmatrix}$，$\\overrightarrow{AC}=-6\\mathbf{i}-\\mathbf{j}$，求 $\\angle A$。",
+   "en": "In $\\triangle ABC$, $\\overrightarrow{AB}=\\begin{pmatrix}4\\\\-3\\end{pmatrix}$ and $\\overrightarrow{AC}=-6\\mathbf{i}-\\mathbf{j}$. Find $\\angle A$.",
+   "options": [
+    {
+     "zh": "$46.33^{\\circ}$",
+     "en": "$46.33^{\\circ}$"
+    },
+    {
+     "zh": "$43.67^{\\circ}$",
+     "en": "$43.67^{\\circ}$"
+    },
+    {
+     "zh": "$136.33^{\\circ}$",
+     "en": "$136.33^{\\circ}$"
+    },
+    {
+     "zh": "$133.67^{\\circ}$",
+     "en": "$133.67^{\\circ}$"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "$\\cos A=\\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AB}||\\overrightarrow{AC}|}$，注意点积为负说明是钝角。",
+   "hintEn": "Use $\\cos A=\\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AB}||\\overrightarrow{AC}|}$; a negative dot product means an obtuse angle.",
+   "solution": [
+    {
+     "label": "点积与模",
+     "labelEn": "Dot product and lengths",
+     "text": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=4(-6)+(-3)(-1)=-21$，$|\\overrightarrow{AB}|=5$，$|\\overrightarrow{AC}|=\\sqrt{37}$。",
+     "textEn": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=4(-6)+(-3)(-1)=-21$, $|\\overrightarrow{AB}|=5$, $|\\overrightarrow{AC}|=\\sqrt{37}$."
+    },
+    {
+     "label": "求角",
+     "labelEn": "Find the angle",
+     "text": "$\\cos A=\\dfrac{-21}{5\\sqrt{37}}\\approx-0.6905$，故 $A\\approx133.67^{\\circ}$，选 D。",
+     "textEn": "$\\cos A=\\dfrac{-21}{5\\sqrt{37}}\\approx-0.6905$, so $A\\approx133.67^{\\circ}$, option D."
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "page": 3,
+   "topic": "counting",
+   "topicZh": "排列组合与赛制计数",
+   "topicEn": "Counting matches in a tournament",
+   "zh": "巴黎奥运会羽毛球赛单打分成男单及女单两个组别，每一组别都分有 $13$ 个小组，其中男单有两组是 $4$ 名选手，其余 $11$ 组每组 $3$ 名选手，女单每组都是 $3$ 名选手。在小组赛，每位选手必须与同一小组的对手各对打一次，然后各小组的第一名共 $13$ 人参加 $16$ 强淘汰赛，其中第一、第二及第三种子选手在淘汰赛的首轮轮空，直接晋级 $8$ 强。问从小组赛到分出冠亚军，单打羽毛球赛事总共进行了多少场比赛？",
+   "en": "In the Paris Olympics badminton singles there are men's and women's events, each with $13$ groups; in the men's event two groups have $4$ players and the other $11$ groups have $3$, while every women's group has $3$ players. In the group stage every player plays each opponent in the same group once; then the $13$ group winners enter the $16$-player knockout, where the first, second and third seeds receive byes in the first round and go straight into the quarter-finals. How many matches are played in total, from the group stage to the final (champion and runner-up)?",
+   "options": [
+    {
+     "zh": "108",
+     "en": "108"
+    },
+    {
+     "zh": "110",
+     "en": "110"
+    },
+    {
+     "zh": "114",
+     "en": "114"
+    },
+    {
+     "zh": "116",
+     "en": "116"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "分两段算：小组赛用 $C(n,2)$ 累加；淘汰赛把每轮的场次加起来，注意种子轮空、另有季军赛。",
+   "hintEn": "Count in two parts: sum $C(n,2)$ over the groups, then add the matches round by round in the knockout, remembering the seed byes and the third-place match.",
+   "solution": [
+    {
+     "label": "小组赛",
+     "labelEn": "Group stage",
+     "text": "男单：$2\\times C(4,2)+11\\times C(3,2)=2\\times6+11\\times3=45$；女单：$13\\times C(3,2)=39$。合计 $84$ 场。",
+     "textEn": "Men: $2\\times C(4,2)+11\\times C(3,2)=2\\times6+11\\times3=45$; women: $13\\times C(3,2)=39$. Together $84$ matches."
+    },
+    {
+     "label": "淘汰赛",
+     "labelEn": "Knockout",
+     "text": "每组别：种子轮空后首轮 $5$ 场（晋级八强）、八强 $4$ 场、四强 $2$ 场、决赛与季军赛共 $2$ 场，共 $13$ 场；两个组别共 $26$ 场。",
+     "textEn": "Per event: after the seed byes, $5$ first-round matches, $4$ quarter-finals, $2$ semi-finals and $2$ matches for the final and the third place — $13$ matches; two events give $26$."
+    },
+    {
+     "label": "合计",
+     "labelEn": "Total",
+     "text": "$84+26=110$ 场，选 B。",
+     "textEn": "$84+26=110$ matches, option B."
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "page": 3,
+   "topic": "binomial",
+   "topicZh": "分数指数的二项展开",
+   "topicEn": "Binomial expansion with fractional index",
+   "zh": "展开 $\\sqrt{a-3x}$，其第四项的系数为 $-\\dfrac{27}{512}$，求常数 $a$ 的值。",
+   "en": "In the expansion of $\\sqrt{a-3x}$ the coefficient of the fourth term is $-\\dfrac{27}{512}$. Find the constant $a$.",
+   "options": [
+    {
+     "zh": "4",
+     "en": "4"
+    },
+    {
+     "zh": "$\\sqrt[3]{32}$",
+     "en": "$\\sqrt[3]{32}$"
+    },
+    {
+     "zh": "$\\sqrt[5]{100}$",
+     "en": "$\\sqrt[5]{100}$"
+    },
+    {
+     "zh": "2",
+     "en": "2"
+    }
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "先提出 $\\sqrt{a}$，写成 $\\sqrt{a}\\left(1-\\dfrac{3x}{a}\\right)^{1/2}$，再用 $C\\!\\left(\\dfrac{1}{2},3\\right)$。",
+   "hintEn": "Factor out $\\sqrt{a}$ and write $\\sqrt{a}\\left(1-\\dfrac{3x}{a}\\right)^{1/2}$, then use $C\\!\\left(\\dfrac{1}{2},3\\right)$.",
+   "solution": [
+    {
+     "label": "展开",
+     "labelEn": "Expand",
+     "text": "$\\sqrt{a-3x}=\\sqrt{a}\\left(1-\\dfrac{3x}{a}\\right)^{1/2}$，第四项（$k=3$）为 $\\sqrt{a}\\cdot\\dfrac{\\left(\\frac{1}{2}\\right)\\left(-\\frac{1}{2}\\right)\\left(-\\frac{3}{2}\\right)}{3!}\\left(-\\dfrac{3x}{a}\\right)^{3}$。",
+     "textEn": "$\\sqrt{a-3x}=\\sqrt{a}\\left(1-\\dfrac{3x}{a}\\right)^{1/2}$; the fourth term ($k=3$) is $\\sqrt{a}\\cdot\\dfrac{\\left(\\frac{1}{2}\\right)\\left(-\\frac{1}{2}\\right)\\left(-\\frac{3}{2}\\right)}{3!}\\left(-\\dfrac{3x}{a}\\right)^{3}$."
+    },
+    {
+     "label": "算系数",
+     "labelEn": "The coefficient",
+     "text": "$=\\sqrt{a}\\cdot\\dfrac{1}{16}\\cdot\\left(-\\dfrac{27x^{3}}{a^{3}}\\right)=-\\dfrac{27\\sqrt{a}}{16a^{3}}x^{3}$，即系数为 $-\\dfrac{27\\sqrt{a}}{16a^{3}}$。",
+     "textEn": "$=\\sqrt{a}\\cdot\\dfrac{1}{16}\\cdot\\left(-\\dfrac{27x^{3}}{a^{3}}\\right)=-\\dfrac{27\\sqrt{a}}{16a^{3}}x^{3}$, so the coefficient is $-\\dfrac{27\\sqrt{a}}{16a^{3}}$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$\\dfrac{27\\sqrt{a}}{16a^{3}}=\\dfrac{27}{512}\\Rightarrow32\\sqrt{a}=a^{3}\\Rightarrow a^{5/2}=32=2^{5}\\Rightarrow a=4$，选 A。",
+     "textEn": "$\\dfrac{27\\sqrt{a}}{16a^{3}}=\\dfrac{27}{512}\\Rightarrow32\\sqrt{a}=a^{3}\\Rightarrow a^{5/2}=32=2^{5}\\Rightarrow a=4$, option A."
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "page": 3,
+   "topic": "cube-root-unity",
+   "topicZh": "1 的立方根",
+   "topicEn": "Cube roots of unity",
+   "zh": "已知 $\\omega$ 是 $1$ 的立方根，且 $\\omega\\neq1$。化简 $\\left(2-3\\omega+2\\omega^{2}\\right)\\left(2\\omega^{2023}-3\\omega^{2024}+2\\omega^{2025}\\right)$。",
+   "en": "$\\omega$ is a cube root of unity with $\\omega\\neq1$. Simplify $\\left(2-3\\omega+2\\omega^{2}\\right)\\left(2\\omega^{2023}-3\\omega^{2024}+2\\omega^{2025}\\right)$.",
+   "options": [
+    {
+     "zh": "$5+5\\omega$",
+     "en": "$5+5\\omega$"
+    },
+    {
+     "zh": "10",
+     "en": "10"
+    },
+    {
+     "zh": "-25",
+     "en": "-25"
+    },
+    {
+     "zh": "25",
+     "en": "25"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "先记 $1+\\omega+\\omega^{2}=0$；再把 $2023,2024,2025$ 除以 $3$ 的余数找出来。",
+   "hintEn": "Use $1+\\omega+\\omega^{2}=0$, then reduce the exponents $2023,2024,2025$ modulo $3$.",
+   "solution": [
+    {
+     "label": "降幂",
+     "labelEn": "Reduce exponents",
+     "text": "$2023=3\\times674+1$，故 $\\omega^{2023}=\\omega$，$\\omega^{2024}=\\omega^{2}$，$\\omega^{2025}=\\omega^{3}=1$。",
+     "textEn": "$2023=3\\times674+1$, so $\\omega^{2023}=\\omega$, $\\omega^{2024}=\\omega^{2}$, $\\omega^{2025}=\\omega^{3}=1$."
+    },
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "第二式为 $2\\omega-3\\omega^{2}+2$。用 $\\omega^{2}=-1-\\omega$：第一式 $=2-3\\omega-2-2\\omega=-5\\omega$，第二式 $=2\\omega+3+3\\omega+2=5+5\\omega=-5\\omega^{2}$。",
+     "textEn": "The second factor is $2\\omega-3\\omega^{2}+2$. With $\\omega^{2}=-1-\\omega$: first $=2-3\\omega-2-2\\omega=-5\\omega$, second $=2\\omega+3+3\\omega+2=5+5\\omega=-5\\omega^{2}$."
+    },
+    {
+     "label": "相乘",
+     "labelEn": "Multiply",
+     "text": "$\\left(-5\\omega\\right)\\left(-5\\omega^{2}\\right)=25\\omega^{3}=25$，选 D。",
+     "textEn": "$\\left(-5\\omega\\right)\\left(-5\\omega^{2}\\right)=25\\omega^{3}=25$, option D."
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "page": 3,
+   "topic": "partial-fraction",
+   "topicZh": "部分分式",
+   "topicEn": "Partial fractions",
+   "zh": "若 $\\dfrac{5x-2}{(x^{2}+x+1)(2x+1)}=\\dfrac{Ax+B}{x^{2}+x+1}+\\dfrac{C}{2x+1}$，求 $A+B+C$ 之值。",
+   "en": "If $\\dfrac{5x-2}{(x^{2}+x+1)(2x+1)}=\\dfrac{Ax+B}{x^{2}+x+1}+\\dfrac{C}{2x+1}$, find $A+B+C$.",
+   "options": [
+    {
+     "zh": "1",
+     "en": "1"
+    },
+    {
+     "zh": "3",
+     "en": "3"
+    },
+    {
+     "zh": "6",
+     "en": "6"
+    },
+    {
+     "zh": "9",
+     "en": "9"
+    }
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "不必逐个求 $A,B,C$：两边同乘 $(x^{2}+x+1)(2x+1)$ 后取 $x=1$ 就能一次得到 $A+B+C$。",
+   "hintEn": "You need not find $A,B,C$ separately: multiply both sides by $(x^{2}+x+1)(2x+1)$ and put $x=1$ to get $A+B+C$ at once.",
+   "solution": [
+    {
+     "label": "取 $x=1$",
+     "labelEn": "Put $x=1$",
+     "text": "两边乘以 $(x^{2}+x+1)(2x+1)$ 后取 $x=1$：左边 $\\dfrac{5-2}{(1+1+1)(2+1)}=\\dfrac{1}{3}$，右边 $(A+B)(3)+C(3)$，即 $3(A+B+C)$。",
+     "textEn": "Multiply by $(x^{2}+x+1)(2x+1)$ and set $x=1$: left side $\\dfrac{5-2}{3\\times3}=\\dfrac{1}{3}$, right side $(A+B)(3)+C(3)=3(A+B+C)$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$3(A+B+C)=\\dfrac{1}{3}$，故 $A+B+C=1$，选 A。（可验算：$A=3,B=4,C=-6$。）",
+     "textEn": "$3(A+B+C)=\\dfrac{1}{3}$, so $A+B+C=1$, option A. (Check: $A=3,B=4,C=-6$.)"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "page": 4,
+   "topic": "rational-equation",
+   "topicZh": "分式方程的应用题",
+   "topicEn": "Word problem behind a rational equation",
+   "zh": "以下是一道被墨水痕迹覆盖掉部分条件的题目，及某学生的解法：「某独中学生到兴华进行募捐。活动结束后统计得知高二和高三的学生分别捐了 RM3000 及 RM3500，且高三比高二人均多捐了 RM2.50，……求高二生的人数。解：设高二生人数为 $x$，则可得方程 $\\dfrac{3500}{(1-20\\%)x}-\\dfrac{3000}{x}=2.5$。」题目中被墨水痕迹覆盖掉的缺失条件是下列何者？",
+   "en": "Part of the following question is covered by ink, together with a student's solution: “Students of a Chinese independent school collected RM3000 (Form 4) and RM3500 (Form 5), the Form 5 student donating RM2.50 more than the Form 4 student on average … Find the number of Form 4 students.” The solution reads: “Let the number of Form 4 students be $x$; then $\\dfrac{3500}{(1-20\\%)x}-\\dfrac{3000}{x}=2.5$.” Which of the following is the missing condition covered by the ink?",
+   "options": [
+    {
+     "zh": "高二生的人数比高三生的人数少 $20\\%$",
+     "en": "高二生的人数比高三生的人数少 $20\\%$"
+    },
+    {
+     "zh": "高二生的人数是高三人数的 $120\\%$",
+     "en": "高二生的人数是高三人数的 $120\\%$"
+    },
+    {
+     "zh": "高三生的人数比高二生的人数少 $20\\%$",
+     "en": "高三生的人数比高二生的人数少 $20\\%$"
+    },
+    {
+     "zh": "高三生的人数是高二人数的 $120\\%$",
+     "en": "高三生的人数是高二人数的 $120\\%$"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "看解方程那两行的分母：$\\dfrac{3500}{(1-20\\%)x}$ 对应高三，而 $x$ 对应高二。",
+   "hintEn": "Look at the two denominators: $\\dfrac{3500}{(1-20\\%)x}$ refers to the Form 5 students while $x$ refers to the Form 4 students.",
+   "solution": [
+    {
+     "label": "设未知数",
+     "labelEn": "What the symbols mean",
+     "text": "解中写「设高二生人数为 $x$」，则方程里的 $x$ 是高二人数（对应 RM3000），$(1-20\\%)x$ 是高三人数（对应 RM3500）。",
+     "textEn": "The solution says “let the Form 4 number be $x$”, so $x$ (with RM3000) is the Form 4 group and $(1-20\\%)x$ (with RM3500) is the Form 5 group."
+    },
+    {
+     "label": "还原条件",
+     "labelEn": "Recover the missing condition",
+     "text": "$(1-20\\%)x$ 表示高三人数比高二人数少 $20\\%$，即被墨水覆盖的那句是 C。",
+     "textEn": "$(1-20\\%)x$ says the Form 5 number is $20\\%$ less than the Form 4 number, so the covered sentence is C."
+    },
+    {
+     "label": "核对",
+     "labelEn": "Check",
+     "text": "代回：$\\dfrac{3500}{0.8x}-\\dfrac{3000}{x}=2.5$，与卷面方程一致，选 C。",
+     "textEn": "Substituting back: $\\dfrac{3500}{0.8x}-\\dfrac{3000}{x}=2.5$, matching the printed equation, option C."
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "page": 4,
+   "topic": "hyperbola",
+   "topicZh": "双曲线的渐近线与离心率",
+   "topicEn": "Asymptotes and eccentricity of a hyperbola",
+   "zh": "已知双曲线 $\\dfrac{(x-3)^{2}}{a^{2}}-\\dfrac{(y+1)^{2}}{b^{2}}=k$ 的渐近线为 $4x-3y+c_{1}=0$ 及 $4x+3y+c_{2}=0$，$k>0$ 且 $c_{1},c_{2}$ 为常数，求此双曲线的离心率。",
+   "en": "The hyperbola $\\dfrac{(x-3)^{2}}{a^{2}}-\\dfrac{(y+1)^{2}}{b^{2}}=k$ ($k>0$) has asymptotes $4x-3y+c_{1}=0$ and $4x+3y+c_{2}=0$. Find its eccentricity.",
+   "options": [
+    {
+     "zh": "$\\dfrac{25}{4}$",
+     "en": "$\\dfrac{25}{4}$"
+    },
+    {
+     "zh": "$\\dfrac{\\sqrt{7}}{3}$",
+     "en": "$\\dfrac{\\sqrt{7}}{3}$"
+    },
+    {
+     "zh": "$\\dfrac{5}{4}$",
+     "en": "$\\dfrac{5}{4}$"
+    },
+    {
+     "zh": "$\\dfrac{5}{3}$",
+     "en": "$\\dfrac{5}{3}$"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "渐近线的斜率给出 $\\dfrac{b}{a}$，再用 $e=\\sqrt{1+\\dfrac{b^{2}}{a^{2}}}$。",
+   "hintEn": "The slope of the asymptotes gives $\\dfrac{b}{a}$; then use $e=\\sqrt{1+\\dfrac{b^{2}}{a^{2}}}$.",
+   "solution": [
+    {
+     "label": "斜率",
+     "labelEn": "Slope",
+     "text": "渐近线 $4x-3y+c_{1}=0$ 的斜率为 $\\dfrac{4}{3}$，即 $\\dfrac{b}{a}=\\dfrac{4}{3}$。",
+     "textEn": "The asymptote $4x-3y+c_{1}=0$ has slope $\\dfrac{4}{3}$, so $\\dfrac{b}{a}=\\dfrac{4}{3}$."
+    },
+    {
+     "label": "离心率",
+     "labelEn": "Eccentricity",
+     "text": "$e=\\sqrt{1+\\dfrac{16}{9}}=\\sqrt{\\dfrac{25}{9}}=\\dfrac{5}{3}$，选 D。",
+     "textEn": "$e=\\sqrt{1+\\dfrac{16}{9}}=\\sqrt{\\dfrac{25}{9}}=\\dfrac{5}{3}$, option D."
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "page": 4,
+   "topic": "ellipse-ecc",
+   "topicZh": "椭圆的离心率",
+   "topicEn": "Eccentricity of an ellipse",
+   "zh": "一木匠要做一个椭圆形的桌子，他将一长 $1.2$ m 的绳子两端固定，拉紧绳后将椭圆画出。已知被固定的两端相距 $80$ cm，求此椭圆形的离心率。",
+   "en": "A carpenter draws an ellipse with a string $1.2$ m long whose ends are fixed $80$ cm apart. Find the eccentricity of the ellipse.",
+   "options": [
+    {
+     "zh": "0.015",
+     "en": "0.015"
+    },
+    {
+     "zh": "$\\dfrac{2}{3}$",
+     "en": "$\\dfrac{2}{3}$"
+    },
+    {
+     "zh": "0.8",
+     "en": "0.8"
+    },
+    {
+     "zh": "$\\dfrac{3}{4}$",
+     "en": "$\\dfrac{3}{4}$"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "绳长 $=2a$，两焦点距离 $=2c$，$e=\\dfrac{c}{a}$。",
+   "hintEn": "The string length is $2a$ and the distance between the two fixed ends is $2c$; $e=\\dfrac{c}{a}$.",
+   "solution": [
+    {
+     "label": "读数据",
+     "labelEn": "Read off",
+     "text": "$2a=1.2$ m，$2c=0.8$ m。",
+     "textEn": "$2a=1.2$ m and $2c=0.8$ m."
+    },
+    {
+     "label": "求 $e$",
+     "labelEn": "Find $e$",
+     "text": "$e=\\dfrac{2c}{2a}=\\dfrac{0.8}{1.2}=\\dfrac{2}{3}$，选 B。",
+     "textEn": "$e=\\dfrac{0.8}{1.2}=\\dfrac{2}{3}$, option B."
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "page": 4,
+   "topic": "parametric-tangent",
+   "topicZh": "参数方程的切线",
+   "topicEn": "Tangent to a parametric curve",
+   "zh": "已知 $\\begin{cases}x=\\cos^{2}\\theta\\\\ y=3\\tan\\theta-2\\end{cases}$，其中 $\\theta$ 是参数，求在 $\\theta=\\dfrac{\\pi}{4}$ 处的切线方程。",
+   "en": "Given $x=\\cos^{2}\\theta$, $y=3\\tan\\theta-2$ with parameter $\\theta$, find the tangent at $\\theta=\\dfrac{\\pi}{4}$.",
+   "options": [
+    {
+     "zh": "$6x-y-2=0$",
+     "en": "$6x-y-2=0$"
+    },
+    {
+     "zh": "$6x+y+2=0$",
+     "en": "$6x+y+2=0$"
+    },
+    {
+     "zh": "$6x+y-4=0$",
+     "en": "$6x+y-4=0$"
+    },
+    {
+     "zh": "$x-6y-9=0$",
+     "en": "$x-6y-9=0$"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "用 $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$ 求斜率，再代点斜式。",
+   "hintEn": "Use $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$ for the slope, then the point-slope form.",
+   "solution": [
+    {
+     "label": "点与斜率",
+     "labelEn": "Point and slope",
+     "text": "$\\theta=\\dfrac{\\pi}{4}$ 时 $x=\\dfrac{1}{2}$，$y=3(1)-2=1$。$\\dfrac{dy}{d\\theta}=3\\sec^{2}\\theta$，$\\dfrac{dx}{d\\theta}=-2\\sin\\theta\\cos\\theta$，故 $\\dfrac{dy}{dx}=\\dfrac{3\\sec^{2}\\theta}{-2\\sin\\theta\\cos\\theta}\\Big|_{\\theta=\\pi/4}=\\dfrac{6}{-1}=-6$。",
+     "textEn": "At $\\theta=\\dfrac{\\pi}{4}$, $x=\\dfrac{1}{2}$ and $y=1$. $\\dfrac{dy}{d\\theta}=3\\sec^{2}\\theta$, $\\dfrac{dx}{d\\theta}=-2\\sin\\theta\\cos\\theta$, so $\\dfrac{dy}{dx}=\\dfrac{6}{-1}=-6$."
+    },
+    {
+     "label": "切线",
+     "labelEn": "Tangent",
+     "text": "$y-1=-6\\left(x-\\dfrac{1}{2}\\right)\\Rightarrow6x+y-4=0$，选 C。",
+     "textEn": "$y-1=-6\\left(x-\\dfrac{1}{2}\\right)\\Rightarrow6x+y-4=0$, option C."
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "page": 4,
+   "topic": "ellipse-tangent",
+   "topicZh": "椭圆的切线与垂足",
+   "topicEn": "Tangent to an ellipse and a foot of perpendicular",
+   "zh": "$P$ 是椭圆 $\\dfrac{x^{2}}{144}+\\dfrac{y^{2}}{25}=1$ 上非顶点的任意点，$M$ 是 $P$ 到短轴上的垂足，$T$ 是过 $P$ 点的切线与 $y$ 轴的交点，求 $OM\\times OT$，其中 $O$ 为原点。",
+   "en": "$P$ is any non-vertex point on $\\dfrac{x^{2}}{144}+\\dfrac{y^{2}}{25}=1$, $M$ is the foot of the perpendicular from $P$ to the minor axis, and $T$ is where the tangent at $P$ meets the $y$-axis. Find $OM\\times OT$, where $O$ is the origin.",
+   "options": [
+    {
+     "zh": "13",
+     "en": "13"
+    },
+    {
+     "zh": "144",
+     "en": "144"
+    },
+    {
+     "zh": "25",
+     "en": "25"
+    },
+    {
+     "zh": "169",
+     "en": "169"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "设 $P(12\\cos\\theta,5\\sin\\theta)$，用 $\\dfrac{x x_{0}}{144}+\\dfrac{y y_{0}}{25}=1$ 写切线，再令 $x=0$ 求 $T$。",
+   "hintEn": "Put $P(12\\cos\\theta,5\\sin\\theta)$, write the tangent as $\\dfrac{x x_{0}}{144}+\\dfrac{y y_{0}}{25}=1$, then set $x=0$ to get $T$.",
+   "solution": [
+    {
+     "label": "设点",
+     "labelEn": "Set up",
+     "text": "$P(12\\cos\\theta,5\\sin\\theta)$，$M(0,5\\sin\\theta)$，故 $OM=5\\sin\\theta$。",
+     "textEn": "$P(12\\cos\\theta,5\\sin\\theta)$ and $M(0,5\\sin\\theta)$, so $OM=5\\sin\\theta$."
+    },
+    {
+     "label": "切线",
+     "labelEn": "Tangent",
+     "text": "$\\dfrac{12\\cos\\theta\\,x}{144}+\\dfrac{5\\sin\\theta\\,y}{25}=1$，令 $x=0$ 得 $y=\\dfrac{5}{\\sin\\theta}$，即 $OT=\\dfrac{5}{\\sin\\theta}$。",
+     "textEn": "$\\dfrac{12\\cos\\theta\\,x}{144}+\\dfrac{5\\sin\\theta\\,y}{25}=1$; putting $x=0$ gives $y=\\dfrac{5}{\\sin\\theta}$, so $OT=\\dfrac{5}{\\sin\\theta}$."
+    },
+    {
+     "label": "相乘",
+     "labelEn": "Multiply",
+     "text": "$OM\\times OT=5\\sin\\theta\\cdot\\dfrac{5}{\\sin\\theta}=25$，选 C。",
+     "textEn": "$OM\\times OT=5\\sin\\theta\\cdot\\dfrac{5}{\\sin\\theta}=25$, option C."
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "page": 4,
+   "topic": "limit",
+   "topicZh": "极限（洛必达法则）",
+   "topicEn": "A limit by L'Hôpital's rule",
+   "zh": "求 $\\lim\\limits_{x\\to2}\\dfrac{(x-2)^{2}(2x+1)}{\\ln(x^{2}-4x+5)}$ 的值。",
+   "en": "Find $\\lim\\limits_{x\\to2}\\dfrac{(x-2)^{2}(2x+1)}{\\ln(x^{2}-4x+5)}$.",
+   "options": [
+    {
+     "zh": "0",
+     "en": "0"
+    },
+    {
+     "zh": "5",
+     "en": "5"
+    },
+    {
+     "zh": "10",
+     "en": "10"
+    },
+    {
+     "zh": "不存在",
+     "en": "不存在"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "令 $u=x-2$，则 $\\ln(x^{2}-4x+5)=\\ln(1+u^{2})\\approx u^{2}$，分子含 $u^{2}$。",
+   "hintEn": "Put $u=x-2$; then $\\ln(x^{2}-4x+5)=\\ln(1+u^{2})\\approx u^{2}$ and the numerator also contains $u^{2}$.",
+   "solution": [
+    {
+     "label": "换元",
+     "labelEn": "Substitute",
+     "text": "$x=u+2$：$x^{2}-4x+5=(u+2)^{2}-4(u+2)+5=u^{2}+1$，分子 $=u^{2}(2u+5)$。",
+     "textEn": "With $x=u+2$: $x^{2}-4x+5=(u+2)^{2}-4(u+2)+5=u^{2}+1$ and the numerator is $u^{2}(2u+5)$."
+    },
+    {
+     "label": "取极限",
+     "labelEn": "Take the limit",
+     "text": "原式 $=\\lim\\limits_{u\\to0}\\dfrac{u^{2}(2u+5)}{\\ln(1+u^{2})}=\\lim\\limits_{u\\to0}(2u+5)\\cdot\\dfrac{u^{2}}{\\ln(1+u^{2})}=5\\times1=5$，选 B。",
+     "textEn": "The limit equals $\\lim\\limits_{u\\to0}(2u+5)\\cdot\\dfrac{u^{2}}{\\ln(1+u^{2})}=5\\times1=5$, option B."
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "page": 5,
+   "topic": "related-rates",
+   "topicZh": "相关变率",
+   "topicEn": "Related rates",
+   "zh": "一水池的体积 $V(\\text{m}^{3})$ 与高度 $h(\\text{m})$ 的关系为 $V=3h^{3}-h^{2}+9h$。一人将水以 $3\\ \\text{m}^{3}/\\text{s}$ 的速度注入水池中，求在水池高度 $6$ m 时，水面的升高速度（m/s）。",
+   "en": "The volume $V(\\text{m}^{3})$ of a pool and its depth $h(\\text{m})$ satisfy $V=3h^{3}-h^{2}+9h$. Water is poured in at $3\\ \\text{m}^{3}/\\text{s}$. Find the rate at which the level rises when $h=6$ m.",
+   "options": [
+    {
+     "zh": "$\\dfrac{1}{107}$",
+     "en": "$\\dfrac{1}{107}$"
+    },
+    {
+     "zh": "107",
+     "en": "107"
+    },
+    {
+     "zh": "3",
+     "en": "3"
+    },
+    {
+     "zh": "$\\dfrac{1}{301}$",
+     "en": "$\\dfrac{1}{301}$"
+    }
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "把 $\\dfrac{dV}{dt}=\\dfrac{dV}{dh}\\cdot\\dfrac{dh}{dt}$ 串起来，$\\dfrac{dV}{dt}=3$，$h=6$。",
+   "hintEn": "Use $\\dfrac{dV}{dt}=\\dfrac{dV}{dh}\\cdot\\dfrac{dh}{dt}$ with $\\dfrac{dV}{dt}=3$ and $h=6$.",
+   "solution": [
+    {
+     "label": "求导",
+     "labelEn": "Differentiate",
+     "text": "$\\dfrac{dV}{dh}=9h^{2}-2h+9$，$h=6$ 时为 $324-12+9=321$。",
+     "textEn": "$\\dfrac{dV}{dh}=9h^{2}-2h+9$, which is $324-12+9=321$ at $h=6$."
+    },
+    {
+     "label": "连锁",
+     "labelEn": "Chain rule",
+     "text": "$3=321\\cdot\\dfrac{dh}{dt}\\Rightarrow\\dfrac{dh}{dt}=\\dfrac{3}{321}=\\dfrac{1}{107}$，选 A。",
+     "textEn": "$3=321\\cdot\\dfrac{dh}{dt}\\Rightarrow\\dfrac{dh}{dt}=\\dfrac{3}{321}=\\dfrac{1}{107}$, option A."
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "page": 5,
+   "topic": "substitution-integral",
+   "topicZh": "换元积分",
+   "topicEn": "Integration by substitution",
+   "zh": "求 $\\displaystyle\\int\\sqrt{\\frac{x^{2}-4}{x^{8}}}\\,dx$。（选项中的 $C$ 为积分常数）",
+   "en": "Find $\\displaystyle\\int\\sqrt{\\frac{x^{2}-4}{x^{8}}}\\,dx$. ($C$ is the constant of integration.)",
+   "options": [
+    {
+     "zh": "$\\dfrac{3}{16}\\sqrt{1-\\dfrac{4}{x^{2}}}+C$",
+     "en": "$\\dfrac{3}{16}\\sqrt{1-\\dfrac{4}{x^{2}}}+C$"
+    },
+    {
+     "zh": "$\\dfrac{1}{8}\\sqrt{\\left(1-\\dfrac{4}{x^{2}}\\right)^{3}}+C$",
+     "en": "$\\dfrac{1}{8}\\sqrt{\\left(1-\\dfrac{4}{x^{2}}\\right)^{3}}+C$"
+    },
+    {
+     "zh": "$\\left(\\dfrac{32}{x^{5}}-\\dfrac{7}{x^{3}}\\right)\\sqrt{\\dfrac{1}{x^{2}}-4}+C$",
+     "en": "$\\left(\\dfrac{32}{x^{5}}-\\dfrac{7}{x^{3}}\\right)\\sqrt{\\dfrac{1}{x^{2}}-4}+C$"
+    },
+    {
+     "zh": "$\\dfrac{1}{12}\\sqrt{\\left(1-\\dfrac{4}{x^{2}}\\right)^{3}}+C$",
+     "en": "$\\dfrac{1}{12}\\sqrt{\\left(1-\\dfrac{4}{x^{2}}\\right)^{3}}+C$"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "把根号写成 $\\sqrt{1-\\dfrac{4}{x^{2}}}$ 的样子，再凑 $d\\!\\left(1-\\dfrac{4}{x^{2}}\\right)=\\dfrac{8}{x^{3}}dx$。",
+   "hintEn": "Write the root in the form $\\sqrt{1-\\dfrac{4}{x^{2}}}$ and use $d\\!\\left(1-\\dfrac{4}{x^{2}}\\right)=\\dfrac{8}{x^{3}}dx$.",
+   "solution": [
+    {
+     "label": "变形",
+     "labelEn": "Rewrite",
+     "text": "$\\sqrt{\\dfrac{x^{2}-4}{x^{8}}}=\\dfrac{1}{x^{3}}\\sqrt{\\dfrac{x^{2}-4}{x^{2}}}=\\dfrac{1}{x^{3}}\\sqrt{1-\\dfrac{4}{x^{2}}}$。",
+     "textEn": "$\\sqrt{\\dfrac{x^{2}-4}{x^{8}}}=\\dfrac{1}{x^{3}}\\sqrt{\\dfrac{x^{2}-4}{x^{2}}}=\\dfrac{1}{x^{3}}\\sqrt{1-\\dfrac{4}{x^{2}}}$."
+    },
+    {
+     "label": "凑微分",
+     "labelEn": "Match the differential",
+     "text": "因 $d\\!\\left(1-\\dfrac{4}{x^{2}}\\right)=\\dfrac{8}{x^{3}}dx$，故原式 $=\\dfrac{1}{8}\\displaystyle\\int\\sqrt{u}\\,du=\\dfrac{1}{8}\\cdot\\dfrac{2}{3}u^{3/2}+C$。",
+     "textEn": "Since $d\\!\\left(1-\\dfrac{4}{x^{2}}\\right)=\\dfrac{8}{x^{3}}dx$, the integral is $\\dfrac{1}{8}\\displaystyle\\int\\sqrt{u}\\,du=\\dfrac{1}{8}\\cdot\\dfrac{2}{3}u^{3/2}+C$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$=\\dfrac{1}{12}\\sqrt{\\left(1-\\dfrac{4}{x^{2}}\\right)^{3}}+C$，选 D。",
+     "textEn": "$=\\dfrac{1}{12}\\sqrt{\\left(1-\\dfrac{4}{x^{2}}\\right)^{3}}+C$, option D."
+    },
+    {
+     "label": "说明",
+     "labelEn": "Note",
+     "text": "原卷分母印作 $x^{8}$，但按答案 D 求导所得被积函数为 $\\dfrac{\\sqrt{x^{2}-4}}{x^{4}}$；若分母确为 $x^{8}$，积分会是 $\\dfrac{1}{64}\\left(\\dfrac{u^{3}}{3}-\\dfrac{2u^{5}}{5}+\\dfrac{u^{7}}{7}\\right)$（$u=\\dfrac{\\sqrt{x^{2}-4}}{x}$），与四个选项皆不符。此处照原卷录入，答案依卷面 D。",
+     "textEn": "The paper prints $x^{8}$ in the denominator, yet differentiating option D gives $\\dfrac{\\sqrt{x^{2}-4}}{x^{4}}$; with $x^{8}$ the integral is $\\dfrac{1}{64}\\left(\\dfrac{u^{3}}{3}-\\dfrac{2u^{5}}{5}+\\dfrac{u^{7}}{7}\\right)$ with $u=\\dfrac{\\sqrt{x^{2}-4}}{x}$, matching no option. The stem is kept as printed and the keyed answer D is recorded."
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "page": 5,
+   "topic": "ftc",
+   "topicZh": "微积分基本定理",
+   "topicEn": "The fundamental theorem of calculus",
+   "zh": "已知 $f(x)=\\displaystyle\\int_{2}^{x}\\left(\\sqrt{\\ln(t+e^{4})}-\\cos 2t\\right)dt$，求 $f'(0)$。",
+   "en": "Given $f(x)=\\displaystyle\\int_{2}^{x}\\left(\\sqrt{\\ln(t+e^{4})}-\\cos 2t\\right)dt$, find $f'(0)$.",
+   "options": [
+    {
+     "zh": "4",
+     "en": "4"
+    },
+    {
+     "zh": "2",
+     "en": "2"
+    },
+    {
+     "zh": "1",
+     "en": "1"
+    },
+    {
+     "zh": "0",
+     "en": "0"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "对上（变）限求导就是把被积函数中的 $t$ 换成 $x$，再代 $x=0$。",
+   "hintEn": "Differentiate with respect to the upper limit by replacing $t$ with $x$, then put $x=0$.",
+   "solution": [
+    {
+     "label": "求导",
+     "labelEn": "Differentiate",
+     "text": "$f'(x)=\\sqrt{\\ln(x+e^{4})}-\\cos 2x$。",
+     "textEn": "$f'(x)=\\sqrt{\\ln(x+e^{4})}-\\cos 2x$."
+    },
+    {
+     "label": "代值",
+     "labelEn": "Substitute",
+     "text": "$f'(0)=\\sqrt{\\ln(1+e^{4})}-\\cos0=\\sqrt{\\ln e^{4}}-1=\\sqrt{4}-1=1$，选 C。",
+     "textEn": "$f'(0)=\\sqrt{\\ln(1+e^{4})}-1=\\sqrt{\\ln e^{4}}-1=\\sqrt{4}-1=1$, option C."
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "page": 5,
+   "topic": "polar-area",
+   "topicZh": "极坐标面积",
+   "topicEn": "Area in polar coordinates",
+   "zh": "曲线 $r=\\sqrt{2-4\\cos(4\\theta)}$ 的图像如右图所示，求此图像所围成的面积。",
+   "en": "The graph of $r=\\sqrt{2-4\\cos(4\\theta)}$ is shown. Find the area enclosed by the curve.",
+   "options": [
+    {
+     "zh": "$4\\pi$",
+     "en": "$4\\pi$"
+    },
+    {
+     "zh": "$\\dfrac{4\\pi}{3}+2\\sqrt{3}$",
+     "en": "$\\dfrac{4\\pi}{3}+2\\sqrt{3}$"
+    },
+    {
+     "zh": "$2\\pi$",
+     "en": "$2\\pi$"
+    },
+    {
+     "zh": "$2\\sqrt{3}-\\dfrac{2\\pi}{3}$",
+     "en": "$2\\sqrt{3}-\\dfrac{2\\pi}{3}$"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "$r\\ge0$ 要求 $\\cos4\\theta\\le\\dfrac{1}{2}$，即 $\\theta\\in\\left[\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12}\\right]$ 给出一个花瓣；面积 $=\\dfrac{1}{2}\\displaystyle\\int r^{2}d\\theta$，共 $4$ 瓣。",
+   "hintEn": "$r\\ge0$ needs $\\cos4\\theta\\le\\dfrac{1}{2}$, so $\\theta\\in\\left[\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12}\\right]$ gives one petal; area $=\\dfrac{1}{2}\\displaystyle\\int r^{2}d\\theta$, and there are $4$ petals.",
+   "solution": [
+    {
+     "label": "范围",
+     "labelEn": "Range of a petal",
+     "text": "令 $r=0$：$2-4\\cos4\\theta=0\\Rightarrow\\theta=\\dfrac{\\pi}{12}$ 或 $\\dfrac{5\\pi}{12}$，一个花瓣对应 $\\left[\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12}\\right]$。",
+     "textEn": "Setting $r=0$: $2-4\\cos4\\theta=0\\Rightarrow\\theta=\\dfrac{\\pi}{12}$ or $\\dfrac{5\\pi}{12}$, so one petal spans $\\left[\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12}\\right]$."
+    },
+    {
+     "label": "积分",
+     "labelEn": "Integrate",
+     "text": "$A=4\\times\\dfrac{1}{2}\\displaystyle\\int_{\\pi/12}^{5\\pi/12}\\left(2-4\\cos4\\theta\\right)d\\theta=2\\left[2\\theta-\\sin4\\theta\\right]_{\\pi/12}^{5\\pi/12}$。",
+     "textEn": "$A=4\\times\\dfrac{1}{2}\\displaystyle\\int_{\\pi/12}^{5\\pi/12}\\left(2-4\\cos4\\theta\\right)d\\theta=2\\left[2\\theta-\\sin4\\theta\\right]_{\\pi/12}^{5\\pi/12}$."
+    },
+    {
+     "label": "算值",
+     "labelEn": "Evaluate",
+     "text": "$=2\\left[\\left(\\dfrac{5\\pi}{6}+\\dfrac{\\sqrt{3}}{2}\\right)-\\left(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt{3}}{2}\\right)\\right]=2\\left(\\dfrac{2\\pi}{3}+\\sqrt{3}\\right)=\\dfrac{4\\pi}{3}+2\\sqrt{3}$，选 B。",
+     "textEn": "$=2\\left[\\left(\\dfrac{5\\pi}{6}+\\dfrac{\\sqrt{3}}{2}\\right)-\\left(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt{3}}{2}\\right)\\right]=2\\left(\\dfrac{2\\pi}{3}+\\sqrt{3}\\right)=\\dfrac{4\\pi}{3}+2\\sqrt{3}$, option B."
+    }
+   ],
+   "figure": {
+    "src": "fig-q19-1.svg",
+    "alt": "四瓣玫瑰线 r = 根号(2 - 4cos4θ) 的图像",
+    "caption": "图：曲线 $r=\\sqrt{2-4\\cos(4\\theta)}$ 的图像（四个花瓣）",
+    "captionEn": "Figure: the curve $r=\\sqrt{2-4\\cos(4\\theta)}$ (four petals)"
+   }
+  },
+  {
+   "no": 20,
+   "page": 5,
+   "topic": "ode-separable",
+   "topicZh": "可分离变量的微分方程",
+   "topicEn": "Separable differential equation",
+   "zh": "若 $\\sqrt{1-4x^{2}}\\dfrac{dy}{dx}-2\\tan y=0$，求其通解。（答案中的 $k$ 为常数）",
+   "en": "If $\\sqrt{1-4x^{2}}\\dfrac{dy}{dx}-2\\tan y=0$, find the general solution. ($k$ is a constant.)",
+   "options": [
+    {
+     "zh": "$k\\sqrt{\\sin y}=\\dfrac{\\sin^{-1}2x}{2}$",
+     "en": "$k\\sqrt{\\sin y}=\\dfrac{\\sin^{-1}2x}{2}$"
+    },
+    {
+     "zh": "$\\ln\\csc^{2}y=\\sin^{-1}2x+k$",
+     "en": "$\\ln\\csc^{2}y=\\sin^{-1}2x+k$"
+    },
+    {
+     "zh": "$k\\sin^{2}y=\\sqrt{e^{\\sin^{-1}2x}}$",
+     "en": "$k\\sin^{2}y=\\sqrt{e^{\\sin^{-1}2x}}$"
+    },
+    {
+     "zh": "$k\\sin y=e^{\\sin^{-1}2x}$",
+     "en": "$k\\sin y=e^{\\sin^{-1}2x}$"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "分离变量：$\\dfrac{1}{2\\tan y}dy=\\dfrac{dx}{\\sqrt{1-4x^{2}}}$，右边凑 $\\sin^{-1}2x$。",
+   "hintEn": "Separate: $\\dfrac{1}{2\\tan y}dy=\\dfrac{dx}{\\sqrt{1-4x^{2}}}$ and recognise $\\sin^{-1}2x$ on the right.",
+   "solution": [
+    {
+     "label": "分离",
+     "labelEn": "Separate",
+     "text": "$\\displaystyle\\int\\dfrac{\\cos y}{2\\sin y}dy=\\int\\dfrac{dx}{\\sqrt{1-4x^{2}}}=\\dfrac{1}{2}\\sin^{-1}2x+C$。",
+     "textEn": "$\\displaystyle\\int\\dfrac{\\cos y}{2\\sin y}dy=\\int\\dfrac{dx}{\\sqrt{1-4x^{2}}}=\\dfrac{1}{2}\\sin^{-1}2x+C$."
+    },
+    {
+     "label": "积分",
+     "labelEn": "Integrate",
+     "text": "左边 $=\\dfrac{1}{2}\\ln|\\sin y|$，故 $\\ln|\\sin y|=\\sin^{-1}2x+2C$，即 $|\\sin y|=e^{2C}e^{\\sin^{-1}2x}$。",
+     "textEn": "The left side is $\\dfrac{1}{2}\\ln|\\sin y|$, so $\\ln|\\sin y|=\\sin^{-1}2x+2C$, i.e. $|\\sin y|=e^{2C}e^{\\sin^{-1}2x}$."
+    },
+    {
+     "label": "整理",
+     "labelEn": "Tidy up",
+     "text": "令 $k=\\pm e^{-2C}$，得 $k\\sin y=e^{\\sin^{-1}2x}$，选 D。",
+     "textEn": "With $k=\\pm e^{-2C}$ this becomes $k\\sin y=e^{\\sin^{-1}2x}$, option D."
+    }
+   ]
+  },
+  {
+   "no": 1,
+   "label": "1",
+   "page": 7,
+   "section": "p2t",
+   "marks": "10%",
+   "topic": "triangle-3d",
+   "topicZh": "解三角形与立体几何",
+   "topicEn": "Solving triangles and solid geometry",
+   "zh": "(a)、(b) 两小题相互独立；图中旗杆 $AV$ 竖直立于地面上的 $A$ 点，$B$、$C$ 为地面上两点。",
+   "en": "Parts (a) and (b) are independent; in the figure the flagpole $AV$ stands vertically on the ground at $A$, and $B$, $C$ are two points on the ground.",
+   "hint": "(a) 先用射影公式 $a\\cos B+b\\cos A=c$ 把条件化成 $c$ 的方程，再用正弦定理定 $C$，最后用「$c>a$」筛掉一解。(b) $V$ 到 $B$、$C$ 的距离固定，只有 $VM$ 可变，故当 $VM\\perp BC$ 时取最小；用等面积法求 $AM$。",
+   "hintEn": "(a) Use the projection formula $a\\cos B+b\\cos A=c$ to get an equation in $c$, then the sine rule for $C$, and keep the solution satisfying $c>a$. (b) $VB$ and $VC$ are fixed, so the sum is least when $VM\\perp BC$; find $AM$ by comparing areas.",
+   "solution": [
+    {
+     "label": "(a) 射影",
+     "labelEn": "(a) Projection",
+     "text": "由射影公式 $a\\cos B+b\\cos A=c$，已知条件化为 $c=2c-18$，故 $c=18$。",
+     "textEn": "By the projection formula $a\\cos B+b\\cos A=c$, the given condition becomes $c=2c-18$, so $c=18$."
+    },
+    {
+     "label": "(a) 正弦定理",
+     "labelEn": "(a) Sine rule",
+     "text": "外接圆半径 $R=6\\sqrt{3}$，故 $\\dfrac{18}{\\sin C}=12\\sqrt{3}\\Rightarrow\\sin C=\\dfrac{\\sqrt{3}}{2}$，$C=60^{\\circ}$ 或 $120^{\\circ}$。",
+     "textEn": "With $R=6\\sqrt{3}$, $\\dfrac{18}{\\sin C}=12\\sqrt{3}\\Rightarrow\\sin C=\\dfrac{\\sqrt{3}}{2}$, so $C=60^{\\circ}$ or $120^{\\circ}$."
+    },
+    {
+     "label": "(a) 取舍",
+     "labelEn": "(a) Choose",
+     "text": "若 $C=60^{\\circ}$，由 $A-B=30^{\\circ}$ 得 $A=75^{\\circ},B=45^{\\circ}$，此时 $c<a$，不合；故 $C=120^{\\circ}$，$A=45^{\\circ}$，$B=15^{\\circ}$。",
+     "textEn": "If $C=60^{\\circ}$, then $A=75^{\\circ}$, $B=45^{\\circ}$ and $c<a$, rejected; hence $C=120^{\\circ}$, $A=45^{\\circ}$, $B=15^{\\circ}$."
+    },
+    {
+     "label": "(a) 求 $b$",
+     "labelEn": "(a) Find $b$",
+     "text": "$b=2R\\sin B=12\\sqrt{3}\\cdot\\dfrac{\\sqrt{6}-\\sqrt{2}}{4}=3\\sqrt{18}-3\\sqrt{6}=9\\sqrt{2}-3\\sqrt{6}$。",
+     "textEn": "$b=2R\\sin B=12\\sqrt{3}\\cdot\\dfrac{\\sqrt{6}-\\sqrt{2}}{4}=3\\sqrt{18}-3\\sqrt{6}=9\\sqrt{2}-3\\sqrt{6}$."
+    },
+    {
+     "label": "(b) 最短位置",
+     "labelEn": "(b) Shortest position",
+     "text": "$VB$、$VC$ 为定值，只须 $VM$ 最小，即 $VM\\perp BC$，此时 $M$ 为 $A$ 在 $BC$ 上的垂足。",
+     "textEn": "$VB$ and $VC$ are fixed, so minimise $VM$, which happens when $VM\\perp BC$; then $M$ is the foot of the perpendicular from $A$ to $BC$."
+    },
+    {
+     "label": "(b) 求 $AM$",
+     "labelEn": "(b) Find $AM$",
+     "text": "$AB^{2}+AC^{2}=64+36=100=BC^{2}$，故 $\\angle BAC=90^{\\circ}$；又 $\\dfrac{1}{2}\\cdot AM\\cdot10=\\dfrac{1}{2}\\cdot8\\cdot6$，得 $AM=4.8$。",
+     "textEn": "$AB^{2}+AC^{2}=100=BC^{2}$, so $\\angle BAC=90^{\\circ}$; and $\\dfrac{1}{2}\\cdot AM\\cdot10=\\dfrac{1}{2}\\cdot8\\cdot6$ gives $AM=4.8$."
+    },
+    {
+     "label": "(b) 最小值",
+     "labelEn": "(b) Minimum",
+     "text": "$VB=\\sqrt{5^{2}+8^{2}}=\\sqrt{89}\\approx9.434$，$VC=\\sqrt{5^{2}+6^{2}}=\\sqrt{61}\\approx7.810$，$VM=\\sqrt{5^{2}+4.8^{2}}=\\sqrt{48.04}\\approx6.931$，故最小值为 $24.18$。",
+     "textEn": "$VB=\\sqrt{89}\\approx9.434$, $VC=\\sqrt{61}\\approx7.810$, $VM=\\sqrt{5^{2}+4.8^{2}}=\\sqrt{48.04}\\approx6.931$, so the minimum is $24.18$."
+    },
+    {
+     "label": "(b) 求角",
+     "labelEn": "(b) Find the angle",
+     "text": "$AV\\perp$ 平面，故 $\\triangle AVM$ 在 $A$ 处为直角，$\\tan\\angle VMA=\\dfrac{AV}{AM}=\\dfrac{5}{4.8}$，$\\angle VMA\\approx46.17^{\\circ}$。",
+     "textEn": "As $AV\\perp$ the plane, $\\triangle AVM$ is right-angled at $A$; $\\tan\\angle VMA=\\dfrac{AV}{AM}=\\dfrac{5}{4.8}$, so $\\angle VMA\\approx46.17^{\\circ}$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "6%",
+     "zh": "$\\triangle ABC$ 外接一个半径为 $6\\sqrt{3}$ 的圆，且 $a\\cos B+b\\cos A=2c-18$，$A-B=30^{\\circ}$，$c>a$，求边长 $b$。（答案以根号表示）",
+     "en": "$\\triangle ABC$ has circumradius $6\\sqrt{3}$, and $a\\cos B+b\\cos A=2c-18$, $A-B=30^{\\circ}$, $c>a$. Find the side $b$ (in surd form)."
+    },
+    {
+     "label": "(b)",
+     "marks": "4%",
+     "zh": "如图所示，$A$、$B$ 及 $C$ 是地上三点，一旗杆垂直立在 $AV$ 处，旗杆 $AV=5$ m。现在要从 $V$ 处拉三条绳 $VB$、$VC$、$VM$，其中 $M$ 在直线 $BC$ 之间，求 $VM+VB+VC$ 的最小值，并求 $\\angle VMA$。（答案准确到小数二位）",
+     "en": "As shown, $A$, $B$, $C$ are three points on the ground and the flagpole $AV=5$ m stands vertically at $A$. Three ropes $VB$, $VC$, $VM$ are stretched from $V$, where $M$ lies on the line $BC$. Find the least value of $VM+VB+VC$, and find $\\angle VMA$. (Give answers correct to 2 decimal places.)"
+    }
+   ],
+   "figure": {
+    "src": "fig-t1-1.svg",
+    "alt": "旗杆 AV 与地面三角形 ABC，M 在 BC 上",
+    "caption": "图一：旗杆 $AV$ 竖直立于地面上的 $A$ 点，$AB=8$ m，$AC=6$ m，$BC=10$ m，$M$ 在 $BC$ 上",
+    "captionEn": "Figure 1: the flagpole $AV$ standing vertically at $A$, with $AB=8$ m, $AC=6$ m, $BC=10$ m and $M$ on $BC$"
+   }
+  },
+  {
+   "no": 2,
+   "label": "2",
+   "page": 7,
+   "section": "p2t",
+   "marks": "10%",
+   "topic": "trig-equation-bearing",
+   "topicZh": "三角方程与方位角",
+   "topicEn": "Trigonometric equations and bearings",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 把 $\\cos x-\\cos3x$ 化成 $2\\sin2x\\sin x$，就能提出公因式 $(\\sin x+1)$。(b)(i) 在 $B$ 处用余弦定理，注意 $\\angle ABC=180^{\\circ}-(145^{\\circ}-35^{\\circ})$；(ii) 比较「三角形内切圆半径」与「漩涡半径 $+$ 安全距离」。",
+   "hintEn": "(a) Turn $\\cos x-\\cos3x$ into $2\\sin2x\\sin x$ so that $(\\sin x+1)$ factors out. (b)(i) Use the cosine rule at $B$ with $\\angle ABC=180^{\\circ}-(145^{\\circ}-35^{\\circ})$; (ii) compare the inradius with the whirlpool radius plus the safety margin.",
+   "solution": [
+    {
+     "label": "(a) 化积",
+     "labelEn": "(a) Sum to product",
+     "text": "$\\cos x-\\cos3x=-2\\sin2x\\sin(-x)=2\\sin2x\\sin x$，故原方程为 $2\\sin2x\\sin x+2\\sin2x=\\sin x+1$。",
+     "textEn": "$\\cos x-\\cos3x=-2\\sin2x\\sin(-x)=2\\sin2x\\sin x$, so the equation becomes $2\\sin2x\\sin x+2\\sin2x=\\sin x+1$."
+    },
+    {
+     "label": "(a) 因式分解",
+     "labelEn": "(a) Factorise",
+     "text": "$2\\sin2x(\\sin x+1)=(\\sin x+1)\\Rightarrow(\\sin x+1)(2\\sin2x-1)=0$。",
+     "textEn": "$2\\sin2x(\\sin x+1)=\\sin x+1\\Rightarrow(\\sin x+1)(2\\sin2x-1)=0$."
+    },
+    {
+     "label": "(a) 通解",
+     "labelEn": "(a) General solution",
+     "text": "$\\sin x=-1\\Rightarrow x=2n\\pi-\\dfrac{\\pi}{2}$；$2\\sin2x=1\\Rightarrow2x=n\\pi+(-1)^{n}\\dfrac{\\pi}{6}\\Rightarrow x=\\dfrac{n\\pi}{2}+(-1)^{n}\\dfrac{\\pi}{12}$（$n\\in\\mathbb{Z}$）。",
+     "textEn": "$\\sin x=-1\\Rightarrow x=2n\\pi-\\dfrac{\\pi}{2}$; $2\\sin2x=1\\Rightarrow2x=n\\pi+(-1)^{n}\\dfrac{\\pi}{6}\\Rightarrow x=\\dfrac{n\\pi}{2}+(-1)^{n}\\dfrac{\\pi}{12}$ ($n\\in\\mathbb{Z}$)."
+    },
+    {
+     "label": "(b)(i) 夹角",
+     "labelEn": "(b)(i) The angle at $B$",
+     "text": "由 $035^{\\circ}$ 与 $145^{\\circ}$ 的方位得 $\\angle ABC=180^{\\circ}-\\left(145^{\\circ}-35^{\\circ}\\right)=70^{\\circ}$。",
+     "textEn": "The bearings $035^{\\circ}$ and $145^{\\circ}$ give $\\angle ABC=180^{\\circ}-\\left(145^{\\circ}-35^{\\circ}\\right)=70^{\\circ}$."
+    },
+    {
+     "label": "(b)(i) 余弦定理",
+     "labelEn": "(b)(i) Cosine rule",
+     "text": "$AC^{2}=50^{2}+60^{2}-2(50)(60)\\cos70^{\\circ}\\approx6100-2052.1$，故 $AC\\approx63.62$ km。",
+     "textEn": "$AC^{2}=50^{2}+60^{2}-2(50)(60)\\cos70^{\\circ}\\approx4047.9$, so $AC\\approx63.62$ km."
+    },
+    {
+     "label": "(b)(ii) 内切圆",
+     "labelEn": "(b)(ii) Inradius",
+     "text": "面积 $=\\dfrac{1}{2}(50)(60)\\sin70^{\\circ}\\approx1409.54$，半周长 $s=\\dfrac{50+60+63.62}{2}\\approx86.81$，故 $r=\\dfrac{1409.54}{86.81}\\approx16.24$。",
+     "textEn": "Area $=\\dfrac{1}{2}(50)(60)\\sin70^{\\circ}\\approx1409.54$ and $s=\\dfrac{50+60+63.62}{2}\\approx86.81$, so $r=\\dfrac{1409.54}{86.81}\\approx16.24$."
+    },
+    {
+     "label": "(b)(ii) 结论",
+     "labelEn": "(b)(ii) Conclusion",
+     "text": "三条航线到漩涡中心（取内心）的最短距离都是 $r\\approx16.24$ km，船须离开漩涡边缘 $5$ km，即距离中心 $10+5=15$ km。因 $16.24>15$，故可沿 $AB$、$BC$、$CA$ 任一直线安全航行。",
+     "textEn": "Every side is $r\\approx16.24$ km from the incentre, and the ship needs $10+5=15$ km from the centre. Since $16.24>15$, it can sail safely along $AB$, $BC$ or $CA$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "zh": "求 $\\cos x+2\\sin2x-\\cos3x=\\sin x+1$ 的一般解。",
+     "en": "Find the general solution of $\\cos x+2\\sin2x-\\cos3x=\\sin x+1$."
+    },
+    {
+     "label": "(b)",
+     "marks": "6%",
+     "zh": "一艘船自 $A$ 地往 $035^{\\circ}$ 的方向航行了 $50$ km 到 $B$ 地，休整后再往 $145^{\\circ}$ 的方向航行 $60$ km 到 $C$ 地。(i) 求 $AC$ 的距离；(ii) 若在 $\\triangle ABC$ 内形成了一个半径为 $10$ km 的漩涡，船如果要安全航行必须远离漩涡边缘至少 $5$ km，问船只还有可能分别沿着 $AB$、$BC$、$CA$ 作直线航行吗？请说出你的理由。（答案准确到小数二位）",
+     "en": "A ship sails $50$ km from $A$ on a bearing of $035^{\\circ}$ to $B$, then $60$ km on a bearing of $145^{\\circ}$ to $C$. (i) Find $AC$. (ii) A whirlpool of radius $10$ km forms inside $\\triangle ABC$; a ship must stay at least $5$ km from its edge to sail safely. Can the ship still sail in straight lines along $AB$, $BC$ and $CA$? Give your reason. (Answers correct to 2 decimal places.)"
+    }
+   ],
+   "figure": {
+    "src": "fig-t2-1.svg",
+    "alt": "船由 A 沿 035° 航行至 B，再沿 145° 航行至 C 的示意图",
+    "caption": "图：船自 $A$ 沿 $035^{\\circ}$ 航行 $50$ km 至 $B$，再沿 $145^{\\circ}$ 航行 $60$ km 至 $C$",
+    "captionEn": "Figure: the ship sails $50$ km from $A$ on a bearing of $035^{\\circ}$ to $B$, then $60$ km on $145^{\\circ}$ to $C$"
+   }
+  },
+  {
+   "no": 3,
+   "label": "3",
+   "page": 7,
+   "section": "p2g",
+   "marks": "10%",
+   "topic": "inequality-probability",
+   "topicZh": "无理不等式与概率",
+   "topicEn": "Irrational inequalities and probability",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 移项后分「$7-2x<0$」与「$7-2x\\ge0$」两种情形，后者才可平方。(b) 父亲 $O$ 型只能给 $I^{O}$；母亲 $A$ 型的基因型按 $I^{A}I^{A}$、$I^{A}I^{O}$ 等可能处理。",
+   "hintEn": "(a) Split into $7-2x<0$ and $7-2x\\ge0$; only in the second case may you square. (b) An $O$-type father can only pass $I^{O}$; the $A$-type mother is equally likely to be $I^{A}I^{A}$ or $I^{A}I^{O}$.",
+   "solution": [
+    {
+     "label": "(a) 情形一",
+     "labelEn": "(a) Case 1",
+     "text": "若 $7-2x<0$ 即 $x>\\dfrac{7}{2}$：左边 $\\ge0>$ 右边，只要 $x\\ge3$，故 $x>\\dfrac{7}{2}$ 全合。",
+     "textEn": "If $7-2x<0$, i.e. $x>\\dfrac{7}{2}$: the left side is $\\ge0$ and exceeds the right, so every $x\\ge3$ works; hence all $x>\\dfrac{7}{2}$."
+    },
+    {
+     "label": "(a) 情形二",
+     "labelEn": "(a) Case 2",
+     "text": "若 $7-2x\\ge0$ 即 $x\\le\\dfrac{7}{2}$：须 $x\\ge3$，平方得 $x-3\\ge(7-2x)^{2}=4x^{2}-28x+49$，即 $4x^{2}-29x+52\\le0$。",
+     "textEn": "If $7-2x\\ge0$, i.e. $x\\le\\dfrac{7}{2}$: need $x\\ge3$; squaring gives $x-3\\ge4x^{2}-28x+49$, i.e. $4x^{2}-29x+52\\le0$."
+    },
+    {
+     "label": "(a) 解集",
+     "labelEn": "(a) Solution set",
+     "text": "$(4x-13)(x-4)\\le0\\Rightarrow\\dfrac{13}{4}\\le x\\le4$，配上 $x\\le\\dfrac{7}{2}$ 得 $\\dfrac{13}{4}\\le x\\le\\dfrac{7}{2}$。合并两情形：$x\\ge\\dfrac{13}{4}$。",
+     "textEn": "$(4x-13)(x-4)\\le0\\Rightarrow\\dfrac{13}{4}\\le x\\le4$; with $x\\le\\dfrac{7}{2}$ this gives $\\dfrac{13}{4}\\le x\\le\\dfrac{7}{2}$. Combining the cases: $x\\ge\\dfrac{13}{4}$."
+    },
+    {
+     "label": "(b)(i) 概率",
+     "labelEn": "(b)(i) Probability",
+     "text": "父亲 $O$ 型必给 $I^{O}$。母亲为 $I^{A}I^{A}$（概率 $\\dfrac{1}{2}$）时孩子必为 $A$ 型；为 $I^{A}I^{O}$（概率 $\\dfrac{1}{2}$）时孩子 $A$ 型的概率为 $\\dfrac{1}{2}$。故 $P=\\dfrac{1}{2}+\\dfrac{1}{2}\\times\\dfrac{1}{2}=\\dfrac{3}{4}$。",
+     "textEn": "An $O$-type father always gives $I^{O}$. If the mother is $I^{A}I^{A}$ (probability $\\dfrac{1}{2}$) the child is surely $A$; if she is $I^{A}I^{O}$ (probability $\\dfrac{1}{2}$) the child is $A$ with probability $\\dfrac{1}{2}$. So $P=\\dfrac{1}{2}+\\dfrac{1}{4}=\\dfrac{3}{4}$."
+    },
+    {
+     "label": "(b)(ii) 条件概率",
+     "labelEn": "(b)(ii) Conditional probability",
+     "text": "列出父母各型的基因组合：孩子 $O$ 型的概率 $P(\\text{子}O)=\\dfrac{1}{9}\\left(1+\\dfrac{1}{2}\\times1\\times4+\\dfrac{1}{2}\\times\\dfrac{1}{2}\\times4\\right)=\\dfrac{4}{9}$；父 $O$ 型且子 $O$ 型的概率为 $\\dfrac{1}{9}\\left(1+\\dfrac{1}{2}\\times1\\times2\\right)=\\dfrac{2}{9}$。",
+     "textEn": "Listing the genotypes: $P(\\text{child }O)=\\dfrac{1}{9}\\left(1+2+1\\right)=\\dfrac{4}{9}$ and $P(\\text{father }O\\text{ and child }O)=\\dfrac{1}{9}\\left(1+1\\right)=\\dfrac{2}{9}$."
+    },
+    {
+     "label": "(b)(ii) 结论",
+     "labelEn": "(b)(ii) Conclusion",
+     "text": "$P(\\text{父}O\\mid\\text{子}O)=\\dfrac{2/9}{4/9}=\\dfrac{1}{2}$。",
+     "textEn": "$P(\\text{father }O\\mid\\text{child }O)=\\dfrac{2/9}{4/9}=\\dfrac{1}{2}$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "5%",
+     "zh": "求 $\\sqrt{x-3}+2x\\ge7$ 的解。",
+     "en": "Solve $\\sqrt{x-3}+2x\\ge7$."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "人类的血型基因有 $I^{A}$、$I^{B}$ 及 $I^{O}$ 三种，血型的表现由两个血型基因组成：$A$ 型为 $I^{A}I^{A}$ 或 $I^{A}I^{O}$，$B$ 型为 $I^{B}I^{B}$ 或 $I^{B}I^{O}$，$AB$ 型为 $I^{A}I^{B}$，$O$ 型为 $I^{O}I^{O}$；孩子的血型基因是从父母的血型基因各取一个组合而成。求：(i) 父亲的血型是 $O$ 型，母亲的血型是 $A$ 型，求孩子的血型是 $A$ 型的概率；(ii) 已知孩子的血型是 $O$ 型，求父亲的血型也是 $O$ 型的概率。",
+     "en": "Human blood genotypes are $I^{A}$, $I^{B}$, $I^{O}$: type $A$ is $I^{A}I^{A}$ or $I^{A}I^{O}$, type $B$ is $I^{B}I^{B}$ or $I^{B}I^{O}$, type $AB$ is $I^{A}I^{B}$ and type $O$ is $I^{O}I^{O}$; a child takes one gene from each parent. Find (i) the probability that the child is type $A$ given an $O$-type father and an $A$-type mother; (ii) the probability that the father is type $O$ given that the child is type $O$."
+    }
+   ],
+   "table": {
+    "head": [
+     "血型",
+     "A",
+     "B",
+     "AB",
+     "O"
+    ],
+    "rows": [
+     [
+      "基因组",
+      "$I^{A}I^{A}$ 或 $I^{A}I^{O}$",
+      "$I^{B}I^{B}$ 或 $I^{B}I^{O}$",
+      "$I^{A}I^{B}$",
+      "$I^{O}I^{O}$"
+     ]
+    ]
+   }
+  },
+  {
+   "no": 4,
+   "label": "4",
+   "page": 7,
+   "section": "p2g",
+   "marks": "10%",
+   "topic": "vectors-indices",
+   "topicZh": "向量与指数方程",
+   "topicEn": "Vectors and exponential equations",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 把 $\\overrightarrow{OA}=12a$、$\\overrightarrow{OB}=12b$ 与 $\\overrightarrow{OA}=3\\overrightarrow{OP}$ 结合，先把 $\\overrightarrow{OP}$、$\\overrightarrow{OQ}$ 写成 $a$、$b$ 的组合。(b) 令 $t=2^{x}$，把方程化成二次方程 $4t^{2}-12t+5=0$。",
+   "hintEn": "(a) Combine $\\overrightarrow{OA}=12a$, $\\overrightarrow{OB}=12b$ with $\\overrightarrow{OA}=3\\overrightarrow{OP}$ to express $\\overrightarrow{OP}$, $\\overrightarrow{OQ}$ in $a$, $b$. (b) Put $t=2^{x}$ to get the quadratic $4t^{2}-12t+5=0$.",
+   "solution": [
+    {
+     "label": "(a)(i) 位置向量",
+     "labelEn": "(a)(i) Position vectors",
+     "text": "$\\overrightarrow{OP}=\\dfrac{1}{3}\\overrightarrow{OA}=4a$，$\\overrightarrow{OQ}=\\dfrac{1}{3}\\overrightarrow{OB}=4b$，故 $\\overrightarrow{PQ}=\\overrightarrow{OQ}-\\overrightarrow{OP}=4b-4a$。",
+     "textEn": "$\\overrightarrow{OP}=\\dfrac{1}{3}\\overrightarrow{OA}=4a$ and $\\overrightarrow{OQ}=\\dfrac{1}{3}\\overrightarrow{OB}=4b$, so $\\overrightarrow{PQ}=4b-4a$."
+    },
+    {
+     "label": "(a)(ii) $\\overrightarrow{BP}$",
+     "labelEn": "(a)(ii) $\\overrightarrow{BP}$",
+     "text": "$\\overrightarrow{BP}=\\overrightarrow{BO}+\\overrightarrow{OP}=-12b+4a=4a-12b$。",
+     "textEn": "$\\overrightarrow{BP}=\\overrightarrow{BO}+\\overrightarrow{OP}=-12b+4a=4a-12b$."
+    },
+    {
+     "label": "(a)(ii) $\\overrightarrow{AX}$",
+     "labelEn": "(a)(ii) $\\overrightarrow{AX}$",
+     "text": "由 $\\overrightarrow{PB}=4\\overrightarrow{PX}$ 得 $\\overrightarrow{PX}=\\dfrac{1}{4}\\overrightarrow{PB}=-a+3b$，而 $\\overrightarrow{AP}=-8a$，故 $\\overrightarrow{AX}=\\overrightarrow{AP}+\\overrightarrow{PX}=-9a+3b=3b-9a$。",
+     "textEn": "From $\\overrightarrow{PB}=4\\overrightarrow{PX}$, $\\overrightarrow{PX}=\\dfrac{1}{4}\\overrightarrow{PB}=-a+3b$; with $\\overrightarrow{AP}=-8a$, $\\overrightarrow{AX}=-9a+3b=3b-9a$."
+    },
+    {
+     "label": "(a)(ii) $\\overrightarrow{XQ}$ 与共线",
+     "labelEn": "(a)(ii) $\\overrightarrow{XQ}$ and collinearity",
+     "text": "$\\overrightarrow{XQ}=\\overrightarrow{XA}+\\overrightarrow{AQ}=\\left(9a-3b\\right)+\\left(-12a+4b\\right)=b-3a$。因 $\\overrightarrow{AX}=3\\left(b-3a\\right)=3\\overrightarrow{XQ}$，故 $Q$、$X$、$A$ 三点共线。",
+     "textEn": "$\\overrightarrow{XQ}=\\overrightarrow{XA}+\\overrightarrow{AQ}=\\left(9a-3b\\right)+\\left(-12a+4b\\right)=b-3a$. Since $\\overrightarrow{AX}=3\\overrightarrow{XQ}$, the points $Q$, $X$, $A$ are collinear."
+    },
+    {
+     "label": "(b) 换元",
+     "labelEn": "(b) Substitute",
+     "text": "令 $t=2^{x}>0$：$4t^{2}-3\\cdot4t+5=0\\Rightarrow4t^{2}-12t+5=0\\Rightarrow(2t-1)(2t-5)=0$，$t=\\dfrac{1}{2}$ 或 $\\dfrac{5}{2}$。",
+     "textEn": "Put $t=2^{x}>0$: $4t^{2}-12t+5=0\\Rightarrow(2t-1)(2t-5)=0$, so $t=\\dfrac{1}{2}$ or $\\dfrac{5}{2}$."
+    },
+    {
+     "label": "(b) 解",
+     "labelEn": "(b) Solve",
+     "text": "$2^{x}=\\dfrac{1}{2}\\Rightarrow x=-1$；$2^{x}=\\dfrac{5}{2}\\Rightarrow x=\\log_{2}\\dfrac{5}{2}$。",
+     "textEn": "$2^{x}=\\dfrac{1}{2}\\Rightarrow x=-1$; $2^{x}=\\dfrac{5}{2}\\Rightarrow x=\\log_{2}\\dfrac{5}{2}$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "1.5%",
+     "zh": "$\\triangle OAB$ 中，$\\overrightarrow{OA}=12a$，$\\overrightarrow{OB}=12b$。$P$、$Q$ 分别是 $OA$ 及 $OB$ 上的点，使 $\\overrightarrow{OA}=3\\overrightarrow{OP}$，$\\overrightarrow{OB}=3\\overrightarrow{OQ}$。以 $a$、$b$ 表示向量 $\\overrightarrow{PQ}$。",
+     "en": "In $\\triangle OAB$, $\\overrightarrow{OA}=12a$ and $\\overrightarrow{OB}=12b$. $P$ and $Q$ lie on $OA$ and $OB$ with $\\overrightarrow{OA}=3\\overrightarrow{OP}$ and $\\overrightarrow{OB}=3\\overrightarrow{OQ}$. Express $\\overrightarrow{PQ}$ in terms of $a$ and $b$."
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "5.5%",
+     "zh": "一点 $X$ 满足 $\\overrightarrow{PB}=4\\overrightarrow{PX}$，试以 $a$、$b$ 表示向量 $\\overrightarrow{BP}$、$\\overrightarrow{AX}$ 和 $\\overrightarrow{XQ}$。据此，证明 $Q$、$X$、$A$ 三点共线。",
+     "en": "A point $X$ satisfies $\\overrightarrow{PB}=4\\overrightarrow{PX}$. Express $\\overrightarrow{BP}$, $\\overrightarrow{AX}$ and $\\overrightarrow{XQ}$ in terms of $a$ and $b$. Hence prove that $Q$, $X$, $A$ are collinear."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "若 $4^{x+1}-3\\times2^{x+2}+5=0$，求 $x$ 的值。",
+     "en": "If $4^{x+1}-3\\times2^{x+2}+5=0$, find $x$."
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "label": "5",
+   "page": 7,
+   "section": "p2g",
+   "marks": "10%",
+   "topic": "complex-factor",
+   "topicZh": "复数与因式定理",
+   "topicEn": "Complex numbers and the factor theorem",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 先把每个底数写成 $\\cos\\theta+i\\sin\\theta$（极式），再用棣美弗定理与 $\\dfrac{1}{z^{n}}=\\overline{z^{n}}$。(b)(i) 由 $f(9)=0$ 定 $a$，再用综合除法分解；(ii) 用换元 $t=x^{2}$。",
+   "hintEn": "(a) Write each base in polar form, then use de Moivre and $\\dfrac{1}{z^{n}}=\\overline{z^{n}}$. (b)(i) Use $f(9)=0$ for $a$, then synthetic division; (ii) substitute $t=x^{2}$.",
+   "solution": [
+    {
+     "label": "(a) 证明",
+     "labelEn": "(a) Prove",
+     "text": "$z^{n}+\\dfrac{1}{z^{n}}=\\left(\\cos n\\theta+i\\sin n\\theta\\right)+\\left(\\cos n\\theta-i\\sin n\\theta\\right)=2\\cos n\\theta$。",
+     "textEn": "$z^{n}+\\dfrac{1}{z^{n}}=\\left(\\cos n\\theta+i\\sin n\\theta\\right)+\\left(\\cos n\\theta-i\\sin n\\theta\\right)=2\\cos n\\theta$."
+    },
+    {
+     "label": "(a) 化极式",
+     "labelEn": "(a) Polar form",
+     "text": "$\\dfrac{1}{\\sqrt{2}}-\\dfrac{i}{\\sqrt{2}}=\\text{cis}\\left(-45^{\\circ}\\right)$；$\\dfrac{\\sqrt{3}}{2}-\\dfrac{i}{2}=\\text{cis}\\left(-30^{\\circ}\\right)$；$\\dfrac{\\sqrt{2}}{1-i}=\\text{cis}\\,45^{\\circ}$；$-\\dfrac{2}{\\sqrt{3}+i}=\\text{cis}\\,150^{\\circ}$。",
+     "textEn": "$\\dfrac{1}{\\sqrt{2}}-\\dfrac{i}{\\sqrt{2}}=\\text{cis}\\left(-45^{\\circ}\\right)$, $\\dfrac{\\sqrt{3}}{2}-\\dfrac{i}{2}=\\text{cis}\\left(-30^{\\circ}\\right)$, $\\dfrac{\\sqrt{2}}{1-i}=\\text{cis}\\,45^{\\circ}$, $-\\dfrac{2}{\\sqrt{3}+i}=\\text{cis}\\,150^{\\circ}$."
+    },
+    {
+     "label": "(a) 求值",
+     "labelEn": "(a) Evaluate",
+     "text": "原式 $=2\\cos\\left(-45^{\\circ}\\times100\\right)+2\\cos\\left(-30^{\\circ}\\times50\\right)=2\\cos\\left(-180^{\\circ}\\right)+2\\cos\\left(300^{\\circ}\\right)=-2+1=-1$。",
+     "textEn": "The expression is $2\\cos\\left(-4500^{\\circ}\\right)+2\\cos\\left(-1500^{\\circ}\\right)=2\\cos\\left(-180^{\\circ}\\right)+2\\cos\\left(300^{\\circ}\\right)=-2+1=-1$."
+    },
+    {
+     "label": "(b)(i) 求 $a$",
+     "labelEn": "(b)(i) Find $a$",
+     "text": "$f(9)=4(729)-41(81)+9a-9=0\\Rightarrow9a=414\\Rightarrow a=46$。综合除法：$f(x)=(x-9)\\left(4x^{2}-5x+1\\right)=(x-9)(4x-1)(x-1)$。",
+     "textEn": "$f(9)=4(729)-41(81)+9a-9=0\\Rightarrow9a=414\\Rightarrow a=46$. By synthetic division, $f(x)=(x-9)\\left(4x^{2}-5x+1\\right)=(x-9)(4x-1)(x-1)$."
+    },
+    {
+     "label": "(b)(ii) 换元",
+     "labelEn": "(b)(ii) Substitute",
+     "text": "令 $t=x^{2}$：$9t^{3}-46t^{2}+41t-4=0$，观察 $t=1$ 为根，得 $(t-1)\\left(9t^{2}-37t+4\\right)=0$，即 $(t-1)(9t-1)(t-4)=0$。",
+     "textEn": "Put $t=x^{2}$: $9t^{3}-46t^{2}+41t-4=0$; since $t=1$ is a root, $(t-1)\\left(9t^{2}-37t+4\\right)=0$, i.e. $(t-1)(9t-1)(t-4)=0$."
+    },
+    {
+     "label": "(b)(ii) 解",
+     "labelEn": "(b)(ii) Solve",
+     "text": "$x^{2}=1$、$\\dfrac{1}{9}$、$4$，故 $x=\\pm1$、$\\pm\\dfrac{1}{3}$、$\\pm2$。",
+     "textEn": "$x^{2}=1$, $\\dfrac{1}{9}$ or $4$, so $x=\\pm1$, $\\pm\\dfrac{1}{3}$, $\\pm2$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "zh": "已知 $z=\\cos\\theta+i\\sin\\theta$，证明 $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$，其中 $n\\in\\mathbb{N}$。据此或用其他方法化简 $\\left(\\dfrac{1}{\\sqrt{2}}-\\dfrac{i}{\\sqrt{2}}\\right)^{100}+\\left(\\dfrac{\\sqrt{3}}{2}-\\dfrac{i}{2}\\right)^{50}+\\left(\\dfrac{\\sqrt{2}}{1-i}\\right)^{100}+\\left(-\\dfrac{2}{\\sqrt{3}+i}\\right)^{50}$。",
+     "en": "Given $z=\\cos\\theta+i\\sin\\theta$, prove that $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$ for $n\\in\\mathbb{N}$. Hence, or otherwise, simplify $\\left(\\dfrac{1}{\\sqrt{2}}-\\dfrac{i}{\\sqrt{2}}\\right)^{100}+\\left(\\dfrac{\\sqrt{3}}{2}-\\dfrac{i}{2}\\right)^{50}+\\left(\\dfrac{\\sqrt{2}}{1-i}\\right)^{100}+\\left(-\\dfrac{2}{\\sqrt{3}+i}\\right)^{50}$."
+    },
+    {
+     "label": "(b)(i)",
+     "marks": "2%",
+     "zh": "已知 $x-9$ 是 $f(x)=4x^{3}-41x^{2}+ax-9$ 的一个因式。求 $a$ 的值，并因式分解 $f(x)$。",
+     "en": "$x-9$ is a factor of $f(x)=4x^{3}-41x^{2}+ax-9$. Find $a$ and factorise $f(x)$ completely."
+    },
+    {
+     "label": "(b)(ii)",
+     "marks": "4%",
+     "zh": "据此或用其他方法求 $9x^{6}-46x^{4}+41x^{2}-4=0$ 的解。",
+     "en": "Hence, or otherwise, solve $9x^{6}-46x^{4}+41x^{2}-4=0$."
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "label": "6",
+   "page": 8,
+   "section": "p2g",
+   "marks": "10%",
+   "topic": "range-induction",
+   "topicZh": "函数值域与数学归纳法",
+   "topicEn": "Range of a function and mathematical induction",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 把 $y=\\dfrac{x^{2}-3x+1}{2x^{2}-3x+9}$ 整理成关于 $x$ 的二次方程，用 $\\Delta\\ge0$ 求 $y$ 的范围。(b) 归纳步里要用题目给的不等式 $\\dfrac{1}{n^{2}}<\\dfrac{1}{n-1}-\\dfrac{1}{n}$ 把新添的项放大。",
+   "hintEn": "(a) Rearrange $y=\\dfrac{x^{2}-3x+1}{2x^{2}-3x+9}$ into a quadratic in $x$ and use $\\Delta\\ge0$. (b) In the inductive step use the given inequality $\\dfrac{1}{n^{2}}<\\dfrac{1}{n-1}-\\dfrac{1}{n}$ to bound the new term.",
+   "solution": [
+    {
+     "label": "(a) 整理",
+     "labelEn": "(a) Rearrange",
+     "text": "$2yx^{2}-3yx+9y=x^{2}-3x+1\\Rightarrow(2y-1)x^{2}+(3-3y)x+(9y-1)=0$。",
+     "textEn": "$2yx^{2}-3yx+9y=x^{2}-3x+1\\Rightarrow(2y-1)x^{2}+(3-3y)x+(9y-1)=0$."
+    },
+    {
+     "label": "(a) 判别式",
+     "labelEn": "(a) Discriminant",
+     "text": "$\\Delta=(3-3y)^{2}-4(2y-1)(9y-1)\\ge0\\Rightarrow-63y^{2}+26y+5\\ge0\\Rightarrow63y^{2}-26y-5\\le0$。",
+     "textEn": "$\\Delta=(3-3y)^{2}-4(2y-1)(9y-1)\\ge0\\Rightarrow-63y^{2}+26y+5\\ge0\\Rightarrow63y^{2}-26y-5\\le0$."
+    },
+    {
+     "label": "(a) 值域",
+     "labelEn": "(a) Range",
+     "text": "$(7y+1)(9y-5)\\le0\\Rightarrow-\\dfrac{1}{7}\\le y\\le\\dfrac{5}{9}$（$y=\\dfrac{1}{2}$ 时也成立），故值域为 $\\left[-\\dfrac{1}{7},\\dfrac{5}{9}\\right]$。",
+     "textEn": "$(7y+1)(9y-5)\\le0\\Rightarrow-\\dfrac{1}{7}\\le y\\le\\dfrac{5}{9}$ (also valid for $y=\\dfrac{1}{2}$), so the range is $\\left[-\\dfrac{1}{7},\\dfrac{5}{9}\\right]$."
+    },
+    {
+     "label": "(b) 奠基",
+     "labelEn": "(b) Base case",
+     "text": "$n=2$：左边 $1+\\dfrac{1}{4}=\\dfrac{5}{4}<\\dfrac{3}{2}=2-\\dfrac{1}{2}$，成立。",
+     "textEn": "$n=2$: left $=1+\\dfrac{1}{4}=\\dfrac{5}{4}<\\dfrac{3}{2}=2-\\dfrac{1}{2}$, true."
+    },
+    {
+     "label": "(b) 归纳",
+     "labelEn": "(b) Inductive step",
+     "text": "设 $n=k$ 成立。则 $n=k+1$ 时左边 $<2-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^{2}}<2-\\dfrac{1}{k}+\\dfrac{1}{k}-\\dfrac{1}{k+1}=2-\\dfrac{1}{k+1}$（末步用题给不等式）。",
+     "textEn": "Assume the case $n=k$. For $n=k+1$ the left side is $<2-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^{2}}<2-\\dfrac{1}{k}+\\dfrac{1}{k}-\\dfrac{1}{k+1}=2-\\dfrac{1}{k+1}$, using the given inequality."
+    },
+    {
+     "label": "(b) 结论",
+     "labelEn": "(b) Conclusion",
+     "text": "由数学归纳法，对任意 $n\\ge2$ 的不等式都成立。",
+     "textEn": "By induction the inequality holds for all $n\\ge2$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "zh": "求 $f(x)=\\dfrac{x^{2}-3x+1}{2x^{2}-3x+9}$ 的值域。",
+     "en": "Find the range of $f(x)=\\dfrac{x^{2}-3x+1}{2x^{2}-3x+9}$."
+    },
+    {
+     "label": "(b)",
+     "marks": "6%",
+     "zh": "已知 $n\\ge2$ 时，$\\dfrac{1}{n^{2}}<\\dfrac{1}{n-1}-\\dfrac{1}{n}$。应用数学归纳法证明 $1+\\dfrac{1}{2^{2}}+\\dfrac{1}{3^{2}}+\\dots+\\dfrac{1}{n^{2}}<2-\\dfrac{1}{n}$，其中 $n\\ge2$。",
+     "en": "For $n\\ge2$, $\\dfrac{1}{n^{2}}<\\dfrac{1}{n-1}-\\dfrac{1}{n}$. Use mathematical induction to prove that $1+\\dfrac{1}{2^{2}}+\\dfrac{1}{3^{2}}+\\dots+\\dfrac{1}{n^{2}}<2-\\dfrac{1}{n}$ for $n\\ge2$."
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "label": "7",
+   "page": 8,
+   "section": "p2c",
+   "marks": "10%",
+   "topic": "parabola-normal",
+   "topicZh": "抛物线与法线",
+   "topicEn": "Parabola and normals",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 消去参数 $t$ 得标准式，再读 $4p$。(ii) 焦点弦所在直线过焦点，用韦达定理得 $t_{1}t_{2}$。(b) 设切点 $\\left(2t,\\dfrac{2}{t}\\right)$，法线过 $(4,4)$ 建立关于 $t$ 的方程。",
+   "hintEn": "(a) Eliminate $t$ for the standard form and read off $4p$. (ii) A focal chord passes through the focus; Vieta gives $t_{1}t_{2}$. (b) Take the tangent point $\\left(2t,\\dfrac{2}{t}\\right)$ and impose that the normal passes through $(4,4)$.",
+   "solution": [
+    {
+     "label": "(a)(i) 消参",
+     "labelEn": "(a)(i) Eliminate $t$",
+     "text": "$t=\\dfrac{y-2}{\\sqrt{8}}$，代入 $x=t^{2}-3$ 得 $(y-2)^{2}=8(x+3)$，是开口向右的抛物线。",
+     "textEn": "$t=\\dfrac{y-2}{\\sqrt{8}}$; substituting into $x=t^{2}-3$ gives $(y-2)^{2}=8(x+3)$, a parabola opening to the right."
+    },
+    {
+     "label": "(a)(i) 焦点",
+     "labelEn": "(a)(i) Focus",
+     "text": "$4p=8\\Rightarrow p=2$，顶点 $(-3,2)$，故焦点为 $(-1,2)$。",
+     "textEn": "$4p=8\\Rightarrow p=2$ with vertex $(-3,2)$, so the focus is $(-1,2)$."
+    },
+    {
+     "label": "(a)(ii) 焦点弦",
+     "labelEn": "(a)(ii) Focal chord",
+     "text": "令 $X=x+3$、$Y=y-2$，则 $Y^{2}=8X$，参数点 $\\left(t^{2},\\sqrt{8}t\\right)$，焦点 $(2,0)$。过焦点的直线 $X=mY+2$ 代入得 $t^{2}-m\\sqrt{8}\\,t-2=0$，故 $t_{1}t_{2}=-2$。",
+     "textEn": "Put $X=x+3$, $Y=y-2$: $Y^{2}=8X$ with parametric point $\\left(t^{2},\\sqrt{8}t\\right)$ and focus $(2,0)$. The line $X=mY+2$ through the focus gives $t^{2}-m\\sqrt{8}\\,t-2=0$, so $t_{1}t_{2}=-2$."
+    },
+    {
+     "label": "(a)(ii) 结论",
+     "labelEn": "(a)(ii) Conclusion",
+     "text": "$y_{A}=\\sqrt{8}a+2$、$y_{B}=\\sqrt{8}b+2$ 说明参数为 $a$、$b$，故 $ab=-2$，得证。",
+     "textEn": "$y_{A}=\\sqrt{8}a+2$ and $y_{B}=\\sqrt{8}b+2$ show the parameters are $a$ and $b$, hence $ab=-2$, as required."
+    },
+    {
+     "label": "(b) 切点与斜率",
+     "labelEn": "(b) Point and slope",
+     "text": "$xy=4$ 上切点设为 $\\left(2t,\\dfrac{2}{t}\\right)$，$\\dfrac{dy}{dx}=-\\dfrac{4}{x^{2}}=-\\dfrac{1}{t^{2}}$，故法线斜率为 $t^{2}$。",
+     "textEn": "Write the tangent point as $\\left(2t,\\dfrac{2}{t}\\right)$; $\\dfrac{dy}{dx}=-\\dfrac{4}{x^{2}}=-\\dfrac{1}{t^{2}}$, so the normal has slope $t^{2}$."
+    },
+    {
+     "label": "(b) 法线",
+     "labelEn": "(b) Normal",
+     "text": "法线 $y-\\dfrac{2}{t}=t^{2}(x-2t)$ 过 $(4,4)$：$4-\\dfrac{2}{t}=t^{2}(4-2t)\\Rightarrow t^{4}-2t^{3}+2t-1=0\\Rightarrow(t-1)(t+1)\\left(t^{2}-2t+2\\right)=0$，故 $t=\\pm1$。",
+     "textEn": "The normal $y-\\dfrac{2}{t}=t^{2}(x-2t)$ passes through $(4,4)$: $4-\\dfrac{2}{t}=t^{2}(4-2t)\\Rightarrow t^{4}-2t^{3}+2t-1=0\\Rightarrow(t-1)(t+1)\\left(t^{2}-2t+2\\right)=0$, so $t=\\pm1$."
+    },
+    {
+     "label": "(b) 结论",
+     "labelEn": "(b) Conclusion",
+     "text": "两种情形斜率都是 $1$，法线方程为 $y-4=1\\cdot(x-4)$，即 $y=x$。",
+     "textEn": "Both give slope $1$, so the normal is $y-4=1\\cdot(x-4)$, i.e. $y=x$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "2.5%",
+     "zh": "一圆锥曲线的参数方程为 $\\begin{cases}x=t^{2}-3\\\\ y=\\sqrt{8}\\,t+2\\end{cases}$，其中 $t$ 是参数。判断其为何种曲线，并求其焦点。",
+     "en": "A conic has parametric equations $x=t^{2}-3$, $y=\\sqrt{8}\\,t+2$ with parameter $t$. Identify the curve and find its focus."
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "2.5%",
+     "zh": "$AB$ 是曲线的焦弦，且 $y_{A}=\\sqrt{8}a+2$，$y_{B}=\\sqrt{8}b+2$，证明 $ab=-2$。",
+     "en": "$AB$ is a focal chord of the curve with $y_{A}=\\sqrt{8}a+2$ and $y_{B}=\\sqrt{8}b+2$. Prove that $ab=-2$."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "求过点 $(4,4)$ 且是 $xy=4$ 的法线方程式。",
+     "en": "Find the equation of the normal to $xy=4$ that passes through $(4,4)$."
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "label": "8",
+   "page": 8,
+   "section": "p2c",
+   "marks": "10%",
+   "topic": "tangent-circle",
+   "topicZh": "椭圆切线与两圆正交",
+   "topicEn": "Tangents to an ellipse and orthogonal circles",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 用「切点式」$2ax+7by=30$，代入 $(6,3)$ 得 $a$、$b$ 的线性关系，再与椭圆方程联立。(b) 设一般式 $x^{2}+y^{2}+2gx+2fy+c=0$，用「过点、圆心在线上、正交」列三个方程。",
+   "hintEn": "(a) Use the tangent form $2ax+7by=30$ at $(a,b)$, put in $(6,3)$ for a linear relation and solve with the ellipse. (b) Write $x^{2}+y^{2}+2gx+2fy+c=0$ and use the point, the centre condition and orthogonality.",
+   "solution": [
+    {
+     "label": "(a) 切线式",
+     "labelEn": "(a) Tangent",
+     "text": "设切点 $(a,b)$，切线为 $2ax+7by=30$，过 $(6,3)$ 得 $12a+21b=30$，即 $4a+7b=10$。",
+     "textEn": "At the tangent point $(a,b)$ the tangent is $2ax+7by=30$; through $(6,3)$: $12a+21b=30$, i.e. $4a+7b=10$."
+    },
+    {
+     "label": "(a) 联立",
+     "labelEn": "(a) Solve",
+     "text": "由 $4a=10-7b$ 代入 $2a^{2}+7b^{2}=30$：$105b^{2}-140b-140=0\\Rightarrow3b^{2}-4b-4=0\\Rightarrow b=2$ 或 $-\\dfrac{2}{3}$。",
+     "textEn": "Substituting $4a=10-7b$ into $2a^{2}+7b^{2}=30$: $105b^{2}-140b-140=0\\Rightarrow3b^{2}-4b-4=0\\Rightarrow b=2$ or $-\\dfrac{2}{3}$."
+    },
+    {
+     "label": "(a) 交点",
+     "labelEn": "(a) Points of contact",
+     "text": "$b=2$ 时 $a=-1$；$b=-\\dfrac{2}{3}$ 时 $a=\\dfrac{11}{3}$。故切点为 $(-1,2)$ 与 $\\left(\\dfrac{11}{3},-\\dfrac{2}{3}\\right)$。",
+     "textEn": "$b=2$ gives $a=-1$; $b=-\\dfrac{2}{3}$ gives $a=\\dfrac{11}{3}$. The points of contact are $(-1,2)$ and $\\left(\\dfrac{11}{3},-\\dfrac{2}{3}\\right)$."
+    },
+    {
+     "label": "(b) 设圆",
+     "labelEn": "(b) Set up",
+     "text": "设圆 $x^{2}+y^{2}+2gx+2fy+c=0$。过 $(1,-2)$：$2g-4f+c=-5$；圆心 $(-g,-f)$ 在 $x-2y+5=0$ 上：$-g+2f=-5$。",
+     "textEn": "Let the circle be $x^{2}+y^{2}+2gx+2fy+c=0$. Through $(1,-2)$: $2g-4f+c=-5$; its centre $(-g,-f)$ lies on $x-2y+5=0$: $-g+2f=-5$."
+    },
+    {
+     "label": "(b) 正交",
+     "labelEn": "(b) Orthogonality",
+     "text": "已知圆 $x^{2}+y^{2}-6x+2y-5=0$ 的圆心 $(3,-1)$、半径平方 $15$。正交条件 $d^{2}=r^{2}+15$，其中 $d^{2}=(g+3)^{2}+(f-1)^{2}$，$r^{2}=g^{2}+f^{2}-c$，整理得 $-6g+2f-c=-5$。",
+     "textEn": "The given circle $x^{2}+y^{2}-6x+2y-5=0$ has centre $(3,-1)$ and $r^{2}=15$. Orthogonality $d^{2}=r^{2}+15$ with $d^{2}=(g+3)^{2}+(f-1)^{2}$ and $r^{2}=g^{2}+f^{2}-c$ simplifies to $-6g+2f-c=-5$."
+    },
+    {
+     "label": "(b) 解",
+     "labelEn": "(b) Solve",
+     "text": "解得 $g=3$，$f=-1$，$c=-15$，故圆的方程为 $x^{2}+y^{2}+6x-2y-15=0$。",
+     "textEn": "Solving gives $g=3$, $f=-1$, $c=-15$, so the circle is $x^{2}+y^{2}+6x-2y-15=0$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "6%",
+     "zh": "一直线经过点 $(6,3)$ 且与椭圆 $2x^{2}+7y^{2}=30$ 相切，求它们的交点。",
+     "en": "A line through $(6,3)$ is tangent to the ellipse $2x^{2}+7y^{2}=30$. Find their points of contact."
+    },
+    {
+     "label": "(b)",
+     "marks": "4%",
+     "zh": "一圆过点 $(1,-2)$ 且其圆心落在 $x-2y+5=0$ 上，此圆也与圆 $x^{2}+y^{2}-6x+2y-5=0$ 正交，求此圆的方程式。",
+     "en": "A circle passes through $(1,-2)$, has its centre on $x-2y+5=0$ and is orthogonal to $x^{2}+y^{2}-6x+2y-5=0$. Find its equation."
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "label": "9",
+   "page": 8,
+   "section": "p2d",
+   "marks": "10%",
+   "topic": "ode-integration",
+   "topicZh": "二阶微分方程与定积分",
+   "topicEn": "A second-order ODE and a definite integral",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 先求 $y'$、$y''$，把 $e^{3x}\\sin2x$、$e^{3x}\\cos2x$ 当作两个独立的「基」，比较系数。(b) 用分部积分，取 $u=\\cot^{-1}x$。",
+   "hintEn": "(a) Compute $y'$, $y''$ and compare the coefficients of $e^{3x}\\sin2x$ and $e^{3x}\\cos2x$. (b) Integrate by parts with $u=\\cot^{-1}x$.",
+   "solution": [
+    {
+     "label": "(a) 求导",
+     "labelEn": "(a) Differentiate",
+     "text": "$y'=3e^{3x}\\cos2x-2e^{3x}\\sin2x=3y-2e^{3x}\\sin2x$；再求导 $y''=3y'-2\\left(3e^{3x}\\sin2x+2e^{3x}\\cos2x\\right)=3y'-6\\left(y'-3y\\right)-4y$。",
+     "textEn": "$y'=3e^{3x}\\cos2x-2e^{3x}\\sin2x=3y-2e^{3x}\\sin2x$; differentiating again, $y''=3y'-2\\left(3e^{3x}\\sin2x+2e^{3x}\\cos2x\\right)=3y'-6\\left(y'-3y\\right)-4y$."
+    },
+    {
+     "label": "(a) 整理",
+     "labelEn": "(a) Tidy up",
+     "text": "$y''-6y'+13y=0$，与 $y''+ay'+by=0$ 比较得 $a=-6$，$b=13$。",
+     "textEn": "$y''-6y'+13y=0$; comparing with $y''+ay'+by=0$ gives $a=-6$, $b=13$."
+    },
+    {
+     "label": "(b) 分部积分",
+     "labelEn": "(b) By parts",
+     "text": "取 $u=\\cot^{-1}x$、$dv=2x\\,dx$，则 $du=-\\dfrac{dx}{1+x^{2}}$、$v=x^{2}$：$\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx=\\left[x^{2}\\cot^{-1}x\\right]_{-1}^{1}+\\int_{-1}^{1}\\dfrac{x^{2}}{1+x^{2}}dx$。",
+     "textEn": "With $u=\\cot^{-1}x$, $dv=2x\\,dx$: $du=-\\dfrac{dx}{1+x^{2}}$, $v=x^{2}$, so $\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx=\\left[x^{2}\\cot^{-1}x\\right]_{-1}^{1}+\\int_{-1}^{1}\\dfrac{x^{2}}{1+x^{2}}dx$."
+    },
+    {
+     "label": "(b) 计算",
+     "labelEn": "(b) Evaluate",
+     "text": "$=\\left(\\dfrac{\\pi}{4}-\\dfrac{3\\pi}{4}\\right)+\\left[x-\\tan^{-1}x\\right]_{-1}^{1}=-\\dfrac{\\pi}{2}+\\left(2-\\dfrac{\\pi}{2}\\right)=2-\\pi$。",
+     "textEn": "$=\\left(\\dfrac{\\pi}{4}-\\dfrac{3\\pi}{4}\\right)+\\left[x-\\tan^{-1}x\\right]_{-1}^{1}=-\\dfrac{\\pi}{2}+\\left(2-\\dfrac{\\pi}{2}\\right)=2-\\pi$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "5%",
+     "zh": "已知 $y=e^{3x}\\cos2x$，且 $y''+ay'+by=0$，求常数 $a,b$ 的值。",
+     "en": "Given $y=e^{3x}\\cos2x$ satisfies $y''+ay'+by=0$, find the constants $a$ and $b$."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "求 $\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx$。",
+     "en": "Evaluate $\\displaystyle\\int_{-1}^{1}2x\\cot^{-1}x\\,dx$."
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "label": "10",
+   "page": 8,
+   "section": "p2d",
+   "marks": "10%",
+   "topic": "simpson-inverse",
+   "topicZh": "辛普森法与反函数求导",
+   "topicEn": "Simpson's rule and differentiating an inverse function",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) $[9.5,12.5]$ 分 $6$ 等分，$h=0.5$，列 $y$ 值表后用 $A\\approx\\dfrac{h}{3}\\left[y_{0}+4\\left(y_{1}+y_{3}+y_{5}\\right)+2\\left(y_{2}+y_{4}\\right)+y_{6}\\right]$，注意 $\\sin x$ 在该区间为负，面积取绝对值。(b) 把 $f(\\tan^{-1}2x)=\\dfrac{x}{\\sqrt{1+4x^{2}}}$ 两边对 $x$ 求导，再令 $\\tan^{-1}2x=0$。",
+   "hintEn": "(a) With $6$ subintervals on $[9.5,12.5]$, $h=0.5$; tabulate $y$ and apply Simpson's rule, noting $\\sin x<0$ there so take the absolute value. (b) Differentiate $f(\\tan^{-1}2x)=\\dfrac{x}{\\sqrt{1+4x^{2}}}$ and put $\\tan^{-1}2x=0$.",
+   "solution": [
+    {
+     "label": "(a) 列表",
+     "labelEn": "(a) Tabulate",
+     "text": "$y=\\sqrt{x-4}\\sin x$：$x=9.5,10,10.5,11,11.5,12,12.5$ 时 $y\\approx-0.1762,-1.3326,-2.2428,-2.6457,-2.3975,-1.5177,-0.1934$。",
+     "textEn": "For $y=\\sqrt{x-4}\\sin x$ at $x=9.5,10,10.5,11,11.5,12,12.5$: $y\\approx-0.1762,-1.3326,-2.2428,-2.6457,-2.3975,-1.5177,-0.1934$."
+    },
+    {
+     "label": "(a) 辛普森",
+     "labelEn": "(a) Simpson",
+     "text": "$A\\approx\\left|\\dfrac{0.5}{3}\\left[-0.1762+4(-1.3326-2.6457-1.5177)+2(-2.2428-2.3975)-0.1934\\right]\\right|\\approx5.272$。",
+     "textEn": "$A\\approx\\left|\\dfrac{0.5}{3}\\left[-0.1762+4(-1.3326-2.6457-1.5177)+2(-2.2428-2.3975)-0.1934\\right]\\right|\\approx5.272$."
+    },
+    {
+     "label": "(a) 说明",
+     "labelEn": "(a) Note",
+     "text": "原卷被积函数印作 $y=\\sqrt{x-4}\\sin x$（根号只含 $x-4$），故 $\\sin x$ 在 $[9.5,12.5]$ 上为负，所求面积为积分的绝对值。",
+     "textEn": "The integrand is printed as $y=\\sqrt{x-4}\\sin x$ (the root covers only $x-4$), so $\\sin x<0$ on $[9.5,12.5]$ and the area is the absolute value of the integral."
+    },
+    {
+     "label": "(b) 求导",
+     "labelEn": "(b) Differentiate",
+     "text": "两边对 $x$ 求导：$f'(\\tan^{-1}2x)\\cdot\\dfrac{2}{1+4x^{2}}=\\dfrac{\\sqrt{1+4x^{2}}-\\dfrac{4x^{2}}{\\sqrt{1+4x^{2}}}}{1+4x^{2}}=\\dfrac{1}{(1+4x^{2})^{3/2}}$。",
+     "textEn": "Differentiating: $f'(\\tan^{-1}2x)\\cdot\\dfrac{2}{1+4x^{2}}=\\dfrac{1}{(1+4x^{2})^{3/2}}$."
+    },
+    {
+     "label": "(b) 代值",
+     "labelEn": "(b) Substitute",
+     "text": "故 $f'(\\tan^{-1}2x)=\\dfrac{1}{2\\sqrt{1+4x^{2}}}$。令 $\\tan^{-1}2x=0\\Rightarrow x=0$，得 $f'(0)=\\dfrac{1}{2\\sqrt{1}}=\\dfrac{1}{2}$。",
+     "textEn": "So $f'(\\tan^{-1}2x)=\\dfrac{1}{2\\sqrt{1+4x^{2}}}$. With $\\tan^{-1}2x=0$ giving $x=0$, $f'(0)=\\dfrac{1}{2}$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "6%",
+     "zh": "把 $[9.5,12.5]$ 分成 $6$ 等分，用辛普森法求 $y=\\sqrt{x-4}\\sin x$ 与 $x$ 轴及 $x=9.5$、$x=12.5$ 所围成的面积。（答案准确到小数 $3$ 位）",
+     "en": "Divide $[9.5,12.5]$ into $6$ equal subintervals and use Simpson's rule to find the area bounded by $y=\\sqrt{x-4}\\sin x$, the $x$-axis and the lines $x=9.5$, $x=12.5$. (Correct to 3 decimal places.)"
+    },
+    {
+     "label": "(b)",
+     "marks": "4%",
+     "zh": "已知 $f(\\tan^{-1}2x)=\\dfrac{x}{\\sqrt{1+4x^{2}}}$，求 $f'(0)$。",
+     "en": "Given $f(\\tan^{-1}2x)=\\dfrac{x}{\\sqrt{1+4x^{2}}}$, find $f'(0)$."
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "label": "11",
+   "page": 8,
+   "section": "p2d",
+   "marks": "10%",
+   "topic": "optimisation-linear-ode",
+   "topicZh": "最优化与一阶线性微分方程",
+   "topicEn": "Optimisation and a first-order linear ODE",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 用「材料一定」即表面积 $S$ 固定，把 $h$ 用 $r$ 表示后代入 $V$，再对 $r$ 求导。(b) 先把方程写成 $\\dfrac{dy}{dx}-\\dfrac{3}{x}y=4x^{4}e^{x^{2}}$，积分因子为 $x^{-3}$。",
+   "hintEn": "(a) Fix the surface area $S$, express $h$ in terms of $r$, substitute into $V$ and differentiate. (b) Write the ODE as $\\dfrac{dy}{dx}-\\dfrac{3}{x}y=4x^{4}e^{x^{2}}$; the integrating factor is $x^{-3}$.",
+   "solution": [
+    {
+     "label": "(a) 消 $h$",
+     "labelEn": "(a) Eliminate $h$",
+     "text": "由 $S=2\\pi r^{2}+2\\pi rh$ 得 $h=\\dfrac{S-2\\pi r^{2}}{2\\pi r}$，故 $V=\\pi r^{2}h=\\dfrac{Sr}{2}-\\pi r^{3}$。",
+     "textEn": "From $S=2\\pi r^{2}+2\\pi rh$, $h=\\dfrac{S-2\\pi r^{2}}{2\\pi r}$, so $V=\\dfrac{Sr}{2}-\\pi r^{3}$."
+    },
+    {
+     "label": "(a) 求极值",
+     "labelEn": "(a) Optimise",
+     "text": "$\\dfrac{dV}{dr}=\\dfrac{S}{2}-3\\pi r^{2}=0\\Rightarrow S=6\\pi r^{2}$；又 $\\dfrac{d^{2}V}{dr^{2}}=-6\\pi r<0$，故为最大。",
+     "textEn": "$\\dfrac{dV}{dr}=\\dfrac{S}{2}-3\\pi r^{2}=0\\Rightarrow S=6\\pi r^{2}$; since $\\dfrac{d^{2}V}{dr^{2}}=-6\\pi r<0$ it is a maximum."
+    },
+    {
+     "label": "(a) 比值",
+     "labelEn": "(a) The ratio",
+     "text": "代回 $h=\\dfrac{6\\pi r^{2}-2\\pi r^{2}}{2\\pi r}=2r$，故 $\\dfrac{h}{r}=2$。",
+     "textEn": "Then $h=\\dfrac{6\\pi r^{2}-2\\pi r^{2}}{2\\pi r}=2r$, so $\\dfrac{h}{r}=2$."
+    },
+    {
+     "label": "(b) 积分因子",
+     "labelEn": "(b) Integrating factor",
+     "text": "$\\dfrac{dy}{dx}-\\dfrac{3}{x}y=4x^{4}e^{x^{2}}$，$\\mu=e^{\\int-\\frac{3}{x}dx}=x^{-3}$。两边乘 $x^{-3}$：$\\left(\\dfrac{y}{x^{3}}\\right)'=4xe^{x^{2}}$。",
+     "textEn": "For $\\dfrac{dy}{dx}-\\dfrac{3}{x}y=4x^{4}e^{x^{2}}$, $\\mu=x^{-3}$. Multiplying: $\\left(\\dfrac{y}{x^{3}}\\right)'=4xe^{x^{2}}$."
+    },
+    {
+     "label": "(b) 积分",
+     "labelEn": "(b) Integrate",
+     "text": "$\\dfrac{y}{x^{3}}=2e^{x^{2}}+C\\Rightarrow y=2x^{3}e^{x^{2}}+Cx^{3}$。",
+     "textEn": "$\\dfrac{y}{x^{3}}=2e^{x^{2}}+C\\Rightarrow y=2x^{3}e^{x^{2}}+Cx^{3}$."
+    },
+    {
+     "label": "(b) 特解",
+     "labelEn": "(b) Particular solution",
+     "text": "由 $y(1)=2e+3$：$2e+C=2e+3\\Rightarrow C=3$，故 $y=2x^{3}e^{x^{2}}+3x^{3}$。",
+     "textEn": "From $y(1)=2e+3$: $2e+C=2e+3\\Rightarrow C=3$, so $y=2x^{3}e^{x^{2}}+3x^{3}$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "5%",
+     "zh": "若圆柱体的高为 $h$，半径是 $r$，问 $\\dfrac{h}{r}$ 是多少时，可用同样多的材料做出有盖圆柱体的最大体积？（$V=\\pi r^{2}h$，$S=2\\pi r^{2}+2\\pi rh$）",
+     "en": "A closed cylinder has height $h$ and radius $r$. For a fixed amount of material, what value of $\\dfrac{h}{r}$ gives the greatest volume? ($V=\\pi r^{2}h$, $S=2\\pi r^{2}+2\\pi rh$)"
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "若 $\\dfrac{dy}{dx}-\\dfrac{3y}{x}=4x^{4}e^{x^{2}}$，且 $y(1)=2e+3$，求其特解。",
+     "en": "If $\\dfrac{dy}{dx}-\\dfrac{3y}{x}=4x^{4}e^{x^{2}}$ with $y(1)=2e+3$, find the particular solution."
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "label": "12",
+   "page": 8,
+   "section": "p2d",
+   "marks": "10%",
+   "topic": "inflection-volume",
+   "topicZh": "拐点、渐近线与旋转体体积",
+   "topicEn": "Points of inflection, asymptotes and a volume of revolution",
+   "zh": "(a)、(b) 两小题相互独立。",
+   "en": "Parts (a) and (b) are independent.",
+   "hint": "(a) 用商的法则求 $y'$、$y''$，令 $y''=0$ 找拐点，再比较分子分母次数找渐近线。(b) 绕 $y=-2$ 旋转用垫圈法：外半径 $\\sin\\dfrac{x}{2}+2$，内半径 $2$。",
+   "hintEn": "(a) Use the quotient rule for $y'$ and $y''$, solve $y''=0$ for the inflection point and compare degrees for the asymptotes. (b) Washers about $y=-2$: outer radius $\\sin\\dfrac{x}{2}+2$, inner radius $2$.",
+   "solution": [
+    {
+     "label": "(a) 一阶导",
+     "labelEn": "(a) First derivative",
+     "text": "$y'=\\dfrac{(x-4)^{2}-(x-2)\\cdot2(x-4)}{(x-4)^{4}}=\\dfrac{-x}{(x-4)^{3}}$。",
+     "textEn": "$y'=\\dfrac{(x-4)^{2}-(x-2)\\cdot2(x-4)}{(x-4)^{4}}=\\dfrac{-x}{(x-4)^{3}}$."
+    },
+    {
+     "label": "(a) 二阶导",
+     "labelEn": "(a) Second derivative",
+     "text": "$y''=-\\dfrac{(x-4)^{3}-3x(x-4)^{2}}{(x-4)^{6}}=\\dfrac{2x+4}{(x-4)^{4}}$，令 $y''=0$ 得 $x=-2$，此时 $y=\\dfrac{-4}{36}=-\\dfrac{1}{9}$。",
+     "textEn": "$y''=-\\dfrac{(x-4)^{3}-3x(x-4)^{2}}{(x-4)^{6}}=\\dfrac{2x+4}{(x-4)^{4}}$; $y''=0$ gives $x=-2$ and $y=\\dfrac{-4}{36}=-\\dfrac{1}{9}$."
+    },
+    {
+     "label": "(a) 结论",
+     "labelEn": "(a) Conclusion",
+     "text": "$y''$ 在 $x=-2$ 两侧变号，故拐点为 $\\left(-2,-\\dfrac{1}{9}\\right)$；$x=4$ 为垂直渐近线，$x\\to\\pm\\infty$ 时 $y\\to0$，故 $y=0$ 为水平渐近线。",
+     "textEn": "$y''$ changes sign at $x=-2$, so the inflection point is $\\left(-2,-\\dfrac{1}{9}\\right)$; $x=4$ is a vertical asymptote and $y\\to0$ as $x\\to\\pm\\infty$, so $y=0$ is horizontal."
+    },
+    {
+     "label": "(b) 垫圈",
+     "labelEn": "(b) Washers",
+     "text": "$V=\\pi\\displaystyle\\int_{\\pi/3}^{3\\pi/2}\\left[\\left(\\sin\\dfrac{x}{2}+2\\right)^{2}-2^{2}\\right]dx=\\pi\\int_{\\pi/3}^{3\\pi/2}\\left(\\sin^{2}\\dfrac{x}{2}+4\\sin\\dfrac{x}{2}\\right)dx$。",
+     "textEn": "$V=\\pi\\displaystyle\\int_{\\pi/3}^{3\\pi/2}\\left[\\left(\\sin\\dfrac{x}{2}+2\\right)^{2}-4\\right]dx=\\pi\\int_{\\pi/3}^{3\\pi/2}\\left(\\sin^{2}\\dfrac{x}{2}+4\\sin\\dfrac{x}{2}\\right)dx$."
+    },
+    {
+     "label": "(b) 积分",
+     "labelEn": "(b) Integrate",
+     "text": "$\\sin^{2}\\dfrac{x}{2}=\\dfrac{1-\\cos x}{2}$，故 $V=\\pi\\left[\\dfrac{x}{2}-\\dfrac{\\sin x}{2}-8\\cos\\dfrac{x}{2}\\right]_{\\pi/3}^{3\\pi/2}$。",
+     "textEn": "$\\sin^{2}\\dfrac{x}{2}=\\dfrac{1-\\cos x}{2}$, so $V=\\pi\\left[\\dfrac{x}{2}-\\dfrac{\\sin x}{2}-8\\cos\\dfrac{x}{2}\\right]_{\\pi/3}^{3\\pi/2}$."
+    },
+    {
+     "label": "(b) 数值",
+     "labelEn": "(b) Numerically",
+     "text": "$=\\pi\\left[\\left(\\dfrac{3\\pi}{4}+\\dfrac{1}{2}+4\\sqrt{2}\\right)-\\left(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt{3}}{4}-4\\sqrt{3}\\right)\\right]\\approx48.23$（立方单位）。",
+     "textEn": "$=\\pi\\left[\\left(\\dfrac{3\\pi}{4}+\\dfrac{1}{2}+4\\sqrt{2}\\right)-\\left(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt{3}}{4}-4\\sqrt{3}\\right)\\right]\\approx48.23$ cubic units."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "5%",
+     "zh": "求曲线 $y=\\dfrac{x-2}{(x-4)^{2}}$ 的拐点和渐近线。",
+     "en": "Find the point of inflection and the asymptotes of $y=\\dfrac{x-2}{(x-4)^{2}}$."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "求 $y=\\sin\\dfrac{x}{2}$ 与 $x=\\dfrac{\\pi}{3}$、$x=\\dfrac{3\\pi}{2}$ 及 $x$ 轴所围成的图形绕 $y=-2$ 旋转一周的旋转体体积。（答案准确到小数二位）",
+     "en": "Find the volume generated when the region bounded by $y=\\sin\\dfrac{x}{2}$, $x=\\dfrac{\\pi}{3}$, $x=\\dfrac{3\\pi}{2}$ and the $x$-axis is rotated one revolution about $y=-2$. (Correct to 2 decimal places.)"
+    }
+   ]
+  }
+ ]
 }
