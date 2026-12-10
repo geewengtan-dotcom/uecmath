@@ -330,10 +330,14 @@ const qcard = (q, p) => {
           <span class="opt-body">${optBody(o)}</span>
           ${i === ans ? '<span class="tag-ans" data-zh="答案" data-en="Key">答案</span>' : ""}
         </li>`).join("");
+  /* 表格单元格可给 {zh,en}，随语言切换；给字符串时照旧 */
+  const biCell = (c) => (c && typeof c === "object")
+    ? `<span data-zh="${esc(c.zh)}" data-en="${esc(c.en)}">${renderText(c.zh)}</span>`
+    : renderText(c);
   const tableHtml = (t) => `
           <table class="ftab">
-            <thead><tr>${t.head.map((h) => `<th>${renderText(h)}</th>`).join("")}</tr></thead>
-            <tbody>${t.rows.map((r) => `<tr>${r.map((c, i) => i === 0 ? `<th scope="row">${renderText(c)}</th>` : `<td>${renderText(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+            <thead><tr>${t.head.map((h) => `<th>${biCell(h)}</th>`).join("")}</tr></thead>
+            <tbody>${t.rows.map((r) => `<tr>${r.map((c, i) => i === 0 ? `<th scope="row">${biCell(c)}</th>` : `<td>${biCell(c)}</td>`).join("")}</tr>`).join("")}</tbody>
           </table>`;
   const parts = (q.parts || []).map((pt) => `
           <div class="part">
@@ -404,6 +408,7 @@ const SECTIONS = {
   p2jia: { zh: "试卷二 · 甲组（必答，五题全做）", en: "Paper 2 · Group A (compulsory, all five)" },
   p2yi: { zh: "试卷二 · 乙组（必答，五题全做）", en: "Paper 2 · Group B (compulsory, all five)" },
   p2bing: { zh: "试卷二 · 丙组（必答，两题全做）", en: "Paper 2 · Group C (compulsory, both)" },
+  p2yi4: { zh: "试卷二 · 乙组（七选四，每题十分）", en: "Paper 2 · Group B (any four of seven, 10 marks each)" },
   p2: { zh: "试卷二 · 作答题", en: "Paper 2 · Written questions" },
   "": { zh: "试卷一 · 选择题", en: "Paper 1 · Multiple choice" }
 };

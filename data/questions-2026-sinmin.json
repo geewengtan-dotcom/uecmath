@@ -1,1850 +1,1850 @@
 {
-  "paper": "2026-sinmin",
-  "section": "",
-  "note": "2026 年度双溪大年新民独立中学高三毕业考 · 高级数学 · 试卷一（20 题选择题，40%，每题 2%）与试卷二（甲组 5 题全答 20%，每题 4%；乙组 7 题选答 4 题 40%，每题 10%）。原卷为中文命题，英文为本站翻译。",
-  "questions": [
+ "paper": "2026-sinmin",
+ "section": "",
+ "note": "2026 年度双溪大年新民独立中学高三毕业考 · 高级数学 · 试卷一（20 题选择题，40%，每题 2%）与试卷二（甲组 5 题全答 20%，每题 4%；乙组 7 题选答 4 题 40%，每题 10%）。原卷为中文命题，英文为本站翻译。",
+ "questions": [
+  {
+   "no": 1,
+   "page": 1,
+   "topic": "quadratic-function",
+   "topicZh": "二次函数与函数值",
+   "topicEn": "Quadratic function values",
+   "en": "Given $g(x)=kx^{2}+2kx+1$, where $k$ is a constant. If $g(1)+g(-3)=20$, find the value of $k$.",
+   "zh": "已知 $g(x)=kx^{2}+2kx+1$，其中 $k$ 为常数。若 $g(1)+g(-3)=20$，求 $k$ 的值。",
+   "options": [
     {
-      "no": 1,
-      "page": 1,
-      "topic": "quadratic-function",
-      "topicZh": "二次函数与函数值",
-      "topicEn": "Quadratic function values",
-      "en": "Given $g(x)=kx^{2}+2kx+1$, where $k$ is a constant. If $g(1)+g(-3)=20$, find the value of $k$.",
-      "zh": "已知 $g(x)=kx^{2}+2kx+1$，其中 $k$ 为常数。若 $g(1)+g(-3)=20$，求 $k$ 的值。",
-      "options": [
-        {
-          "zh": "$2$",
-          "en": "$2$"
-        },
-        {
-          "zh": "$3$",
-          "en": "$3$"
-        },
-        {
-          "zh": "$-2$",
-          "en": "$-2$"
-        },
-        {
-          "zh": "$-3$",
-          "en": "$-3$"
-        }
-      ],
-      "answer": 1,
-      "status": "needs-review",
-      "issue": "原卷 $g(x)$ 中 $x$ 的指数被扫描糊化：若读作一次式 $kx$（即 $g(x)=3kx+1$），则由 $-6k+2=20$ 得 $k=-3$（D）。本站按二次式 $kx^{2}$ 取 $k=3$。",
-      "issueEn": "The exponent of $x$ in $g(x)$ is smudged on the scan. Reading it as the linear $kx$ (so $g(x)=3kx+1$) gives $-6k+2=20$, i.e. $k=-3$ (option D). This site takes the quadratic reading $kx^{2}$, giving $k=3$.",
-      "hint": "先把 $x=1$ 与 $x=-3$ 直接代进去，不必先展开或配方。这题的关键是 $g(1)$ 与 $g(-3)$ 会化成同一个式子。",
-      "hintEn": "Substitute $x=1$ and $x=-3$ directly; there is no need to expand or complete the square first. The point is that $g(1)$ and $g(-3)$ collapse into the same expression.",
-      "solution": [
-        {
-          "label": "代入 x=1",
-          "labelEn": "Put x=1",
-          "text": "$g(1)=k(1)^{2}+2k(1)+1=3k+1$。",
-          "textEn": "$g(1)=k(1)^{2}+2k(1)+1=3k+1$."
-        },
-        {
-          "label": "代入 x=-3",
-          "labelEn": "Put x=-3",
-          "text": "$g(-3)=k(-3)^{2}+2k(-3)+1=9k-6k+1=3k+1$，与 $g(1)$ 恰好相同。",
-          "textEn": "$g(-3)=k(-3)^{2}+2k(-3)+1=9k-6k+1=3k+1$, exactly the same as $g(1)$."
-        },
-        {
-          "label": "求和",
-          "labelEn": "Add",
-          "text": "$g(1)+g(-3)=(3k+1)+(3k+1)=6k+2=20$，故 $6k=18$。",
-          "textEn": "$g(1)+g(-3)=(3k+1)+(3k+1)=6k+2=20$, so $6k=18$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{k=3}$（B）。",
-          "textEn": "$\\boxed{k=3}$, i.e. option B."
-        }
-      ]
+     "zh": "$2$",
+     "en": "$2$"
     },
     {
-      "no": 2,
-      "page": 1,
-      "topic": "quadratic-discriminant",
-      "topicZh": "判别式与图像",
-      "topicEn": "Discriminant and graph",
-      "en": "Figure 2 shows part of the graph of $f(x)=2x^{2}-3x+k$. Find the range of values of $k$.",
-      "zh": "图 2 所示为函数 $f(x)=2x^{2}-3x+k$ 的图像，求 $k$ 的取值范围。",
-      "options": [
-        {
-          "zh": "$k>\\dfrac{1}{2}$",
-          "en": "$k>\\frac{1}{2}$"
-        },
-        {
-          "zh": "$0<k<3$",
-          "en": "$0<k<3$"
-        },
-        {
-          "zh": "$k\\le\\dfrac{9}{8}$",
-          "en": "$k\\le\\frac{9}{8}$"
-        },
-        {
-          "zh": "$k>\\dfrac{9}{8}$",
-          "en": "$k>\\frac{9}{8}$"
-        }
-      ],
-      "answer": 3,
-      "status": "checked",
-      "figure": {
-        "src": "fig-q2-1.webp",
-        "alt": "抛物线 y=f(x) 的图形：右侧一支向下弯、左侧一支向上拉，两端都停在 x 轴上方",
-        "caption": "原卷图 2：$y=f(x)$ 的图像（与 $x$ 轴没有交点）。"
-      },
-      "hint": "图里两支曲线都没有碰到 $x$ 轴，所以 $f(x)=0$ 没有实根，判别式为负。别忘了开口方向：$x^{2}$ 的系数 $2>0$，开口向上。",
-      "hintEn": "Neither branch in Figure 2 reaches the $x$-axis, so $f(x)=0$ has no real root and the discriminant is negative. Do not forget the opening direction: the coefficient of $x^{2}$ is $2>0$, so the parabola opens upwards.",
-      "solution": [
-        {
-          "label": "判别式",
-          "labelEn": "Discriminant",
-          "text": "$\\Delta=(-3)^{2}-4(2)(k)=9-8k$。",
-          "textEn": "$\\Delta=(-3)^{2}-4(2)(k)=9-8k$."
-        },
-        {
-          "label": "读图",
-          "labelEn": "Read the graph",
-          "text": "开口向上且与 $x$ 轴无交点，图像整体在 $x$ 轴上方，故 $f(x)>0$ 恒成立，即 $\\Delta<0$。",
-          "textEn": "The parabola opens upwards and never meets the $x$-axis, so it stays above the $x$-axis: $f(x)>0$ for all $x$, i.e. $\\Delta<0$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$9-8k<0\\Rightarrow \\boxed{k>\\dfrac{9}{8}}$（D）。",
-          "textEn": "$9-8k<0$ gives $\\boxed{k>\\frac{9}{8}}$, i.e. option D."
-        }
-      ]
+     "zh": "$3$",
+     "en": "$3$"
     },
     {
-      "no": 3,
-      "page": 1,
-      "topic": "straight-line",
-      "topicZh": "直线方程与斜率",
-      "topicEn": "Equation and gradient of a line",
-      "en": "The line $ax+by=3$ has gradient $\\dfrac{2}{3}$ and passes through $(-6,-5)$. Find the value of $a$.",
-      "zh": "已知直线 $ax+by=3$ 的斜率为 $\\dfrac{2}{3}$ 且经过点 $(-6,-5)$，求 $a$ 的值。",
-      "options": [
-        {
-          "zh": "$-2$",
-          "en": "$-2$"
-        },
-        {
-          "zh": "$-3$",
-          "en": "$-3$"
-        },
-        {
-          "zh": "$2$",
-          "en": "$2$"
-        },
-        {
-          "zh": "$3$",
-          "en": "$3$"
-        }
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "先把 $ax+by=3$ 改写成 $y=-\\dfrac{a}{b}x+\\dfrac{3}{b}$，斜率就是 $-\\dfrac{a}{b}$；再用「过一点」列第二条方程。",
-      "hintEn": "Rewrite $ax+by=3$ as $y=-\\frac{a}{b}x+\\frac{3}{b}$, so the gradient is $-\\frac{a}{b}$; then use the point to get the second equation.",
-      "solution": [
-        {
-          "label": "斜率条件",
-          "labelEn": "Gradient condition",
-          "text": "$-\\dfrac{a}{b}=\\dfrac{2}{3}$，即 $b=-\\dfrac{3a}{2}$。",
-          "textEn": "$-\\frac{a}{b}=\\frac{2}{3}$, so $b=-\\frac{3a}{2}$."
-        },
-        {
-          "label": "代点",
-          "labelEn": "Substitute the point",
-          "text": "$a(-6)+b(-5)=3$，即 $-6a-5b=3$。代入 $b$：$-6a-5\\left(-\\dfrac{3a}{2}\\right)=3$，得 $\\dfrac{3a}{2}=3$。",
-          "textEn": "$a(-6)+b(-5)=3$, i.e. $-6a-5b=3$. Substituting $b$ gives $-6a-5\\left(-\\frac{3a}{2}\\right)=3$, so $\\frac{3a}{2}=3$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{a=2}$（C），此时 $b=-3$，直线为 $2x-3y=3$，可验算：过 $(-6,-5)$ 且斜率 $\\dfrac{2}{3}$。",
-          "textEn": "$\\boxed{a=2}$ (option C); then $b=-3$ and the line is $2x-3y=3$, which indeed passes through $(-6,-5)$ with gradient $\\frac{2}{3}$."
-        }
-      ]
+     "zh": "$-2$",
+     "en": "$-2$"
     },
     {
-      "no": 4,
-      "page": 1,
-      "topic": "tangency-discriminant",
-      "topicZh": "直线与曲线相切",
-      "topicEn": "Tangency of a line and a curve",
-      "en": "The curve $y=2x^{2}+5x+k$ is tangent to the line $y=x$. Find the value of $k$.",
-      "zh": "已知曲线 $y=2x^{2}+5x+k$ 与直线 $y=x$ 相切，求 $k$ 的值。",
-      "options": [
-        {
-          "zh": "$-2$",
-          "en": "$-2$"
-        },
-        {
-          "zh": "$-3$",
-          "en": "$-3$"
-        },
-        {
-          "zh": "$2$",
-          "en": "$2$"
-        },
-        {
-          "zh": "$3$",
-          "en": "$3$"
-        }
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "相切就是「联立后只有一个公共点」：把 $y=x$ 代进曲线，得到的二次方程判别式必须为 $0$。",
-      "hintEn": "Tangency means the equations meet at exactly one point: substitute $y=x$ into the curve and require the resulting quadratic to have zero discriminant.",
-      "solution": [
-        {
-          "label": "联立",
-          "labelEn": "Eliminate y",
-          "text": "$2x^{2}+5x+k=x\\Rightarrow 2x^{2}+4x+k=0$。",
-          "textEn": "$2x^{2}+5x+k=x$, so $2x^{2}+4x+k=0$."
-        },
-        {
-          "label": "判别式为零",
-          "labelEn": "Set \\Delta=0",
-          "text": "$\\Delta=4^{2}-4(2)(k)=16-8k=0\\Rightarrow k=2$。",
-          "textEn": "$\\Delta=4^{2}-4(2)(k)=16-8k=0$, hence $k=2$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{k=2}$（C）。此时方程为 $x^{2}+2x+1=0$，$x=-1$，切点 $(-1,-1)$。",
-          "textEn": "$\\boxed{k=2}$ (option C). The equation becomes $x^{2}+2x+1=0$, so $x=-1$ and the point of contact is $(-1,-1)$."
-        }
-      ]
-    },
-    {
-      "no": 5,
-      "page": 1,
-      "topic": "section-formula",
-      "topicZh": "定比分点",
-      "topicEn": "Point dividing a segment in a ratio",
-      "en": "Given $A(0,2)$ and $B(3,4)$. The point $P$ lies on the extension of $AB$ such that $AP:BP=3:2$. Find the coordinates of $P$.",
-      "zh": "已知两点 $A(0,2)$ 及 $B(3,4)$。若点 $P$ 在 $AB$ 的延长线上使得 $AP:BP=3:2$，求点 $P$ 的坐标。",
-      "options": [
-        {
-          "zh": "$(6,6)$",
-          "en": "$(6,6)$"
-        },
-        {
-          "zh": "$(9,8)$",
-          "en": "$(9,8)$"
-        },
-        {
-          "zh": "$(10,10)$",
-          "en": "$(10,10)$"
-        },
-        {
-          "zh": "$(12,9)$",
-          "en": "$(12,9)$"
-        }
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "$P$ 在 $B$ 的外侧，所以要先把「外分」换成「内分」：$AB:BP=(3-2):2=1:2$，即 $P=A+3\\overrightarrow{AB}$。",
-      "hintEn": "$P$ lies beyond $B$, so convert the external ratio into an internal one: $AB:BP=(3-2):2=1:2$, which means $P=A+3\\overrightarrow{AB}$.",
-      "solution": [
-        {
-          "label": "理清比例",
-          "labelEn": "Fix the ratio",
-          "text": "$AP=AB+BP$，配合 $AP:BP=3:2$ 得 $AB:BP=1:2$，于是 $AP=3AB$。",
-          "textEn": "$AP=AB+BP$ together with $AP:BP=3:2$ gives $AB:BP=1:2$, hence $AP=3AB$."
-        },
-        {
-          "label": "向量计算",
-          "labelEn": "Vector form",
-          "text": "$\\overrightarrow{AB}=(3-0,\\,4-2)=(3,2)$，$P=A+3\\overrightarrow{AB}=(0,2)+(9,6)=(9,8)$。",
-          "textEn": "$\\overrightarrow{AB}=(3-0,\\,4-2)=(3,2)$, so $P=A+3\\overrightarrow{AB}=(0,2)+(9,6)=(9,8)$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{(9,8)}$（B）。验算：$AP=\\sqrt{9^{2}+6^{2}}=3\\sqrt{13}$，$BP=\\sqrt{6^{2}+4^{2}}=2\\sqrt{13}$，比为 $3:2$。",
-          "textEn": "$\\boxed{(9,8)}$ (option B). Check: $AP=\\sqrt{9^{2}+6^{2}}=3\\sqrt{13}$ and $BP=\\sqrt{6^{2}+4^{2}}=2\\sqrt{13}$, a ratio of $3:2$."
-        }
-      ]
-    },
-    {
-      "no": 6,
-      "page": 2,
-      "topic": "binomial-theorem",
-      "topicZh": "二项式定理",
-      "topicEn": "Binomial theorem",
-      "en": "Find the constant term in the expansion of $\\left(2x^{3}-\\dfrac{1}{2x^{2}}\\right)^{10}$.",
-      "zh": "求 $\\left(2x^{3}-\\dfrac{1}{2x^{2}}\\right)^{10}$ 的常数项。",
-      "options": [
-        {
-          "zh": "$\\dfrac{105}{2}$",
-          "en": "$\\frac{105}{2}$"
-        },
-        {
-          "zh": "$\\dfrac{75}{4}$",
-          "en": "$\\frac{75}{4}$"
-        },
-        {
-          "zh": "$\\dfrac{23}{2}$",
-          "en": "$\\frac{23}{2}$"
-        },
-        {
-          "zh": "$\\dfrac{7}{3}$",
-          "en": "$\\frac{7}{3}$"
-        }
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "写通项时把常数也一并带着：$x$ 的指数是 $3(10-r)-2r=30-5r$，让它等于 $0$ 就锁定 $r$。",
-      "hintEn": "Carry the numerical factors along in the general term: the power of $x$ is $3(10-r)-2r=30-5r$, and setting it to $0$ fixes $r$.",
-      "solution": [
-        {
-          "label": "通项",
-          "labelEn": "General term",
-          "text": "$T_{r+1}=\\dbinom{10}{r}(2x^{3})^{10-r}\\left(-\\dfrac{1}{2x^{2}}\\right)^{r}=\\dbinom{10}{r}(-1)^{r}2^{10-2r}x^{30-5r}$。",
-          "textEn": "$T_{r+1}=\\binom{10}{r}(2x^{3})^{10-r}\\left(-\\frac{1}{2x^{2}}\\right)^{r}=\\binom{10}{r}(-1)^{r}2^{10-2r}x^{30-5r}$."
-        },
-        {
-          "label": "指数为零",
-          "labelEn": "Zero power",
-          "text": "$30-5r=0\\Rightarrow r=6$，即第 7 项是常数项。",
-          "textEn": "$30-5r=0$ gives $r=6$, so the seventh term is the constant term."
-        },
-        {
-          "label": "算系数",
-          "labelEn": "Evaluate",
-          "text": "$\\dbinom{10}{6}(-1)^{6}2^{10-12}=210\\times\\dfrac{1}{4}=\\dfrac{105}{2}$。",
-          "textEn": "$\\binom{10}{6}(-1)^{6}2^{10-12}=210\\times\\frac{1}{4}=\\frac{105}{2}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\dfrac{105}{2}}$（A）。",
-          "textEn": "$\\boxed{\\frac{105}{2}}$, i.e. option A."
-        }
-      ]
-    },
-    {
-      "no": 7,
-      "page": 2,
-      "topic": "rational-inequality",
-      "topicZh": "分式不等式",
-      "topicEn": "Rational inequality",
-      "en": "Solve the inequality $\\dfrac{x^{2}+4x-5}{x^{2}-5x+6}\\le 0$.",
-      "zh": "解不等式 $\\dfrac{x^{2}+4x-5}{x^{2}-5x+6}\\le 0$。",
-      "options": [
-        {
-          "zh": "$2\\le x\\le 3$ 或 $-5\\le x\\le 1$",
-          "en": "$2\\le x\\le 3$ or $-5\\le x\\le 1$"
-        },
-        {
-          "zh": "$2<x\\le 3$ 或 $-5<x<1$",
-          "en": "$2<x\\le 3$ or $-5<x<1$"
-        },
-        {
-          "zh": "$2\\le x<3$ 或 $-5\\le x\\le 1$",
-          "en": "$2\\le x<3$ or $-5\\le x\\le 1$"
-        },
-        {
-          "zh": "$2<x<3$ 或 $-5<x<1$",
-          "en": "$2<x<3$ or $-5<x<1$"
-        }
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "先把分子分母都因式分解，临界点是 $-5,1,2,3$。分母不能为 $0$，所以 $x=2,3$ 一定要挖掉；分子可以取 $0$，所以 $x=-5,1$ 可以保留。",
-      "hintEn": "Factorise top and bottom first; the critical values are $-5,1,2,3$. The denominator cannot vanish, so $x=2$ and $x=3$ must be excluded, while $x=-5$ and $x=1$ (zeros of the numerator) are allowed.",
-      "solution": [
-        {
-          "label": "因式分解",
-          "labelEn": "Factorise",
-          "text": "分子 $(x+5)(x-1)$，分母 $(x-2)(x-3)$，不等式即 $\\dfrac{(x+5)(x-1)}{(x-2)(x-3)}\\le 0$。",
-          "textEn": "The numerator is $(x+5)(x-1)$ and the denominator $(x-2)(x-3)$, so the inequality is $\\frac{(x+5)(x-1)}{(x-2)(x-3)}\\le 0$."
-        },
-        {
-          "label": "定符号",
-          "labelEn": "Sign chart",
-          "text": "四个临界点把数轴切成五段，取 $x=0$ 检验得 $\\dfrac{5}{6}>0$，符号依次为 $+,-,+,-,+$：在 $(-5,1)$ 与 $(2,3)$ 上为负。",
-          "textEn": "The four critical values cut the number line into five intervals. Testing $x=0$ gives $\\frac{5}{6}>0$, so the signs are $+,-,+,-,+$; the expression is negative on $(-5,1)$ and $(2,3)$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "并上分子为零的 $x=-5,1$，且扣除 $x=2,3$：$\\boxed{2\\le x<3}$ 或 $\\boxed{-5\\le x\\le 1}$（C）。",
-          "textEn": "Add the zeros of the numerator $x=-5,1$ and exclude $x=2,3$: $\\boxed{2\\le x<3}$ or $\\boxed{-5\\le x\\le 1}$, i.e. option C."
-        }
-      ],
-      "alt": {
-        "title": "另解：化为高次不等式",
-        "titleEn": "Alternative: turn it into a polynomial inequality",
-        "body": "两边乘以分母的平方 $(x-2)^{2}(x-3)^{2}\\ge 0$（等号只在 $x=2,3$ 成立，单列扣除），不等式与 $(x+5)(x-1)(x-2)(x-3)\\le 0$ 同解，再用穿根法读数轴。",
-        "bodyEn": "Multiply by the non-negative $(x-2)^{2}(x-3)^{2}$ (zero only at $x=2,3$, which are excluded separately); the inequality is then equivalent to $(x+5)(x-1)(x-2)(x-3)\\le 0$, which can be read off by the sign-chart (wavy curve) method."
-      }
-    },
-    {
-      "no": 8,
-      "page": 2,
-      "topic": "circle",
-      "topicZh": "圆的方程",
-      "topicEn": "Equation of a circle",
-      "en": "Find the radius of the circle $C: x^{2}+y^{2}-8x+2y+8=0$.",
-      "zh": "求圆 $C: x^{2}+y^{2}-8x+2y+8=0$ 的半径。",
-      "options": [
-        {
-          "zh": "$2$",
-          "en": "$2$"
-        },
-        {
-          "zh": "$3$",
-          "en": "$3$"
-        },
-        {
-          "zh": "$5$",
-          "en": "$5$"
-        },
-        {
-          "zh": "$6$",
-          "en": "$6$"
-        }
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "配方成 $(x-4)^{2}+(y+1)^{2}=r^{2}$，右端就是半径的平方；也可以用 $r=\\sqrt{\\left(\\frac{D}{2}\\right)^{2}+\\left(\\frac{E}{2}\\right)^{2}-F}$。",
-      "hintEn": "Complete the square into $(x-4)^{2}+(y+1)^{2}=r^{2}$; the right-hand side is the square of the radius. Equivalently $r=\\sqrt{(D/2)^{2}+(E/2)^{2}-F}$.",
-      "solution": [
-        {
-          "label": "配方",
-          "labelEn": "Complete the square",
-          "text": "$(x^{2}-8x+16)+(y^{2}+2y+1)=16+1-8$，即 $(x-4)^{2}+(y+1)^{2}=9$。",
-          "textEn": "$(x^{2}-8x+16)+(y^{2}+2y+1)=16+1-8$, i.e. $(x-4)^{2}+(y+1)^{2}=9$."
-        },
-        {
-          "label": "读半径",
-          "labelEn": "Read off r",
-          "text": "圆心 $(4,-1)$，$r^{2}=9$。",
-          "textEn": "The centre is $(4,-1)$ and $r^{2}=9$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{r=3}$（B）。",
-          "textEn": "$\\boxed{r=3}$, i.e. option B."
-        }
-      ]
-    },
-    {
-      "no": 9,
-      "page": 2,
-      "topic": "pyramid",
-      "topicZh": "棱锥的高",
-      "topicEn": "Height of a pyramid",
-      "en": "Figure 1 shows a right pyramid $VABCD$ whose base is a rectangle. $AD=BC=24$ cm and $AB=CD=18$ cm. The vertex $V$ is directly above the point $O$ where the diagonals of the base meet, and each of the four slant edges is 17 cm long. Find the height of the pyramid.",
-      "zh": "图 1 表示一个正四棱锥体 $VABCD$，其底是矩形。点 $A$、$B$、$C$ 和 $D$ 是棱锥的角，其中 $AD=BC=24$ cm，$AB=CD=18$ cm。棱锥的顶点位于 $V$ 点，对角线相交于点 $O$。若棱锥的四条斜棱各长 17 cm，求棱锥体的高度。",
-      "options": [
-        {
-          "zh": "$8$ cm",
-          "en": "$8$ cm"
-        },
-        {
-          "zh": "$10$ cm",
-          "en": "$10$ cm"
-        },
-        {
-          "zh": "$12$ cm",
-          "en": "$12$ cm"
-        },
-        {
-          "zh": "$15$ cm",
-          "en": "$15$ cm"
-        }
-      ],
-      "answer": 0,
-      "status": "checked",
-      "figure": {
-        "src": "fig-q9-1.svg",
-        "alt": "正四棱锥 VABCD：底矩形 AD=BC=24 cm、AB=CD=18 cm，斜棱标 17 cm，高 VO 用直角符号标出",
-        "caption": "题图 1：正四棱锥 $VABCD$（底为矩形，$O$ 为对角线交点）。"
-      },
-      "hint": "先求底面中心到顶点的距离 $OA$：矩形对角线的一半，由 $24$ 与 $18$ 的半长 $12$、$9$ 勾股可得。再在直角三角形 $VOA$ 里用斜棱 $17$ 求高。",
-      "hintEn": "First find the distance $OA$ from the centre of the base to a corner: it is half the diagonal, obtained from the half-sides $12$ and $9$. Then use the right triangle $VOA$ with slant edge $17$ to get the height.",
-      "solution": [
-        {
-          "label": "底面半对角线",
-          "labelEn": "Half the base diagonal",
-          "text": "矩形半边长 $12$ 与 $9$，故 $OA=\\sqrt{12^{2}+9^{2}}=\\sqrt{225}=15$ cm。",
-          "textEn": "The half-sides of the rectangle are $12$ and $9$, so $OA=\\sqrt{12^{2}+9^{2}}=\\sqrt{225}=15$ cm."
-        },
-        {
-          "label": "勾股求高",
-          "labelEn": "Pythagoras in VOA",
-          "text": "$VO\\perp$ 底面，$VO^{2}=VA^{2}-OA^{2}=17^{2}-15^{2}=289-225=64$。",
-          "textEn": "$VO$ is perpendicular to the base, so $VO^{2}=VA^{2}-OA^{2}=17^{2}-15^{2}=289-225=64$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{VO=8\\text{ cm}}$（A）。",
-          "textEn": "$\\boxed{VO=8\\text{ cm}}$, i.e. option A."
-        }
-      ]
-    },
-    {
-      "no": 10,
-      "page": 2,
-      "topic": "indices",
-      "topicZh": "指数运算",
-      "topicEn": "Laws of indices",
-      "en": "Simplify $\\dfrac{5^{2n+3}-4\\times 25^{n}}{25^{n}}$.",
-      "zh": "化简 $\\dfrac{5^{2n+3}-4\\times 25^{n}}{25^{n}}$。",
-      "options": [
-        {
-          "zh": "$25$",
-          "en": "$25$"
-        },
-        {
-          "zh": "$40$",
-          "en": "$40$"
-        },
-        {
-          "zh": "$100$",
-          "en": "$100$"
-        },
-        {
-          "zh": "$121$",
-          "en": "$121$"
-        }
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "先把 $25^{n}$ 与 $5^{2n}$ 统一成同底：$25^{n}=5^{2n}$，$5^{2n+3}=125\\cdot 5^{2n}$，分子两项就能合并。",
-      "hintEn": "Write everything with base $5$: $25^{n}=5^{2n}$ and $5^{2n+3}=125\\cdot 5^{2n}$, so the two terms in the numerator combine.",
-      "solution": [
-        {
-          "label": "统一底数",
-          "labelEn": "Common base",
-          "text": "$25^{n}=(5^{2})^{n}=5^{2n}$，$5^{2n+3}=5^{3}\\cdot 5^{2n}=125\\cdot 5^{2n}$。",
-          "textEn": "$25^{n}=(5^{2})^{n}=5^{2n}$ and $5^{2n+3}=5^{3}\\cdot 5^{2n}=125\\cdot 5^{2n}$."
-        },
-        {
-          "label": "合并",
-          "labelEn": "Combine",
-          "text": "分子 $=125\\cdot 5^{2n}-4\\cdot 5^{2n}=121\\cdot 5^{2n}$。",
-          "textEn": "The numerator is $125\\cdot 5^{2n}-4\\cdot 5^{2n}=121\\cdot 5^{2n}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\dfrac{121\\cdot 5^{2n}}{5^{2n}}=\\boxed{121}$（D）。",
-          "textEn": "$\\frac{121\\cdot 5^{2n}}{5^{2n}}=\\boxed{121}$, i.e. option D."
-        }
-      ]
-    },
-    {
-      "no": 11,
-      "page": 3,
-      "topic": "arithmetic-sequence",
-      "topicZh": "等差数列",
-      "topicEn": "Arithmetic sequence",
-      "en": "The first three terms of an arithmetic sequence are $x+4$, $4x-2$ and $2x+7$. Find the value of $x$.",
-      "zh": "一等差数列的前三项为 $x+4$、$4x-2$、$2x+7$，求 $x$ 的值。",
-      "options": [
-        {
-          "zh": "$6$",
-          "en": "$6$"
-        },
-        {
-          "zh": "$5$",
-          "en": "$5$"
-        },
-        {
-          "zh": "$4$",
-          "en": "$4$"
-        },
-        {
-          "zh": "$3$",
-          "en": "$3$"
-        }
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "等差数列的三项满足「中间项的 2 倍 = 首尾之和」，一条方程就能解出 $x$，代回去还可检查公差是否一致。",
-      "hintEn": "Three consecutive terms satisfy 'twice the middle term equals the sum of the outer two'; one equation gives $x$, and substituting back checks that the common difference is consistent.",
-      "solution": [
-        {
-          "label": "列方程",
-          "labelEn": "Set up",
-          "text": "$2(4x-2)=(x+4)+(2x+7)$，即 $8x-4=3x+11$。",
-          "textEn": "$2(4x-2)=(x+4)+(2x+7)$, i.e. $8x-4=3x+11$."
-        },
-        {
-          "label": "解方程",
-          "labelEn": "Solve",
-          "text": "$5x=15\\Rightarrow x=3$。",
-          "textEn": "$5x=15$, so $x=3$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{x=3}$（D）。三项为 $7,10,13$，公差 $3$，吻合。",
-          "textEn": "$\\boxed{x=3}$ (option D); the terms are $7,10,13$ with common difference $3$, which is consistent."
-        }
-      ]
-    },
-    {
-      "no": 12,
-      "page": 3,
-      "topic": "determinant",
-      "topicZh": "行列式的性质",
-      "topicEn": "Properties of determinants",
-      "en": "Given $\\begin{vmatrix} a & b\\\\ c & d\\end{vmatrix}=3$, find the value of $\\begin{vmatrix} -4a & -4b\\\\ 3c & 3d\\end{vmatrix}$.",
-      "zh": "已知 $\\begin{vmatrix} a & b\\\\ c & d\\end{vmatrix}=3$，求 $\\begin{vmatrix} -4a & -4b\\\\ 3c & 3d\\end{vmatrix}$ 的值。",
-      "options": [
-        {
-          "zh": "$-36$",
-          "en": "$-36$"
-        },
-        {
-          "zh": "$12$",
-          "en": "$12$"
-        },
-        {
-          "zh": "$-9$",
-          "en": "$-9$"
-        },
-        {
-          "zh": "$18$",
-          "en": "$18$"
-        }
-      ],
-      "answer": 0,
-      "status": "needs-review",
-      "issue": "原卷第二个行列式被手写笔记覆盖，按可见的行系数 $3$ 与 $-4$ 判读为 $\\begin{vmatrix}-4a&-4b\\\\3c&3d\\end{vmatrix}$。若两行系数位置对调，值仍是 $(-4)(3)\\times 3=-36$，不影响选项。",
-      "issueEn": "The second determinant is covered by handwriting on the scan; the visible row factors $3$ and $-4$ are read as $\\begin{vmatrix}-4a&-4b\\\\3c&3d\\end{vmatrix}$. Swapping the two rows' factors still gives $(-4)(3)\\times 3=-36$, so the option is unaffected.",
-      "hint": "按行提取公因子：一行提 $k$，行列式乘 $k$。两行各提一次，公因子相乘即可，不要对每个元素单独提。",
-      "hintEn": "Take the common factor out row by row: pulling $k$ from one row multiplies the determinant by $k$. Do it for both rows and multiply the two factors; do not factor each entry separately.",
-      "solution": [
-        {
-          "label": "第一行",
-          "labelEn": "First row",
-          "text": "$\\begin{vmatrix} -4a & -4b\\\\ 3c & 3d\\end{vmatrix}=(-4)\\begin{vmatrix} a & b\\\\ 3c & 3d\\end{vmatrix}$。",
-          "textEn": "$\\begin{vmatrix} -4a & -4b\\\\ 3c & 3d\\end{vmatrix}=(-4)\\begin{vmatrix} a & b\\\\ 3c & 3d\\end{vmatrix}$."
-        },
-        {
-          "label": "第二行",
-          "labelEn": "Second row",
-          "text": "$=(-4)(3)\\begin{vmatrix} a & b\\\\ c & d\\end{vmatrix}=-12\\times 3$。",
-          "textEn": "$=(-4)(3)\\begin{vmatrix} a & b\\\\ c & d\\end{vmatrix}=-12\\times 3$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$=\\boxed{-36}$（A）。",
-          "textEn": "$=\\boxed{-36}$, i.e. option A."
-        }
-      ]
-    },
-    {
-      "no": 13,
-      "page": 3,
-      "topic": "trig-graph",
-      "topicZh": "三角函数的图像",
-      "topicEn": "Graph of a trigonometric function",
-      "en": "Which of the following is the graph of $y=1-2\\cos x$?",
-      "zh": "以下哪一个是 $y=1-2\\cos x$ 的图像？",
-      "options": [
-        {
-          "zh": "图 A",
-          "en": "Graph A"
-        },
-        {
-          "zh": "图 B",
-          "en": "Graph B"
-        },
-        {
-          "zh": "图 C",
-          "en": "Graph C"
-        },
-        {
-          "zh": "图 D",
-          "en": "Graph D"
-        }
-      ],
-      "answer": 1,
-      "status": "checked",
-      "figure": {
-        "src": "fig-q13-1.webp",
-        "alt": "四个小图 A、B、C、D，横轴标 60 到 360 度，纵轴标到 3；A 在 x=0 处 y=3，B 在 x=0 处 y=-1、180 度处 y=3，C、D 在 x=0 处 y=1",
-        "caption": "原卷图：四个选项的图像（B 顶部 $y=3$ 一段被扫描压平成一条横线，是扫描痕迹）。"
-      },
-      "hint": "抓三个数：$y(0)=1-2=-1$（最小值）、$y(180^{\\circ})=1+2=3$（最大值）、周期 $360^{\\circ}$。四条曲线里只有一条同时满足。",
-      "hintEn": "Pin down three values: $y(0)=1-2=-1$ (the minimum), $y(180^{\\circ})=1+2=3$ (the maximum) and period $360^{\\circ}$. Only one of the four curves satisfies all three.",
-      "solution": [
-        {
-          "label": "特征值",
-          "labelEn": "Key values",
-          "text": "值域 $[1-2,\\,1+2]=[-1,3]$；$x=0$ 时 $y=-1$；$x=180^{\\circ}$ 时 $y=3$；周期 $360^{\\circ}$。",
-          "textEn": "The range is $[1-2,1+2]=[-1,3]$; at $x=0$, $y=-1$; at $x=180^{\\circ}$, $y=3$; the period is $360^{\\circ}$."
-        },
-        {
-          "label": "筛选项",
-          "labelEn": "Eliminate",
-          "text": "A 在 $x=0$ 处 $y=3$（那是 $y=1+2\\cos x$）；C、D 在 $x=0$ 处 $y=1$，都不是本题曲线。",
-          "textEn": "Graph A has $y=3$ at $x=0$ (that is $y=1+2\\cos x$); graphs C and D have $y=1$ at $x=0$. None of them can be $y=1-2\\cos x$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "B 在 $x=0$ 处取最小值 $-1$、在 $x=180^{\\circ}$ 处取最大值 $3$，故 $\\boxed{\\text{B}}$。",
-          "textEn": "Graph B takes the minimum $-1$ at $x=0$ and the maximum $3$ at $x=180^{\\circ}$, so the answer is $\\boxed{\\text{B}}$."
-        }
-      ]
-    },
-    {
-      "no": 14,
-      "page": 3,
-      "topic": "trig-identity",
-      "topicZh": "诱导公式与三角函数值",
-      "topicEn": "Reduction formula and trigonometric ratios",
-      "en": "Given that $\\alpha$ is an angle in the second quadrant and $\\tan\\alpha=k$, find the value of $\\cos(\\pi-\\alpha)$.",
-      "zh": "已知 $\\alpha$ 为第二象限角且 $\\tan\\alpha=k$，求 $\\cos(\\pi-\\alpha)$ 的值。",
-      "options": [
-        {
-          "zh": "$-\\dfrac{1}{\\sqrt{1+k^{2}}}$",
-          "en": "$-\\frac{1}{\\sqrt{1+k^{2}}}$"
-        },
-        {
-          "zh": "$\\dfrac{1}{\\sqrt{1+k^{2}}}$",
-          "en": "$\\frac{1}{\\sqrt{1+k^{2}}}$"
-        },
-        {
-          "zh": "$\\dfrac{\\sqrt{1+k^{2}}}{k}$",
-          "en": "$\\frac{\\sqrt{1+k^{2}}}{k}$"
-        },
-        {
-          "zh": "$-\\sqrt{1+k^{2}}$",
-          "en": "$-\\sqrt{1+k^{2}}$"
-        }
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "两步：先用 $\\cos(\\pi-\\alpha)=-\\cos\\alpha$，再由 $\\tan\\alpha=k$ 与第二象限判断 $\\cos\\alpha<0$，于是 $-\\cos\\alpha>0$。答案的符号就能定下来。",
-      "hintEn": "Two steps: first $\\cos(\\pi-\\alpha)=-\\cos\\alpha$; then $\\tan\\alpha=k$ with $\\alpha$ in the second quadrant gives $\\cos\\alpha<0$, so $-\\cos\\alpha>0$. The sign alone decides the option.",
-      "solution": [
-        {
-          "label": "化简",
-          "labelEn": "Reduce",
-          "text": "$\\cos(\\pi-\\alpha)=-\\cos\\alpha$。",
-          "textEn": "$\\cos(\\pi-\\alpha)=-\\cos\\alpha$."
-        },
-        {
-          "label": "由正切求余弦",
-          "labelEn": "From \\tan to \\cos",
-          "text": "$1+\\tan^{2}\\alpha=\\sec^{2}\\alpha=1+k^{2}$，故 $|\\cos\\alpha|=\\dfrac{1}{\\sqrt{1+k^{2}}}$。",
-          "textEn": "$1+\\tan^{2}\\alpha=\\sec^{2}\\alpha=1+k^{2}$, so $|\\cos\\alpha|=\\frac{1}{\\sqrt{1+k^{2}}}$."
-        },
-        {
-          "label": "定符号",
-          "labelEn": "Fix the sign",
-          "text": "$\\alpha$ 在第二象限，$\\cos\\alpha<0$，故 $\\cos\\alpha=-\\dfrac{1}{\\sqrt{1+k^{2}}}$，于是 $\\cos(\\pi-\\alpha)=\\dfrac{1}{\\sqrt{1+k^{2}}}$。",
-          "textEn": "Since $\\alpha$ is in the second quadrant, $\\cos\\alpha<0$, so $\\cos\\alpha=-\\frac{1}{\\sqrt{1+k^{2}}}$ and $\\cos(\\pi-\\alpha)=\\frac{1}{\\sqrt{1+k^{2}}}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\dfrac{1}{\\sqrt{1+k^{2}}}}$（B）。",
-          "textEn": "$\\boxed{\\frac{1}{\\sqrt{1+k^{2}}}}$, i.e. option B."
-        }
-      ]
-    },
-    {
-      "no": 15,
-      "page": 3,
-      "topic": "permutation",
-      "topicZh": "排列与相邻问题",
-      "topicEn": "Permutations with a block",
-      "en": "How many arrangements can be made with all the letters of the word SYMMETRIOS if the three letters S must be next to one another?",
-      "zh": "用「SYMMETRIOS」一字中所有字母作排列，其中 3 个「S」必须相邻，问有多少种排法？",
-      "options": [
-        {
-          "zh": "$3360$",
-          "en": "$3360$"
-        },
-        {
-          "zh": "$6720$",
-          "en": "$6720$"
-        },
-        {
-          "zh": "$40320$",
-          "en": "$40320$"
-        },
-        {
-          "zh": "$50400$",
-          "en": "$50400$"
-        }
-      ],
-      "answer": 2,
-      "status": "needs-review",
-      "issue": "原卷该字被手写笔迹覆盖，扫描出来像 SYMMETRIOS（10 个字母，含 2 个 S、2 个 M），与题干「3 个 S 必须相邻」不一致，属原卷笔误。本站按「3 个 S 相邻、其余 7 个字母互不相同」计算得 $8!=40320$；若按扫描字面（M 重复）应为 $8!/2!=20160$，不在选项内。",
-      "issueEn": "The word is overwritten by handwriting on the scan and reads as SYMMETRIOS (10 letters, with 2 S's and 2 M's), which contradicts the stem's 'three S's adjacent' — the paper itself is inconsistent. This site uses 'three S's adjacent, the other 7 letters all different', giving $8!=40320$; reading the scan literally (M repeated) gives $8!/2!=20160$, which is not among the options.",
-      "hint": "把三个 S 绑成一个整体「SSS」，它只算一个单位：原字 10 个字母就变成 8 个单位，按 $8!$ 排；若字里还有重复字母，再除以重复字母个数的阶乘。",
-      "hintEn": "Bundle the three S's into one block 'SSS' that counts as a single unit: the 10 letters become 8 units arranged in $8!$ ways; if the word still contains repeated letters, divide by the factorial of each repetition.",
-      "solution": [
-        {
-          "label": "绑定",
-          "labelEn": "Bundle",
-          "text": "三个 S 相邻 $\\Leftrightarrow$ 把 SSS 视为一个单位，其余 7 个字母各一个单位，共 $8$ 个单位。",
-          "textEn": "Three adjacent S's $\\Leftrightarrow$ treat SSS as one unit; with the other 7 letters that gives $8$ units in total."
-        },
-        {
-          "label": "排列",
-          "labelEn": "Arrange",
-          "text": "$8!=40320$。若字中另有重复字母（例如 M 出现两次），则还要除以 $2!$。",
-          "textEn": "$8!=40320$. If the word still has a repeated letter (say M twice), divide further by $2!$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{40320}$（C）。",
-          "textEn": "$\\boxed{40320}$, i.e. option C."
-        }
-      ]
-    },
-    {
-      "no": 16,
-      "page": 4,
-      "topic": "probability",
-      "topicZh": "独立事件的概率",
-      "topicEn": "Probability of independent events",
-      "en": "The probabilities that students A, B and C repeat a year are $\\dfrac{1}{8}$, $\\dfrac{1}{4}$ and $\\dfrac{1}{3}$ respectively. Find the probability that the three of them will still be in the same class next year.",
-      "zh": "甲、乙及丙三位学生的留级概率分别为 $\\dfrac{1}{8}$、$\\dfrac{1}{4}$ 及 $\\dfrac{1}{3}$，问明年他们三人还会在同一班级的概率是多少？",
-      "options": [
-        {
-          "zh": "$\\dfrac{1}{96}$",
-          "en": "$\\frac{1}{96}$"
-        },
-        {
-          "zh": "$\\dfrac{21}{48}$",
-          "en": "$\\frac{21}{48}$"
-        },
-        {
-          "zh": "$\\dfrac{43}{96}$",
-          "en": "$\\frac{43}{96}$"
-        },
-        {
-          "zh": "$\\dfrac{13}{48}$",
-          "en": "$\\frac{13}{48}$"
-        }
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "三人「还在同一班」= 三人都没有留级。三个人是否留级互不影响，所以把三个「不留级」的概率相乘。",
-      "hintEn": "Staying in the same class means none of the three repeats the year. Whether each repeats is independent, so multiply the three 'not repeating' probabilities.",
-      "solution": [
-        {
-          "label": "转成反面概率",
-          "labelEn": "Complements",
-          "text": "不留级的概率：甲 $1-\\dfrac{1}{8}=\\dfrac{7}{8}$，乙 $1-\\dfrac{1}{4}=\\dfrac{3}{4}$，丙 $1-\\dfrac{1}{3}=\\dfrac{2}{3}$。",
-          "textEn": "Probabilities of not repeating: A $1-\\frac{1}{8}=\\frac{7}{8}$, B $1-\\frac{1}{4}=\\frac{3}{4}$, C $1-\\frac{1}{3}=\\frac{2}{3}$."
-        },
-        {
-          "label": "相乘",
-          "labelEn": "Multiply",
-          "text": "$P=\\dfrac{7}{8}\\times\\dfrac{3}{4}\\times\\dfrac{2}{3}=\\dfrac{42}{96}=\\dfrac{7}{16}$。",
-          "textEn": "$P=\\frac{7}{8}\\times\\frac{3}{4}\\times\\frac{2}{3}=\\frac{42}{96}=\\frac{7}{16}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\dfrac{7}{16}=\\dfrac{21}{48}$，故 $\\boxed{\\text{B}}$。",
-          "textEn": "$\\frac{7}{16}=\\frac{21}{48}$, so the answer is $\\boxed{\\text{B}}$."
-        }
-      ]
-    },
-    {
-      "no": 17,
-      "page": 4,
-      "topic": "limit",
-      "topicZh": "根式极限",
-      "topicEn": "Limit with a square root",
-      "en": "Evaluate $\\displaystyle\\lim_{x\\to -3}\\frac{\\sqrt{x+7}-2}{x+3}$.",
-      "zh": "求 $\\displaystyle\\lim_{x\\to -3}\\frac{\\sqrt{x+7}-2}{x+3}$。",
-      "options": [
-        {
-          "zh": "$1$",
-          "en": "$1$"
-        },
-        {
-          "zh": "$\\dfrac{1}{2}$",
-          "en": "$\\frac{1}{2}$"
-        },
-        {
-          "zh": "$\\dfrac{1}{4}$",
-          "en": "$\\frac{1}{4}$"
-        },
-        {
-          "zh": "$0$",
-          "en": "$0$"
-        }
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "代 $x=-3$ 得 $\\dfrac{0}{0}$，所以分子有理化：上下同乘 $\\sqrt{x+7}+2$，分子会变成 $x+3$，正好与分母约掉。",
-      "hintEn": "Substituting $x=-3$ gives $\\frac{0}{0}$, so rationalise the numerator: multiply top and bottom by $\\sqrt{x+7}+2$; the numerator becomes $x+3$, which cancels with the denominator.",
-      "solution": [
-        {
-          "label": "有理化",
-          "labelEn": "Rationalise",
-          "text": "$\\dfrac{\\sqrt{x+7}-2}{x+3}\\cdot\\dfrac{\\sqrt{x+7}+2}{\\sqrt{x+7}+2}=\\dfrac{(x+7)-4}{(x+3)(\\sqrt{x+7}+2)}=\\dfrac{x+3}{(x+3)(\\sqrt{x+7}+2)}$。",
-          "textEn": "$\\frac{\\sqrt{x+7}-2}{x+3}\\cdot\\frac{\\sqrt{x+7}+2}{\\sqrt{x+7}+2}=\\frac{(x+7)-4}{(x+3)(\\sqrt{x+7}+2)}=\\frac{x+3}{(x+3)(\\sqrt{x+7}+2)}$."
-        },
-        {
-          "label": "约分",
-          "labelEn": "Cancel",
-          "text": "$x\\ne-3$ 时可约去 $x+3$，得 $\\dfrac{1}{\\sqrt{x+7}+2}$。",
-          "textEn": "For $x\\ne-3$ the factor $x+3$ cancels, leaving $\\frac{1}{\\sqrt{x+7}+2}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "令 $x\\to-3$：$\\dfrac{1}{\\sqrt{4}+2}=\\dfrac{1}{4}$，故 $\\boxed{\\dfrac{1}{4}}$（C）。",
-          "textEn": "Letting $x\\to-3$ gives $\\frac{1}{\\sqrt{4}+2}=\\frac{1}{4}$, so the answer is $\\boxed{\\frac{1}{4}}$ (option C)."
-        }
-      ]
-    },
-    {
-      "no": 18,
-      "page": 4,
-      "topic": "normal-line",
-      "topicZh": "切线斜率与法线斜率",
-      "topicEn": "Gradient of a tangent and a normal",
-      "en": "Find the gradient of the normal to the curve $y=x^{2}-2x+3$ at $x=2$.",
-      "zh": "求曲线 $y=x^{2}-2x+3$ 在 $x=2$ 处的法线斜率。",
-      "options": [
-        {
-          "zh": "$-\\dfrac{1}{2}$",
-          "en": "$-\\frac{1}{2}$"
-        },
-        {
-          "zh": "$\\dfrac{1}{2}$",
-          "en": "$\\frac{1}{2}$"
-        },
-        {
-          "zh": "$2$",
-          "en": "$2$"
-        },
-        {
-          "zh": "$-2$",
-          "en": "$-2$"
-        }
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "先求导得切线斜率，再取负倒数得法线斜率。注意题目问的是「法线」不是「切线」。",
-      "hintEn": "Differentiate to get the tangent gradient, then take the negative reciprocal for the normal. Note the question asks for the normal, not the tangent.",
-      "solution": [
-        {
-          "label": "求导",
-          "labelEn": "Differentiate",
-          "text": "$\\dfrac{dy}{dx}=2x-2$。",
-          "textEn": "$\\frac{dy}{dx}=2x-2$."
-        },
-        {
-          "label": "切线斜率",
-          "labelEn": "Tangent gradient",
-          "text": "$x=2$ 时 $m_{\\text{切}}=4-2=2$。",
-          "textEn": "At $x=2$, $m_{\\text{tangent}}=4-2=2$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "法线斜率 $m=-\\dfrac{1}{2}$，故 $\\boxed{-\\dfrac{1}{2}}$（A）。",
-          "textEn": "The normal gradient is $m=-\\frac{1}{2}$, so the answer is $\\boxed{-\\frac{1}{2}}$ (option A)."
-        }
-      ]
-    },
-    {
-      "no": 19,
-      "page": 4,
-      "topic": "integration",
-      "topicZh": "不定积分",
-      "topicEn": "Indefinite integral",
-      "en": "Find $\\displaystyle\\int \\frac{4}{x\\sqrt{x}}\\,dx$.",
-      "zh": "求 $\\displaystyle\\int \\frac{4}{x\\sqrt{x}}\\,dx$。",
-      "options": [
-        {
-          "zh": "$4\\ln\\left(x\\sqrt{x}\\right)+C$",
-          "en": "$4\\ln(x\\sqrt{x})+C$"
-        },
-        {
-          "zh": "$-\\dfrac{4}{x^{2}\\sqrt{x}}+C$",
-          "en": "$-\\frac{4}{x^{2}\\sqrt{x}}+C$"
-        },
-        {
-          "zh": "$\\dfrac{4}{\\sqrt{x}}+C$",
-          "en": "$\\frac{4}{\\sqrt{x}}+C$"
-        },
-        {
-          "zh": "$-\\dfrac{8}{\\sqrt{x}}+C$",
-          "en": "$-\\frac{8}{\\sqrt{x}}+C$"
-        }
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "先写成幂函数：$\\dfrac{4}{x\\sqrt{x}}=4x^{-3/2}$，再用 $\\displaystyle\\int x^{n}dx=\\frac{x^{n+1}}{n+1}$（$n=-\\frac{3}{2}$）。",
-      "hintEn": "Write it as a power first: $\\frac{4}{x\\sqrt{x}}=4x^{-3/2}$, then use $\\int x^{n}dx=\\frac{x^{n+1}}{n+1}$ with $n=-\\frac{3}{2}$.",
-      "solution": [
-        {
-          "label": "改写",
-          "labelEn": "Rewrite",
-          "text": "$\\dfrac{4}{x\\sqrt{x}}=4x^{-\\frac{3}{2}}$。",
-          "textEn": "$\\frac{4}{x\\sqrt{x}}=4x^{-\\frac{3}{2}}$."
-        },
-        {
-          "label": "积分",
-          "labelEn": "Integrate",
-          "text": "$4\\cdot\\dfrac{x^{-\\frac{1}{2}}}{-\\frac{1}{2}}=4\\cdot(-2)x^{-\\frac{1}{2}}=-\\dfrac{8}{\\sqrt{x}}$。",
-          "textEn": "$4\\cdot\\frac{x^{-1/2}}{-1/2}=4\\cdot(-2)x^{-1/2}=-\\frac{8}{\\sqrt{x}}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$-\\dfrac{8}{\\sqrt{x}}+C$，故 $\\boxed{\\text{D}}$。求导验算：$\\dfrac{d}{dx}\\left(-8x^{-\\frac{1}{2}}\\right)=4x^{-\\frac{3}{2}}$。",
-          "textEn": "$-\\frac{8}{\\sqrt{x}}+C$, i.e. option $\\boxed{\\text{D}}$. Check by differentiating: $\\frac{d}{dx}(-8x^{-1/2})=4x^{-3/2}$."
-        }
-      ]
-    },
-    {
-      "no": 20,
-      "page": 4,
-      "topic": "definite-integral",
-      "topicZh": "定积分的换元",
-      "topicEn": "Substitution in a definite integral",
-      "en": "Given $\\displaystyle\\int_{0}^{1}f(x)\\,dx=2$ and $\\displaystyle\\int_{0}^{2}f(x)\\,dx=12$, find $\\displaystyle\\int_{0}^{1}f(2x)\\,dx$.",
-      "zh": "已知 $\\displaystyle\\int_{0}^{1}f(x)\\,dx=2$ 及 $\\displaystyle\\int_{0}^{2}f(x)\\,dx=12$，求 $\\displaystyle\\int_{0}^{1}f(2x)\\,dx$。",
-      "options": [
-        {
-          "zh": "$2$",
-          "en": "$2$"
-        },
-        {
-          "zh": "$4$",
-          "en": "$4$"
-        },
-        {
-          "zh": "$6$",
-          "en": "$6$"
-        },
-        {
-          "zh": "$12$",
-          "en": "$12$"
-        }
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "令 $u=2x$，则 $dx=\\dfrac{du}{2}$，上下限由 $0,1$ 变成 $0,2$，于是积分变成 $\\dfrac{1}{2}\\displaystyle\\int_{0}^{2}f(u)\\,du$。",
-      "hintEn": "Put $u=2x$, so $dx=\\frac{du}{2}$ and the limits $0,1$ become $0,2$; the integral becomes $\\frac{1}{2}\\int_{0}^{2}f(u)\\,du$.",
-      "solution": [
-        {
-          "label": "换元",
-          "labelEn": "Substitute",
-          "text": "$u=2x$，$du=2dx$，$x=0\\Rightarrow u=0$，$x=1\\Rightarrow u=2$。",
-          "textEn": "$u=2x$, $du=2dx$; $x=0\\Rightarrow u=0$ and $x=1\\Rightarrow u=2$."
-        },
-        {
-          "label": "代换",
-          "labelEn": "Transform",
-          "text": "$\\displaystyle\\int_{0}^{1}f(2x)\\,dx=\\frac{1}{2}\\int_{0}^{2}f(u)\\,du=\\frac{12}{2}$。",
-          "textEn": "$\\int_{0}^{1}f(2x)\\,dx=\\frac{1}{2}\\int_{0}^{2}f(u)\\,du=\\frac{12}{2}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$=6$，$\\boxed{\\text{C}}$。（$\\int_{0}^{1}f=2$ 只是干扰条件。）",
-          "textEn": "$=6$, i.e. $\\boxed{\\text{C}}$. (The value $\\int_{0}^{1}f=2$ is only a distractor.)"
-        }
-      ]
-    },
-    {
-      "no": 21,
-      "label": "1",
-      "page": 5,
-      "section": "p2a",
-      "marks": "4%",
-      "status": "checked",
-      "topic": "linear-equations",
-      "topicZh": "两直线的位置关系",
-      "topicEn": "Relative position of two lines",
-      "en": "Two straight lines are given: $L_{1}:(k-1)x+5y=2k$ and $L_{2}:x+(k+3)y=6$. If $L_{1}$ and $L_{2}$ have no common point, find the value of $k$.",
-      "zh": "已知两直线 $L_{1}:(k-1)x+5y=2k$ 及 $L_{2}:x+(k+3)y=6$。若 $L_{1}$ 与 $L_{2}$ 没有交点，求 $k$ 的值。",
-      "parts": [],
-      "hint": "「没有交点」就是两条直线平行但不重合：$x$ 系数与 $y$ 系数成比例，但常数项不成同一比例。把 $\\dfrac{k-1}{1}=\\dfrac{5}{k+3}$ 写成方程即可；别忘了最后验一验常数项有没有同比。",
-      "hintEn": "No common point means the two lines are parallel but not coincident: the $x$- and $y$-coefficients are proportional, while the constant terms are not in the same ratio. Write $\\frac{k-1}{1}=\\frac{5}{k+3}$ as an equation, then check that the constant terms are not in the same ratio.",
-      "solution": [
-        {
-          "label": "系数成比例",
-          "labelEn": "Proportional coefficients",
-          "text": "$\\dfrac{k-1}{1}=\\dfrac{5}{k+3}$，交叉相乘得 $(k-1)(k+3)=5$，即 $k^{2}+2k-8=0$。",
-          "textEn": "$\\frac{k-1}{1}=\\frac{5}{k+3}$, so $(k-1)(k+3)=5$, i.e. $k^{2}+2k-8=0$."
-        },
-        {
-          "label": "解方程",
-          "labelEn": "Solve",
-          "text": "$(k+4)(k-2)=0\\Rightarrow k=-4$ 或 $k=2$。",
-          "textEn": "$(k+4)(k-2)=0$, so $k=-4$ or $k=2$."
-        },
-        {
-          "label": "排除重合",
-          "labelEn": "Rule out coincident lines",
-          "text": "$k=2$：$L_{1}:x+5y=4$，$L_{2}:x+5y=6$，常数项不同，平行而不重合；$k=-4$：$L_{1}:-5x+5y=-8$，$L_{2}:x-y=6$，同样平行而不重合。",
-          "textEn": "For $k=2$: $L_{1}:x+5y=4$ and $L_{2}:x+5y=6$ have different constant terms, so they are parallel and distinct; for $k=-4$: $L_{1}:-5x+5y=-8$ and $L_{2}:x-y=6$ are likewise parallel and distinct."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{k=2\\ \\text{或}\\ k=-4}$。",
-          "textEn": "$\\boxed{k=2\\ \\text{or}\\ k=-4}$."
-        }
-      ]
-    },
-    {
-      "no": 22,
-      "label": "2",
-      "page": 5,
-      "section": "p2a",
-      "marks": "4%",
-      "status": "checked",
-      "topic": "composite-function",
-      "topicZh": "复合函数与方程",
-      "topicEn": "Composite functions and equations",
-      "en": "The functions $f$ and $g$ are defined by $f(x)=2x-3$ and $g(x)=\\dfrac{2}{x}$, $x\\ne0$.",
-      "zh": "已知函数 $f$ 和函数 $g$ 定义为 $f(x)=2x-3$ 及 $g(x)=\\dfrac{2}{x}$，$x\\ne0$。",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "1%",
-          "en": "Find $gf(x)$.",
-          "zh": "求 $gf(x)$。"
-        },
-        {
-          "label": "(b)",
-          "marks": "3%",
-          "en": "Find the value(s) of $x$ if $f(x)=gf(x)$.",
-          "zh": "求 $x$ 的值，若 $f(x)=gf(x)$。"
-        }
-      ],
-      "hint": "(a) $gf(x)$ 是 $g(f(x))$：把 $f(x)=2x-3$ 整个丢进 $g$ 的分母位置，注意定义域要写 $2x-3\\ne0$。(b) 两边都是 $\\dfrac{2}{2x-3}$ 与 $2x-3$，交叉相乘后变成关于 $(2x-3)$ 的二次式。",
-      "hintEn": "'(a)' $gf(x)$ means $g(f(x))$: put the whole of $f(x)=2x-3$ where the denominator of $g$ is, and state the domain $2x-3\\ne0$. (b) Equate $2x-3$ with $\\frac{2}{2x-3}$ and cross-multiply; you get a quadratic in $(2x-3)$.",
-      "solution": [
-        {
-          "label": "(a) 复合",
-          "labelEn": "(a) Compose",
-          "text": "$gf(x)=g(f(x))=g(2x-3)=\\dfrac{2}{2x-3}$，其中 $x\\ne\\dfrac{3}{2}$。",
-          "textEn": "$gf(x)=g(f(x))=g(2x-3)=\\frac{2}{2x-3}$, valid for $x\\ne\\frac{3}{2}$."
-        },
-        {
-          "label": "(b) 列方程",
-          "labelEn": "(b) Set up the equation",
-          "text": "$2x-3=\\dfrac{2}{2x-3}$，两边乘 $2x-3$：$(2x-3)^{2}=2$。",
-          "textEn": "$2x-3=\\frac{2}{2x-3}$; multiplying by $2x-3$ gives $(2x-3)^{2}=2$."
-        },
-        {
-          "label": "(b) 求解",
-          "labelEn": "(b) Solve",
-          "text": "$2x-3=\\pm\\sqrt{2}\\Rightarrow x=\\dfrac{3\\pm\\sqrt{2}}{2}$，两根都满足 $x\\ne\\dfrac{3}{2}$。",
-          "textEn": "$2x-3=\\pm\\sqrt{2}$, so $x=\\frac{3\\pm\\sqrt{2}}{2}$; both satisfy $x\\ne\\frac{3}{2}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "(a) $gf(x)=\\dfrac{2}{2x-3}$（$x\\ne\\frac{3}{2}$）；(b) $\\boxed{x=\\dfrac{3+\\sqrt{2}}{2}}$ 或 $\\boxed{x=\\dfrac{3-\\sqrt{2}}{2}}$。",
-          "textEn": "(a) $gf(x)=\\frac{2}{2x-3}$ for $x\\ne\\frac{3}{2}$; (b) $\\boxed{x=\\frac{3+\\sqrt{2}}{2}}$ or $\\boxed{x=\\frac{3-\\sqrt{2}}{2}}$."
-        }
-      ]
-    },
-    {
-      "no": 23,
-      "label": "3",
-      "page": 5,
-      "section": "p2a",
-      "marks": "4%",
-      "status": "checked",
-      "topic": "monotonicity",
-      "topicZh": "函数的单调区间",
-      "topicEn": "Intervals of monotonicity",
-      "en": "The function is $f(x)=\\dfrac{1}{3}x^{3}-\\dfrac{1}{2}x^{2}-2x+2$. On which intervals is $f(x)$ increasing, and on which is it decreasing?",
-      "zh": "已知函数 $f(x)=\\dfrac{1}{3}x^{3}-\\dfrac{1}{2}x^{2}-2x+2$。问 $f(x)$ 在哪个区间上是增函数，哪个区间上是减函数？",
-      "parts": [],
-      "hint": "单调性看 $f'(x)$ 的符号。先求导、解 $f'(x)=0$ 找驻点，再用开口向上的二次函数判正负区。",
-      "hintEn": "Monotonicity is decided by the sign of $f'(x)$. Differentiate, solve $f'(x)=0$ for the stationary points, then use the fact that the derivative is an upward parabola to read off the signs.",
-      "solution": [
-        {
-          "label": "求导",
-          "labelEn": "Differentiate",
-          "text": "$f'(x)=x^{2}-x-2=(x-2)(x+1)$。",
-          "textEn": "$f'(x)=x^{2}-x-2=(x-2)(x+1)$."
-        },
-        {
-          "label": "驻点与符号",
-          "labelEn": "Stationary points and signs",
-          "text": "$f'(x)=0$ 得 $x=-1,2$。$f'$ 是开口向上的二次式，故在 $x<-1$ 与 $x>2$ 时 $f'>0$，在 $-1<x<2$ 时 $f'<0$。",
-          "textEn": "$f'(x)=0$ gives $x=-1$ and $x=2$. Since $f'$ is an upward parabola, $f'>0$ for $x<-1$ and $x>2$, and $f'<0$ for $-1<x<2$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "增函数区间：$x<-1$ 或 $x>2$；减函数区间：$-1<x<2$。",
-          "textEn": "Increasing on $x<-1$ and $x>2$; decreasing on $-1<x<2$."
-        }
-      ]
-    },
-    {
-      "no": 24,
-      "label": "4",
-      "page": 5,
-      "section": "p2a",
-      "marks": "4%",
-      "status": "checked",
-      "topic": "matrix-inverse",
-      "topicZh": "逆矩阵与线性方程组",
-      "topicEn": "Inverse matrix and a linear system",
-      "en": "Given $A=\\begin{pmatrix} 3 & 4\\\\ 2 & -3\\end{pmatrix}$, find $A^{-1}$. Hence solve the system $3x+4y=-1$, $2x-3y=5$.",
-      "zh": "已知 $A=\\begin{pmatrix} 3 & 4\\\\ 2 & -3\\end{pmatrix}$，求 $A^{-1}$。据此，解方程组 $3x+4y=-1$，$2x-3y=5$。",
-      "parts": [],
-      "hint": "二阶逆矩阵公式 $A^{-1}=\\dfrac{1}{ad-bc}\\begin{pmatrix} d & -b\\\\ -c & a\\end{pmatrix}$，行列式要先算准（这里是负数）。解方程组就是 $\\begin{pmatrix}x\\\\y\\end{pmatrix}=A^{-1}\\begin{pmatrix}-1\\\\5\\end{pmatrix}$。",
-      "hintEn": "For a $2\\times2$ matrix use $A^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix} d & -b\\\\ -c & a\\end{pmatrix}$, and get the determinant right (it is negative here). The system is solved by $\\begin{pmatrix}x\\\\y\\end{pmatrix}=A^{-1}\\begin{pmatrix}-1\\\\5\\end{pmatrix}$.",
-      "solution": [
-        {
-          "label": "行列式",
-          "labelEn": "Determinant",
-          "text": "$|A|=(3)(-3)-(4)(2)=-9-8=-17\\ne0$，故 $A$ 可逆。",
-          "textEn": "$|A|=(3)(-3)-(4)(2)=-9-8=-17\\ne0$, so $A$ is invertible."
-        },
-        {
-          "label": "逆矩阵",
-          "labelEn": "Inverse",
-          "text": "$A^{-1}=-\\dfrac{1}{17}\\begin{pmatrix} -3 & -4\\\\ -2 & 3\\end{pmatrix}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}$。",
-          "textEn": "$A^{-1}=-\\frac{1}{17}\\begin{pmatrix} -3 & -4\\\\ -2 & 3\\end{pmatrix}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}$."
-        },
-        {
-          "label": "解方程组",
-          "labelEn": "Solve the system",
-          "text": "$\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}\\begin{pmatrix}-1\\\\5\\end{pmatrix}=\\begin{pmatrix}\\frac{-3+20}{17}\\\\ \\frac{-2-15}{17}\\end{pmatrix}$。",
-          "textEn": "$\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}\\begin{pmatrix}-1\\\\5\\end{pmatrix}=\\begin{pmatrix}\\frac{-3+20}{17}\\\\ \\frac{-2-15}{17}\\end{pmatrix}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$A^{-1}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}$，$\\boxed{x=1,\\ y=-1}$。验算：$3(1)+4(-1)=-1$，$2(1)-3(-1)=5$。",
-          "textEn": "$A^{-1}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}$ and $\\boxed{x=1,\\ y=-1}$. Check: $3(1)+4(-1)=-1$ and $2(1)-3(-1)=5$."
-        }
-      ]
-    },
-    {
-      "no": 25,
-      "label": "5",
-      "page": 5,
-      "section": "p2a",
-      "marks": "4%",
-      "status": "checked",
-      "topic": "logarithms",
-      "topicZh": "对数运算",
-      "topicEn": "Laws of logarithms",
-      "en": "Simplify $\\log_{\\sqrt{3}}9+\\dfrac{1}{2}\\log 25+\\log 2-\\log_{4}9\\times\\log_{3}8$.",
-      "zh": "化简 $\\log_{\\sqrt{3}}9+\\dfrac{1}{2}\\log 25+\\log 2-\\log_{4}9\\times\\log_{3}8$。",
-      "parts": [],
-      "hint": "四项分别处理：底数为 $\\sqrt{3}$ 的那个用换底换成 $3$；$\\frac{1}{2}\\log 25=\\log 5$；最后一个乘积用换底公式化成 $\\frac{\\log 9}{\\log 4}\\cdot\\frac{\\log 8}{\\log 3}$，连锁约分。",
-      "hintEn": "Handle the four pieces separately: change the base $\\sqrt{3}$ logarithm to base $3$; $\\frac{1}{2}\\log 25=\\log 5$; and rewrite the final product by the change-of-base formula as $\\frac{\\log 9}{\\log 4}\\cdot\\frac{\\log 8}{\\log 3}$, where the factors cancel.",
-      "solution": [
-        {
-          "label": "第一项",
-          "labelEn": "First term",
-          "text": "$\\log_{\\sqrt{3}}9=\\dfrac{\\log_{3}9}{\\log_{3}\\sqrt{3}}=\\dfrac{2}{\\frac{1}{2}}=4$。",
-          "textEn": "$\\log_{\\sqrt{3}}9=\\frac{\\log_{3}9}{\\log_{3}\\sqrt{3}}=\\frac{2}{1/2}=4$."
-        },
-        {
-          "label": "第二、三项",
-          "labelEn": "Second and third terms",
-          "text": "$\\dfrac{1}{2}\\log 25=\\log 5$，与 $\\log 2$ 合起来是 $\\log 10=1$。",
-          "textEn": "$\\frac{1}{2}\\log 25=\\log 5$, which together with $\\log 2$ gives $\\log 10=1$."
-        },
-        {
-          "label": "第四项",
-          "labelEn": "Fourth term",
-          "text": "$\\log_{4}9=\\dfrac{\\log 9}{\\log 4}=\\dfrac{2\\log 3}{2\\log 2}=\\dfrac{\\log 3}{\\log 2}$，$\\log_{3}8=\\dfrac{3\\log 2}{\\log 3}$，相乘得 $3$。",
-          "textEn": "$\\log_{4}9=\\frac{\\log 9}{\\log 4}=\\frac{2\\log 3}{2\\log 2}=\\frac{\\log 3}{\\log 2}$ and $\\log_{3}8=\\frac{3\\log 2}{\\log 3}$, whose product is $3$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$4+1-3=\\boxed{2}$。",
-          "textEn": "$4+1-3=\\boxed{2}$."
-        }
-      ]
-    },
-    {
-      "no": 26,
-      "label": "6",
-      "page": 6,
-      "section": "p2b",
-      "marks": "10%",
-      "status": "checked",
-      "topic": "statistics",
-      "topicZh": "频数表、平均数与方差",
-      "topicEn": "Frequency table, mean and variance",
-      "en": "Table 1 shows the scores a student obtained in 24 rounds of a game.",
-      "zh": "表 1 显示某学生在 24 局游戏中的得分。",
-      "parts": [
-        {
-          "label": "(a)(i)",
-          "marks": "1%",
-          "en": "Find the value of $x$.",
-          "zh": "求 $x$ 的值。",
-          "table": {
-            "head": [
-              "得分 $x_i$",
-              "1",
-              "2",
-              "3",
-              "4"
-            ],
-            "rows": [
-              [
-                "频数 $f_i$",
-                "4",
-                "8",
-                "$x$",
-                "$x$"
-              ]
-            ]
-          }
-        },
-        {
-          "label": "(a)(ii)",
-          "marks": "2%",
-          "en": "Find the mean of the data.",
-          "zh": "求这组数据的平均数。"
-        },
-        {
-          "label": "(a)(iii)",
-          "marks": "3%",
-          "en": "Find the variance of the data.",
-          "zh": "求这组数据的方差。"
-        },
-        {
-          "label": "(b)",
-          "marks": "4%",
-          "en": "If the equation $x^{2}+(k-2)x+1=0$ has two distinct real roots, find the range of values of $k$.",
-          "zh": "若方程 $x^{2}+(k-2)x+1=0$ 有两个相异的实根，求 $k$ 的取值范围。"
-        }
-      ],
-      "hint": "(a) 频数总和是 $24$，先用它定 $x$；平均数用 $\\frac{\\sum f_ix_i}{\\sum f_i}$，方差用 $\\frac{\\sum f_ix_i^{2}}{n}-\\bar x^{2}$（这一步不要漏平方）。(b) 两个相异实根 ⇒ 判别式 $>0$，注意 $(k-2)^{2}>4$ 要解成 $k-2>2$ 或 $k-2<-2$。",
-      "hintEn": "'(a)' The frequencies add up to $24$, which fixes $x$; then use $\\bar x=\\frac{\\sum f_ix_i}{\\sum f_i}$ and the variance $\\frac{\\sum f_ix_i^{2}}{n}-\\bar x^{2}$ (do not forget the square). (b) Two distinct real roots needs $\\Delta>0$; note $(k-2)^{2}>4$ splits into $k-2>2$ or $k-2<-2$.",
-      "solution": [
-        {
-          "label": "(a)(i) 求 x",
-          "labelEn": "(a)(i) Find x",
-          "text": "$4+8+x+x=24\\Rightarrow 2x=12\\Rightarrow x=6$。",
-          "textEn": "$4+8+x+x=24$, so $2x=12$ and $x=6$."
-        },
-        {
-          "label": "(a)(ii) 平均数",
-          "labelEn": "(a)(ii) Mean",
-          "text": "$\\sum f_ix_i=1(4)+2(8)+3(6)+4(6)=4+16+18+24=62$，$\\bar x=\\dfrac{62}{24}=\\dfrac{31}{12}\\approx2.58$。",
-          "textEn": "$\\sum f_ix_i=1(4)+2(8)+3(6)+4(6)=4+16+18+24=62$, so $\\bar x=\\frac{62}{24}=\\frac{31}{12}\\approx2.58$."
-        },
-        {
-          "label": "(a)(iii) 方差",
-          "labelEn": "(a)(iii) Variance",
-          "text": "$\\sum f_ix_i^{2}=1(4)+4(8)+9(6)+16(6)=4+32+54+96=186$，方差 $=\\dfrac{186}{24}-\\left(\\dfrac{31}{12}\\right)^{2}=\\dfrac{31}{4}-\\dfrac{961}{144}=\\dfrac{1116-961}{144}=\\dfrac{155}{144}\\approx1.08$。",
-          "textEn": "$\\sum f_ix_i^{2}=1(4)+4(8)+9(6)+16(6)=4+32+54+96=186$, so the variance is $\\frac{186}{24}-\\left(\\frac{31}{12}\\right)^{2}=\\frac{31}{4}-\\frac{961}{144}=\\frac{1116-961}{144}=\\frac{155}{144}\\approx1.08$."
-        },
-        {
-          "label": "(b) 判别式",
-          "labelEn": "(b) Discriminant",
-          "text": "$\\Delta=(k-2)^{2}-4>0\\Rightarrow (k-2)^{2}>4\\Rightarrow k-2>2$ 或 $k-2<-2$。",
-          "textEn": "$\\Delta=(k-2)^{2}-4>0$, so $(k-2)^{2}>4$, i.e. $k-2>2$ or $k-2<-2$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$x=6$；平均数 $\\dfrac{31}{12}\\approx2.58$；方差 $\\dfrac{155}{144}\\approx1.08$；$\\boxed{k>4\\text{ 或 }k<0}$。",
-          "textEn": "$x=6$; mean $\\frac{31}{12}\\approx2.58$; variance $\\frac{155}{144}\\approx1.08$; $\\boxed{k>4\\ \\text{or}\\ k<0}$."
-        }
-      ]
-    },
-    {
-      "no": 27,
-      "label": "7",
-      "page": 6,
-      "section": "p2b",
-      "marks": "10%",
-      "status": "checked",
-      "topic": "index-number",
-      "topicZh": "物价指数与复利",
-      "topicEn": "Price index and compound interest",
-      "en": "Table 2 shows the price indices and weights of three items of expenditure in 2023, with 2019 as the base year.",
-      "zh": "表 2 为三种消费项目在 2023 年的价比及权数，其中价比以 2019 年为基期。",
-      "parts": [
-        {
-          "label": "(a)(i)",
-          "marks": "2%",
-          "en": "Taking 2019 as the base year, find the composite index of these three items in 2023.",
-          "zh": "以 2019 年为基期，求这三种消费项目在 2023 年的综合指数。",
-          "table": {
-            "head": [
-              "消费项目",
-              "衣服",
-              "娱乐",
-              "医疗"
-            ],
-            "rows": [
-              [
-                "价比",
-                "110",
-                "125",
-                "140"
-              ],
-              [
-                "权数",
-                "40",
-                "35",
-                "25"
-              ]
-            ]
-          }
-        },
-        {
-          "label": "(a)(ii)",
-          "marks": "2%",
-          "en": "If the price of Entertainment in 2019 was RM560, find its price in 2023.",
-          "zh": "若「娱乐」在 2019 年的价格为 RM560，求该项目在 2023 年的价格。"
-        },
-        {
-          "label": "(a)(iii)",
-          "marks": "2%",
-          "en": "If the price of Medical in 2023 was RM980, find its price in 2019.",
-          "zh": "若「医疗」在 2023 年的价格为 RM980，求该项目在 2019 年的价格。"
-        },
-        {
-          "label": "(b)",
-          "marks": "4%",
-          "en": "A principal of RM200,000 earns interest at 5% per annum compounded half-yearly. Using compound interest, find by how much the deposit has increased after 5 years.",
-          "zh": "已知本金是 RM200,000，年利率是 5%，每半年计息一次。以复利计算，求 5 年后的存款增加了多少？"
-        }
-      ],
-      "hint": "综合指数 $=\\dfrac{\\sum W_iI_i}{\\sum W_i}$，权数之和刚好 100，所以直接除以 100。价比与价格的关系是「新价 = 旧价 × 价比 ÷ 100」。(b) 每半年计息一次 ⇒ 利率减半、期数加倍，增加额 = 本利和 − 本金。",
-      "hintEn": "The composite index is $\\frac{\\sum W_iI_i}{\\sum W_i}$, and the weights already add up to $100$, so divide by $100$. Prices scale as 'new price = old price × index ÷ 100'. (b) Half-yearly compounding halves the rate and doubles the number of periods; the increase is the amount minus the principal.",
-      "solution": [
-        {
-          "label": "(a)(i) 综合指数",
-          "labelEn": "(a)(i) Composite index",
-          "text": "$\\dfrac{110(40)+125(35)+140(25)}{100}=\\dfrac{4400+4375+3500}{100}=\\dfrac{12275}{100}=122.75$。",
-          "textEn": "$\\frac{110(40)+125(35)+140(25)}{100}=\\frac{4400+4375+3500}{100}=\\frac{12275}{100}=122.75$."
-        },
-        {
-          "label": "(a)(ii) 娱乐 2023 年价格",
-          "labelEn": "(a)(ii) Entertainment in 2023",
-          "text": "$560\\times\\dfrac{125}{100}=$ RM$700$。",
-          "textEn": "$560\\times\\frac{125}{100}=$ RM$700$."
-        },
-        {
-          "label": "(a)(iii) 医疗 2019 年价格",
-          "labelEn": "(a)(iii) Medical in 2019",
-          "text": "$980\\div\\dfrac{140}{100}=980\\times\\dfrac{100}{140}=$ RM$700$。",
-          "textEn": "$980\\div\\frac{140}{100}=980\\times\\frac{100}{140}=$ RM$700$."
-        },
-        {
-          "label": "(b) 复利",
-          "labelEn": "(b) Compound interest",
-          "text": "每半年利率 $2.5\\%$，5 年共 $10$ 期：$A=200000(1.025)^{10}=200000(1.2800845)\\approx256016.90$。",
-          "textEn": "Rate per half-year $2.5\\%$, ten periods in five years: $A=200000(1.025)^{10}=200000(1.2800845)\\approx256016.90$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "综合指数 $122.75$；娱乐 RM$700$；医疗 RM$700$；增加 $256016.90-200000=\\boxed{\\text{RM}\\,56016.90}$。",
-          "textEn": "Composite index $122.75$; entertainment RM$700$; medical RM$700$; increase $256016.90-200000=\\boxed{\\text{RM}\\,56016.90}$."
-        }
-      ]
-    },
-    {
-      "no": 28,
-      "label": "8",
-      "page": 7,
-      "section": "p2b",
-      "marks": "10%",
-      "status": "checked",
-      "topic": "probability-trig",
-      "topicZh": "组合概率与三角方程",
-      "topicEn": "Combinatorial probability and a trigonometric equation",
-      "en": "(a) A basket contains 8 apples, 5 oranges and 7 pears. Three fruits are drawn at random. (b) Solve the equation $2\\cos x=-\\cos(270^{\\circ}+x)$ for $0^{\\circ}<x\\le 360^{\\circ}$.",
-      "zh": "(a) 一个篮子里有 8 个苹果、5 个橙及 7 个梨。随机抽取 3 个水果。(b) 解方程式 $2\\cos x=-\\cos(270^{\\circ}+x)$，$0^{\\circ}<x\\le 360^{\\circ}$。",
-      "parts": [
-        {
-          "label": "(a)(i)",
-          "marks": "3%",
-          "en": "Find the probability that the three fruits are of three different kinds.",
-          "zh": "求抽得三种不同水果的概率。"
-        },
-        {
-          "label": "(a)(ii)",
-          "marks": "3%",
-          "en": "Find the probability that at least one apple is drawn.",
-          "zh": "求至少抽得一个苹果的概率。"
-        },
-        {
-          "label": "(b)",
-          "marks": "4%",
-          "en": "Solve the equation $2\\cos x=-\\cos(270^{\\circ}+x)$ for $0^{\\circ}<x\\le 360^{\\circ}$.",
-          "zh": "解方程式 $2\\cos x=-\\cos(270^{\\circ}+x)$，$0^{\\circ}<x\\le 360^{\\circ}$。"
-        }
-      ],
-      "hint": "(a) 总数 $8+5+7=20$，抽 3 个的分母是 $\\binom{20}{3}=1140$。(i) 三类各一个：$8\\times5\\times7$。(ii) 「至少一个」用反面：一个苹果都没有就是从 $5+7=12$ 个里抽 3 个。(b) 先化简 $\\cos(270^{\\circ}+x)=\\sin x$，整式变成 $2\\cos x=-\\sin x$，即 $\\tan x=-2$；正切为负落在第二、第四象限。",
-      "hintEn": "'(a)' There are $8+5+7=20$ fruits, so the denominator is $\\binom{20}{3}=1140$. (i) One of each kind: $8\\times5\\times7$. (ii) Use the complement: no apple at all means drawing 3 from the $12$ non-apples. (b) First $\\cos(270^{\\circ}+x)=\\sin x$, so the equation becomes $2\\cos x=-\\sin x$, i.e. $\\tan x=-2$; a negative tangent puts $x$ in the second or fourth quadrant.",
-      "solution": [
-        {
-          "label": "(a) 样本空间",
-          "labelEn": "(a) Sample space",
-          "text": "$\\binom{20}{3}=\\dfrac{20\\cdot19\\cdot18}{6}=1140$。",
-          "textEn": "$\\binom{20}{3}=\\frac{20\\cdot19\\cdot18}{6}=1140$."
-        },
-        {
-          "label": "(a)(i) 三种不同",
-          "labelEn": "(a)(i) Three different kinds",
-          "text": " favourable $=8\\times5\\times7=280$，$P=\\dfrac{280}{1140}=\\dfrac{14}{57}\\approx0.246$。",
-          "textEn": "Favourable outcomes $=8\\times5\\times7=280$, so $P=\\frac{280}{1140}=\\frac{14}{57}\\approx0.246$."
-        },
-        {
-          "label": "(a)(ii) 至少一个苹果",
-          "labelEn": "(a)(ii) At least one apple",
-          "text": "反面：$\\binom{12}{3}=220$，$P=1-\\dfrac{220}{1140}=\\dfrac{920}{1140}=\\dfrac{46}{57}\\approx0.807$。",
-          "textEn": "Complement: $\\binom{12}{3}=220$, so $P=1-\\frac{220}{1140}=\\frac{920}{1140}=\\frac{46}{57}\\approx0.807$."
-        },
-        {
-          "label": "(b) 化简方程",
-          "labelEn": "(b) Simplify",
-          "text": "$\\cos(270^{\\circ}+x)=\\cos270^{\\circ}\\cos x-\\sin270^{\\circ}\\sin x=0-\\left(-1\\right)\\sin x=\\sin x$，故 $2\\cos x=-\\sin x$。",
-          "textEn": "$\\cos(270^{\\circ}+x)=\\cos270^{\\circ}\\cos x-\\sin270^{\\circ}\\sin x=0-(-1)\\sin x=\\sin x$, so $2\\cos x=-\\sin x$."
-        },
-        {
-          "label": "(b) 解",
-          "labelEn": "(b) Solve",
-          "text": "$\\tan x=-2$，基本角 $\\tan^{-1}2=63.43^{\\circ}$，第二象限 $180^{\\circ}-63.43^{\\circ}=116.57^{\\circ}$，第四象限 $360^{\\circ}-63.43^{\\circ}=296.57^{\\circ}$。",
-          "textEn": "$\\tan x=-2$; the acute reference angle is $\\tan^{-1}2=63.43^{\\circ}$, so in the second quadrant $x=180^{\\circ}-63.43^{\\circ}=116.57^{\\circ}$ and in the fourth $x=360^{\\circ}-63.43^{\\circ}=296.57^{\\circ}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "(a)(i) $\\dfrac{14}{57}$；(a)(ii) $\\dfrac{46}{57}$；(b) $\\boxed{x=116.57^{\\circ}\\ \\text{或}\\ 296.57^{\\circ}}$。",
-          "textEn": "(a)(i) $\\frac{14}{57}$; (a)(ii) $\\frac{46}{57}$; (b) $\\boxed{x=116.57^{\\circ}\\ \\text{or}\\ 296.57^{\\circ}}$."
-        }
-      ]
-    },
-    {
-      "no": 29,
-      "label": "9",
-      "page": 7,
-      "section": "p2b",
-      "marks": "10%",
-      "status": "checked",
-      "topic": "pyramid-factor",
-      "topicZh": "棱锥与余式定理",
-      "topicEn": "Pyramid geometry and the remainder theorem",
-      "en": "(a) Figure 1 shows a regular pyramid $TABCD$ whose base $ABCD$ is a square of side 4 cm with centre $O$, and each of the four lateral faces is an equilateral triangle. (b) Let $f(x)=4x^{3}+kx^{2}-x-2$.",
-      "zh": "(a) 图 1 中，$TABCD$ 是正棱锥，$O$ 是边长为 4 cm 的正方形 $ABCD$ 的中心，且四个侧面都是等边三角形。(b) 设 $f(x)=4x^{3}+kx^{2}-x-2$。",
-      "parts": [
-        {
-          "label": "(a)(i)",
-          "marks": "2%",
-          "en": "Find $TO$.",
-          "zh": "求 $TO$。"
-        },
-        {
-          "label": "(a)(ii)",
-          "marks": "3%",
-          "en": "Find the angle between the plane $TBC$ and the plane $ABCD$, correct to $0.01^{\\circ}$.",
-          "zh": "求平面 $TBC$ 与平面 $ABCD$ 的夹角（答案准确至 $0.01^{\\circ}$）。"
-        },
-        {
-          "label": "(b)(i)",
-          "marks": "3%",
-          "en": "If $f(x)$ is divisible by $x+2$, find $k$; hence factorise $f(x)$ completely.",
-          "zh": "若 $f(x)$ 能够被 $x+2$ 整除，求 $k$ 的值；据此，因式分解 $f(x)$。"
-        },
-        {
-          "label": "(b)(ii)",
-          "marks": "2%",
-          "en": "Find the remainder when $f(x)$ is divided by $x-1$.",
-          "zh": "求 $f(x)$ 被 $x-1$ 除时所得的余数。"
-        }
-      ],
-      "figure": {
-        "src": "fig-p2q9-1.svg",
-        "alt": "正棱锥 TABCD：底 ABCD 为边长 4 cm 的正方形，O 为对角线交点，TO 为高，侧棱标 4 cm",
-        "caption": "题图 1：正棱锥 $TABCD$（底为边长 4 cm 的正方形，侧面为等边三角形）。"
-      },
-      "hint": "(a) 侧面是等边三角形，所以斜棱 $TA=TB=TC=TD=4$。(i) $OA$ 是半对角线 $2\\sqrt{2}$，再用直角三角形 $TOA$。(ii) 取 $BC$ 的中点 $M$，夹角就是 $\\angle TMO$，其中 $OM=2$。(b) 整除 $x+2$ ⇒ $f(-2)=0$；余数定理 ⇒ 除以 $x-1$ 的余数就是 $f(1)$。",
-      "hintEn": "'(a)' The lateral faces are equilateral, so every slant edge is $4$. (i) $OA$ is half the diagonal, $2\\sqrt{2}$; then use the right triangle $TOA$. (ii) Let $M$ be the midpoint of $BC$; the required angle is $\\angle TMO$ with $OM=2$. (b) Divisibility by $x+2$ means $f(-2)=0$; the remainder theorem says the remainder on division by $x-1$ is $f(1)$.",
-      "solution": [
-        {
-          "label": "(a)(i) 求 TO",
-          "labelEn": "(a)(i) Find TO",
-          "text": "$OA=\\dfrac{4\\sqrt2}{2}=2\\sqrt2$，$TO=\\sqrt{TA^{2}-OA^{2}}=\\sqrt{16-8}=2\\sqrt2\\approx2.83$ cm。",
-          "textEn": "$OA=\\frac{4\\sqrt2}{2}=2\\sqrt2$, so $TO=\\sqrt{TA^{2}-OA^{2}}=\\sqrt{16-8}=2\\sqrt2\\approx2.83$ cm."
-        },
-        {
-          "label": "(a)(ii) 夹角",
-          "labelEn": "(a)(ii) The angle",
-          "text": "$M$ 为 $BC$ 中点，$OM=2$，$TM\\perp BC$，故 $\\tan\\angle TMO=\\dfrac{TO}{OM}=\\dfrac{2\\sqrt2}{2}=\\sqrt2$。",
-          "textEn": "With $M$ the midpoint of $BC$, $OM=2$ and $TM\\perp BC$, so $\\tan\\angle TMO=\\frac{TO}{OM}=\\frac{2\\sqrt2}{2}=\\sqrt2$."
-        },
-        {
-          "label": "(a)(ii) 答案",
-          "labelEn": "(a)(ii) Answer",
-          "text": "$\\angle TMO=\\tan^{-1}\\sqrt2=54.7356^{\\circ}\\approx\\boxed{54.74^{\\circ}}$。",
-          "textEn": "$\\angle TMO=\\tan^{-1}\\sqrt2=54.7356^{\\circ}\\approx\\boxed{54.74^{\\circ}}$."
-        },
-        {
-          "label": "(b)(i) 求 k 并分解",
-          "labelEn": "(b)(i) Find k and factorise",
-          "text": "$f(-2)=4(-8)+k(4)+2-2=-32+4k=0\\Rightarrow k=8$；$f(x)=4x^{3}+8x^{2}-x-2=(x+2)(4x^{2}-1)=(x+2)(2x-1)(2x+1)$。",
-          "textEn": "$f(-2)=4(-8)+k(4)+2-2=-32+4k=0$, so $k=8$; then $f(x)=4x^{3}+8x^{2}-x-2=(x+2)(4x^{2}-1)=(x+2)(2x-1)(2x+1)$."
-        },
-        {
-          "label": "(b)(ii) 余数",
-          "labelEn": "(b)(ii) Remainder",
-          "text": "余数 $=f(1)=4+8-1-2=9$。",
-          "textEn": "Remainder $=f(1)=4+8-1-2=9$."
-        }
-      ]
-    },
-    {
-      "no": 30,
-      "label": "10",
-      "page": 8,
-      "section": "p2b",
-      "marks": "10%",
-      "status": "checked",
-      "topic": "counting-ap",
-      "topicZh": "排列组合与等差数列",
-      "topicEn": "Permutations, combinations and an arithmetic series",
-      "en": "(a) 3 teachers and 4 students line up for a photograph. (b) A bookshop has 5 different science-fiction comics, 4 different romance comics and 6 different action comics. (c) Mei saves RM600 in the first month and RM75 more than the previous month from the second month onwards.",
-      "zh": "(a) 有 3 位老师及 4 名学生排成一排照相。(b) 天天书店有三类漫画：科幻、爱情和热血，该店有 5 本不同的科幻漫画、4 本不同的爱情漫画和 6 本不同的热血漫画。(c) 小美第一次存入银行 RM600，从第二个月开始，每个月比上个月多存 RM75。",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "2%",
-          "en": "If the teachers must stand together, how many different arrangements are there?",
-          "zh": "若老师必须在一起，则共有多少种的排法？"
-        },
-        {
-          "label": "(b)(i)",
-          "marks": "2%",
-          "en": "If 7 comics are chosen from all of them, how many combinations are there?",
-          "zh": "若从这些漫画中选出 7 本，共有多少个组合？"
-        },
-        {
-          "label": "(b)(ii)",
-          "marks": "2%",
-          "en": "If 2 comics are chosen from each category, how many combinations are there?",
-          "zh": "若从每类漫画各选出 2 本，共有多少个组合？"
-        },
-        {
-          "label": "(c)",
-          "marks": "4%",
-          "en": "Find the minimum number of months needed for the total amount saved to exceed RM18,000 for the first time.",
-          "zh": "求至少需要多少个月，她所存入的本金总额首次超过 RM18,000。"
-        }
-      ],
-      "hint": "(a) 老师相邻 ⇒ 先把 3 位老师绑成一团，与 4 名学生共 5 个单位排，再乘团内 3!。(b) 总数 $5+4+6=15$。(i) 只是「选出」，用组合 $\\binom{15}{7}$。(ii) 三类各选 2 本，三个组合数相乘。(c) 等差数列 $a=600$、$d=75$，令 $S_n>18000$ 解二次不等式，取最小正整数。",
-      "hintEn": "'(a)' Adjacent teachers: bundle the 3 teachers into one unit, arrange these 5 units with the 4 students, then multiply by $3!$ inside the block. (b) There are $5+4+6=15$ comics. (i) Choosing only, so use $\\binom{15}{7}$. (ii) Choose 2 from each category and multiply the three counts. (c) Arithmetic series with $a=600$, $d=75$; solve $S_n>18000$ and take the smallest positive integer.",
-      "solution": [
-        {
-          "label": "(a) 捆绑",
-          "labelEn": "(a) Bundle",
-          "text": "$3!\\times5!=6\\times120=720$ 种。",
-          "textEn": "$3!\\times5!=6\\times120=720$ arrangements."
-        },
-        {
-          "label": "(b)(i) 组合",
-          "labelEn": "(b)(i) Combination",
-          "text": "$\\binom{15}{7}=\\dfrac{15\\cdot14\\cdot13\\cdot12\\cdot11\\cdot10\\cdot9}{7!}=6435$。",
-          "textEn": "$\\binom{15}{7}=\\frac{15\\cdot14\\cdot13\\cdot12\\cdot11\\cdot10\\cdot9}{7!}=6435$."
-        },
-        {
-          "label": "(b)(ii) 各选 2 本",
-          "labelEn": "(b)(ii) Two of each",
-          "text": "$\\binom{5}{2}\\binom{4}{2}\\binom{6}{2}=10\\times6\\times15=900$。",
-          "textEn": "$\\binom{5}{2}\\binom{4}{2}\\binom{6}{2}=10\\times6\\times15=900$."
-        },
-        {
-          "label": "(c) 列式",
-          "labelEn": "(c) Set up",
-          "text": "$S_n=\\dfrac{n}{2}\\left[2(600)+(n-1)75\\right]>18000\\Rightarrow 75n^{2}+1125n-36000>0$，即 $n^{2}+15n-480>0$。",
-          "textEn": "$S_n=\\frac{n}{2}[2(600)+(n-1)75]>18000$, so $75n^{2}+1125n-36000>0$, i.e. $n^{2}+15n-480>0$."
-        },
-        {
-          "label": "(c) 求解",
-          "labelEn": "(c) Solve",
-          "text": "临界值 $n=\\dfrac{-15+\\sqrt{225+1920}}{2}=\\dfrac{-15+\\sqrt{2145}}{2}\\approx15.66$，取 $n=16$。验算：$S_{15}=16875$，$S_{16}=18600$。",
-          "textEn": "The critical value is $n=\\frac{-15+\\sqrt{225+1920}}{2}=\\frac{-15+\\sqrt{2145}}{2}\\approx15.66$, so $n=16$. Check: $S_{15}=16875$ and $S_{16}=18600$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "(a) $720$ 种；(b)(i) $6435$ 个；(b)(ii) $900$ 个；(c) $\\boxed{16\\ \\text{个月}}$。",
-          "textEn": "(a) $720$; (b)(i) $6435$; (b)(ii) $900$; (c) $\\boxed{16\\ \\text{months}}$."
-        }
-      ]
-    },
-    {
-      "no": 31,
-      "label": "11",
-      "page": 8,
-      "section": "p2b",
-      "marks": "10%",
-      "status": "checked",
-      "topic": "differentiation-integration",
-      "topicZh": "微分的应用与球的体积",
-      "topicEn": "Applications of differentiation and the volume of a sphere",
-      "en": "(a) If $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$, find $\\displaystyle\\int_{0}^{2}f(x)\\,dx$. (b) The volume of a sphere of radius $r$ is $V=\\dfrac{4}{3}\\pi r^{3}$.",
-      "zh": "(a) 若 $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$，求 $\\displaystyle\\int_{0}^{2}f(x)\\,dx$。(b) 已知半径为 $r$ 的球体的体积 $V=\\dfrac{4}{3}\\pi r^{3}$。",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "4%",
-          "en": "If $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$, find $\\displaystyle\\int_{0}^{2}f(x)\\,dx$.",
-          "zh": "若 $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$，求 $\\displaystyle\\int_{0}^{2}f(x)\\,dx$。"
-        },
-        {
-          "label": "(b)(i)",
-          "marks": "3%",
-          "en": "Using differentiation, find the approximate increase in the volume of the sphere when the radius increases from 3 cm to 3.02 cm (leave the answer in terms of $\\pi$).",
-          "zh": "利用微分法，求半径从 3 cm 增加到 3.02 cm 时，球体体积的近似增量（答案保留 $\\pi$）。"
-        },
-        {
-          "label": "(b)(ii)",
-          "marks": "3%",
-          "en": "The radius increases at $0.5$ cm/s. Find the rate of increase of the volume when the volume is $36\\pi$ cm$^{3}$ (leave the answer in terms of $\\pi$).",
-          "zh": "设球体的半径以 0.5 cm/s 的速率增加。求当体积为 $36\\pi$ cm$^{3}$ 时，球体体积增加的速率（答案保留 $\\pi$）。"
-        }
-      ],
-      "hint": "(a) 先把 $2$ 移开：$\\int_0^2f=\\frac{1}{2}\\int_0^2 2f=\\frac{1}{2}\\left[F(2)-F(0)\\right]$，$F$ 就是括号里那个分式，直接代两端。(b) 近似增量用 $dV\\approx\\frac{dV}{dr}\\Delta r$；速率问题用 $\\frac{dV}{dt}=\\frac{dV}{dr}\\cdot\\frac{dr}{dt}$，先由 $V=36\\pi$ 反求 $r$。",
-      "hintEn": "'(a)' Pull the factor $2$ out: $\\int_0^2f=\\frac{1}{2}\\int_0^2 2f=\\frac{1}{2}[F(2)-F(0)]$, where $F$ is the fraction in the bracket, so substitute the two endpoints. (b) The approximate increase is $dV\\approx\\frac{dV}{dr}\\Delta r$; for the rate use $\\frac{dV}{dt}=\\frac{dV}{dr}\\cdot\\frac{dr}{dt}$, and first find $r$ from $V=36\\pi$.",
-      "solution": [
-        {
-          "label": "(a) 用微积分基本定理",
-          "labelEn": "(a) Fundamental theorem",
-          "text": "$\\displaystyle\\int_{0}^{2}2f(x)\\,dx=\\left[\\dfrac{x^{2}+2x-5}{x-1}\\right]_{0}^{2}$，$x=2$ 时值为 $\\dfrac{4+4-5}{1}=3$，$x=0$ 时值为 $\\dfrac{-5}{-1}=5$。",
-          "textEn": "$\\int_{0}^{2}2f(x)\\,dx=\\left[\\frac{x^{2}+2x-5}{x-1}\\right]_{0}^{2}$; at $x=2$ this is $\\frac{4+4-5}{1}=3$ and at $x=0$ it is $\\frac{-5}{-1}=5$."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "$\\displaystyle\\int_{0}^{2}f(x)\\,dx=\\frac{1}{2}(3-5)=\\boxed{-1}$。",
-          "textEn": "$\\int_{0}^{2}f(x)\\,dx=\\frac{1}{2}(3-5)=\\boxed{-1}$."
-        },
-        {
-          "label": "(b)(i) 近似增量",
-          "labelEn": "(b)(i) Approximate increase",
-          "text": "$\\dfrac{dV}{dr}=4\\pi r^{2}$，$r=3$、$\\Delta r=0.02$：$\\Delta V\\approx4\\pi(9)(0.02)=0.72\\pi$ cm$^{3}$。",
-          "textEn": "$\\frac{dV}{dr}=4\\pi r^{2}$; with $r=3$ and $\\Delta r=0.02$, $\\Delta V\\approx4\\pi(9)(0.02)=0.72\\pi$ cm$^{3}$."
-        },
-        {
-          "label": "(b)(ii) 相关变率",
-          "labelEn": "(b)(ii) Related rates",
-          "text": "$V=36\\pi\\Rightarrow\\dfrac{4}{3}\\pi r^{3}=36\\pi\\Rightarrow r^{3}=27\\Rightarrow r=3$；$\\dfrac{dV}{dt}=4\\pi(3)^{2}(0.5)=18\\pi$ cm$^{3}$/s。",
-          "textEn": "$V=36\\pi$ gives $\\frac{4}{3}\\pi r^{3}=36\\pi$, so $r^{3}=27$ and $r=3$; hence $\\frac{dV}{dt}=4\\pi(3)^{2}(0.5)=18\\pi$ cm$^{3}$/s."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "(a) $-1$；(b)(i) $\\boxed{0.72\\pi\\ \\text{cm}^{3}}$；(b)(ii) $\\boxed{18\\pi\\ \\text{cm}^{3}/\\text{s}}$。",
-          "textEn": "(a) $-1$; (b)(i) $\\boxed{0.72\\pi\\ \\text{cm}^{3}}$; (b)(ii) $\\boxed{18\\pi\\ \\text{cm}^{3}/\\text{s}}$."
-        }
-      ],
-      "alt": {
-        "title": "另解：(b)(i) 直接算体积差",
-        "titleEn": "Alternative: (b)(i) exact difference",
-        "body": "$\\Delta V=\\frac{4}{3}\\pi(3.02^{3}-3^{3})=\\frac{4}{3}\\pi(27.543)-\\frac{4}{3}\\pi(27)=0.724\\pi$，与微分近似 $0.72\\pi$ 相差不到 $0.01\\pi$，正好说明微分法为什么够用。",
-        "bodyEn": "$\\Delta V=\\frac{4}{3}\\pi(3.02^{3}-3^{3})=\\frac{4}{3}\\pi(27.543)-\\frac{4}{3}\\pi(27)=0.724\\pi$, which differs from the linear approximation $0.72\\pi$ by less than $0.01\\pi$ — a good illustration of why the differential is good enough."
-      }
-    },
-    {
-      "no": 32,
-      "label": "12",
-      "page": 9,
-      "section": "p2b",
-      "marks": "10%",
-      "status": "checked",
-      "topic": "area-volume",
-      "topicZh": "定积分求面积与旋转体体积",
-      "topicEn": "Area and volume of revolution by integration",
-      "en": "(a) Figure 2 shows the graphs of the parabola $y=-x^{2}+4x+3$ and the line $y=x+3$. Find the area of the shaded region. (b) The shaded region in Figure 3 is bounded by the curve $y=4-x^{2}$ and the line $2x+y=4$. Find the volume of the solid formed when this region is rotated through $360^{\\circ}$ about the $x$-axis.",
-      "zh": "(a) 图 2 所示为抛物线 $y=-x^{2}+4x+3$ 与直线 $y=x+3$ 的图像。求图中阴影区域的面积。(b) 图 3 中的阴影区域是由曲线 $y=4-x^{2}$ 与直线 $2x+y=4$ 所围成。求此区域绕 $x$ 轴旋转 $360^{\\circ}$ 所形成的旋转体体积。",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "5%",
-          "en": "Find the area of the shaded region in Figure 2.",
-          "zh": "求图 2 中阴影区域的面积。"
-        },
-        {
-          "label": "(b)",
-          "marks": "5%",
-          "en": "Find the volume of the solid formed when the region in Figure 3 is rotated through $360^{\\circ}$ about the $x$-axis.",
-          "zh": "求图 3 中阴影区域绕 $x$ 轴旋转 $360^{\\circ}$ 所形成的旋转体体积。"
-        }
-      ],
-      "figure": {
-        "src": "fig-p2q12-1.svg",
-        "alt": "上图：抛物线与直线交于 x=0 与 x=3；下图：开口向下的抛物线与直线交于 x=0 与 x=2，阴影在两者之间",
-        "caption": "题图 2（上）与图 3（下）。"
-      },
-      "hint": "(a) 先联立求交点定上下限，再算 $\\int(\\text{上曲线}-\\text{下曲线})$。(b) 绕 $x$ 轴旋转用垫片法：$V=\\pi\\int\\left[y_{\\text{上}}^{2}-y_{\\text{下}}^{2}\\right]dx$，注意两条曲线谁在外侧。",
-      "hintEn": "'(a)' Find the intersections first to get the limits, then integrate (upper curve − lower curve). (b) Rotation about the $x$-axis uses washers: $V=\\pi\\int[y_{\\text{upper}}^{2}-y_{\\text{lower}}^{2}]\\,dx$; be careful which curve is on the outside.",
-      "solution": [
-        {
-          "label": "(a) 交点",
-          "labelEn": "(a) Intersections",
-          "text": "$-x^{2}+4x+3=x+3\\Rightarrow x^{2}-3x=0\\Rightarrow x=0$ 或 $x=3$。",
-          "textEn": "$-x^{2}+4x+3=x+3$ gives $x^{2}-3x=0$, so $x=0$ or $x=3$."
-        },
-        {
-          "label": "(a) 积分",
-          "labelEn": "(a) Integrate",
-          "text": "在 $(0,3)$ 上抛物线在上，面积 $=\\displaystyle\\int_{0}^{3}\\left[(-x^{2}+4x+3)-(x+3)\\right]dx=\\int_{0}^{3}(-x^{2}+3x)\\,dx=\\left[-\\dfrac{x^{3}}{3}+\\dfrac{3x^{2}}{2}\\right]_{0}^{3}$。",
-          "textEn": "On $(0,3)$ the parabola is above the line, so the area is $\\int_{0}^{3}[(-x^{2}+4x+3)-(x+3)]\\,dx=\\int_{0}^{3}(-x^{2}+3x)\\,dx=\\left[-\\frac{x^{3}}{3}+\\frac{3x^{2}}{2}\\right]_{0}^{3}$."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "$=-9+13.5=\\boxed{4.5}$ 平方单位（$=\\frac{9}{2}$）。",
-          "textEn": "$=-9+13.5=\\boxed{4.5}$ square units ($=\\frac{9}{2}$)."
-        },
-        {
-          "label": "(b) 交点",
-          "labelEn": "(b) Intersections",
-          "text": "$2x+y=4\\Rightarrow y=4-2x$；$4-x^{2}=4-2x\\Rightarrow x(x-2)=0\\Rightarrow x=0$ 或 $x=2$，且在此区间曲线在直线上方。",
-          "textEn": "$2x+y=4$ means $y=4-2x$; then $4-x^{2}=4-2x$ gives $x(x-2)=0$, so $x=0$ or $x=2$, and the curve lies above the line on this interval."
-        },
-        {
-          "label": "(b) 垫片法",
-          "labelEn": "(b) Washers",
-          "text": "$V=\\pi\\displaystyle\\int_{0}^{2}\\left[(4-x^{2})^{2}-(4-2x)^{2}\\right]dx=\\pi\\int_{0}^{2}\\left(x^{4}-12x^{2}+16x\\right)dx$。",
-          "textEn": "$V=\\pi\\int_{0}^{2}[(4-x^{2})^{2}-(4-2x)^{2}]\\,dx=\\pi\\int_{0}^{2}(x^{4}-12x^{2}+16x)\\,dx$."
-        },
-        {
-          "label": "(b) 答案",
-          "labelEn": "(b) Answer",
-          "text": "$=\\pi\\left[\\dfrac{x^{5}}{5}-4x^{3}+8x^{2}\\right]_{0}^{2}=\\pi\\left(\\dfrac{32}{5}-32+32\\right)=\\boxed{\\dfrac{32\\pi}{5}\\approx20.1}$ 立方单位。",
-          "textEn": "$=\\pi\\left[\\frac{x^{5}}{5}-4x^{3}+8x^{2}\\right]_{0}^{2}=\\pi\\left(\\frac{32}{5}-32+32\\right)=\\boxed{\\frac{32\\pi}{5}\\approx20.1}$ cubic units."
-        }
-      ]
+     "zh": "$-3$",
+     "en": "$-3$"
     }
-  ]
+   ],
+   "answer": 1,
+   "status": "needs-review",
+   "issue": "原卷 $g(x)$ 中 $x$ 的指数被扫描糊化：若读作一次式 $kx$（即 $g(x)=3kx+1$），则由 $-6k+2=20$ 得 $k=-3$（D）。本站按二次式 $kx^{2}$ 取 $k=3$。",
+   "issueEn": "The exponent of $x$ in $g(x)$ is smudged on the scan. Reading it as the linear $kx$ (so $g(x)=3kx+1$) gives $-6k+2=20$, i.e. $k=-3$ (option D). This site takes the quadratic reading $kx^{2}$, giving $k=3$.",
+   "hint": "先把 $x=1$ 与 $x=-3$ 直接代进去，不必先展开或配方。这题的关键是 $g(1)$ 与 $g(-3)$ 会化成同一个式子。",
+   "hintEn": "Substitute $x=1$ and $x=-3$ directly; there is no need to expand or complete the square first. The point is that $g(1)$ and $g(-3)$ collapse into the same expression.",
+   "solution": [
+    {
+     "label": "代入 x=1",
+     "labelEn": "Put x=1",
+     "text": "$g(1)=k(1)^{2}+2k(1)+1=3k+1$。",
+     "textEn": "$g(1)=k(1)^{2}+2k(1)+1=3k+1$."
+    },
+    {
+     "label": "代入 x=-3",
+     "labelEn": "Put x=-3",
+     "text": "$g(-3)=k(-3)^{2}+2k(-3)+1=9k-6k+1=3k+1$，与 $g(1)$ 恰好相同。",
+     "textEn": "$g(-3)=k(-3)^{2}+2k(-3)+1=9k-6k+1=3k+1$, exactly the same as $g(1)$."
+    },
+    {
+     "label": "求和",
+     "labelEn": "Add",
+     "text": "$g(1)+g(-3)=(3k+1)+(3k+1)=6k+2=20$，故 $6k=18$。",
+     "textEn": "$g(1)+g(-3)=(3k+1)+(3k+1)=6k+2=20$, so $6k=18$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{k=3}$（B）。",
+     "textEn": "$\\boxed{k=3}$, i.e. option B."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "page": 1,
+   "topic": "quadratic-discriminant",
+   "topicZh": "判别式与图像",
+   "topicEn": "Discriminant and graph",
+   "en": "Figure 2 shows part of the graph of $f(x)=2x^{2}-3x+k$. Find the range of values of $k$.",
+   "zh": "图 2 所示为函数 $f(x)=2x^{2}-3x+k$ 的图像，求 $k$ 的取值范围。",
+   "options": [
+    {
+     "zh": "$k>\\dfrac{1}{2}$",
+     "en": "$k>\\frac{1}{2}$"
+    },
+    {
+     "zh": "$0<k<3$",
+     "en": "$0<k<3$"
+    },
+    {
+     "zh": "$k\\le\\dfrac{9}{8}$",
+     "en": "$k\\le\\frac{9}{8}$"
+    },
+    {
+     "zh": "$k>\\dfrac{9}{8}$",
+     "en": "$k>\\frac{9}{8}$"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "figure": {
+    "src": "fig-q2-1.webp",
+    "alt": "抛物线 y=f(x) 的图形：右侧一支向下弯、左侧一支向上拉，两端都停在 x 轴上方",
+    "caption": "原卷图 2：$y=f(x)$ 的图像（与 $x$ 轴没有交点）。"
+   },
+   "hint": "图里两支曲线都没有碰到 $x$ 轴，所以 $f(x)=0$ 没有实根，判别式为负。别忘了开口方向：$x^{2}$ 的系数 $2>0$，开口向上。",
+   "hintEn": "Neither branch in Figure 2 reaches the $x$-axis, so $f(x)=0$ has no real root and the discriminant is negative. Do not forget the opening direction: the coefficient of $x^{2}$ is $2>0$, so the parabola opens upwards.",
+   "solution": [
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=(-3)^{2}-4(2)(k)=9-8k$。",
+     "textEn": "$\\Delta=(-3)^{2}-4(2)(k)=9-8k$."
+    },
+    {
+     "label": "读图",
+     "labelEn": "Read the graph",
+     "text": "开口向上且与 $x$ 轴无交点，图像整体在 $x$ 轴上方，故 $f(x)>0$ 恒成立，即 $\\Delta<0$。",
+     "textEn": "The parabola opens upwards and never meets the $x$-axis, so it stays above the $x$-axis: $f(x)>0$ for all $x$, i.e. $\\Delta<0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$9-8k<0\\Rightarrow \\boxed{k>\\dfrac{9}{8}}$（D）。",
+     "textEn": "$9-8k<0$ gives $\\boxed{k>\\frac{9}{8}}$, i.e. option D."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "page": 1,
+   "topic": "straight-line",
+   "topicZh": "直线方程与斜率",
+   "topicEn": "Equation and gradient of a line",
+   "en": "The line $ax+by=3$ has gradient $\\dfrac{2}{3}$ and passes through $(-6,-5)$. Find the value of $a$.",
+   "zh": "已知直线 $ax+by=3$ 的斜率为 $\\dfrac{2}{3}$ 且经过点 $(-6,-5)$，求 $a$ 的值。",
+   "options": [
+    {
+     "zh": "$-2$",
+     "en": "$-2$"
+    },
+    {
+     "zh": "$-3$",
+     "en": "$-3$"
+    },
+    {
+     "zh": "$2$",
+     "en": "$2$"
+    },
+    {
+     "zh": "$3$",
+     "en": "$3$"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "先把 $ax+by=3$ 改写成 $y=-\\dfrac{a}{b}x+\\dfrac{3}{b}$，斜率就是 $-\\dfrac{a}{b}$；再用「过一点」列第二条方程。",
+   "hintEn": "Rewrite $ax+by=3$ as $y=-\\frac{a}{b}x+\\frac{3}{b}$, so the gradient is $-\\frac{a}{b}$; then use the point to get the second equation.",
+   "solution": [
+    {
+     "label": "斜率条件",
+     "labelEn": "Gradient condition",
+     "text": "$-\\dfrac{a}{b}=\\dfrac{2}{3}$，即 $b=-\\dfrac{3a}{2}$。",
+     "textEn": "$-\\frac{a}{b}=\\frac{2}{3}$, so $b=-\\frac{3a}{2}$."
+    },
+    {
+     "label": "代点",
+     "labelEn": "Substitute the point",
+     "text": "$a(-6)+b(-5)=3$，即 $-6a-5b=3$。代入 $b$：$-6a-5\\left(-\\dfrac{3a}{2}\\right)=3$，得 $\\dfrac{3a}{2}=3$。",
+     "textEn": "$a(-6)+b(-5)=3$, i.e. $-6a-5b=3$. Substituting $b$ gives $-6a-5\\left(-\\frac{3a}{2}\\right)=3$, so $\\frac{3a}{2}=3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{a=2}$（C），此时 $b=-3$，直线为 $2x-3y=3$，可验算：过 $(-6,-5)$ 且斜率 $\\dfrac{2}{3}$。",
+     "textEn": "$\\boxed{a=2}$ (option C); then $b=-3$ and the line is $2x-3y=3$, which indeed passes through $(-6,-5)$ with gradient $\\frac{2}{3}$."
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "page": 1,
+   "topic": "tangency-discriminant",
+   "topicZh": "直线与曲线相切",
+   "topicEn": "Tangency of a line and a curve",
+   "en": "The curve $y=2x^{2}+5x+k$ is tangent to the line $y=x$. Find the value of $k$.",
+   "zh": "已知曲线 $y=2x^{2}+5x+k$ 与直线 $y=x$ 相切，求 $k$ 的值。",
+   "options": [
+    {
+     "zh": "$-2$",
+     "en": "$-2$"
+    },
+    {
+     "zh": "$-3$",
+     "en": "$-3$"
+    },
+    {
+     "zh": "$2$",
+     "en": "$2$"
+    },
+    {
+     "zh": "$3$",
+     "en": "$3$"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "相切就是「联立后只有一个公共点」：把 $y=x$ 代进曲线，得到的二次方程判别式必须为 $0$。",
+   "hintEn": "Tangency means the equations meet at exactly one point: substitute $y=x$ into the curve and require the resulting quadratic to have zero discriminant.",
+   "solution": [
+    {
+     "label": "联立",
+     "labelEn": "Eliminate y",
+     "text": "$2x^{2}+5x+k=x\\Rightarrow 2x^{2}+4x+k=0$。",
+     "textEn": "$2x^{2}+5x+k=x$, so $2x^{2}+4x+k=0$."
+    },
+    {
+     "label": "判别式为零",
+     "labelEn": "Set \\Delta=0",
+     "text": "$\\Delta=4^{2}-4(2)(k)=16-8k=0\\Rightarrow k=2$。",
+     "textEn": "$\\Delta=4^{2}-4(2)(k)=16-8k=0$, hence $k=2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{k=2}$（C）。此时方程为 $x^{2}+2x+1=0$，$x=-1$，切点 $(-1,-1)$。",
+     "textEn": "$\\boxed{k=2}$ (option C). The equation becomes $x^{2}+2x+1=0$, so $x=-1$ and the point of contact is $(-1,-1)$."
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "page": 1,
+   "topic": "section-formula",
+   "topicZh": "定比分点",
+   "topicEn": "Point dividing a segment in a ratio",
+   "en": "Given $A(0,2)$ and $B(3,4)$. The point $P$ lies on the extension of $AB$ such that $AP:BP=3:2$. Find the coordinates of $P$.",
+   "zh": "已知两点 $A(0,2)$ 及 $B(3,4)$。若点 $P$ 在 $AB$ 的延长线上使得 $AP:BP=3:2$，求点 $P$ 的坐标。",
+   "options": [
+    {
+     "zh": "$(6,6)$",
+     "en": "$(6,6)$"
+    },
+    {
+     "zh": "$(9,8)$",
+     "en": "$(9,8)$"
+    },
+    {
+     "zh": "$(10,10)$",
+     "en": "$(10,10)$"
+    },
+    {
+     "zh": "$(12,9)$",
+     "en": "$(12,9)$"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "$P$ 在 $B$ 的外侧，所以要先把「外分」换成「内分」：$AB:BP=(3-2):2=1:2$，即 $P=A+3\\overrightarrow{AB}$。",
+   "hintEn": "$P$ lies beyond $B$, so convert the external ratio into an internal one: $AB:BP=(3-2):2=1:2$, which means $P=A+3\\overrightarrow{AB}$.",
+   "solution": [
+    {
+     "label": "理清比例",
+     "labelEn": "Fix the ratio",
+     "text": "$AP=AB+BP$，配合 $AP:BP=3:2$ 得 $AB:BP=1:2$，于是 $AP=3AB$。",
+     "textEn": "$AP=AB+BP$ together with $AP:BP=3:2$ gives $AB:BP=1:2$, hence $AP=3AB$."
+    },
+    {
+     "label": "向量计算",
+     "labelEn": "Vector form",
+     "text": "$\\overrightarrow{AB}=(3-0,\\,4-2)=(3,2)$，$P=A+3\\overrightarrow{AB}=(0,2)+(9,6)=(9,8)$。",
+     "textEn": "$\\overrightarrow{AB}=(3-0,\\,4-2)=(3,2)$, so $P=A+3\\overrightarrow{AB}=(0,2)+(9,6)=(9,8)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{(9,8)}$（B）。验算：$AP=\\sqrt{9^{2}+6^{2}}=3\\sqrt{13}$，$BP=\\sqrt{6^{2}+4^{2}}=2\\sqrt{13}$，比为 $3:2$。",
+     "textEn": "$\\boxed{(9,8)}$ (option B). Check: $AP=\\sqrt{9^{2}+6^{2}}=3\\sqrt{13}$ and $BP=\\sqrt{6^{2}+4^{2}}=2\\sqrt{13}$, a ratio of $3:2$."
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "page": 2,
+   "topic": "binomial-theorem",
+   "topicZh": "二项式定理",
+   "topicEn": "Binomial theorem",
+   "en": "Find the constant term in the expansion of $\\left(2x^{3}-\\dfrac{1}{2x^{2}}\\right)^{10}$.",
+   "zh": "求 $\\left(2x^{3}-\\dfrac{1}{2x^{2}}\\right)^{10}$ 的常数项。",
+   "options": [
+    {
+     "zh": "$\\dfrac{105}{2}$",
+     "en": "$\\frac{105}{2}$"
+    },
+    {
+     "zh": "$\\dfrac{75}{4}$",
+     "en": "$\\frac{75}{4}$"
+    },
+    {
+     "zh": "$\\dfrac{23}{2}$",
+     "en": "$\\frac{23}{2}$"
+    },
+    {
+     "zh": "$\\dfrac{7}{3}$",
+     "en": "$\\frac{7}{3}$"
+    }
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "写通项时把常数也一并带着：$x$ 的指数是 $3(10-r)-2r=30-5r$，让它等于 $0$ 就锁定 $r$。",
+   "hintEn": "Carry the numerical factors along in the general term: the power of $x$ is $3(10-r)-2r=30-5r$, and setting it to $0$ fixes $r$.",
+   "solution": [
+    {
+     "label": "通项",
+     "labelEn": "General term",
+     "text": "$T_{r+1}=\\dbinom{10}{r}(2x^{3})^{10-r}\\left(-\\dfrac{1}{2x^{2}}\\right)^{r}=\\dbinom{10}{r}(-1)^{r}2^{10-2r}x^{30-5r}$。",
+     "textEn": "$T_{r+1}=\\binom{10}{r}(2x^{3})^{10-r}\\left(-\\frac{1}{2x^{2}}\\right)^{r}=\\binom{10}{r}(-1)^{r}2^{10-2r}x^{30-5r}$."
+    },
+    {
+     "label": "指数为零",
+     "labelEn": "Zero power",
+     "text": "$30-5r=0\\Rightarrow r=6$，即第 7 项是常数项。",
+     "textEn": "$30-5r=0$ gives $r=6$, so the seventh term is the constant term."
+    },
+    {
+     "label": "算系数",
+     "labelEn": "Evaluate",
+     "text": "$\\dbinom{10}{6}(-1)^{6}2^{10-12}=210\\times\\dfrac{1}{4}=\\dfrac{105}{2}$。",
+     "textEn": "$\\binom{10}{6}(-1)^{6}2^{10-12}=210\\times\\frac{1}{4}=\\frac{105}{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{\\dfrac{105}{2}}$（A）。",
+     "textEn": "$\\boxed{\\frac{105}{2}}$, i.e. option A."
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "page": 2,
+   "topic": "rational-inequality",
+   "topicZh": "分式不等式",
+   "topicEn": "Rational inequality",
+   "en": "Solve the inequality $\\dfrac{x^{2}+4x-5}{x^{2}-5x+6}\\le 0$.",
+   "zh": "解不等式 $\\dfrac{x^{2}+4x-5}{x^{2}-5x+6}\\le 0$。",
+   "options": [
+    {
+     "zh": "$2\\le x\\le 3$ 或 $-5\\le x\\le 1$",
+     "en": "$2\\le x\\le 3$ or $-5\\le x\\le 1$"
+    },
+    {
+     "zh": "$2<x\\le 3$ 或 $-5<x<1$",
+     "en": "$2<x\\le 3$ or $-5<x<1$"
+    },
+    {
+     "zh": "$2\\le x<3$ 或 $-5\\le x\\le 1$",
+     "en": "$2\\le x<3$ or $-5\\le x\\le 1$"
+    },
+    {
+     "zh": "$2<x<3$ 或 $-5<x<1$",
+     "en": "$2<x<3$ or $-5<x<1$"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "先把分子分母都因式分解，临界点是 $-5,1,2,3$。分母不能为 $0$，所以 $x=2,3$ 一定要挖掉；分子可以取 $0$，所以 $x=-5,1$ 可以保留。",
+   "hintEn": "Factorise top and bottom first; the critical values are $-5,1,2,3$. The denominator cannot vanish, so $x=2$ and $x=3$ must be excluded, while $x=-5$ and $x=1$ (zeros of the numerator) are allowed.",
+   "solution": [
+    {
+     "label": "因式分解",
+     "labelEn": "Factorise",
+     "text": "分子 $(x+5)(x-1)$，分母 $(x-2)(x-3)$，不等式即 $\\dfrac{(x+5)(x-1)}{(x-2)(x-3)}\\le 0$。",
+     "textEn": "The numerator is $(x+5)(x-1)$ and the denominator $(x-2)(x-3)$, so the inequality is $\\frac{(x+5)(x-1)}{(x-2)(x-3)}\\le 0$."
+    },
+    {
+     "label": "定符号",
+     "labelEn": "Sign chart",
+     "text": "四个临界点把数轴切成五段，取 $x=0$ 检验得 $\\dfrac{5}{6}>0$，符号依次为 $+,-,+,-,+$：在 $(-5,1)$ 与 $(2,3)$ 上为负。",
+     "textEn": "The four critical values cut the number line into five intervals. Testing $x=0$ gives $\\frac{5}{6}>0$, so the signs are $+,-,+,-,+$; the expression is negative on $(-5,1)$ and $(2,3)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "并上分子为零的 $x=-5,1$，且扣除 $x=2,3$：$\\boxed{2\\le x<3}$ 或 $\\boxed{-5\\le x\\le 1}$（C）。",
+     "textEn": "Add the zeros of the numerator $x=-5,1$ and exclude $x=2,3$: $\\boxed{2\\le x<3}$ or $\\boxed{-5\\le x\\le 1}$, i.e. option C."
+    }
+   ],
+   "alt": {
+    "title": "另解：化为高次不等式",
+    "titleEn": "Alternative: turn it into a polynomial inequality",
+    "body": "两边乘以分母的平方 $(x-2)^{2}(x-3)^{2}\\ge 0$（等号只在 $x=2,3$ 成立，单列扣除），不等式与 $(x+5)(x-1)(x-2)(x-3)\\le 0$ 同解，再用穿根法读数轴。",
+    "bodyEn": "Multiply by the non-negative $(x-2)^{2}(x-3)^{2}$ (zero only at $x=2,3$, which are excluded separately); the inequality is then equivalent to $(x+5)(x-1)(x-2)(x-3)\\le 0$, which can be read off by the sign-chart (wavy curve) method."
+   }
+  },
+  {
+   "no": 8,
+   "page": 2,
+   "topic": "circle",
+   "topicZh": "圆的方程",
+   "topicEn": "Equation of a circle",
+   "en": "Find the radius of the circle $C: x^{2}+y^{2}-8x+2y+8=0$.",
+   "zh": "求圆 $C: x^{2}+y^{2}-8x+2y+8=0$ 的半径。",
+   "options": [
+    {
+     "zh": "$2$",
+     "en": "$2$"
+    },
+    {
+     "zh": "$3$",
+     "en": "$3$"
+    },
+    {
+     "zh": "$5$",
+     "en": "$5$"
+    },
+    {
+     "zh": "$6$",
+     "en": "$6$"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "配方成 $(x-4)^{2}+(y+1)^{2}=r^{2}$，右端就是半径的平方；也可以用 $r=\\sqrt{\\left(\\frac{D}{2}\\right)^{2}+\\left(\\frac{E}{2}\\right)^{2}-F}$。",
+   "hintEn": "Complete the square into $(x-4)^{2}+(y+1)^{2}=r^{2}$; the right-hand side is the square of the radius. Equivalently $r=\\sqrt{(D/2)^{2}+(E/2)^{2}-F}$.",
+   "solution": [
+    {
+     "label": "配方",
+     "labelEn": "Complete the square",
+     "text": "$(x^{2}-8x+16)+(y^{2}+2y+1)=16+1-8$，即 $(x-4)^{2}+(y+1)^{2}=9$。",
+     "textEn": "$(x^{2}-8x+16)+(y^{2}+2y+1)=16+1-8$, i.e. $(x-4)^{2}+(y+1)^{2}=9$."
+    },
+    {
+     "label": "读半径",
+     "labelEn": "Read off r",
+     "text": "圆心 $(4,-1)$，$r^{2}=9$。",
+     "textEn": "The centre is $(4,-1)$ and $r^{2}=9$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{r=3}$（B）。",
+     "textEn": "$\\boxed{r=3}$, i.e. option B."
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "page": 2,
+   "topic": "pyramid",
+   "topicZh": "棱锥的高",
+   "topicEn": "Height of a pyramid",
+   "en": "Figure 1 shows a right pyramid $VABCD$ whose base is a rectangle. $AD=BC=24$ cm and $AB=CD=18$ cm. The vertex $V$ is directly above the point $O$ where the diagonals of the base meet, and each of the four slant edges is 17 cm long. Find the height of the pyramid.",
+   "zh": "图 1 表示一个正四棱锥体 $VABCD$，其底是矩形。点 $A$、$B$、$C$ 和 $D$ 是棱锥的角，其中 $AD=BC=24$ cm，$AB=CD=18$ cm。棱锥的顶点位于 $V$ 点，对角线相交于点 $O$。若棱锥的四条斜棱各长 17 cm，求棱锥体的高度。",
+   "options": [
+    {
+     "zh": "$8$ cm",
+     "en": "$8$ cm"
+    },
+    {
+     "zh": "$10$ cm",
+     "en": "$10$ cm"
+    },
+    {
+     "zh": "$12$ cm",
+     "en": "$12$ cm"
+    },
+    {
+     "zh": "$15$ cm",
+     "en": "$15$ cm"
+    }
+   ],
+   "answer": 0,
+   "status": "checked",
+   "figure": {
+    "src": "fig-q9-1.svg",
+    "alt": "正四棱锥 VABCD：底矩形 AD=BC=24 cm、AB=CD=18 cm，斜棱标 17 cm，高 VO 用直角符号标出",
+    "caption": "题图 1：正四棱锥 $VABCD$（底为矩形，$O$ 为对角线交点）。"
+   },
+   "hint": "先求底面中心到顶点的距离 $OA$：矩形对角线的一半，由 $24$ 与 $18$ 的半长 $12$、$9$ 勾股可得。再在直角三角形 $VOA$ 里用斜棱 $17$ 求高。",
+   "hintEn": "First find the distance $OA$ from the centre of the base to a corner: it is half the diagonal, obtained from the half-sides $12$ and $9$. Then use the right triangle $VOA$ with slant edge $17$ to get the height.",
+   "solution": [
+    {
+     "label": "底面半对角线",
+     "labelEn": "Half the base diagonal",
+     "text": "矩形半边长 $12$ 与 $9$，故 $OA=\\sqrt{12^{2}+9^{2}}=\\sqrt{225}=15$ cm。",
+     "textEn": "The half-sides of the rectangle are $12$ and $9$, so $OA=\\sqrt{12^{2}+9^{2}}=\\sqrt{225}=15$ cm."
+    },
+    {
+     "label": "勾股求高",
+     "labelEn": "Pythagoras in VOA",
+     "text": "$VO\\perp$ 底面，$VO^{2}=VA^{2}-OA^{2}=17^{2}-15^{2}=289-225=64$。",
+     "textEn": "$VO$ is perpendicular to the base, so $VO^{2}=VA^{2}-OA^{2}=17^{2}-15^{2}=289-225=64$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{VO=8\\text{ cm}}$（A）。",
+     "textEn": "$\\boxed{VO=8\\text{ cm}}$, i.e. option A."
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "page": 2,
+   "topic": "indices",
+   "topicZh": "指数运算",
+   "topicEn": "Laws of indices",
+   "en": "Simplify $\\dfrac{5^{2n+3}-4\\times 25^{n}}{25^{n}}$.",
+   "zh": "化简 $\\dfrac{5^{2n+3}-4\\times 25^{n}}{25^{n}}$。",
+   "options": [
+    {
+     "zh": "$25$",
+     "en": "$25$"
+    },
+    {
+     "zh": "$40$",
+     "en": "$40$"
+    },
+    {
+     "zh": "$100$",
+     "en": "$100$"
+    },
+    {
+     "zh": "$121$",
+     "en": "$121$"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "先把 $25^{n}$ 与 $5^{2n}$ 统一成同底：$25^{n}=5^{2n}$，$5^{2n+3}=125\\cdot 5^{2n}$，分子两项就能合并。",
+   "hintEn": "Write everything with base $5$: $25^{n}=5^{2n}$ and $5^{2n+3}=125\\cdot 5^{2n}$, so the two terms in the numerator combine.",
+   "solution": [
+    {
+     "label": "统一底数",
+     "labelEn": "Common base",
+     "text": "$25^{n}=(5^{2})^{n}=5^{2n}$，$5^{2n+3}=5^{3}\\cdot 5^{2n}=125\\cdot 5^{2n}$。",
+     "textEn": "$25^{n}=(5^{2})^{n}=5^{2n}$ and $5^{2n+3}=5^{3}\\cdot 5^{2n}=125\\cdot 5^{2n}$."
+    },
+    {
+     "label": "合并",
+     "labelEn": "Combine",
+     "text": "分子 $=125\\cdot 5^{2n}-4\\cdot 5^{2n}=121\\cdot 5^{2n}$。",
+     "textEn": "The numerator is $125\\cdot 5^{2n}-4\\cdot 5^{2n}=121\\cdot 5^{2n}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\dfrac{121\\cdot 5^{2n}}{5^{2n}}=\\boxed{121}$（D）。",
+     "textEn": "$\\frac{121\\cdot 5^{2n}}{5^{2n}}=\\boxed{121}$, i.e. option D."
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "page": 3,
+   "topic": "arithmetic-sequence",
+   "topicZh": "等差数列",
+   "topicEn": "Arithmetic sequence",
+   "en": "The first three terms of an arithmetic sequence are $x+4$, $4x-2$ and $2x+7$. Find the value of $x$.",
+   "zh": "一等差数列的前三项为 $x+4$、$4x-2$、$2x+7$，求 $x$ 的值。",
+   "options": [
+    {
+     "zh": "$6$",
+     "en": "$6$"
+    },
+    {
+     "zh": "$5$",
+     "en": "$5$"
+    },
+    {
+     "zh": "$4$",
+     "en": "$4$"
+    },
+    {
+     "zh": "$3$",
+     "en": "$3$"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "等差数列的三项满足「中间项的 2 倍 = 首尾之和」，一条方程就能解出 $x$，代回去还可检查公差是否一致。",
+   "hintEn": "Three consecutive terms satisfy 'twice the middle term equals the sum of the outer two'; one equation gives $x$, and substituting back checks that the common difference is consistent.",
+   "solution": [
+    {
+     "label": "列方程",
+     "labelEn": "Set up",
+     "text": "$2(4x-2)=(x+4)+(2x+7)$，即 $8x-4=3x+11$。",
+     "textEn": "$2(4x-2)=(x+4)+(2x+7)$, i.e. $8x-4=3x+11$."
+    },
+    {
+     "label": "解方程",
+     "labelEn": "Solve",
+     "text": "$5x=15\\Rightarrow x=3$。",
+     "textEn": "$5x=15$, so $x=3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{x=3}$（D）。三项为 $7,10,13$，公差 $3$，吻合。",
+     "textEn": "$\\boxed{x=3}$ (option D); the terms are $7,10,13$ with common difference $3$, which is consistent."
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "page": 3,
+   "topic": "determinant",
+   "topicZh": "行列式的性质",
+   "topicEn": "Properties of determinants",
+   "en": "Given $\\begin{vmatrix} a & b\\\\ c & d\\end{vmatrix}=3$, find the value of $\\begin{vmatrix} -4a & -4b\\\\ 3c & 3d\\end{vmatrix}$.",
+   "zh": "已知 $\\begin{vmatrix} a & b\\\\ c & d\\end{vmatrix}=3$，求 $\\begin{vmatrix} -4a & -4b\\\\ 3c & 3d\\end{vmatrix}$ 的值。",
+   "options": [
+    {
+     "zh": "$-36$",
+     "en": "$-36$"
+    },
+    {
+     "zh": "$12$",
+     "en": "$12$"
+    },
+    {
+     "zh": "$-9$",
+     "en": "$-9$"
+    },
+    {
+     "zh": "$18$",
+     "en": "$18$"
+    }
+   ],
+   "answer": 0,
+   "status": "needs-review",
+   "issue": "原卷第二个行列式被手写笔记覆盖，按可见的行系数 $3$ 与 $-4$ 判读为 $\\begin{vmatrix}-4a&-4b\\\\3c&3d\\end{vmatrix}$。若两行系数位置对调，值仍是 $(-4)(3)\\times 3=-36$，不影响选项。",
+   "issueEn": "The second determinant is covered by handwriting on the scan; the visible row factors $3$ and $-4$ are read as $\\begin{vmatrix}-4a&-4b\\\\3c&3d\\end{vmatrix}$. Swapping the two rows' factors still gives $(-4)(3)\\times 3=-36$, so the option is unaffected.",
+   "hint": "按行提取公因子：一行提 $k$，行列式乘 $k$。两行各提一次，公因子相乘即可，不要对每个元素单独提。",
+   "hintEn": "Take the common factor out row by row: pulling $k$ from one row multiplies the determinant by $k$. Do it for both rows and multiply the two factors; do not factor each entry separately.",
+   "solution": [
+    {
+     "label": "第一行",
+     "labelEn": "First row",
+     "text": "$\\begin{vmatrix} -4a & -4b\\\\ 3c & 3d\\end{vmatrix}=(-4)\\begin{vmatrix} a & b\\\\ 3c & 3d\\end{vmatrix}$。",
+     "textEn": "$\\begin{vmatrix} -4a & -4b\\\\ 3c & 3d\\end{vmatrix}=(-4)\\begin{vmatrix} a & b\\\\ 3c & 3d\\end{vmatrix}$."
+    },
+    {
+     "label": "第二行",
+     "labelEn": "Second row",
+     "text": "$=(-4)(3)\\begin{vmatrix} a & b\\\\ c & d\\end{vmatrix}=-12\\times 3$。",
+     "textEn": "$=(-4)(3)\\begin{vmatrix} a & b\\\\ c & d\\end{vmatrix}=-12\\times 3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$=\\boxed{-36}$（A）。",
+     "textEn": "$=\\boxed{-36}$, i.e. option A."
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "page": 3,
+   "topic": "trig-graph",
+   "topicZh": "三角函数的图像",
+   "topicEn": "Graph of a trigonometric function",
+   "en": "Which of the following is the graph of $y=1-2\\cos x$?",
+   "zh": "以下哪一个是 $y=1-2\\cos x$ 的图像？",
+   "options": [
+    {
+     "zh": "图 A",
+     "en": "Graph A"
+    },
+    {
+     "zh": "图 B",
+     "en": "Graph B"
+    },
+    {
+     "zh": "图 C",
+     "en": "Graph C"
+    },
+    {
+     "zh": "图 D",
+     "en": "Graph D"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "figure": {
+    "src": "fig-q13-1.webp",
+    "alt": "四个小图 A、B、C、D，横轴标 60 到 360 度，纵轴标到 3；A 在 x=0 处 y=3，B 在 x=0 处 y=-1、180 度处 y=3，C、D 在 x=0 处 y=1",
+    "caption": "原卷图：四个选项的图像（B 顶部 $y=3$ 一段被扫描压平成一条横线，是扫描痕迹）。"
+   },
+   "hint": "抓三个数：$y(0)=1-2=-1$（最小值）、$y(180^{\\circ})=1+2=3$（最大值）、周期 $360^{\\circ}$。四条曲线里只有一条同时满足。",
+   "hintEn": "Pin down three values: $y(0)=1-2=-1$ (the minimum), $y(180^{\\circ})=1+2=3$ (the maximum) and period $360^{\\circ}$. Only one of the four curves satisfies all three.",
+   "solution": [
+    {
+     "label": "特征值",
+     "labelEn": "Key values",
+     "text": "值域 $[1-2,\\,1+2]=[-1,3]$；$x=0$ 时 $y=-1$；$x=180^{\\circ}$ 时 $y=3$；周期 $360^{\\circ}$。",
+     "textEn": "The range is $[1-2,1+2]=[-1,3]$; at $x=0$, $y=-1$; at $x=180^{\\circ}$, $y=3$; the period is $360^{\\circ}$."
+    },
+    {
+     "label": "筛选项",
+     "labelEn": "Eliminate",
+     "text": "A 在 $x=0$ 处 $y=3$（那是 $y=1+2\\cos x$）；C、D 在 $x=0$ 处 $y=1$，都不是本题曲线。",
+     "textEn": "Graph A has $y=3$ at $x=0$ (that is $y=1+2\\cos x$); graphs C and D have $y=1$ at $x=0$. None of them can be $y=1-2\\cos x$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "B 在 $x=0$ 处取最小值 $-1$、在 $x=180^{\\circ}$ 处取最大值 $3$，故 $\\boxed{\\text{B}}$。",
+     "textEn": "Graph B takes the minimum $-1$ at $x=0$ and the maximum $3$ at $x=180^{\\circ}$, so the answer is $\\boxed{\\text{B}}$."
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "page": 3,
+   "topic": "trig-identity",
+   "topicZh": "诱导公式与三角函数值",
+   "topicEn": "Reduction formula and trigonometric ratios",
+   "en": "Given that $\\alpha$ is an angle in the second quadrant and $\\tan\\alpha=k$, find the value of $\\cos(\\pi-\\alpha)$.",
+   "zh": "已知 $\\alpha$ 为第二象限角且 $\\tan\\alpha=k$，求 $\\cos(\\pi-\\alpha)$ 的值。",
+   "options": [
+    {
+     "zh": "$-\\dfrac{1}{\\sqrt{1+k^{2}}}$",
+     "en": "$-\\frac{1}{\\sqrt{1+k^{2}}}$"
+    },
+    {
+     "zh": "$\\dfrac{1}{\\sqrt{1+k^{2}}}$",
+     "en": "$\\frac{1}{\\sqrt{1+k^{2}}}$"
+    },
+    {
+     "zh": "$\\dfrac{\\sqrt{1+k^{2}}}{k}$",
+     "en": "$\\frac{\\sqrt{1+k^{2}}}{k}$"
+    },
+    {
+     "zh": "$-\\sqrt{1+k^{2}}$",
+     "en": "$-\\sqrt{1+k^{2}}$"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "两步：先用 $\\cos(\\pi-\\alpha)=-\\cos\\alpha$，再由 $\\tan\\alpha=k$ 与第二象限判断 $\\cos\\alpha<0$，于是 $-\\cos\\alpha>0$。答案的符号就能定下来。",
+   "hintEn": "Two steps: first $\\cos(\\pi-\\alpha)=-\\cos\\alpha$; then $\\tan\\alpha=k$ with $\\alpha$ in the second quadrant gives $\\cos\\alpha<0$, so $-\\cos\\alpha>0$. The sign alone decides the option.",
+   "solution": [
+    {
+     "label": "化简",
+     "labelEn": "Reduce",
+     "text": "$\\cos(\\pi-\\alpha)=-\\cos\\alpha$。",
+     "textEn": "$\\cos(\\pi-\\alpha)=-\\cos\\alpha$."
+    },
+    {
+     "label": "由正切求余弦",
+     "labelEn": "From \\tan to \\cos",
+     "text": "$1+\\tan^{2}\\alpha=\\sec^{2}\\alpha=1+k^{2}$，故 $|\\cos\\alpha|=\\dfrac{1}{\\sqrt{1+k^{2}}}$。",
+     "textEn": "$1+\\tan^{2}\\alpha=\\sec^{2}\\alpha=1+k^{2}$, so $|\\cos\\alpha|=\\frac{1}{\\sqrt{1+k^{2}}}$."
+    },
+    {
+     "label": "定符号",
+     "labelEn": "Fix the sign",
+     "text": "$\\alpha$ 在第二象限，$\\cos\\alpha<0$，故 $\\cos\\alpha=-\\dfrac{1}{\\sqrt{1+k^{2}}}$，于是 $\\cos(\\pi-\\alpha)=\\dfrac{1}{\\sqrt{1+k^{2}}}$。",
+     "textEn": "Since $\\alpha$ is in the second quadrant, $\\cos\\alpha<0$, so $\\cos\\alpha=-\\frac{1}{\\sqrt{1+k^{2}}}$ and $\\cos(\\pi-\\alpha)=\\frac{1}{\\sqrt{1+k^{2}}}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{\\dfrac{1}{\\sqrt{1+k^{2}}}}$（B）。",
+     "textEn": "$\\boxed{\\frac{1}{\\sqrt{1+k^{2}}}}$, i.e. option B."
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "page": 3,
+   "topic": "permutation",
+   "topicZh": "排列与相邻问题",
+   "topicEn": "Permutations with a block",
+   "en": "How many arrangements can be made with all the letters of the word SYMMETRIOS if the three letters S must be next to one another?",
+   "zh": "用「SYMMETRIOS」一字中所有字母作排列，其中 3 个「S」必须相邻，问有多少种排法？",
+   "options": [
+    {
+     "zh": "$3360$",
+     "en": "$3360$"
+    },
+    {
+     "zh": "$6720$",
+     "en": "$6720$"
+    },
+    {
+     "zh": "$40320$",
+     "en": "$40320$"
+    },
+    {
+     "zh": "$50400$",
+     "en": "$50400$"
+    }
+   ],
+   "answer": 2,
+   "status": "needs-review",
+   "issue": "原卷该字被手写笔迹覆盖，扫描出来像 SYMMETRIOS（10 个字母，含 2 个 S、2 个 M），与题干「3 个 S 必须相邻」不一致，属原卷笔误。本站按「3 个 S 相邻、其余 7 个字母互不相同」计算得 $8!=40320$；若按扫描字面（M 重复）应为 $8!/2!=20160$，不在选项内。",
+   "issueEn": "The word is overwritten by handwriting on the scan and reads as SYMMETRIOS (10 letters, with 2 S's and 2 M's), which contradicts the stem's 'three S's adjacent' — the paper itself is inconsistent. This site uses 'three S's adjacent, the other 7 letters all different', giving $8!=40320$; reading the scan literally (M repeated) gives $8!/2!=20160$, which is not among the options.",
+   "hint": "把三个 S 绑成一个整体「SSS」，它只算一个单位：原字 10 个字母就变成 8 个单位，按 $8!$ 排；若字里还有重复字母，再除以重复字母个数的阶乘。",
+   "hintEn": "Bundle the three S's into one block 'SSS' that counts as a single unit: the 10 letters become 8 units arranged in $8!$ ways; if the word still contains repeated letters, divide by the factorial of each repetition.",
+   "solution": [
+    {
+     "label": "绑定",
+     "labelEn": "Bundle",
+     "text": "三个 S 相邻 $\\Leftrightarrow$ 把 SSS 视为一个单位，其余 7 个字母各一个单位，共 $8$ 个单位。",
+     "textEn": "Three adjacent S's $\\Leftrightarrow$ treat SSS as one unit; with the other 7 letters that gives $8$ units in total."
+    },
+    {
+     "label": "排列",
+     "labelEn": "Arrange",
+     "text": "$8!=40320$。若字中另有重复字母（例如 M 出现两次），则还要除以 $2!$。",
+     "textEn": "$8!=40320$. If the word still has a repeated letter (say M twice), divide further by $2!$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{40320}$（C）。",
+     "textEn": "$\\boxed{40320}$, i.e. option C."
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "page": 4,
+   "topic": "probability",
+   "topicZh": "独立事件的概率",
+   "topicEn": "Probability of independent events",
+   "en": "The probabilities that students A, B and C repeat a year are $\\dfrac{1}{8}$, $\\dfrac{1}{4}$ and $\\dfrac{1}{3}$ respectively. Find the probability that the three of them will still be in the same class next year.",
+   "zh": "甲、乙及丙三位学生的留级概率分别为 $\\dfrac{1}{8}$、$\\dfrac{1}{4}$ 及 $\\dfrac{1}{3}$，问明年他们三人还会在同一班级的概率是多少？",
+   "options": [
+    {
+     "zh": "$\\dfrac{1}{96}$",
+     "en": "$\\frac{1}{96}$"
+    },
+    {
+     "zh": "$\\dfrac{21}{48}$",
+     "en": "$\\frac{21}{48}$"
+    },
+    {
+     "zh": "$\\dfrac{43}{96}$",
+     "en": "$\\frac{43}{96}$"
+    },
+    {
+     "zh": "$\\dfrac{13}{48}$",
+     "en": "$\\frac{13}{48}$"
+    }
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "三人「还在同一班」= 三人都没有留级。三个人是否留级互不影响，所以把三个「不留级」的概率相乘。",
+   "hintEn": "Staying in the same class means none of the three repeats the year. Whether each repeats is independent, so multiply the three 'not repeating' probabilities.",
+   "solution": [
+    {
+     "label": "转成反面概率",
+     "labelEn": "Complements",
+     "text": "不留级的概率：甲 $1-\\dfrac{1}{8}=\\dfrac{7}{8}$，乙 $1-\\dfrac{1}{4}=\\dfrac{3}{4}$，丙 $1-\\dfrac{1}{3}=\\dfrac{2}{3}$。",
+     "textEn": "Probabilities of not repeating: A $1-\\frac{1}{8}=\\frac{7}{8}$, B $1-\\frac{1}{4}=\\frac{3}{4}$, C $1-\\frac{1}{3}=\\frac{2}{3}$."
+    },
+    {
+     "label": "相乘",
+     "labelEn": "Multiply",
+     "text": "$P=\\dfrac{7}{8}\\times\\dfrac{3}{4}\\times\\dfrac{2}{3}=\\dfrac{42}{96}=\\dfrac{7}{16}$。",
+     "textEn": "$P=\\frac{7}{8}\\times\\frac{3}{4}\\times\\frac{2}{3}=\\frac{42}{96}=\\frac{7}{16}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\dfrac{7}{16}=\\dfrac{21}{48}$，故 $\\boxed{\\text{B}}$。",
+     "textEn": "$\\frac{7}{16}=\\frac{21}{48}$, so the answer is $\\boxed{\\text{B}}$."
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "page": 4,
+   "topic": "limit",
+   "topicZh": "根式极限",
+   "topicEn": "Limit with a square root",
+   "en": "Evaluate $\\displaystyle\\lim_{x\\to -3}\\frac{\\sqrt{x+7}-2}{x+3}$.",
+   "zh": "求 $\\displaystyle\\lim_{x\\to -3}\\frac{\\sqrt{x+7}-2}{x+3}$。",
+   "options": [
+    {
+     "zh": "$1$",
+     "en": "$1$"
+    },
+    {
+     "zh": "$\\dfrac{1}{2}$",
+     "en": "$\\frac{1}{2}$"
+    },
+    {
+     "zh": "$\\dfrac{1}{4}$",
+     "en": "$\\frac{1}{4}$"
+    },
+    {
+     "zh": "$0$",
+     "en": "$0$"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "代 $x=-3$ 得 $\\dfrac{0}{0}$，所以分子有理化：上下同乘 $\\sqrt{x+7}+2$，分子会变成 $x+3$，正好与分母约掉。",
+   "hintEn": "Substituting $x=-3$ gives $\\frac{0}{0}$, so rationalise the numerator: multiply top and bottom by $\\sqrt{x+7}+2$; the numerator becomes $x+3$, which cancels with the denominator.",
+   "solution": [
+    {
+     "label": "有理化",
+     "labelEn": "Rationalise",
+     "text": "$\\dfrac{\\sqrt{x+7}-2}{x+3}\\cdot\\dfrac{\\sqrt{x+7}+2}{\\sqrt{x+7}+2}=\\dfrac{(x+7)-4}{(x+3)(\\sqrt{x+7}+2)}=\\dfrac{x+3}{(x+3)(\\sqrt{x+7}+2)}$。",
+     "textEn": "$\\frac{\\sqrt{x+7}-2}{x+3}\\cdot\\frac{\\sqrt{x+7}+2}{\\sqrt{x+7}+2}=\\frac{(x+7)-4}{(x+3)(\\sqrt{x+7}+2)}=\\frac{x+3}{(x+3)(\\sqrt{x+7}+2)}$."
+    },
+    {
+     "label": "约分",
+     "labelEn": "Cancel",
+     "text": "$x\\ne-3$ 时可约去 $x+3$，得 $\\dfrac{1}{\\sqrt{x+7}+2}$。",
+     "textEn": "For $x\\ne-3$ the factor $x+3$ cancels, leaving $\\frac{1}{\\sqrt{x+7}+2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "令 $x\\to-3$：$\\dfrac{1}{\\sqrt{4}+2}=\\dfrac{1}{4}$，故 $\\boxed{\\dfrac{1}{4}}$（C）。",
+     "textEn": "Letting $x\\to-3$ gives $\\frac{1}{\\sqrt{4}+2}=\\frac{1}{4}$, so the answer is $\\boxed{\\frac{1}{4}}$ (option C)."
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "page": 4,
+   "topic": "normal-line",
+   "topicZh": "切线斜率与法线斜率",
+   "topicEn": "Gradient of a tangent and a normal",
+   "en": "Find the gradient of the normal to the curve $y=x^{2}-2x+3$ at $x=2$.",
+   "zh": "求曲线 $y=x^{2}-2x+3$ 在 $x=2$ 处的法线斜率。",
+   "options": [
+    {
+     "zh": "$-\\dfrac{1}{2}$",
+     "en": "$-\\frac{1}{2}$"
+    },
+    {
+     "zh": "$\\dfrac{1}{2}$",
+     "en": "$\\frac{1}{2}$"
+    },
+    {
+     "zh": "$2$",
+     "en": "$2$"
+    },
+    {
+     "zh": "$-2$",
+     "en": "$-2$"
+    }
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "先求导得切线斜率，再取负倒数得法线斜率。注意题目问的是「法线」不是「切线」。",
+   "hintEn": "Differentiate to get the tangent gradient, then take the negative reciprocal for the normal. Note the question asks for the normal, not the tangent.",
+   "solution": [
+    {
+     "label": "求导",
+     "labelEn": "Differentiate",
+     "text": "$\\dfrac{dy}{dx}=2x-2$。",
+     "textEn": "$\\frac{dy}{dx}=2x-2$."
+    },
+    {
+     "label": "切线斜率",
+     "labelEn": "Tangent gradient",
+     "text": "$x=2$ 时 $m_{\\text{切}}=4-2=2$。",
+     "textEn": "At $x=2$, $m_{\\text{tangent}}=4-2=2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "法线斜率 $m=-\\dfrac{1}{2}$，故 $\\boxed{-\\dfrac{1}{2}}$（A）。",
+     "textEn": "The normal gradient is $m=-\\frac{1}{2}$, so the answer is $\\boxed{-\\frac{1}{2}}$ (option A)."
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "page": 4,
+   "topic": "integration",
+   "topicZh": "不定积分",
+   "topicEn": "Indefinite integral",
+   "en": "Find $\\displaystyle\\int \\frac{4}{x\\sqrt{x}}\\,dx$.",
+   "zh": "求 $\\displaystyle\\int \\frac{4}{x\\sqrt{x}}\\,dx$。",
+   "options": [
+    {
+     "zh": "$4\\ln\\left(x\\sqrt{x}\\right)+C$",
+     "en": "$4\\ln(x\\sqrt{x})+C$"
+    },
+    {
+     "zh": "$-\\dfrac{4}{x^{2}\\sqrt{x}}+C$",
+     "en": "$-\\frac{4}{x^{2}\\sqrt{x}}+C$"
+    },
+    {
+     "zh": "$\\dfrac{4}{\\sqrt{x}}+C$",
+     "en": "$\\frac{4}{\\sqrt{x}}+C$"
+    },
+    {
+     "zh": "$-\\dfrac{8}{\\sqrt{x}}+C$",
+     "en": "$-\\frac{8}{\\sqrt{x}}+C$"
+    }
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "先写成幂函数：$\\dfrac{4}{x\\sqrt{x}}=4x^{-3/2}$，再用 $\\displaystyle\\int x^{n}dx=\\frac{x^{n+1}}{n+1}$（$n=-\\frac{3}{2}$）。",
+   "hintEn": "Write it as a power first: $\\frac{4}{x\\sqrt{x}}=4x^{-3/2}$, then use $\\int x^{n}dx=\\frac{x^{n+1}}{n+1}$ with $n=-\\frac{3}{2}$.",
+   "solution": [
+    {
+     "label": "改写",
+     "labelEn": "Rewrite",
+     "text": "$\\dfrac{4}{x\\sqrt{x}}=4x^{-\\frac{3}{2}}$。",
+     "textEn": "$\\frac{4}{x\\sqrt{x}}=4x^{-\\frac{3}{2}}$."
+    },
+    {
+     "label": "积分",
+     "labelEn": "Integrate",
+     "text": "$4\\cdot\\dfrac{x^{-\\frac{1}{2}}}{-\\frac{1}{2}}=4\\cdot(-2)x^{-\\frac{1}{2}}=-\\dfrac{8}{\\sqrt{x}}$。",
+     "textEn": "$4\\cdot\\frac{x^{-1/2}}{-1/2}=4\\cdot(-2)x^{-1/2}=-\\frac{8}{\\sqrt{x}}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$-\\dfrac{8}{\\sqrt{x}}+C$，故 $\\boxed{\\text{D}}$。求导验算：$\\dfrac{d}{dx}\\left(-8x^{-\\frac{1}{2}}\\right)=4x^{-\\frac{3}{2}}$。",
+     "textEn": "$-\\frac{8}{\\sqrt{x}}+C$, i.e. option $\\boxed{\\text{D}}$. Check by differentiating: $\\frac{d}{dx}(-8x^{-1/2})=4x^{-3/2}$."
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "page": 4,
+   "topic": "definite-integral",
+   "topicZh": "定积分的换元",
+   "topicEn": "Substitution in a definite integral",
+   "en": "Given $\\displaystyle\\int_{0}^{1}f(x)\\,dx=2$ and $\\displaystyle\\int_{0}^{2}f(x)\\,dx=12$, find $\\displaystyle\\int_{0}^{1}f(2x)\\,dx$.",
+   "zh": "已知 $\\displaystyle\\int_{0}^{1}f(x)\\,dx=2$ 及 $\\displaystyle\\int_{0}^{2}f(x)\\,dx=12$，求 $\\displaystyle\\int_{0}^{1}f(2x)\\,dx$。",
+   "options": [
+    {
+     "zh": "$2$",
+     "en": "$2$"
+    },
+    {
+     "zh": "$4$",
+     "en": "$4$"
+    },
+    {
+     "zh": "$6$",
+     "en": "$6$"
+    },
+    {
+     "zh": "$12$",
+     "en": "$12$"
+    }
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "令 $u=2x$，则 $dx=\\dfrac{du}{2}$，上下限由 $0,1$ 变成 $0,2$，于是积分变成 $\\dfrac{1}{2}\\displaystyle\\int_{0}^{2}f(u)\\,du$。",
+   "hintEn": "Put $u=2x$, so $dx=\\frac{du}{2}$ and the limits $0,1$ become $0,2$; the integral becomes $\\frac{1}{2}\\int_{0}^{2}f(u)\\,du$.",
+   "solution": [
+    {
+     "label": "换元",
+     "labelEn": "Substitute",
+     "text": "$u=2x$，$du=2dx$，$x=0\\Rightarrow u=0$，$x=1\\Rightarrow u=2$。",
+     "textEn": "$u=2x$, $du=2dx$; $x=0\\Rightarrow u=0$ and $x=1\\Rightarrow u=2$."
+    },
+    {
+     "label": "代换",
+     "labelEn": "Transform",
+     "text": "$\\displaystyle\\int_{0}^{1}f(2x)\\,dx=\\frac{1}{2}\\int_{0}^{2}f(u)\\,du=\\frac{12}{2}$。",
+     "textEn": "$\\int_{0}^{1}f(2x)\\,dx=\\frac{1}{2}\\int_{0}^{2}f(u)\\,du=\\frac{12}{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$=6$，$\\boxed{\\text{C}}$。（$\\int_{0}^{1}f=2$ 只是干扰条件。）",
+     "textEn": "$=6$, i.e. $\\boxed{\\text{C}}$. (The value $\\int_{0}^{1}f=2$ is only a distractor.)"
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "label": "1",
+   "page": 5,
+   "section": "p2a",
+   "marks": "4%",
+   "status": "checked",
+   "topic": "linear-equations",
+   "topicZh": "两直线的位置关系",
+   "topicEn": "Relative position of two lines",
+   "en": "Two straight lines are given: $L_{1}:(k-1)x+5y=2k$ and $L_{2}:x+(k+3)y=6$. If $L_{1}$ and $L_{2}$ have no common point, find the value of $k$.",
+   "zh": "已知两直线 $L_{1}:(k-1)x+5y=2k$ 及 $L_{2}:x+(k+3)y=6$。若 $L_{1}$ 与 $L_{2}$ 没有交点，求 $k$ 的值。",
+   "parts": [],
+   "hint": "「没有交点」就是两条直线平行但不重合：$x$ 系数与 $y$ 系数成比例，但常数项不成同一比例。把 $\\dfrac{k-1}{1}=\\dfrac{5}{k+3}$ 写成方程即可；别忘了最后验一验常数项有没有同比。",
+   "hintEn": "No common point means the two lines are parallel but not coincident: the $x$- and $y$-coefficients are proportional, while the constant terms are not in the same ratio. Write $\\frac{k-1}{1}=\\frac{5}{k+3}$ as an equation, then check that the constant terms are not in the same ratio.",
+   "solution": [
+    {
+     "label": "系数成比例",
+     "labelEn": "Proportional coefficients",
+     "text": "$\\dfrac{k-1}{1}=\\dfrac{5}{k+3}$，交叉相乘得 $(k-1)(k+3)=5$，即 $k^{2}+2k-8=0$。",
+     "textEn": "$\\frac{k-1}{1}=\\frac{5}{k+3}$, so $(k-1)(k+3)=5$, i.e. $k^{2}+2k-8=0$."
+    },
+    {
+     "label": "解方程",
+     "labelEn": "Solve",
+     "text": "$(k+4)(k-2)=0\\Rightarrow k=-4$ 或 $k=2$。",
+     "textEn": "$(k+4)(k-2)=0$, so $k=-4$ or $k=2$."
+    },
+    {
+     "label": "排除重合",
+     "labelEn": "Rule out coincident lines",
+     "text": "$k=2$：$L_{1}:x+5y=4$，$L_{2}:x+5y=6$，常数项不同，平行而不重合；$k=-4$：$L_{1}:-5x+5y=-8$，$L_{2}:x-y=6$，同样平行而不重合。",
+     "textEn": "For $k=2$: $L_{1}:x+5y=4$ and $L_{2}:x+5y=6$ have different constant terms, so they are parallel and distinct; for $k=-4$: $L_{1}:-5x+5y=-8$ and $L_{2}:x-y=6$ are likewise parallel and distinct."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{k=2\\ \\text{或}\\ k=-4}$。",
+     "textEn": "$\\boxed{k=2\\ \\text{or}\\ k=-4}$."
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "label": "2",
+   "page": 5,
+   "section": "p2a",
+   "marks": "4%",
+   "status": "checked",
+   "topic": "composite-function",
+   "topicZh": "复合函数与方程",
+   "topicEn": "Composite functions and equations",
+   "en": "The functions $f$ and $g$ are defined by $f(x)=2x-3$ and $g(x)=\\dfrac{2}{x}$, $x\\ne0$.",
+   "zh": "已知函数 $f$ 和函数 $g$ 定义为 $f(x)=2x-3$ 及 $g(x)=\\dfrac{2}{x}$，$x\\ne0$。",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "1%",
+     "en": "Find $gf(x)$.",
+     "zh": "求 $gf(x)$。"
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "en": "Find the value(s) of $x$ if $f(x)=gf(x)$.",
+     "zh": "求 $x$ 的值，若 $f(x)=gf(x)$。"
+    }
+   ],
+   "hint": "(a) $gf(x)$ 是 $g(f(x))$：把 $f(x)=2x-3$ 整个丢进 $g$ 的分母位置，注意定义域要写 $2x-3\\ne0$。(b) 两边都是 $\\dfrac{2}{2x-3}$ 与 $2x-3$，交叉相乘后变成关于 $(2x-3)$ 的二次式。",
+   "hintEn": "'(a)' $gf(x)$ means $g(f(x))$: put the whole of $f(x)=2x-3$ where the denominator of $g$ is, and state the domain $2x-3\\ne0$. (b) Equate $2x-3$ with $\\frac{2}{2x-3}$ and cross-multiply; you get a quadratic in $(2x-3)$.",
+   "solution": [
+    {
+     "label": "(a) 复合",
+     "labelEn": "(a) Compose",
+     "text": "$gf(x)=g(f(x))=g(2x-3)=\\dfrac{2}{2x-3}$，其中 $x\\ne\\dfrac{3}{2}$。",
+     "textEn": "$gf(x)=g(f(x))=g(2x-3)=\\frac{2}{2x-3}$, valid for $x\\ne\\frac{3}{2}$."
+    },
+    {
+     "label": "(b) 列方程",
+     "labelEn": "(b) Set up the equation",
+     "text": "$2x-3=\\dfrac{2}{2x-3}$，两边乘 $2x-3$：$(2x-3)^{2}=2$。",
+     "textEn": "$2x-3=\\frac{2}{2x-3}$; multiplying by $2x-3$ gives $(2x-3)^{2}=2$."
+    },
+    {
+     "label": "(b) 求解",
+     "labelEn": "(b) Solve",
+     "text": "$2x-3=\\pm\\sqrt{2}\\Rightarrow x=\\dfrac{3\\pm\\sqrt{2}}{2}$，两根都满足 $x\\ne\\dfrac{3}{2}$。",
+     "textEn": "$2x-3=\\pm\\sqrt{2}$, so $x=\\frac{3\\pm\\sqrt{2}}{2}$; both satisfy $x\\ne\\frac{3}{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "(a) $gf(x)=\\dfrac{2}{2x-3}$（$x\\ne\\frac{3}{2}$）；(b) $\\boxed{x=\\dfrac{3+\\sqrt{2}}{2}}$ 或 $\\boxed{x=\\dfrac{3-\\sqrt{2}}{2}}$。",
+     "textEn": "(a) $gf(x)=\\frac{2}{2x-3}$ for $x\\ne\\frac{3}{2}$; (b) $\\boxed{x=\\frac{3+\\sqrt{2}}{2}}$ or $\\boxed{x=\\frac{3-\\sqrt{2}}{2}}$."
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "label": "3",
+   "page": 5,
+   "section": "p2a",
+   "marks": "4%",
+   "status": "checked",
+   "topic": "monotonicity",
+   "topicZh": "函数的单调区间",
+   "topicEn": "Intervals of monotonicity",
+   "en": "The function is $f(x)=\\dfrac{1}{3}x^{3}-\\dfrac{1}{2}x^{2}-2x+2$. On which intervals is $f(x)$ increasing, and on which is it decreasing?",
+   "zh": "已知函数 $f(x)=\\dfrac{1}{3}x^{3}-\\dfrac{1}{2}x^{2}-2x+2$。问 $f(x)$ 在哪个区间上是增函数，哪个区间上是减函数？",
+   "parts": [],
+   "hint": "单调性看 $f'(x)$ 的符号。先求导、解 $f'(x)=0$ 找驻点，再用开口向上的二次函数判正负区。",
+   "hintEn": "Monotonicity is decided by the sign of $f'(x)$. Differentiate, solve $f'(x)=0$ for the stationary points, then use the fact that the derivative is an upward parabola to read off the signs.",
+   "solution": [
+    {
+     "label": "求导",
+     "labelEn": "Differentiate",
+     "text": "$f'(x)=x^{2}-x-2=(x-2)(x+1)$。",
+     "textEn": "$f'(x)=x^{2}-x-2=(x-2)(x+1)$."
+    },
+    {
+     "label": "驻点与符号",
+     "labelEn": "Stationary points and signs",
+     "text": "$f'(x)=0$ 得 $x=-1,2$。$f'$ 是开口向上的二次式，故在 $x<-1$ 与 $x>2$ 时 $f'>0$，在 $-1<x<2$ 时 $f'<0$。",
+     "textEn": "$f'(x)=0$ gives $x=-1$ and $x=2$. Since $f'$ is an upward parabola, $f'>0$ for $x<-1$ and $x>2$, and $f'<0$ for $-1<x<2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "增函数区间：$x<-1$ 或 $x>2$；减函数区间：$-1<x<2$。",
+     "textEn": "Increasing on $x<-1$ and $x>2$; decreasing on $-1<x<2$."
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "label": "4",
+   "page": 5,
+   "section": "p2a",
+   "marks": "4%",
+   "status": "checked",
+   "topic": "matrix-inverse",
+   "topicZh": "逆矩阵与线性方程组",
+   "topicEn": "Inverse matrix and a linear system",
+   "en": "Given $A=\\begin{pmatrix} 3 & 4\\\\ 2 & -3\\end{pmatrix}$, find $A^{-1}$. Hence solve the system $3x+4y=-1$, $2x-3y=5$.",
+   "zh": "已知 $A=\\begin{pmatrix} 3 & 4\\\\ 2 & -3\\end{pmatrix}$，求 $A^{-1}$。据此，解方程组 $3x+4y=-1$，$2x-3y=5$。",
+   "parts": [],
+   "hint": "二阶逆矩阵公式 $A^{-1}=\\dfrac{1}{ad-bc}\\begin{pmatrix} d & -b\\\\ -c & a\\end{pmatrix}$，行列式要先算准（这里是负数）。解方程组就是 $\\begin{pmatrix}x\\\\y\\end{pmatrix}=A^{-1}\\begin{pmatrix}-1\\\\5\\end{pmatrix}$。",
+   "hintEn": "For a $2\\times2$ matrix use $A^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix} d & -b\\\\ -c & a\\end{pmatrix}$, and get the determinant right (it is negative here). The system is solved by $\\begin{pmatrix}x\\\\y\\end{pmatrix}=A^{-1}\\begin{pmatrix}-1\\\\5\\end{pmatrix}$.",
+   "solution": [
+    {
+     "label": "行列式",
+     "labelEn": "Determinant",
+     "text": "$|A|=(3)(-3)-(4)(2)=-9-8=-17\\ne0$，故 $A$ 可逆。",
+     "textEn": "$|A|=(3)(-3)-(4)(2)=-9-8=-17\\ne0$, so $A$ is invertible."
+    },
+    {
+     "label": "逆矩阵",
+     "labelEn": "Inverse",
+     "text": "$A^{-1}=-\\dfrac{1}{17}\\begin{pmatrix} -3 & -4\\\\ -2 & 3\\end{pmatrix}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}$。",
+     "textEn": "$A^{-1}=-\\frac{1}{17}\\begin{pmatrix} -3 & -4\\\\ -2 & 3\\end{pmatrix}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}$."
+    },
+    {
+     "label": "解方程组",
+     "labelEn": "Solve the system",
+     "text": "$\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}\\begin{pmatrix}-1\\\\5\\end{pmatrix}=\\begin{pmatrix}\\frac{-3+20}{17}\\\\ \\frac{-2-15}{17}\\end{pmatrix}$。",
+     "textEn": "$\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}\\begin{pmatrix}-1\\\\5\\end{pmatrix}=\\begin{pmatrix}\\frac{-3+20}{17}\\\\ \\frac{-2-15}{17}\\end{pmatrix}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$A^{-1}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}$，$\\boxed{x=1,\\ y=-1}$。验算：$3(1)+4(-1)=-1$，$2(1)-3(-1)=5$。",
+     "textEn": "$A^{-1}=\\begin{pmatrix} \\frac{3}{17} & \\frac{4}{17}\\\\ \\frac{2}{17} & -\\frac{3}{17}\\end{pmatrix}$ and $\\boxed{x=1,\\ y=-1}$. Check: $3(1)+4(-1)=-1$ and $2(1)-3(-1)=5$."
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "label": "5",
+   "page": 5,
+   "section": "p2a",
+   "marks": "4%",
+   "status": "checked",
+   "topic": "logarithms",
+   "topicZh": "对数运算",
+   "topicEn": "Laws of logarithms",
+   "en": "Simplify $\\log_{\\sqrt{3}}9+\\dfrac{1}{2}\\log 25+\\log 2-\\log_{4}9\\times\\log_{3}8$.",
+   "zh": "化简 $\\log_{\\sqrt{3}}9+\\dfrac{1}{2}\\log 25+\\log 2-\\log_{4}9\\times\\log_{3}8$。",
+   "parts": [],
+   "hint": "四项分别处理：底数为 $\\sqrt{3}$ 的那个用换底换成 $3$；$\\frac{1}{2}\\log 25=\\log 5$；最后一个乘积用换底公式化成 $\\frac{\\log 9}{\\log 4}\\cdot\\frac{\\log 8}{\\log 3}$，连锁约分。",
+   "hintEn": "Handle the four pieces separately: change the base $\\sqrt{3}$ logarithm to base $3$; $\\frac{1}{2}\\log 25=\\log 5$; and rewrite the final product by the change-of-base formula as $\\frac{\\log 9}{\\log 4}\\cdot\\frac{\\log 8}{\\log 3}$, where the factors cancel.",
+   "solution": [
+    {
+     "label": "第一项",
+     "labelEn": "First term",
+     "text": "$\\log_{\\sqrt{3}}9=\\dfrac{\\log_{3}9}{\\log_{3}\\sqrt{3}}=\\dfrac{2}{\\frac{1}{2}}=4$。",
+     "textEn": "$\\log_{\\sqrt{3}}9=\\frac{\\log_{3}9}{\\log_{3}\\sqrt{3}}=\\frac{2}{1/2}=4$."
+    },
+    {
+     "label": "第二、三项",
+     "labelEn": "Second and third terms",
+     "text": "$\\dfrac{1}{2}\\log 25=\\log 5$，与 $\\log 2$ 合起来是 $\\log 10=1$。",
+     "textEn": "$\\frac{1}{2}\\log 25=\\log 5$, which together with $\\log 2$ gives $\\log 10=1$."
+    },
+    {
+     "label": "第四项",
+     "labelEn": "Fourth term",
+     "text": "$\\log_{4}9=\\dfrac{\\log 9}{\\log 4}=\\dfrac{2\\log 3}{2\\log 2}=\\dfrac{\\log 3}{\\log 2}$，$\\log_{3}8=\\dfrac{3\\log 2}{\\log 3}$，相乘得 $3$。",
+     "textEn": "$\\log_{4}9=\\frac{\\log 9}{\\log 4}=\\frac{2\\log 3}{2\\log 2}=\\frac{\\log 3}{\\log 2}$ and $\\log_{3}8=\\frac{3\\log 2}{\\log 3}$, whose product is $3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$4+1-3=\\boxed{2}$。",
+     "textEn": "$4+1-3=\\boxed{2}$."
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "label": "6",
+   "page": 6,
+   "section": "p2b",
+   "marks": "10%",
+   "status": "checked",
+   "topic": "statistics",
+   "topicZh": "频数表、平均数与方差",
+   "topicEn": "Frequency table, mean and variance",
+   "en": "Table 1 shows the scores a student obtained in 24 rounds of a game.",
+   "zh": "表 1 显示某学生在 24 局游戏中的得分。",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "1%",
+     "en": "Find the value of $x$.",
+     "zh": "求 $x$ 的值。",
+     "table": {
+      "head": [
+       "得分 $x_i$",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "rows": [
+       [
+        "频数 $f_i$",
+        "4",
+        "8",
+        "$x$",
+        "$x$"
+       ]
+      ]
+     }
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "2%",
+     "en": "Find the mean of the data.",
+     "zh": "求这组数据的平均数。"
+    },
+    {
+     "label": "(a)(iii)",
+     "marks": "3%",
+     "en": "Find the variance of the data.",
+     "zh": "求这组数据的方差。"
+    },
+    {
+     "label": "(b)",
+     "marks": "4%",
+     "en": "If the equation $x^{2}+(k-2)x+1=0$ has two distinct real roots, find the range of values of $k$.",
+     "zh": "若方程 $x^{2}+(k-2)x+1=0$ 有两个相异的实根，求 $k$ 的取值范围。"
+    }
+   ],
+   "hint": "(a) 频数总和是 $24$，先用它定 $x$；平均数用 $\\frac{\\sum f_ix_i}{\\sum f_i}$，方差用 $\\frac{\\sum f_ix_i^{2}}{n}-\\bar x^{2}$（这一步不要漏平方）。(b) 两个相异实根 ⇒ 判别式 $>0$，注意 $(k-2)^{2}>4$ 要解成 $k-2>2$ 或 $k-2<-2$。",
+   "hintEn": "'(a)' The frequencies add up to $24$, which fixes $x$; then use $\\bar x=\\frac{\\sum f_ix_i}{\\sum f_i}$ and the variance $\\frac{\\sum f_ix_i^{2}}{n}-\\bar x^{2}$ (do not forget the square). (b) Two distinct real roots needs $\\Delta>0$; note $(k-2)^{2}>4$ splits into $k-2>2$ or $k-2<-2$.",
+   "solution": [
+    {
+     "label": "(a)(i) 求 x",
+     "labelEn": "(a)(i) Find x",
+     "text": "$4+8+x+x=24\\Rightarrow 2x=12\\Rightarrow x=6$。",
+     "textEn": "$4+8+x+x=24$, so $2x=12$ and $x=6$."
+    },
+    {
+     "label": "(a)(ii) 平均数",
+     "labelEn": "(a)(ii) Mean",
+     "text": "$\\sum f_ix_i=1(4)+2(8)+3(6)+4(6)=4+16+18+24=62$，$\\bar x=\\dfrac{62}{24}=\\dfrac{31}{12}\\approx2.58$。",
+     "textEn": "$\\sum f_ix_i=1(4)+2(8)+3(6)+4(6)=4+16+18+24=62$, so $\\bar x=\\frac{62}{24}=\\frac{31}{12}\\approx2.58$."
+    },
+    {
+     "label": "(a)(iii) 方差",
+     "labelEn": "(a)(iii) Variance",
+     "text": "$\\sum f_ix_i^{2}=1(4)+4(8)+9(6)+16(6)=4+32+54+96=186$，方差 $=\\dfrac{186}{24}-\\left(\\dfrac{31}{12}\\right)^{2}=\\dfrac{31}{4}-\\dfrac{961}{144}=\\dfrac{1116-961}{144}=\\dfrac{155}{144}\\approx1.08$。",
+     "textEn": "$\\sum f_ix_i^{2}=1(4)+4(8)+9(6)+16(6)=4+32+54+96=186$, so the variance is $\\frac{186}{24}-\\left(\\frac{31}{12}\\right)^{2}=\\frac{31}{4}-\\frac{961}{144}=\\frac{1116-961}{144}=\\frac{155}{144}\\approx1.08$."
+    },
+    {
+     "label": "(b) 判别式",
+     "labelEn": "(b) Discriminant",
+     "text": "$\\Delta=(k-2)^{2}-4>0\\Rightarrow (k-2)^{2}>4\\Rightarrow k-2>2$ 或 $k-2<-2$。",
+     "textEn": "$\\Delta=(k-2)^{2}-4>0$, so $(k-2)^{2}>4$, i.e. $k-2>2$ or $k-2<-2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$x=6$；平均数 $\\dfrac{31}{12}\\approx2.58$；方差 $\\dfrac{155}{144}\\approx1.08$；$\\boxed{k>4\\text{ 或 }k<0}$。",
+     "textEn": "$x=6$; mean $\\frac{31}{12}\\approx2.58$; variance $\\frac{155}{144}\\approx1.08$; $\\boxed{k>4\\ \\text{or}\\ k<0}$."
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "label": "7",
+   "page": 6,
+   "section": "p2b",
+   "marks": "10%",
+   "status": "checked",
+   "topic": "index-number",
+   "topicZh": "物价指数与复利",
+   "topicEn": "Price index and compound interest",
+   "en": "Table 2 shows the price indices and weights of three items of expenditure in 2023, with 2019 as the base year.",
+   "zh": "表 2 为三种消费项目在 2023 年的价比及权数，其中价比以 2019 年为基期。",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "2%",
+     "en": "Taking 2019 as the base year, find the composite index of these three items in 2023.",
+     "zh": "以 2019 年为基期，求这三种消费项目在 2023 年的综合指数。",
+     "table": {
+      "head": [
+       "消费项目",
+       "衣服",
+       "娱乐",
+       "医疗"
+      ],
+      "rows": [
+       [
+        "价比",
+        "110",
+        "125",
+        "140"
+       ],
+       [
+        "权数",
+        "40",
+        "35",
+        "25"
+       ]
+      ]
+     }
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "2%",
+     "en": "If the price of Entertainment in 2019 was RM560, find its price in 2023.",
+     "zh": "若「娱乐」在 2019 年的价格为 RM560，求该项目在 2023 年的价格。"
+    },
+    {
+     "label": "(a)(iii)",
+     "marks": "2%",
+     "en": "If the price of Medical in 2023 was RM980, find its price in 2019.",
+     "zh": "若「医疗」在 2023 年的价格为 RM980，求该项目在 2019 年的价格。"
+    },
+    {
+     "label": "(b)",
+     "marks": "4%",
+     "en": "A principal of RM200,000 earns interest at 5% per annum compounded half-yearly. Using compound interest, find by how much the deposit has increased after 5 years.",
+     "zh": "已知本金是 RM200,000，年利率是 5%，每半年计息一次。以复利计算，求 5 年后的存款增加了多少？"
+    }
+   ],
+   "hint": "综合指数 $=\\dfrac{\\sum W_iI_i}{\\sum W_i}$，权数之和刚好 100，所以直接除以 100。价比与价格的关系是「新价 = 旧价 × 价比 ÷ 100」。(b) 每半年计息一次 ⇒ 利率减半、期数加倍，增加额 = 本利和 − 本金。",
+   "hintEn": "The composite index is $\\frac{\\sum W_iI_i}{\\sum W_i}$, and the weights already add up to $100$, so divide by $100$. Prices scale as 'new price = old price × index ÷ 100'. (b) Half-yearly compounding halves the rate and doubles the number of periods; the increase is the amount minus the principal.",
+   "solution": [
+    {
+     "label": "(a)(i) 综合指数",
+     "labelEn": "(a)(i) Composite index",
+     "text": "$\\dfrac{110(40)+125(35)+140(25)}{100}=\\dfrac{4400+4375+3500}{100}=\\dfrac{12275}{100}=122.75$。",
+     "textEn": "$\\frac{110(40)+125(35)+140(25)}{100}=\\frac{4400+4375+3500}{100}=\\frac{12275}{100}=122.75$."
+    },
+    {
+     "label": "(a)(ii) 娱乐 2023 年价格",
+     "labelEn": "(a)(ii) Entertainment in 2023",
+     "text": "$560\\times\\dfrac{125}{100}=$ RM$700$。",
+     "textEn": "$560\\times\\frac{125}{100}=$ RM$700$."
+    },
+    {
+     "label": "(a)(iii) 医疗 2019 年价格",
+     "labelEn": "(a)(iii) Medical in 2019",
+     "text": "$980\\div\\dfrac{140}{100}=980\\times\\dfrac{100}{140}=$ RM$700$。",
+     "textEn": "$980\\div\\frac{140}{100}=980\\times\\frac{100}{140}=$ RM$700$."
+    },
+    {
+     "label": "(b) 复利",
+     "labelEn": "(b) Compound interest",
+     "text": "每半年利率 $2.5\\%$，5 年共 $10$ 期：$A=200000(1.025)^{10}=200000(1.2800845)\\approx256016.90$。",
+     "textEn": "Rate per half-year $2.5\\%$, ten periods in five years: $A=200000(1.025)^{10}=200000(1.2800845)\\approx256016.90$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "综合指数 $122.75$；娱乐 RM$700$；医疗 RM$700$；增加 $256016.90-200000=\\boxed{\\text{RM}\\,56016.90}$。",
+     "textEn": "Composite index $122.75$; entertainment RM$700$; medical RM$700$; increase $256016.90-200000=\\boxed{\\text{RM}\\,56016.90}$."
+    }
+   ]
+  },
+  {
+   "no": 28,
+   "label": "8",
+   "page": 7,
+   "section": "p2b",
+   "marks": "10%",
+   "status": "checked",
+   "topic": "probability-trig",
+   "topicZh": "组合概率与三角方程",
+   "topicEn": "Combinatorial probability and a trigonometric equation",
+   "en": "(a) A basket contains 8 apples, 5 oranges and 7 pears. Three fruits are drawn at random. (b) Solve the equation $2\\cos x=-\\cos(270^{\\circ}+x)$ for $0^{\\circ}<x\\le 360^{\\circ}$.",
+   "zh": "(a) 一个篮子里有 8 个苹果、5 个橙及 7 个梨。随机抽取 3 个水果。(b) 解方程式 $2\\cos x=-\\cos(270^{\\circ}+x)$，$0^{\\circ}<x\\le 360^{\\circ}$。",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "3%",
+     "en": "Find the probability that the three fruits are of three different kinds.",
+     "zh": "求抽得三种不同水果的概率。"
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "3%",
+     "en": "Find the probability that at least one apple is drawn.",
+     "zh": "求至少抽得一个苹果的概率。"
+    },
+    {
+     "label": "(b)",
+     "marks": "4%",
+     "en": "Solve the equation $2\\cos x=-\\cos(270^{\\circ}+x)$ for $0^{\\circ}<x\\le 360^{\\circ}$.",
+     "zh": "解方程式 $2\\cos x=-\\cos(270^{\\circ}+x)$，$0^{\\circ}<x\\le 360^{\\circ}$。"
+    }
+   ],
+   "hint": "(a) 总数 $8+5+7=20$，抽 3 个的分母是 $\\binom{20}{3}=1140$。(i) 三类各一个：$8\\times5\\times7$。(ii) 「至少一个」用反面：一个苹果都没有就是从 $5+7=12$ 个里抽 3 个。(b) 先化简 $\\cos(270^{\\circ}+x)=\\sin x$，整式变成 $2\\cos x=-\\sin x$，即 $\\tan x=-2$；正切为负落在第二、第四象限。",
+   "hintEn": "'(a)' There are $8+5+7=20$ fruits, so the denominator is $\\binom{20}{3}=1140$. (i) One of each kind: $8\\times5\\times7$. (ii) Use the complement: no apple at all means drawing 3 from the $12$ non-apples. (b) First $\\cos(270^{\\circ}+x)=\\sin x$, so the equation becomes $2\\cos x=-\\sin x$, i.e. $\\tan x=-2$; a negative tangent puts $x$ in the second or fourth quadrant.",
+   "solution": [
+    {
+     "label": "(a) 样本空间",
+     "labelEn": "(a) Sample space",
+     "text": "$\\binom{20}{3}=\\dfrac{20\\cdot19\\cdot18}{6}=1140$。",
+     "textEn": "$\\binom{20}{3}=\\frac{20\\cdot19\\cdot18}{6}=1140$."
+    },
+    {
+     "label": "(a)(i) 三种不同",
+     "labelEn": "(a)(i) Three different kinds",
+     "text": " favourable $=8\\times5\\times7=280$，$P=\\dfrac{280}{1140}=\\dfrac{14}{57}\\approx0.246$。",
+     "textEn": "Favourable outcomes $=8\\times5\\times7=280$, so $P=\\frac{280}{1140}=\\frac{14}{57}\\approx0.246$."
+    },
+    {
+     "label": "(a)(ii) 至少一个苹果",
+     "labelEn": "(a)(ii) At least one apple",
+     "text": "反面：$\\binom{12}{3}=220$，$P=1-\\dfrac{220}{1140}=\\dfrac{920}{1140}=\\dfrac{46}{57}\\approx0.807$。",
+     "textEn": "Complement: $\\binom{12}{3}=220$, so $P=1-\\frac{220}{1140}=\\frac{920}{1140}=\\frac{46}{57}\\approx0.807$."
+    },
+    {
+     "label": "(b) 化简方程",
+     "labelEn": "(b) Simplify",
+     "text": "$\\cos(270^{\\circ}+x)=\\cos270^{\\circ}\\cos x-\\sin270^{\\circ}\\sin x=0-\\left(-1\\right)\\sin x=\\sin x$，故 $2\\cos x=-\\sin x$。",
+     "textEn": "$\\cos(270^{\\circ}+x)=\\cos270^{\\circ}\\cos x-\\sin270^{\\circ}\\sin x=0-(-1)\\sin x=\\sin x$, so $2\\cos x=-\\sin x$."
+    },
+    {
+     "label": "(b) 解",
+     "labelEn": "(b) Solve",
+     "text": "$\\tan x=-2$，基本角 $\\tan^{-1}2=63.43^{\\circ}$，第二象限 $180^{\\circ}-63.43^{\\circ}=116.57^{\\circ}$，第四象限 $360^{\\circ}-63.43^{\\circ}=296.57^{\\circ}$。",
+     "textEn": "$\\tan x=-2$; the acute reference angle is $\\tan^{-1}2=63.43^{\\circ}$, so in the second quadrant $x=180^{\\circ}-63.43^{\\circ}=116.57^{\\circ}$ and in the fourth $x=360^{\\circ}-63.43^{\\circ}=296.57^{\\circ}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "(a)(i) $\\dfrac{14}{57}$；(a)(ii) $\\dfrac{46}{57}$；(b) $\\boxed{x=116.57^{\\circ}\\ \\text{或}\\ 296.57^{\\circ}}$。",
+     "textEn": "(a)(i) $\\frac{14}{57}$; (a)(ii) $\\frac{46}{57}$; (b) $\\boxed{x=116.57^{\\circ}\\ \\text{or}\\ 296.57^{\\circ}}$."
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "label": "9",
+   "page": 7,
+   "section": "p2b",
+   "marks": "10%",
+   "status": "checked",
+   "topic": "pyramid-factor",
+   "topicZh": "棱锥与余式定理",
+   "topicEn": "Pyramid geometry and the remainder theorem",
+   "en": "(a) Figure 1 shows a regular pyramid $TABCD$ whose base $ABCD$ is a square of side 4 cm with centre $O$, and each of the four lateral faces is an equilateral triangle. (b) Let $f(x)=4x^{3}+kx^{2}-x-2$.",
+   "zh": "(a) 图 1 中，$TABCD$ 是正棱锥，$O$ 是边长为 4 cm 的正方形 $ABCD$ 的中心，且四个侧面都是等边三角形。(b) 设 $f(x)=4x^{3}+kx^{2}-x-2$。",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "2%",
+     "en": "Find $TO$.",
+     "zh": "求 $TO$。"
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "3%",
+     "en": "Find the angle between the plane $TBC$ and the plane $ABCD$, correct to $0.01^{\\circ}$.",
+     "zh": "求平面 $TBC$ 与平面 $ABCD$ 的夹角（答案准确至 $0.01^{\\circ}$）。"
+    },
+    {
+     "label": "(b)(i)",
+     "marks": "3%",
+     "en": "If $f(x)$ is divisible by $x+2$, find $k$; hence factorise $f(x)$ completely.",
+     "zh": "若 $f(x)$ 能够被 $x+2$ 整除，求 $k$ 的值；据此，因式分解 $f(x)$。"
+    },
+    {
+     "label": "(b)(ii)",
+     "marks": "2%",
+     "en": "Find the remainder when $f(x)$ is divided by $x-1$.",
+     "zh": "求 $f(x)$ 被 $x-1$ 除时所得的余数。"
+    }
+   ],
+   "figure": {
+    "src": "fig-p2q9-1.svg",
+    "alt": "正棱锥 TABCD：底 ABCD 为边长 4 cm 的正方形，O 为对角线交点，TO 为高，侧棱标 4 cm",
+    "caption": "题图 1：正棱锥 $TABCD$（底为边长 4 cm 的正方形，侧面为等边三角形）。"
+   },
+   "hint": "(a) 侧面是等边三角形，所以斜棱 $TA=TB=TC=TD=4$。(i) $OA$ 是半对角线 $2\\sqrt{2}$，再用直角三角形 $TOA$。(ii) 取 $BC$ 的中点 $M$，夹角就是 $\\angle TMO$，其中 $OM=2$。(b) 整除 $x+2$ ⇒ $f(-2)=0$；余数定理 ⇒ 除以 $x-1$ 的余数就是 $f(1)$。",
+   "hintEn": "'(a)' The lateral faces are equilateral, so every slant edge is $4$. (i) $OA$ is half the diagonal, $2\\sqrt{2}$; then use the right triangle $TOA$. (ii) Let $M$ be the midpoint of $BC$; the required angle is $\\angle TMO$ with $OM=2$. (b) Divisibility by $x+2$ means $f(-2)=0$; the remainder theorem says the remainder on division by $x-1$ is $f(1)$.",
+   "solution": [
+    {
+     "label": "(a)(i) 求 TO",
+     "labelEn": "(a)(i) Find TO",
+     "text": "$OA=\\dfrac{4\\sqrt2}{2}=2\\sqrt2$，$TO=\\sqrt{TA^{2}-OA^{2}}=\\sqrt{16-8}=2\\sqrt2\\approx2.83$ cm。",
+     "textEn": "$OA=\\frac{4\\sqrt2}{2}=2\\sqrt2$, so $TO=\\sqrt{TA^{2}-OA^{2}}=\\sqrt{16-8}=2\\sqrt2\\approx2.83$ cm."
+    },
+    {
+     "label": "(a)(ii) 夹角",
+     "labelEn": "(a)(ii) The angle",
+     "text": "$M$ 为 $BC$ 中点，$OM=2$，$TM\\perp BC$，故 $\\tan\\angle TMO=\\dfrac{TO}{OM}=\\dfrac{2\\sqrt2}{2}=\\sqrt2$。",
+     "textEn": "With $M$ the midpoint of $BC$, $OM=2$ and $TM\\perp BC$, so $\\tan\\angle TMO=\\frac{TO}{OM}=\\frac{2\\sqrt2}{2}=\\sqrt2$."
+    },
+    {
+     "label": "(a)(ii) 答案",
+     "labelEn": "(a)(ii) Answer",
+     "text": "$\\angle TMO=\\tan^{-1}\\sqrt2=54.7356^{\\circ}\\approx\\boxed{54.74^{\\circ}}$。",
+     "textEn": "$\\angle TMO=\\tan^{-1}\\sqrt2=54.7356^{\\circ}\\approx\\boxed{54.74^{\\circ}}$."
+    },
+    {
+     "label": "(b)(i) 求 k 并分解",
+     "labelEn": "(b)(i) Find k and factorise",
+     "text": "$f(-2)=4(-8)+k(4)+2-2=-32+4k=0\\Rightarrow k=8$；$f(x)=4x^{3}+8x^{2}-x-2=(x+2)(4x^{2}-1)=(x+2)(2x-1)(2x+1)$。",
+     "textEn": "$f(-2)=4(-8)+k(4)+2-2=-32+4k=0$, so $k=8$; then $f(x)=4x^{3}+8x^{2}-x-2=(x+2)(4x^{2}-1)=(x+2)(2x-1)(2x+1)$."
+    },
+    {
+     "label": "(b)(ii) 余数",
+     "labelEn": "(b)(ii) Remainder",
+     "text": "余数 $=f(1)=4+8-1-2=9$。",
+     "textEn": "Remainder $=f(1)=4+8-1-2=9$."
+    }
+   ]
+  },
+  {
+   "no": 30,
+   "label": "10",
+   "page": 8,
+   "section": "p2b",
+   "marks": "10%",
+   "status": "checked",
+   "topic": "counting-ap",
+   "topicZh": "排列组合与等差数列",
+   "topicEn": "Permutations, combinations and an arithmetic series",
+   "en": "(a) 3 teachers and 4 students line up for a photograph. (b) A bookshop has 5 different science-fiction comics, 4 different romance comics and 6 different action comics. (c) Mei saves RM600 in the first month and RM75 more than the previous month from the second month onwards.",
+   "zh": "(a) 有 3 位老师及 4 名学生排成一排照相。(b) 天天书店有三类漫画：科幻、爱情和热血，该店有 5 本不同的科幻漫画、4 本不同的爱情漫画和 6 本不同的热血漫画。(c) 小美第一次存入银行 RM600，从第二个月开始，每个月比上个月多存 RM75。",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "en": "If the teachers must stand together, how many different arrangements are there?",
+     "zh": "若老师必须在一起，则共有多少种的排法？"
+    },
+    {
+     "label": "(b)(i)",
+     "marks": "2%",
+     "en": "If 7 comics are chosen from all of them, how many combinations are there?",
+     "zh": "若从这些漫画中选出 7 本，共有多少个组合？"
+    },
+    {
+     "label": "(b)(ii)",
+     "marks": "2%",
+     "en": "If 2 comics are chosen from each category, how many combinations are there?",
+     "zh": "若从每类漫画各选出 2 本，共有多少个组合？"
+    },
+    {
+     "label": "(c)",
+     "marks": "4%",
+     "en": "Find the minimum number of months needed for the total amount saved to exceed RM18,000 for the first time.",
+     "zh": "求至少需要多少个月，她所存入的本金总额首次超过 RM18,000。"
+    }
+   ],
+   "hint": "(a) 老师相邻 ⇒ 先把 3 位老师绑成一团，与 4 名学生共 5 个单位排，再乘团内 3!。(b) 总数 $5+4+6=15$。(i) 只是「选出」，用组合 $\\binom{15}{7}$。(ii) 三类各选 2 本，三个组合数相乘。(c) 等差数列 $a=600$、$d=75$，令 $S_n>18000$ 解二次不等式，取最小正整数。",
+   "hintEn": "'(a)' Adjacent teachers: bundle the 3 teachers into one unit, arrange these 5 units with the 4 students, then multiply by $3!$ inside the block. (b) There are $5+4+6=15$ comics. (i) Choosing only, so use $\\binom{15}{7}$. (ii) Choose 2 from each category and multiply the three counts. (c) Arithmetic series with $a=600$, $d=75$; solve $S_n>18000$ and take the smallest positive integer.",
+   "solution": [
+    {
+     "label": "(a) 捆绑",
+     "labelEn": "(a) Bundle",
+     "text": "$3!\\times5!=6\\times120=720$ 种。",
+     "textEn": "$3!\\times5!=6\\times120=720$ arrangements."
+    },
+    {
+     "label": "(b)(i) 组合",
+     "labelEn": "(b)(i) Combination",
+     "text": "$\\binom{15}{7}=\\dfrac{15\\cdot14\\cdot13\\cdot12\\cdot11\\cdot10\\cdot9}{7!}=6435$。",
+     "textEn": "$\\binom{15}{7}=\\frac{15\\cdot14\\cdot13\\cdot12\\cdot11\\cdot10\\cdot9}{7!}=6435$."
+    },
+    {
+     "label": "(b)(ii) 各选 2 本",
+     "labelEn": "(b)(ii) Two of each",
+     "text": "$\\binom{5}{2}\\binom{4}{2}\\binom{6}{2}=10\\times6\\times15=900$。",
+     "textEn": "$\\binom{5}{2}\\binom{4}{2}\\binom{6}{2}=10\\times6\\times15=900$."
+    },
+    {
+     "label": "(c) 列式",
+     "labelEn": "(c) Set up",
+     "text": "$S_n=\\dfrac{n}{2}\\left[2(600)+(n-1)75\\right]>18000\\Rightarrow 75n^{2}+1125n-36000>0$，即 $n^{2}+15n-480>0$。",
+     "textEn": "$S_n=\\frac{n}{2}[2(600)+(n-1)75]>18000$, so $75n^{2}+1125n-36000>0$, i.e. $n^{2}+15n-480>0$."
+    },
+    {
+     "label": "(c) 求解",
+     "labelEn": "(c) Solve",
+     "text": "临界值 $n=\\dfrac{-15+\\sqrt{225+1920}}{2}=\\dfrac{-15+\\sqrt{2145}}{2}\\approx15.66$，取 $n=16$。验算：$S_{15}=16875$，$S_{16}=18600$。",
+     "textEn": "The critical value is $n=\\frac{-15+\\sqrt{225+1920}}{2}=\\frac{-15+\\sqrt{2145}}{2}\\approx15.66$, so $n=16$. Check: $S_{15}=16875$ and $S_{16}=18600$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "(a) $720$ 种；(b)(i) $6435$ 个；(b)(ii) $900$ 个；(c) $\\boxed{16\\ \\text{个月}}$。",
+     "textEn": "(a) $720$; (b)(i) $6435$; (b)(ii) $900$; (c) $\\boxed{16\\ \\text{months}}$."
+    }
+   ]
+  },
+  {
+   "no": 31,
+   "label": "11",
+   "page": 8,
+   "section": "p2b",
+   "marks": "10%",
+   "status": "checked",
+   "topic": "differentiation-integration",
+   "topicZh": "微分的应用与球的体积",
+   "topicEn": "Applications of differentiation and the volume of a sphere",
+   "en": "(a) If $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$, find $\\displaystyle\\int_{0}^{2}f(x)\\,dx$. (b) The volume of a sphere of radius $r$ is $V=\\dfrac{4}{3}\\pi r^{3}$.",
+   "zh": "(a) 若 $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$，求 $\\displaystyle\\int_{0}^{2}f(x)\\,dx$。(b) 已知半径为 $r$ 的球体的体积 $V=\\dfrac{4}{3}\\pi r^{3}$。",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "en": "If $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$, find $\\displaystyle\\int_{0}^{2}f(x)\\,dx$.",
+     "zh": "若 $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$，求 $\\displaystyle\\int_{0}^{2}f(x)\\,dx$。"
+    },
+    {
+     "label": "(b)(i)",
+     "marks": "3%",
+     "en": "Using differentiation, find the approximate increase in the volume of the sphere when the radius increases from 3 cm to 3.02 cm (leave the answer in terms of $\\pi$).",
+     "zh": "利用微分法，求半径从 3 cm 增加到 3.02 cm 时，球体体积的近似增量（答案保留 $\\pi$）。"
+    },
+    {
+     "label": "(b)(ii)",
+     "marks": "3%",
+     "en": "The radius increases at $0.5$ cm/s. Find the rate of increase of the volume when the volume is $36\\pi$ cm$^{3}$ (leave the answer in terms of $\\pi$).",
+     "zh": "设球体的半径以 0.5 cm/s 的速率增加。求当体积为 $36\\pi$ cm$^{3}$ 时，球体体积增加的速率（答案保留 $\\pi$）。"
+    }
+   ],
+   "hint": "(a) 先把 $2$ 移开：$\\int_0^2f=\\frac{1}{2}\\int_0^2 2f=\\frac{1}{2}\\left[F(2)-F(0)\\right]$，$F$ 就是括号里那个分式，直接代两端。(b) 近似增量用 $dV\\approx\\frac{dV}{dr}\\Delta r$；速率问题用 $\\frac{dV}{dt}=\\frac{dV}{dr}\\cdot\\frac{dr}{dt}$，先由 $V=36\\pi$ 反求 $r$。",
+   "hintEn": "'(a)' Pull the factor $2$ out: $\\int_0^2f=\\frac{1}{2}\\int_0^2 2f=\\frac{1}{2}[F(2)-F(0)]$, where $F$ is the fraction in the bracket, so substitute the two endpoints. (b) The approximate increase is $dV\\approx\\frac{dV}{dr}\\Delta r$; for the rate use $\\frac{dV}{dt}=\\frac{dV}{dr}\\cdot\\frac{dr}{dt}$, and first find $r$ from $V=36\\pi$.",
+   "solution": [
+    {
+     "label": "(a) 用微积分基本定理",
+     "labelEn": "(a) Fundamental theorem",
+     "text": "$\\displaystyle\\int_{0}^{2}2f(x)\\,dx=\\left[\\dfrac{x^{2}+2x-5}{x-1}\\right]_{0}^{2}$，$x=2$ 时值为 $\\dfrac{4+4-5}{1}=3$，$x=0$ 时值为 $\\dfrac{-5}{-1}=5$。",
+     "textEn": "$\\int_{0}^{2}2f(x)\\,dx=\\left[\\frac{x^{2}+2x-5}{x-1}\\right]_{0}^{2}$; at $x=2$ this is $\\frac{4+4-5}{1}=3$ and at $x=0$ it is $\\frac{-5}{-1}=5$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "$\\displaystyle\\int_{0}^{2}f(x)\\,dx=\\frac{1}{2}(3-5)=\\boxed{-1}$。",
+     "textEn": "$\\int_{0}^{2}f(x)\\,dx=\\frac{1}{2}(3-5)=\\boxed{-1}$."
+    },
+    {
+     "label": "(b)(i) 近似增量",
+     "labelEn": "(b)(i) Approximate increase",
+     "text": "$\\dfrac{dV}{dr}=4\\pi r^{2}$，$r=3$、$\\Delta r=0.02$：$\\Delta V\\approx4\\pi(9)(0.02)=0.72\\pi$ cm$^{3}$。",
+     "textEn": "$\\frac{dV}{dr}=4\\pi r^{2}$; with $r=3$ and $\\Delta r=0.02$, $\\Delta V\\approx4\\pi(9)(0.02)=0.72\\pi$ cm$^{3}$."
+    },
+    {
+     "label": "(b)(ii) 相关变率",
+     "labelEn": "(b)(ii) Related rates",
+     "text": "$V=36\\pi\\Rightarrow\\dfrac{4}{3}\\pi r^{3}=36\\pi\\Rightarrow r^{3}=27\\Rightarrow r=3$；$\\dfrac{dV}{dt}=4\\pi(3)^{2}(0.5)=18\\pi$ cm$^{3}$/s。",
+     "textEn": "$V=36\\pi$ gives $\\frac{4}{3}\\pi r^{3}=36\\pi$, so $r^{3}=27$ and $r=3$; hence $\\frac{dV}{dt}=4\\pi(3)^{2}(0.5)=18\\pi$ cm$^{3}$/s."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "(a) $-1$；(b)(i) $\\boxed{0.72\\pi\\ \\text{cm}^{3}}$；(b)(ii) $\\boxed{18\\pi\\ \\text{cm}^{3}/\\text{s}}$。",
+     "textEn": "(a) $-1$; (b)(i) $\\boxed{0.72\\pi\\ \\text{cm}^{3}}$; (b)(ii) $\\boxed{18\\pi\\ \\text{cm}^{3}/\\text{s}}$."
+    }
+   ],
+   "alt": {
+    "title": "另解：(b)(i) 直接算体积差",
+    "titleEn": "Alternative: (b)(i) exact difference",
+    "body": "$\\Delta V=\\frac{4}{3}\\pi(3.02^{3}-3^{3})=\\frac{4}{3}\\pi(27.543)-\\frac{4}{3}\\pi(27)=0.724\\pi$，与微分近似 $0.72\\pi$ 相差不到 $0.01\\pi$，正好说明微分法为什么够用。",
+    "bodyEn": "$\\Delta V=\\frac{4}{3}\\pi(3.02^{3}-3^{3})=\\frac{4}{3}\\pi(27.543)-\\frac{4}{3}\\pi(27)=0.724\\pi$, which differs from the linear approximation $0.72\\pi$ by less than $0.01\\pi$ — a good illustration of why the differential is good enough."
+   }
+  },
+  {
+   "no": 32,
+   "label": "12",
+   "page": 9,
+   "section": "p2b",
+   "marks": "10%",
+   "status": "checked",
+   "topic": "area-volume",
+   "topicZh": "定积分求面积与旋转体体积",
+   "topicEn": "Area and volume of revolution by integration",
+   "en": "Solve each of the following.",
+   "zh": "解下列各小题。",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "5%",
+     "en": "Figure 2 shows the graph of the parabola $y=-x^{2}+4x+3$ and the line $y=x+3$. Find the area of the shaded region.",
+     "zh": "图 2 所示为抛物线 $y=-x^{2}+4x+3$ 与直线 $y=x+3$ 的图像。求图中阴影区域的面积。"
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "en": "The shaded region in Figure 3 is bounded by the curve $y=4-x^{2}$ and the line $2x+y=4$. Find the volume of the solid formed when this region is rotated through $360^{\\circ}$ about the $x$-axis.",
+     "zh": "图 3 中的阴影区域是由曲线 $y=4-x^{2}$ 与直线 $2x+y=4$ 所围成。求此区域绕 $x$ 轴旋转 $360^{\\circ}$ 所形成的旋转体体积。"
+    }
+   ],
+   "figure": {
+    "src": "fig-p2q12-1.svg",
+    "alt": "上图：抛物线与直线交于 x=0 与 x=3；下图：开口向下的抛物线与直线交于 x=0 与 x=2，阴影在两者之间",
+    "caption": "题图 2（上）与图 3（下）。"
+   },
+   "hint": "(a) 先联立求交点定上下限，再算 $\\int(\\text{上曲线}-\\text{下曲线})$。(b) 绕 $x$ 轴旋转用垫片法：$V=\\pi\\int\\left[y_{\\text{上}}^{2}-y_{\\text{下}}^{2}\\right]dx$，注意两条曲线谁在外侧。",
+   "hintEn": "'(a)' Find the intersections first to get the limits, then integrate (upper curve − lower curve). (b) Rotation about the $x$-axis uses washers: $V=\\pi\\int[y_{\\text{upper}}^{2}-y_{\\text{lower}}^{2}]\\,dx$; be careful which curve is on the outside.",
+   "solution": [
+    {
+     "label": "(a) 交点",
+     "labelEn": "(a) Intersections",
+     "text": "$-x^{2}+4x+3=x+3\\Rightarrow x^{2}-3x=0\\Rightarrow x=0$ 或 $x=3$。",
+     "textEn": "$-x^{2}+4x+3=x+3$ gives $x^{2}-3x=0$, so $x=0$ or $x=3$."
+    },
+    {
+     "label": "(a) 积分",
+     "labelEn": "(a) Integrate",
+     "text": "在 $(0,3)$ 上抛物线在上，面积 $=\\displaystyle\\int_{0}^{3}\\left[(-x^{2}+4x+3)-(x+3)\\right]dx=\\int_{0}^{3}(-x^{2}+3x)\\,dx=\\left[-\\dfrac{x^{3}}{3}+\\dfrac{3x^{2}}{2}\\right]_{0}^{3}$。",
+     "textEn": "On $(0,3)$ the parabola is above the line, so the area is $\\int_{0}^{3}[(-x^{2}+4x+3)-(x+3)]\\,dx=\\int_{0}^{3}(-x^{2}+3x)\\,dx=\\left[-\\frac{x^{3}}{3}+\\frac{3x^{2}}{2}\\right]_{0}^{3}$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "$=-9+13.5=\\boxed{4.5}$ 平方单位（$=\\frac{9}{2}$）。",
+     "textEn": "$=-9+13.5=\\boxed{4.5}$ square units ($=\\frac{9}{2}$)."
+    },
+    {
+     "label": "(b) 交点",
+     "labelEn": "(b) Intersections",
+     "text": "$2x+y=4\\Rightarrow y=4-2x$；$4-x^{2}=4-2x\\Rightarrow x(x-2)=0\\Rightarrow x=0$ 或 $x=2$，且在此区间曲线在直线上方。",
+     "textEn": "$2x+y=4$ means $y=4-2x$; then $4-x^{2}=4-2x$ gives $x(x-2)=0$, so $x=0$ or $x=2$, and the curve lies above the line on this interval."
+    },
+    {
+     "label": "(b) 垫片法",
+     "labelEn": "(b) Washers",
+     "text": "$V=\\pi\\displaystyle\\int_{0}^{2}\\left[(4-x^{2})^{2}-(4-2x)^{2}\\right]dx=\\pi\\int_{0}^{2}\\left(x^{4}-12x^{2}+16x\\right)dx$。",
+     "textEn": "$V=\\pi\\int_{0}^{2}[(4-x^{2})^{2}-(4-2x)^{2}]\\,dx=\\pi\\int_{0}^{2}(x^{4}-12x^{2}+16x)\\,dx$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$=\\pi\\left[\\dfrac{x^{5}}{5}-4x^{3}+8x^{2}\\right]_{0}^{2}=\\pi\\left(\\dfrac{32}{5}-32+32\\right)=\\boxed{\\dfrac{32\\pi}{5}\\approx20.1}$ 立方单位。",
+     "textEn": "$=\\pi\\left[\\frac{x^{5}}{5}-4x^{3}+8x^{2}\\right]_{0}^{2}=\\pi\\left(\\frac{32}{5}-32+32\\right)=\\boxed{\\frac{32\\pi}{5}\\approx20.1}$ cubic units."
+    }
+   ]
+  }
+ ]
 }

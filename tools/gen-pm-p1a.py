@@ -1,0 +1,250 @@
+# -*- coding: utf-8 -*-
+"""2023 美里培民 毕业考：试卷一 Q1–Q10"""
+import sys, os
+sys.path.insert(0, os.path.dirname(__file__))
+from chpre_lib import mcq, dump
+
+Q = []
+
+Q.append(mcq(
+    1, 1, "statistics-median", "中位数与平均数", "Median and mean",
+    r"A set of data is arranged in ascending order: $3,\ 3,\ 4,\ 7,\ x,\ 12,\ 14,\ 18$. If the median of the data equals the mean, find the value of $x$.",
+    r"下列为一组顺序排列的数据：$3,\ 3,\ 4,\ 7,\ x,\ 12,\ 14,\ 18$。若数据的中位数与平均数相等，求 $x$ 的值。",
+    ["$8$", "$9$", "$10$", "$11$"], 3,
+    r"$8$ 个数，中位数取第 $4$、$5$ 个的平均；先默认 $x$ 落在 $7$ 与 $12$ 之间，再看解出来的 $x$ 是否真在这个区间。",
+    r"With $8$ values the median is the average of the $4$th and $5$th; assume first that $x$ lies between $7$ and $12$, then check that the answer really sits in that interval.",
+    [
+        ("中位数", "Median",
+         r"共 $8$ 个数据，中位数是第 $4$、$5$ 个数据的平均。若 $7\le x\le 12$，则第 $4$、$5$ 个是 $7$ 与 $x$：$\text{中位数}=\dfrac{7+x}{2}$。",
+         r"There are $8$ values, so the median is the mean of the $4$th and $5$th. If $7\le x\le 12$ those two values are $7$ and $x$, giving $\text{median}=\dfrac{7+x}{2}$."),
+        ("平均数", "Mean",
+         r"$\text{平均数}=\dfrac{3+3+4+7+x+12+14+18}{8}=\dfrac{61+x}{8}$。",
+         r"$\text{mean}=\dfrac{3+3+4+7+x+12+14+18}{8}=\dfrac{61+x}{8}$."),
+        ("令两者相等", "Set them equal",
+         r"$\dfrac{7+x}{2}=\dfrac{61+x}{8}$，两边乘 $8$：$4(7+x)=61+x$，即 $28+4x=61+x$，$3x=33$，所以 $x=11$。",
+         r"$\dfrac{7+x}{2}=\dfrac{61+x}{8}$; multiply both sides by $8$: $4(7+x)=61+x$, i.e. $28+4x=61+x$, so $3x=33$ and $x=11$."),
+        ("验算", "Check",
+         r"$11$ 确实在 $7$ 与 $12$ 之间，前面的假设成立：数据为 $3,3,4,7,11,12,14,18$，中位数 $\dfrac{7+11}{2}=9$，平均数 $\dfrac{61+11}{8}=\dfrac{72}{8}=9$，两者相等。",
+         r"$11$ does lie between $7$ and $12$, so the assumption holds: the data are $3,3,4,7,11,12,14,18$, median $\dfrac{7+11}{2}=9$ and mean $\dfrac{61+11}{8}=\dfrac{72}{8}=9$ — equal."),
+        ("答案", "Answer",
+         r"$x=11$（D）。若 $x>12$ 或 $x<7$，中位数就不是 $\dfrac{7+x}{2}$，那两条分支代入后都不满足题意，所以只有这一解。",
+         r"$x=11$ (D). Had $x>12$ or $x<7$, the median would not be $\dfrac{7+x}{2}$; neither branch then satisfies the condition, so this is the only solution."),
+    ],
+    alt=dict(title="先估区间再动笔", titleEn="locate x first, then compute",
+             body=r"选择题不必硬解：$x=8,9,10,11$ 四个候选都落在 $7$ 与 $12$ 之间，于是中位数公式统一是 $\dfrac{7+x}{2}$，只需把四个数代进 $\dfrac{61+x}{8}$ 比一比，哪个相等就选哪个 —— 代 $x=11$ 时两边都是 $9$。",
+             bodyEn=r"In a multiple-choice setting you need not solve: all four candidates $8,9,10,11$ lie between $7$ and $12$, so the median formula is always $\dfrac{7+x}{2}$; just substitute each candidate into $\dfrac{61+x}{8}$ and see which one matches — at $x=11$ both sides equal $9$."),
+))
+
+Q.append(mcq(
+    2, 1, "binomial-theorem", "二项式定理", "Binomial theorem",
+    r"Find the coefficient of the eighth term in the expansion of $(2x+1)^{10}$, arranged in descending powers of $x$.",
+    r"求 $(2x+1)^{10}$ 按降幂排列中，第八项的系数。",
+    ["$120$", "$180$", "$960$", "$3360$"], 2,
+    r"降幂排列时第 $r+1$ 项含 $(2x)^{10-r}$，第八项就是 $r=7$；别忘了 $2^3$ 也要乘进去。",
+    r"In descending powers the $(r+1)$-th term carries $(2x)^{10-r}$, so the eighth term has $r=7$; remember to include the factor $2^3$.",
+    [
+        ("写通项", "General term",
+         r"降幂排列时 $T_{r+1}=\dbinom{10}{r}(2x)^{10-r}\cdot 1^{r}$，$r=0,1,\dots,10$。",
+         r"In descending powers $T_{r+1}=\dbinom{10}{r}(2x)^{10-r}\cdot 1^{r}$ for $r=0,1,\dots,10$."),
+        ("定位第八项", "Pick the eighth term",
+         r"第八项对应 $r+1=8$，即 $r=7$：$T_8=\dbinom{10}{7}(2x)^{3}=\dbinom{10}{3}\cdot 8x^3$。",
+         r"The eighth term means $r+1=8$, i.e. $r=7$: $T_8=\dbinom{10}{7}(2x)^{3}=\dbinom{10}{3}\cdot 8x^3$."),
+        ("算系数", "Compute",
+         r"$\dbinom{10}{3}=120$，所以系数为 $120\times 8=960$。（项本身是 $960x^3$，题目只问系数。）",
+         r"$\dbinom{10}{3}=120$, so the coefficient is $120\times 8=960$. (The term itself is $960x^3$; only the coefficient is asked.)"),
+        ("答案", "Answer",
+         r"系数 $960$（C）。A 的 $120$ 是漏乘 $2^3$，D 的 $3360$ 是把 $2$ 的次方数用成了 $5$ 次。",
+         r"Coefficient $960$ (C). Option A's $120$ forgets the factor $2^3$; option D's $3360$ uses $2^5$ instead of $2^3$."),
+    ],
+))
+
+Q.append(mcq(
+    3, 1, "matrix-inverse", "逆矩阵不存在", "Singular matrix",
+    r"If the matrix $A=\begin{pmatrix} x+1 & 2\\ 6 & 4\end{pmatrix}$ has no inverse, find $x$.",
+    r"若矩阵 $A=\begin{pmatrix} x+1 & 2\\ 6 & 4\end{pmatrix}$ 的逆矩阵不存在，求 $x$ 的值。",
+    ["$2$", "$0$", "$-2$", "$-4$"], 0,
+    r"逆矩阵不存在的充要条件是行列式为零，先算 $|A|$ 再令它等于 $0$。",
+    r"A matrix has no inverse exactly when its determinant is zero, so compute $|A|$ and set it to $0$.",
+    [
+        ("判据", "Criterion",
+         r"$2\times2$ 矩阵 $A$ 有逆矩阵 $\iff |A|\ne 0$；题目说逆矩阵不存在，所以 $|A|=0$。",
+         r"A $2\times2$ matrix $A$ is invertible $\iff |A|\ne 0$; 'no inverse' therefore means $|A|=0$."),
+        ("算行列式", "Determinant",
+         r"$|A|=(x+1)(4)-(2)(6)=4x+4-12=4x-8$。",
+         r"$|A|=(x+1)(4)-(2)(6)=4x+4-12=4x-8$."),
+        ("解方程", "Solve",
+         r"$4x-8=0\Rightarrow x=2$。",
+         r"$4x-8=0$ gives $x=2$."),
+        ("答案", "Answer",
+         r"$x=2$（A）。代回验算：$A=\begin{pmatrix}3&2\\6&4\end{pmatrix}$，$|A|=12-12=0$，确实不可逆。",
+         r"$x=2$ (A). Check: $A=\begin{pmatrix}3&2\\6&4\end{pmatrix}$ gives $|A|=12-12=0$, indeed singular."),
+    ],
+))
+
+Q.append(mcq(
+    4, 1, "indices", "指数方程", "Indicial equation",
+    r"If $\alpha$ and $\beta$ are the solutions of the indicial equation $3^{2x+1}\cdot 9\left(3^{x-1}\right)=9^{x}$ with $\alpha<\beta$, find $2\alpha+3\beta$.",
+    r"若 $\alpha$ 及 $\beta$ 是指数方程式 $3^{2x+1}\cdot 9\left(3^{x-1}\right)=9^{x}$ 的解，且 $\alpha<\beta$，求 $2\alpha+3\beta$ 的值。",
+    ["$4$", "$5$", "$6$", "$7$"], 2,
+    r"把所有底数化成 $3$，再把指数并起来；不过原卷这行印得可疑，见下方说明。",
+    r"Write everything with base $3$ and combine the indices; note however that this line of the original paper is suspect.",
+    [
+        ("化同底", "Same base",
+         r"$9=3^2$，$9\left(3^{x-1}\right)=3^{x+1}$，$9^{x}=3^{2x}$，所以原式变成 $3^{2x+1}\cdot 3^{x+1}=3^{2x}$。",
+         r"Since $9=3^2$, $9\left(3^{x-1}\right)=3^{x+1}$ and $9^{x}=3^{2x}$, the equation becomes $3^{2x+1}\cdot 3^{x+1}=3^{2x}$."),
+        ("并指数", "Combine",
+         r"$3^{(2x+1)+(x+1)}=3^{2x}\Rightarrow 3x+2=2x\Rightarrow x=-2$，只有一个解。",
+         r"$3^{(2x+1)+(x+1)}=3^{2x}$ gives $3x+2=2x$, i.e. $x=-2$ — only one solution."),
+        ("与原卷矛盾", "Conflict with the paper",
+         r"题干却说 $\alpha<\beta$ 是两个解，可见原卷这一行可能漏项（往年这类题常写成 $3^{2x+1}-9\cdot3^{x-1}=\dots$ 的二次型）。按字面无法定出 $\alpha,\beta$，故本题答案无法由原式核对。",
+         r"The stem however speaks of two solutions $\alpha<\beta$, so a term is probably missing in print (such questions are usually quadratic in $3^{x}$, e.g. $3^{2x+1}-9\cdot3^{x-1}=\dots$). Read literally, $\alpha$ and $\beta$ cannot be determined, so the answer cannot be verified from the printed equation."),
+    ],
+    status="wait",
+    issue=r"原卷方程式按字面只得单解 $x=-2$，与题干「两解 $\alpha<\beta$」矛盾，疑印刷漏项；答案暂按选项记 C（6），未经数值核对。",
+    issueEn=r"Taken literally the printed equation has the single solution $x=-2$, contradicting the 'two solutions' in the stem; a term is probably missing. The answer is provisionally recorded as C (6) from the options and has not been verified numerically.",
+))
+
+Q.append(mcq(
+    5, 1, "inequality-rational", "分式不等式", "Rational inequality",
+    r"Solve the inequality $\dfrac{x^2-5x+6}{x^2-2x-3}\le 0$.",
+    r"解不等式 $\dfrac{x^2-5x+6}{x^2-2x-3}\le 0$。",
+    [r"$-1<x\le 2$", r"$-1\le x\le 2$", r"$x<-1$ 或 $x>3$", r"$x<-1$ 或 $x\ge -2,\ x\ne 3$"], 0,
+    r"先因式分解，发现 $(x-3)$ 上下都有，可以先约掉（但要记住 $x\ne 3$）；再用符号表判正负。",
+    r"Factorise first; $(x-3)$ appears above and below so it cancels (but $x\ne 3$ must be remembered). Then use a sign chart.",
+    [
+        ("因式分解", "Factorise",
+         r"分子 $(x-2)(x-3)$，分母 $(x+1)(x-3)$。当 $x\ne 3$ 时可约去 $(x-3)$：原式化为 $\dfrac{x-2}{x+1}\le 0$。",
+         r"Numerator $(x-2)(x-3)$, denominator $(x+1)(x-3)$. For $x\ne 3$ cancel $(x-3)$: the inequality becomes $\dfrac{x-2}{x+1}\le 0$."),
+        ("临界点", "Critical values",
+         r"$x=-1$（分母零点，不能取）与 $x=2$（分子零点，可取）；另外 $x=3$ 被约掉，仍要排除。",
+         r"$x=-1$ (zero of the denominator, excluded) and $x=2$ (zero of the numerator, allowed); also $x=3$ was cancelled and stays excluded."),
+        ("符号表", "Sign chart",
+         r"在 $(-\infty,-1)$、$(-1,2)$、$(2,\infty)$ 上分别取点试符号，得 $\dfrac{x-2}{x+1}$ 的正负为 $+,-,+$，所以满足 $\le 0$ 的区间是 $-1<x\le 2$。",
+         r"Testing one point in $(-\infty,-1)$, $(-1,2)$, $(2,\infty)$ gives the signs $+,-,+$ for $\dfrac{x-2}{x+1}$, so the solution of $\le 0$ is $-1<x\le 2$."),
+        ("答案", "Answer",
+         r"$-1<x\le 2$（A）。左端 $x=-1$ 使分母为 $0$，不能取，所以是开区间；右端 $x=2$ 使分子为 $0$，可以取。",
+         r"$-1<x\le 2$ (A). At $x=-1$ the denominator vanishes, so the left end is open; at $x=2$ the numerator vanishes, so the right end is included."),
+    ],
+))
+
+Q.append(mcq(
+    6, 1, "compound-angle", "两角差的余弦", "Cosine of a difference",
+    r"Given $\cos A=-\dfrac45$ and $\cos B=\dfrac{12}{13}$, where $A$ lies in the third quadrant and $B$ in the first quadrant, find $\cos(A-B)$.",
+    r"已知 $\cos A=-\dfrac45$，$\cos B=\dfrac{12}{13}$，$A$ 及 $B$ 分别是第三及第一象限的角，求 $\cos(A-B)$ 的值。",
+    [r"$-\dfrac{63}{65}$", r"$-\dfrac{33}{65}$", r"$\dfrac{33}{65}$", r"$\dfrac{63}{65}$"], 0,
+    r"先用象限定 $\sin A,\sin B$ 的符号，再套 $\cos(A-B)=\cos A\cos B+\sin A\sin B$。",
+    r"Use the quadrants to fix the signs of $\sin A$ and $\sin B$, then apply $\cos(A-B)=\cos A\cos B+\sin A\sin B$.",
+    [
+        ("补出正弦", "Recover the sines",
+         r"$A$ 在第三象限，$\sin A<0$：$\sin A=-\sqrt{1-\frac{16}{25}}=-\dfrac35$。$B$ 在第一象限，$\sin B>0$：$\sin B=\sqrt{1-\frac{144}{169}}=\dfrac{5}{13}$。",
+         r"$A$ is in quadrant III so $\sin A<0$: $\sin A=-\sqrt{1-\frac{16}{25}}=-\dfrac35$. $B$ is in quadrant I so $\sin B>0$: $\sin B=\sqrt{1-\frac{144}{169}}=\dfrac{5}{13}$."),
+        ("代入公式", "Substitute",
+         r"$\cos(A-B)=\cos A\cos B+\sin A\sin B=\left(-\dfrac45\right)\left(\dfrac{12}{13}\right)+\left(-\dfrac35\right)\left(\dfrac{5}{13}\right)$。",
+         r"$\cos(A-B)=\cos A\cos B+\sin A\sin B=\left(-\dfrac45\right)\left(\dfrac{12}{13}\right)+\left(-\dfrac35\right)\left(\dfrac{5}{13}\right)$."),
+        ("算值", "Evaluate",
+         r"$=-\dfrac{48}{65}-\dfrac{15}{65}=-\dfrac{63}{65}$。",
+         r"$=-\dfrac{48}{65}-\dfrac{15}{65}=-\dfrac{63}{65}$."),
+        ("答案", "Answer",
+         r"$-\dfrac{63}{65}$（A）。若把 $\sin A$ 误取 $+\dfrac35$，会得到 $-\dfrac{33}{65}$，正是 B 的陷阱。",
+         r"$-\dfrac{63}{65}$ (A). Taking $\sin A=+\dfrac35$ by mistake gives $-\dfrac{33}{65}$, exactly the trap in B."),
+    ],
+))
+
+Q.append(mcq(
+    7, 1, "latitude", "经线距离与纬度", "Latitude along a meridian",
+    r"Towns $A$ and $B$ lie on the same meridian and are $2700$ nautical miles apart along it, with $B$ due north of $A$. If the latitude of $A$ is $35^\circ\text{S}$, find the latitude of $B$.",
+    r"已知 $A$ 及 $B$ 两座城市位于同一经线上，它们沿着经线的距离是 $2700$ 海里，且 $B$ 位于 $A$ 的正北方。若 $A$ 的纬度是 $35^\circ\text{S}$，求 $B$ 的纬度。",
+    [r"$35^\circ\text{N}$", r"$10^\circ\text{N}$", r"$8^\circ\text{N}$", r"$10^\circ\text{S}$"], 1,
+    r"$1$ 海里 $=1'$，把 $2700$ 海里换成度数，再看 $A$ 是南纬、$B$ 在正北。",
+    r"$1$ nautical mile $=1'$; convert $2700$ nm to degrees, and note that $A$ is in the south while $B$ is due north of it.",
+    [
+        ("换成度数", "Convert to degrees",
+         r"沿经线 $1$ 海里对应 $1$ 分，$2700$ 海里 $=2700'=\dfrac{2700}{60}^\circ=45^\circ$，即 $A$、$B$ 的纬度相差 $45^\circ$。",
+         r"Along a meridian $1$ nm corresponds to $1'$, so $2700$ nm $=2700'=\dfrac{2700}{60}^\circ=45^\circ$: the latitudes differ by $45^\circ$."),
+        ("定方向", "Direction",
+         r"$B$ 在 $A$ 的正北方，纬度要往北加：$35^\circ\text{S}$ 先到赤道（$35^\circ$），再往北 $10^\circ$。",
+         r"$B$ is due north of $A$, so add latitude northwards: from $35^\circ\text{S}$ to the equator takes $35^\circ$, leaving $10^\circ$ to go north."),
+        ("答案", "Answer",
+         r"$-35^\circ+45^\circ=+10^\circ$，即 $10^\circ\text{N}$（B）。",
+         r"$-35^\circ+45^\circ=+10^\circ$, i.e. $10^\circ\text{N}$ (B)."),
+        ("易错点", "Pitfall",
+         r"$35^\circ\text{S}$ 是负纬度，$35^\circ-45^\circ=-10^\circ$ 才是往南走的情形；本题往北，所以是 $10^\circ\text{N}$，D 的 $10^\circ\text{S}$ 就是把方向搞反。",
+         r"With $35^\circ\text{S}$ negative, going south would give $35^\circ-45^\circ=-10^\circ$; here we go north, hence $10^\circ\text{N}$. Option D ($10^\circ\text{S}$) reverses the direction."),
+    ],
+))
+
+Q.append(mcq(
+    8, 1, "sector", "扇形与阴影周长", "Sectors and a shaded perimeter",
+    r"As shown in Figure 1, $OAB$ and $OCD$ are two sectors with common centre $O$; their radii are $20\text{ cm}$ and $10\text{ cm}$ respectively. If the area of sector $OAB$ is $40\pi\text{ cm}^2$, find the perimeter of the shaded region.",
+    r"如图 1 所示，$OAB$ 和 $OCD$ 是两个以 $O$ 为圆心的扇形，它们的半径分别是 $20\text{ cm}$ 及 $10\text{ cm}$。若扇形 $OAB$ 的面积是 $40\pi\text{ cm}^2$，求阴影部分的周长。",
+    [r"$(20+5\pi)\text{ cm}$", r"$25\text{ cm}$", r"$28\text{ cm}$", r"$(20+6\pi)\text{ cm}$"], 3,
+    r"先用扇形面积反求圆心角 $\theta$，再用 $\theta$ 求两条弧长；阴影的周长 = 大弧 + 小弧 + 两段半径差。",
+    r"First use the sector-area formula to get the angle $\theta$, then use $\theta$ for both arc lengths; the perimeter is big arc + small arc + the two radial gaps.",
+    [
+        ("求圆心角", "Find the angle",
+         r"扇形面积 $=\dfrac12r^2\theta$，以 $r=20$、面积 $40\pi$ 代入：$\dfrac12(400)\theta=40\pi\Rightarrow200\theta=40\pi\Rightarrow\theta=\dfrac{\pi}{5}$（即 $36^\circ$）。",
+         r"Sector area $=\dfrac12r^2\theta$; with $r=20$ and area $40\pi$: $\dfrac12(400)\theta=40\pi$, so $200\theta=40\pi$ and $\theta=\dfrac{\pi}{5}$ (i.e. $36^\circ$)."),
+        ("两条弧长", "Two arcs",
+         r"大弧 $AB=20\times\dfrac{\pi}{5}=4\pi$；小弧 $CD=10\times\dfrac{\pi}{5}=2\pi$。",
+         r"Arc $AB=20\times\dfrac{\pi}{5}=4\pi$ and arc $CD=10\times\dfrac{\pi}{5}=2\pi$."),
+        ("两段半径差", "The two radial gaps",
+         r"$AC=20-10=10$，$BD=20-10=10$。",
+         r"$AC=20-10=10$ and $BD=20-10=10$."),
+        ("答案", "Answer",
+         r"周长 $=4\pi+2\pi+10+10=20+6\pi\approx38.85\text{ cm}$（D）。",
+         r"Perimeter $=4\pi+2\pi+10+10=20+6\pi\approx38.85\text{ cm}$ (D)."),
+    ],
+    figure=dict(src="fig-p1q8-1.svg", caption="Figure 1: the two sectors $OAB$, $OCD$ and the shaded band",
+                captionZh="图 1：两个扇形 $OAB$、$OCD$ 与中间的阴影带"),
+    alt=dict(title="先看阴影由哪几段围成", titleEn="four pieces bound the shading",
+             body=r"阴影的边界是四条线：弧 $AB$、弧 $CD$、线段 $AC$、线段 $BD$。所以周长一定是「两弧 + 两段直线」；只加弧长会漏掉 $20$，只加直线会漏掉 $6\pi$，D 与 A 的区别就在这里。",
+             bodyEn=r"The shading is bounded by four pieces: arc $AB$, arc $CD$, segment $AC$ and segment $BD$. Its perimeter is therefore 'two arcs plus two straight pieces'; adding only the arcs loses $20$, adding only the straight pieces loses $6\pi$ — that is exactly the difference between D and A."),
+))
+
+Q.append(mcq(
+    9, 1, "external-division", "外分点", "External division",
+    r"Given $A(2,h)$, $B(k,-1)$ and $C(8,0)$. If $C$ divides $AB$ externally in the ratio $3:1$, find $h+k$.",
+    r"已知三点 $A(2,h)$、$B(k,-1)$ 及 $C(8,0)$。若 $C$ 点外分 $AB$ 成 $3:1$，求 $h+k$ 的值。",
+    [r"$-9$", r"$\dfrac52$", r"$3$", "$9$"], 2,
+    r"外分比内分多一个负号：$C=\dfrac{mB-nA}{m-n}$，这里 $m:n=3:1$；横纵坐标分别套一次。",
+    r"External division carries a minus sign: $C=\dfrac{mB-nA}{m-n}$ with $m:n=3:1$; apply it once to each coordinate.",
+    [
+        ("外分公式", "Formula",
+         r"$AC:CB=3:1$ 是外分，$C=\dfrac{3B-1A}{3-1}=\dfrac{3(k,-1)-(2,h)}{2}=\left(\dfrac{3k-2}{2},\dfrac{-3-h}{2}\right)$。",
+         r"With $AC:CB=3:1$ externally, $C=\dfrac{3B-1A}{3-1}=\dfrac{3(k,-1)-(2,h)}{2}=\left(\dfrac{3k-2}{2},\dfrac{-3-h}{2}\right)$."),
+        ("比横坐标", "Match x",
+         r"$\dfrac{3k-2}{2}=8\Rightarrow3k-2=16\Rightarrow k=6$。",
+         r"$\dfrac{3k-2}{2}=8$ gives $3k-2=16$, so $k=6$."),
+        ("比纵坐标", "Match y",
+         r"$\dfrac{-3-h}{2}=0\Rightarrow h=-3$。",
+         r"$\dfrac{-3-h}{2}=0$ gives $h=-3$."),
+        ("答案", "Answer",
+         r"$h+k=-3+6=3$（C）。验算：$A(2,-3)$、$B(6,-1)$，$C(8,0)$ 满足 $\overrightarrow{AC}=(6,3)=3\overrightarrow{CB}=3(2,1)$，比例 $3:1$ 且 $C$ 在 $AB$ 延长线上。",
+         r"$h+k=-3+6=3$ (C). Check: $A(2,-3)$, $B(6,-1)$, $C(8,0)$ give $\overrightarrow{AC}=(6,3)=3\overrightarrow{CB}=3(2,1)$ — ratio $3:1$ with $C$ beyond $B$."),
+    ],
+))
+
+Q.append(mcq(
+    10, 1, "circle-distance", "点到圆的最长距离", "Farthest point on a circle",
+    r"Find the greatest distance from the point $(4,2)$ to the circle $x^2+y^2-2x+4y-4=0$.",
+    r"求由点 $(4,2)$ 到圆 $x^2+y^2-2x+4y-4=0$ 的最长距离。",
+    ["$2$", "$5$", "$6$", "$8$"], 3,
+    r"先把圆配方求出圆心与半径，最长距离 $=$ 点到圆心的距离 $+$ 半径。",
+    r"Complete the square to get the centre and radius; the greatest distance is (distance to centre) + radius.",
+    [
+        ("配方", "Complete the square",
+         r"$x^2-2x+y^2+4y=4\Rightarrow(x-1)^2+(y+2)^2=4+1+4=9$，圆心 $O(1,-2)$，半径 $r=3$。",
+         r"$x^2-2x+y^2+4y=4$ gives $(x-1)^2+(y+2)^2=4+1+4=9$, so the centre is $O(1,-2)$ and $r=3$."),
+        ("点到圆心", "Point to centre",
+         r"$OP=\sqrt{(4-1)^2+(2+2)^2}=\sqrt{9+16}=5$。",
+         r"$OP=\sqrt{(4-1)^2+(2+2)^2}=\sqrt{9+16}=5$."),
+        ("最长与最短", "Longest and shortest",
+         r"最长 $=OP+r=5+3=8$；最短 $=OP-r=5-3=2$（正好是选项 A，别选错）。",
+         r"Greatest $=OP+r=5+3=8$; shortest $=OP-r=5-3=2$, which is option A — do not pick it by mistake."),
+        ("答案", "Answer",
+         r"最长距离 $8$（D）。",
+         r"Greatest distance $8$ (D)."),
+    ],
+))
+
+dump(r"C:\Users\Owner\.opencode-deepseek\uec-math\_peek\pm-p1a.json", Q)
