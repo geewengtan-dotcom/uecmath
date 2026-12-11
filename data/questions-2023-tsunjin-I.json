@@ -1,0 +1,815 @@
+{
+ "paper": "2023-tsunjin-I",
+ "section": "吉隆坡循人中学 2023 高级数学 I 期末考兼统考预考",
+ "note": "源 PDF 共 10 页，只有试卷二（作答题）：甲组 5 题全答 20%，乙组 7 题选答 4 题 40%，每题后附官方题解，已逐题核对。试卷一（选择题）未收录。",
+ "questions": [
+  {
+   "no": 1,
+   "label": "1",
+   "page": 2,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "quadratic-roots",
+   "topicZh": "根与系数的关系",
+   "topicEn": "Sum and product of roots",
+   "zh": "已知方程式 $x^{2}+bx+c=0$（$b>0$）有两个根 $\\alpha$ 与 $\\beta$，且 $\\alpha^{2}+\\beta^{2}=4$，$3\\alpha\\beta=2$，求 $b$ 与 $c$ 的值。",
+   "en": "The equation $x^{2}+bx+c=0$ with $b>0$ has two roots $\\alpha$ and $\\beta$. Given $\\alpha^{2}+\\beta^{2}=4$ and $3\\alpha\\beta=2$, find the values of $b$ and $c$.",
+   "hint": "先用 $3\\alpha\\beta=2$ 求 $\\alpha\\beta$，再用 $\\alpha\\beta=c$；而 $\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta$，其中 $\\alpha+\\beta=-b$。",
+   "hintEn": "First get $\\alpha\\beta$ from $3\\alpha\\beta=2$ and use $\\alpha\\beta=c$; then $\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta$ with $\\alpha+\\beta=-b$.",
+   "solution": [
+    {
+     "label": "乘积",
+     "labelEn": "Product",
+     "text": "$\\alpha\\beta=\\dfrac{2}{3}$，故 $c=\\dfrac{2}{3}$。",
+     "textEn": "$\\alpha\\beta=\\dfrac{2}{3}$, so $c=\\dfrac{2}{3}$."
+    },
+    {
+     "label": "平方和",
+     "labelEn": "Sum of squares",
+     "text": "$\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta=b^{2}-2\\left(\\dfrac{2}{3}\\right)=4$。",
+     "textEn": "$\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta=b^{2}-2\\left(\\dfrac{2}{3}\\right)=4$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$b^{2}=\\dfrac{16}{3}$，因 $b>0$，得 $b=\\dfrac{4\\sqrt{3}}{3}$；$c=\\dfrac{2}{3}$。",
+     "textEn": "$b^{2}=\\dfrac{16}{3}$; since $b>0$, $b=\\dfrac{4\\sqrt{3}}{3}$ and $c=\\dfrac{2}{3}$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 2,
+   "label": "2",
+   "page": 2,
+   "section": "p2jia",
+   "topic": "probability-counting",
+   "topicZh": "概率与排列",
+   "topicEn": "Probability and arrangements",
+   "zh": "(a) 英文字母 “Probability” 共 11 个字母，其中 “b” 出现两次。\n(b) 循人中学的 2023 年高三生安排毕业晚会的节目：4 个音乐节目、2 个舞蹈节目和一个短剧节目。",
+   "en": "(a) The word “Probability” has 11 letters, of which “b” appears twice.\n(b) For the 2023 graduation concert, 4 musical items, 2 dance items and 1 short play are to be arranged in order.",
+   "hint": "(a) 数清字母总数与 “b” 的个数；(b) 用 “全部排列减去两个舞蹈相邻的排列”，相邻时把两个舞蹈捆成一个单位，内部再排 $2!$。",
+   "hintEn": "(a) Count the letters and the number of b's. (b) Subtract the arrangements with the two dances adjacent from all arrangements; treat the two dances as one block with $2!$ internal orders.",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "zh": "任意取出一个字母，求取得 “b” 的概率。",
+     "en": "One letter is picked at random; find the probability of getting “b”."
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "zh": "若两个舞蹈节目不能连续演出，求不同的排法数目。",
+     "en": "If the two dance items must not be consecutive, find the number of different orders."
+    }
+   ],
+   "solution": [
+    {
+     "label": "(a) 数数",
+     "labelEn": "(a) Count",
+     "text": "“Probability” 共 11 个字母，其中 “b” 出现 2 次，故 $P=\\dfrac{2}{11}$。",
+     "textEn": "“Probability” has 11 letters, of which “b” appears twice, so $P=\\dfrac{2}{11}$."
+    },
+    {
+     "label": "(b) 全排",
+     "labelEn": "(b) All orders",
+     "text": "7 个节目全排：$7!=5040$ 种。",
+     "textEn": "All $7!=5040$ orders of the 7 items."
+    },
+    {
+     "label": "(b) 相邻",
+     "labelEn": "(b) Adjacent",
+     "text": "两个舞蹈捆成一个单位，共 $6!$ 种，内部 $2!$ 种，即 $6!\\times2!=1440$ 种。",
+     "textEn": "Treat the two dances as one block: $6!$ orders, with $2!$ internal orders, i.e. $6!\\times2!=1440$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$5040-1440=3600$ 种。",
+     "textEn": "$5040-1440=3600$ orders."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 3,
+   "label": "3",
+   "page": 3,
+   "section": "p2jia",
+   "topic": "three-dimensional-geometry",
+   "topicZh": "立体几何（两平面夹角、直线与平面夹角）",
+   "topicEn": "Solid geometry (angles between planes and lines)",
+   "zh": "图 1 所示的棱锥中，$PQRS$ 是一个矩形，垂直于平面 $QRT$，且 $\\angle QRT$ 是直角。已知 $PS=24\\text{ cm}$，$PQ=7\\text{ cm}$ 及 $QT=30\\text{ cm}$，求\n(a) 平面 $QRT$ 与平面 $PST$ 所成的角；\n(b) $PT$ 与平面 $PQRS$ 所成的角。\n（所有答案准确至 $0.01^{\\circ}$）",
+   "en": "In the pyramid of Figure 1, $PQRS$ is a rectangle whose plane is perpendicular to the plane $QRT$, and $\\angle QRT$ is a right angle. Given $PS=24\\text{ cm}$, $PQ=7\\text{ cm}$ and $QT=30\\text{ cm}$, find\n(a) the angle between the planes $QRT$ and $PST$;\n(b) the angle between $PT$ and the plane $PQRS$.\n(Give all answers correct to $0.01^{\\circ}$.)",
+   "figure": {
+    "src": "fig-q3.svg",
+    "alt": "棱锥 PQRS-T 的示意图",
+    "caption": "图 1：矩形 $PQRS$ 与点 $T$",
+    "captionEn": "Figure 1: rectangle $PQRS$ and point $T$"
+   },
+   "hint": "平面 $PQRS\\perp$ 平面 $QRT$ 且 $QR\\perp RT$，所以 $SR\\perp$ 平面 $QRT$、$RT\\perp$ 平面 $PQRS$。先在直角 $\\triangle QRT$ 求 $RT$，再用 $\\tan\\angle STR=\\dfrac{SR}{RT}$ 与 $\\tan\\angle TPR=\\dfrac{RT}{PR}$。",
+   "hintEn": "Since plane $PQRS\\perp$ plane $QRT$ and $QR\\perp RT$, we get $SR\\perp$ plane $QRT$ and $RT\\perp$ plane $PQRS$. Find $RT$ in the right triangle $QRT$, then use $\\tan\\angle STR=\\dfrac{SR}{RT}$ and $\\tan\\angle TPR=\\dfrac{RT}{PR}$.",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "zh": "求平面 $QRT$ 与平面 $PST$ 所成的角。",
+     "en": "Find the angle between the planes $QRT$ and $PST$."
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "zh": "求 $PT$ 与平面 $PQRS$ 所成的角。",
+     "en": "Find the angle between $PT$ and the plane $PQRS$."
+    }
+   ],
+   "issue": "原卷此句疑漏字，按图应读作「矩形 $PQRS$ 所在平面垂直于平面 $QRT$」。",
+   "solution": [
+    {
+     "label": "(a) 求 RT",
+     "labelEn": "(a) Find RT",
+     "text": "$\\triangle QRT$ 中 $\\angle QRT=90^{\\circ}$，$QR=PS=24$，故 $RT=\\sqrt{30^{2}-24^{2}}=18$。",
+     "textEn": "In right triangle $QRT$, $QR=PS=24$, so $RT=\\sqrt{30^{2}-24^{2}}=18$."
+    },
+    {
+     "label": "(a) 夹角",
+     "labelEn": "(a) Angle",
+     "text": "$SR\\perp$ 平面 $QRT$，所求角为 $\\angle STR$：$\\tan\\angle STR=\\dfrac{SR}{RT}=\\dfrac{7}{18}$，$\\angle STR=21.25^{\\circ}$。",
+     "textEn": "$SR\\perp$ plane $QRT$, so the required angle is $\\angle STR$: $\\tan\\angle STR=\\dfrac{SR}{RT}=\\dfrac{7}{18}$, giving $21.25^{\\circ}$."
+    },
+    {
+     "label": "(b) 求 PR",
+     "labelEn": "(b) Find PR",
+     "text": "$PR=\\sqrt{24^{2}+7^{2}}=25$。",
+     "textEn": "$PR=\\sqrt{24^{2}+7^{2}}=25$."
+    },
+    {
+     "label": "(b) 夹角",
+     "labelEn": "(b) Angle",
+     "text": "$RT\\perp$ 平面 $PQRS$，所求角为 $\\angle TPR$：$\\tan\\angle TPR=\\dfrac{18}{25}$，$\\angle TPR=35.75^{\\circ}$。",
+     "textEn": "$RT\\perp$ plane $PQRS$, so the required angle is $\\angle TPR$: $\\tan\\angle TPR=\\dfrac{18}{25}$, giving $35.75^{\\circ}$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 4,
+   "label": "4",
+   "page": 3,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "section-formula",
+   "topicZh": "分点坐标（外分）",
+   "topicEn": "Section formula (external division)",
+   "zh": "已知点 $A(k,-3)$ 与点 $B(r,h)$，且点 $P(3,-3r)$ 外分 $AB$ 成 $3:1$，以 $h$ 表示 $k$。",
+   "en": "Given $A(k,-3)$ and $B(r,h)$, the point $P(3,-3r)$ divides $AB$ externally in the ratio $3:1$. Express $k$ in terms of $h$.",
+   "hint": "$P$ 外分 $AB$ 成 $3:1$ 即 $AP:PB=3:1$，故 $P=\\dfrac{3B-A}{2}$；分别比对 $x$、$y$ 坐标可得两个方程，消去 $r$。",
+   "hintEn": "$AP:PB=3:1$ externally means $P=\\dfrac{3B-A}{2}$. Compare the $x$- and $y$-coordinates to get two equations, then eliminate $r$.",
+   "solution": [
+    {
+     "label": "设式",
+     "labelEn": "Set up",
+     "text": "$P=\\dfrac{3B-A}{2}$，即 $3=\\dfrac{3r-k}{2}$、$-3r=\\dfrac{3h+3}{2}$。",
+     "textEn": "$P=\\dfrac{3B-A}{2}$, i.e. $3=\\dfrac{3r-k}{2}$ and $-3r=\\dfrac{3h+3}{2}$."
+    },
+    {
+     "label": "解 r",
+     "labelEn": "Solve r",
+     "text": "由第二式 $r=-\\dfrac{h+1}{2}$。",
+     "textEn": "From the second equation, $r=-\\dfrac{h+1}{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "代回第一式：$k=3r-6=-\\dfrac{3(h+1)}{2}-6=-\\dfrac{15+3h}{2}$。",
+     "textEn": "Substituting back: $k=3r-6=-\\dfrac{3(h+1)}{2}-6=-\\dfrac{15+3h}{2}$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 5,
+   "label": "5",
+   "page": 4,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "linear-approximation",
+   "topicZh": "导数与线性近似",
+   "topicEn": "Derivative and linear approximation",
+   "zh": "已知 $f(x)=x\\sqrt{x}$，求 $f'(x)$。据此，求 $(3.968)^{\\frac{3}{2}}$ 的近似值，答案以分数表示。",
+   "en": "Given $f(x)=x\\sqrt{x}$, find $f'(x)$. Hence find an approximate value of $(3.968)^{\\frac{3}{2}}$, giving the answer as a fraction.",
+   "hint": "把 $f$ 写成 $x^{3/2}$ 求导；取 $x=4$、$\\Delta x=-0.032$，用 $f(x+\\Delta x)\\approx f(x)+f'(x)\\Delta x$。",
+   "hintEn": "Write $f=x^{3/2}$ and differentiate; take $x=4$, $\\Delta x=-0.032$ and use $f(x+\\Delta x)\\approx f(x)+f'(x)\\Delta x$.",
+   "solution": [
+    {
+     "label": "求导",
+     "labelEn": "Differentiate",
+     "text": "$f(x)=x^{\\frac{3}{2}}$，$f'(x)=\\dfrac{3}{2}x^{\\frac{1}{2}}=\\dfrac{3}{2}\\sqrt{x}$。",
+     "textEn": "$f(x)=x^{\\frac{3}{2}}$, so $f'(x)=\\dfrac{3}{2}x^{\\frac{1}{2}}=\\dfrac{3}{2}\\sqrt{x}$."
+    },
+    {
+     "label": "取点",
+     "labelEn": "Take values",
+     "text": "$x=4$，$\\Delta x=-0.032$，$f(4)=8$，$f'(4)=3$。",
+     "textEn": "$x=4$, $\\Delta x=-0.032$, $f(4)=8$, $f'(4)=3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$(3.968)^{\\frac{3}{2}}\\approx8+3(-0.032)=7.904=\\dfrac{988}{125}$。",
+     "textEn": "$(3.968)^{\\frac{3}{2}}\\approx8+3(-0.032)=7.904=\\dfrac{988}{125}$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 6,
+   "label": "6",
+   "page": 4,
+   "section": "p2yi7",
+   "topic": "inverse-function-binomial-gp",
+   "topicZh": "反函数、二项式系数、等比数列",
+   "topicEn": "Inverse function, binomial coefficient, geometric progression",
+   "zh": "(a) 函数 $g(x)=3+2\\sqrt{x-4}$。\n(b) 考虑展开式 $(1-x)^{5}(1+x)^{10}$。\n(c) 某等比数列的第 3 项为 7，前 3 项的和为 21。",
+   "en": "(a) The function $g(x)=3+2\\sqrt{x-4}$.\n(b) The expansion of $(1-x)^{5}(1+x)^{10}$.\n(c) A geometric progression whose 3rd term is 7 and whose first 3 terms sum to 21.",
+   "hint": "(a) 设 $y=g^{-1}(2x-1)$，则 $g(y)=2x-1$，反解 $y$；(b) 把两个因式各自展开，凑 $x^{3}$ 的所有配对；(c) 用 $ar^{2}=7$、$a(1+r+r^{2})=21$，两式相除。",
+   "hintEn": "(a) Let $y=g^{-1}(2x-1)$, then $g(y)=2x-1$; solve for $y$. (b) Expand both factors and collect all pairs giving $x^{3}$. (c) Use $ar^{2}=7$ and $a(1+r+r^{2})=21$ and divide.",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "3%",
+     "zh": "求 $g^{-1}(2x-1)$。",
+     "en": "Find $g^{-1}(2x-1)$."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "求展开式中 $x^{3}$ 的系数。",
+     "en": "Find the coefficient of $x^{3}$."
+    },
+    {
+     "label": "(c)",
+     "marks": "4%",
+     "zh": "求其公比的值。",
+     "en": "Find its common ratio."
+    }
+   ],
+   "solution": [
+    {
+     "label": "(a) 反解",
+     "labelEn": "(a) Invert",
+     "text": "设 $y=g^{-1}(2x-1)$，则 $g(y)=3+2\\sqrt{y-4}=2x-1$，得 $\\sqrt{y-4}=x-2$，$y=(x-2)^{2}+4$。",
+     "textEn": "Let $y=g^{-1}(2x-1)$; then $g(y)=3+2\\sqrt{y-4}=2x-1$, so $\\sqrt{y-4}=x-2$ and $y=(x-2)^{2}+4$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "$g^{-1}(2x-1)=x^{2}-4x+8$。",
+     "textEn": "$g^{-1}(2x-1)=x^{2}-4x+8$."
+    },
+    {
+     "label": "(b) 配对",
+     "labelEn": "(b) Match degrees",
+     "text": "$x^{3}$ 由 $(1-x)^{5}$ 的 $x^{k}$ 与 $(1+x)^{10}$ 的 $x^{3-k}$ 相乘而成，系数为 $\\binom{10}{3}-\\binom51\\binom{10}{2}+\\binom52\\binom{10}{1}-\\binom53$。",
+     "textEn": "$x^{3}$ comes from $x^{k}$ of $(1-x)^{5}$ times $x^{3-k}$ of $(1+x)^{10}$; the coefficient is $\\binom{10}{3}-\\binom51\\binom{10}{2}+\\binom52\\binom{10}{1}-\\binom53$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$=120-225+100-10=-15$。",
+     "textEn": "$=120-225+100-10=-15$."
+    },
+    {
+     "label": "(c) 列式",
+     "labelEn": "(c) Set up",
+     "text": "$ar^{2}=7$，$a(1+r+r^{2})=21$，两式相除得 $\\dfrac{1+r+r^{2}}{r^{2}}=3$。",
+     "textEn": "$ar^{2}=7$ and $a(1+r+r^{2})=21$; dividing gives $\\dfrac{1+r+r^{2}}{r^{2}}=3$."
+    },
+    {
+     "label": "(c) 答案",
+     "labelEn": "(c) Answer",
+     "text": "$2r^{2}-r-1=0\\Rightarrow(2r+1)(r-1)=0$；$r=1$ 时 $a=7$ 不合题意（三项皆为 7 时和为 21，但第 3 项 7 亦成立，原卷排除 $r=1$），故公比为 $-\\dfrac{1}{2}$。",
+     "textEn": "$2r^{2}-r-1=0$, so $(2r+1)(r-1)=0$. The paper rejects $r=1$ (the key answer is $-\\dfrac{1}{2}$), hence the common ratio is $-\\dfrac{1}{2}$."
+    }
+   ],
+   "issue": "原卷以「$r=1$ 不合题意」排除 $r=1$（其实 $a=7,r=1$ 亦满足条件），答案取 $-\\dfrac12$。",
+   "status": "checked"
+  },
+  {
+   "no": 7,
+   "label": "7",
+   "page": 5,
+   "section": "p2yi7",
+   "topic": "indices-log-composite",
+   "topicZh": "指数对数方程、不等式、复合函数反函数",
+   "topicEn": "Log equations, inequality, inverse of a composite function",
+   "zh": "(a) 解方程式 $x^{1+\\lg x}=10x$。\n(b) 解不等式 $\\dfrac{5}{|4-x|}\\leq1$。\n(c) 已知函数 $f(x)=2^{x}$，$g(x)=\\log_{2}[f(x)]$，证明 $(f\\circ g)^{-1}(x)=\\log_{2}x$。",
+   "en": "(a) Solve $x^{1+\\lg x}=10x$.\n(b) Solve the inequality $\\dfrac{5}{|4-x|}\\leq1$.\n(c) Given $f(x)=2^{x}$ and $g(x)=\\log_{2}[f(x)]$, prove that $(f\\circ g)^{-1}(x)=\\log_{2}x$.",
+   "hint": "(a) 两边取以 $x$ 为底的对数，令 $\\lg x=t$ 得 $t=\\pm1$；(b) 先乘 $|4-x|$（$x\\ne4$）得 $|4-x|\\ge5$，再拆绝对值；(c) 先算 $g(x)=x$，故 $f\\circ g=f$，再求 $f$ 的反函数。",
+   "hintEn": "(a) Take $\\log_{x}$ of both sides and put $\\lg x=t$; get $t=\\pm1$. (b) Multiply by $|4-x|$ ($x\\ne4$) to get $|4-x|\\ge5$, then split the modulus. (c) Note $g(x)=x$, so $f\\circ g=f$, then invert $f$.",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "3%",
+     "zh": "解方程式 $x^{1+\\lg x}=10x$。",
+     "en": "Solve $x^{1+\\lg x}=10x$."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "解不等式 $\\dfrac{5}{|4-x|}\\leq1$。",
+     "en": "Solve $\\dfrac{5}{|4-x|}\\leq1$."
+    },
+    {
+     "label": "(c)",
+     "marks": "4%",
+     "zh": "已知 $f(x)=2^{x}$、$g(x)=\\log_{2}[f(x)]$，证明 $(f\\circ g)^{-1}(x)=\\log_{2}x$。",
+     "en": "Given $f(x)=2^{x}$ and $g(x)=\\log_{2}[f(x)]$, prove $(f\\circ g)^{-1}(x)=\\log_{2}x$."
+    }
+   ],
+   "solution": [
+    {
+     "label": "(a) 取对数",
+     "labelEn": "(a) Take logs",
+     "text": "两边取 $\\log_{x}$：$1+\\lg x=\\dfrac{1}{\\lg x}+1$，即 $\\lg x=\\dfrac{1}{\\lg x}$，$\\lg x=\\pm1$。",
+     "textEn": "Taking $\\log_{x}$: $1+\\lg x=\\dfrac{1}{\\lg x}+1$, i.e. $\\lg x=\\dfrac{1}{\\lg x}$, so $\\lg x=\\pm1$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "$x=10$ 或 $x=\\dfrac{1}{10}$，经检验皆合。",
+     "textEn": "$x=10$ or $x=\\dfrac{1}{10}$; both check out."
+    },
+    {
+     "label": "(b) 去分母",
+     "labelEn": "(b) Clear denominator",
+     "text": "$x\\ne4$，乘 $|4-x|$ 得 $|4-x|\\ge5$，即 $4-x\\le-5$ 或 $4-x\\ge5$。",
+     "textEn": "For $x\\ne4$, multiply by $|4-x|$: $|4-x|\\ge5$, i.e. $4-x\\le-5$ or $4-x\\ge5$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$x\\ge9$ 或 $x\\le-1$。",
+     "textEn": "$x\\ge9$ or $x\\le-1$."
+    },
+    {
+     "label": "(c) 化简",
+     "labelEn": "(c) Simplify",
+     "text": "$g(x)=\\log_{2}2^{x}=x$，故 $(f\\circ g)(x)=f(x)=2^{x}$。",
+     "textEn": "$g(x)=\\log_{2}2^{x}=x$, so $(f\\circ g)(x)=f(x)=2^{x}$."
+    },
+    {
+     "label": "(c) 证明",
+     "labelEn": "(c) Prove",
+     "text": "设 $y=(f\\circ g)^{-1}(x)$，则 $2^{y}=x$，取 $\\log_{2}$ 得 $y=\\log_{2}x$，即 $(f\\circ g)^{-1}(x)=\\log_{2}x$。",
+     "textEn": "Let $y=(f\\circ g)^{-1}(x)$; then $2^{y}=x$, and taking $\\log_{2}$ gives $y=\\log_{2}x$, so $(f\\circ g)^{-1}(x)=\\log_{2}x$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 8,
+   "label": "8",
+   "page": 6,
+   "section": "p2yi7",
+   "topic": "trigonometry-navigation",
+   "topicZh": "三角恒等式、三角方程、方位角与余弦定理",
+   "topicEn": "Trigonometric identities, equations, bearings and cosine rule",
+   "zh": "(a) 不使用计算机，求证 $\\tan15^{\\circ}=2-\\sqrt{3}$。\n(b) 解方程式 $2\\cos2x+3\\sin x-1=0$，其中 $-180^{\\circ}<x<180^{\\circ}$。\n(c) 如图 2 所示，甲船由码头 A 以每小时 40 海里的速度沿着方位角为 $070^{\\circ}$ 的方向航行。同时，乙船以每小时 50 海里的速度由岛 B 往方位角为 $220^{\\circ}$ 的方向航行。若两船航行 45 分钟后在 C 处相遇，",
+   "en": "(a) Without using a calculator, prove that $\\tan15^{\\circ}=2-\\sqrt{3}$.\n(b) Solve $2\\cos2x+3\\sin x-1=0$ for $-180^{\\circ}<x<180^{\\circ}$.\n(c) In Figure 2, boat X leaves jetty A on a bearing of $070^{\\circ}$ at $40$ nautical miles per hour, while boat Y leaves island B on a bearing of $220^{\\circ}$ at $50$ nautical miles per hour. They meet at C after 45 minutes.",
+   "figure": {
+    "src": "fig-q8.svg",
+    "alt": "甲、乙两船与码头 A、岛 B 的位置示意图",
+    "caption": "图 2：两船的航线",
+    "captionEn": "Figure 2: the two courses"
+   },
+   "hint": "(a) $15^{\\circ}=45^{\\circ}-30^{\\circ}$ 用差角公式；(b) 把 $\\cos2x$ 换成 $1-2\\sin^{2}x$，化成 $\\sin x$ 的二次式；(c) 两船各走 45 分钟，得 $AC=30$、$BC=37.5$，夹角 $\\angle C=180^{\\circ}-70^{\\circ}+... $ 由方位差得 $\\angle ACB=150^{\\circ}$，再用余弦定理。",
+   "hintEn": "(a) Use $15^{\\circ}=45^{\\circ}-30^{\\circ}$ in the difference formula. (b) Replace $\\cos2x$ by $1-2\\sin^{2}x$ to get a quadratic in $\\sin x$. (c) In 45 minutes $AC=30$ and $BC=37.5$; the bearing difference gives $\\angle ACB=150^{\\circ}$; then apply the cosine rule.",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "zh": "不使用计算机，求证 $\\tan15^{\\circ}=2-\\sqrt{3}$。",
+     "en": "Without a calculator, prove $\\tan15^{\\circ}=2-\\sqrt{3}$."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "解方程式 $2\\cos2x+3\\sin x-1=0$，$-180^{\\circ}<x<180^{\\circ}$。",
+     "en": "Solve $2\\cos2x+3\\sin x-1=0$ for $-180^{\\circ}<x<180^{\\circ}$."
+    },
+    {
+     "label": "(c)(i)",
+     "marks": "3%",
+     "zh": "求码头 A 与岛 B 的距离（准确至 0.01 海里）。",
+     "en": "Find the distance AB (to 0.01 nautical mile)."
+    },
+    {
+     "label": "(c)(ii)",
+     "marks": "2%",
+     "zh": "求在码头 A 所测得岛 B 的方位角。",
+     "en": "Find the bearing of B from A."
+    }
+   ],
+   "solution": [
+    {
+     "label": "(a) 差角",
+     "labelEn": "(a) Difference formula",
+     "text": "$\\tan15^{\\circ}=\\dfrac{\\tan45^{\\circ}-\\tan30^{\\circ}}{1+\\tan45^{\\circ}\\tan30^{\\circ}}=\\dfrac{1-\\frac{\\sqrt3}{3}}{1+\\frac{\\sqrt3}{3}}=\\dfrac{3-\\sqrt3}{3+\\sqrt3}$。",
+     "textEn": "$\\tan15^{\\circ}=\\dfrac{\\tan45^{\\circ}-\\tan30^{\\circ}}{1+\\tan45^{\\circ}\\tan30^{\\circ}}=\\dfrac{1-\\frac{\\sqrt3}{3}}{1+\\frac{\\sqrt3}{3}}=\\dfrac{3-\\sqrt3}{3+\\sqrt3}$."
+    },
+    {
+     "label": "(a) 有理化",
+     "labelEn": "(a) Rationalise",
+     "text": "$=\\dfrac{(3-\\sqrt3)^{2}}{9-3}=\\dfrac{12-6\\sqrt3}{6}=2-\\sqrt3$。",
+     "textEn": "$=\\dfrac{(3-\\sqrt3)^{2}}{9-3}=\\dfrac{12-6\\sqrt3}{6}=2-\\sqrt3$."
+    },
+    {
+     "label": "(b) 化同角",
+     "labelEn": "(b) One angle",
+     "text": "$2(1-2\\sin^{2}x)+3\\sin x-1=0\\Rightarrow4\\sin^{2}x-3\\sin x-1=0\\Rightarrow(\\sin x-1)(4\\sin x+1)=0$。",
+     "textEn": "$2(1-2\\sin^{2}x)+3\\sin x-1=0$, so $4\\sin^{2}x-3\\sin x-1=0$, i.e. $(\\sin x-1)(4\\sin x+1)=0$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$\\sin x=1$ 给 $x=90^{\\circ}$；$\\sin x=-\\dfrac14$ 给 $x=-14.48^{\\circ}$、$-165.52^{\\circ}$。",
+     "textEn": "$\\sin x=1$ gives $x=90^{\\circ}$; $\\sin x=-\\dfrac14$ gives $x=-14.48^{\\circ}$ and $-165.52^{\\circ}$."
+    },
+    {
+     "label": "(c) 算边",
+     "labelEn": "(c) The sides",
+     "text": "45 分钟 $=\\dfrac34$ 小时，$AC=40\\times\\dfrac34=30$，$BC=50\\times\\dfrac34=37.5$。",
+     "textEn": "45 minutes $=\\dfrac34$ hour, so $AC=30$ and $BC=37.5$."
+    },
+    {
+     "label": "(c) 求角",
+     "labelEn": "(c) The angle",
+     "text": "由方位角 $070^{\\circ}$ 与 $220^{\\circ}$ 的差，$\\angle ACB=150^{\\circ}$。",
+     "textEn": "From the bearings $070^{\\circ}$ and $220^{\\circ}$, $\\angle ACB=150^{\\circ}$."
+    },
+    {
+     "label": "(c)(i)",
+     "labelEn": "(c)(i)",
+     "text": "$AB^{2}=30^{2}+37.5^{2}-2(30)(37.5)\\cos150^{\\circ}=4254.8$，故 $AB=65.23$ 海里。",
+     "textEn": "$AB^{2}=30^{2}+37.5^{2}-2(30)(37.5)\\cos150^{\\circ}=4254.8$, so $AB=65.23$ nautical miles."
+    },
+    {
+     "label": "(c)(ii)",
+     "labelEn": "(c)(ii)",
+     "text": "正弦定理 $\\dfrac{\\sin\\angle ABC}{30}=\\dfrac{\\sin150^{\\circ}}{65.23}$ 得 $\\angle ABC=13^{\\circ}18'$，故 $\\angle BAC=16^{\\circ}42'$，方位角 $=070^{\\circ}-16^{\\circ}42'=053^{\\circ}18'$。",
+     "textEn": "By the sine rule $\\dfrac{\\sin\\angle ABC}{30}=\\dfrac{\\sin150^{\\circ}}{65.23}$, so $\\angle ABC=13^{\\circ}18'$ and $\\angle BAC=16^{\\circ}42'$; bearing $=070^{\\circ}-16^{\\circ}42'=053^{\\circ}18'$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 9,
+   "label": "9",
+   "page": 7,
+   "section": "p2yi7",
+   "topic": "circle-line-area",
+   "topicZh": "圆与直线（相切、夹角）、三角形面积",
+   "topicEn": "Circle and line (tangency, angle), area of triangle",
+   "zh": "(a) 已知一直线 $L_{1}:3x-4y+6=0$。\n(i) 证明直线 $L_{1}$ 与圆 $x^{2}+y^{2}-2x-2y+1=0$ 相切。\n(ii) 求过点 $(-1,2)$，且与直线 $L_{1}$ 的夹角等于 $45^{\\circ}$ 的直线方程式。\n(b) 已知 $\\triangle OPQ$ 的三个顶点为坐标原点 $O$、$P(-7,2)$ 及 $Q(8,t)$。若 $\\triangle OPQ$ 的面积为 50 平方单位，求 $t$ 之值。",
+   "en": "(a) The line $L_{1}:3x-4y+6=0$ is given.\n(i) Prove that $L_{1}$ is tangent to the circle $x^{2}+y^{2}-2x-2y+1=0$.\n(ii) Find the equations of the lines through $(-1,2)$ that make an angle of $45^{\\circ}$ with $L_{1}$.\n(b) Triangle $OPQ$ has vertices $O(0,0)$, $P(-7,2)$ and $Q(8,t)$. If its area is 50 square units, find $t$.",
+   "hint": "(a)(i) 把 $L_{1}$ 代入圆方程，判别式 $=0$ 即相切（或用圆心到直线距离 $=r$）；(ii) 用 $\\tan45^{\\circ}=\\left|\\dfrac{m_{2}-\\frac34}{1+\\frac34m_{2}}\\right|$ 解出两个斜率；(b) 面积 $=\\dfrac12|x_{P}y_{Q}-x_{Q}y_{P}|$。",
+   "hintEn": "(a)(i) Substitute $L_{1}$ into the circle; discriminant $=0$ means tangency (or use distance from centre $=r$). (ii) Solve $\\tan45^{\\circ}=\\left|\\dfrac{m_{2}-\\frac34}{1+\\frac34m_{2}}\\right|$ for the two slopes. (b) Area $=\\dfrac12|x_{P}y_{Q}-x_{Q}y_{P}|$.",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "3%",
+     "zh": "证明 $L_{1}$ 与圆 $x^{2}+y^{2}-2x-2y+1=0$ 相切。",
+     "en": "Prove $L_{1}$ is tangent to $x^{2}+y^{2}-2x-2y+1=0$."
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "4%",
+     "zh": "求过 $(-1,2)$ 且与 $L_{1}$ 夹角为 $45^{\\circ}$ 的直线方程式。",
+     "en": "Find the lines through $(-1,2)$ making $45^{\\circ}$ with $L_{1}$."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "$\\triangle OPQ$ 中 $O(0,0)$、$P(-7,2)$、$Q(8,t)$，面积 50，求 $t$。",
+     "en": "In $\\triangle OPQ$, $O(0,0)$, $P(-7,2)$, $Q(8,t)$ and the area is 50; find $t$."
+    }
+   ],
+   "solution": [
+    {
+     "label": "(a)(i) 代入",
+     "labelEn": "(a)(i) Substitute",
+     "text": "由 $L_{1}$ 得 $x=\\dfrac{4y-6}{3}$，代入圆方程化简得 $25y^{2}-90y+81=0$。",
+     "textEn": "From $L_{1}$, $x=\\dfrac{4y-6}{3}$; substituting into the circle gives $25y^{2}-90y+81=0$."
+    },
+    {
+     "label": "(a)(i) 判别式",
+     "labelEn": "(a)(i) Discriminant",
+     "text": "$b^{2}-4ac=8100-8100=0$，故 $L_{1}$ 与圆相切。",
+     "textEn": "$b^{2}-4ac=8100-8100=0$, so $L_{1}$ is tangent to the circle."
+    },
+    {
+     "label": "(a)(ii) 斜率",
+     "labelEn": "(a)(ii) Slopes",
+     "text": "$L_{1}$ 的斜率 $m_{1}=\\dfrac34$，设所求斜率 $m_{2}$：$\\tan45^{\\circ}=\\left|\\dfrac{m_{2}-\\frac34}{1+\\frac34m_{2}}\\right|$。",
+     "textEn": "Here $m_{1}=\\dfrac34$; for the required slope $m_{2}$, $\\tan45^{\\circ}=\\left|\\dfrac{m_{2}-\\frac34}{1+\\frac34m_{2}}\\right|$."
+    },
+    {
+     "label": "(a)(ii) 答案",
+     "labelEn": "(a)(ii) Answer",
+     "text": "解得 $m_{2}=7$ 或 $m_{2}=-\\dfrac17$，故直线为 $7x-y+9=0$ 与 $x+7y-13=0$。",
+     "textEn": "$m_{2}=7$ or $-\\dfrac17$, giving $7x-y+9=0$ and $x+7y-13=0$."
+    },
+    {
+     "label": "(b) 行列式",
+     "labelEn": "(b) Determinant",
+     "text": "面积 $=\\dfrac12|-7t-16|=50$，即 $|-7t-16|=100$。",
+     "textEn": "Area $=\\dfrac12|-7t-16|=50$, so $|-7t-16|=100$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$t=12$ 或 $t=-\\dfrac{116}{7}$。",
+     "textEn": "$t=12$ or $t=-\\dfrac{116}{7}$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 10,
+   "label": "10",
+   "page": 8,
+   "section": "p2yi7",
+   "topic": "statistics-expectation",
+   "topicZh": "平均数、标准差、期望值",
+   "topicEn": "Mean, standard deviation, expectation",
+   "zh": "(a) 下表为某公司 50 名员工的上班路程所需时间的频数分配表：\n\n（表见下）\n求 (i) 平均所需时间；(ii) 标准差。\n(b) 一个袋子里装有大小相同的 6 个白球和 5 个黑球，从中随意取出 3 个球，求取得白球的期望值。",
+   "en": "(a) The table below shows the distribution of the travelling time to work of 50 employees of a company:\n\n(see table)\nFind (i) the mean travelling time; (ii) the standard deviation.\n(b) A bag contains 6 identical white balls and 5 identical black balls. Three balls are drawn at random. Find the expected number of white balls drawn.",
+   "table": {
+    "head": [
+     {
+      "zh": "时间（分钟）",
+      "en": "Time (minutes)"
+     },
+     {
+      "zh": "1 – 10",
+      "en": "1 – 10"
+     },
+     {
+      "zh": "11 – 20",
+      "en": "11 – 20"
+     },
+     {
+      "zh": "21 – 30",
+      "en": "21 – 30"
+     },
+     {
+      "zh": "31 – 40",
+      "en": "31 – 40"
+     },
+     {
+      "zh": "41 – 50",
+      "en": "41 – 50"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "zh": "人数",
+       "en": "Number of employees"
+      },
+      "8",
+      "14",
+      "12",
+      "9",
+      "7"
+     ]
+    ]
+   },
+   "hint": "(a) 用组中值 $5.5,15.5,\\dots,45.5$；平均数 $=\\dfrac{\\sum fx}{\\sum f}$，标准差 $=\\sqrt{\\dfrac{\\sum fx^{2}}{\\sum f}-\\bar x^{2}}$；(b) 设 $X$ 为白球数，先列 $P(X=k)$，或直接用 $E(X)=3\\times\\dfrac{6}{11}$。",
+   "hintEn": "(a) Use class midpoints $5.5,15.5,\\dots,45.5$: mean $=\\dfrac{\\sum fx}{\\sum f}$, s.d. $=\\sqrt{\\dfrac{\\sum fx^{2}}{\\sum f}-\\bar x^{2}}$. (b) Let $X$ be the number of white balls; either list $P(X=k)$ or use $E(X)=3\\times\\dfrac{6}{11}$.",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "2%",
+     "zh": "求平均所需时间。",
+     "en": "Find the mean travelling time."
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "3%",
+     "zh": "求标准差。",
+     "en": "Find the standard deviation."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "求取得白球的期望值。",
+     "en": "Find the expected number of white balls."
+    }
+   ],
+   "solution": [
+    {
+     "label": "(a)(i) 平均",
+     "labelEn": "(a)(i) Mean",
+     "text": "$\\bar x=\\dfrac{1}{50}[8(5.5)+14(15.5)+12(25.5)+9(35.5)+7(45.5)]=\\dfrac{1205}{50}=24.1$ 分钟。",
+     "textEn": "$\\bar x=\\dfrac{1}{50}[8(5.5)+14(15.5)+12(25.5)+9(35.5)+7(45.5)]=\\dfrac{1205}{50}=24.1$ minutes."
+    },
+    {
+     "label": "(a)(ii) 方差",
+     "labelEn": "(a)(ii) Variance",
+     "text": "$\\dfrac{1}{50}[8(5.5)^{2}+14(15.5)^{2}+12(25.5)^{2}+9(35.5)^{2}+7(45.5)^{2}]-24.1^{2}=\\dfrac{37242.5}{50}-580.81$。",
+     "textEn": "$\\dfrac{1}{50}[8(5.5)^{2}+14(15.5)^{2}+12(25.5)^{2}+9(35.5)^{2}+7(45.5)^{2}]-24.1^{2}=\\dfrac{37242.5}{50}-580.81$."
+    },
+    {
+     "label": "(a)(ii) 答案",
+     "labelEn": "(a)(ii) Answer",
+     "text": "$=164.04$，标准差 $=12.81$ 分钟。",
+     "textEn": "$=164.04$, so the standard deviation is $12.81$ minutes."
+    },
+    {
+     "label": "(b) 分布",
+     "labelEn": "(b) Distribution",
+     "text": "$P(X=0)=\\dfrac{10}{165}$，$P(X=1)=\\dfrac{60}{165}$，$P(X=2)=\\dfrac{75}{165}$，$P(X=3)=\\dfrac{20}{165}$。",
+     "textEn": "$P(X=0)=\\dfrac{10}{165}$, $P(X=1)=\\dfrac{60}{165}$, $P(X=2)=\\dfrac{75}{165}$, $P(X=3)=\\dfrac{20}{165}$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$E(X)=\\dfrac{60}{165}+2\\left(\\dfrac{75}{165}\\right)+3\\left(\\dfrac{20}{165}\\right)=\\dfrac{18}{11}\\approx1.64$。",
+     "textEn": "$E(X)=\\dfrac{60}{165}+2\\left(\\dfrac{75}{165}\\right)+3\\left(\\dfrac{20}{165}\\right)=\\dfrac{18}{11}\\approx1.64$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 11,
+   "label": "11",
+   "page": 9,
+   "section": "p2yi7",
+   "topic": "limits-extrema-related-rates",
+   "topicZh": "极限、极值与增减区间、相关变率",
+   "topicEn": "Limits, extrema and monotonicity, related rates",
+   "zh": "(a) 求 $\\lim\\limits_{x\\to16}\\dfrac{\\sqrt{x}-4}{x-16}$。\n(b) 已知函数 $y=3x+(2-x)^{3}$，求\n(i) 函数 $y$ 的极大值与极小值；\n(ii) 函数 $y$ 分别是增函数及减函数时的区间。\n(c) 一球体受热膨胀，其表面积以 $25\\text{ cm}^{2}/\\text{s}$ 的速率增加。当球体的半径为 $3\\text{ cm}$ 时，求该球体的半径的变率。[答案保留 $\\pi$]",
+   "en": "(a) Find $\\lim\\limits_{x\\to16}\\dfrac{\\sqrt{x}-4}{x-16}$.\n(b) Given $y=3x+(2-x)^{3}$, find\n(i) the maximum and minimum values of $y$;\n(ii) the intervals on which $y$ is increasing and decreasing.\n(c) A sphere expands when heated, its surface area increasing at $25\\text{ cm}^{2}/\\text{s}$. Find the rate of change of the radius when the radius is $3\\text{ cm}$. [Leave $\\pi$ in the answer.]",
+   "hint": "(a) 分子有理化；(b) $y'=3-3(2-x)^{2}$，令 $y'=0$ 得 $x=1,3$，再用 $y''=6(2-x)$ 判断极大极小；(c) $A=4\\pi r^{2}$，$\\dfrac{dA}{dt}=8\\pi r\\dfrac{dr}{dt}$。",
+   "hintEn": "(a) Rationalise the numerator. (b) $y'=3-3(2-x)^{2}$; set $y'=0$ to get $x=1,3$, then use $y''=6(2-x)$ to classify. (c) $A=4\\pi r^{2}$, so $\\dfrac{dA}{dt}=8\\pi r\\dfrac{dr}{dt}$.",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "zh": "求 $\\lim\\limits_{x\\to16}\\dfrac{\\sqrt{x}-4}{x-16}$。",
+     "en": "Find $\\lim\\limits_{x\\to16}\\dfrac{\\sqrt{x}-4}{x-16}$."
+    },
+    {
+     "label": "(b)(i)",
+     "marks": "3%",
+     "zh": "求函数 $y=3x+(2-x)^{3}$ 的极大值与极小值。",
+     "en": "Find the maximum and minimum values of $y=3x+(2-x)^{3}$."
+    },
+    {
+     "label": "(b)(ii)",
+     "marks": "3%",
+     "zh": "求 $y$ 为增函数及减函数时的区间。",
+     "en": "Find the intervals where $y$ is increasing and decreasing."
+    },
+    {
+     "label": "(c)",
+     "marks": "2%",
+     "zh": "球体表面积以 $25\\text{ cm}^{2}/\\text{s}$ 增加，$r=3\\text{ cm}$ 时求半径的变率。",
+     "en": "The surface area increases at $25\\text{ cm}^{2}/\\text{s}$; find $dr/dt$ when $r=3\\text{ cm}$."
+    }
+   ],
+   "solution": [
+    {
+     "label": "(a) 有理化",
+     "labelEn": "(a) Rationalise",
+     "text": "$\\dfrac{\\sqrt{x}-4}{x-16}=\\dfrac{1}{\\sqrt{x}+4}\\to\\dfrac{1}{8}$。",
+     "textEn": "$\\dfrac{\\sqrt{x}-4}{x-16}=\\dfrac{1}{\\sqrt{x}+4}\\to\\dfrac{1}{8}$."
+    },
+    {
+     "label": "(b) 求导",
+     "labelEn": "(b) Differentiate",
+     "text": "$y'=3-3(2-x)^{2}$，$y'=0$ 得 $x=1$ 或 $x=3$；$y(1)=4$，$y(3)=8$。",
+     "textEn": "$y'=3-3(2-x)^{2}$; $y'=0$ gives $x=1$ or $3$, with $y(1)=4$ and $y(3)=8$."
+    },
+    {
+     "label": "(b)(i) 判别",
+     "labelEn": "(b)(i) Classify",
+     "text": "$y''=6(2-x)$：$x=1$ 时 $y''=6>0$ 取极小值 4；$x=3$ 时 $y''=-6<0$ 取极大值 8。",
+     "textEn": "$y''=6(2-x)$: at $x=1$, $y''=6>0$ gives a minimum 4; at $x=3$, $y''=-6<0$ gives a maximum 8."
+    },
+    {
+     "label": "(b)(ii) 答案",
+     "labelEn": "(b)(ii) Answer",
+     "text": "$(1,3)$ 上 $y'>0$ 为增函数；$(-\\infty,1)$ 与 $(3,\\infty)$ 上 $y'<0$ 为减函数。",
+     "textEn": "$y'>0$ on $(1,3)$ (increasing); $y'<0$ on $(-\\infty,1)$ and $(3,\\infty)$ (decreasing)."
+    },
+    {
+     "label": "(c) 列式",
+     "labelEn": "(c) Set up",
+     "text": "$A=4\\pi r^{2}$，$\\dfrac{dA}{dr}=8\\pi r=24\\pi$（$r=3$），且 $\\dfrac{dA}{dt}=8\\pi r\\dfrac{dr}{dt}=25$。",
+     "textEn": "$A=4\\pi r^{2}$, $\\dfrac{dA}{dr}=8\\pi r=24\\pi$ when $r=3$, and $\\dfrac{dA}{dt}=8\\pi r\\dfrac{dr}{dt}=25$."
+    },
+    {
+     "label": "(c) 答案",
+     "labelEn": "(c) Answer",
+     "text": "$\\dfrac{dr}{dt}=\\dfrac{25}{24\\pi}\\text{ cm/s}$。",
+     "textEn": "$\\dfrac{dr}{dt}=\\dfrac{25}{24\\pi}\\text{ cm/s}$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 12,
+   "label": "12",
+   "page": 10,
+   "section": "p2yi7",
+   "topic": "integration-area-volume",
+   "topicZh": "定积分求面积与旋转体体积",
+   "topicEn": "Definite integrals: area and volume of revolution",
+   "zh": "图 3 中的阴影区域是由曲线 $y=x^{2}+4$ 及直线 $2x+3y-17=0$ 所围成。求\n(a) $a$、$b$ 及 $c$ 的值；\n(b) 阴影区域的面积；\n(c) 由直线 $x=0$、曲线 $y=x^{2}+4$ 及直线 $2x+3y-17=0$ 所围成的区域绕 $y$ 轴旋转 $360^{\\circ}$ 所得的旋转体的体积。",
+   "en": "The shaded region in Figure 3 is bounded by the curve $y=x^{2}+4$ and the line $2x+3y-17=0$. Find\n(a) the values of $a$, $b$ and $c$;\n(b) the area of the shaded region;\n(c) the volume of the solid formed when the region bounded by $x=0$, $y=x^{2}+4$ and $2x+3y-17=0$ is rotated through $360^{\\circ}$ about the $y$-axis.",
+   "figure": {
+    "src": "fig-q12.svg",
+    "alt": "抛物线、直线与阴影区域",
+    "caption": "图 3：阴影区域与点 $P,Q,R$",
+    "captionEn": "Figure 3: the shaded region and points $P,Q,R$"
+   },
+   "hint": "(a) 先求曲线与直线的交点得 $b$，再求直线与两轴的交点得 $a$、$c$；(b) 面积拆成 $\\displaystyle\\int_0^1(x^{2}+4)dx$ 加三角形；(c) 绕 $y$ 轴用 $\\displaystyle V=\\pi\\int x^{2}dy$，分 $y=4\\to5$ 与 $y=5\\to\\dfrac{17}{3}$ 两段。",
+   "hintEn": "(a) Intersect the curve and the line to get $b$, then the intercepts give $a$ and $c$. (b) Split the area into $\\displaystyle\\int_0^1(x^{2}+4)dx$ plus a triangle. (c) For rotation about the $y$-axis use $\\displaystyle V=\\pi\\int x^{2}dy$, split at $y=5$: $y=4\\to5$ and $y=5\\to\\dfrac{17}{3}$.",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "3%",
+     "zh": "求 $a$、$b$ 及 $c$ 的值。",
+     "en": "Find $a$, $b$ and $c$."
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "求阴影区域的面积。",
+     "en": "Find the area of the shaded region."
+    },
+    {
+     "label": "(c)",
+     "marks": "4%",
+     "zh": "求绕 $y$ 轴旋转 $360^{\\circ}$ 所得旋转体的体积。",
+     "en": "Find the volume of the solid of revolution about the $y$-axis."
+    }
+   ],
+   "solution": [
+    {
+     "label": "(a) 交点",
+     "labelEn": "(a) Intersection",
+     "text": "代入得 $3x^{2}+2x-5=0$，即 $(x-1)(3x+5)=0$，取 $x>0$ 得 $x=1$、$y=5$，故 $b=1$ 且 $Q(1,5)$。",
+     "textEn": "Substituting gives $3x^{2}+2x-5=0$, i.e. $(x-1)(3x+5)=0$; with $x>0$, $x=1$ and $y=5$, so $b=1$ and $Q(1,5)$."
+    },
+    {
+     "label": "(a) 截距",
+     "labelEn": "(a) Intercepts",
+     "text": "直线与 $y$ 轴交于 $y=\\dfrac{17}{3}$，故 $a=\\dfrac{17}{3}$；与 $x$ 轴交于 $x=\\dfrac{17}{2}$，故 $c=\\dfrac{17}{2}$。",
+     "textEn": "The line meets the $y$-axis at $y=\\dfrac{17}{3}$, so $a=\\dfrac{17}{3}$; it meets the $x$-axis at $x=\\dfrac{17}{2}$, so $c=\\dfrac{17}{2}$."
+    },
+    {
+     "label": "(b) 曲线部分",
+     "labelEn": "(b) Under the curve",
+     "text": "$A_{1}=\\displaystyle\\int_{0}^{1}(x^{2}+4)dx=\\left[\\dfrac{x^{3}}{3}+4x\\right]_{0}^{1}=\\dfrac{13}{3}$。",
+     "textEn": "$A_{1}=\\displaystyle\\int_{0}^{1}(x^{2}+4)dx=\\left[\\dfrac{x^{3}}{3}+4x\\right]_{0}^{1}=\\dfrac{13}{3}$."
+    },
+    {
+     "label": "(b) 三角",
+     "labelEn": "(b) Triangle",
+     "text": "$A_{2}=\\dfrac12\\left(\\dfrac{17}{2}-1\\right)(5)=\\dfrac{75}{4}$。",
+     "textEn": "$A_{2}=\\dfrac12\\left(\\dfrac{17}{2}-1\\right)(5)=\\dfrac{75}{4}$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$A=\\dfrac{13}{3}+\\dfrac{75}{4}=\\dfrac{277}{12}$ 平方单位。",
+     "textEn": "$A=\\dfrac{13}{3}+\\dfrac{75}{4}=\\dfrac{277}{12}$ square units."
+    },
+    {
+     "label": "(c) 第一段",
+     "labelEn": "(c) First part",
+     "text": "$V_{1}=\\pi\\displaystyle\\int_{4}^{5}(y-4)dy=\\pi\\left[\\dfrac{y^{2}}{2}-4y\\right]_{4}^{5}=\\dfrac{\\pi}{2}$。",
+     "textEn": "$V_{1}=\\pi\\displaystyle\\int_{4}^{5}(y-4)dy=\\pi\\left[\\dfrac{y^{2}}{2}-4y\\right]_{4}^{5}=\\dfrac{\\pi}{2}$."
+    },
+    {
+     "label": "(c) 第二段",
+     "labelEn": "(c) Second part",
+     "text": "$V_{2}=\\pi\\displaystyle\\int_{5}^{17/3}\\left(\\dfrac{17-3y}{2}\\right)^{2}dy=\\dfrac{\\pi}{4}\\displaystyle\\int_{5}^{17/3}(289-102y+9y^{2})dy=\\dfrac{2\\pi}{9}$。",
+     "textEn": "$V_{2}=\\pi\\displaystyle\\int_{5}^{17/3}\\left(\\dfrac{17-3y}{2}\\right)^{2}dy=\\dfrac{\\pi}{4}\\displaystyle\\int_{5}^{17/3}(289-102y+9y^{2})dy=\\dfrac{2\\pi}{9}$."
+    },
+    {
+     "label": "(c) 答案",
+     "labelEn": "(c) Answer",
+     "text": "$V=\\left(\\dfrac12+\\dfrac29\\right)\\pi=\\dfrac{13\\pi}{18}$ 立方单位。",
+     "textEn": "$V=\\left(\\dfrac12+\\dfrac29\\right)\\pi=\\dfrac{13\\pi}{18}$ cubic units."
+    }
+   ],
+   "status": "checked"
+  }
+ ]
+}

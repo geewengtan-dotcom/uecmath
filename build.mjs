@@ -409,6 +409,7 @@ const SECTIONS = {
   p2yi: { zh: "试卷二 · 乙组（必答，五题全做）", en: "Paper 2 · Group B (compulsory, all five)" },
   p2bing: { zh: "试卷二 · 丙组（必答，两题全做）", en: "Paper 2 · Group C (compulsory, both)" },
   p2yi4: { zh: "试卷二 · 乙组（七选四，每题十分）", en: "Paper 2 · Group B (any four of seven, 10 marks each)" },
+  p2yi7: { zh: "试卷二 · 乙组（七选四，共 40%）", en: "Paper 2 · Group B (any four of seven, 40% in total)" },
   p2: { zh: "试卷二 · 作答题", en: "Paper 2 · Written questions" },
   "": { zh: "试卷一 · 选择题", en: "Paper 1 · Multiple choice" }
 };
