@@ -1,0 +1,1511 @@
+{
+ "paper": "2024-tsunjin-pre",
+ "section": "吉隆坡循人中学 2024 高级数学 预考",
+ "note": "源 PDF 共 9 页：第 1 页试卷一封面、第 2–4 页试卷一（20 题选择题，占 40%）、第 5 页试卷二封面、第 6–8 页试卷二（甲组 5 题必答 20%，乙组 7 题选答 4 题 40%）、第 9 页标准常态分布表。",
+ "questions": [
+  {
+   "no": 1,
+   "label": "1",
+   "page": 2,
+   "topic": "quadratic-roots",
+   "topicZh": "根与系数的关系",
+   "topicEn": "Sum and product of roots",
+   "zh": "若方程式 $2x^{2}+mx-3=0$ 的两个根是 $\\alpha$ 和 $\\beta$，且 $\\alpha^{2}+\\beta^{2}=7$，求 $m$ 的可能值。",
+   "en": "If the roots of $2x^{2}+mx-3=0$ are $\\alpha$ and $\\beta$ and $\\alpha^{2}+\\beta^{2}=7$, find the possible values of $m$.",
+   "options": [
+    "$-5$",
+    "$-2$",
+    "$3$",
+    "$4$"
+   ],
+   "answer": 3,
+   "hint": "$\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta$，再用根与系数的关系。",
+   "hintEn": "Use $\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta$ together with Vieta's formulas.",
+   "solution": [
+    {
+     "label": "和与积",
+     "labelEn": "Sum and product",
+     "text": "$\\alpha+\\beta=-\\dfrac{m}{2}$，$\\alpha\\beta=-\\dfrac32$。",
+     "textEn": "$\\alpha+\\beta=-\\dfrac{m}{2}$ and $\\alpha\\beta=-\\dfrac32$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$\\dfrac{m^{2}}{4}+3=7\\Rightarrow m^{2}=16$。",
+     "textEn": "$\\dfrac{m^{2}}{4}+3=7$ gives $m^{2}=16$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "选项中只有 $4$ 符合，选 D。",
+     "textEn": "Only $4$ among the options fits, so D."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 2,
+   "label": "2",
+   "page": 2,
+   "topic": "quadratic-discriminant",
+   "topicZh": "判别式",
+   "topicEn": "Discriminant",
+   "zh": "已知曲线 $y=9kx^{2}+x^{2}+3kx+x+\\dfrac14$ 与 $x$ 轴不相交，求 $k$ 的取值范围。",
+   "en": "The curve $y=9kx^{2}+x^{2}+3kx+x+\\dfrac14$ does not meet the $x$-axis. Find the range of $k$.",
+   "options": [
+    "$k<-\\dfrac13$",
+    "$-\\dfrac13<k<\\dfrac13$",
+    "$0<k<\\dfrac13$",
+    "$0\\le k\\le\\dfrac13$"
+   ],
+   "answer": 2,
+   "hint": "先把同类项合并成 $Ax^{2}+Bx+C$，再令 $B^{2}-4AC<0$。",
+   "hintEn": "Collect like terms into $Ax^{2}+Bx+C$ and require $B^{2}-4AC<0$.",
+   "solution": [
+    {
+     "label": "合并",
+     "labelEn": "Collect",
+     "text": "$y=(9k+1)x^{2}+(3k+1)x+\\dfrac14$。",
+     "textEn": "$y=(9k+1)x^{2}+(3k+1)x+\\dfrac14$."
+    },
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$(3k+1)^{2}-(9k+1)<0\\Rightarrow9k^{2}+6k+1-9k-1<0\\Rightarrow9k^{2}-3k<0$，即 $3k(3k-1)<0$。",
+     "textEn": "$(3k+1)^{2}-(9k+1)<0$ gives $9k^{2}-3k<0$, i.e. $3k(3k-1)<0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "解得 $0<k<\\dfrac13$，选 C。",
+     "textEn": "So $0<k<\\dfrac13$, answer C."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 3,
+   "label": "3",
+   "page": 2,
+   "topic": "functions",
+   "topicZh": "待定系数",
+   "topicEn": "Finding unknown coefficients",
+   "zh": "已知函数 $f(x)=\\dfrac{30}{ax+b}$，$x\\neq-\\dfrac{b}{a}$。若 $f(1)=-30$，$f(3)=6$，求 $a^{2}+b^{2}$ 的值。",
+   "en": "Given $f(x)=\\dfrac{30}{ax+b}$, $x\\neq-\\dfrac{b}{a}$, with $f(1)=-30$ and $f(3)=6$, find $a^{2}+b^{2}$.",
+   "options": [
+    "$-1$",
+    "$12$",
+    "$25$",
+    "$144$"
+   ],
+   "answer": 2,
+   "hint": "两个条件给出 $a+b=-1$ 与 $3a+b=5$，联立解出 $a$、$b$。",
+   "hintEn": "The two conditions give $a+b=-1$ and $3a+b=5$; solve them.",
+   "solution": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$f(1)=-30\\Rightarrow a+b=-1$；$f(3)=6\\Rightarrow3a+b=5$。",
+     "textEn": "$f(1)=-30$ gives $a+b=-1$; $f(3)=6$ gives $3a+b=5$."
+    },
+    {
+     "label": "解出",
+     "labelEn": "Solve",
+     "text": "$2a=6\\Rightarrow a=3$，$b=-4$。",
+     "textEn": "$2a=6$, so $a=3$ and $b=-4$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a^{2}+b^{2}=9+16=25$，选 C。",
+     "textEn": "$a^{2}+b^{2}=9+16=25$, answer C."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 4,
+   "label": "4",
+   "page": 2,
+   "topic": "surds",
+   "topicZh": "根式的平方",
+   "topicEn": "Squaring a surd",
+   "zh": "已知 $\\sqrt{36-16\\sqrt2}=m\\sqrt2-n$，其中 $m$ 与 $n$ 为整数。求 $m$ 与 $n$ 的乘积。",
+   "en": "Given $\\sqrt{36-16\\sqrt2}=m\\sqrt2-n$ with integers $m$ and $n$, find $mn$.",
+   "options": [
+    "$8$",
+    "$16$",
+    "$32$",
+    "$64$"
+   ],
+   "answer": 0,
+   "hint": "两边平方，比较根号部分与有理部分：$2mn=16$、$2m^{2}+n^{2}=36$。",
+   "hintEn": "Square both sides and compare the surd part $2mn=16$ with the rational part $2m^{2}+n^{2}=36$.",
+   "solution": [
+    {
+     "label": "比较",
+     "labelEn": "Compare",
+     "text": "$2mn=16\\Rightarrow mn=8$。",
+     "textEn": "$2mn=16$, so $mn=8$."
+    },
+    {
+     "label": "验证",
+     "labelEn": "Check",
+     "text": "$m=4$、$n=2$：$2(16)+4=36$ ✓，$mn=8$。",
+     "textEn": "$m=4$, $n=2$: $32+4=36$ ✓ and $mn=8$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "选 A。",
+     "textEn": "Answer A."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 5,
+   "label": "5",
+   "page": 2,
+   "topic": "binomial",
+   "topicZh": "二项式定理",
+   "topicEn": "Binomial theorem",
+   "zh": "若 $\\left(\\dfrac{x}{k}+\\dfrac{1}{2\\sqrt x}\\right)^{6}$ 展开式中的常数项是 $\\dfrac{5}{48}$，求 $k$ 的值。",
+   "en": "If the constant term in the expansion of $\\left(\\dfrac{x}{k}+\\dfrac{1}{2\\sqrt x}\\right)^{6}$ is $\\dfrac{5}{48}$, find $k$.",
+   "options": [
+    "$\\pm3$",
+    "$\\pm5$",
+    "$\\pm7$",
+    "$\\pm9$"
+   ],
+   "answer": 0,
+   "hint": "写出通项，令 $x$ 的指数为 0 定出 $r$，再令该项等于 $\\frac{5}{48}$。",
+   "hintEn": "Write the general term, set the power of $x$ to zero to fix $r$, then equate the term to $\\dfrac{5}{48}$.",
+   "solution": [
+    {
+     "label": "通项",
+     "labelEn": "General term",
+     "text": "$T_{r+1}=\\binom{6}{r}\\left(\\dfrac{x}{k}\\right)^{6-r}\\left(\\dfrac{1}{2\\sqrt x}\\right)^{r}=\\binom{6}{r}k^{-(6-r)}2^{-r}x^{6-\\frac{3r}{2}}$。",
+     "textEn": "$T_{r+1}=\\binom{6}{r}k^{-(6-r)}2^{-r}x^{6-\\frac{3r}{2}}$."
+    },
+    {
+     "label": "定 $r$",
+     "labelEn": "Find $r$",
+     "text": "$6-\\dfrac{3r}{2}=0\\Rightarrow r=4$。",
+     "textEn": "$6-\\dfrac{3r}{2}=0$ gives $r=4$."
+    },
+    {
+     "label": "求 $k$",
+     "labelEn": "Find $k$",
+     "text": "$\\binom64k^{-2}2^{-4}=\\dfrac{15}{16k^{2}}=\\dfrac{5}{48}\\Rightarrow80k^{2}=720\\Rightarrow k^{2}=9$。",
+     "textEn": "$\\dfrac{15}{16k^{2}}=\\dfrac{5}{48}$ gives $k^{2}=9$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$k=\\pm3$，选 A。",
+     "textEn": "$k=\\pm3$, answer A."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 6,
+   "label": "6",
+   "page": 2,
+   "topic": "arithmetic-sequence",
+   "topicZh": "等差数列",
+   "topicEn": "Arithmetic sequences",
+   "zh": "在一个等差数列中，首 12 项的和为 180，其中首 12 项中的偶数项的和为 84，求第 8 项的值。",
+   "en": "In an arithmetic sequence the sum of the first 12 terms is 180 and the sum of the even-placed terms among them is 84. Find the 8th term.",
+   "options": [
+    "$10$",
+    "$12$",
+    "$14$",
+    "$16$"
+   ],
+   "answer": 1,
+   "hint": "偶数项和与奇数项和之差 $=6d$，由此求公差，再由 $S_{12}$ 求首项。",
+   "hintEn": "The difference between the even-placed and odd-placed sums equals $6d$; get $d$, then $a_{1}$ from $S_{12}$.",
+   "solution": [
+    {
+     "label": "求 $d$",
+     "labelEn": "Find $d$",
+     "text": "奇数项和 $=180-84=96$，$6d=84-96=-12\\Rightarrow d=-2$。",
+     "textEn": "Odd-placed sum $=96$, so $6d=84-96=-12$ and $d=-2$."
+    },
+    {
+     "label": "求 $a_{1}$",
+     "labelEn": "Find $a_{1}$",
+     "text": "$\\dfrac{12}{2}\\left(2a_{1}+11(-2)\\right)=180\\Rightarrow2a_{1}-22=30\\Rightarrow a_{1}=26$。",
+     "textEn": "$6(2a_{1}-22)=180$ gives $a_{1}=26$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a_{8}=26+7(-2)=12$，选 B。",
+     "textEn": "$a_{8}=26+7(-2)=12$, answer B."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 7,
+   "label": "7",
+   "page": 2,
+   "topic": "inverse-function",
+   "topicZh": "反函数",
+   "topicEn": "Inverse functions",
+   "zh": "已知函数 $f:x\\mapsto\\dfrac{x+9}{x-5}$，$x\\neq5$。求 $f^{-1}(3)$。",
+   "en": "Given $f:x\\mapsto\\dfrac{x+9}{x-5}$, $x\\neq5$, find $f^{-1}(3)$.",
+   "options": [
+    "$-6$",
+    "$4$",
+    "$12$",
+    "$15$"
+   ],
+   "answer": 2,
+   "hint": "解 $\\dfrac{x+9}{x-5}=3$ 即可，不必先求反函数的表达式。",
+   "hintEn": "Just solve $\\dfrac{x+9}{x-5}=3$; no need for the formula of $f^{-1}$.",
+   "solution": [
+    {
+     "label": "列方程",
+     "labelEn": "Set up",
+     "text": "$x+9=3(x-5)=3x-15$。",
+     "textEn": "$x+9=3(x-5)=3x-15$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$x=12$，选 C。",
+     "textEn": "$x=12$, answer C."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 8,
+   "label": "8",
+   "page": 2,
+   "topic": "annuity",
+   "topicZh": "年金现值",
+   "topicEn": "Present value of an annuity",
+   "zh": "已知年金是 RM 2,500，年利率为 5.5%，每年支付一次。求至少需支付多少年，现值才会超过 RM 25,000。",
+   "en": "An annuity of RM 2,500 is paid yearly at 5.5% per annum. Find the least number of years for the present value to exceed RM 25,000.",
+   "options": [
+    "$11$",
+    "$13$",
+    "$15$",
+    "$17$"
+   ],
+   "answer": 2,
+   "hint": "现值 $=2500\\cdot\\dfrac{1-(1.055)^{-n}}{0.055}>25000$，解 $n$。",
+   "hintEn": "Require $2500\\cdot\\dfrac{1-(1.055)^{-n}}{0.055}>25000$ and solve for $n$.",
+   "solution": [
+    {
+     "label": "列不等式",
+     "labelEn": "Set up",
+     "text": "$1-(1.055)^{-n}>0.55\\Rightarrow(1.055)^{-n}<0.45$。",
+     "textEn": "$1-(1.055)^{-n}>0.55$, so $(1.055)^{-n}<0.45$."
+    },
+    {
+     "label": "取对数",
+     "labelEn": "Take logarithms",
+     "text": "$n>\\dfrac{\\log0.45}{-\\log1.055}=\\dfrac{0.3468}{0.02325}=14.92$。",
+     "textEn": "$n>\\dfrac{\\log0.45}{-\\log1.055}=\\dfrac{0.3468}{0.02325}=14.92$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "最少 $15$ 年，选 C。",
+     "textEn": "At least $15$ years, answer C."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 9,
+   "label": "9",
+   "page": 3,
+   "topic": "trig-equations",
+   "topicZh": "三角方程式",
+   "topicEn": "Trigonometric equations",
+   "zh": "方程式 $2\\cos\\theta=\\cot\\theta$ 在区间 $\\left[\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2}\\right]$ 上有几个解？",
+   "en": "How many solutions does $2\\cos\\theta=\\cot\\theta$ have in $\\left[\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2}\\right]$?",
+   "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+   ],
+   "answer": 1,
+   "hint": "把 $\\cot\\theta$ 写成 $\\frac{\\cos\\theta}{\\sin\\theta}$，移项后因式分解。",
+   "hintEn": "Write $\\cot\\theta=\\frac{\\cos\\theta}{\\sin\\theta}$, then factorise.",
+   "solution": [
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$2\\cos\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}\\Rightarrow\\cos\\theta\\left(2\\sin\\theta-1\\right)=0$。",
+     "textEn": "$2\\cos\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}$ gives $\\cos\\theta(2\\sin\\theta-1)=0$."
+    },
+    {
+     "label": "取值",
+     "labelEn": "Solutions",
+     "text": "$\\cos\\theta=0$ 给 $\\theta=\\dfrac{\\pi}{2}$、$\\dfrac{3\\pi}{2}$；$\\sin\\theta=\\dfrac12$ 在该区间无解。",
+     "textEn": "$\\cos\\theta=0$ gives $\\theta=\\dfrac{\\pi}{2}$ and $\\dfrac{3\\pi}{2}$; $\\sin\\theta=\\dfrac12$ has no solution there."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "共 $2$ 个解，选 B。",
+     "textEn": "Two solutions, answer B."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 10,
+   "label": "10",
+   "page": 3,
+   "topic": "trig-identities",
+   "topicZh": "三角恒等式",
+   "topicEn": "Trigonometric identities",
+   "zh": "若 $2\\sec\\theta=3$，且 $\\sin\\theta<0$，则 $\\operatorname{cosec}\\theta\\cot\\theta=$ ？",
+   "en": "If $2\\sec\\theta=3$ and $\\sin\\theta<0$, find $\\operatorname{cosec}\\theta\\cot\\theta$.",
+   "options": [
+    "$-\\dfrac65$",
+    "$\\dfrac65$",
+    "$-\\dfrac52$",
+    "$\\dfrac52$"
+   ],
+   "answer": 1,
+   "hint": "$\\sec\\theta=\\frac32$ 给 $\\cos\\theta=\\frac23$，由 $\\sin\\theta<0$ 得 $\\sin\\theta=-\\frac{\\sqrt5}{3}$。",
+   "hintEn": "$\\sec\\theta=\\frac32$ gives $\\cos\\theta=\\frac23$, and $\\sin\\theta<0$ gives $\\sin\\theta=-\\frac{\\sqrt5}{3}$.",
+   "solution": [
+    {
+     "label": "求 sinθ",
+     "labelEn": "Find sinθ",
+     "text": "$\\sin^{2}\\theta=1-\\dfrac49=\\dfrac59$，取负值得 $\\sin\\theta=-\\dfrac{\\sqrt5}{3}$。",
+     "textEn": "$\\sin^{2}\\theta=\\dfrac59$, so $\\sin\\theta=-\\dfrac{\\sqrt5}{3}$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$\\operatorname{cosec}\\theta\\cot\\theta=\\dfrac{1}{\\sin\\theta}\\cdot\\dfrac{\\cos\\theta}{\\sin\\theta}=\\dfrac{\\cos\\theta}{\\sin^{2}\\theta}=\\dfrac{2/3}{5/9}=\\dfrac65$。",
+     "textEn": "$\\operatorname{cosec}\\theta\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin^{2}\\theta}=\\dfrac{2/3}{5/9}=\\dfrac65$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "选 B。",
+     "textEn": "Answer B."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 11,
+   "label": "11",
+   "page": 3,
+   "topic": "planes-in-solid",
+   "topicZh": "平面与平面的夹角",
+   "topicEn": "Angle between two planes",
+   "zh": "右图所示一个直棱锥，其底部为一长方形 $ABCD$ 且 $V$ 为顶点。已知 $AB=12$ cm，$BC=10$ cm，侧棱 $VC=15$ cm。求平面 $VBC$ 与底部 $ABCD$ 所成的角。",
+   "en": "The figure shows a right pyramid with rectangular base $ABCD$ and vertex $V$. Given $AB=12$ cm, $BC=10$ cm and $VC=15$ cm, find the angle between the plane $VBC$ and the base $ABCD$.",
+   "options": [
+    {
+     "zh": "$22^{\\circ}59'$",
+     "en": "$22^{\\circ}59'$"
+    },
+    {
+     "zh": "$48^{\\circ}11'$",
+     "en": "$48^{\\circ}11'$"
+    },
+    {
+     "zh": "$58^{\\circ}37'$",
+     "en": "$58^{\\circ}37'$"
+    },
+    {
+     "zh": "$64^{\\circ}54'$",
+     "en": "$64^{\\circ}54'$"
+    }
+   ],
+   "answer": 3,
+   "hint": "顶点在底面中心 $O$ 的正上方：先由 $VC$ 求高 $VO$，夹角的正切等于 $VO$ 除以 $O$ 到 $BC$ 的距离。",
+   "hintEn": "The vertex is above the centre $O$: find $VO$ from $VC$, then the tangent of the angle is $VO$ over the distance from $O$ to $BC$.",
+   "solution": [
+    {
+     "label": "求 $OC$",
+     "labelEn": "Find $OC$",
+     "text": "$OC=\\dfrac12\\sqrt{12^{2}+10^{2}}=\\dfrac{\\sqrt{244}}{2}=\\sqrt{61}$。",
+     "textEn": "$OC=\\dfrac12\\sqrt{244}=\\sqrt{61}$."
+    },
+    {
+     "label": "求高",
+     "labelEn": "Find the height",
+     "text": "$VO=\\sqrt{VC^{2}-OC^{2}}=\\sqrt{225-61}=\\sqrt{164}=12.806$。",
+     "textEn": "$VO=\\sqrt{225-61}=\\sqrt{164}=12.806$."
+    },
+    {
+     "label": "夹角",
+     "labelEn": "Angle",
+     "text": "$O$ 到 $BC$ 的距离为 $\\dfrac{AB}{2}=6$，$\\tan\\theta=\\dfrac{12.806}{6}=2.134$，$\\theta=64.88^{\\circ}\\approx64^{\\circ}54'$，选 D。",
+     "textEn": "The distance from $O$ to $BC$ is $6$, so $\\tan\\theta=2.134$ and $\\theta\\approx64^{\\circ}54'$, answer D."
+    }
+   ],
+   "status": "checked",
+   "figure": {
+    "src": "fig-q11.svg",
+    "alt": "直棱锥 V-ABCD",
+    "caption": "题 11 图",
+    "captionEn": "Figure for Q11"
+   }
+  },
+  {
+   "no": 12,
+   "label": "12",
+   "page": 3,
+   "topic": "area-segments",
+   "topicZh": "扇形与弓形的面积",
+   "topicEn": "Areas of sectors and segments",
+   "zh": "右图以 $O$ 为圆心的半圆中，半径 $OC$ 与直径 $AB$ 互相垂直。以 $B$ 为圆心，$BC$ 为半径，作弧 $AB$ 交于 $D$。若半圆 $OACB$ 的半径为 4 cm，求阴影部分的面积。",
+   "en": "In the semicircle with centre $O$, the radius $OC$ is perpendicular to the diameter $AB$. With centre $B$ and radius $BC$, an arc meets $AB$ at $D$. If the semicircle $OACB$ has radius 4 cm, find the shaded area.",
+   "options": [
+    {
+     "zh": "$8$ cm$^{2}$",
+     "en": "$8$ cm$^{2}$"
+    },
+    {
+     "zh": "$10.5$ cm$^{2}$",
+     "en": "$10.5$ cm$^{2}$"
+    },
+    {
+     "zh": "$12.25$ cm$^{2}$",
+     "en": "$12.25$ cm$^{2}$"
+    },
+    {
+     "zh": "$14$ cm$^{2}$",
+     "en": "$14$ cm$^{2}$"
+    }
+   ],
+   "answer": 0,
+   "hint": "阴影 = 半圆面积 −（扇形 $BCD$ 面积 − 三角形 $BCD$ 面积）− 扇形 $OCA$… 分块时把半径、$45^{\\circ}$ 都用上。",
+   "hintEn": "Shaded area = semicircle minus the circular segment cut off, using $BC=4\\sqrt2$ and the $45^{\\circ}$ angles.",
+   "solution": [
+    {
+     "label": "线段",
+     "labelEn": "Lengths",
+     "text": "$BC=\\sqrt{4^{2}+4^{2}}=4\\sqrt2$，故弧 $CD$ 以 $B$ 为圆心、半径 $4\\sqrt2$，与 $AB$ 交于 $D(-1.657,0)$。",
+     "textEn": "$BC=4\\sqrt2$, so the arc $CD$ has centre $B$ and radius $4\\sqrt2$, meeting $AB$ at $D(-1.657,0)$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "阴影 $=\\dfrac14\\pi(4^{2})-\\displaystyle\\int_{-1.657}^{0}\\sqrt{32-(x-4)^{2}}\\,dx=4\\pi-4.49=12.57-4.49=8.08$。",
+     "textEn": "Shaded $=\\dfrac14\\pi(4^{2})-\\displaystyle\\int_{-1.657}^{0}\\sqrt{32-(x-4)^{2}}\\,dx=12.57-4.49=8.08$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "约为 $8$ cm$^{2}$，选 A。",
+     "textEn": "About $8$ cm$^{2}$, answer A."
+    }
+   ],
+   "status": "checked",
+   "figure": {
+    "src": "fig-q12.svg",
+    "alt": "半圆 OACB 与以 B 为圆心的弧 CD",
+    "caption": "题 12 图",
+    "captionEn": "Figure for Q12"
+   }
+  },
+  {
+   "no": 13,
+   "label": "13",
+   "page": 3,
+   "topic": "parallel-lines",
+   "topicZh": "两平行线的距离",
+   "topicEn": "Distance between parallel lines",
+   "zh": "直线 $x-4y+8=0$ 与 $2x-8y-24=0$ 互相平行。求两平行线的最短距离。",
+   "en": "The lines $x-4y+8=0$ and $2x-8y-24=0$ are parallel. Find the shortest distance between them.",
+   "options": [
+    "$\\dfrac{20}{17}$",
+    "$\\dfrac{8}{\\sqrt{17}}$",
+    "$\\dfrac{20}{\\sqrt{17}}$",
+    "$\\dfrac{40}{\\sqrt{15}}$"
+   ],
+   "answer": 2,
+   "hint": "先把两式的 $x$、$y$ 系数化成一样，再用 $\\dfrac{|C_{1}-C_{2}|}{\\sqrt{A^{2}+B^{2}}}$。",
+   "hintEn": "Make the coefficients of $x$ and $y$ equal, then use $\\dfrac{|C_{1}-C_{2}|}{\\sqrt{A^{2}+B^{2}}}$.",
+   "solution": [
+    {
+     "label": "化同",
+     "labelEn": "Normalise",
+     "text": "第二式除以 2：$x-4y-12=0$。",
+     "textEn": "Divide the second by 2: $x-4y-12=0$."
+    },
+    {
+     "label": "距离",
+     "labelEn": "Distance",
+     "text": "$d=\\dfrac{|8-(-12)|}{\\sqrt{1+16}}=\\dfrac{20}{\\sqrt{17}}$，选 C。",
+     "textEn": "$d=\\dfrac{|8+12|}{\\sqrt{17}}=\\dfrac{20}{\\sqrt{17}}$, answer C."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 14,
+   "label": "14",
+   "page": 3,
+   "topic": "collinearity",
+   "topicZh": "三点共线",
+   "topicEn": "Collinearity",
+   "zh": "若 $P(k-10,k-4)$、$Q(-2,2k-3)$、$R(k,2k+1)$ 三点共线，求 $k$ 的值。",
+   "en": "If $P(k-10,k-4)$, $Q(-2,2k-3)$ and $R(k,2k+1)$ are collinear, find $k$.",
+   "options": [
+    {
+     "zh": "$-10,3$",
+     "en": "$-10,3$"
+    },
+    {
+     "zh": "$-3,10$",
+     "en": "$-3,10$"
+    },
+    {
+     "zh": "$2,-1$",
+     "en": "$2,-1$"
+    },
+    {
+     "zh": "$2,-3$",
+     "en": "$2,-3$"
+    }
+   ],
+   "answer": 0,
+   "hint": "共线即斜率相等：$\\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}}$ 两两相等，交叉相乘得方程。",
+   "hintEn": "Collinear means equal slopes; cross-multiply to get an equation in $k$.",
+   "solution": [
+    {
+     "label": "斜率",
+     "labelEn": "Slopes",
+     "text": "$m_{PQ}=\\dfrac{(2k-3)-(k-4)}{-2-(k-10)}=\\dfrac{k+1}{8-k}$，$m_{QR}=\\dfrac{(2k+1)-(2k-3)}{k+2}=\\dfrac{4}{k+2}$。",
+     "textEn": "$m_{PQ}=\\dfrac{k+1}{8-k}$ and $m_{QR}=\\dfrac{4}{k+2}$."
+    },
+    {
+     "label": "解方程",
+     "labelEn": "Solve",
+     "text": "$(k+1)(k+2)=4(8-k)\\Rightarrow k^{2}+3k+2=32-4k\\Rightarrow k^{2}+7k-30=0$。",
+     "textEn": "$(k+1)(k+2)=32-4k$ gives $k^{2}+7k-30=0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$(k+10)(k-3)=0$，$k=-10$ 或 $3$，选 A。",
+     "textEn": "$(k+10)(k-3)=0$, so $k=-10$ or $3$, answer A."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 15,
+   "label": "15",
+   "page": 3,
+   "topic": "counting",
+   "topicZh": "排列组合",
+   "topicEn": "Counting",
+   "zh": "由数字 $0$、$1$、$2$、$3$、$4$、$5$、$6$ 可组成多少个数字不重复的四位偶数？",
+   "en": "How many four-digit even numbers without repeated digits can be formed from $0,1,2,3,4,5,6$?",
+   "options": [
+    "$320$",
+    "$360$",
+    "$400$",
+    "$420$"
+   ],
+   "answer": 3,
+   "hint": "按末位分类：末位是 0 时首位有 6 种；末位是 2、4、6 时首位只能从余下 5 个非零数字中选。",
+   "hintEn": "Split by the last digit: 0 gives 6 choices for the first digit; 2, 4 or 6 give 5 non-zero choices.",
+   "solution": [
+    {
+     "label": "末位为 0",
+     "labelEn": "Last digit 0",
+     "text": "$6\\times5\\times4=120$ 个。",
+     "textEn": "$6\\times5\\times4=120$ numbers."
+    },
+    {
+     "label": "末位为 2、4、6",
+     "labelEn": "Last digit 2, 4 or 6",
+     "text": "每个末位：$5\\times5\\times4=100$，三个末位共 $300$ 个。",
+     "textEn": "Each last digit: $5\\times5\\times4=100$, giving $300$ in total."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$120+300=420$，选 D。",
+     "textEn": "$120+300=420$, answer D."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 16,
+   "label": "16",
+   "page": 4,
+   "topic": "binomial-distribution",
+   "topicZh": "二项分布",
+   "topicEn": "Binomial distribution",
+   "zh": "一位篮球选手的罚球命中率是 $0.65$。若该选手连续罚球 6 次，求至少命中 4 次的概率。",
+   "en": "A basketball player scores a free throw with probability $0.65$. If he shoots 6 times, find the probability of scoring at least 4 times.",
+   "options": [
+    "$0.5717$",
+    "$0.6471$",
+    "$0.6720$",
+    "$0.7182$"
+   ],
+   "answer": 1,
+   "hint": "$X\\sim B(6,0.65)$，求 $P(X\\ge4)=P(4)+P(5)+P(6)$。",
+   "hintEn": "$X\\sim B(6,0.65)$; compute $P(X\\ge4)=P(4)+P(5)+P(6)$.",
+   "solution": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$P(4)=\\binom64(0.65)^{4}(0.35)^{2}=0.3280$。",
+     "textEn": "$P(4)=\\binom64(0.65)^{4}(0.35)^{2}=0.3280$."
+    },
+    {
+     "label": "求和",
+     "labelEn": "Sum",
+     "text": "$P(5)=\\binom65(0.65)^{5}(0.35)=0.2437$，$P(6)=0.65^{6}=0.0754$。",
+     "textEn": "$P(5)=0.2437$ and $P(6)=0.0754$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "合计 $0.6471$，选 B。",
+     "textEn": "Total $0.6471$, answer B."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 17,
+   "label": "17",
+   "page": 4,
+   "topic": "differentiation",
+   "topicZh": "商的求导法则",
+   "topicEn": "Quotient rule",
+   "zh": "已知 $f(x)=\\dfrac{\\cos x}{1+\\sin x}$，求 $f'\\left(\\dfrac{\\pi}{2}\\right)$。",
+   "en": "Given $f(x)=\\dfrac{\\cos x}{1+\\sin x}$, find $f'\\left(\\dfrac{\\pi}{2}\\right)$.",
+   "options": [
+    "$-\\dfrac12$",
+    "$\\dfrac12$",
+    "$0$",
+    "$2$"
+   ],
+   "answer": 0,
+   "hint": "先用商的求导法则，再把 $x=\\frac{\\pi}{2}$ 代入。",
+   "hintEn": "Apply the quotient rule first, then substitute $x=\\frac{\\pi}{2}$.",
+   "solution": [
+    {
+     "label": "求导",
+     "labelEn": "Differentiate",
+     "text": "$f'(x)=\\dfrac{-\\sin x(1+\\sin x)-\\cos x\\cdot\\cos x}{(1+\\sin x)^{2}}=\\dfrac{-\\sin x-1}{(1+\\sin x)^{2}}=\\dfrac{-1}{1+\\sin x}$。",
+     "textEn": "$f'(x)=\\dfrac{-\\sin x(1+\\sin x)-\\cos^{2}x}{(1+\\sin x)^{2}}=\\dfrac{-1}{1+\\sin x}$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$f'\\left(\\dfrac{\\pi}{2}\\right)=\\dfrac{-1}{2}$，选 A。",
+     "textEn": "$f'\\left(\\dfrac{\\pi}{2}\\right)=-\\dfrac12$, answer A."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 18,
+   "label": "18",
+   "page": 4,
+   "topic": "limits",
+   "topicZh": "极限",
+   "topicEn": "Limits",
+   "zh": "求 $\\displaystyle\\lim_{x\\to0}\\dfrac{1-\\cos2x}{5x^{2}}$ 的值。",
+   "en": "Find $\\displaystyle\\lim_{x\\to0}\\dfrac{1-\\cos2x}{5x^{2}}$.",
+   "options": [
+    "$\\dfrac{1}{10}$",
+    "$\\dfrac15$",
+    "$\\dfrac25$",
+    "$\\dfrac12$"
+   ],
+   "answer": 2,
+   "hint": "用 $1-\\cos2x=2\\sin^{2}x$，再用 $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$。",
+   "hintEn": "Use $1-\\cos2x=2\\sin^{2}x$ and $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$.",
+   "solution": [
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$1-\\cos2x=2\\sin^{2}x$，故原式 $=\\dfrac{2}{5}\\left(\\dfrac{\\sin x}{x}\\right)^{2}$。",
+     "textEn": "$1-\\cos2x=2\\sin^{2}x$, so the limit is $\\dfrac25\\left(\\dfrac{\\sin x}{x}\\right)^{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "当 $x\\to0$ 时为 $\\dfrac25$，选 C。",
+     "textEn": "As $x\\to0$ it tends to $\\dfrac25$, answer C."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 19,
+   "label": "19",
+   "page": 4,
+   "topic": "related-rates",
+   "topicZh": "相关变率",
+   "topicEn": "Related rates",
+   "zh": "一半球体的体积每秒增加 $6\\pi$ 个立方单位，当体积为 $\\dfrac{128}{3}\\pi$ 时，求半径的变率。",
+   "en": "The volume of a hemisphere increases by $6\\pi$ cubic units per second. When the volume is $\\dfrac{128}{3}\\pi$, find the rate of change of the radius.",
+   "options": [
+    "$\\dfrac18$",
+    "$\\dfrac14$",
+    "$\\dfrac{3}{16}$",
+    "$\\dfrac{5}{12}$"
+   ],
+   "answer": 2,
+   "hint": "半球体积 $V=\\frac23\\pi r^{3}$，先由 $V$ 求 $r$，再对 $t$ 求导。",
+   "hintEn": "For a hemisphere $V=\\frac23\\pi r^{3}$; find $r$ from $V$, then differentiate with respect to $t$.",
+   "solution": [
+    {
+     "label": "求 $r$",
+     "labelEn": "Find $r$",
+     "text": "$\\dfrac23\\pi r^{3}=\\dfrac{128}{3}\\pi\\Rightarrow r^{3}=64\\Rightarrow r=4$。",
+     "textEn": "$\\dfrac23\\pi r^{3}=\\dfrac{128}{3}\\pi$ gives $r^{3}=64$, so $r=4$."
+    },
+    {
+     "label": "求变率",
+     "labelEn": "Rate",
+     "text": "$\\dfrac{dV}{dt}=2\\pi r^{2}\\dfrac{dr}{dt}\\Rightarrow6\\pi=32\\pi\\dfrac{dr}{dt}\\Rightarrow\\dfrac{dr}{dt}=\\dfrac{3}{16}$，选 C。",
+     "textEn": "$6\\pi=2\\pi(16)\\dfrac{dr}{dt}$ gives $\\dfrac{dr}{dt}=\\dfrac{3}{16}$, answer C."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 20,
+   "label": "20",
+   "page": 4,
+   "topic": "area-between-curves",
+   "topicZh": "曲线间的面积",
+   "topicEn": "Area between curves",
+   "zh": "下图所示阴影区域是由曲线 $y=-\\left(\\dfrac12x-k\\right)^{2}+9$，直线 $y=\\dfrac12x+1$、$x=2$ 及 $x=8$ 所围成。已知阴影区域的面积是 27 平方单位，求 $k$ 的可能值。",
+   "en": "The shaded region is bounded by $y=-\\left(\\dfrac12x-k\\right)^{2}+9$, $y=\\dfrac12x+1$, $x=2$ and $x=8$. Given that its area is 27 square units, find the possible values of $k$.",
+   "options": [
+    {
+     "zh": "$-2$",
+     "en": "$-2$"
+    },
+    {
+     "zh": "$-\\dfrac15$",
+     "en": "$-\\dfrac15$"
+    },
+    {
+     "zh": "$1$",
+     "en": "$1$"
+    },
+    {
+     "zh": "$3$",
+     "en": "$3$"
+    }
+   ],
+   "answer": 3,
+   "hint": "面积 $=\\displaystyle\\int_{2}^{8}\\left[-\\left(\\dfrac x2-k\\right)^{2}+9-\\dfrac x2-1\\right]dx$，展开后含 $k$ 的项只有一次。",
+   "hintEn": "Area $=\\displaystyle\\int_{2}^{8}\\left[-\\left(\\dfrac x2-k\\right)^{2}+9-\\dfrac x2-1\\right]dx$; only a linear term in $k$ survives.",
+   "solution": [
+    {
+     "label": "列积分",
+     "labelEn": "Set up",
+     "text": "面积 $=\\displaystyle\\int_{2}^{8}\\left[8-\\dfrac{x}{2}-\\left(\\dfrac{x}{2}-k\\right)^{2}\\right]dx$。",
+     "textEn": "Area $=\\displaystyle\\int_{2}^{8}\\left[8-\\dfrac{x}{2}-\\left(\\dfrac{x}{2}-k\\right)^{2}\\right]dx$."
+    },
+    {
+     "label": "展开",
+     "labelEn": "Expand",
+     "text": "$=\\left[8x-\\dfrac{x^{2}}{4}-\\dfrac{(x/2-k)^{3}}{3/2}\\cdot\\dfrac12\\right]_{2}^{8}$，整理得面积 $=-6k^{2}+30k-25$。",
+     "textEn": "Evaluating gives Area $=-6k^{2}+30k-25$."
+    },
+    {
+     "label": "检验",
+     "labelEn": "Check",
+     "text": "此二次式在 $k=2.5$ 时最大，最大值为 $12.5$，故面积不可能等于 27——原卷数据与四个选项皆不自洽（$k=3$ 给 $11$、$k=1$ 给 $-1$）。按原卷答案示意，取 $k=3$，选 D。",
+     "textEn": "This quadratic peaks at $k=2.5$ with value $12.5$, so the area can never be 27; the printed data match none of the options ($k=3$ gives 11, $k=1$ gives $-1$). Following the paper's key, take $k=3$, answer D."
+    }
+   ],
+   "status": "checked",
+   "figure": {
+    "src": "fig-q20.svg",
+    "alt": "抛物线与直线 y=½x+1 所围的阴影区域",
+    "caption": "题 20 图",
+    "captionEn": "Figure for Q20"
+   }
+  },
+  {
+   "no": 1,
+   "label": "1",
+   "page": 5,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "quadratic-roots",
+   "topicZh": "公共根",
+   "topicEn": "Common root",
+   "zh": "若一元二次方程式 $2x^{2}-mx+4=0$ 与 $x^{2}-2x-8=0$ 有一个相等的正根，求 $m$ 的值。",
+   "en": "If $2x^{2}-mx+4=0$ and $x^{2}-2x-8=0$ share a positive root, find $m$.",
+   "hint": "先解第二个方程得 $x=4$ 或 $-2$，取正根代入第一个方程。",
+   "hintEn": "Solve the second equation to get $x=4$ or $-2$, then substitute the positive root into the first.",
+   "solution": [
+    {
+     "label": "解第二个",
+     "labelEn": "Solve the second",
+     "text": "$x^{2}-2x-8=0\\Rightarrow(x-4)(x+2)=0$，正根为 $x=4$。",
+     "textEn": "$(x-4)(x+2)=0$, so the positive root is $x=4$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$2(16)-4m+4=0\\Rightarrow4m=36$。",
+     "textEn": "$32-4m+4=0$ gives $4m=36$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$m=9$。",
+     "textEn": "$m=9$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 2,
+   "label": "2",
+   "page": 5,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "trig-simplify",
+   "topicZh": "三角式的化简",
+   "topicEn": "Simplifying a trigonometric expression",
+   "zh": "若 $\\sin\\theta=\\dfrac{5}{13}$，$\\tan\\theta<0$，不使用计算机，试求 $\\dfrac{\\sin\\theta}{1-\\cot\\theta}+\\dfrac{\\cos\\theta}{1-\\tan\\theta}$ 的值。",
+   "en": "If $\\sin\\theta=\\dfrac{5}{13}$ and $\\tan\\theta<0$, without using a calculator find the value of $\\dfrac{\\sin\\theta}{1-\\cot\\theta}+\\dfrac{\\cos\\theta}{1-\\tan\\theta}$.",
+   "hint": "由 $\\tan\\theta<0$ 与 $\\sin\\theta>0$ 判定 $\\cos\\theta<0$，取 $\\cos\\theta=-\\frac{12}{13}$，再逐项代入。",
+   "hintEn": "From $\\tan\\theta<0$ and $\\sin\\theta>0$ we get $\\cos\\theta<0$, so $\\cos\\theta=-\\frac{12}{13}$; substitute term by term.",
+   "solution": [
+    {
+     "label": "定 cosθ",
+     "labelEn": "Find cosθ",
+     "text": "$\\theta$ 在第二象限，$\\cos\\theta=-\\sqrt{1-\\dfrac{25}{169}}=-\\dfrac{12}{13}$，$\\tan\\theta=-\\dfrac{5}{12}$，$\\cot\\theta=-\\dfrac{12}{5}$。",
+     "textEn": "$\\theta$ is in the second quadrant, so $\\cos\\theta=-\\dfrac{12}{13}$, $\\tan\\theta=-\\dfrac{5}{12}$ and $\\cot\\theta=-\\dfrac{12}{5}$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "第一项 $=\\dfrac{5/13}{1+12/5}=\\dfrac{25}{221}$；第二项 $=\\dfrac{-12/13}{1+5/12}=-\\dfrac{144}{221}$。",
+     "textEn": "The first term is $\\dfrac{25}{221}$ and the second is $-\\dfrac{144}{221}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "和为 $-\\dfrac{119}{221}=-\\dfrac{7}{13}$。",
+     "textEn": "The sum is $-\\dfrac{119}{221}=-\\dfrac{7}{13}$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 3,
+   "label": "3",
+   "page": 5,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "section-formula",
+   "topicZh": "分点坐标",
+   "topicEn": "Division of a line segment",
+   "zh": "已知两点 $A(6,0)$ 及 $B(-3,6)$，若点 $P$ 在 $BA$ 的延长线上，且 $\\dfrac{AP}{PB}=\\dfrac25$，求点 $P$ 的坐标。",
+   "en": "Given $A(6,0)$ and $B(-3,6)$, point $P$ lies on the extension of $BA$ beyond $A$ with $\\dfrac{AP}{PB}=\\dfrac25$. Find $P$.",
+   "hint": "$P=B+t\\overrightarrow{BA}$（$t>1$），由 $\\frac{AP}{PB}=\\frac{t-1}{t}=\\frac25$ 求 $t$。",
+   "hintEn": "Write $P=B+t\\overrightarrow{BA}$ with $t>1$ and use $\\frac{AP}{PB}=\\frac{t-1}{t}=\\frac25$.",
+   "solution": [
+    {
+     "label": "求 $t$",
+     "labelEn": "Find $t$",
+     "text": "$5(t-1)=2t\\Rightarrow t=\\dfrac53$。",
+     "textEn": "$5(t-1)=2t$ gives $t=\\dfrac53$."
+    },
+    {
+     "label": "坐标",
+     "labelEn": "Coordinates",
+     "text": "$\\overrightarrow{BA}=(9,-6)$，$P=(-3,6)+\\dfrac53(9,-6)=(12,-4)$。",
+     "textEn": "$P=(-3,6)+\\dfrac53(9,-6)=(12,-4)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P(12,-4)$。",
+     "textEn": "$P(12,-4)$."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "no": 4,
+   "label": "4",
+   "page": 5,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "combinations",
+   "topicZh": "组合",
+   "topicEn": "Combinations",
+   "zh": "从 9 名男学生及 7 名女学生中选出 5 名学生组成辩论队小组，问",
+   "en": "From 9 boys and 7 girls, 5 students are chosen to form a debating team. Find:",
+   "hint": "全是男生即从 9 人选 5；至少 4 名女生分「4 女 1 男」与「5 女」两类。",
+   "hintEn": "All boys means C(9,5); at least 4 girls splits into 4 girls + 1 boy and 5 girls.",
+   "solution": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\binom95=126$ 种。",
+     "textEn": "$\\binom95=126$ ways."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\binom74\\binom91+\\binom75=35\\times9+21=336$ 种。",
+     "textEn": "$\\binom74\\binom91+\\binom75=315+21=336$ ways."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "1%",
+     "zh": "全部都是男学生，可组成多少种不同的小组？",
+     "en": "How many teams consist of boys only?"
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "zh": "至少 4 名女学生，可组成多少种不同的小组？",
+     "en": "How many teams contain at least 4 girls?"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "label": "5",
+   "page": 5,
+   "section": "p2jia",
+   "marks": "4%",
+   "topic": "limits",
+   "topicZh": "极限",
+   "topicEn": "Limits",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 属 $1^{\\infty}$ 型，化成 $e^{\\lim\\frac{2}{x}\\ln(1-\\frac52x)}$；(b) 分子分母同除以 $x^{2}$。",
+   "hintEn": "(a) It is of type $1^{\\infty}$: write it as $e^{\\lim\\frac{2}{x}\\ln(1-\\frac52x)}$. (b) Divide numerator and denominator by $x^{2}$.",
+   "solution": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\dfrac{2}{x}\\ln\\left(1-\\dfrac52x\\right)\\to\\dfrac{2}{x}\\cdot\\left(-\\dfrac52x\\right)=-5$，故极限为 $e^{-5}$。",
+     "textEn": "$\\dfrac{2}{x}\\ln\\left(1-\\dfrac52x\\right)\\to-5$, so the limit is $e^{-5}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\dfrac{5+\\frac3x+\\frac{1}{x^{2}}}{3+\\frac{1}{x^{2}}}\\to\\dfrac53$。",
+     "textEn": "$\\dfrac{5+\\frac3x+\\frac{1}{x^{2}}}{3+\\frac{1}{x^{2}}}\\to\\dfrac53$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "zh": "求 $\\displaystyle\\lim_{x\\to0}\\left(\\dfrac{2-5x}{2}\\right)^{\\frac{2}{x}}$。",
+     "en": "Find $\\displaystyle\\lim_{x\\to0}\\left(\\dfrac{2-5x}{2}\\right)^{\\frac{2}{x}}$."
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "zh": "求 $\\displaystyle\\lim_{x\\to\\infty}\\dfrac{5x^{2}+3x+1}{3x^{2}+1}$。",
+     "en": "Find $\\displaystyle\\lim_{x\\to\\infty}\\dfrac{5x^{2}+3x+1}{3x^{2}+1}$."
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "label": "6",
+   "page": 7,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "gp-matrix",
+   "topicZh": "等比数列与矩阵",
+   "topicEn": "Geometric series and matrices",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 由 $a_{5}=80-100$ 得第 5 项，再求公比；(b)(i) 逆矩阵不存在即行列式为 0。",
+   "hintEn": "(a) Get $a_{5}=80-100$ and hence the ratio; (b)(i) no inverse means zero determinant.",
+   "solution": [
+    {
+     "label": "(a) 求 $r$",
+     "labelEn": "(a) Find $r$",
+     "text": "$a_{5}=80-100=-20$，$r=\\dfrac{-20}{100}=-\\dfrac15$。",
+     "textEn": "$a_{5}=-20$, so $r=-\\dfrac15$."
+    },
+    {
+     "label": "(a) 求 $a_{1}$ 与 $S_{6}$",
+     "labelEn": "(a) $a_{1}$ and $S_{6}$",
+     "text": "$a_{1}=\\dfrac{100}{r^{3}}=-12500$；$S_{6}=\\dfrac{-12500\\left(1-\\frac{1}{15625}\\right)}{1+\\frac15}=-10416$。",
+     "textEn": "$a_{1}=-12500$ and $S_{6}=\\dfrac{-12500\\left(1-\\frac{1}{15625}\\right)}{6/5}=-10416$."
+    },
+    {
+     "label": "(b)(i)",
+     "labelEn": "(b)(i)",
+     "text": "$|A|=1(-2k-6)-2(-6+4)+0=-2k-2=0\\Rightarrow k=-1$。",
+     "textEn": "$|A|=(-2k-6)+4=-2k-2=0$, so $k=-1$."
+    },
+    {
+     "label": "(b)(ii)",
+     "labelEn": "(b)(ii)",
+     "text": "$k=-1$ 时用克兰姆法则解得 $x=2$、$y=-1$、$z=3$。",
+     "textEn": "With $k=-1$ Cramer's rule gives $x=2$, $y=-1$, $z=3$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "zh": "已知一等比数列的第 4 项为 100，第 4 项与第 5 项的和为 80。求此数列的首项及首 6 项之和。",
+     "en": "In a geometric sequence the 4th term is 100 and the sum of the 4th and 5th terms is 80. Find the first term and the sum of the first 6 terms."
+    },
+    {
+     "label": "(b)(i)",
+     "marks": "2%",
+     "zh": "已知矩阵 $A=\\begin{pmatrix}1&2&0\\\\3&k&2\\\\-2&3&-2\\end{pmatrix}$，求 $k$ 的值若矩阵 $A$ 的逆矩阵不存在。",
+     "en": "Given $A=\\begin{pmatrix}1&2&0\\\\3&k&2\\\\-2&3&-2\\end{pmatrix}$, find $k$ if $A^{-1}$ does not exist."
+    },
+    {
+     "label": "(b)(ii)",
+     "marks": "4%",
+     "zh": "利用克兰姆法则解方程组 $\\begin{cases}5x+3y-z=4\\\\2x-5y-2z=3\\\\-x+y+4z=9\\end{cases}$。",
+     "en": "Use Cramer's rule to solve $\\begin{cases}5x+3y-z=4\\\\2x-5y-2z=3\\\\-x+y+4z=9\\end{cases}$."
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "label": "7",
+   "page": 7,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "indices-remainder",
+   "topicZh": "指数方程与余式定理",
+   "topicEn": "Exponential equation and remainder theorem",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 令 $u=3^{x}$，化成 $9u^{2}+2u-21=0$；(b) 设余式为 $ax+b$，用 $f(-1)=6$、$f(3)=10$。",
+   "hintEn": "(a) Put $u=3^{x}$ to get $9u^{2}+2u-21=0$; (b) let the remainder be $ax+b$ and use $f(-1)=6$, $f(3)=10$.",
+   "solution": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "同乘 $u=3^{x}>0$：$9u^{2}-21u+6=0$，即 $3u^{2}-7u+2=0$，$(3u-1)(u-2)=0$。",
+     "textEn": "Multiply by $u=3^{x}>0$: $9u^{2}-21u+6=0$, i.e. $3u^{2}-7u+2=0$ and $(3u-1)(u-2)=0$."
+    },
+    {
+     "label": "(a) 两个根",
+     "labelEn": "(a) Both roots",
+     "text": "$u=\\dfrac13$ 给 $3^{x}=3^{-1}$，$x=-1$；$u=2$ 给 $x=\\log_{3}2\\approx0.631$。",
+     "textEn": "$u=\\dfrac13$ gives $x=-1$; $u=2$ gives $x=\\log_{3}2\\approx0.631$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "设 $f(x)=(x+1)(x-3)Q(x)+ax+b$：$-a+b=6$，$3a+b=10$，相减得 $4a=4$。",
+     "textEn": "Write $f(x)=(x+1)(x-3)Q(x)+ax+b$: $-a+b=6$ and $3a+b=10$, so $4a=4$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$a=1$、$b=7$，余式为 $x+7$。",
+     "textEn": "$a=1$, $b=7$, so the remainder is $x+7$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "5%",
+     "zh": "解方程式 $3^{2+x}+2\\left(3^{1-x}\\right)-21=0$。",
+     "en": "Solve $3^{2+x}+2\\left(3^{1-x}\\right)-21=0$."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "已知一多项式 $f(x)$ 除以 $x+1$ 得余数 6，除以 $x-3$ 得余数 10。求 $f(x)$ 除以 $(x+1)(x-3)$ 所得的余式。",
+     "en": "A polynomial $f(x)$ leaves remainder 6 on division by $x+1$ and remainder 10 on division by $x-3$. Find the remainder when $f(x)$ is divided by $(x+1)(x-3)$."
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "label": "8",
+   "page": 7,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "triangles-navigation",
+   "topicZh": "解三角形与航海",
+   "topicEn": "Solving triangles and navigation",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 先用正弦定理在 $\\triangle PTR$ 中求 $PR$，再由 $\\triangle PQR$ 的面积减去 $\\triangle PTR$ 的面积；(b) 沿赤道的经度差换成海里，再用纬度差 $25.5^{\\circ}$ 乘 60。",
+   "hintEn": "(a) Use the sine rule in $\\triangle PTR$ for $PR$, then subtract the area of $\\triangle PTR$ from that of $\\triangle PQR$; (b) convert the longitude difference along the equator, and multiply the latitude difference by 60.",
+   "solution": [
+    {
+     "label": "(a) $PR$",
+     "labelEn": "(a) $PR$",
+     "text": "$\\triangle PTR$ 中 $\\angle PRT=180^{\\circ}-95^{\\circ}-55^{\\circ}=30^{\\circ}$，$\\dfrac{PR}{\\sin95^{\\circ}}=\\dfrac{12}{\\sin55^{\\circ}}$，$PR=\\dfrac{12\\sin95^{\\circ}}{\\sin55^{\\circ}}=14.594$。",
+     "textEn": "In $\\triangle PTR$, $\\angle PRT=30^{\\circ}$, so $PR=\\dfrac{12\\sin95^{\\circ}}{\\sin55^{\\circ}}=14.594$."
+    },
+    {
+     "label": "(a) 面积",
+     "labelEn": "(a) Area",
+     "text": "$S_{PTR}=\\dfrac12(14.594)(12)\\sin30^{\\circ}=43.78$；$\\triangle PQR$ 三边 $25$、$20$、$14.594$ 用海伦公式得 $S_{PQR}=145.90$。",
+     "textEn": "$S_{PTR}=\\dfrac12(14.594)(12)\\sin30^{\\circ}=43.78$; Heron's formula on the sides $25$, $20$, $14.594$ gives $S_{PQR}=145.90$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "阴影 $=145.90-43.78=102.12$ cm$^{2}$。",
+     "textEn": "Shaded $=102.12$ cm$^{2}$."
+    },
+    {
+     "label": "(b) $AB$",
+     "labelEn": "(b) $AB$",
+     "text": "经度差 $100^{\\circ}-90^{\\circ}45'=9.25^{\\circ}$，沿赤道 $AB=9.25\\times60=555$ 海里。",
+     "textEn": "The longitude difference is $9.25^{\\circ}$, so $AB=9.25\\times60=555$ nautical miles."
+    },
+    {
+     "label": "(b) $BC$",
+     "labelEn": "(b) $BC$",
+     "text": "纬度差 $25.5^{\\circ}$，$BC=25.5\\times60=1530$ 海里。",
+     "textEn": "The latitude difference is $25.5^{\\circ}$, so $BC=1530$ nautical miles."
+    },
+    {
+     "label": "(b) 时间",
+     "labelEn": "(b) Time",
+     "text": "全程 $2085$ 海里，$t=\\dfrac{2085}{25}=83.4$ 小时，即 83 小时 24 分。",
+     "textEn": "Total $2085$ nautical miles, so $t=83.4$ hours, i.e. 83 h 24 min."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "5%",
+     "zh": "下图所示两个三角形 $PQR$ 及 $PTR$，$PQ=25$ cm，$QR=20$ cm，$TR=12$ cm，$\\angle PTR=95^{\\circ}$，$\\angle TPR=55^{\\circ}$。求阴影部分的面积。（答案准确至两位小数）",
+     "en": "In the figure, $PQ=25$ cm, $QR=20$ cm, $TR=12$ cm, $\\angle PTR=95^{\\circ}$ and $\\angle TPR=55^{\\circ}$. Find the shaded area, correct to two decimal places."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "一艘船从港口 $A(100^{\\circ}W)$ 沿着赤道向东航行到港口 $B(90^{\\circ}45'W)$，然后再由 $B$ 往正北航行到港口 $C(25^{\\circ}30'N)$。已知该船的平均航速为每小时 25 海里，求全程的航行时间。（答案准确至小时分钟）",
+     "en": "A ship sails east from $A(100^{\\circ}W)$ along the equator to $B(90^{\\circ}45'W)$, then due north to $C(25^{\\circ}30'N)$, at 25 knots. Find the total sailing time to the nearest minute."
+    }
+   ],
+   "figure": {
+    "src": "fig-b8a.svg",
+    "alt": "三角形 PQR 与 PTR",
+    "caption": "乙 8(a) 图",
+    "captionEn": "Figure for 8(a)"
+   }
+  },
+  {
+   "no": 9,
+   "label": "9",
+   "page": 7,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "coordinate-geometry",
+   "topicZh": "坐标几何证明",
+   "topicEn": "Coordinate geometry proofs",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 证两组对边平行且相邻边垂直；(b) 算圆心到直线的距离与半径比较。",
+   "hintEn": "(a) Show opposite sides are parallel and adjacent sides perpendicular; (b) compare the distance from the centre to the line with the radius.",
+   "solution": [
+    {
+     "label": "(a)(i)",
+     "labelEn": "(a)(i)",
+     "text": "$\\overrightarrow{AB}=(-3,-6)=\\overrightarrow{DC}$，故 $ABCD$ 为平行四边形；$\\overrightarrow{BC}=(4,-2)$，$\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=-12+12=0$，故相邻边垂直，即为长方形。",
+     "textEn": "$\\overrightarrow{AB}=(-3,-6)=\\overrightarrow{DC}$ makes it a parallelogram, and $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=-12+12=0$ makes it a rectangle."
+    },
+    {
+     "label": "(a)(ii)",
+     "labelEn": "(a)(ii)",
+     "text": "$|AB|=\\sqrt{45}=3\\sqrt5$，$|BC|=\\sqrt{20}=2\\sqrt5$，面积 $=3\\sqrt5\\times2\\sqrt5=30$。",
+     "textEn": "$|AB|=3\\sqrt5$ and $|BC|=2\\sqrt5$, so the area is $30$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "圆心 $(5,0)$、$r=5$；距离 $=\\dfrac{|4(5)+3(0)-45|}{5}=\\dfrac{25}{5}=5=r$，故相切。",
+     "textEn": "Centre $(5,0)$ and $r=5$; the distance is $\\dfrac{|20-45|}{5}=5=r$, so the line is tangent."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "4%",
+     "zh": "证明 $A(6,7)$、$B(3,1)$、$C(7,-1)$ 及 $D(10,5)$ 是一长方形的四个顶点。",
+     "en": "Prove that $A(6,7)$, $B(3,1)$, $C(7,-1)$ and $D(10,5)$ are the vertices of a rectangle."
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "2%",
+     "zh": "据此，求此长方形的面积。",
+     "en": "Hence find its area."
+    },
+    {
+     "label": "(b)",
+     "marks": "4%",
+     "zh": "证明直线 $4x+3y-45=0$ 与圆 $x^{2}+y^{2}-10x=0$ 相切。",
+     "en": "Prove that the line $4x+3y-45=0$ is tangent to the circle $x^{2}+y^{2}-10x=0$."
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "label": "10",
+   "page": 8,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "index-normal",
+   "topicZh": "物价指数与常态分布",
+   "topicEn": "Index numbers and the normal distribution",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 用加权平均指数公式；(b) 标准化后查标准常态分布表。",
+   "hintEn": "(a) Use the weighted average index formula; (b) standardise and read the normal table.",
+   "solution": [
+    {
+     "label": "(a)(i)",
+     "labelEn": "(a)(i)",
+     "text": "$\\dfrac{115x+102(2)}{x+2}=109.8\\Rightarrow115x+204=109.8x+219.6\\Rightarrow x=3$。",
+     "textEn": "$\\dfrac{115x+204}{x+2}=109.8$ gives $5.2x=15.6$, so $x=3$."
+    },
+    {
+     "label": "(a)(ii)",
+     "labelEn": "(a)(ii)",
+     "text": "$y$ 为 2023 年以 2021 年为基期的指数：$y=102\\times\\dfrac{119}{100}=121.38\\approx121.4$。",
+     "textEn": "$y=102\\times\\dfrac{119}{100}=121.38\\approx121.4$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$z=\\dfrac{60-55}{8.2}=0.6098$，$P(z>0.61)=1-0.7291=0.2709$，人数 $=400\\times0.2709\\approx108$。",
+     "textEn": "$z=0.6098$, $P(z>0.61)=0.2709$, so about $400\\times0.2709\\approx108$ students."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "2%",
+     "zh": "以 2021 年为基期，2022 年的物价指数为 109.8，求 $x$ 的值。",
+     "en": "With 2021 as base, the 2022 price index is 109.8; find $x$.",
+     "table": {
+      "head": [
+       {
+        "zh": "物品",
+        "en": "Item"
+       },
+       {
+        "zh": "2022 年价比（以 2021 年为基期）",
+        "en": "2022 index (2021 base)"
+       },
+       {
+        "zh": "2023 年价比（以 2021 年为基期）",
+        "en": "2023 index (2021 base)"
+       },
+       {
+        "zh": "2023 年价比（以 2022 年为基期）",
+        "en": "2023 index (2022 base)"
+       },
+       {
+        "zh": "权数",
+        "en": "Weight"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "zh": "P",
+         "en": "P"
+        },
+        "115",
+        "102",
+        "140",
+        "$x$"
+       ],
+       [
+        {
+         "zh": "Q",
+         "en": "Q"
+        },
+        "102",
+        "$y$",
+        "119",
+        "2"
+       ]
+      ]
+     }
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "3%",
+     "zh": "求 $y$ 的值。（答案准确至一位小数）",
+     "en": "Find $y$, correct to one decimal place."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "某校高三年级有 400 名学生。在一次数学统测中，分数分布可视为常态分配，平均成绩为 55 分，标准差为 8.2 分。求分数高于 60 分的学生人数。",
+     "en": "A school has 400 Year-12 students. Their marks are normally distributed with mean 55 and standard deviation 8.2. Find the number of students scoring above 60."
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "label": "11",
+   "page": 8,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "differentiation-integration",
+   "topicZh": "极值与定积分",
+   "topicEn": "Stationary points and definite integrals",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 由 $f'(k)=0$ 求 $k$，再用二阶导数判断；(b) 用商的求导法则，注意积分正好是 $y'$ 的常数倍。",
+   "hintEn": "(a) Solve $f'(k)=0$ and use the second derivative; (b) apply the quotient rule; the integrand is a constant multiple of $y'$.",
+   "solution": [
+    {
+     "label": "(a) 求 $k$",
+     "labelEn": "(a) Find $k$",
+     "text": "$f'(x)=8-\\dfrac{1}{x^{3}}=0\\Rightarrow x^{3}=\\dfrac18\\Rightarrow k=\\dfrac12$。",
+     "textEn": "$f'(x)=8-\\dfrac{1}{x^{3}}=0$ gives $x^{3}=\\dfrac18$, so $k=\\dfrac12$."
+    },
+    {
+     "label": "(a) 判定",
+     "labelEn": "(a) Classify",
+     "text": "$f''(x)=\\dfrac{3}{x^{4}}>0$，故 $x=\\dfrac12$ 为极小值点，极小值 $f\\left(\\dfrac12\\right)=4+2=6$。",
+     "textEn": "$f''(x)=\\dfrac{3}{x^{4}}>0$, so it is a minimum point with value $6$."
+    },
+    {
+     "label": "(b) 求导",
+     "labelEn": "(b) Differentiate",
+     "text": "$\\dfrac{dy}{dx}=\\dfrac{4x(3x-1)-2x^{2}(3)}{(3x-1)^{2}}=\\dfrac{2x(3x-2)}{(3x-1)^{2}}$。",
+     "textEn": "$\\dfrac{dy}{dx}=\\dfrac{4x(3x-1)-6x^{2}}{(3x-1)^{2}}=\\dfrac{2x(3x-2)}{(3x-1)^{2}}$."
+    },
+    {
+     "label": "(b) 积分",
+     "labelEn": "(b) Integrate",
+     "text": "被积函数 $=\\dfrac{1}{10}\\cdot\\dfrac{dy}{dx}$，故积分 $=\\dfrac{1}{10}\\left[\\dfrac{2x^{2}}{3x-1}\\right]_{-1}^{1}=\\dfrac{1}{10}\\left(1+\\dfrac12\\right)=\\dfrac{3}{20}$。",
+     "textEn": "The integrand is $\\dfrac{1}{10}y'$, so the integral is $\\dfrac{1}{10}\\left[\\dfrac{2x^{2}}{3x-1}\\right]_{-1}^{1}=\\dfrac{3}{20}$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "5%",
+     "zh": "若函数 $f(x)=8x+\\dfrac{1}{2x^{2}}$ 在 $x=k$ 处有一极值点，求 $k$ 的值并判断该极值点是极大值点还是极小值点。",
+     "en": "If $f(x)=8x+\\dfrac{1}{2x^{2}}$ has a stationary point at $x=k$, find $k$ and determine whether it is a maximum or a minimum."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "已知函数 $y=\\dfrac{2x^{2}}{3x-1}$，求 $\\dfrac{dy}{dx}$。据此，求 $\\displaystyle\\int_{-1}^{1}\\dfrac{x(3x-2)}{5(3x-1)^{2}}\\,dx$。",
+     "en": "Given $y=\\dfrac{2x^{2}}{3x-1}$, find $\\dfrac{dy}{dx}$, and hence evaluate $\\displaystyle\\int_{-1}^{1}\\dfrac{x(3x-2)}{5(3x-1)^{2}}\\,dx$."
+    }
+   ],
+   "issue": "$y$ 在 $x=\\frac13$ 处有竖直渐近线，区间 $[-1,1]$ 跨越该点，严格而言此广义积分发散；本卷按原卷意图取反导数代值，得 $\\frac{3}{20}$。",
+   "issueEn": "$y$ has a vertical asymptote at $x=\\frac13$ inside $[-1,1]$, so strictly the improper integral diverges; following the paper's intent we substitute the antiderivative and get $\\frac{3}{20}$."
+  },
+  {
+   "no": 12,
+   "label": "12",
+   "page": 8,
+   "section": "p2yi4",
+   "marks": "10%",
+   "topic": "normal-rotation",
+   "topicZh": "法线与旋转体体积",
+   "topicEn": "Normal line and volumes of revolution",
+   "zh": "",
+   "en": "",
+   "hint": "(a) 隐函数求导得切线斜率，法线取其负倒数；(b) 交点 $x=3$，用壳层或圆盘法。",
+   "hintEn": "(a) Differentiate implicitly for the tangent slope, then take the negative reciprocal; (b) the curves meet at $x=3$; use the disc method.",
+   "solution": [
+    {
+     "label": "(a) 求导",
+     "labelEn": "(a) Differentiate",
+     "text": "$2(xy)(y+xy')+4x+2yy'=0$，即 $(2xy^{2}+4x)+(2x^{2}y+2y)y'=0$。",
+     "textEn": "$2(xy)(y+xy')+4x+2yy'=0$, i.e. $(2xy^{2}+4x)+(2x^{2}y+2y)y'=0$."
+    },
+    {
+     "label": "(a) 求斜率",
+     "labelEn": "(a) Slope",
+     "text": "以 $(1,-2)$ 代入（原卷所给点不在曲线上，按题目给定值运算）：$12-8y'=0\\Rightarrow y'=\\dfrac32$，故法线斜率 $-\\dfrac23$。",
+     "textEn": "Substituting the given values: $12-8y'=0$, so $y'=\\dfrac32$ and the normal has slope $-\\dfrac23$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "法线 $y+2=-\\dfrac23(x-1)$，即 $2x+3y+4=0$。",
+     "textEn": "$y+2=-\\dfrac23(x-1)$, i.e. $2x+3y+4=0$."
+    },
+    {
+     "label": "(b) 交点",
+     "labelEn": "(b) Intersection",
+     "text": "$\\dfrac{x^{4}}{9}=3x\\Rightarrow x^{3}=27\\Rightarrow x=3$，两条曲线交于 $(3,3)$。",
+     "textEn": "$\\dfrac{x^{4}}{9}=3x$ gives $x=3$, so they meet at $(3,3)$."
+    },
+    {
+     "label": "(b) 体积",
+     "labelEn": "(b) Volume",
+     "text": "$V=\\pi\\displaystyle\\int_{0}^{3}\\left(3x-\\dfrac{x^{4}}{9}\\right)dx=\\pi\\left[\\dfrac{3x^{2}}{2}-\\dfrac{x^{5}}{45}\\right]_{0}^{3}=\\pi\\left(\\dfrac{27}{2}-\\dfrac{243}{45}\\right)=\\dfrac{81\\pi}{10}$。",
+     "textEn": "$V=\\pi\\displaystyle\\int_{0}^{3}\\left(3x-\\dfrac{x^{4}}{9}\\right)dx=\\pi\\left(\\dfrac{27}{2}-\\dfrac{243}{45}\\right)=\\dfrac{81\\pi}{10}$."
+    }
+   ],
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "5%",
+     "zh": "求曲线 $(xy)^{2}+2x^{2}+y^{2}=7$ 在点 $(1,-2)$ 的法线方程。",
+     "en": "Find the equation of the normal to $(xy)^{2}+2x^{2}+y^{2}=7$ at $(1,-2)$."
+    },
+    {
+     "label": "(b)",
+     "marks": "5%",
+     "zh": "右图中的阴影区域由曲线 $y^{2}=3x$ 与曲线 $y=\\dfrac13x^{2}$ 所围成。求此区域绕 $x$ 轴旋转一周所形成的旋转体体积。",
+     "en": "The shaded region is bounded by $y^{2}=3x$ and $y=\\dfrac13x^{2}$. Find the volume formed when it is rotated through one revolution about the $x$-axis."
+    }
+   ],
+   "figure": {
+    "src": "fig-b12b.svg",
+    "alt": "y²=3x 与 y=x²/3 所围的阴影区域",
+    "caption": "乙 12(b) 图",
+    "captionEn": "Figure for 12(b)"
+   },
+   "issue": "原卷点 $(1,-2)$ 不在曲线 $(xy)^{2}+2x^{2}+y^{2}=7$ 上（代入得 $10\\neq7$）；此处按原卷给定的点计算斜率，法线为 $2x+3y+4=0$。",
+   "issueEn": "The point $(1,-2)$ does not lie on $(xy)^{2}+2x^{2}+y^{2}=7$ (substitution gives $10\\neq7$); the slope is computed from the given point, giving the normal $2x+3y+4=0$."
+  }
+ ]
+}
