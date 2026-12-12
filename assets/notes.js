@@ -35,7 +35,7 @@
       mk.style.top = Math.round(r.top + yy * r.height - 8) + "px";
     });
   }
-  /* 题级裁图：用页图作背景，只露出锚点到下一题之间那一段 */
+  /* 题级裁图：题目放在窗口正中；靠近页顶/页底时窗口贴边，题仍完整显示 */
   function crop(full, y, y2, caption) {
     if (!crimg) return;
     var W = Math.min(860, Math.round(window.innerWidth * 0.94));
@@ -50,13 +50,17 @@
         b = parseFloat(y2);
       if (isNaN(a)) a = 0;
       if (isNaN(b) || b <= a) b = Math.min(1, a + 0.18);
-      var top = Math.max(0, a * fullH - 16),
-        bot = Math.min(fullH, b * fullH + 16),
-        h = Math.max(140, Math.min(bot - top, window.innerHeight * 0.82));
-      crimg.style.height = Math.round(h) + "px";
+      var dy = b - a,
+        hf = Math.max(dy * 1.7, 0.16, dy + 0.06),
+        top;
+      if (hf > 0.66) hf = Math.min(1, Math.max(dy, 0.66));
+      top = (a + b) / 2 - hf / 2;
+      if (top < 0.01) top = 0.01;
+      if (top + hf > 0.99) top = Math.max(0.01, 0.99 - hf);
+      crimg.style.height = Math.round(hf * fullH) + "px";
       crimg.style.backgroundImage = "url(" + full + ")";
       crimg.style.backgroundSize = W + "px auto";
-      crimg.style.backgroundPosition = "0 " + Math.round(-top) + "px";
+      crimg.style.backgroundPosition = "0 " + Math.round(-top * fullH) + "px";
       lb.classList.remove("on");
       hideMark();
       cr.classList.add("on");
