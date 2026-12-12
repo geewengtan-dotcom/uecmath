@@ -148,6 +148,8 @@ a{color:inherit;text-decoration:none}
 .fold.issue .ftitle{color:var(--warn)}
 .fold.issue .fold-body{color:var(--body);font-size:13.5px}
 .issue{font-size:13.5px;line-height:1.7;color:var(--body);border-left:2px solid var(--warn-line,#e6cfb4);padding:2px 0 2px 10px;margin:8px 0 0}
+.badge.diff{color:var(--ink-2,#4a4740);border-color:var(--line-strong);background:var(--subtle)}
+.dlv{color:var(--muted);font-family:var(--mono);font-size:10.5px}
 .qflag{font-family:var(--mono);font-size:10.5px;color:var(--warn);border:1px solid var(--warn-line,#e6cfb4);border-radius:999px;padding:1px 6px;margin-left:6px;white-space:nowrap}
 .paperfold{border:1px solid var(--line);border-radius:10px;background:var(--surface);margin:40px 0 0;overflow:hidden}
 .paperfold>summary{list-style:none;cursor:pointer;padding:18px 20px;margin:0;position:relative}
@@ -604,6 +606,7 @@ const qcard = (q, p) => {
           <span class="qno">${q.label ?? q.no}</span>
           ${biSpan("chip", q.topicZh, q.topicEn)}
           ${q.ch ? chChip(q.ch, `第 ${q.ch} 章`) : ""}
+          ${(() => { const d = diffOf(q, p.slug, `${q.section ? `q${q.section}-` : "q"}${q.no}`); return `<span class="badge diff" data-zh="${d.zh}" data-en="${d.en}">${d.zh}</span>`; })()}
           ${q.marks ? `<span class="qmarks">${q.marks}</span>` : ""}
           <div class="right">
             ${badge}
@@ -739,7 +742,9 @@ ${header("说明", "", "About")}
     <span data-zh="每题下方有一个折叠的「提示」，只给方向（该用哪个定理、要不要代特值），不给答案，默认收起，避免一眼就被剧透。部分选择题另附「另解」——不按课本那套路走，比如代特值筛选项、求导反推积分、只看不等式端点，专门用来练考场上省时间的思路。" data-en="Each question has a collapsed hint that gives direction only, never the answer. Some have an alternative method — substituting values, differentiating backwards, checking only endpoints — the quick routes worth having in an exam.">每题下方有一个折叠的「提示」，只给方向（该用哪个定理、要不要代特值），不给答案，默认收起，避免一眼就被剧透。部分选择题另附「另解」——不按课本那套路走，比如代特值筛选项、求导反推积分、只看不等式端点，专门用来练考场上省时间的思路。</span></p>
     <p><b data-zh="四、AI 参与程度" data-en="4. How much AI is involved">四、AI 参与程度</b><br>
     <span data-zh="题目录入、中英互译、提示与解答初稿由 AI 辅助完成；随后逐条对照原卷核对，口径、疑难判定与上线由人工决定。凡是拿不准的地方一律标出来，不靠猜。" data-en="Typing, translation and first drafts of hints and solutions are AI-assisted; everything is then checked against the scan, and judgement calls, ambiguous cases and releasing are decided by hand. Anything uncertain is flagged rather than guessed.">题目录入、中英互译、提示与解答初稿由 AI 辅助完成；随后逐条对照原卷核对，口径、疑难判定与上线由人工决定。凡是拿不准的地方一律标出来，不靠猜。</span></p>
-    <p><b data-zh="五、版权" data-en="5. Copyright">五、版权</b><br>
+    <p><b data-zh="五、难度标在题上" data-en="5. Difficulty labels">五、难度标在题上</b><br>
+    <span data-zh="每道题带一个难度标签，形如「高数二 · L3」。前半是档案：高数一＝代数与统计基础，高数二＝三角、几何与微积分，高级数学＝跨章综合题。后半是难度 1–5，由章节思考权重、分值（≈步骤数）与子题数合成；选择题最高只到 L3。标签只作选题目录，不代替你自己判断。" data-en="Every question carries a label such as “AM II · L3”. The first half is the band: AM I = algebra and statistics, AM II = trigonometry, geometry and calculus, Adv Maths = cross-chapter questions. The second half is a 1–5 level combined from the chapter's thinking weight, the marks (≈ number of steps) and the number of parts; multiple-choice items cap at L3. It is a guide for picking questions, not a verdict.">每道题带一个难度标签，形如「高数二 · L3」。前半是档案：高数一＝代数与统计基础，高数二＝三角、几何与微积分，高级数学＝跨章综合题。后半是难度 1–5，由章节思考权重、分值（≈步骤数）与子题数合成；选择题最高只到 L3。标签只作选题目录，不代替你自己判断。</span></p>
+    <p><b data-zh="六、版权" data-en="6. Copyright">六、版权</b><br>
     <span data-zh="试卷版权属于各独中，本站只做索引与学习用途，不售卖。若校方要求下架，会立刻移除。" data-en="Papers belong to the schools. This site indexes them for study only and will remove anything on request.">试卷版权属于各独中，本站只做索引与学习用途，不售卖。若校方要求下架，会立刻移除。</span></p>
   </div>
 </div></main>
@@ -767,6 +772,28 @@ const plain = (s) =>
     .replace(/\s+/g, " ")
     .trim();
 const clip = (s, n = 120) => (s.length > n ? s.slice(0, n).replace(/[ ,;:.]$/, "") + "…" : s);
+
+/* ---------- 难度分档：band（高数一/高数二/高级数学）+ level 1-5 ---------- */
+const DIFF = read("data/difficulty.json");
+const DBAND = DIFF.chapterBand, DCW = DIFF.chapterWeight, DML = DIFF.marksLevel, DOV = DIFF.overrides || {};
+const diffOf = (q, slug, anchor) => {
+  const ov = DOV[`${slug}:${anchor}`] || {};
+  const chs = [];
+  if (q.ch) chs.push(String(q.ch));
+  for (const x of q.parts || []) if (x.ch) chs.push(String(x.ch));
+  const bands = [...new Set(chs.map((c) => DBAND[c]).filter(Boolean))];
+  let band = bands.length > 1 ? "ADV" : bands[0] || "A1";
+  const w = Math.max(...(chs.map((c) => DCW[c] || 3).concat([3])));
+  const ml = DML[q.marks || ""] || 2;
+  const parts = (q.parts || []).length;
+  let level = Math.round(0.45 * w + 0.45 * ml + 0.35 * Math.max(0, parts - 1));
+  level = Math.max(1, Math.min(5, level));
+  if (q.options) level = Math.min(level, 3);
+  band = ov.band || band;
+  level = ov.level || level;
+  const B = DIFF.bands[band] || { zh: "高数一", en: "AM I" };
+  return { band, level, zh: `${B.zh} · L${level}`, en: `${B.en} · L${level}` };
+};
 
 const entriesByCh = new Map(CHAPTERS.map((c) => [c.no, []]));
 const groupLabel = (q) => (SECTIONS[q.section || ""] || { zh: q.section || "试卷一" }).zh;
@@ -862,7 +889,7 @@ const chapterHtml = (c) => {
         return `<a class="qrow" href="../papers/${e.p.slug}.html#${e.anchor}" data-school="${esc(e.p.school)}">
           <span class="sid">${esc(e.sec || "")}</span>
           <span class="tx">${esc(prev)}${e.q.issue ? '<span class="qflag" data-zh="原卷存疑" data-en="scan unclear">原卷存疑</span>' : ""}${hasNote ? ' <span class="note">· 笔记</span>' : ""}</span>
-          <span class="mt">${esc(e.meta)} ↗</span>
+          <span class="mt"><span class="dlv" data-zh="${esc(diffOf(e.q, e.p.slug, e.anchor).zh)}" data-en="${esc(diffOf(e.q, e.p.slug, e.anchor).en)}">${esc(diffOf(e.q, e.p.slug, e.anchor).zh)}</span> · ${esc(e.meta)} ↗</span>
         </a>`;
       }).join("")}`;
   }).join("");
@@ -913,6 +940,7 @@ for (const [ch, list] of entriesByCh) {
       parts: (q.parts || []).map((x) => ({ l: x.label, en: x.en || "", zh: x.zh || "", mk: x.marks || "", ch: x.ch || null, sec: x.sec || "", tbl: x.table || null })),
       hint: q.hint || "", hintEn: q.hintEn || "", alt: q.alt || null, sol: q.solution || [],
       st: q.status || "", iss: q.issue || "", issEn: q.issueEn || "",
+      bz: diffOf(q, e.p.slug, e.anchor).zh, be: diffOf(q, e.p.slug, e.anchor).en,
     });
   }
 }

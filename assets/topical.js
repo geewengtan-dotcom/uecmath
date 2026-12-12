@@ -91,6 +91,7 @@
           ${q.iss ? '<span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>' : ""}
           <a class="badge" href="../papers/${q.s}.html#${q.a}" data-zh="原卷 p.${q.pg}" data-en="page ${q.pg}">原卷 p.${q.pg}</a>
           <span class="badge" data-zh="${esc(q.tz)}" data-en="${esc(q.te)}">${esc(q.tz)}</span>
+          ${q.bz ? `<span class="badge diff" data-zh="${esc(q.bz)}" data-en="${esc(q.be)}">${esc(q.bz)}</span>` : ""}
           <button type="button" class="badge tpdone${done ? " on" : ""}" data-act="done" title="标记已做 / Mark done" aria-label="标记已做 / Mark done" aria-pressed="${done}"></button>
         </div>
       </div>
