@@ -65,7 +65,8 @@
     "body": "在数轴上先涂 $x\\ge\\frac35$（左端实心），再把 $x=2$ 挖成空心点，读出来的就是「$x\\ge\\frac35$ 且 $x\\ne2$」。凡是有「分母」的题，养成先挖点再读区间的习惯，比背结论稳。",
     "bodyEn": "Mark $x\\ge\\frac35$ on a number line with a solid dot, then punch a hollow dot at $x=2$; what remains reads exactly 'from $\\frac35$ inclusive, except $2$'. Whenever a denominator is present, punch the forbidden points first and then read the interval — safer than memorising a rule."
    },
-   "ch": 5
+   "ch": 5,
+   "sec": "5.2"
   },
   {
    "no": 2,
@@ -1937,13 +1938,15 @@
      "label": "(a)",
      "marks": "6%",
      "en": "Prove that $\\sin 3x=3\\sin x-4\\sin^3 x$. Hence, without using a calculator, prove that $\\sin 135^\\circ=\\dfrac{\\sqrt2}{2}$.",
-     "zh": "试证明 $\\sin 3x=3\\sin x-4\\sin^3 x$。据此，不使用计算机，证明 $\\sin 135^\\circ=\\dfrac{\\sqrt2}{2}$。"
+     "zh": "试证明 $\\sin 3x=3\\sin x-4\\sin^3 x$。据此，不使用计算机，证明 $\\sin 135^\\circ=\\dfrac{\\sqrt2}{2}$。",
+     "ch": 9
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "Given $\\cot y=\\dfrac{\\sqrt3}{2}$, and without using a calculator, find $\\dfrac{\\sin y-2\\cos y}{\\sin y+2\\cos y}$. (Give the answer in simplest surd form.)",
-     "zh": "已知 $\\cot y=\\dfrac{\\sqrt3}{2}$，不许使用计算机，求 $\\dfrac{\\sin y-2\\cos y}{\\sin y+2\\cos y}$。（答案以最简根式表示）"
+     "zh": "已知 $\\cot y=\\dfrac{\\sqrt3}{2}$，不许使用计算机，求 $\\dfrac{\\sin y-2\\cos y}{\\sin y+2\\cos y}$。（答案以最简根式表示）",
+     "ch": 9
     }
    ],
    "alt": {
@@ -1951,7 +1954,8 @@
     "titleEn": "(b) read sines and cosines off a triangle",
     "body": "$\\cot y=\\frac{\\sqrt3}{2}$ 表示邻边 $\\sqrt3$、对边 $2$、斜边 $\\sqrt7$，所以 $\\sin y=\\frac{2}{\\sqrt7}$、$\\cos y=\\frac{\\sqrt3}{\\sqrt7}$。代入得 $\\dfrac{2-2\\sqrt3}{2+2\\sqrt3}=\\sqrt3-2$，与同除法一致。需要 $\\sin$、$\\cos$ 各自的值时（例如还要判断象限），三角形法更方便。",
     "bodyEn": "$\\cot y=\\frac{\\sqrt3}{2}$ means adjacent $\\sqrt3$, opposite $2$, hypotenuse $\\sqrt7$, hence $\\sin y=\\frac{2}{\\sqrt7}$ and $\\cos y=\\frac{\\sqrt3}{\\sqrt7}$. Substitution gives $\\dfrac{2-2\\sqrt3}{2+2\\sqrt3}=\\sqrt3-2$, matching the division method; the triangle route is handier whenever $\\sin$ and $\\cos$ are needed separately."
-   }
+   },
+   "ch": 9
   },
   {
    "no": 30,

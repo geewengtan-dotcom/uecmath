@@ -67,7 +67,9 @@
      "textEn": "$f'(x)=6x^{2}+7>0$, so $f$ is strictly increasing on the interval. As $x\\to-4^{+}$, $f\\to2(-64)+7(-4)+3=-153$, and $f(2)=16+14+3=33$. The range is $(-153,\\,33]$, which matches none of the options. Answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 22,
+   "sec": "22.7"
   },
   {
    "no": 3,
@@ -526,7 +528,8 @@
     }
    ],
    "status": "checked",
-   "ch": 21
+   "ch": 21,
+   "sec": "21.1"
   },
   {
    "no": 18,
@@ -909,25 +912,36 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "解方程式 $2\\left(\\log_{9}x+\\log_{x}9\\right)=5$。",
-     "en": "Solve the equation $2\\left(\\log_{9}x+\\log_{x}9\\right)=5$."
+     "en": "Solve the equation $2\\left(\\log_{9}x+\\log_{x}9\\right)=5$.",
+     "topic": "logarithm",
+     "ch": 12
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "zh": "已知 $f(x)=6x^{4}+17x^{3}+ax^{2}+bx-6$，其中 $a$、$b$ 为常数。若 $x-1$ 是 $f(x)$ 的因式，且 $f(x)$ 除以 $x+1$ 的余式为 $4$，求 $a$ 与 $b$ 的值。",
-     "en": "Given that $f(x)=6x^{4}+17x^{3}+ax^{2}+bx-6$, where $a$ and $b$ are constants. If $x-1$ is a factor of $f(x)$ and when $f(x)$ is divided by $x+1$ the remainder is $4$, find the values of $a$ and $b$."
+     "en": "Given that $f(x)=6x^{4}+17x^{3}+ax^{2}+bx-6$, where $a$ and $b$ are constants. If $x-1$ is a factor of $f(x)$ and when $f(x)$ is divided by $x+1$ the remainder is $4$, find the values of $a$ and $b$.",
+     "topic": "factor-theorem",
+     "ch": 3,
+     "sec": "3.3"
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "将 $f(x)$ 完全因式分解。",
-     "en": "Factorise $f(x)$ completely."
+     "en": "Factorise $f(x)$ completely.",
+     "topic": "factor-theorem",
+     "ch": 3,
+     "sec": "3.3"
     },
     {
      "label": "(b)(iii)",
      "marks": "2%",
      "zh": "解不等式 $f(x)>0$。",
-     "en": "Solve the inequality $f(x)>0$."
+     "en": "Solve the inequality $f(x)>0$.",
+     "topic": "rational-inequality",
+     "ch": 6,
+     "sec": "6.3"
     }
    ]
   },
@@ -1130,19 +1144,28 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "已知两点 $A(-2,-3)$ 与 $B(0,-7)$。若 $P$ 以 $2:3$ 的比例外分 $AB$，求 $P$ 的坐标。",
-     "en": "Given two points $A(-2,-3)$ and $B(0,-7)$. If $P$ divides $AB$ externally in the ratio $2:3$, find the coordinates of $P$."
+     "en": "Given two points $A(-2,-3)$ and $B(0,-7)$. If $P$ divides $AB$ externally in the ratio $2:3$, find the coordinates of $P$.",
+     "topic": "coordinates",
+     "ch": 1,
+     "sec": "1.1"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "已知 $P(8,0)$ 是 $Q$ 关于直线 $3x-2y+2=0$ 的反射像，求 $Q$ 的坐标。",
-     "en": "Given that $P(8,0)$ is image of $Q$ under reflection at $3x-2y+2=0$. Find the coordinates of $Q$."
+     "en": "Given that $P(8,0)$ is image of $Q$ under reflection at $3x-2y+2=0$. Find the coordinates of $Q$.",
+     "topic": "point-line-distance",
+     "ch": 1,
+     "sec": "1.7"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "求与 $x$ 轴、$y$ 轴都相切且过点 $(1,2)$ 的圆的方程。",
-     "en": "Find the equation of a circle which touches both $x$-axis and $y$-axis and passes through the point $(1,2)$."
+     "en": "Find the equation of a circle which touches both $x$-axis and $y$-axis and passes through the point $(1,2)$.",
+     "topic": "circle",
+     "ch": 16,
+     "sec": "16.2"
     }
    ]
   },
@@ -1308,25 +1331,34 @@
      "label": "(a)(i)",
      "marks": "3%",
      "zh": "已知 $(2,a)$ 是曲线 $y=x^{3}+bx^{2}+3$ 的驻点，求 $a$ 与 $b$ 的值。",
-     "en": "Given that $(2,a)$ is a turning point to the curve $y=x^{3}+bx^{2}+3$. Determine the value of $a$ and $b$."
+     "en": "Given that $(2,a)$ is a turning point to the curve $y=x^{3}+bx^{2}+3$. Determine the value of $a$ and $b$.",
+     "topic": "curve-sketching",
+     "ch": 28
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "zh": "求另一个驻点。",
-     "en": "Find the other turning point."
+     "en": "Find the other turning point.",
+     "topic": "curve-sketching",
+     "ch": 28
     },
     {
      "label": "(a)(iii)",
      "marks": "2%",
      "zh": "判断这些驻点是极大值还是极小值。",
-     "en": "Determine whether these turning points are local maximum or local minimum."
+     "en": "Determine whether these turning points are local maximum or local minimum.",
+     "topic": "curve-sketching",
+     "ch": 28
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "求 $\\displaystyle\\int\\dfrac{x}{\\sqrt{2x+1}}\\,dx$。",
-     "en": "Find $\\displaystyle\\int\\dfrac{x}{\\sqrt{2x+1}}\\,dx$."
+     "en": "Find $\\displaystyle\\int\\dfrac{x}{\\sqrt{2x+1}}\\,dx$.",
+     "topic": "integration-by-substitution",
+     "ch": 23,
+     "sec": "23.3"
     }
    ]
   },

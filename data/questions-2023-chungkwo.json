@@ -605,19 +605,28 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "求 $\\angle ABC$、$\\angle BCA$ 及 $\\angle GAB$。（答案以弧度表示及准确至 $4$ 位小数）",
-     "en": "Find $\\angle ABC$, $\\angle BCA$ and $\\angle GAB$ in radians, correct to 4 decimal places."
+     "en": "Find $\\angle ABC$, $\\angle BCA$ and $\\angle GAB$ in radians, correct to 4 decimal places.",
+     "topic": "sector",
+     "ch": 8,
+     "sec": "8.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "求扇形 $AEF$、扇形 $BEG$ 及扇形 $CFG$ 的面积。（答案准确至 $4$ 位小数）",
-     "en": "Find the areas of the sectors $AEF$, $BEG$ and $CFG$, correct to 4 decimal places."
+     "en": "Find the areas of the sectors $AEF$, $BEG$ and $CFG$, correct to 4 decimal places.",
+     "topic": "sector",
+     "ch": 8,
+     "sec": "8.2"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "求阴影部分面积。（答案准确至 $2$ 位小数）",
-     "en": "Find the area of the shaded region, correct to 2 decimal places."
+     "en": "Find the area of the shaded region, correct to 2 decimal places.",
+     "topic": "sector",
+     "ch": 8,
+     "sec": "8.2"
     }
    ],
    "figure": {
@@ -627,7 +636,9 @@
     "captionEn": "Figure 3: three circles of radii 3, 4, 2 and the triangle $ABC$"
    },
    "issue": "原卷 (a) 印「$\\angle GAB$」，但 $G$ 落在 $BC$ 上，$\\angle GAB$ 与 $\\triangle ABC$ 的内角 $\\angle BAC$ 并不是同一个角；(b) 的扇形 $AEF$ 需要的是 $\\angle BAC$，原卷手写解答亦按 $\\angle BAC$ 计算。此处按 $\\angle BAC$ 作答，题干照原卷呈现。",
-   "issueEn": "The paper prints $\\angle GAB$, but $G$ lies on $BC$, so $\\angle GAB$ is not the interior angle $\\angle BAC$ of $\\triangle ABC$; part (b) needs $\\angle BAC$, and the handwritten solution on the paper uses $\\angle BAC$ as well. Answered with $\\angle BAC$; the stem is kept as printed."
+   "issueEn": "The paper prints $\\angle GAB$, but $G$ lies on $BC$, so $\\angle GAB$ is not the interior angle $\\angle BAC$ of $\\triangle ABC$; part (b) needs $\\angle BAC$, and the handwritten solution on the paper uses $\\angle BAC$ as well. Answered with $\\angle BAC$; the stem is kept as printed.",
+   "ch": 8,
+   "sec": "8.2"
   },
   {
    "no": 10,
@@ -686,13 +697,19 @@
      "label": "(a)(i)",
      "marks": "2%",
      "zh": "求一周内遇到 $3$ 天烟霾日的概率。",
-     "en": "Find the probability that there are exactly 3 hazy days in a week."
+     "en": "Find the probability that there are exactly 3 hazy days in a week.",
+     "topic": "binomial-distribution",
+     "ch": 26,
+     "sec": "26.6"
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "zh": "求一周内遇到至少 $2$ 天烟霾日的概率。（所有答案准确至 $4$ 位小数）",
-     "en": "Find the probability that there are at least 2 hazy days in a week. (Give all answers correct to 4 decimal places.)"
+     "en": "Find the probability that there are at least 2 hazy days in a week. (Give all answers correct to 4 decimal places.)",
+     "topic": "binomial-distribution",
+     "ch": 26,
+     "sec": "26.6"
     },
     {
      "label": "(b)(i)",
@@ -741,19 +758,28 @@
         "$v_y$"
        ]
       ]
-     }
+     },
+     "topic": "standard-deviation",
+     "ch": 25,
+     "sec": "25.2"
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "求 $v_x$ 与 $v_y$ 的值。",
-     "en": "Find $v_x$ and $v_y$."
+     "en": "Find $v_x$ and $v_y$.",
+     "topic": "standard-deviation",
+     "ch": 25,
+     "sec": "25.2"
     },
     {
      "label": "(b)(iii)",
      "marks": "2%",
      "zh": "根据 (ii) 的答案，比较哪一组学生的表现较优异？并说明原因。",
-     "en": "Using your answers in (ii), which group performed better? Give a reason."
+     "en": "Using your answers in (ii), which group performed better? Give a reason.",
+     "topic": "standard-deviation",
+     "ch": 25,
+     "sec": "25.2"
     }
    ],
    "table": {
@@ -854,19 +880,28 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "求 $\\displaystyle\\lim_{x\\to1}\\dfrac{x^{3}-1}{\\sqrt{x+3}-2}$ 之值。",
-     "en": "Evaluate $\\displaystyle\\lim_{x\\to1}\\dfrac{x^{3}-1}{\\sqrt{x+3}-2}$."
+     "en": "Evaluate $\\displaystyle\\lim_{x\\to1}\\dfrac{x^{3}-1}{\\sqrt{x+3}-2}$.",
+     "topic": "limit",
+     "ch": 21,
+     "sec": "21.1"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "已知 $y=\\dfrac15x^{5}e^{3x+1}$，求 $\\dfrac{dy}{dx}$。",
-     "en": "Given $y=\\dfrac15x^{5}e^{3x+1}$, find $\\dfrac{dy}{dx}$."
+     "en": "Given $y=\\dfrac15x^{5}e^{3x+1}$, find $\\dfrac{dy}{dx}$.",
+     "topic": "differentiation",
+     "ch": 22,
+     "sec": "22.2"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "图 4 所示一个直圆柱体的水箱，其半径为 $20$ cm，且水流出水箱的变率为 $500$ cm$^{3}$s$^{-1}$。求此水箱的水深的变率。（答案以 $\\pi$ 表示）（提示：圆柱体的体积 $V=\\pi r^{2}h$）",
-     "en": "Figure 4 shows a cylindrical tank of radius $20$ cm from which water flows out at $500$ cm$^{3}$s$^{-1}$. Find the rate of change of the water depth, giving the answer in terms of $\\pi$. (Hint: $V=\\pi r^{2}h$)"
+     "en": "Figure 4 shows a cylindrical tank of radius $20$ cm from which water flows out at $500$ cm$^{3}$s$^{-1}$. Find the rate of change of the water depth, giving the answer in terms of $\\pi$. (Hint: $V=\\pi r^{2}h$)",
+     "topic": "related-rates",
+     "ch": 22,
+     "sec": "22.9"
     }
    ],
    "figure": {

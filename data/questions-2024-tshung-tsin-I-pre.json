@@ -746,7 +746,8 @@
     }
    ],
    "status": "checked",
-   "ch": 22
+   "ch": 28,
+   "sec": "28.1"
   },
   {
    "no": 19,
@@ -1073,7 +1074,8 @@
     }
    ],
    "status": "checked",
-   "ch": 22
+   "ch": 22,
+   "sec": "22.2"
   },
   {
    "no": 6,
@@ -1126,13 +1128,19 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "已知 $x-1$ 与 $x-2$ 是 $f(x)=x^{3}+ax^{2}+bx+c$ 的因式，且 $f(x)$ 除以 $x-4$ 的余数为 6。求 $a$、$b$、$c$ 的值。",
-     "en": "Given that $x-1$ and $x-2$ are factors of $f(x)=x^{3}+ax^{2}+bx+c$ and that $f(x)$ leaves a remainder of 6 on division by $x-4$, find $a$, $b$ and $c$."
+     "en": "Given that $x-1$ and $x-2$ are factors of $f(x)=x^{3}+ax^{2}+bx+c$ and that $f(x)$ leaves a remainder of 6 on division by $x-4$, find $a$, $b$ and $c$.",
+     "topic": "factor-theorem",
+     "ch": 3,
+     "sec": "3.3"
     },
     {
      "label": "(b)",
      "marks": "6%",
      "zh": "已知 $a_{1},a_{2},a_{3},\\dots$ 为等比数列，其中第 5 项与第 3 项之差为 15，第 4 项与第 2 项之差为 $-60$。求 $a_{1}+a_{2}+a_{3}+\\dots+a_{19}$。",
-     "en": "Given that $a_{1},a_{2},a_{3},\\dots$ is a geometric progression in which the difference between the 5th and 3rd terms is 15 and the difference between the 4th and 2nd terms is $-60$, find $a_{1}+a_{2}+a_{3}+\\dots+a_{19}$."
+     "en": "Given that $a_{1},a_{2},a_{3},\\dots$ is a geometric progression in which the difference between the 5th and 3rd terms is 15 and the difference between the 4th and 2nd terms is $-60$, find $a_{1}+a_{2}+a_{3}+\\dots+a_{19}$.",
+     "topic": "geometric-series",
+     "ch": 13,
+     "sec": "13.3"
     }
    ]
   },
@@ -1345,19 +1353,27 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "解方程 $9^{x}-12\\cdot3^{x}+27=0$。",
-     "en": "Solve the equation $9^{x}-12\\cdot3^{x}+27=0$."
+     "en": "Solve the equation $9^{x}-12\\cdot3^{x}+27=0$.",
+     "topic": "log-equation",
+     "ch": 12,
+     "sec": "12.3"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "解不等式 $\\dfrac{x^{2}(x-2)}{x+1}\\ge0$。",
-     "en": "Solve the inequality $\\dfrac{x^{2}(x-2)}{x+1}\\ge0$."
+     "en": "Solve the inequality $\\dfrac{x^{2}(x-2)}{x+1}\\ge0$.",
+     "topic": "rational-inequality",
+     "ch": 6,
+     "sec": "6.3"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "图中 $ABCD$ 为平行四边形，$P$ 为 $AC$ 上一点且 $AP=2PC$。若 $\\overrightarrow{AB}=\\underline{u}$、$\\overrightarrow{AD}=\\underline{v}$，以 $\\underline{u}$ 与 $\\underline{v}$ 表示 $\\overrightarrow{DP}$。",
-     "en": "In the figure $ABCD$ is a parallelogram and $P$ is a point on $AC$ with $AP=2PC$. If $\\overrightarrow{AB}=\\underline{u}$ and $\\overrightarrow{AD}=\\underline{v}$, express $\\overrightarrow{DP}$ in terms of $\\underline{u}$ and $\\underline{v}$."
+     "en": "In the figure $ABCD$ is a parallelogram and $P$ is a point on $AC$ with $AP=2PC$. If $\\overrightarrow{AB}=\\underline{u}$ and $\\overrightarrow{AD}=\\underline{v}$, express $\\overrightarrow{DP}$ in terms of $\\underline{u}$ and $\\underline{v}$.",
+     "topic": "vectors",
+     "ch": 17
     }
    ],
    "figure": {
@@ -1418,7 +1434,10 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "若将单词 “COMMITTEES” 的所有字母排列，求两个 ‘M’ 相邻的排法数。",
-     "en": "If all the letters of the word “COMMITTEES” are arranged, find the number of arrangements in which both ‘M’s are adjacent."
+     "en": "If all the letters of the word “COMMITTEES” are arranged, find the number of arrangements in which both ‘M’s are adjacent.",
+     "topic": "repeated-permutation",
+     "ch": 19,
+     "sec": "19.5"
     },
     {
      "label": "(b)",
@@ -1475,7 +1494,10 @@
         "9"
        ]
       ]
-     }
+     },
+     "topic": "central-tendency",
+     "ch": 25,
+     "sec": "25.2"
     }
    ]
   },
@@ -1611,13 +1633,19 @@
      "label": "(a)",
      "marks": "5%",
      "zh": "已知 $y=x\\sqrt{3x+1}$，证明 $\\dfrac{dy}{dx}=\\dfrac{9x+2}{2\\sqrt{3x+1}}$。据此，求 $\\displaystyle\\int_{1}^{5}\\dfrac{27x+6}{\\sqrt{3x+1}}dx$。",
-     "en": "Given $y=x\\sqrt{3x+1}$, show that $\\dfrac{dy}{dx}=\\dfrac{9x+2}{2\\sqrt{3x+1}}$. Hence evaluate $\\displaystyle\\int_{1}^{5}\\dfrac{27x+6}{\\sqrt{3x+1}}dx$."
+     "en": "Given $y=x\\sqrt{3x+1}$, show that $\\dfrac{dy}{dx}=\\dfrac{9x+2}{2\\sqrt{3x+1}}$. Hence evaluate $\\displaystyle\\int_{1}^{5}\\dfrac{27x+6}{\\sqrt{3x+1}}dx$.",
+     "topic": "differentiation",
+     "ch": 22,
+     "sec": "22.2"
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "图中阴影区域由曲线 $y=1+\\sin x$、直线 $x=\\dfrac{\\pi}{2}$ 及两坐标轴围成。求此区域绕 $x$ 轴旋转 $360^{\\circ}$ 所得旋转体的体积。",
-     "en": "The shaded region in the figure is bounded by $y=1+\\sin x$, the line $x=\\dfrac{\\pi}{2}$ and the axes. Find the volume of the solid formed when the region is rotated through $360^{\\circ}$ about the $x$-axis."
+     "en": "The shaded region in the figure is bounded by $y=1+\\sin x$, the line $x=\\dfrac{\\pi}{2}$ and the axes. Find the volume of the solid formed when the region is rotated through $360^{\\circ}$ about the $x$-axis.",
+     "topic": "area-between-curves",
+     "ch": 24,
+     "sec": "24.3"
     }
    ],
    "figure": {

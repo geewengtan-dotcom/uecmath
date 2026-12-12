@@ -713,7 +713,9 @@
           "text": "极坐标直接算：$S=\\dfrac12 r_{1}r_{2}\\left|\\sin(\\theta_{2}-\\theta_{1})\\right|=\\dfrac12\\cdot1\\cdot2\\cdot\\left|\\sin\\dfrac{\\pi}{2}\\right|=1$，选 C。",
           "textEn": "Directly in polar form: $S=\\frac12 r_1r_2\\left|\\sin(\\theta_2-\\theta_1)\\right|=\\frac12\\cdot1\\cdot2\\cdot\\left|\\sin\\frac{\\pi}{2}\\right|=1$; option C."
         }
-      ]
+      ],
+      "ch": 34,
+      "sec": "34.2"
     },
     {
       "no": 14,
@@ -914,7 +916,8 @@
           "textEn": "As $x\\to\\infty$, $\\frac2x\\to0$, so the limit is $\\frac{2}{1+1}=1$; option D."
         }
       ],
-      "ch": 21
+      "ch": 21,
+      "sec": "21.1"
     },
     {
       "no": 18,
@@ -962,8 +965,8 @@
           "textEn": "Differentiate again: $6y(y')^{2}+(3y^{2}+1)y''=-2\\cos x$. With $y=1$, $y'=0$: $0+4y''=-2$, so $y''=-\\frac12$; option B."
         }
       ],
-      "ch": 28,
-      "sec": "28.1"
+      "ch": 22,
+      "sec": "22.5"
     },
     {
       "no": 19,
@@ -1364,19 +1367,27 @@
           "label": "(a)",
           "marks": "4%",
           "en": "Prove by using a truth table that $(p\\to r)\\wedge(q\\to r)\\equiv(p\\vee q)\\to r$.",
-          "zh": "用真值表证明 $(p\\to r)\\wedge(q\\to r)\\equiv(p\\vee q)\\to r$。"
+          "zh": "用真值表证明 $(p\\to r)\\wedge(q\\to r)\\equiv(p\\vee q)\\to r$。",
+          "topic": "logic",
+          "ch": 7
         },
         {
           "label": "(b)(i)",
           "marks": "2%",
           "en": "Given the complex numbers $w_{1}=1+\\sqrt3 i$ and $w_{2}=1+i$. Find the trigonometric form of $w_{1}$ and $w_{2}$.",
-          "zh": "已知复数 $w_{1}=1+\\sqrt3 i$、$w_{2}=1+i$。求 $w_{1}$ 与 $w_{2}$ 的三角式。"
+          "zh": "已知复数 $w_{1}=1+\\sqrt3 i$、$w_{2}=1+i$。求 $w_{1}$ 与 $w_{2}$ 的三角式。",
+          "topic": "complex-argument",
+          "ch": 34,
+          "sec": "34.2"
         },
         {
           "label": "(b)(ii)",
           "marks": "4%",
           "en": "Without using a calculator, find all the complex numbers that satisfy the equation $z^{3}=\\dfrac{w_{1}^{3}}{w_{2}^{2}}$. Express your answers in the form $x+yi$, where $x,y$ are real numbers.",
-          "zh": "不用计算器，求所有满足方程 $z^{3}=\\dfrac{w_{1}^{3}}{w_{2}^{2}}$ 的复数，答案写成 $x+yi$ 的形式，其中 $x,y$ 为实数。"
+          "zh": "不用计算器，求所有满足方程 $z^{3}=\\dfrac{w_{1}^{3}}{w_{2}^{2}}$ 的复数，答案写成 $x+yi$ 的形式，其中 $x,y$ 为实数。",
+          "topic": "complex-argument",
+          "ch": 34,
+          "sec": "34.2"
         }
       ],
       "hint": "(a) 三个命题变元共 8 行，把 $p\\to r$、$q\\to r$、$(p\\to r)\\wedge(q\\to r)$、$p\\vee q$、$(p\\vee q)\\to r$ 各列一栏，逐行比对最后两列。(b) 三角式看模与辐角：$|w_{1}|=2$、$\\arg w_{1}=\\dfrac{\\pi}{3}$；$|w_{2}|=\\sqrt2$、$\\arg w_{2}=\\dfrac{\\pi}{4}$。求 $z^{3}$ 时先把 $\\dfrac{w_{1}^{3}}{w_{2}^{2}}$ 化成 $r\\operatorname{cis}\\theta$，再用 $z=\\sqrt[3]{r}\\operatorname{cis}\\dfrac{\\theta+2k\\pi}{3}$ 取 $k=0,1,2$。",
@@ -1525,19 +1536,26 @@
           "label": "(a)",
           "marks": "3%",
           "en": "Given that $P(x)$ is a polynomial of degree three. When $P(x)$ is divided by $x^{2}+1$, the remainder is $-6x+11$. When $P(x)$ is divided by $x^{2}-4x+3$, the remainder is $3$. Find $P(x)$.",
-          "zh": "已知 $P(x)$ 是三次多项式。$P(x)$ 除以 $x^{2}+1$ 的余式为 $-6x+11$；除以 $x^{2}-4x+3$ 的余式为 $3$。求 $P(x)$。"
+          "zh": "已知 $P(x)$ 是三次多项式。$P(x)$ 除以 $x^{2}+1$ 的余式为 $-6x+11$；除以 $x^{2}-4x+3$ 的余式为 $3$。求 $P(x)$。",
+          "topic": "remainder-theorem",
+          "ch": 3,
+          "sec": "3.2"
         },
         {
           "label": "(b)",
           "marks": "3%",
           "en": "A bag contains 6 red balls and 9 white balls. Lim randomly draws a ball from the bag two times without replacement. Find the probability that the second ball drawn is a red ball.",
-          "zh": "袋中有 6 个红球和 9 个白球。林同学从袋中不放回地随机抽出两球。求第二次抽到红球的概率。"
+          "zh": "袋中有 6 个红球和 9 个白球。林同学从袋中不放回地随机抽出两球。求第二次抽到红球的概率。",
+          "topic": "probability",
+          "ch": 26
         },
         {
           "label": "(c)",
           "marks": "4%",
           "en": "If the constant term in the expansion of $\\left(ax+\\dfrac{2}{\\sqrt{x}}\\right)^{9}$ is $\\dfrac{1792}{9}$, find the value of $\\displaystyle\\lim_{n\\to\\infty}\\sum_{i=1}^{n}a^{i}$.",
-          "zh": "若 $\\left(ax+\\dfrac{2}{\\sqrt{x}}\\right)^{9}$ 的展开式中常数项为 $\\dfrac{1792}{9}$，求 $\\displaystyle\\lim_{n\\to\\infty}\\sum_{i=1}^{n}a^{i}$ 的值。"
+          "zh": "若 $\\left(ax+\\dfrac{2}{\\sqrt{x}}\\right)^{9}$ 的展开式中常数项为 $\\dfrac{1792}{9}$，求 $\\displaystyle\\lim_{n\\to\\infty}\\sum_{i=1}^{n}a^{i}$ 的值。",
+          "topic": "binomial",
+          "ch": 20
         }
       ],
       "hint": "(a) 三次式除以二次式，余式必为一次，设 $P(x)=(x^{2}+1)(ax+b)-6x+11$；再用 $x^{2}-4x+3=(x-1)(x-3)$ 得 $P(1)=P(3)=3$。(b) 用全概率：分「第一次红」与「第一次白」两种，或不放回抽取时对称性说明第二次抽到红球的概率依旧是 $\\dfrac{6}{15}$。(c) 常数项由 $r=6$ 项给出，代入得 $a$，再用等比级数求和。",
@@ -1616,13 +1634,19 @@
           "label": "(a)",
           "marks": "4%",
           "en": "A circle whose centre is in the first quadrant touches the $y$-axis at the point $(0,3)$ and is orthogonal to the circle $x^{2}+y^{2}-8x+4y-5=0$. Find the equation of this circle.",
-          "zh": "一个圆心在第一象限的圆与 $y$ 轴相切于点 $(0,3)$，且与圆 $x^{2}+y^{2}-8x+4y-5=0$ 正交。求此圆的方程。"
+          "zh": "一个圆心在第一象限的圆与 $y$ 轴相切于点 $(0,3)$，且与圆 $x^{2}+y^{2}-8x+4y-5=0$ 正交。求此圆的方程。",
+          "topic": "circle-equation",
+          "ch": 16,
+          "sec": "16.2"
         },
         {
           "label": "(b)",
           "marks": "6%",
           "en": "By using the method of differentiation, show that the gradient at point $P(ap^{2},2ap)$ of the parabola $y^{2}=4ax$ is $\\dfrac1p$. Suppose the tangents to the parabola $y^{2}=4ax$ at the points $P(ap^{2},2ap)$ and $Q(aq^{2},2aq)$ meet at $R$ where $p\\ne q$, find the coordinates of $R$. Prove that the area of $\\triangle PQR$ is $\\dfrac12a^{2}|p-q|^{3}$.",
-          "zh": "用微分法证明抛物线 $y^{2}=4ax$ 上点 $P(ap^{2},2ap)$ 处的斜率为 $\\dfrac1p$。设该抛物线在 $P(ap^{2},2ap)$ 与 $Q(aq^{2},2aq)$（$p\\ne q$）处的切线交于 $R$，求 $R$ 的坐标，并证明 $\\triangle PQR$ 的面积为 $\\dfrac12a^{2}|p-q|^{3}$。"
+          "zh": "用微分法证明抛物线 $y^{2}=4ax$ 上点 $P(ap^{2},2ap)$ 处的斜率为 $\\dfrac1p$。设该抛物线在 $P(ap^{2},2ap)$ 与 $Q(aq^{2},2aq)$（$p\\ne q$）处的切线交于 $R$，求 $R$ 的坐标，并证明 $\\triangle PQR$ 的面积为 $\\dfrac12a^{2}|p-q|^{3}$。",
+          "topic": "parabola",
+          "ch": 33,
+          "sec": "33.3"
         }
       ],
       "hint": "(a) 与 $y$ 轴切于 $(0,3)$ 且圆心在第一象限，则圆心为 $(r,3)$、半径 $r$；正交条件是圆心距的平方等于两半径平方和，代入解得 $r$。(b) 隐函数求导 $2y\\dfrac{dy}{dx}=4a$ 得 $\\dfrac{dy}{dx}=\\dfrac{2a}{y}$，代 $y=2ap$。切线方程写成 $y=\\dfrac xp+ap$（这个形式最好用），两条切线联立即可得 $R$；面积用行列式或「底×高」。",
@@ -1864,8 +1888,7 @@
         }
       ],
       "status": "checked",
-      "ch": 28,
-      "sec": "28.6"
+      "ch": 28
     },
     {
       "no": 30,

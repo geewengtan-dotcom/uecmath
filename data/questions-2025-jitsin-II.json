@@ -1180,13 +1180,19 @@
           "label": "(a)",
           "marks": "5%",
           "en": "Use mathematical induction, where $n\\in\\mathbb{N}$, show that $\\dfrac{1}{1+\\sqrt{3}}+\\dfrac{1}{\\sqrt{3}+\\sqrt{5}}+\\dfrac{1}{\\sqrt{5}+\\sqrt{7}}+\\cdots+\\dfrac{1}{\\sqrt{2n-1}+\\sqrt{2n+1}}=\\dfrac{\\sqrt{2n+1}-1}{2}$.",
-          "zh": "用数学归纳法（$n\\in\\mathbb{N}$）证明 $\\dfrac{1}{1+\\sqrt{3}}+\\dfrac{1}{\\sqrt{3}+\\sqrt{5}}+\\dfrac{1}{\\sqrt{5}+\\sqrt{7}}+\\cdots+\\dfrac{1}{\\sqrt{2n-1}+\\sqrt{2n+1}}=\\dfrac{\\sqrt{2n+1}-1}{2}$。"
+          "zh": "用数学归纳法（$n\\in\\mathbb{N}$）证明 $\\dfrac{1}{1+\\sqrt{3}}+\\dfrac{1}{\\sqrt{3}+\\sqrt{5}}+\\dfrac{1}{\\sqrt{5}+\\sqrt{7}}+\\cdots+\\dfrac{1}{\\sqrt{2n-1}+\\sqrt{2n+1}}=\\dfrac{\\sqrt{2n+1}-1}{2}$。",
+          "topic": "induction",
+          "ch": 31,
+          "sec": "31.1"
         },
         {
           "label": "(b)",
           "marks": "5%",
           "en": "Use De Moivre's theorem, $(\\cos\\theta+i\\sin\\theta)^{n}=\\cos n\\theta+i\\sin n\\theta$, show that $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$. Hence, use binomial theorem to expand $\\left(z+\\dfrac{1}{z}\\right)^{5}$ and show that $\\cos^{5}\\theta=\\dfrac{1}{16}\\left(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta\\right)$.",
-          "zh": "用棣莫弗定理 $(\\cos\\theta+i\\sin\\theta)^{n}=\\cos n\\theta+i\\sin n\\theta$ 证明 $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$。由此利用二项式定理展开 $\\left(z+\\dfrac{1}{z}\\right)^{5}$，证明 $\\cos^{5}\\theta=\\dfrac{1}{16}\\left(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta\\right)$。"
+          "zh": "用棣莫弗定理 $(\\cos\\theta+i\\sin\\theta)^{n}=\\cos n\\theta+i\\sin n\\theta$ 证明 $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$。由此利用二项式定理展开 $\\left(z+\\dfrac{1}{z}\\right)^{5}$，证明 $\\cos^{5}\\theta=\\dfrac{1}{16}\\left(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta\\right)$。",
+          "topic": "de-moivre",
+          "ch": 34,
+          "sec": "34.4"
         }
       ],
       "hint": "(a) 每个分母有理化后是 $\\dfrac{\\sqrt{2k+1}-\\sqrt{2k-1}}{2}$，归纳步只需把第 $n+1$ 项接上去，两项会连锁相消。(b) 令 $z=\\cos\\theta+i\\sin\\theta$，则 $\\dfrac1{z}=\\cos\\theta-i\\sin\\theta$，相加取实部；展开后按 $z^{k}+z^{-k}$ 分组，再用 $\\left(z+\\frac1z\\right)^{5}=(2\\cos\\theta)^{5}$ 把左边换成 $32\\cos^{5}\\theta$。",
@@ -1575,14 +1581,16 @@
           "marks": "5%",
           "en": "Given that the equation of the curve is $y=\\dfrac{x}{(\\ln x)^{2}}$, where $x>0$. (i) Find $\\dfrac{dy}{dx}$ and $\\dfrac{d^{2}y}{dx^{2}}$. (ii) Find the stationary point and determine the nature of the point. (iii) Find the point of inflexion.",
           "zh": "已知曲线 $y=\\dfrac{x}{(\\ln x)^{2}}$（$x>0$）。(i) 求 $\\dfrac{dy}{dx}$ 与 $\\dfrac{d^{2}y}{dx^{2}}$；(ii) 求驻点并判定其性质；(iii) 求拐点。",
-          "ch": 22
+          "ch": 22,
+          "sec": "22.2"
         },
         {
           "label": "(b)",
           "marks": "5%",
           "en": "Use the method of integrating factor, find the general solution of differential equation $(1+x^{2})\\dfrac{dy}{dx}-xy=x^{3}+x$.",
           "zh": "用积分因子法求微分方程 $(1+x^{2})\\dfrac{dy}{dx}-xy=x^{3}+x$ 的通解。",
-          "ch": 22
+          "ch": 22,
+          "sec": "22.2"
         }
       ],
       "hint": "(a) 商的求导法则 + 链式法则；化简后 $y'=\\dfrac{\\ln x-2}{(\\ln x)^{3}}$，$y''=\\dfrac{6-2\\ln x}{x(\\ln x)^{4}}$，判性质只需看 $\\ln x-2$ 在 $x=e^{2}$ 两侧的符号。(b) 先化成标准形 $y'+P(x)y=Q(x)$（两边除以 $1+x^{2}$），$P(x)=-\\dfrac{x}{1+x^{2}}$，积分因子 $e^{\\int P dx}=\\dfrac{1}{\\sqrt{1+x^{2}}}$。",
@@ -1631,7 +1639,8 @@
           "textEn": "$y=1+x^{2}+C\\sqrt{1+x^{2}}$."
         }
       ],
-      "ch": 22
+      "ch": 22,
+      "sec": "22.2"
     },
     {
       "no": 26,

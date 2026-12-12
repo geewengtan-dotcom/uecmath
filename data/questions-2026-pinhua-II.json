@@ -417,7 +417,8 @@
     "titleEn": "it asks for b-a",
     "body": "题目问的不是 $b$ 而是 $b-a$：一旦由 $y''=0$ 得到 $a=-3$，$b=-12$ 一代就完，省掉再解一次方程。",
     "bodyEn": "Once $a=-3$ and $b=-12$ are known, $b-a=-9$ follows immediately."
-   }
+   },
+   "ch": 28
   },
   {
    "no": 10,
@@ -980,7 +981,7 @@
      "marks": "2%",
      "en": "A particle moves along the positive $x$-axis with velocity $v(t)=e^{t}\\sin t$ (m/s). Find its acceleration at the first instant (other than $t=0$) when it is momentarily at rest.",
      "zh": "一质点作直线运动，当质点过一定点 $O$ 后，朝 $x$ 轴的正方向移动，其速度为 $v(t)=e^{t}\\sin t$（$\\mathrm{m\\,s^{-1}}$）。求质点第一次瞬时静止（除 $t=0$）时的加速度。",
-     "ch": 24,
+     "ch": 23,
      "sec": "24.5"
     },
     {
@@ -988,7 +989,7 @@
      "marks": "4%",
      "en": "At $t=2\\pi$ seconds, find the displacement of the particle and the total distance travelled during the first $2\\pi$ seconds.",
      "zh": "当 $t=2\\pi$ 秒时，求质点的位移及在首 $2\\pi$ 秒内所经过的总路程。",
-     "ch": 24,
+     "ch": 23,
      "sec": "24.5"
     }
    ],
@@ -1032,8 +1033,7 @@
      "textEn": "Distance is the sum of the magnitudes: $12.07+279.32\\approx291.39\\ \\mathrm{m}$."
     }
    ],
-   "ch": 24,
-   "sec": "24.5"
+   "ch": 23
   },
   {
    "no": 22,

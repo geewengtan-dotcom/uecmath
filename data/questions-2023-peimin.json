@@ -1272,19 +1272,27 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Solve the equation $2\\log_3 x+3\\log_x 9=7$.",
-     "zh": "解方程式 $2\\log_3 x+3\\log_x 9=7$。"
+     "zh": "解方程式 $2\\log_3 x+3\\log_x 9=7$。",
+     "topic": "log-equation",
+     "ch": 12,
+     "sec": "12.3"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "The sum of $27$ consecutive odd numbers is $1377$. Find the largest and the smallest of these numbers.",
-     "zh": "已知 $27$ 个连续奇数的和为 $1377$，求这组奇数中最大及最小的数。"
+     "zh": "已知 $27$ 个连续奇数的和为 $1377$，求这组奇数中最大及最小的数。",
+     "topic": "arithmetic-series",
+     "ch": 13,
+     "sec": "13.2"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "en": "Without using a calculator, evaluate $\\begin{vmatrix} 301 & 9 & 201\\\\ 302 & 8 & 202\\\\ 303 & 7 & 203\\end{vmatrix}$ by using the properties of determinants.",
-     "zh": "不许用计算机，用行列式的性质求 $\\begin{vmatrix} 301 & 9 & 201\\\\ 302 & 8 & 202\\\\ 303 & 7 & 203\\end{vmatrix}$ 的值。"
+     "zh": "不许用计算机，用行列式的性质求 $\\begin{vmatrix} 301 & 9 & 201\\\\ 302 & 8 & 202\\\\ 303 & 7 & 203\\end{vmatrix}$ 的值。",
+     "topic": "determinants",
+     "ch": 14
     }
    ]
   },
@@ -1363,19 +1371,27 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Solve the equation $\\sqrt{3x-2}-\\sqrt{x+3}=1$.",
-     "zh": "解方程式 $\\sqrt{3x-2}-\\sqrt{x+3}=1$。"
+     "zh": "解方程式 $\\sqrt{3x-2}-\\sqrt{x+3}=1$。",
+     "topic": "irrational-equation",
+     "ch": 4
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Given $\\dfrac1\\alpha+\\dfrac1\\beta=\\dfrac{10}{3}$ and $(\\alpha-1)(\\beta-1)=-\\dfrac43$, form the quadratic equation whose roots are $\\alpha$ and $\\beta$.",
-     "zh": "已知 $\\dfrac1\\alpha+\\dfrac1\\beta=\\dfrac{10}{3}$，$(\\alpha-1)(\\beta-1)=-\\dfrac43$，求以 $\\alpha$ 及 $\\beta$ 为根的一元二次方程式。"
+     "zh": "已知 $\\dfrac1\\alpha+\\dfrac1\\beta=\\dfrac{10}{3}$，$(\\alpha-1)(\\beta-1)=-\\dfrac43$，求以 $\\alpha$ 及 $\\beta$ 为根的一元二次方程式。",
+     "topic": "vieta",
+     "ch": 2,
+     "sec": "2.2"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "en": "Given that $x-1$ and $x-2$ are factors of $f(x)=x^3+ax^2+bx+c$ and that $f(x)$ leaves a remainder of $6$ when divided by $x-4$, find $a$, $b$ and $c$.",
-     "zh": "已知 $x-1$ 及 $x-2$ 是 $f(x)=x^3+ax^2+bx+c$ 的因式，$f(x)$ 除以 $x-4$ 时得余数 $6$，求 $a,b,c$ 的值。"
+     "zh": "已知 $x-1$ 及 $x-2$ 是 $f(x)=x^3+ax^2+bx+c$ 的因式，$f(x)$ 除以 $x-4$ 时得余数 $6$，求 $a,b,c$ 的值。",
+     "topic": "factor-theorem",
+     "ch": 3,
+     "sec": "3.3"
     }
    ]
   },
@@ -1664,19 +1680,28 @@
      "label": "(a)(i)",
      "marks": "4%",
      "en": "Two balls are drawn at random from the bag; find the expected number of white balls drawn.",
-     "zh": "从袋子任意取出两个球，求白球个数的期望值。"
+     "zh": "从袋子任意取出两个球，求白球个数的期望值。",
+     "topic": "probability-distribution",
+     "ch": 26,
+     "sec": "26.5"
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "en": "Each red ball scores $2$ marks and each white ball scores $1$ mark. If $5$ balls are drawn, in how many ways can a total of not less than $7$ marks be obtained?",
-     "zh": "设取出红球每个记 $2$ 分、白球每个记 $1$ 分。若从袋中取出 $5$ 个球，总分不少于 $7$ 分的取法有多少种？"
+     "zh": "设取出红球每个记 $2$ 分、白球每个记 $1$ 分。若从袋中取出 $5$ 个球，总分不少于 $7$ 分的取法有多少种？",
+     "topic": "combination",
+     "ch": 19,
+     "sec": "19.6"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "In these two years the ratios of the prices of the three items were the same. Find the total monthly expenses of the stall in $2019$.",
-     "zh": "在这两年，这三项开销的价比相同。求此汉堡档在 $2019$ 年的每月总开销。"
+     "zh": "在这两年，这三项开销的价比相同。求此汉堡档在 $2019$ 年的每月总开销。",
+     "topic": "index-numbers",
+     "ch": 25,
+     "sec": "25.4"
     }
    ],
    "table": {

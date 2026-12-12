@@ -735,7 +735,8 @@
      "textEn": "The quotient becomes $\\dfrac{3\\left(\\sqrt{2x-4}+\\sqrt2\\right)}{2\\left(\\sqrt{3x}+3\\right)}\\to\\dfrac{3\\cdot2\\sqrt2}{2\\cdot6}=\\dfrac{\\sqrt2}{2}=\\dfrac{1}{\\sqrt2}$, option B."
     }
    ],
-   "ch": 21
+   "ch": 21,
+   "sec": "21.1"
   },
   {
    "no": 19,
@@ -1267,25 +1268,37 @@
      "label": "(a)(i)",
      "marks": "1%",
      "zh": "写出 $Q$ 的纬度；",
-     "en": "state the latitude of $Q$;"
+     "en": "state the latitude of $Q$;",
+     "topic": "bearing",
+     "ch": 10,
+     "sec": "10.4"
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "zh": "若 $T$ 位于 $P$ 的正南及 $TP$ 的距离为 $2760$ 海里，求 $T$ 的纬度；",
-     "en": "if $T$ lies due south of $P$ and $TP=2760$ nautical miles, find the latitude of $T$;"
+     "en": "if $T$ lies due south of $P$ and $TP=2760$ nautical miles, find the latitude of $T$;",
+     "topic": "bearing",
+     "ch": 10,
+     "sec": "10.4"
     },
     {
      "label": "(a)(iii)",
      "marks": "2%",
      "zh": "求 $PQ$ 的距离，以海里表示。",
-     "en": "find the distance $PQ$, in nautical miles."
+     "en": "find the distance $PQ$, in nautical miles.",
+     "topic": "bearing",
+     "ch": 10,
+     "sec": "10.4"
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "解三角方程式 $5\\sin^{2}x-13\\sin x\\cos x+4\\cos^{2}x=1$，式中 $0^{\\circ}\\le x<360^{\\circ}$。",
-     "en": "solve the trigonometric equation $5\\sin^{2}x-13\\sin x\\cos x+4\\cos^{2}x=1$ for $0^{\\circ}\\le x<360^{\\circ}$."
+     "en": "solve the trigonometric equation $5\\sin^{2}x-13\\sin x\\cos x+4\\cos^{2}x=1$ for $0^{\\circ}\\le x<360^{\\circ}$.",
+     "topic": "trig-equation",
+     "ch": 11,
+     "sec": "11.4"
     }
    ],
    "figure": {
@@ -1365,19 +1378,28 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "朱先生想从下列的 $5$ 个字母及 $4$ 个数字来组成他个人密码：ROCKY 7083。若此密码必须有 $3$ 个字母及 $3$ 个数字，问能组成多少组可能的密码。",
-     "en": "Mr Zhu wants to form a personal password from the $5$ letters and $4$ digits ROCKY 7083. If the password must contain $3$ letters and $3$ digits, how many possible passwords are there?"
+     "en": "Mr Zhu wants to form a personal password from the $5$ letters and $4$ digits ROCKY 7083. If the password must contain $3$ letters and $3$ digits, how many possible passwords are there?",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "设有一位 $70$ 岁的老人买了一年期的 $200$ 万马币人寿保险，须缴保费 $3$ 万马币。经统计该年龄的老人 $1$ 年平均存活率约为 $99\\%$，则保险公司获利的期望值为何？",
-     "en": "a $70$-year-old man buys a one-year life insurance policy of RM $2$ million and pays a premium of RM $30\\,000$. Statistics show that the one-year survival rate of people of that age is about $99\\%$. What is the insurance company's expected profit?"
+     "en": "a $70$-year-old man buys a one-year life insurance policy of RM $2$ million and pays a premium of RM $30\\,000$. Statistics show that the one-year survival rate of people of that age is about $99\\%$. What is the insurance company's expected profit?",
+     "topic": "probability-distribution",
+     "ch": 26,
+     "sec": "26.5"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "下表所示为某班级学生的身高统计表，求此班级身高的平均差。",
-     "en": "the table below shows the heights of the students in a class; find the mean deviation of the heights."
+     "en": "the table below shows the heights of the students in a class; find the mean deviation of the heights.",
+     "topic": "standard-deviation",
+     "ch": 25,
+     "sec": "25.2"
     }
    ],
    "table": {
@@ -1462,25 +1484,37 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "已知平面上两点 $A(8,2)$ 及 $B(11,3)$，另一点 $C$ 落在直线 $y+x=14$ 上。若 $AC$ 的长度是 $AB$ 长度的两倍，求点 $C$ 的可能坐标。",
-     "en": "two points $A(8,2)$ and $B(11,3)$ are given, and a point $C$ lies on the line $y+x=14$. If $AC$ is twice $AB$, find the possible coordinates of $C$."
+     "en": "two points $A(8,2)$ and $B(11,3)$ are given, and a point $C$ lies on the line $y+x=14$. If $AC$ is twice $AB$, find the possible coordinates of $C$.",
+     "topic": "point-line-distance",
+     "ch": 1,
+     "sec": "1.7"
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "zh": "如图 1 所示，一圆经过点 $A(8,6)$、点 $B$ 及原点 $O$。若 $AB=OB$ 且 $AB\\perp OB$，求此圆的一般方程式；",
-     "en": "figure 1 shows a circle through $A(8,6)$, $B$ and the origin $O$. Given $AB=OB$ and $AB\\perp OB$, find the general equation of the circle;"
+     "en": "figure 1 shows a circle through $A(8,6)$, $B$ and the origin $O$. Given $AB=OB$ and $AB\\perp OB$, find the general equation of the circle;",
+     "topic": "circle-equation",
+     "ch": 16,
+     "sec": "16.2"
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "直线 $l$ 是直线 $OA$ 的垂直平分线，求 $l$ 的方程式；",
-     "en": "the line $l$ is the perpendicular bisector of $OA$; find the equation of $l$;"
+     "en": "the line $l$ is the perpendicular bisector of $OA$; find the equation of $l$;",
+     "topic": "line-equation",
+     "ch": 1,
+     "sec": "1.5"
     },
     {
      "label": "(b)(iii)",
      "marks": "2%",
      "zh": "求点 $B$ 的坐标。",
-     "en": "find the coordinates of $B$."
+     "en": "find the coordinates of $B$.",
+     "topic": "circle-equation",
+     "ch": 16,
+     "sec": "16.2"
     }
    ],
    "figure": {

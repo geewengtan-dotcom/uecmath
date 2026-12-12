@@ -194,19 +194,28 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "求 $y=\\sqrt{-x^{2}+x+2}$ 的定义域与值域。",
-     "en": "Find the domain and range of $y=\\sqrt{-x^{2}+x+2}$."
+     "en": "Find the domain and range of $y=\\sqrt{-x^{2}+x+2}$.",
+     "topic": "function-domain",
+     "ch": 5,
+     "sec": "5.2"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "5 男 4 女中选 4 人打混合双打，求选法数。",
-     "en": "Choose 4 from 5 boys and 4 girls for mixed doubles; find the number of selections."
+     "en": "Choose 4 from 5 boys and 4 girls for mixed doubles; find the number of selections.",
+     "topic": "combination",
+     "ch": 19,
+     "sec": "19.6"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "求三次多项式 $f(x)$。",
-     "en": "Find the cubic polynomial $f(x)$."
+     "en": "Find the cubic polynomial $f(x)$.",
+     "topic": "factor-theorem",
+     "ch": 3,
+     "sec": "3.3"
     }
    ],
    "solution": [
@@ -266,19 +275,25 @@
      "label": "(a)",
      "marks": "5%",
      "zh": "解 $\\sqrt{2x-5}-3\\sqrt{x+1}+7=0$。",
-     "en": "Solve $\\sqrt{2x-5}-3\\sqrt{x+1}+7=0$."
+     "en": "Solve $\\sqrt{2x-5}-3\\sqrt{x+1}+7=0$.",
+     "topic": "irrational-equation",
+     "ch": 4
     },
     {
      "label": "(b)(i)",
      "marks": "3%",
      "zh": "求 $z+i^{5}$。",
-     "en": "Find $z+i^{5}$."
+     "en": "Find $z+i^{5}$.",
+     "topic": "complex",
+     "ch": 34
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "求 $\\dfrac{\\bar z\\,z}{|z|}$。",
-     "en": "Find $\\dfrac{\\bar z\\,z}{|z|}$."
+     "en": "Find $\\dfrac{\\bar z\\,z}{|z|}$.",
+     "topic": "complex",
+     "ch": 34
     }
    ],
    "solution": [
@@ -338,25 +353,37 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "解 $2^{\\log_{3}x}=\\dfrac14$。",
-     "en": "Solve $2^{\\log_{3}x}=\\dfrac14$."
+     "en": "Solve $2^{\\log_{3}x}=\\dfrac14$.",
+     "topic": "log-equation",
+     "ch": 12,
+     "sec": "12.3"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "解 $\\dfrac{x^{2}-4x+1}{3x^{2}-7x+2}\\le1$。",
-     "en": "Solve $\\dfrac{x^{2}-4x+1}{3x^{2}-7x+2}\\le1$."
+     "en": "Solve $\\dfrac{x^{2}-4x+1}{3x^{2}-7x+2}\\le1$.",
+     "topic": "rational-inequality",
+     "ch": 6,
+     "sec": "6.3"
     },
     {
      "label": "(c)(i)",
      "marks": "2%",
      "zh": "求恰有 2 次击中目标的概率。",
-     "en": "Find the probability of exactly 2 hits."
+     "en": "Find the probability of exactly 2 hits.",
+     "topic": "binomial-distribution",
+     "ch": 26,
+     "sec": "26.6"
     },
     {
      "label": "(c)(ii)",
      "marks": "3%",
      "zh": "求 3 次连续击中、另 2 次未中的概率。",
-     "en": "Find the probability of 3 consecutive hits and 2 misses."
+     "en": "Find the probability of 3 consecutive hits and 2 misses.",
+     "topic": "binomial-distribution",
+     "ch": 26,
+     "sec": "26.6"
     }
    ],
    "solution": [
@@ -416,19 +443,26 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "用数学归纳法证明上述等式。",
-     "en": "Prove the given identity by mathematical induction."
+     "en": "Prove the given identity by mathematical induction.",
+     "topic": "mathematical-induction",
+     "ch": 31,
+     "sec": "31.1"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "检验由此得出 $\\therefore\\sim p$ 的推理是否有效。",
-     "en": "Test whether the resulting argument $\\therefore\\sim p$ is valid."
+     "en": "Test whether the resulting argument $\\therefore\\sim p$ is valid.",
+     "topic": "logic",
+     "ch": 7
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "求 $|\\underline a|$。",
-     "en": "Find $|\\underline a|$."
+     "en": "Find $|\\underline a|$.",
+     "topic": "vectors",
+     "ch": 17
     }
    ],
    "solution": [
@@ -500,19 +534,28 @@
      "label": "(a)(i)",
      "marks": "2%",
      "zh": "证明 $pq=-1$。",
-     "en": "Prove $pq=-1$."
+     "en": "Prove $pq=-1$.",
+     "topic": "parabola",
+     "ch": 33,
+     "sec": "33.3"
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "zh": "证明 M、O、Q 三点共线。",
-     "en": "Prove M, O, Q are collinear."
+     "en": "Prove M, O, Q are collinear.",
+     "topic": "parabola",
+     "ch": 33,
+     "sec": "33.3"
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "求过 $(1,2)$ 且与椭圆 $5x^{2}+y^{2}=5$ 相切的切线方程式。",
-     "en": "Find the tangents to $5x^{2}+y^{2}=5$ through $(1,2)$."
+     "en": "Find the tangents to $5x^{2}+y^{2}=5$ through $(1,2)$.",
+     "topic": "ellipse",
+     "ch": 33,
+     "sec": "33.4"
     }
    ],
    "solution": [
@@ -565,7 +608,8 @@
      "textEn": "The tangents are $x+4y=9$ and $x=1$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 33
   },
   {
    "no": 8,
@@ -584,19 +628,28 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "求圆在平移前的原方程式（一般式）。",
-     "en": "Find the original equation of the circle (general form)."
+     "en": "Find the original equation of the circle (general form).",
+     "topic": "translation-of-axes",
+     "ch": 32,
+     "sec": "32.1"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "求 $k$ 的值。",
-     "en": "Find $k$."
+     "en": "Find $k$.",
+     "topic": "translation-of-axes",
+     "ch": 32,
+     "sec": "32.1"
     },
     {
      "label": "(c)",
      "marks": "5%",
      "zh": "证明 R 的轨迹为 $4(xy-c^{2})(x^{2}+y^{2})=l^{2}xy$。",
-     "en": "Prove the locus of R is $4(xy-c^{2})(x^{2}+y^{2})=l^{2}xy$."
+     "en": "Prove the locus of R is $4(xy-c^{2})(x^{2}+y^{2})=l^{2}xy$.",
+     "topic": "locus",
+     "ch": 16,
+     "sec": "16.1"
     }
    ],
    "solution": [
@@ -873,8 +926,7 @@
     }
    ],
    "status": "checked",
-   "ch": 28,
-   "sec": "28.6"
+   "ch": 28
   },
   {
    "no": 11,
@@ -899,25 +951,37 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "求 $\\lim\\limits_{x\\to0}\\dfrac{6x\\cot^{2}4x}{\\operatorname{cosec}8x}$。",
-     "en": "Find $\\lim\\limits_{x\\to0}\\dfrac{6x\\cot^{2}4x}{\\operatorname{cosec}8x}$."
+     "en": "Find $\\lim\\limits_{x\\to0}\\dfrac{6x\\cot^{2}4x}{\\operatorname{cosec}8x}$.",
+     "topic": "limit",
+     "ch": 21,
+     "sec": "21.1"
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "zh": "求 $\\sin\\theta$（以 $\\phi$ 表示）。",
-     "en": "Find $\\sin\\theta$ in terms of $\\phi$."
+     "en": "Find $\\sin\\theta$ in terms of $\\phi$.",
+     "topic": "stationary-points",
+     "ch": 22,
+     "sec": "22.7"
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "证明 $3V=\\pi R^{3}\\sin^{2}\\theta\\cos\\theta$。",
-     "en": "Prove $3V=\\pi R^{3}\\sin^{2}\\theta\\cos\\theta$."
+     "en": "Prove $3V=\\pi R^{3}\\sin^{2}\\theta\\cos\\theta$.",
+     "topic": "stationary-points",
+     "ch": 22,
+     "sec": "22.7"
     },
     {
      "label": "(b)(iii)",
      "marks": "3%",
      "zh": "当 $\\dfrac{dV}{d\\theta}=0$ 时求 $\\tan\\theta$ 的正值。",
-     "en": "Find the positive $\\tan\\theta$ when $\\dfrac{dV}{d\\theta}=0$."
+     "en": "Find the positive $\\tan\\theta$ when $\\dfrac{dV}{d\\theta}=0$.",
+     "topic": "stationary-points",
+     "ch": 22,
+     "sec": "22.7"
     }
    ],
    "solution": [

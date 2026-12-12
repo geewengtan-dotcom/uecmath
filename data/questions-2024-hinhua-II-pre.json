@@ -144,7 +144,8 @@
     "body": "$f(x)+f(-x)=2\\left(ax^{2024}+\\dfrac{b}{\\cos x}\\right)+6$，把 $x=2$、$f(-2)=0$ 代进去：$f(2)+0=2(-5)+6=-4$，一步到底。",
     "bodyEn": "$f(x)+f(-x)=2\\left(ax^{2024}+\\frac{b}{\\cos x}\\right)+6$; at $x=2$ with $f(-2)=0$ this gives $f(2)=-4$ at once."
    },
-   "ch": 5
+   "ch": 5,
+   "sec": "5.3"
   },
   {
    "no": 4,
@@ -189,7 +190,8 @@
     "titleEn": "use the sum of the roots",
     "body": "四根之和为 $5$。若 $1$ 也是根，则 $-i+i+0+5$ 之外还要挤进 $1$，和就超过 $5$——即 $1$ 必然不是根，连除法都省了。",
     "bodyEn": "The four roots sum to $5$. With $i,-i,0,5$ already giving $5$, adding $1$ would break the sum, so $1$ cannot be a root."
-   }
+   },
+   "ch": 34
   },
   {
    "no": 5,
@@ -496,7 +498,9 @@
      "text": "$\\boxed{-3m}$（A）。",
      "textEn": "$\\boxed{-3m}$ (A)."
     }
-   ]
+   ],
+   "ch": 11,
+   "sec": "11.2"
   },
   {
    "no": 12,
@@ -1102,19 +1106,28 @@
      "label": "(a)",
      "marks": "3%",
      "en": "A polynomial $f(x)$ leaves remainders $20x-6$ and $32x-30$ when divided by $x^{2}-3x+2$ and $x^{2}-5x+6$ respectively. Find the remainder when $f(x)$ is divided by $(x-1)(x-2)(x-3)$.",
-     "zh": "一多项式 $f(x)$ 除以 $x^{2}-3x+2$、$x^{2}-5x+6$ 分别得余式 $20x-6$、$32x-30$，求 $f(x)$ 除以 $(x-1)(x-2)(x-3)$ 的余式。"
+     "zh": "一多项式 $f(x)$ 除以 $x^{2}-3x+2$、$x^{2}-5x+6$ 分别得余式 $20x-6$、$32x-30$，求 $f(x)$ 除以 $(x-1)(x-2)(x-3)$ 的余式。",
+     "topic": "remainder-theorem",
+     "ch": 3,
+     "sec": "3.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Paper 2 offers four groups of questions — groups A, B, C, D with $2,4,2,4$ questions respectively. Each group must be answered at least once and at most twice, and $6$ questions are answered in all. Order is irrelevant: how many different ways are there to choose?",
-     "zh": "高级数学(II) 试卷二作答有四组：甲、乙、丙、丁，各组分别有 $2$ 题、$4$ 题、$2$ 题、$4$ 题，规定每组至少作答一题，至多作答两题，共作答 $6$ 题，若不考虑作答顺序，问共有几种不同的选答方式？"
+     "zh": "高级数学(II) 试卷二作答有四组：甲、乙、丙、丁，各组分别有 $2$ 题、$4$ 题、$2$ 题、$4$ 题，规定每组至少作答一题，至多作答两题，共作答 $6$ 题，若不考虑作答顺序，问共有几种不同的选答方式？",
+     "topic": "combination",
+     "ch": 19,
+     "sec": "19.6"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "en": "The interior angles of a convex $n$-gon form an arithmetic progression whose smallest angle is $120^{\\circ}$ and common difference $5^{\\circ}$. Find $n$.",
-     "zh": "一凸 $n$ 边形的内角成等差数列，其中最小内角为 $120^{\\circ}$，公差为 $5^{\\circ}$，求 $n$ 的值。"
+     "zh": "一凸 $n$ 边形的内角成等差数列，其中最小内角为 $120^{\\circ}$，公差为 $5^{\\circ}$，求 $n$ 的值。",
+     "topic": "arithmetic-series",
+     "ch": 13,
+     "sec": "13.2"
     }
    ],
    "issue": "(b) 官方给了两个答案：若理解为试卷二只作 6 题（每题组至少 1、至多 2），是 $352$ 种；若不作题数限制（每组 1–2 题自由组合），是 $900$ 种。本站按「共作 6 题」计，取 $352$。",
@@ -1247,19 +1260,28 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Two adjacent vertices of a rectangle $ABCD$ are the foci of the ellipse $\\dfrac{x^{2}}{36}+\\dfrac{y^{2}}{27}=1$, and the other two vertices lie on the ellipse. Find the area of $ABCD$.",
-     "zh": "矩形 $ABCD$ 的两个相邻顶点是椭圆 $\\dfrac{x^{2}}{36}+\\dfrac{y^{2}}{27}=1$ 的两个焦点，另两个顶点则落在椭圆上，求矩形 $ABCD$ 的面积。"
+     "zh": "矩形 $ABCD$ 的两个相邻顶点是椭圆 $\\dfrac{x^{2}}{36}+\\dfrac{y^{2}}{27}=1$ 的两个焦点，另两个顶点则落在椭圆上，求矩形 $ABCD$ 的面积。",
+     "topic": "ellipse",
+     "ch": 33,
+     "sec": "33.4"
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "en": "Circle $C_{1}$ has parametric equations $x=2+3\\cos\\theta$, $y=-4+3\\sin\\theta$; circle $C_{2}$ has polar equation $r(r-4\\cos\\theta)+3=0$. Convert both to Cartesian form.",
-     "zh": "圆 $C_{1}$ 的参数方程式为 $x=2+3\\cos\\theta$，$y=-4+3\\sin\\theta$，$\\theta$ 为参数；另一圆 $C_{2}$ 的极坐标方程式为 $r(r-4\\cos\\theta)+3=0$，请将两圆 $C_{1},C_{2}$ 各化为普通方程式。"
+     "zh": "圆 $C_{1}$ 的参数方程式为 $x=2+3\\cos\\theta$，$y=-4+3\\sin\\theta$，$\\theta$ 为参数；另一圆 $C_{2}$ 的极坐标方程式为 $r(r-4\\cos\\theta)+3=0$，请将两圆 $C_{1},C_{2}$ 各化为普通方程式。",
+     "topic": "two-circles",
+     "ch": 16,
+     "sec": "16.5"
     },
     {
      "label": "(b)(ii)",
      "marks": "4%",
      "en": "Determine the positional relationship of $C_{1}$ and $C_{2}$.",
-     "zh": "请判断两圆 $C_{1},C_{2}$ 的位置关系。"
+     "zh": "请判断两圆 $C_{1},C_{2}$ 的位置关系。",
+     "topic": "two-circles",
+     "ch": 16,
+     "sec": "16.5"
     }
    ],
    "hint": "(a) 焦点 $(\\pm3,0)$ 就是矩形的一边，故矩形宽 $6$；另两个顶点在椭圆上，横坐标必为 $\\pm3$，代回求纵坐标。(b)(i) 参数方程消 $\\theta$：$\\left(\\frac{x-2}{3}\\right)^{2}+\\left(\\frac{y+4}{3}\\right)^{2}=1$；极坐标方程用 $r^{2}=x^{2}+y^{2}$、$r\\cos\\theta=x$ 展开。(ii) 比较圆心距与 $r_{1}+r_{2}$。",
@@ -1320,19 +1342,28 @@
      "label": "(a)",
      "marks": "3%",
      "en": "The foci of an ellipse are $F_{1},F_{2}$ and the ends of its minor axis are $A,B$. If $\\triangle AF_{1}F_{2}$ is an equilateral triangle of side $4$, find the latus rectum of the ellipse.",
-     "zh": "一椭圆的两个焦点为 $F_{1},F_{2}$，短轴的顶点是 $A,B$。若 $\\triangle AF_{1}F_{2}$ 是一个边长为 $4$ 的等边三角形，求此椭圆的正焦弦长。"
+     "zh": "一椭圆的两个焦点为 $F_{1},F_{2}$，短轴的顶点是 $A,B$。若 $\\triangle AF_{1}F_{2}$ 是一个边长为 $4$ 的等边三角形，求此椭圆的正焦弦长。",
+     "topic": "ellipse",
+     "ch": 33,
+     "sec": "33.4"
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "en": "A hyperbola has asymptotes $y=\\pm\\dfrac x2$ and passes through $(-5,2)$. Find its equation.",
-     "zh": "已知双曲线的渐近线是 $y=\\pm\\dfrac12x$ 且此双曲线经过点 $(-5,2)$，求此双曲线方程式。"
+     "zh": "已知双曲线的渐近线是 $y=\\pm\\dfrac12x$ 且此双曲线经过点 $(-5,2)$，求此双曲线方程式。",
+     "topic": "hyperbola",
+     "ch": 33,
+     "sec": "33.5"
     },
     {
      "label": "(b)(ii)",
      "marks": "5%",
      "en": "Using the result above, find the tangent(s) to this hyperbola parallel to the line $2x+y=5$.",
-     "zh": "根据上述结果，此双曲线的切线平行于直线 $2x+y=5$，求此切线方程式。"
+     "zh": "根据上述结果，此双曲线的切线平行于直线 $2x+y=5$，求此切线方程式。",
+     "topic": "hyperbola",
+     "ch": 33,
+     "sec": "33.5"
     }
    ],
    "hint": "(a) 等边三角形边长 $4$ 即 $2c=4$，另两边也是 $4$，所以 $a=2b$ 之类的关系要靠 $|AF_{1}|=4$ 与 $c=2$ 联立：$a^{2}=b^{2}+c^{2}$。(b)(i) 渐近线 $y=\\pm\\frac x2$ 说明方程形如 $x^{2}-4y^{2}=k$，代点定 $k$。(ii) 切线平行 $2x+y=5$ 即斜率 $-2$，设 $y=-2x+c$ 代入，用判别式为零定 $c$。",
@@ -1374,7 +1405,8 @@
      "text": "$y=-2x\\pm\\dfrac{3\\sqrt{15}}{2}$。",
      "textEn": "Hence $c=\\pm\\dfrac{3\\sqrt{15}}{2}$ and the tangents are $y=-2x\\pm\\dfrac{3\\sqrt{15}}{2}$."
     }
-   ]
+   ],
+   "ch": 33
   },
   {
    "no": 27,
@@ -1393,19 +1425,22 @@
      "label": "(a)",
      "marks": "4%",
      "en": "A cubic function $f(x)$ has a maximum value $5$ at $x=-1$ and a minimum value $-27$ at $x=3$. Find $f(x)$.",
-     "zh": "已知三次函数 $f(x)$ 在 $x=-1$ 时有极大值 $5$，在 $x=3$ 时有极小值 $-27$，求 $f(x)$。"
+     "zh": "已知三次函数 $f(x)$ 在 $x=-1$ 时有极大值 $5$，在 $x=3$ 时有极小值 $-27$，求 $f(x)$。",
+     "ch": 23
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Find the equation of the curve that passes through the origin and whose tangent at any point has gradient $e^{2x+2y}$.",
-     "zh": "求一曲线方程，已知此曲线通过原点，且任意一点处的切线斜率为 $e^{2x+2y}$。"
+     "zh": "求一曲线方程，已知此曲线通过原点，且任意一点处的切线斜率为 $e^{2x+2y}$。",
+     "ch": 23
     },
     {
      "label": "(c)",
      "marks": "3%",
      "en": "Evaluate $\\displaystyle\\int_{\\pi/4}^{\\pi/3}\\frac{1}{\\sin^{2}x\\sqrt{\\cot x}}\\,dx$.",
-     "zh": "计算 $\\displaystyle\\int_{\\pi/4}^{\\pi/3}\\frac{1}{\\sin^{2}x\\sqrt{\\cot x}}\\,dx$。"
+     "zh": "计算 $\\displaystyle\\int_{\\pi/4}^{\\pi/3}\\frac{1}{\\sin^{2}x\\sqrt{\\cot x}}\\,dx$。",
+     "ch": 23
     }
    ],
    "hint": "(a) 极值点给出 $f'(-1)=f'(3)=0$，设 $f'(x)=a(x+1)(x-3)$ 积分，再用两个极值定 $a$ 与常数。(b) 分离变量：$e^{-2y}dy=e^{2x}dx$，两边积分后用「过原点」定常数。(c) 令 $u=\\cot x$，$du=-\\csc^{2}x\\,dx$，注意 $\\frac{1}{\\sin^{2}x}=\\csc^{2}x$ 正好被 $du$ 吃掉。",
@@ -1459,7 +1494,8 @@
      "text": "$=2\\left(1-\\dfrac{1}{\\sqrt[4]{3}}\\right)\\approx\\boxed{0.480}$。",
      "textEn": "$=2\\left(1-\\frac{1}{\\sqrt[4]{3}}\\right)\\approx\\boxed{0.480}$."
     }
-   ]
+   ],
+   "ch": 23
   },
   {
    "no": 28,
@@ -1644,25 +1680,37 @@
      "label": "(a)(i)",
      "marks": "2%",
      "en": "A particle moves in a straight line; it passes $O$ with speed $9$ m/s, and $t$ seconds later its acceleration is $(6-6t)$ m/s$^{2}$. Find its speed at time $t$.",
-     "zh": "一物体作直线运动，其过 $O$ 点时的速度为 $9$ m/s，过点 $O$ 后经过时间 $t$ 秒的加速度为 $(6-6t)$ m/s$^{2}$。求此物体在时间 $t$ 秒的速度。"
+     "zh": "一物体作直线运动，其过 $O$ 点时的速度为 $9$ m/s，过点 $O$ 后经过时间 $t$ 秒的加速度为 $(6-6t)$ m/s$^{2}$。求此物体在时间 $t$ 秒的速度。",
+     "topic": "rectilinear-motion",
+     "ch": 24,
+     "sec": "24.5"
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "en": "Find the time at which the particle is instantaneously at rest.",
-     "zh": "求物体瞬时静止时的时间。"
+     "zh": "求物体瞬时静止时的时间。",
+     "topic": "rectilinear-motion",
+     "ch": 24,
+     "sec": "24.5"
     },
     {
      "label": "(a)(iii)",
      "marks": "3%",
      "en": "Find the total distance travelled from $t=0$ to $t=4$ seconds.",
-     "zh": "求 $0$ 到 $4$ 秒间此物体所经过的总路程。"
+     "zh": "求 $0$ 到 $4$ 秒间此物体所经过的总路程。",
+     "topic": "rectilinear-motion",
+     "ch": 24,
+     "sec": "24.5"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Given $f(x)=\\begin{cases}\\dfrac{x^{2}-6x+9}{x-3},&x>3\\\\[2pt]1,&x=3\\\\[2pt]\\dfrac13x-1,&x<3\\end{cases}$, (i) find $\\lim\\limits_{x\\to3}f(x)$; (ii) decide whether $f$ is continuous at $x=3$.",
-     "zh": "已知函数 $f(x)=\\begin{cases}\\dfrac{x^{2}-6x+9}{x-3},&x>3\\\\[2pt]1,&x=3\\\\[2pt]\\dfrac13x-1,&x<3\\end{cases}$，(i) 求 $\\lim\\limits_{x\\to3}f(x)$；(ii) 试判断 $f(x)$ 在点 $x=3$ 处是否连续？"
+     "zh": "已知函数 $f(x)=\\begin{cases}\\dfrac{x^{2}-6x+9}{x-3},&x>3\\\\[2pt]1,&x=3\\\\[2pt]\\dfrac13x-1,&x<3\\end{cases}$，(i) 求 $\\lim\\limits_{x\\to3}f(x)$；(ii) 试判断 $f(x)$ 在点 $x=3$ 处是否连续？",
+     "topic": "continuity",
+     "ch": 21,
+     "sec": "21.4"
     }
    ],
    "hint": "(a) 加速度积分得速度，用 $v(0)=9$ 定常数；静止即 $v=0$；总路程要把 $t=3$ 前后的位移分段取绝对值再相加。(b) 先分别求左右极限，再与 $f(3)=1$ 比较——极限存在但不等于函数值，所以不连续。",

@@ -298,7 +298,8 @@
      "text": "$\\sec^{2}\\alpha=1+\\dfrac{4}{3}=\\dfrac{7}{3}$，选 C。",
      "textEn": "$\\sec^{2}\\alpha=1+\\dfrac{4}{3}=\\dfrac{7}{3}$, option C."
     }
-   ]
+   ],
+   "ch": 9
   },
   {
    "no": 7,
@@ -646,7 +647,9 @@
      "text": "解得 $x\\le-1$ 或 $2<x\\le\\dfrac{11}{3}$，选 D。",
      "textEn": "So $x\\le-1$ or $2<x\\le\\dfrac{11}{3}$, option D."
     }
-   ]
+   ],
+   "ch": 6,
+   "sec": "6.3"
   },
   {
    "no": 14,
@@ -802,7 +805,9 @@
      "text": "$0.9957\\times2\\pi R<2\\pi R$，小明路程较短，故小明先抵达，选 B。",
      "textEn": "Xiao Ming's route is shorter, so he arrives first, option B."
     }
-   ]
+   ],
+   "ch": 10,
+   "sec": "10.4"
   },
   {
    "no": 17,
@@ -901,8 +906,8 @@
      "textEn": "The left side equals $-2$ at $(-1,-1)$, so strictly the point is not on the curve (it would be if the right side were $-2$). The required gradient is still $1$, so B."
     }
    ],
-   "ch": 28,
-   "sec": "28.1"
+   "ch": 22,
+   "sec": "22.5"
   },
   {
    "no": 19,
@@ -1084,7 +1089,8 @@
      "textEn": "$x=-2$: $3=\\sqrt{4}+1=3$, so $x=-2$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 4
   },
   {
    "no": 3,
@@ -1333,19 +1339,28 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "若方程式 $x^{2}-2(3k+1)x+7(2k+3)=0$ 有两个等根，求 $k$ 的值。",
-     "en": "If $x^{2}-2(3k+1)x+7(2k+3)=0$ has two equal roots, find $k$."
+     "en": "If $x^{2}-2(3k+1)x+7(2k+3)=0$ has two equal roots, find $k$.",
+     "topic": "discriminant",
+     "ch": 2,
+     "sec": "2.1"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "若 $(1,1+p)$、$(3,1+2p)$ 及 $(2p,2p+2)$ 三点共线，求 $p$ 的可能值。",
-     "en": "If $(1,1+p)$, $(3,1+2p)$ and $(2p,2p+2)$ are collinear, find the possible values of $p$."
+     "en": "If $(1,1+p)$, $(3,1+2p)$ and $(2p,2p+2)$ are collinear, find the possible values of $p$.",
+     "topic": "collinear",
+     "ch": 1,
+     "sec": "1.1"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "解对数方程式 $\\log_{2}x+1-6\\log_{x}2=0$。",
-     "en": "Solve $\\log_{2}x+1-6\\log_{x}2=0$."
+     "en": "Solve $\\log_{2}x+1-6\\log_{x}2=0$.",
+     "topic": "log-equation",
+     "ch": 12,
+     "sec": "12.3"
     }
    ]
   },
@@ -1412,13 +1427,19 @@
      "label": "(a)",
      "marks": "6%",
      "zh": "已知点 $A(a,-2)$ 到圆 $x^{2}+y^{2}+2x-4y-4=0$ 的最长距离是 $6$ 单位。求 $a$ 的可能值。",
-     "en": "The greatest distance from $A(a,-2)$ to the circle $x^{2}+y^{2}+2x-4y-4=0$ is $6$ units. Find the possible values of $a$."
+     "en": "The greatest distance from $A(a,-2)$ to the circle $x^{2}+y^{2}+2x-4y-4=0$ is $6$ units. Find the possible values of $a$.",
+     "topic": "circle-distance",
+     "ch": 16,
+     "sec": "16.4"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "解 $2\\sin2x-2(\\sin x+\\cos x)+1=0$，$0^{\\circ}\\le x\\le360^{\\circ}$。",
-     "en": "Solve $2\\sin2x-2(\\sin x+\\cos x)+1=0$ for $0^{\\circ}\\le x\\le360^{\\circ}$."
+     "en": "Solve $2\\sin2x-2(\\sin x+\\cos x)+1=0$ for $0^{\\circ}\\le x\\le360^{\\circ}$.",
+     "topic": "trig-equation",
+     "ch": 11,
+     "sec": "11.4"
     }
    ]
   },
@@ -1591,13 +1612,17 @@
         "2"
        ]
       ]
-     }
+     },
+     "ch": 25,
+     "sec": "25.4"
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "zh": "若三种食品的物价指数是 $121$，求 $d$ 的值。",
-     "en": "If the price index of the three foods is $121$, find $d$."
+     "en": "If the price index of the three foods is $121$, find $d$.",
+     "ch": 25,
+     "sec": "25.4"
     },
     {
      "label": "(b)(i)",
@@ -1633,15 +1658,21 @@
         "5"
        ]
       ]
-     }
+     },
+     "ch": 25,
+     "sec": "25.4"
     },
     {
      "label": "(b)(ii)",
      "marks": "3%",
      "zh": "承上表，用公式求中位数。（所有答案准确至两位小数）",
-     "en": "Hence find the median using the formula (answers to 2 decimal places)."
+     "en": "Hence find the median using the formula (answers to 2 decimal places).",
+     "ch": 25,
+     "sec": "25.4"
     }
-   ]
+   ],
+   "ch": 25,
+   "sec": "25.4"
   },
   {
    "no": 11,

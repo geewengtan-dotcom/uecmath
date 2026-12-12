@@ -46,7 +46,9 @@
      "text": "对定义域内的一切 $x$ 都有 $f(-x)=f(x)$，故 $f$ 为偶函数，选 B。",
      "textEn": "Since $f(-x)=f(x)$ for all $x$ in the domain, $f$ is even, option B."
     }
-   ]
+   ],
+   "ch": 5,
+   "sec": "5.3"
   },
   {
    "no": 2,
@@ -294,7 +296,9 @@
      "text": "又须 $4+x\\ge0\\Rightarrow x\\ge-4$；合并得 $-4\\le x<21$，选 B。",
      "textEn": "Also $x\\ge-4$, so $-4\\le x<21$, option B."
     }
-   ]
+   ],
+   "ch": 6,
+   "sec": "6.4"
   },
   {
    "no": 7,
@@ -700,7 +704,9 @@
      "text": "$y'=-\\sqrt{2}\\cdot\\dfrac{\\sqrt{2}}{2}+(-\\sqrt{2})\\cdot\\dfrac{\\sqrt{2}}{2}=-1-1=-2$，故新坐标为 $(0,-2)$，选 C。",
      "textEn": "$y'=-1-1=-2$, so the new coordinates are $(0,-2)$, option C."
     }
-   ]
+   ],
+   "ch": 32,
+   "sec": "32.2"
   },
   {
    "no": 15,
@@ -1157,19 +1163,28 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "求方程式 $\\sin\\left(x+\\dfrac{\\pi}{6}\\right)=\\cos x\\tan\\dfrac{\\pi}{6}$ 的一般解。",
-     "en": "Find the general solution of $\\sin\\left(x+\\dfrac{\\pi}{6}\\right)=\\cos x\\tan\\dfrac{\\pi}{6}$."
+     "en": "Find the general solution of $\\sin\\left(x+\\dfrac{\\pi}{6}\\right)=\\cos x\\tan\\dfrac{\\pi}{6}$.",
+     "topic": "trig-equation",
+     "ch": 11,
+     "sec": "11.4"
     },
     {
      "label": "(b)(i)",
      "marks": "3%",
      "zh": "已知在 $\\triangle ABC$ 中，$\\left(\\sin B+\\sin C\\right)\\left(\\sin B-\\sin C\\right)=\\sin A\\left(\\sin A+\\sin C\\right)$。求 $\\angle B$。",
-     "en": "In $\\triangle ABC$, $\\left(\\sin B+\\sin C\\right)\\left(\\sin B-\\sin C\\right)=\\sin A\\left(\\sin A+\\sin C\\right)$. Find $\\angle B$."
+     "en": "In $\\triangle ABC$, $\\left(\\sin B+\\sin C\\right)\\left(\\sin B-\\sin C\\right)=\\sin A\\left(\\sin A+\\sin C\\right)$. Find $\\angle B$.",
+     "topic": "cosine-rule",
+     "ch": 10,
+     "sec": "10.2"
     },
     {
      "label": "(b)(ii)",
      "marks": "4%",
      "zh": "当 $b=4$ 时，证明 $\\triangle ABC$ 的面积为 $\\dfrac{8\\sqrt{3}}{3}\\left[\\cos(A-C)-\\dfrac{1}{2}\\right]$。据此，求 $\\triangle ABC$ 的最大面积。",
-     "en": "When $b=4$, prove that the area of $\\triangle ABC$ is $\\dfrac{8\\sqrt{3}}{3}\\left[\\cos(A-C)-\\dfrac{1}{2}\\right]$. Hence find the greatest area of $\\triangle ABC$."
+     "en": "When $b=4$, prove that the area of $\\triangle ABC$ is $\\dfrac{8\\sqrt{3}}{3}\\left[\\cos(A-C)-\\dfrac{1}{2}\\right]$. Hence find the greatest area of $\\triangle ABC$.",
+     "topic": "triangle-area",
+     "ch": 10,
+     "sec": "10.3"
     }
    ]
   },
@@ -1399,19 +1414,26 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "求 $\\displaystyle\\sum_{k=1}^{10}\\left(k^{2}-5k-6\\right)$。",
-     "en": "Evaluate $\\displaystyle\\sum_{k=1}^{10}\\left(k^{2}-5k-6\\right)$."
+     "en": "Evaluate $\\displaystyle\\sum_{k=1}^{10}\\left(k^{2}-5k-6\\right)$.",
+     "topic": "special-series",
+     "ch": 13,
+     "sec": "13.5"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "解方程式 $z^{2}-2z=\\sqrt{3}i$。",
-     "en": "Solve $z^{2}-2z=\\sqrt{3}i$."
+     "en": "Solve $z^{2}-2z=\\sqrt{3}i$.",
+     "topic": "complex",
+     "ch": 34
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "写出 $\\sqrt{1+x}$ 二项展开式中的前四项。据此，求 $\\sqrt{17}$ 的近似值。（答案准确至小数四位）",
-     "en": "Write down the first four terms of the expansion of $\\sqrt{1+x}$. Hence find $\\sqrt{17}$ to 4 decimal places."
+     "en": "Write down the first four terms of the expansion of $\\sqrt{1+x}$. Hence find $\\sqrt{17}$ to 4 decimal places.",
+     "topic": "binomial",
+     "ch": 20
     }
    ]
   },
@@ -1466,13 +1488,18 @@
      "label": "(a)",
      "marks": "6%",
      "zh": "用数学归纳法证明 $2^{n}\\ge2n$，$n\\in\\mathbb{N}$ 且 $n\\ge2$。",
-     "en": "Use mathematical induction to prove $2^{n}\\ge2n$ for integers $n\\ge2$."
+     "en": "Use mathematical induction to prove $2^{n}\\ge2n$ for integers $n\\ge2$.",
+     "topic": "mathematical-induction",
+     "ch": 31,
+     "sec": "31.1"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "设 $p$、$q$、$r$ 为命题。作复合命题 $(\\sim p\\vee q)\\to(q\\vee r)$ 的真值表，并判断它是否为一重言式。",
-     "en": "Let $p$, $q$, $r$ be statements. Construct the truth table of $(\\sim p\\vee q)\\to(q\\vee r)$ and decide whether it is a tautology."
+     "en": "Let $p$, $q$, $r$ be statements. Construct the truth table of $(\\sim p\\vee q)\\to(q\\vee r)$ and decide whether it is a tautology.",
+     "topic": "logic",
+     "ch": 7
     }
    ],
    "table": {
@@ -1612,13 +1639,19 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "以 $(2,-3)$ 为新原点，将坐标轴平移。求曲线 $x^{2}-xy-2y^{2}+x-2y-1=0$ 在新坐标系 $x'O'y'$ 下的新方程式。",
-     "en": "With $(2,-3)$ as the new origin, translate the axes and find the equation of $x^{2}-xy-2y^{2}+x-2y-1=0$ in the new system $x'O'y'$."
+     "en": "With $(2,-3)$ as the new origin, translate the axes and find the equation of $x^{2}-xy-2y^{2}+x-2y-1=0$ in the new system $x'O'y'$.",
+     "topic": "translation-of-axes",
+     "ch": 32,
+     "sec": "32.1"
     },
     {
      "label": "(b)",
      "marks": "6%",
      "zh": "求所有经过点 $P(-12,15)$ 的抛物线 $x^{2}=4y$ 的法线方程式。",
-     "en": "Find the equations of all normals to the parabola $x^{2}=4y$ that pass through $P(-12,15)$."
+     "en": "Find the equations of all normals to the parabola $x^{2}=4y$ that pass through $P(-12,15)$.",
+     "topic": "parabola",
+     "ch": 33,
+     "sec": "33.3"
     }
    ]
   },
@@ -1679,19 +1712,28 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "已知 $F$、$F'$ 是椭圆 $\\dfrac{x^{2}}{9}+\\dfrac{y^{2}}{4}=1$ 的焦点，点 $P$ 是椭圆上的任意点。证明 $PF+PF'=6$。",
-     "en": "$F$ and $F'$ are the foci of $\\dfrac{x^{2}}{9}+\\dfrac{y^{2}}{4}=1$ and $P$ is any point on the ellipse. Prove that $PF+PF'=6$."
+     "en": "$F$ and $F'$ are the foci of $\\dfrac{x^{2}}{9}+\\dfrac{y^{2}}{4}=1$ and $P$ is any point on the ellipse. Prove that $PF+PF'=6$.",
+     "topic": "ellipse",
+     "ch": 33,
+     "sec": "33.4"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "已知圆 $x^{2}+y^{2}-6x+8y-56=0$ 与另一圆 $x^{2}+y^{2}-2ax+16y+48+a^{2}=0$ 外切，求 $a$ 的值。",
-     "en": "The circle $x^{2}+y^{2}-6x+8y-56=0$ is externally tangent to $x^{2}+y^{2}-2ax+16y+48+a^{2}=0$. Find $a$."
+     "en": "The circle $x^{2}+y^{2}-6x+8y-56=0$ is externally tangent to $x^{2}+y^{2}-2ax+16y+48+a^{2}=0$. Find $a$.",
+     "topic": "orthogonal-circles",
+     "ch": 16,
+     "sec": "16.5"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "求与 $\\dfrac{(x-1)^{2}}{9}-\\dfrac{(y+3)^{2}}{16}=1$ 有相同渐近线且通过 $(7,-7)$ 的双曲线方程式。",
-     "en": "Find the hyperbola with the same asymptotes as $\\dfrac{(x-1)^{2}}{9}-\\dfrac{(y+3)^{2}}{16}=1$ that passes through $(7,-7)$."
+     "en": "Find the hyperbola with the same asymptotes as $\\dfrac{(x-1)^{2}}{9}-\\dfrac{(y+3)^{2}}{16}=1$ that passes through $(7,-7)$.",
+     "topic": "hyperbola",
+     "ch": 33,
+     "sec": "33.5"
     }
    ]
   },
@@ -1991,19 +2033,25 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "已知 $e^{y}=\\left[\\ln(\\ln x)\\right]^{3}$，求 $\\dfrac{dy}{dx}$。",
-     "en": "Given $e^{y}=\\left[\\ln(\\ln x)\\right]^{3}$, find $\\dfrac{dy}{dx}$."
+     "en": "Given $e^{y}=\\left[\\ln(\\ln x)\\right]^{3}$, find $\\dfrac{dy}{dx}$.",
+     "ch": 24,
+     "sec": "24.4"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "求 $\\displaystyle\\int e^{x}\\sin3x\\,dx$。",
-     "en": "Evaluate $\\displaystyle\\int e^{x}\\sin3x\\,dx$."
+     "en": "Evaluate $\\displaystyle\\int e^{x}\\sin3x\\,dx$.",
+     "ch": 24,
+     "sec": "24.4"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "如图 2 所示为 $y=2e^{-x}$、$x$ 轴、$y$ 轴及 $x=-2$ 所围成的阴影部分。求阴影部分绕直线 $y=-1$ 旋转 $360^{\\circ}$ 所成的旋转体体积。（答案准确至小数二位）",
-     "en": "Figure 2 shows the shaded region bounded by $y=2e^{-x}$, the $x$-axis, the $y$-axis and $x=-2$. Find the volume generated when it is rotated through $360^{\\circ}$ about the line $y=-1$ (to 2 decimal places)."
+     "en": "Figure 2 shows the shaded region bounded by $y=2e^{-x}$, the $x$-axis, the $y$-axis and $x=-2$. Find the volume generated when it is rotated through $360^{\\circ}$ about the line $y=-1$ (to 2 decimal places).",
+     "ch": 24,
+     "sec": "24.4"
     }
    ],
    "figure": {
@@ -2011,7 +2059,9 @@
     "alt": "y=2e^-x 与 x=-2、y 轴围成的阴影区域",
     "caption": "图 2：$y=2e^{-x}$ 与 $x$ 轴、$y$ 轴及 $x=-2$ 所围成的阴影部分",
     "captionEn": "Figure 2: the shaded region bounded by $y=2e^{-x}$, the $x$-axis, the $y$-axis and $x=-2$"
-   }
+   },
+   "ch": 24,
+   "sec": "24.4"
   }
  ]
 }

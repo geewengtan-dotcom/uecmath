@@ -556,7 +556,9 @@
     "titleEn": "the polar distance formula still works",
     "body": "$AB^2=r_1^2+r_2^2-2r_1r_2\\cos(\\theta_1-\\theta_2)=64+25-2(8)(-5)\\cos\\dfrac\\pi3=89+40=129$。负的 $r$ 会被公式自动吃进去，不必先转直角坐标——但要记得 $\\cos\\frac\\pi3=+\\frac12$。",
     "bodyEn": "$AB^2=r_1^2+r_2^2-2r_1r_2\\cos(\\theta_1-\\theta_2)=64+25+80\\cdot\\frac12=129$. The formula absorbs the negative $r$ automatically, so no conversion is needed, but do remember $\\cos\\frac\\pi3=+\\frac12$."
-   }
+   },
+   "ch": 34,
+   "sec": "34.2"
   },
   {
    "no": 11,
@@ -712,7 +714,8 @@
     "titleEn": "kill x = 0 with convexity",
     "body": "$x^4$ 在 $0$ 附近是「碗形」，乘上恒正的 $e^{-x}$ 后依然处处凹向上，$x=0$ 只是 $f''$ 的一个零点（曲线在这里极平），不是拐点。选项里含 $0$ 的 A、B、D 全部排除。",
     "bodyEn": "Near $0$ the factor $x^4$ is a bowl and $e^{-x}$ is positive, so the curve stays concave upwards; $x=0$ is merely a zero of $f''$ where the curve is extremely flat, not an inflexion. Every option containing $0$ is therefore wrong."
-   }
+   },
+   "ch": 28
   },
   {
    "no": 14,
@@ -781,7 +784,9 @@
     "titleEn": "read the gradient, not the formula",
     "body": "$t$ 刚离开 $0$ 时 $\\sin x$ 几乎为 $0$，面积几乎不长（切线水平）；到 $t=\\frac\\pi2$ 时高度最大、面积长得最快；接近 $\\pi$ 又慢下来。四张图里只有 C 是「水平—最陡—水平」的 S 形，B、D 一开始就往下掉，A 还跑到负的。",
     "bodyEn": "Just after $0$ the height $\\sin x$ is nearly zero, so the area hardly grows; the growth is fastest at $t=\\frac\\pi2$; near $\\pi$ it slows down again. Only C shows that flat–steep–flat S-shape, while B and D fall from the start and A even goes negative."
-   }
+   },
+   "ch": 24,
+   "sec": "24.3"
   },
   {
    "no": 15,
@@ -832,7 +837,9 @@
     "titleEn": "use ratios and skip k",
     "body": "温差从 $220$ 降到 $50$ 用 $20$ 分钟，从 $50$ 再降到 $10$ 只需再乘同一个比例 $e^{-kt}$。设所求为 $\\Delta t$，则 $\\dfrac{10}{50}=\\left(\\dfrac{50}{220}\\right)^{\\Delta t/20}$，取对数得 $\\Delta t=20\\dfrac{\\ln5}{\\ln4.4}\\approx21.7$，总时间 $20+21.7=41.7$ 分钟。",
     "bodyEn": "The excess falls from $220$ to $50$ in $20$ minutes and then from $50$ to $10$ by the same factor. With $\\Delta t$ the extra time, $\\dfrac{10}{50}=\\left(\\dfrac{50}{220}\\right)^{\\Delta t/20}$, giving $\\Delta t=20\\dfrac{\\ln5}{\\ln4.4}\\approx21.7$ and a total of $41.7$ minutes — no need for $k$ at all."
-   }
+   },
+   "ch": 30,
+   "sec": "30.2"
   },
   {
    "no": 16,
@@ -1050,7 +1057,9 @@
      "text": "$20\\%=P(D\\mid O)$ 是「已知信用一般，违约的概率」；所求 $P(O\\mid D)$ 是「已知违约，属于信用一般的概率」。条件与被条件的对象相反，一般不相等：本题中信用一般只占 $35\\%$，却贡献了 $0.07/0.0895\\approx78\\%$ 的违约者。",
      "textEn": "$20\\%=P(D\\mid O)$ is 'probability of default given ordinary credit', whereas $P(O\\mid D)$ is 'probability of ordinary credit given default'. The two conditionals run in opposite directions and are generally unequal: ordinary-credit applicants are only 35% of the pool but supply about 78% of all defaults."
     }
-   ]
+   ],
+   "ch": 26,
+   "sec": "26.4"
   },
   {
    "no": 20,
@@ -1476,25 +1485,29 @@
      "label": "(a)",
      "marks": "2%",
      "en": "Find the work done by the force on the drone (in joules).",
-     "zh": "求此无人机所作的功（焦耳为单位）。"
+     "zh": "求此无人机所作的功（焦耳为单位）。",
+     "ch": 35
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Find the equation of the plane $\\pi$.",
-     "zh": "求平面 $\\pi$ 的方程。"
+     "zh": "求平面 $\\pi$ 的方程。",
+     "ch": 35
     },
     {
      "label": "(c)",
      "marks": "2%",
      "en": "Determine whether the flight path $AB$ is perpendicular to the plane $\\pi$.",
-     "zh": "判断此无人机的飞行路径 $AB$ 是否与平面 $\\pi$ 垂直。"
+     "zh": "判断此无人机的飞行路径 $AB$ 是否与平面 $\\pi$ 垂直。",
+     "ch": 35
     },
     {
      "label": "(d)",
      "marks": "3%",
      "en": "Find the point where the path $AB$ meets the plane $\\pi$.",
-     "zh": "求无人机沿路径 $AB$ 飞行时，它与平面 $\\pi$ 的交点。"
+     "zh": "求无人机沿路径 $AB$ 飞行时，它与平面 $\\pi$ 的交点。",
+     "ch": 35
     }
    ],
    "alt": {
@@ -1548,7 +1561,8 @@
      "text": "$AB$：$(x,y,z)=(1+3t,\\ 1+6t,\\ 4)$。代入平面：$(1+3t)-2(1+6t)+4=3-9t=0\\Rightarrow t=\\dfrac13$，交点为 $\\boxed{(2,3,4)}$。",
      "textEn": "The line is $(1+3t,\\,1+6t,\\,4)$. Substituting into the plane: $(1+3t)-2(1+6t)+4=3-9t=0$, so $t=\\dfrac13$ and the point is $\\boxed{(2,3,4)}$."
     }
-   ]
+   ],
+   "ch": 35
   },
   {
    "no": 27,

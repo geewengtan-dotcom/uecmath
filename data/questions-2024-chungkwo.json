@@ -83,7 +83,8 @@
     }
    ],
    "status": "checked",
-   "ch": 5
+   "ch": 5,
+   "sec": "5.2"
   },
   {
    "no": 3,
@@ -1327,19 +1328,26 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "化简 $\\left(\\log_{2}3+\\log_{4}9\\right)\\left(\\log_{3}8-\\log_{9}2\\right)$。",
-     "en": "Simplify $\\left(\\log_{2}3+\\log_{4}9\\right)\\left(\\log_{3}8-\\log_{9}2\\right)$."
+     "en": "Simplify $\\left(\\log_{2}3+\\log_{4}9\\right)\\left(\\log_{3}8-\\log_{9}2\\right)$.",
+     "topic": "logarithms",
+     "ch": 12
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "解无理方程式 $\\sqrt{3x+7}=1-\\sqrt{x+6}$。",
-     "en": "Solve the surd equation $\\sqrt{3x+7}=1-\\sqrt{x+6}$."
+     "en": "Solve the surd equation $\\sqrt{3x+7}=1-\\sqrt{x+6}$.",
+     "topic": "irrational-equation",
+     "ch": 4
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "试以克兰姆法则求方程组 $\\begin{cases}\\frac1x+\\frac2y-\\frac1z=2\\\\ \\frac3x-\\frac1y-\\frac1z=1\\\\ \\frac1x+\\frac5y-\\frac3z=-3\\end{cases}$ 中 $x$ 的值。",
-     "en": "Use Cramer's rule to find $x$ in $\\begin{cases}\\frac1x+\\frac2y-\\frac1z=2\\\\ \\frac3x-\\frac1y-\\frac1z=1\\\\ \\frac1x+\\frac5y-\\frac3z=-3\\end{cases}$."
+     "en": "Use Cramer's rule to find $x$ in $\\begin{cases}\\frac1x+\\frac2y-\\frac1z=2\\\\ \\frac3x-\\frac1y-\\frac1z=1\\\\ \\frac1x+\\frac5y-\\frac3z=-3\\end{cases}$.",
+     "topic": "cramers-rule",
+     "ch": 14,
+     "sec": "14.3"
     }
    ]
   },
@@ -1542,13 +1550,19 @@
      "label": "(a)(i)",
      "marks": "2%",
      "zh": "求一周内遇到 4 天下雨的概率；",
-     "en": "find the probability of exactly 4 rainy days in a week;"
+     "en": "find the probability of exactly 4 rainy days in a week;",
+     "topic": "binomial-distribution",
+     "ch": 26,
+     "sec": "26.6"
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "zh": "求一周内至少 2 天下雨的概率。",
-     "en": "find the probability of at least 2 rainy days in a week."
+     "en": "find the probability of at least 2 rainy days in a week.",
+     "topic": "binomial-distribution",
+     "ch": 26,
+     "sec": "26.6"
     },
     {
      "label": "(b)(i)",
@@ -1600,19 +1614,28 @@
         "$f$"
        ]
       ]
-     }
+     },
+     "topic": "standard-deviation",
+     "ch": 25,
+     "sec": "25.2"
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "求 $v_{x}$ 与 $v_{y}$ 的值；（答案准确至 2 位小数）",
-     "en": "find $v_{x}$ and $v_{y}$, correct to 2 decimal places;"
+     "en": "find $v_{x}$ and $v_{y}$, correct to 2 decimal places;",
+     "topic": "standard-deviation",
+     "ch": 25,
+     "sec": "25.2"
     },
     {
      "label": "(b)(iii)",
      "marks": "2%",
      "zh": "根据 (ii) 的答案，比较这两班学生数学成绩的变异情形。",
-     "en": "compare the dispersion of the two classes' marks."
+     "en": "compare the dispersion of the two classes' marks.",
+     "topic": "standard-deviation",
+     "ch": 25,
+     "sec": "25.2"
     }
    ]
   },

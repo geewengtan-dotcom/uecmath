@@ -1,5 +1,14 @@
 [
  {
+  "canon": "rcos-form",
+  "ch": 11,
+  "sec": null,
+  "keys": [
+   "rcos-form",
+   "harmonic-form"
+  ]
+ },
+ {
   "canon": "tangent-length",
   "ch": 16,
   "sec": "16.4",
@@ -638,7 +647,8 @@
    "derivative",
    "calculus",
    "differential-calculus",
-   "gradient-of-curve"
+   "gradient-of-curve",
+   "approximation"
   ]
  },
  {
@@ -1315,7 +1325,8 @@
    "surd",
    "radical",
    "root-simplification",
-   "irrational-expression"
+   "irrational-expression",
+   "irrational-equation"
   ]
  },
  {
@@ -1477,5 +1488,424 @@
    "cartesian",
    "collinear"
   ]
+ },
+ {
+  "canon": "complex-conjugate-root",
+  "ch": 34,
+  "sec": null,
+  "keys": [
+   "conjugate-root"
+  ]
+ },
+ {
+  "canon": "compound-angle",
+  "ch": 11,
+  "sec": "11.2",
+  "keys": [
+   "tan-product-identity"
+  ]
+ },
+ {
+  "canon": "trig-identities",
+  "ch": 11,
+  "sec": "11.1",
+  "keys": [
+   "sec-tan"
+  ]
+ },
+ {
+  "canon": "trig-functions",
+  "ch": 9,
+  "sec": null,
+  "keys": [
+   "identity"
+  ]
+ },
+ {
+  "canon": "rational-inequality",
+  "ch": 6,
+  "sec": "6.3",
+  "keys": [
+   "rational-ineq"
+  ]
+ },
+ {
+  "canon": "surds",
+  "ch": 4,
+  "sec": null,
+  "keys": [
+   "irrational-eq",
+   "algebraic-manipulation"
+  ]
+ },
+ {
+  "canon": "bearing",
+  "ch": 10,
+  "sec": "10.4",
+  "keys": [
+   "earth"
+  ]
+ },
+ {
+  "canon": "function-graph",
+  "ch": 5,
+  "sec": "5.3",
+  "keys": [
+   "even-odd",
+   "odd-even"
+  ]
+ },
+ {
+  "canon": "absolute-inequality",
+  "ch": 6,
+  "sec": "6.4",
+  "keys": [
+   "irrational-ineq"
+  ]
+ },
+ {
+  "canon": "binomial",
+  "ch": 20,
+  "sec": null,
+  "keys": [
+   "multinomial"
+  ]
+ },
+ {
+  "canon": "integration-by-substitution",
+  "ch": 23,
+  "sec": "23.3",
+  "keys": [
+   "integral-sub",
+   "composite-integral"
+  ]
+ },
+ {
+  "canon": "quadratic-discriminant",
+  "ch": 2,
+  "sec": "2.1",
+  "keys": [
+   "perfect-square"
+  ]
+ },
+ {
+  "canon": "rotational-axes",
+  "ch": 32,
+  "sec": "32.2",
+  "keys": [
+   "rotation"
+  ]
+ },
+ {
+  "canon": "inverse-composite",
+  "ch": 5,
+  "sec": "5.4",
+  "keys": [
+   "inverse-composition"
+  ]
+ },
+ {
+  "canon": "line-relations",
+  "ch": 1,
+  "sec": "1.6",
+  "keys": [
+   "line-angle"
+  ]
+ },
+ {
+  "canon": "curve-sketching",
+  "ch": 22,
+  "sec": "22.7",
+  "keys": [
+   "cubic-range",
+   "cubic-curve",
+   "optimisation"
+  ]
+ },
+ {
+  "canon": "differentiation",
+  "ch": 22,
+  "sec": "22.2",
+  "keys": [
+   "product-rule-constant"
+  ]
+ },
+ {
+  "canon": "numerical-methods",
+  "ch": 31,
+  "sec": "31.4",
+  "keys": [
+   "simpson-inverse",
+   "newton"
+  ]
+ },
+ {
+  "canon": "special-series",
+  "ch": 13,
+  "sec": "13.5",
+  "keys": [
+   "sigma-sums",
+   "sigma"
+  ]
+ },
+ {
+  "canon": "index-numbers",
+  "ch": 25,
+  "sec": "25.4",
+  "keys": [
+   "price-index",
+   "index-freq"
+  ]
+ },
+ {
+  "canon": "central-tendency",
+  "ch": 25,
+  "sec": "25.2",
+  "keys": [
+   "quartiles"
+  ]
+ },
+ {
+  "canon": "separable-ode",
+  "ch": 30,
+  "sec": "30.2",
+  "keys": [
+   "newton-cooling"
+  ]
+ },
+ {
+  "canon": "complex-argument",
+  "ch": 34,
+  "sec": "34.2",
+  "keys": [
+   "polar-distance",
+   "polar"
+  ]
+ },
+ {
+  "canon": "space-vectors",
+  "ch": 35,
+  "sec": null,
+  "keys": [
+   "work-plane-intersection"
+  ]
+ },
+ {
+  "canon": "dihedral",
+  "ch": 18,
+  "sec": null,
+  "keys": [
+   "3d-angle"
+  ]
+ },
+ {
+  "canon": "conditional-probability",
+  "ch": 26,
+  "sec": "26.4",
+  "keys": [
+   "bayes-default"
+  ]
+ },
+ {
+  "canon": "circle-tangent",
+  "ch": 16,
+  "sec": "16.4",
+  "keys": [
+   "sum-of-squares-min"
+  ]
+ },
+ {
+  "canon": "vieta",
+  "ch": 2,
+  "sec": "2.2",
+  "keys": [
+   "roots-symmetric",
+   "roots-coefficients"
+  ]
+ },
+ {
+  "canon": "solid-of-revolution",
+  "ch": 24,
+  "sec": "24.4",
+  "keys": [
+   "deriv-integ-vol"
+  ]
+ },
+ {
+  "canon": "factor-theorem",
+  "ch": 3,
+  "sec": "3.3",
+  "keys": [
+   "divisibility"
+  ]
+ },
+ {
+  "canon": "area-between-curves",
+  "ch": 24,
+  "sec": "24.3",
+  "keys": [
+   "accumulated-area-graph",
+   "polar-area"
+  ]
+ },
+ {
+  "canon": "curve-sketching",
+  "ch": 28,
+  "sec": null,
+  "keys": [
+   "inflexion-point",
+   "inflexion-candidates"
+  ]
+ },
+ {
+  "canon": "rectilinear-motion",
+  "ch": 24,
+  "sec": "24.5",
+  "keys": [
+   "kinematics-newton-differential"
+  ]
+ },
+ {
+  "canon": "indefinite-integral",
+  "ch": 23,
+  "sec": null,
+  "keys": [
+   "kinematics-exp-sin",
+   "integral"
+  ]
+ },
+ {
+  "canon": "two-circles",
+  "ch": 16,
+  "sec": "16.5",
+  "keys": [
+   "curve-integral"
+  ]
+ },
+ {
+  "canon": "limit",
+  "ch": 21,
+  "sec": "21.1",
+  "keys": []
+ },
+ {
+  "canon": "approximation",
+  "ch": 31,
+  "sec": "31.2",
+  "keys": []
+ },
+ {
+  "canon": "trig-equation",
+  "ch": 11,
+  "sec": "11.4",
+  "keys": []
+ },
+ {
+  "canon": "irrational-equation",
+  "ch": 4,
+  "sec": null,
+  "keys": []
+ },
+ {
+  "canon": "implicit",
+  "ch": 22,
+  "sec": "22.5",
+  "keys": []
+ },
+ {
+  "canon": "complex",
+  "ch": 34,
+  "sec": null,
+  "keys": []
+ },
+ {
+  "canon": "collinear",
+  "ch": 1,
+  "sec": "1.1",
+  "keys": []
+ },
+ {
+  "canon": "discriminant",
+  "ch": 2,
+  "sec": "2.1",
+  "keys": []
+ },
+ {
+  "canon": "circle-distance",
+  "ch": 16,
+  "sec": "16.4",
+  "keys": []
+ },
+ {
+  "canon": "orthogonal-circles",
+  "ch": 16,
+  "sec": "16.5",
+  "keys": []
+ },
+ {
+  "canon": "log-derivative",
+  "ch": 22,
+  "sec": "22.6",
+  "keys": []
+ },
+ {
+  "canon": "matrix-inverse",
+  "ch": 15,
+  "sec": "15.3",
+  "keys": []
+ },
+ {
+  "canon": "concavity",
+  "ch": 28,
+  "sec": null,
+  "keys": []
+ },
+ {
+  "canon": "substitution",
+  "ch": 4,
+  "sec": null,
+  "keys": []
+ },
+ {
+  "canon": "area-triangle",
+  "ch": 10,
+  "sec": "10.3",
+  "keys": []
+ },
+ {
+  "canon": "system-equations",
+  "ch": 15,
+  "sec": "15.4",
+  "keys": []
+ },
+ {
+  "canon": "induction",
+  "ch": 31,
+  "sec": "31.1",
+  "keys": []
+ },
+ {
+  "canon": "partial-fraction",
+  "ch": 29,
+  "sec": "29.2",
+  "keys": []
+ },
+ {
+  "canon": "logarithm",
+  "ch": 12,
+  "sec": null,
+  "keys": []
+ },
+ {
+  "canon": "circle",
+  "ch": 16,
+  "sec": "16.2",
+  "keys": []
+ },
+ {
+  "canon": "irrational-inequality",
+  "ch": 6,
+  "sec": "6.4",
+  "keys": []
  }
 ]

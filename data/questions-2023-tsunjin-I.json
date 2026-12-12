@@ -56,13 +56,18 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "任意取出一个字母，求取得 “b” 的概率。",
-     "en": "One letter is picked at random; find the probability of getting “b”."
+     "en": "One letter is picked at random; find the probability of getting “b”.",
+     "topic": "probability",
+     "ch": 26
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "若两个舞蹈节目不能连续演出，求不同的排法数目。",
-     "en": "If the two dance items must not be consecutive, find the number of different orders."
+     "en": "If the two dance items must not be consecutive, find the number of different orders.",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     }
    ],
    "solution": [
@@ -228,7 +233,8 @@
      "textEn": "$(3.968)^{\\frac{3}{2}}\\approx8+3(-0.032)=7.904=\\dfrac{988}{125}$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 22
   },
   {
    "no": 6,
@@ -247,19 +253,27 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "求 $g^{-1}(2x-1)$。",
-     "en": "Find $g^{-1}(2x-1)$."
+     "en": "Find $g^{-1}(2x-1)$.",
+     "topic": "inverse-function",
+     "ch": 5,
+     "sec": "5.6"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "求展开式中 $x^{3}$ 的系数。",
-     "en": "Find the coefficient of $x^{3}$."
+     "en": "Find the coefficient of $x^{3}$.",
+     "topic": "binomial",
+     "ch": 20
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "求其公比的值。",
-     "en": "Find its common ratio."
+     "en": "Find its common ratio.",
+     "topic": "geometric-series",
+     "ch": 13,
+     "sec": "13.3"
     }
    ],
    "solution": [
@@ -403,25 +417,37 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "不使用计算机，求证 $\\tan15^{\\circ}=2-\\sqrt{3}$。",
-     "en": "Without a calculator, prove $\\tan15^{\\circ}=2-\\sqrt{3}$."
+     "en": "Without a calculator, prove $\\tan15^{\\circ}=2-\\sqrt{3}$.",
+     "topic": "compound-angle",
+     "ch": 11,
+     "sec": "11.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "解方程式 $2\\cos2x+3\\sin x-1=0$，$-180^{\\circ}<x<180^{\\circ}$。",
-     "en": "Solve $2\\cos2x+3\\sin x-1=0$ for $-180^{\\circ}<x<180^{\\circ}$."
+     "en": "Solve $2\\cos2x+3\\sin x-1=0$ for $-180^{\\circ}<x<180^{\\circ}$.",
+     "topic": "trig-equation",
+     "ch": 11,
+     "sec": "11.4"
     },
     {
      "label": "(c)(i)",
      "marks": "3%",
      "zh": "求码头 A 与岛 B 的距离（准确至 0.01 海里）。",
-     "en": "Find the distance AB (to 0.01 nautical mile)."
+     "en": "Find the distance AB (to 0.01 nautical mile).",
+     "topic": "bearing",
+     "ch": 10,
+     "sec": "10.4"
     },
     {
      "label": "(c)(ii)",
      "marks": "2%",
      "zh": "求在码头 A 所测得岛 B 的方位角。",
-     "en": "Find the bearing of B from A."
+     "en": "Find the bearing of B from A.",
+     "topic": "bearing",
+     "ch": 10,
+     "sec": "10.4"
     }
    ],
    "solution": [
@@ -614,19 +640,28 @@
      "label": "(a)(i)",
      "marks": "2%",
      "zh": "求平均所需时间。",
-     "en": "Find the mean travelling time."
+     "en": "Find the mean travelling time.",
+     "topic": "central-tendency",
+     "ch": 25,
+     "sec": "25.2"
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "zh": "求标准差。",
-     "en": "Find the standard deviation."
+     "en": "Find the standard deviation.",
+     "topic": "standard-deviation",
+     "ch": 25,
+     "sec": "25.2"
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "求取得白球的期望值。",
-     "en": "Find the expected number of white balls."
+     "en": "Find the expected number of white balls.",
+     "topic": "probability-distribution",
+     "ch": 26,
+     "sec": "26.5"
     }
    ],
    "solution": [
@@ -680,25 +715,37 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "求 $\\lim\\limits_{x\\to16}\\dfrac{\\sqrt{x}-4}{x-16}$。",
-     "en": "Find $\\lim\\limits_{x\\to16}\\dfrac{\\sqrt{x}-4}{x-16}$."
+     "en": "Find $\\lim\\limits_{x\\to16}\\dfrac{\\sqrt{x}-4}{x-16}$.",
+     "topic": "limit",
+     "ch": 21,
+     "sec": "21.1"
     },
     {
      "label": "(b)(i)",
      "marks": "3%",
      "zh": "求函数 $y=3x+(2-x)^{3}$ 的极大值与极小值。",
-     "en": "Find the maximum and minimum values of $y=3x+(2-x)^{3}$."
+     "en": "Find the maximum and minimum values of $y=3x+(2-x)^{3}$.",
+     "topic": "stationary-points",
+     "ch": 22,
+     "sec": "22.7"
     },
     {
      "label": "(b)(ii)",
      "marks": "3%",
      "zh": "求 $y$ 为增函数及减函数时的区间。",
-     "en": "Find the intervals where $y$ is increasing and decreasing."
+     "en": "Find the intervals where $y$ is increasing and decreasing.",
+     "topic": "increasing-decreasing",
+     "ch": 22,
+     "sec": "22.6"
     },
     {
      "label": "(c)",
      "marks": "2%",
      "zh": "球体表面积以 $25\\text{ cm}^{2}/\\text{s}$ 增加，$r=3\\text{ cm}$ 时求半径的变率。",
-     "en": "The surface area increases at $25\\text{ cm}^{2}/\\text{s}$; find $dr/dt$ when $r=3\\text{ cm}$."
+     "en": "The surface area increases at $25\\text{ cm}^{2}/\\text{s}$; find $dr/dt$ when $r=3\\text{ cm}$.",
+     "topic": "related-rates",
+     "ch": 22,
+     "sec": "22.9"
     }
    ],
    "solution": [

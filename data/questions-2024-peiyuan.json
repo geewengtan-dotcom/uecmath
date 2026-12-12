@@ -705,7 +705,8 @@
      "textEn": "The numerator tends to $0$ and the denominator to $1$, so the limit is $0$, option A."
     }
    ],
-   "ch": 21
+   "ch": 21,
+   "sec": "21.1"
   },
   {
    "no": 17,
@@ -1072,13 +1073,18 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "一袋装有 8 粒黄球和 12 粒红球。由袋中任取 1 粒球，然后放回袋中，若重复 10 次，求至少有 1 粒是黄球的概率。（答案准确至 0.0001）",
-     "en": "A bag contains 8 yellow and 12 red balls. One ball is drawn and then replaced; this is repeated 10 times. Find the probability of getting at least one yellow ball. (Give the answer correct to 0.0001.)"
+     "en": "A bag contains 8 yellow and 12 red balls. One ball is drawn and then replaced; this is repeated 10 times. Find the probability of getting at least one yellow ball. (Give the answer correct to 0.0001.)",
+     "topic": "probability",
+     "ch": 26
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "8 位同学排成两排一起拍照，三人站前排而五人站后排。若 $A$ 同学和 $B$ 同学两人必须站前排，$C$ 同学必须站后排，问共有多少种排法？",
-     "en": "Eight students stand in two rows for a photograph, three in the front row and five in the back row. If students $A$ and $B$ must be in the front row and student $C$ must be in the back row, how many arrangements are there?"
+     "en": "Eight students stand in two rows for a photograph, three in the front row and five in the back row. If students $A$ and $B$ must be in the front row and student $C$ must be in the back row, how many arrangements are there?",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     }
    ],
    "hint": "(a) 用对立事件：$1-P(\\text{全红})$，每次取到红球的概率是 $\\dfrac{12}{20}=0.6$。(b) 前排第三席只能从其余 5 人中挑（$C$ 必须后排），再分别排列前后两排。",
@@ -1355,13 +1361,19 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "解方程式 $2\\sin2\\theta-2\\cos\\theta+6\\sin\\theta=3$，其中 $0^{\\circ}<\\theta<360^{\\circ}$。",
-     "en": "Solve $2\\sin2\\theta-2\\cos\\theta+6\\sin\\theta=3$ for $0^{\\circ}<\\theta<360^{\\circ}$."
+     "en": "Solve $2\\sin2\\theta-2\\cos\\theta+6\\sin\\theta=3$ for $0^{\\circ}<\\theta<360^{\\circ}$.",
+     "topic": "trig-equation",
+     "ch": 11,
+     "sec": "11.4"
     },
     {
      "label": "(b)",
      "marks": "6%",
      "zh": "如图 3，$ABCDE$ 是一多边形。已知 $AB=8\\ \\mathrm{cm}$，$AE=4\\ \\mathrm{cm}$，$ED=6\\ \\mathrm{cm}$，$\\angle BAE=60^{\\circ}$，$\\angle BCE=45^{\\circ}$，$\\angle CBE=120^{\\circ}$，$\\triangle CDE$ 的面积 $=18\\ \\mathrm{cm}^{2}$，求 (i) $BE$；(ii) $CE$（答案以根式表示）；(iii) 钝角 $\\angle CED$。",
-     "en": "In Figure 3, $ABCDE$ is a polygon with $AB=8\\ \\mathrm{cm}$, $AE=4\\ \\mathrm{cm}$, $ED=6\\ \\mathrm{cm}$, $\\angle BAE=60^{\\circ}$, $\\angle BCE=45^{\\circ}$, $\\angle CBE=120^{\\circ}$ and area of $\\triangle CDE=18\\ \\mathrm{cm}^{2}$. Find (i) $BE$; (ii) $CE$ (in surd form); (iii) the obtuse angle $\\angle CED$."
+     "en": "In Figure 3, $ABCDE$ is a polygon with $AB=8\\ \\mathrm{cm}$, $AE=4\\ \\mathrm{cm}$, $ED=6\\ \\mathrm{cm}$, $\\angle BAE=60^{\\circ}$, $\\angle BCE=45^{\\circ}$, $\\angle CBE=120^{\\circ}$ and area of $\\triangle CDE=18\\ \\mathrm{cm}^{2}$. Find (i) $BE$; (ii) $CE$ (in surd form); (iii) the obtuse angle $\\angle CED$.",
+     "topic": "triangle-area",
+     "ch": 10,
+     "sec": "10.3"
     }
    ],
    "hint": "(a) 把 $2\\sin2\\theta$ 拆成 $4\\sin\\theta\\cos\\theta$，前两项合起来提公因式会得到 $(2\\sin\\theta-1)(2\\cos\\theta+3)=0$。(b)(i) 在 $\\triangle ABE$ 用余弦定理；(ii) 在 $\\triangle BCE$ 先求 $\\angle BEC$，再用正弦定理；(iii) 用 $\\triangle CDE$ 的面积公式求 $\\sin\\angle CED$，因取钝角。",
@@ -1428,19 +1440,28 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "判断点 $P$ 是在圆内、圆外还是圆上。",
-     "en": "determine whether $P$ lies inside, outside or on the circle."
+     "en": "determine whether $P$ lies inside, outside or on the circle.",
+     "topic": "circle-tangent",
+     "ch": 16,
+     "sec": "16.4"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "若过点 $P$ 的直线 $l$ 被圆截出的弦长 $2\\sqrt5$，求 $l$ 的方程式。",
-     "en": "if the line $l$ through $P$ cuts a chord of length $2\\sqrt5$ from the circle, find the equation of $l$."
+     "en": "if the line $l$ through $P$ cuts a chord of length $2\\sqrt5$ from the circle, find the equation of $l$.",
+     "topic": "circle-tangent",
+     "ch": 16,
+     "sec": "16.4"
     },
     {
      "label": "(c)",
      "marks": "5%",
      "zh": "若此圆过原点的两条切线与圆相切于 $Q$ 及 $R$ 两点，求 $\\triangle PQR$ 的面积。",
-     "en": "if the two tangents from the origin touch the circle at $Q$ and $R$, find the area of $\\triangle PQR$."
+     "en": "if the two tangents from the origin touch the circle at $Q$ and $R$, find the area of $\\triangle PQR$.",
+     "topic": "circle-tangent",
+     "ch": 16,
+     "sec": "16.4"
     }
    ],
    "hint": "(a) 配方得圆心与半径，比较 $P$ 到圆心的距离与 $r$。(b) 弦长 $2\\sqrt5$ 恰等于直径，说明直线过圆心。(c) 用切点弦（极线）方程 $x+3y=5$，再用“弦长 × 点到弦的距离 ÷ 2”求面积。",
@@ -1489,7 +1510,9 @@
      "textEn": "The distance from $P$ to $x+3y=5$ is $\\dfrac{|5+12-5|}{\\sqrt{10}}=\\dfrac{12}{\\sqrt{10}}$, so the area is $\\dfrac12(\\sqrt{10})\\left(\\dfrac{12}{\\sqrt{10}}\\right)=6$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 16,
+   "sec": "16.4"
   },
   {
    "no": 10,
@@ -1556,19 +1579,28 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "有几种方法将十二名学生分成三个小组且每组有四名学生？",
-     "en": "In how many ways can twelve students be divided into three groups of four?"
+     "en": "In how many ways can twelve students be divided into three groups of four?",
+     "topic": "combination",
+     "ch": 19,
+     "sec": "19.6"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "根据下表求这项投资计划盈利的期望值。",
-     "en": "Using the table below, find the expected profit of this investment plan."
+     "en": "Using the table below, find the expected profit of this investment plan.",
+     "topic": "probability-distribution",
+     "ch": 26,
+     "sec": "26.5"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "某班 50 名学生中男生有 20 人，女生有 30 人。男生的平均分数为 70 分、标准差为 1 分；女生的平均分数为 65 分、标准差为 4 分。求全班数学成绩的平均值及标准差。",
-     "en": "In a class of 50 students, 20 are boys and 30 are girls. The boys' mean score is 70 with standard deviation 1; the girls' mean score is 65 with standard deviation 4. Find the mean and the standard deviation of the whole class."
+     "en": "In a class of 50 students, 20 are boys and 30 are girls. The boys' mean score is 70 with standard deviation 1; the girls' mean score is 65 with standard deviation 4. Find the mean and the standard deviation of the whole class.",
+     "topic": "central-tendency",
+     "ch": 25,
+     "sec": "25.2"
     }
    ],
    "hint": "(a) 分组不标号：$\\dfrac{12!}{(4!)^{3}3!}$。(b) 期望值 $=\\sum xP(x)$，注意亏损取负号。(c) 合并平均值用加权平均；合并方差用 $\\sigma^{2}=\\dfrac{\\sum(x-\\bar x)^{2}}{N}$，先把两组的离差平方和都换算到全班平均值上。",
@@ -1629,19 +1661,27 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "求 $\\lim\\limits_{x\\to\\infty}\\left(\\dfrac{x+2}{x}\\right)^{x}$。",
-     "en": "Find $\\lim\\limits_{x\\to\\infty}\\left(\\dfrac{x+2}{x}\\right)^{x}$."
+     "en": "Find $\\lim\\limits_{x\\to\\infty}\\left(\\dfrac{x+2}{x}\\right)^{x}$.",
+     "topic": "limit",
+     "ch": 21,
+     "sec": "21.1"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "已知 $f(x)=\\ln 2x$，(i) 应用导数判断 $f$ 图像的凸向；(ii) 观察规律，写出 $f$ 的第 100 阶导数 $f^{(100)}(x)$。",
-     "en": "Given $f(x)=\\ln 2x$, (i) use differentiation to decide the concavity of the graph of $f$; (ii) by observing the pattern, write down $f^{(100)}(x)$."
+     "en": "Given $f(x)=\\ln 2x$, (i) use differentiation to decide the concavity of the graph of $f$; (ii) by observing the pattern, write down $f^{(100)}(x)$.",
+     "topic": "concavity",
+     "ch": 28
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "求函数 $f(x)=2x^{3}-4x^{2}+4$ 在闭区间 $[-1,2]$ 上的最大值与最小值。",
-     "en": "Find the maximum and minimum values of $f(x)=2x^{3}-4x^{2}+4$ on the closed interval $[-1,2]$."
+     "en": "Find the maximum and minimum values of $f(x)=2x^{3}-4x^{2}+4$ on the closed interval $[-1,2]$.",
+     "topic": "stationary-points",
+     "ch": 22,
+     "sec": "22.7"
     }
    ],
    "hint": "(a) 化成 $\\left(1+\\dfrac2x\\right)^{x}$，套标准极限 $\\left(1+\\dfrac ax\\right)^{x}\\to e^{a}$。(b) $\\ln2x=\\ln2+\\ln x$，逐阶求导找规律。(c) 求出驻点后连同两个端点一起比较函数值。",

@@ -6,6 +6,8 @@ import json, glob, re, sys, collections
 RULES = [(r["canon"], r["ch"], r["sec"], r["keys"])
          for r in json.load(open("data/topic-rules.json", encoding="utf-8"))]
 WRITE = "--write" in sys.argv
+CANON = {r[0]: (r[1], r[2]) for r in RULES}
+PART_TOPICS = json.load(open("tools/part-topics.json", encoding="utf-8"))
 
 def norm(t):
     return re.sub(r"[^a-z0-9]+", "-", (t or "").lower()).strip("-")
@@ -48,6 +50,9 @@ def classify(topic, stem=""):
         return "normal-line", 22, "22.5"
     if n in EXACT:
         ch, sec = EXACT[n]
+        return n, ch, sec
+    if n in CANON:
+        ch, sec = CANON[n]
         return n, ch, sec
     for k, canon, ch, sec in IDX:
         if k in n:
@@ -92,7 +97,18 @@ for f in sorted(glob.glob("data/questions-*.json")):
                 changed = True
                 rows.append((slug, qkey(q), q.get("topic") or "", canon0, ch0, sec0 or ""))
                 continue
-            got = [classify(p.get("topic") or "", p.get("en") or "") for p in parts]
+            # 人工补齐的子题 topic（tools/part-topics.json）
+            manual = PART_TOPICS.get(slug, {}).get(qkey(q))
+            if manual:
+                if len(manual) != len(parts):
+                    print("!! 子题数量不符", slug, qkey(q), len(manual), len(parts))
+                got = [classify(t, parts[i].get("en") or "") if i < len(parts) else (None, None, None)
+                       for i, t in enumerate(manual)]
+                got += [(None, None, None)] * (len(parts) - len(got))
+                for i, (p, t) in enumerate(zip(parts, manual)):
+                    p["topic"] = t
+            else:
+                got = [classify(p.get("topic") or "", p.get("en") or "") for p in parts]
             chs = {g[1] for g in got if g[1]}
             miss = [i for i, g in enumerate(got) if not g[1]]
             if miss:
