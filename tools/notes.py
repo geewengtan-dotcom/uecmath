@@ -48,4 +48,11 @@ def render(ch):
     print("=>", idx_path)
 
 if __name__ == "__main__":
-    render(sys.argv[1] if len(sys.argv) > 1 else "22")
+    arg = sys.argv[1] if len(sys.argv) > 1 else "22"
+    if arg == "all":
+        src = json.load(io.open(os.path.join(ROOT, "data/notes-src.json"), encoding="utf-8"))
+        for ch in sorted(src, key=int):
+            print(f"--- Ch{ch}")
+            render(ch)
+    else:
+        render(arg)

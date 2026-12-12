@@ -775,6 +775,7 @@ const clip = (s, n = 120) => (s.length > n ? s.slice(0, n).replace(/[ ,;:.]$/, "
 
 /* ---------- 手写笔记（data/notes.json，页图在 notes/chNN/） ---------- */
 const NOTES = existsSync(join(ROOT, "data", "notes.json")) ? read("data/notes.json") : {};
+const notePageCount = (no) => (NOTES[no] || []).reduce((s, f) => s + f.pages.length, 0);
 
 /* ---------- 难度分档：band（高数一/高数二/高级数学）+ level 1-5 ---------- */
 const DIFF = read("data/difficulty.json");
@@ -879,7 +880,7 @@ ${chHead("章节", "Chapters", "../")}
       <span class="no">CH ${String(c.no).padStart(2, "0")}</span>
       <h3>${esc(c.zh)}</h3>
       <div class="en">${esc(c.en)}</div>
-      <div class="cnt">${entriesByCh.get(c.no).length} 题 · ${c.sections.length} 小节</div>
+      <div class="cnt">${entriesByCh.get(c.no).length} 题 · ${c.sections.length} 小节${notePageCount(c.no) ? ` · 笔记 ${notePageCount(c.no)} 页` : ""}</div>
     </a>`).join("")}
   </div>
 </div></main>
