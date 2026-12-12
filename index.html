@@ -58,6 +58,16 @@ a{color:inherit;text-decoration:none}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
 .recentbar .rgo{font-family:var(--mono);font-size:12px;color:var(--accent);text-decoration:none;white-space:nowrap}
 .recentbar .rgo:hover{text-decoration:underline}
+.cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:22px 0 0}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);border:1px solid var(--ink);border-radius:6px;padding:11px 20px;font-size:15px;text-decoration:none}
+.btn-primary:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.cta-alt{font-size:14px;color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
+.cta-alt:hover{border-bottom-color:var(--accent)}
+.statsline{margin:16px 0 0;font-size:12px;color:var(--muted);letter-spacing:.01em}
+.howto{margin:22px 0 0;display:flex;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.howto b{font-family:var(--mono);font-weight:400;color:var(--accent);margin-right:4px}
+.howto span{display:inline-flex;align-items:center;gap:2px}
+.howto span+span::before{content:"·";margin:0 10px 0 0;color:var(--line-strong)}
 .modehead{margin:44px 0 14px}
 .modehead .mh{font-family:var(--serif);font-weight:400;font-size:24px;margin:7px 0 0;color:var(--ink)}
 .tpdone{width:30px;height:24px;padding:0;display:inline-grid;place-items:center;font-family:var(--mono);font-size:12px;line-height:1;cursor:pointer;background:none}
@@ -226,6 +236,82 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   .hero h1{font-size:22px}
   .brand{font-size:14px}
 }
+
+/* ===== theme v2：简约覆盖层 ===== */
+:root{
+  color-scheme:light dark;
+  --bg:#fafaf8; --surface:#fff; --subtle:#f2f1ed;
+  --line:#e8e6e0; --line-strong:#d3d0c7;
+  --ink:#1b1a17; --body:#3b3934; --muted:#66635b;
+  --accent:#2c4788; --ok:#1f7a4a; --warn:#8a5426; --on-accent:#fff;
+  --accent-soft:color-mix(in srgb,var(--accent) 8%,transparent);
+  --accent-line:color-mix(in srgb,var(--accent) 22%,transparent);
+  --ok-soft:color-mix(in srgb,var(--ok) 10%,transparent);
+  --ok-line:color-mix(in srgb,var(--ok) 35%,transparent);
+  --warn-soft:color-mix(in srgb,var(--warn) 10%,transparent);
+  --warn-line:color-mix(in srgb,var(--warn) 30%,transparent);
+  --hi:color-mix(in srgb,#ffd84d 55%,transparent);
+  --r-sm:6px; --r-md:10px;
+  --card:var(--surface); --sheet:var(--surface); --faint:var(--muted);
+  --border:var(--line); --border-strong:var(--line-strong);
+  --fg:var(--ink); --ink-2:var(--body);
+  --shadow-hard:none;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#121214; --surface:#1a1a1d; --subtle:#222226;
+    --line:#2b2b30; --line-strong:#3d3d44;
+    --ink:#f0efec; --body:#d2d0ca; --muted:#a19e96;
+    --accent:#9db4ff; --ok:#6fcf97; --warn:#e3a86b; --on-accent:#121214;
+    --hi:color-mix(in srgb,#ffd84d 30%,transparent);
+  }
+}
+body{background-image:none}
+.topbar{background:color-mix(in srgb,var(--bg) 92%,transparent)}
+.hero h1 .mk{background:none;padding:0}
+.mkick{background:var(--subtle);color:var(--muted)}
+.mode,.rcard,.phead,.qcard,.chcard,.recentbar{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:none}
+.mode{border-left:1px solid var(--line)}
+.mode:hover{box-shadow:none;transform:none;border-color:var(--line-strong)}
+.mode.primary{border-color:var(--accent)}
+.mode .arrow{color:var(--muted)}
+.mode:hover .arrow{color:var(--accent)}
+.mode.off{display:none}
+.stats,.pmeta{border-top:1px solid var(--line)}
+.qhead{border-bottom:1px solid var(--line);background:transparent}
+.note{background:var(--subtle);border:1px solid var(--line);border-left:1px solid var(--line);border-radius:var(--r-sm)}
+.plist{display:block;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:var(--surface)}
+.pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:12px 16px}
+.pcard:last-child{border-bottom:0}
+.pcard:hover{background:var(--subtle)}
+.chcard:hover{border-color:var(--line-strong)}
+.fbtn{background:transparent;border-color:var(--line);border-radius:var(--r-sm);min-height:32px;padding:4px 12px}
+.fbtn:hover{background:var(--subtle)}
+.fbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.lang{background:transparent;border-color:var(--line);border-radius:var(--r-sm)}
+.lang button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.brand i{border-radius:var(--r-sm)}
+.chip,.badge,.cchip,.tag-ans{border-radius:999px;padding:1px 8px}
+.chip{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-line)}
+.badge{color:var(--muted);border-color:var(--line)}
+.badge.ok{color:var(--ok);background:var(--ok-soft);border-color:var(--ok-line)}
+.badge.wait{color:var(--warn);background:var(--warn-soft);border-color:var(--warn-line)}
+.tag-ans{color:var(--ok);background:transparent;border-color:var(--ok-line)}
+.opt{background:var(--surface);border-color:var(--line);border-radius:var(--r-sm)}
+.opt.is-answer{background:var(--ok-soft);border-color:var(--ok-line)}
+.fold,.fold[open]{background:transparent;border-color:var(--line);border-radius:var(--r-sm)}
+.fold[open]{border-color:var(--line-strong)}
+.fold .fico{background:transparent;border-color:var(--line-strong);color:var(--muted)}
+.fold.hint .fico,.fold.alt .fico{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-line)}
+.gallery a,.figbox img{border-radius:var(--r-sm);background:#fff}
+.kicker,.stat span,.pcard .row1,.filters .lbl,.pmeta span,.recentbar .lbl,.mkick,.crumbs,.badge,.chip,.cchip,.qmarks,.gallery span,.figcap,.opt .mark,.tag-ans,.chcard .cnt,.qrow .sid,.qrow .mt,.slabel,.plabel{font-size:12px;letter-spacing:.01em;text-transform:none;color:var(--muted)}
+.chip,.cchip{color:var(--accent)}
+.badge.ok,.tag-ans{color:var(--ok)} .badge.wait{color:var(--warn)}
+.stem{font-size:16px}
+.stem.en{font-size:15.5px}
+.fold-body{font-size:15px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
@@ -243,52 +329,26 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
        data-en="Questions regrouped by textbook chapter: one topic across every year and school, all on a single page. Whole past papers stay as the second stage.">题库按课本章节重排：同一考点跨年份、跨学校排在同一页，一页到底做完；历年整卷作为第二阶段，可逐题核对。</p>
   </div>
 
+  <div class="wrap hero" style="padding-bottom:0">
+    <div class="cta">
+      <a class="btn-primary" href="chapters/index.html"><span data-zh="按章节刷题" data-en="Start practising">按章节刷题</span><span aria-hidden="true">→</span></a>
+      <a class="cta-alt" href="#papers" data-zh="或直接做整卷 ↓" data-en="or sit a whole paper ↓">或直接做整卷 ↓</a>
+    </div>
+    <p class="statsline" data-zh="35 章 · 1401 题 · 48 份整卷 · 19 所学校" data-en="35 chapters · 1401 questions · 48 papers · 19 schools">35 章 · 1401 题 · 48 份整卷 · 19 所学校</p>
+    <div class="howto">
+      <span><b>1</b><span data-zh="挑一章" data-en="Pick a chapter">挑一章</span></span>
+      <span><b>2</b><span data-zh="先自己想，卡住点提示" data-en="Try it, then the hint">先自己想，卡住点提示</span></span>
+      <span><b>3</b><span data-zh="对答案，看参考解" data-en="Check the key, read the answer">对答案，看参考解</span></span>
+    </div>
+  </div>
+
   <div class="wrap">
-    <div class="homehead">
-      <span class="kicker" data-zh="选择模式" data-en="Choose a mode">选择模式</span>
-      <span class="kicker" data-zh="35 章 · 1401 题 · 48 份整卷" data-en="35 chapters · 1401 questions · 48 papers">35 章 · 1401 题 · 48 份整卷</span>
-    </div>
-
-    <div class="modes">
-      <a class="mode primary" href="chapters/index.html">
-        <div class="mbody">
-          <span class="mkick">Topical</span>
-          <h2 data-zh="按章节刷题" data-en="Practice by topic">按章节刷题</h2>
-          <p data-zh="同一考点跨年份、跨学校排在同一页，一页到底，配作答框、提示与参考解。"
-             data-en="One topic across every year and school, all on a single page, with answer box, hints and worked answers.">同一考点跨年份、跨学校排在同一页，一页到底，配作答框、提示与参考解。</p>
-        </div>
-        <span class="arrow">→</span>
-      </a>
-
-      <a class="mode" href="#papers">
-        <div class="mbody">
-          <span class="mkick">Past papers</span>
-          <h2 data-zh="整卷模考" data-en="Past papers">整卷模考</h2>
-          <p data-zh="48 份历年毕业考与预考，从第一题做到最后一题。"
-             data-en="48 final and trial papers, start to finish.">48 份历年毕业考与预考，从第一题做到最后一题。</p>
-        </div>
-        <span class="arrow">→</span>
-      </a>
-
-      <div class="mode off">
-        <div class="mbody">
-          <span class="mkick" data-zh="筹备中" data-en="Coming">筹备中</span>
-          <h2 data-zh="收藏与错题" data-en="Saved &amp; wrong ones">收藏与错题</h2>
-          <p data-zh="做错的、想再看的题攒成一册，随时重刷。" data-en="The ones you got wrong or want again, in one place.">做错的、想再看的题攒成一册，随时重刷。</p>
-        </div>
-        <span class="arrow">·</span>
-      </div>
-    </div>
-
-    <div class="recentbar">
+    <div class="recentbar" id="recentbar" hidden>
       <div>
         <span class="lbl">Recent</span>
-        <div id="recent">
-          <p class="rtitle" data-zh="还没开始刷" data-en="Nothing yet">还没开始刷</p>
-          <p class="rsub" data-zh="从任意一章进去，回来这里就能接着做。" data-en="Open any chapter and it will show up here.">从任意一章进去，回来这里就能接着做。</p>
-        </div>
+        <div id="recent"></div>
       </div>
-      <a class="rgo" id="recentgo" href="chapters/index.html" data-zh="去挑一章 →" data-en="Pick a chapter →">去挑一章 →</a>
+      <a class="rgo" id="recentgo" href="chapters/index.html"><span data-lang="zh">去挑一章 →</span><span data-lang="en">Pick a chapter →</span></a>
     </div>
   </div>
 
@@ -864,6 +924,7 @@ document.querySelectorAll(".fbtn").forEach(btn=>{
 try{
   const r=JSON.parse(localStorage.getItem("uec-last")||"null");
   if(r&&r.id){
+    document.getElementById("recentbar").hidden=false;
     document.getElementById("recent").innerHTML='<p class="rtitle"><span data-lang="zh">第 '+r.no+' 章 · '+r.zh+'</span><span data-lang="en">Ch '+r.no+' · '+r.en+'</span></p>'
       +'<p class="rsub"><span data-lang="zh">还剩 '+(r.left||0)+' 题没勾完</span><span data-lang="en">'+(r.left||0)+' left</span></p>';
     const go=document.getElementById("recentgo");

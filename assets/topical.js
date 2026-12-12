@@ -43,28 +43,6 @@
     return gs.filter((g) => g.items.length);
   })();
 
-  /* ---------- 侧栏 ---------- */
-  function renderSide() {
-    const side = document.getElementById("tpside");
-    const done = DATA.filter(isDone).length;
-    side.innerHTML = `
-      <div class="tphead">
-        <a href="index.html" class="tpback" data-zh="← 章节总览" data-en="← All chapters">← 章节总览</a>
-        <span class="tpcnt" data-zh="${DATA.length} 题 · 已做 ${done}" data-en="${DATA.length} questions · ${done} done">${DATA.length} 题 · 已做 ${done}</span>
-      </div>
-      <nav class="tplist">
-        ${META.map((c) => `
-          <div class="tpitem${c.no === CHNO ? " on" : ""}">
-            <a href="practice-${c.id}.html"><b>${String(c.no).padStart(2, "0")}</b><span data-zh="${esc(c.zh)}" data-en="${esc(c.en)}">${esc(c.zh)}</span><i>${c.cnt}</i></a>
-            ${c.no === CHNO ? `<div class="tpsecs">${groups.map((g) => `
-              <div class="tpsec open">
-                <a class="tpsech" href="#sec-${esc(g.no || "x")}" data-sec="${esc(g.no || "x")}"><b>${esc(g.no || "—")}</b><span data-zh="${esc(g.zh)}" data-en="${esc(g.en)}">${esc(g.zh)}</span><i>${g.items.length}</i></a>
-                <div class="tpqs">${g.items.map((q) => `<a href="#q-${DATA.indexOf(q)}" class="tpq${isDone(q) ? " done" : ""}" data-i="${DATA.indexOf(q)}">${esc(q.lb)}${q.pl ? `<small>${esc(q.pl)}</small>` : ""}</a>`).join("")}</div>
-              </div>`).join("")}</div>` : ""}
-          </div>`).join("")}
-      </nav>`;
-  }
-
   /* ---------- 题目卡 ---------- */
   function optHtml(q) {
     return (q.op || []).map((o, i) => {
@@ -116,10 +94,6 @@
         ${partHtml(q)}
         ${q.op.length ? `<ol class="opts tpopts">${optHtml(q)}</ol>` : ""}
         ${q.fig ? `<figure class="tpfig"><img src="../assets/papers/${q.s}/${esc(q.fig.src)}" alt="${esc(q.fig.alt || "题图")}" loading="lazy">${q.fig.caption ? `<figcaption>${bi(q.fig.caption, q.fig.captionEn)}</figcaption>` : ""}</figure>` : ""}
-        <div class="tpask">
-          <label data-zh="作答（只存在你本机，不上传）" data-en="Your answer (stored locally)">作答（只存在你本机，不上传）</label>
-          <textarea rows="3" data-draft placeholder=""></textarea>
-        </div>
         <div class="tpbtns">
           ${q.hint ? `<button type="button" class="btn" data-act="hint" data-zh="看提示" data-en="Hint">看提示</button>` : ""}
           ${q.op.length ? `<button type="button" class="btn" data-act="key" data-zh="对答案" data-en="Show key">对答案</button>` : ""}
@@ -143,12 +117,6 @@
         ${g.items.map((q) => qCard(q, DATA.indexOf(q))).join("")}
       </section>`).join("");
 
-    main.querySelectorAll("[data-draft]").forEach((ta) => {
-      const q = DATA[Number(ta.closest(".tpqcard").dataset.i)];
-      ta.value = LS.get(draftKey(q), "");
-      ta.addEventListener("input", () => LS.set(draftKey(q), ta.value));
-    });
-
     main.addEventListener("click", (ev) => {
       const btn = ev.target.closest("[data-act]");
       if (!btn) return;
@@ -168,16 +136,29 @@
         document.querySelectorAll(`.tpq[data-i="${card.dataset.i}"]`).forEach((el) => el.classList.toggle("done", !on));
         refreshCount();
       } else if (btn.dataset.act === "hint") {
-        showMore(`<details class="fold hint" open><summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint">提示 · 卡住了再看</span></summary><div class="fold-body">${bi(q.hint, q.hintEn)}</div></details>`);
-        btn.disabled = true;
+        let d = more.querySelector("details[data-k=hint]");
+        if (!d) {
+          more.insertAdjacentHTML("beforeend", `<details class="fold hint" data-k="hint" open><summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint">提示 · 卡住了再看</span></summary><div class="fold-body">${bi(q.hint, q.hintEn)}</div></details>`);
+          d = more.querySelector("details[data-k=hint]");
+        } else {
+          d.open = !d.open;
+        }
+        btn.setAttribute("aria-expanded", String(d.open));
       } else if (btn.dataset.act === "key") {
-        card.querySelectorAll(".tpo").forEach((li, i) => li.classList.toggle("ans", i === q.an));
-        btn.disabled = true;
+        const on = card.querySelectorAll(".tpo.ans").length === 0;
+        card.querySelectorAll(".tpo").forEach((li, i) => li.classList.toggle("ans", on && i === q.an));
+        btn.setAttribute("aria-expanded", String(on));
       } else if (btn.dataset.act === "sol") {
+        let d = more.querySelector("details[data-k=sol]");
+        if (d) {
+          d.open = !d.open;
+          btn.setAttribute("aria-expanded", String(d.open));
+          return;
+        }
         const rows = (q.sol || []).map((s) => `<div class="srow">${s.label ? `<span class="slabel">${bi(s.label, s.labelEn)}</span>` : ""}<div class="stext">${bi(s.text, s.textEn)}</div></div>`).join("");
         const alt = q.alt ? `<div class="srow"><span class="slabel">${bi("另解" + ((q.alt.title && " · " + q.alt.title) || ""), "Alt" + ((q.alt.titleEn && " · " + q.alt.titleEn) || ""))}</span><div class="stext">${typeof q.alt === "string" ? tex(q.alt) : bi(q.alt.body, q.alt.bodyEn)}</div></div>` : "";
-        showMore(`<details class="fold sol" open><summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span></summary><div class="fold-body">${rows}${alt}</div></details>`);
-        btn.disabled = true;
+        more.insertAdjacentHTML("beforeend", `<details class="fold sol" data-k="sol" open><summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span></summary><div class="fold-body">${rows}${alt}</div></details>`);
+        btn.setAttribute("aria-expanded", "true");
       }
     });
 
@@ -214,7 +195,6 @@
     } catch {}
   };
 
-  renderSide();
   renderMain();
   refreshCount();
 })();
