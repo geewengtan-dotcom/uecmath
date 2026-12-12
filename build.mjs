@@ -1005,10 +1005,10 @@ ${chHead("综合复习", "Mixed revision", "../")}
   </section>
 </div></main>
 <footer><div class="wrap" data-zh="综合卷按整卷归档，不拆进单章题单；章内题目仍以章节页为准。" data-en="Mixed papers are kept whole, not split into chapter lists; chapter pages remain the place for single-chapter questions.">综合卷按整卷归档，不拆进单章题单；章内题目仍以章节页为准。</div></footer>
-<div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
+<div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
 <div class="nmark" id="nmark"></div>
-<script src="../assets/notes.js?v=6" defer></script>
+<script src="../assets/notes.js?v=7" defer></script>
 ${LANGJS}
 </body></html>`;
 
@@ -1077,14 +1077,14 @@ ${chHead(c.zh, c.en, "../")}
   ${notesBlock}
   <div class="chlist">${blocks || '<p class="note">这一章暂时没有题。</p>'}</div>
 </div></main>
-<div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
+<div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
 <div class="nmark" id="nmark"></div>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
 </script>
-<script src="../assets/notes.js?v=6" defer></script>
+<script src="../assets/notes.js?v=7" defer></script>
 ${LANGJS}
 </body></html>`;
 };

@@ -90,7 +90,7 @@
       host.style.cursor = s > 1 ? "grab" : "";
     });
     window.addEventListener("resize", function () { if (host.classList.contains("on")) apply(); });
-    return { reset: reset };
+    return { reset: reset, step: function (f) { zoomTo(s * f); } };
   }
   var lbZoom = addZoom(im, lb, lb, function () { return [im.naturalWidth, im.naturalHeight]; }),
     crZoom = cr && crimg
@@ -196,6 +196,10 @@
     lb.classList.remove("on");
     hideMark();
   });
+  var nzin = lb.querySelector(".nzin"),
+    nzout = lb.querySelector(".nzout");
+  if (nzin) nzin.addEventListener("click", function (e) { e.stopPropagation(); lbZoom.step(1.3); });
+  if (nzout) nzout.addEventListener("click", function (e) { e.stopPropagation(); lbZoom.step(1 / 1.3); });
   lb.addEventListener("click", function (e) {
     if (e.target === lb) {
       lb.classList.remove("on");
