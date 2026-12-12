@@ -783,23 +783,45 @@ const mixPages = MIXED.reduce((s, f) => s + f.pages.length, 0);
 const NOTES_OCR = existsSync(join(ROOT, "data", "notes-ocr.json")) ? read("data/notes-ocr.json") : {};
 const OCR_NORM = new Map(Object.keys(NOTES_OCR).map((k) => [k.replace(/\s+/g, ""), k]));
 const ocrOf = (file) => NOTES_OCR[file] || NOTES_OCR[OCR_NORM.get(file.replace(/\s+/g, ""))] || null;
-/* 每份笔记的题号索引：点题号直接开该页并高亮该行 */
-const noteIndexHtml = (no, f) => {
-  const o = ocrOf(f.file);
-  if (!o || o.collage) return "";
-  const pre = `../notes/ch${String(no).padStart(2, "0")}`;
+/* 综合卷题级锚点：data/notes-mix-ocr.json，key 也是 PDF 文件名，页图在 notes/mix/ */
+const MIX_OCR = existsSync(join(ROOT, "data", "notes-mix-ocr.json")) ? read("data/notes-mix-ocr.json") : {};
+/* 每份笔记的题号索引：点题号直接开该页并裁出该题 */
+/* 下一题的上界：同页里 y 更大的最近一个锚点，找不到就留 0.18 的窗口 */
+const y2of = (list, k) => {
+  const cur = list[k].y;
+  for (let j = k + 1; j < list.length; j++) {
+    const ny = list[j].y;
+    if (ny != null && ny > cur + 0.02) return Math.min(1, ny);
+  }
+  return Math.min(1, cur + 0.18);
+};
+const nqBtns = (pages, f, pre, collage) => {
   const btns = [];
-  for (const p of o.pages) {
-    for (const a of p.anchors) {
-      const file = `${f.date}-p${String(p.page).padStart(2, "0")}.webp`;
-      if (!f.pages.includes(file)) continue;
+  for (const p of pages) {
+    const file = `${f.date}-p${String(p.page).padStart(2, "0")}.webp`;
+    if (!f.pages.includes(file)) continue;
+    const list = p.anchors.slice().sort((x, z) => (x.y == null ? 9 : x.y) - (z.y == null ? 9 : z.y));
+    list.forEach((a, k) => {
       const label = a.group && a.group.length ? a.group.join("·") : a.no;
-      const isPage = a.y == null;
-      btns.push(`<button class="nq${isPage ? " pageonly" : ""}" data-full="${pre}/${file}" data-cap="${esc(f.date)} · ${esc(a.no)}"${isPage ? "" : ` data-y="${a.y}"`} title="${isPage ? "该题在此页（未定位到行）" : "跳到该题"}">${esc(label)}</button>`);
-    }
+      /* 拼贴页：题号分散批注，y 不可靠，只做页级跳转、不裁图 */
+      const isPage = a.y == null || collage;
+      btns.push(`<button class="nq${isPage ? " pageonly" : ""}" data-full="${pre}/${file}" data-cap="${esc(f.date)} · ${esc(a.no)}"${isPage ? "" : ` data-y="${a.y}" data-y2="${y2of(list, k)}"`} title="${isPage ? "该题在此页（不裁图）" : "看该题"}">${esc(label)}</button>`);
+    });
   }
   if (!btns.length) return "";
   return `<div class="nidx">${btns.join("")}</div>`;
+};
+const noteIndexHtml = (no, f) => {
+  const o = ocrOf(f.file);
+  if (!o) return "";
+  return nqBtns(o.pages, f, `../notes/ch${String(no).padStart(2, "0")}`, o.collage);
+};
+
+/* 综合卷的题号索引：页图在 notes/mix/，锚点来自 data/notes-mix-ocr.json */
+const mixIndexHtml = (f) => {
+  const o = MIX_OCR[f.file];
+  if (!o) return "";
+  return nqBtns(o.pages, f, "../notes/mix", false);
 };
 
 /* ---------- 难度分档：band（高数一/高数二/高级数学）+ level 1-5 ---------- */
@@ -888,6 +910,13 @@ const CH_CSS = `
 .nlb .nbar{margin-top:12px;display:flex;gap:16px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
 .nlb button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .nlb button:hover{border-color:#eee}
+.ncr{position:fixed;inset:0;background:rgba(18,18,16,.9);display:none;z-index:92;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.ncr.on{display:flex}
+.ncr .crbox{background:#fff;border-radius:3px;box-shadow:0 8px 40px rgba(0,0,0,.5);overflow:hidden;max-width:97vw}
+.ncr .crimg{background-repeat:no-repeat;background-color:#fff;width:min(860px,94vw)}
+.ncr .crbar{margin-top:12px;display:flex;gap:14px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
+.ncr button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
+.ncr button:hover{border-color:#eee}
 @media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
@@ -946,12 +975,15 @@ ${chHead("综合复习", "Mixed revision", "../")}
   <section class="notesec" id="notes">
     ${MIXED.map((f) => `<div class="notefile">
       <div class="nfhd"><b>${esc(f.date)}</b>${f.topicZh ? `<span class="nft" data-zh="${esc(f.topicZh)}" data-en="${esc(f.topicEn || "")}">${esc(f.topicZh)}</span>` : ""}<span class="nfc">${f.pages.length} <span data-zh="页" data-en="pages">页</span></span></div>
+      ${mixIndexHtml(f)}
       <div class="notegrid">${f.pages.map((pg, i) => `<button class="nthumb" data-full="../notes/mix/${pg}" data-cap="${esc(f.date)} · ${i + 1}/${f.pages.length}"><img loading="lazy" src="../notes/mix/${pg}" alt="${esc(f.date)} p${i + 1}"></button>`).join("")}</div>
     </div>`).join("")}
   </section>
 </div></main>
 <footer><div class="wrap" data-zh="综合卷按整卷归档，不拆进单章题单；章内题目仍以章节页为准。" data-en="Mixed papers are kept whole, not split into chapter lists; chapter pages remain the place for single-chapter questions.">综合卷按整卷归档，不拆进单章题单；章内题目仍以章节页为准。</div></footer>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
+<div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
+<div class="nmark" id="nmark"></div>
 <script src="../assets/notes.js" defer></script>
 ${LANGJS}
 </body></html>`;
@@ -1023,6 +1055,7 @@ ${chHead(c.zh, c.en, "../")}
   ${notesBlock}
 </div></main>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
+<div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
 <div class="nmark" id="nmark"></div>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
 <script>

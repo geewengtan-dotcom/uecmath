@@ -297,6 +297,13 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 .nlb .nbar{margin-top:12px;display:flex;gap:16px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
 .nlb button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .nlb button:hover{border-color:#eee}
+.ncr{position:fixed;inset:0;background:rgba(18,18,16,.9);display:none;z-index:92;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.ncr.on{display:flex}
+.ncr .crbox{background:#fff;border-radius:3px;box-shadow:0 8px 40px rgba(0,0,0,.5);overflow:hidden;max-width:97vw}
+.ncr .crimg{background-repeat:no-repeat;background-color:#fff;width:min(860px,94vw)}
+.ncr .crbar{margin-top:12px;display:flex;gap:14px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
+.ncr button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
+.ncr button:hover{border-color:#eee}
 @media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}

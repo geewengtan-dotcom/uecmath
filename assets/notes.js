@@ -5,7 +5,11 @@
   var im = lb.querySelector("img"),
     cap = lb.querySelector(".ncap"),
     mk = document.getElementById("nmark"),
-    i = 0;
+    cr = document.getElementById("ncr"),
+    crimg = cr ? cr.querySelector(".crimg") : null,
+    crcap = cr ? cr.querySelector(".crcap") : null,
+    i = 0,
+    lastK = -1;
   function hideMark() {
     if (mk) mk.style.display = "none";
   }
@@ -31,6 +35,34 @@
       mk.style.top = Math.round(r.top + yy * r.height - 8) + "px";
     });
   }
+  /* 题级裁图：用页图作背景，只露出锚点到下一题之间那一段 */
+  function crop(full, y, y2, caption) {
+    if (!crimg) return;
+    var W = Math.min(860, Math.round(window.innerWidth * 0.94));
+    crimg.style.width = W + "px";
+    crcap.textContent = caption || "";
+    var probe = new Image();
+    probe.onload = function () {
+      var nh = probe.naturalHeight || 1,
+        nw = probe.naturalWidth || 1,
+        fullH = (nh / nw) * W,
+        a = parseFloat(y),
+        b = parseFloat(y2);
+      if (isNaN(a)) a = 0;
+      if (isNaN(b) || b <= a) b = Math.min(1, a + 0.18);
+      var top = Math.max(0, a * fullH - 16),
+        bot = Math.min(fullH, b * fullH + 16),
+        h = Math.max(140, Math.min(bot - top, window.innerHeight * 0.82));
+      crimg.style.height = Math.round(h) + "px";
+      crimg.style.backgroundImage = "url(" + full + ")";
+      crimg.style.backgroundSize = W + "px auto";
+      crimg.style.backgroundPosition = "0 " + Math.round(-top) + "px";
+      lb.classList.remove("on");
+      hideMark();
+      cr.classList.add("on");
+    };
+    probe.src = full;
+  }
   th.forEach(function (b, k) {
     b.addEventListener("click", function () {
       show(k);
@@ -41,6 +73,11 @@
       var k = -1;
       for (var j = 0; j < th.length; j++)
         if (th[j].dataset.full === b.dataset.full) { k = j; break; }
+      lastK = k;
+      if (b.dataset.y && b.dataset.y2 && cr) {
+        crop(b.dataset.full, b.dataset.y, b.dataset.y2, b.dataset.cap);
+        return;
+      }
       if (k >= 0) show(k);
       else {
         im.src = b.dataset.full;
@@ -68,8 +105,24 @@
       hideMark();
     }
   });
+  if (cr) {
+    cr.querySelector(".crfull").addEventListener("click", function () {
+      cr.classList.remove("on");
+      if (lastK >= 0) show(lastK);
+    });
+    cr.querySelector(".crclose").addEventListener("click", function () {
+      cr.classList.remove("on");
+    });
+    cr.addEventListener("click", function (e) {
+      if (e.target === cr || e.target.classList.contains("crbox")) cr.classList.remove("on");
+    });
+  }
   window.addEventListener("resize", hideMark);
   document.addEventListener("keydown", function (e) {
+    if (cr && cr.classList.contains("on")) {
+      if (e.key === "Escape") cr.classList.remove("on");
+      return;
+    }
     if (!lb.classList.contains("on")) return;
     if (e.key === "Escape") {
       lb.classList.remove("on");
