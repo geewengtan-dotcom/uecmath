@@ -100,12 +100,22 @@
   document.addEventListener("gesturestart", function (e) {
     if (!(e.target.closest && e.target.closest("#nlb, #ncr"))) e.preventDefault();
   });
+  /* 宽屏走 2 倍页图（notes2x），手机仍用普通版省流量；缺图自动回退 */
+  var USE_HD = !!(window.matchMedia && window.matchMedia("(min-width:820px)").matches);
+  function hdOf(u) { return u ? u.replace("/notes/", "/notes2x/") : u; }
   function hideMark() {
     if (mk) mk.style.display = "none";
   }
   function show(k) {
     i = (k + th.length) % th.length;
-    im.src = th[i].dataset.full;
+    var u = th[i].dataset.full;
+    if (USE_HD) {
+      im.onerror = function () { im.onerror = null; im.src = u; };
+      im.src = hdOf(u);
+    } else {
+      im.onerror = null;
+      im.src = u;
+    }
     cap.textContent = th[i].dataset.cap;
     if (lbZoom) lbZoom.reset();
     lb.classList.add("on");
@@ -149,7 +159,7 @@
       if (top < 0.01) top = 0.01;
       if (top + hf > 0.99) top = Math.max(0.01, 0.99 - hf);
       crimg.style.height = Math.round(hf * fullH) + "px";
-      crimg.style.backgroundImage = "url(" + full + ")";
+      crimg.style.backgroundImage = "url(" + (USE_HD ? hdOf(full) : full) + ")";
       crimg.style.backgroundSize = W + "px auto";
       crimg.style.backgroundPosition = "0 " + Math.round(-top * fullH) + "px";
       crimg.__nat = probe.naturalWidth || 0;
@@ -158,7 +168,11 @@
       hideMark();
       cr.classList.add("on");
     };
-    probe.src = full;
+    probe.onerror = function () {
+      if (probe.src.indexOf("/notes2x/") > -1) { probe.src = full; return; }
+      cr.classList.remove("on");
+    };
+    probe.src = USE_HD ? hdOf(full) : full;
   }
   th.forEach(function (b, k) {
     b.addEventListener("click", function () {
