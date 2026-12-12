@@ -779,6 +779,28 @@ const notePageCount = (no) => (NOTES[no] || []).reduce((s, f) => s + f.pages.len
 /* 综合复习：三份跨章综合卷，页图在 notes/mix/ */
 const MIXED = existsSync(join(ROOT, "data", "notes-mixed.json")) ? read("data/notes-mixed.json") : [];
 const mixPages = MIXED.reduce((s, f) => s + f.pages.length, 0);
+/* 题级锚点：data/notes-ocr.json，key 是 PDF 文件名 */
+const NOTES_OCR = existsSync(join(ROOT, "data", "notes-ocr.json")) ? read("data/notes-ocr.json") : {};
+const OCR_NORM = new Map(Object.keys(NOTES_OCR).map((k) => [k.replace(/\s+/g, ""), k]));
+const ocrOf = (file) => NOTES_OCR[file] || NOTES_OCR[OCR_NORM.get(file.replace(/\s+/g, ""))] || null;
+/* 每份笔记的题号索引：点题号直接开该页并高亮该行 */
+const noteIndexHtml = (no, f) => {
+  const o = ocrOf(f.file);
+  if (!o || o.collage) return "";
+  const pre = `../notes/ch${String(no).padStart(2, "0")}`;
+  const btns = [];
+  for (const p of o.pages) {
+    for (const a of p.anchors) {
+      const file = `${f.date}-p${String(p.page).padStart(2, "0")}.webp`;
+      if (!f.pages.includes(file)) continue;
+      const label = a.group && a.group.length ? a.group.join("·") : a.no;
+      const isPage = a.y == null;
+      btns.push(`<button class="nq${isPage ? " pageonly" : ""}" data-full="${pre}/${file}" data-cap="${esc(f.date)} · ${esc(a.no)}"${isPage ? "" : ` data-y="${a.y}"`} title="${isPage ? "该题在此页（未定位到行）" : "跳到该题"}">${esc(label)}</button>`);
+    }
+  }
+  if (!btns.length) return "";
+  return `<div class="nidx">${btns.join("")}</div>`;
+};
 
 /* ---------- 难度分档：band（高数一/高数二/高级数学）+ level 1-5 ---------- */
 const DIFF = read("data/difficulty.json");
@@ -859,6 +881,10 @@ const CH_CSS = `
 .nthumb img{width:100%;height:auto;display:block}
 .nthumb:hover{border-color:var(--fg)}
 .nlink{font-family:var(--mono);font-size:11.5px;color:var(--accent);text-decoration:none;margin-left:14px}
+.nidx{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
+.nq{font-family:var(--mono);font-size:11px;color:var(--accent);background:none;border:1px solid var(--border);border-radius:3px;padding:1px 6px;cursor:pointer;line-height:1.5}
+.nq:hover{border-color:var(--fg);background:var(--sheet)}
+.nmark{position:fixed;background:rgba(255,214,0,.30);border-top:2px solid #f0a800;pointer-events:none;z-index:95;display:none}
 .nlb{position:fixed;inset:0;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px}
 .nlb.on{display:flex}
 .nlb img{max-width:97vw;max-height:86vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5)}
@@ -971,6 +997,7 @@ const chapterHtml = (c) => {
     <div class="note" data-zh="上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。" data-en="Scans of handwritten class work: the questions are in English, the explanations and jottings in Chinese. Tap a thumbnail to enlarge; arrow keys page through, Esc closes.">上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。</div>
     ${nsrc.map((f) => `<div class="notefile">
       <div class="nfhd"><b>${esc(f.date)}</b>${f.topicZh ? `<span class="nft" data-zh="${esc(f.topicZh)}" data-en="${esc(f.topicEn || "")}">${esc(f.topicZh)}</span>` : ""}<span class="nfc">${f.pages.length} <span data-zh="页" data-en="pages">页</span></span></div>
+      ${noteIndexHtml(c.no, f)}
       <div class="notegrid">${f.pages.map((pg, i) => `<button class="nthumb" data-full="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" data-cap="${esc(f.date)} · ${i + 1}/${f.pages.length}"><img loading="lazy" src="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" alt="${esc(f.date)} p${i + 1}"></button>`).join("")}</div>
     </div>`).join("")}
   </section>` : "";
@@ -1002,6 +1029,7 @@ ${chHead(c.zh, c.en, "../")}
   ${notesBlock}
 </div></main>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
+<div class="nmark" id="nmark"></div>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});

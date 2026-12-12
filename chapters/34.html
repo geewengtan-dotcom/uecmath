@@ -290,6 +290,10 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 .nthumb img{width:100%;height:auto;display:block}
 .nthumb:hover{border-color:var(--fg)}
 .nlink{font-family:var(--mono);font-size:11.5px;color:var(--accent);text-decoration:none;margin-left:14px}
+.nidx{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
+.nq{font-family:var(--mono);font-size:11px;color:var(--accent);background:none;border:1px solid var(--border);border-radius:3px;padding:1px 6px;cursor:pointer;line-height:1.5}
+.nq:hover{border-color:var(--fg);background:var(--sheet)}
+.nmark{position:fixed;background:rgba(255,214,0,.30);border-top:2px solid #f0a800;pointer-events:none;z-index:95;display:none}
 .nlb{position:fixed;inset:0;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px}
 .nlb.on{display:flex}
 .nlb img{max-width:97vw;max-height:86vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5)}
@@ -513,6 +517,7 @@ body{background-image:none}
   
 </div></main>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
+<div class="nmark" id="nmark"></div>
 <footer><div class="wrap">uecmath · CH 34</div></footer>
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
