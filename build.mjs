@@ -1008,7 +1008,7 @@ ${chHead("综合复习", "Mixed revision", "../")}
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><i class="nhd" style="display:none">2×</i><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
 <div class="nmark" id="nmark"></div>
-<script src="../assets/notes.js?v=9" defer></script>
+<script src="../assets/notes.js?v=10" defer></script>
 ${LANGJS}
 </body></html>`;
 
@@ -1084,7 +1084,7 @@ ${chHead(c.zh, c.en, "../")}
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
 </script>
-<script src="../assets/notes.js?v=9" defer></script>
+<script src="../assets/notes.js?v=10" defer></script>
 ${LANGJS}
 </body></html>`;
 };
@@ -1283,4 +1283,5 @@ if (process.env.ONLY) {
 }
 
 console.log(`built: index.html, about.html, ${papers.length} paper pages, ${CHAPTERS.length} chapter pages, ${rows.length - 1} questions`);
+
 

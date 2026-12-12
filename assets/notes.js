@@ -102,7 +102,7 @@
   });
   /* 宽屏走 2 倍页图（notes2x），手机仍用普通版省流量；缺图自动回退 */
   var USE_HD = !!(window.matchMedia && window.matchMedia("(min-width:820px)").matches);
-  function hdOf(u) { return u ? u.replace("/notes/", "/notes2x/") : u; }
+  function hdOf(u) { return u ? u.replace("/notes/", "/notes2x/") + "?v=2" : u; }
   function hideMark() {
     if (mk) mk.style.display = "none";
   }
