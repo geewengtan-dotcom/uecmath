@@ -10,88 +10,92 @@
     crcap = cr ? cr.querySelector(".crcap") : null,
     i = 0,
     lastK = -1;
-  /* 缩放：滚轮、双指、拖动。裁图窗口和整页大图共用。 */
-  function addZoom(el, wrap) {
-    var s = 1, tx = 0, ty = 0, d0 = null, s0 = 1, mx = 0, my = 0, drag = null, mdrag = null;
+  /* 缩放：一律以画面中心为基准；上限到原图 1:1（再放只会糊）；拖动只负责搬运，且有边界 */
+  function addZoom(el, host, viewport, getNat) {
+    var s = 1, px = 0, py = 0, d0 = null, s0 = 1, drag = null, mdrag = null;
+    function size() {
+      return [el.offsetWidth || el.clientWidth || 1, el.offsetHeight || el.clientHeight || 1];
+    }
+    function maxS() {
+      var n = getNat ? getNat() : null, b = size();
+      if (!n || !n[0]) return 3;
+      var r = n[0] / b[0];
+      if (n[1]) r = Math.min(r, n[1] / b[1]);
+      return Math.min(4, Math.max(1.05, r));
+    }
     function apply() {
+      var b = size(), vw = viewport.clientWidth, vh = viewport.clientHeight;
+      var mx = Math.max(0, (b[0] * s - vw) / 2);
+      var my = Math.max(0, (b[1] * s - vh) / 2);
+      px = Math.min(mx, Math.max(-mx, px));
+      py = Math.min(my, Math.max(-my, py));
+      var tx = (1 - s) * b[0] / 2 + px;
+      var ty = (1 - s) * b[1] / 2 + py;
       el.style.transform = "translate3d(" + tx + "px," + ty + "px,0) scale(" + s + ")";
-      wrap.style.cursor = s > 1 ? "grab" : "";
+      host.style.cursor = s > 1 ? "grab" : "";
     }
-    function reset() { s = 1; tx = 0; ty = 0; apply(); }
-    function local(e) {
-      var r = wrap.getBoundingClientRect();
-      return [e.clientX - r.left, e.clientY - r.top];
-    }
-    function zoomTo(ns, cx, cy) {
-      ns = Math.max(1, Math.min(5, ns));
+    function reset() { s = 1; px = 0; py = 0; apply(); }
+    function zoomTo(ns) {
+      ns = Math.min(maxS(), Math.max(1, ns));
       if (Math.abs(ns - s) < 1e-4) return;
-      var k = ns / s;
-      tx = cx - (cx - tx) * k;
-      ty = cy - (cy - ty) * k;
       s = ns;
-      if (s <= 1.001) { s = 1; tx = 0; ty = 0; }
+      if (s <= 1.001) { s = 1; px = 0; py = 0; }
       apply();
     }
-    wrap.addEventListener("wheel", function (e) {
-      if (!wrap.classList.contains("on")) return;
+    host.addEventListener("wheel", function (e) {
+      if (!host.classList.contains("on")) return;
       e.preventDefault();
-      var p = local(e);
-      zoomTo(s * Math.exp(-e.deltaY * 0.0022), p[0], p[1]);
+      zoomTo(s * Math.exp(-e.deltaY * 0.0022));
     }, { passive: false });
-    wrap.addEventListener("dblclick", function (e) {
-      if (!wrap.classList.contains("on")) return;
-      e.preventDefault();
-      var p = local(e);
-      zoomTo(s > 1.2 ? 1 : 2.4, p[0], p[1]);
-    });
-    wrap.addEventListener("touchstart", function (e) {
+    host.addEventListener("touchstart", function (e) {
       if (e.touches.length === 2) {
-        var a = e.touches[0], b = e.touches[1], r = wrap.getBoundingClientRect();
+        var a = e.touches[0], b = e.touches[1];
         d0 = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
         s0 = s;
-        mx = (a.clientX + b.clientX) / 2 - r.left;
-        my = (a.clientY + b.clientY) / 2 - r.top;
       } else if (e.touches.length === 1 && s > 1) {
         drag = [e.touches[0].clientX, e.touches[0].clientY];
       }
     }, { passive: false });
-    wrap.addEventListener("touchmove", function (e) {
+    host.addEventListener("touchmove", function (e) {
       if (e.touches.length === 2 && d0) {
         e.preventDefault();
         var a = e.touches[0], b = e.touches[1];
         var d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
-        zoomTo(s0 * d / d0, mx, my);
+        zoomTo(s0 * d / d0);
       } else if (drag && e.touches.length === 1 && s > 1) {
         e.preventDefault();
-        tx += e.touches[0].clientX - drag[0];
-        ty += e.touches[0].clientY - drag[1];
+        px += e.touches[0].clientX - drag[0];
+        py += e.touches[0].clientY - drag[1];
         drag = [e.touches[0].clientX, e.touches[0].clientY];
         apply();
       }
     }, { passive: false });
-    wrap.addEventListener("touchend", function (e) {
+    host.addEventListener("touchend", function (e) {
       if (e.touches.length < 2) d0 = null;
       if (!e.touches.length) drag = null;
     });
-    wrap.addEventListener("mousedown", function (e) {
-      if (s > 1 && e.target !== wrap) { mdrag = [e.clientX, e.clientY]; wrap.style.cursor = "grabbing"; }
+    host.addEventListener("mousedown", function (e) {
+      if (s > 1 && e.target !== host) { mdrag = [e.clientX, e.clientY]; host.style.cursor = "grabbing"; }
     });
     window.addEventListener("mousemove", function (e) {
       if (!mdrag) return;
-      tx += e.clientX - mdrag[0];
-      ty += e.clientY - mdrag[1];
+      px += e.clientX - mdrag[0];
+      py += e.clientY - mdrag[1];
       mdrag = [e.clientX, e.clientY];
       apply();
     });
     window.addEventListener("mouseup", function () {
       if (!mdrag) return;
       mdrag = null;
-      wrap.style.cursor = s > 1 ? "grab" : "";
+      host.style.cursor = s > 1 ? "grab" : "";
     });
+    window.addEventListener("resize", function () { if (host.classList.contains("on")) apply(); });
     return { reset: reset };
   }
-  var lbZoom = addZoom(im, lb),
-    crZoom = cr && crimg ? addZoom(crimg, cr) : null;
+  var lbZoom = addZoom(im, lb, lb, function () { return [im.naturalWidth, im.naturalHeight]; }),
+    crZoom = cr && crimg
+      ? addZoom(crimg, cr, cr.querySelector(".crbox"), function () { return [crimg.__nat || 0, 0]; })
+      : null;
   /* iOS 不认 user-scalable=no，这里补一刀：页面本身不许双指缩放，图里的缩放走上面 */
   document.addEventListener("gesturestart", function (e) {
     if (!(e.target.closest && e.target.closest("#nlb, #ncr"))) e.preventDefault();
@@ -125,7 +129,7 @@
   /* 题级裁图：题目放在窗口正中；靠近页顶/页底时窗口贴边，题仍完整显示 */
   function crop(full, y, y2, caption) {
     if (!crimg) return;
-    var W = Math.min(860, Math.round(window.innerWidth * 0.94));
+    var W = Math.min(860, Math.max(240, window.innerWidth - 40));
     crimg.style.width = W + "px";
     crcap.textContent = caption || "";
     var probe = new Image();
@@ -148,6 +152,7 @@
       crimg.style.backgroundImage = "url(" + full + ")";
       crimg.style.backgroundSize = W + "px auto";
       crimg.style.backgroundPosition = "0 " + Math.round(-top * fullH) + "px";
+      crimg.__nat = probe.naturalWidth || 0;
       if (crZoom) crZoom.reset();
       lb.classList.remove("on");
       hideMark();

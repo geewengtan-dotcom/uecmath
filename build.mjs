@@ -91,8 +91,8 @@ const CSS = `
   --radius:4px;
 }
 *{box-sizing:border-box}
-html{background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+html{background:var(--bg);overflow-x:hidden;overscroll-behavior-x:none}
+body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100%;
   background-image:linear-gradient(rgba(28,26,23,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(28,26,23,.035) 1px,transparent 1px);
   background-size:24px 24px;background-attachment:fixed}
 a{color:inherit;text-decoration:none}
@@ -927,16 +927,16 @@ const CH_CSS = `
 .nq{font-family:var(--mono);font-size:11px;color:var(--accent);background:none;border:1px solid var(--border);border-radius:3px;padding:1px 6px;cursor:pointer;line-height:1.5}
 .nq:hover{border-color:var(--fg);background:var(--sheet)}
 .nmark{position:fixed;background:rgba(255,214,0,.30);border-top:2px solid #f0a800;pointer-events:none;z-index:95;display:none}
-.nlb{position:fixed;inset:0;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px;touch-action:none}
+.nlb{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;overflow:hidden;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px;box-sizing:border-box;touch-action:none}
 .nlb.on{display:flex}
-.nlb img{max-width:97vw;max-height:86vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5);transform-origin:0 0;will-change:transform;touch-action:none}
+.nlb img{max-width:calc(100vw - 40px);max-height:82vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5);transform-origin:0 0;will-change:transform;touch-action:none}
 .nlb .nbar{margin-top:12px;display:flex;gap:16px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
 .nlb button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .nlb button:hover{border-color:#eee}
-.ncr{position:fixed;inset:0;background:rgba(18,18,16,.9);display:none;z-index:92;flex-direction:column;align-items:center;justify-content:center;padding:18px;touch-action:none}
+.ncr{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;overflow:hidden;background:rgba(18,18,16,.9);display:none;z-index:92;flex-direction:column;align-items:center;justify-content:center;padding:18px;box-sizing:border-box;touch-action:none}
 .ncr.on{display:flex}
-.ncr .crbox{background:#fff;border-radius:3px;box-shadow:0 8px 40px rgba(0,0,0,.5);overflow:hidden;max-width:97vw}
-.ncr .crimg{background-repeat:no-repeat;background-color:#fff;width:min(860px,94vw);transform-origin:0 0;will-change:transform;touch-action:none}
+.ncr .crbox{background:#fff;border-radius:3px;box-shadow:0 8px 40px rgba(0,0,0,.5);overflow:hidden;max-width:100%}
+.ncr .crimg{background-repeat:no-repeat;background-color:#fff;width:min(860px,calc(100vw - 40px));transform-origin:0 0;will-change:transform;touch-action:none}
 .ncr .crbar{margin-top:12px;display:flex;gap:14px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
 .ncr button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .ncr button:hover{border-color:#eee}
@@ -1007,7 +1007,7 @@ ${chHead("综合复习", "Mixed revision", "../")}
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
 <div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
 <div class="nmark" id="nmark"></div>
-<script src="../assets/notes.js?v=4" defer></script>
+<script src="../assets/notes.js?v=5" defer></script>
 ${LANGJS}
 </body></html>`;
 
@@ -1083,7 +1083,7 @@ ${chHead(c.zh, c.en, "../")}
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
 </script>
-<script src="../assets/notes.js?v=4" defer></script>
+<script src="../assets/notes.js?v=5" defer></script>
 ${LANGJS}
 </body></html>`;
 };
