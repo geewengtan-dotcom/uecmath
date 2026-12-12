@@ -142,6 +142,17 @@ a{color:inherit;text-decoration:none}
 .howto b{font-family:var(--mono);font-weight:400;color:var(--accent);margin-right:4px}
 .howto span{display:inline-flex;align-items:center;gap:2px}
 .howto span+span::before{content:"·";margin:0 10px 0 0;color:var(--line-strong)}
+.paperfold{border:1px solid var(--line);border-radius:10px;background:var(--surface);margin:40px 0 0;overflow:hidden}
+.paperfold>summary{list-style:none;cursor:pointer;padding:18px 20px;margin:0;position:relative}
+.paperfold>summary::-webkit-details-marker{display:none}
+.paperfold>summary:hover{background:var(--subtle)}
+.paperfold>summary::after{content:"▾";position:absolute;right:20px;top:22px;font-size:12px;color:var(--muted);transition:transform .15s}
+.paperfold[open]>summary::after{transform:rotate(180deg)}
+.paperfold[open]>summary{border-bottom:1px solid var(--line)}
+.pfhint{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.paperfold .filters{padding:14px 20px 0}
+.paperfold .plist{margin:12px 20px 18px}
+.paperfold .note{margin:0 20px 18px}
 .modehead{margin:44px 0 14px}
 .modehead .mh{font-family:var(--serif);font-weight:400;font-size:24px;margin:7px 0 0;color:var(--ink)}
 .tpdone{width:30px;height:24px;padding:0;display:inline-grid;place-items:center;font-family:var(--mono);font-size:12px;line-height:1;cursor:pointer;background:none}
@@ -436,7 +447,7 @@ const FONTLINK = `<link rel="preconnect" href="https://fonts.googleapis.com"><li
 
 const indexHtml = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>uecmath · UEC Advanced Maths past papers</title>
+<title>uecmath · UEC 高级数学按章节复习</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
 <body data-lang="en">
@@ -472,11 +483,13 @@ ${header("题库", "", "Papers")}
     </div>
   </div>
 
-  <div class="wrap" id="papers">
-    <div class="modehead">
-      <span class="kicker" data-zh="历年试卷" data-en="Past papers">历年试卷</span>
+  <div class="wrap">
+    <details class="paperfold" id="papers">
+    <summary class="modehead">
+      <span class="kicker" data-zh="历年试卷 · 折叠" data-en="Past papers · collapsed">历年试卷 · 折叠</span>
       <h2 class="mh" data-zh="整卷，从第一题做到最后一题" data-en="A whole paper, start to finish">整卷，从第一题做到最后一题</h2>
-    </div>
+      <span class="pfhint" data-zh="48 份 · 点开选年份与卷别" data-en="48 papers · open to filter">48 份 · 点开选年份与卷别</span>
+    </summary>
     <div class="filters">
       <div class="grp"><span class="lbl" data-zh="年份" data-en="Year">年份</span>
         <button class="fbtn" data-filter="year" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
@@ -494,10 +507,15 @@ ${header("题库", "", "Papers")}
   <div class="wrap"><div class="plist">${papers.map(card).join("")}</div>
     <div class="note" data-zh="已录入 ${papers.filter((p) => qCount(p) > 0).length} 份卷、共 ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} 题${papers.filter((p) => !qCount(p)).length ? `；另有 ${papers.filter((p) => !qCount(p)).length} 份暂放扫描件` : ""}。题目逐字重排并对照原卷核对，附提示、另解与参考解。"
       data-en="${papers.filter((p) => qCount(p) > 0).length} of ${papers.length} papers catalogued, ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} questions in total${papers.filter((p) => !qCount(p)).length ? `; the rest have scans only` : ""}. Every question is re-typeset and checked against the scan, with hints, alt solutions and worked answers.">已录入 ${papers.filter((p) => qCount(p) > 0).length} 份卷、共 ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} 题。题目逐字重排并对照原卷核对，附提示、另解与参考解。</div>
+    </details>
   </div>
 </main>
 <footer><div class="wrap" data-zh="内容来自各校公开流传的试卷扫描件，仅作学习与索引用途；版权归原校所有。" data-en="Scans of papers circulated among students, for study and indexing only; copyright belongs to the schools.">内容来自各校公开流传的试卷扫描件，仅作学习与索引用途；版权归原校所有。</div></footer>
 <script>
+const pf=document.getElementById("papers");
+const openPF=()=>{if(pf)pf.open=true};
+if(location.hash==="#papers")openPF();
+document.querySelectorAll('a[href="#papers"]').forEach(a=>a.addEventListener("click",openPF));
 document.querySelectorAll(".fbtn").forEach(btn=>{
   btn.addEventListener("click",()=>{
     const f=btn.dataset.filter, v=btn.dataset.value;
@@ -702,12 +720,14 @@ ${header("说明", "", "About")}
   <div class="hero"><span class="kicker">About</span><h1 data-zh="这个站是怎么做的" data-en="How this site is made">这个站是怎么做的</h1></div>
   <div class="note" style="font-size:14.5px;line-height:2">
     <p><b data-zh="一、题目全部重排" data-en="1. Everything is re-typeset">一、题目全部重排</b><br>
-    <span data-zh="扫描件没有文字层，无法直接检索。每道题都由人工看原卷录入，公式用 LaTeX 排版，构建时渲染成静态 HTML。" data-en="The scans have no text layer. Every question is typed by hand from the scan; formulas are LaTeX, rendered to static HTML at build time.">扫描件没有文字层，无法直接检索。每道题都由人工看原卷录入，公式用 LaTeX 排版，构建时渲染成静态 HTML。</span></p>
+    <span data-zh="扫描件没有文字层，无法直接检索。每道题都对照原卷录入：AI 先出初稿，人工逐条核对，公式用 LaTeX 排版，构建时渲染成静态 HTML。" data-en="The scans have no text layer. Every question is typed from the scan: an AI draft first, then checked line by line against the paper; formulas are LaTeX, rendered to static HTML at build time.">扫描件没有文字层，无法直接检索。每道题都由人工看原卷录入，公式用 LaTeX 排版，构建时渲染成静态 HTML。</span></p>
     <p><b data-zh="二、答案是算出来的，不是抄的" data-en="2. Answers are computed, not copied">二、答案是算出来的，不是抄的</b><br>
     <span data-zh="原卷上的笔迹来自学生，可能出错。录入时逐题重算，标注「已算过 · 待复核」；拿不准的标「待核对」，并写明分歧点，不做猜测。" data-en="Marks on the scans are students'. Each answer is recomputed; uncertain ones are flagged with the reason instead of being guessed.">原卷上的笔迹来自学生，可能出错。录入时逐题重算，标注「已算过 · 待复核」；拿不准的标「待核对」，并写明分歧点，不做猜测。</span></p>
     <p><b data-zh="三、提示与另解：先自己想，卡住再开" data-en="3. Hints and alternative methods">三、提示与另解：先自己想，卡住再开</b><br>
     <span data-zh="每题下方有一个折叠的「提示」，只给方向（该用哪个定理、要不要代特值），不给答案，默认收起，避免一眼就被剧透。部分选择题另附「另解」——不按课本那套路走，比如代特值筛选项、求导反推积分、只看不等式端点，专门用来练考场上省时间的思路。" data-en="Each question has a collapsed hint that gives direction only, never the answer. Some have an alternative method — substituting values, differentiating backwards, checking only endpoints — the quick routes worth having in an exam.">每题下方有一个折叠的「提示」，只给方向（该用哪个定理、要不要代特值），不给答案，默认收起，避免一眼就被剧透。部分选择题另附「另解」——不按课本那套路走，比如代特值筛选项、求导反推积分、只看不等式端点，专门用来练考场上省时间的思路。</span></p>
-    <p><b data-zh="四、版权" data-en="4. Copyright">四、版权</b><br>
+    <p><b data-zh="四、AI 参与程度" data-en="4. How much AI is involved">四、AI 参与程度</b><br>
+    <span data-zh="题目录入、中英互译、提示与解答初稿由 AI 辅助完成；随后逐条对照原卷核对，口径、疑难判定与上线由人工决定。凡是拿不准的地方一律标出来，不靠猜。" data-en="Typing, translation and first drafts of hints and solutions are AI-assisted; everything is then checked against the scan, and judgement calls, ambiguous cases and releasing are decided by hand. Anything uncertain is flagged rather than guessed.">题目录入、中英互译、提示与解答初稿由 AI 辅助完成；随后逐条对照原卷核对，口径、疑难判定与上线由人工决定。凡是拿不准的地方一律标出来，不靠猜。</span></p>
+    <p><b data-zh="五、版权" data-en="5. Copyright">五、版权</b><br>
     <span data-zh="试卷版权属于各独中，本站只做索引与学习用途，不售卖。若校方要求下架，会立刻移除。" data-en="Papers belong to the schools. This site indexes them for study only and will remove anything on request.">试卷版权属于各独中，本站只做索引与学习用途，不售卖。若校方要求下架，会立刻移除。</span></p>
   </div>
 </div></main>

@@ -68,6 +68,17 @@ a{color:inherit;text-decoration:none}
 .howto b{font-family:var(--mono);font-weight:400;color:var(--accent);margin-right:4px}
 .howto span{display:inline-flex;align-items:center;gap:2px}
 .howto span+span::before{content:"·";margin:0 10px 0 0;color:var(--line-strong)}
+.paperfold{border:1px solid var(--line);border-radius:10px;background:var(--surface);margin:40px 0 0;overflow:hidden}
+.paperfold>summary{list-style:none;cursor:pointer;padding:18px 20px;margin:0;position:relative}
+.paperfold>summary::-webkit-details-marker{display:none}
+.paperfold>summary:hover{background:var(--subtle)}
+.paperfold>summary::after{content:"▾";position:absolute;right:20px;top:22px;font-size:12px;color:var(--muted);transition:transform .15s}
+.paperfold[open]>summary::after{transform:rotate(180deg)}
+.paperfold[open]>summary{border-bottom:1px solid var(--line)}
+.pfhint{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.paperfold .filters{padding:14px 20px 0}
+.paperfold .plist{margin:12px 20px 18px}
+.paperfold .note{margin:0 20px 18px}
 .modehead{margin:44px 0 14px}
 .modehead .mh{font-family:var(--serif);font-weight:400;font-size:24px;margin:7px 0 0;color:var(--ink)}
 .tpdone{width:30px;height:24px;padding:0;display:inline-grid;place-items:center;font-family:var(--mono);font-size:12px;line-height:1;cursor:pointer;background:none}
