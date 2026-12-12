@@ -1,0 +1,50 @@
+[
+  {
+    "paper": "2025-chung-hwa-pre",
+    "label": "13",
+    "field": "any",
+    "old": "Using the internal formula $\\dfrac{5B+2A}{7}$ by mistake produces option C.",
+    "new": "Using the internal formula $\\dfrac{5B+2A}{7}$ by mistake is the usual slip.",
+    "allow_answer_removal": true
+  },
+  {
+    "paper": "2026-foonyew-kulai-II",
+    "label": "6",
+    "field": "any",
+    "old": "using the sample formula with $n-1$ gives $3.16$, which is the distractor in option C.",
+    "new": "using the sample formula with $n-1$ instead is the usual slip.",
+    "allow_answer_removal": true
+  },
+  {
+    "paper": "2026-hinhua-II",
+    "label": "15",
+    "field": "any",
+    "old": "Option C integrates only over $[-4,0]$, part of the left half, not half the area.",
+    "new": "Integrating over only $[-4,0]$ takes part of the left half, not half the area.",
+    "allow_answer_removal": true
+  },
+  {
+    "paper": "2026-payfong-II",
+    "label": "9",
+    "field": "any",
+    "old": "outside the range of $\\sin^{-1}$, namely $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$, so the answer cannot simply be $5$. Shift $5$ by whole periods until it lands in the range: $5-2\\pi\\approx-1.283$.",
+    "new": "outside the range of $\\sin^{-1}$, namely $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$, so the answer cannot simply be $5$. Shift $5$ by whole periods until it lands in the range.",
+    "allow_answer_removal": true
+  },
+  {
+    "paper": "2026-tsunjin-I",
+    "label": "7",
+    "field": "any",
+    "old": "The farthest point gives $d+r$, not $d-r$ — $13$ is the trap answer.",
+    "new": "The farthest point gives $d+r$, not $d-r$; check which of the two the question asks for.",
+    "allow_answer_removal": true
+  },
+  {
+    "paper": "2026-tsunjin-I",
+    "label": "14",
+    "field": "any",
+    "old": "so a factor $\\dfrac12$ is needed — option B is the trap.",
+    "new": "so a factor $\\dfrac12$ is needed from the inner derivative.",
+    "allow_answer_removal": true
+  }
+]

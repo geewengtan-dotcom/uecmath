@@ -566,7 +566,7 @@
       "answer": 1,
       "status": "checked",
       "hint": "拐点要求 $y''$ 变号，只有「奇次重根」才变号；偶次重根（$2$、$10$ 处）两侧同号，不算。",
-      "hintEn": "An point of inflexion needs $y''$ to change sign, which happens only at zeros of odd multiplicity; at the even-order zeros ($2$ and $10$) the sign is the same on both sides.",
+      "hintEn": "A point of inflexion needs $y''$ to change sign, which happens only at zeros of odd multiplicity; at the even-order zeros ($2$ and $10$) the sign is the same on both sides.",
       "solution": [
         {
           "label": "看零点重数",
@@ -781,7 +781,7 @@
         }
       ],
       "hint": "(a) 两边都用倍角化成 $\\sin2x$、$\\cos2x$，得到一个「$a\\sin2x+b\\cos2x=c$」型方程；也可整体除以 $\\cos^{2}x$ 化为 $\\tan x$ 的二次方程（注意先确认 $\\cos x\\ne0$）。(b) 先设 $\\theta=\\cos^{-1}\\left(-\\frac{1}{\\sqrt5}\\right)$ 求 $\\tan\\theta$，再用倍角公式。(c) 关键是 $\\cos\\theta=\\dfrac{\\cot^{2}\\frac{\\theta}{2}-1}{\\cot^{2}\\frac{\\theta}{2}+1}$，把右式整体换成 $u=\\cot^{2}\\frac{\\theta}{2}$ 的表达式，就能读出 $f$。",
-      "hintEn": "(a) Convert both sides to double angles to get an equation of the form $a\\sin2x+b\\cos2x=c$; alternatively divide through by $\\cos^{2}x$ to obtain a quadratic in $\\tan x$ (checking $\\cos x\\ne0$ first). (b) Put $\\theta=\\cos^{-1}\\left(-\\frac{1}{\\sqrt5}\\right)$, find $\\tan\\theta$, then use the double-angle formula. (c) The key is $\\cos\\theta=\\frac{\\cot^{2}\\frac{\\theta}{2}-1}{\\cot^{2}\\frac{\\theta}{2}+1}$: write the right side in terms of $u=\\cot^{2}\\frac{\\theta}{2}$ and read off $f$.",
+      "hintEn": "(a) Convert both sides to double angles to get an equation of the form $a\\sin2x+b\\cos2x=c$; alternatively divide through by $\\cos^{2}x$ to obtain a quadratic in $\\tan x$ (checking $\\cos x\\ne0$ first). (b) Put $\\theta=\\cos^{-1}\\left(-\\frac{1}{\\sqrt5}\\right)$, find $\\tan\\theta$, then use the double-angle formula. (c) The key step is $\\cos\\theta=\\frac{\\cot^{2}\\frac{\\theta}{2}-1}{\\cot^{2}\\frac{\\theta}{2}+1}$: write the right side in terms of $u=\\cot^{2}\\frac{\\theta}{2}$ and read off $f$.",
       "solution": [
         {
           "label": "(a) 化为 $\\tan x$ 的方程",

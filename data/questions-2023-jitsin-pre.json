@@ -813,7 +813,7 @@
    "topicZh": "补角关系与因式分解",
    "topicEn": "Supplementary angles and factorisation",
    "zh": "试回答下列各小题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) $A,E,D$ 在一直线上，所以 $\\angle AEB$ 与 $\\angle BED$ 互补：$\\alpha=180^{\\circ}-\\theta$，用诱导公式取负号。(b) 展开后移项成三次方程，试根 $x=2$，再分解出 $(x+1)^{2}$。",
    "hintEn": "(a) $A,E,D$ are collinear, so $\\angle AEB$ and $\\angle BED$ are supplementary: $\\alpha=180^{\\circ}-\\theta$ and the cosine changes sign. (b) Expand, move everything to one side and factor the cubic, noting $x=2$ is a root.",
    "solution": [
@@ -862,7 +862,7 @@
    "topicZh": "圆的方程与弓形面积",
    "topicEn": "Equation of a circle and area of a segment",
    "zh": "试回答下列各小题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 圆心到切线的距离就是半径，用点到直线距离公式。(b) $\\triangle AOC$ 在 $O$ 处为直角，由 $AC$ 与 $\\angle ACO$ 定出半径；阴影是 $90^{\\circ}$ 扇形减去直角三角形。",
    "hintEn": "(a) The distance from the centre to the tangent is the radius — use the point-to-line distance. (b) $\\triangle AOC$ is right-angled at $O$, so $AC$ and $\\angle ACO$ give the radius; the shaded part is a quarter sector minus a right triangle.",
    "solution": [
@@ -917,7 +917,7 @@
    "topicZh": "二项式常数项与仰角测量",
    "topicEn": "Constant term and an angle-of-elevation problem",
    "zh": "试回答下列各题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 写通项 $C_r^{12}\\left(2x^{2}\\right)^{12-r}\\left(-\\dfrac1x\\right)^{r}$，令 $x$ 的指数为 $0$。(b) 在 $\\triangle PQS$ 中先求 $\\angle PSQ=180^{\\circ}-68^{\\circ}-97^{\\circ}=15^{\\circ}$，用正弦定理求 $QS$，再在直角三角形里取高。",
    "hintEn": "(a) Write the general term $C_r^{12}\\left(2x^{2}\\right)^{12-r}\\left(-\\dfrac1x\\right)^{r}$ and set the power of $x$ to $0$. (b) In $\\triangle PQS$ first get $\\angle PSQ=15^{\\circ}$, use the sine rule for $QS$, then take the height in the right triangle.",
    "solution": [
@@ -966,7 +966,7 @@
    "topicZh": "复合函数值与分式不等式",
    "topicEn": "Composite function values and a rational inequality",
    "zh": "试回答下列各题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 由内到外：先定 $-3$ 落在哪一段，再逐层代入。(b) 移项通分成一个分式，分子 $x^{2}+5x-6=(x+6)(x-1)$，再在数轴上定号（分母 $x(x+2)\\ne0$）。",
    "hintEn": "(a) Work from the inside out: locate $x=-3$ in the correct piece, then substitute layer by layer. (b) Combine into a single fraction whose numerator is $(x+6)(x-1)$, then use a sign chart (with $x(x+2)\\ne0$).",
    "solution": [
@@ -1009,7 +1009,7 @@
    "topicZh": "指数与对数方程",
    "topicEn": "Exponential and logarithmic equations",
    "zh": "试回答下列各题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 令 $u=5^{x}$，方程化成 $u^{2}-31u+150=0$。(b) 两边都化成以 $2$ 为底：$2^{3+\\lg x}=2^{2+2\\lg(x-20)}$，再比较指数，注意 $x>20$。",
    "hintEn": "(a) Put $u=5^{x}$ to get $u^{2}-31u+150=0$. (b) Write both sides to base 2: $2^{3+\\lg x}=2^{2+2\\lg(x-20)}$, compare exponents, and remember $x>20$.",
    "solution": [
@@ -1058,7 +1058,7 @@
    "topicZh": "三次函数的增减与拐点、切线斜率",
    "topicEn": "Increasing/decreasing intervals and a point on a curve",
    "zh": "试回答下列各题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先求 $f'(x)$ 并因式分解定增减区间；拐点用 $f''(x)=0$ 再加检验 $f''$ 变号。(b) 点 $(1,7)$ 在曲线上、且该处斜率为 $2$，联立两式解 $a,b$。",
    "hintEn": "(a) Factor $f'(x)$ to get the intervals; the point of inflexion comes from $f''(x)=0$. (b) The point $(1,7)$ lies on the curve and the gradient there is $2$ — solve the two equations for $a$ and $b$.",
    "solution": [
@@ -1113,7 +1113,7 @@
    "topicZh": "最大值与近似值",
    "topicEn": "Maximum value and approximation",
    "zh": "试回答下列各题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 由二次式解出 $y^{2}=\\dfrac{6x-5x^{2}}{3}$ 代入目标式，化成一元二次函数求顶点。(b) 用 $\\sqrt[3]{x}$ 在 $x=27$ 处的切线做线性近似，$\\Delta x=0.6$。",
    "hintEn": "(a) Solve the relation for $y^{2}=\\dfrac{6x-5x^{2}}{3}$ and substitute to get a quadratic in $x$. (b) Linearise $\\sqrt[3]{x}$ near $x=27$ with $\\Delta x=0.6$.",
    "solution": [

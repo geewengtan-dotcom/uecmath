@@ -1076,7 +1076,7 @@
    "topicZh": "三角方程与方位角",
    "topicEn": "Trigonometric equations and bearings",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 把 $\\cos x-\\cos3x$ 化成 $2\\sin2x\\sin x$，就能提出公因式 $(\\sin x+1)$。(b)(i) 在 $B$ 处用余弦定理，注意 $\\angle ABC=180^{\\circ}-(145^{\\circ}-35^{\\circ})$；(ii) 比较「三角形内切圆半径」与「漩涡半径 $+$ 安全距离」。",
    "hintEn": "(a) Turn $\\cos x-\\cos3x$ into $2\\sin2x\\sin x$ so that $(\\sin x+1)$ factors out. (b)(i) Use the cosine rule at $B$ with $\\angle ABC=180^{\\circ}-(145^{\\circ}-35^{\\circ})$; (ii) compare the inradius with the whirlpool radius plus the safety margin.",
    "solution": [
@@ -1155,7 +1155,7 @@
    "topicZh": "无理不等式与概率",
    "topicEn": "Irrational inequalities and probability",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 移项后分「$7-2x<0$」与「$7-2x\\ge0$」两种情形，后者才可平方。(b) 父亲 $O$ 型只能给 $I^{O}$；母亲 $A$ 型的基因型按 $I^{A}I^{A}$、$I^{A}I^{O}$ 等可能处理。",
    "hintEn": "(a) Split into $7-2x<0$ and $7-2x\\ge0$; only in the second case may you square. (b) An $O$-type father can only pass $I^{O}$; the $A$-type mother is equally likely to be $I^{A}I^{A}$ or $I^{A}I^{O}$.",
    "solution": [
@@ -1246,7 +1246,7 @@
    "topicZh": "向量与指数方程",
    "topicEn": "Vectors and exponential equations",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 把 $\\overrightarrow{OA}=12a$、$\\overrightarrow{OB}=12b$ 与 $\\overrightarrow{OA}=3\\overrightarrow{OP}$ 结合，先把 $\\overrightarrow{OP}$、$\\overrightarrow{OQ}$ 写成 $a$、$b$ 的组合。(b) 令 $t=2^{x}$，把方程化成二次方程 $4t^{2}-12t+5=0$。",
    "hintEn": "(a) Combine $\\overrightarrow{OA}=12a$, $\\overrightarrow{OB}=12b$ with $\\overrightarrow{OA}=3\\overrightarrow{OP}$ to express $\\overrightarrow{OP}$, $\\overrightarrow{OQ}$ in $a$, $b$. (b) Put $t=2^{x}$ to get the quadratic $4t^{2}-12t+5=0$.",
    "solution": [
@@ -1319,7 +1319,7 @@
    "topicZh": "复数与因式定理",
    "topicEn": "Complex numbers and the factor theorem",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先把每个底数写成 $\\cos\\theta+i\\sin\\theta$（极式），再用棣美弗定理与 $\\dfrac{1}{z^{n}}=\\overline{z^{n}}$。(b)(i) 由 $f(9)=0$ 定 $a$，再用综合除法分解；(ii) 用换元 $t=x^{2}$。",
    "hintEn": "(a) Write each base in polar form, then use de Moivre and $\\dfrac{1}{z^{n}}=\\overline{z^{n}}$. (b)(i) Use $f(9)=0$ for $a$, then synthetic division; (ii) substitute $t=x^{2}$.",
    "solution": [
@@ -1392,7 +1392,7 @@
    "topicZh": "函数值域与数学归纳法",
    "topicEn": "Range of a function and mathematical induction",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 把 $y=\\dfrac{x^{2}-3x+1}{2x^{2}-3x+9}$ 整理成关于 $x$ 的二次方程，用 $\\Delta\\ge0$ 求 $y$ 的范围。(b) 归纳步里要用题目给的不等式 $\\dfrac{1}{n^{2}}<\\dfrac{1}{n-1}-\\dfrac{1}{n}$ 把新添的项放大。",
    "hintEn": "(a) Rearrange $y=\\dfrac{x^{2}-3x+1}{2x^{2}-3x+9}$ into a quadratic in $x$ and use $\\Delta\\ge0$. (b) In the inductive step use the given inequality $\\dfrac{1}{n^{2}}<\\dfrac{1}{n-1}-\\dfrac{1}{n}$ to bound the new term.",
    "solution": [
@@ -1459,7 +1459,7 @@
    "topicZh": "抛物线与法线",
    "topicEn": "Parabola and normals",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 消去参数 $t$ 得标准式，再读 $4p$。(ii) 焦点弦所在直线过焦点，用韦达定理得 $t_{1}t_{2}$。(b) 设切点 $\\left(2t,\\dfrac{2}{t}\\right)$，法线过 $(4,4)$ 建立关于 $t$ 的方程。",
    "hintEn": "(a) Eliminate $t$ for the standard form and read off $4p$. (ii) A focal chord passes through the focus; Vieta gives $t_{1}t_{2}$. (b) Take the tangent point $\\left(2t,\\dfrac{2}{t}\\right)$ and impose that the normal passes through $(4,4)$.",
    "solution": [
@@ -1538,7 +1538,7 @@
    "topicZh": "椭圆切线与两圆正交",
    "topicEn": "Tangents to an ellipse and orthogonal circles",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用「切点式」$2ax+7by=30$，代入 $(6,3)$ 得 $a$、$b$ 的线性关系，再与椭圆方程联立。(b) 设一般式 $x^{2}+y^{2}+2gx+2fy+c=0$，用「过点、圆心在线上、正交」列三个方程。",
    "hintEn": "(a) Use the tangent form $2ax+7by=30$ at $(a,b)$, put in $(6,3)$ for a linear relation and solve with the ellipse. (b) Write $x^{2}+y^{2}+2gx+2fy+c=0$ and use the point, the centre condition and orthogonality.",
    "solution": [
@@ -1605,7 +1605,7 @@
    "topicZh": "二阶微分方程与定积分",
    "topicEn": "A second-order ODE and a definite integral",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先求 $y'$、$y''$，把 $e^{3x}\\sin2x$、$e^{3x}\\cos2x$ 当作两个独立的「基」，比较系数。(b) 用分部积分，取 $u=\\cot^{-1}x$。",
    "hintEn": "(a) Compute $y'$, $y''$ and compare the coefficients of $e^{3x}\\sin2x$ and $e^{3x}\\cos2x$. (b) Integrate by parts with $u=\\cot^{-1}x$.",
    "solution": [
@@ -1660,7 +1660,7 @@
    "topicZh": "辛普森法与反函数求导",
    "topicEn": "Simpson's rule and differentiating an inverse function",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) $[9.5,12.5]$ 分 $6$ 等分，$h=0.5$，列 $y$ 值表后用 $A\\approx\\dfrac{h}{3}\\left[y_{0}+4\\left(y_{1}+y_{3}+y_{5}\\right)+2\\left(y_{2}+y_{4}\\right)+y_{6}\\right]$，注意 $\\sin x$ 在该区间为负，面积取绝对值。(b) 把 $f(\\tan^{-1}2x)=\\dfrac{x}{\\sqrt{1+4x^{2}}}$ 两边对 $x$ 求导，再令 $\\tan^{-1}2x=0$。",
    "hintEn": "(a) With $6$ subintervals on $[9.5,12.5]$, $h=0.5$; tabulate $y$ and apply Simpson's rule, noting $\\sin x<0$ there so take the absolute value. (b) Differentiate $f(\\tan^{-1}2x)=\\dfrac{x}{\\sqrt{1+4x^{2}}}$ and put $\\tan^{-1}2x=0$.",
    "solution": [
@@ -1721,7 +1721,7 @@
    "topicZh": "最优化与一阶线性微分方程",
    "topicEn": "Optimisation and a first-order linear ODE",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用「材料一定」即表面积 $S$ 固定，把 $h$ 用 $r$ 表示后代入 $V$，再对 $r$ 求导。(b) 先把方程写成 $\\dfrac{dy}{dx}-\\dfrac{3}{x}y=4x^{4}e^{x^{2}}$，积分因子为 $x^{-3}$。",
    "hintEn": "(a) Fix the surface area $S$, express $h$ in terms of $r$, substitute into $V$ and differentiate. (b) Write the ODE as $\\dfrac{dy}{dx}-\\dfrac{3}{x}y=4x^{4}e^{x^{2}}$; the integrating factor is $x^{-3}$.",
    "solution": [
@@ -1788,7 +1788,7 @@
    "topicZh": "拐点、渐近线与旋转体体积",
    "topicEn": "Points of inflection, asymptotes and a volume of revolution",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用商的法则求 $y'$、$y''$，令 $y''=0$ 找拐点，再比较分子分母次数找渐近线。(b) 绕 $y=-2$ 旋转用垫圈法：外半径 $\\sin\\dfrac{x}{2}+2$，内半径 $2$。",
    "hintEn": "(a) Use the quotient rule for $y'$ and $y''$, solve $y''=0$ for the point of inflexion and compare degrees for the asymptotes. (b) Washers about $y=-2$: outer radius $\\sin\\dfrac{x}{2}+2$, inner radius $2$.",
    "solution": [

@@ -1272,7 +1272,7 @@
    "topicZh": "矩阵、方程组与不等式",
    "topicEn": "Matrix, linear system and inequality",
    "zh": "本题有 (a)、(b)、(c) 三个小题，彼此独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用余子式求伴随矩阵再除以行列式；(b) 方程组的系数矩阵正是 (a) 的 $A$，解为 $A^{-1}\\mathbf b$；(c) 三个根 $-\\dfrac32,\\dfrac13,2$，画数轴定符号。",
    "hintEn": "(a) Find the adjoint from cofactors and divide by the determinant; (b) the coefficient matrix is the $A$ from (a), so solve $A^{-1}\\mathbf b$; (c) the roots are $-\\dfrac32,\\dfrac13,2$ — use a sign chart.",
    "solution": [
@@ -1357,7 +1357,7 @@
    "topicZh": "根式、部分分式与无理方程",
    "topicEn": "Surds, partial fractions and a radical equation",
    "zh": "本题有 (a)、(b)、(c) 三个小题，彼此独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 设 $\\sqrt{44-24\\sqrt2}=a-b\\sqrt2$，平方比对；(b) 设 $\\dfrac{8x-13}{(x-5)(x+4)}=\\dfrac{A}{x-5}+\\dfrac{B}{x+4}$，代 $x=5,-4$；(c) 先平方或令 $u=\\sqrt{x+1}$、$v=\\sqrt{x-1}$ 用 $u^2-v^2=2$。",
    "hintEn": "(a) Put $\\sqrt{44-24\\sqrt2}=a-b\\sqrt2$ and compare squares; (b) write $\\dfrac{8x-13}{(x-5)(x+4)}=\\dfrac{A}{x-5}+\\dfrac{B}{x+4}$ and put $x=5,-4$; (c) set $u=\\sqrt{x+1},v=\\sqrt{x-1}$ and use $u^2-v^2=2$.",
    "solution": [
@@ -1430,7 +1430,7 @@
    "topicZh": "圆、三角方程与恒等式",
    "topicEn": "Circle, trigonometric equation and identity",
    "zh": "本题有 (a)、(b)、(c) 三个小题，彼此独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 配方成 $(x-h)^{2}+(y-k)^{2}=r^{2}$；(b) 用 $a\\cos x+b\\sin x=R\\cos(x-\\alpha)$ 合一；(c) 把 $\\tan^{2}x$ 写成 $\\dfrac{\\sin^{2}x}{\\cos^{2}x}$。",
    "hintEn": "(a) Complete the square to $(x-h)^{2}+(y-k)^{2}=r^{2}$; (b) combine with $a\\cos x+b\\sin x=R\\cos(x-\\alpha)$; (c) write $\\tan^{2}x=\\dfrac{\\sin^{2}x}{\\cos^{2}x}$.",
    "solution": [
@@ -1576,7 +1576,7 @@
    "topicZh": "相关系数与物价指数",
    "topicEn": "Correlation and price index",
    "zh": "本题有 (a)、(b) 两个小题，彼此独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先算 $\\bar x,\\bar y$，再用 $r=\\dfrac{n\\sum xy-\\sum x\\sum y}{\\sqrt{\\left(n\\sum x^{2}-(\\sum x)^{2}\\right)\\left(n\\sum y^{2}-(\\sum y)^{2}\\right)}}$；(b) 价比 $=\\dfrac{\\text{当年价}}{\\text{基期价}}\\times100$，综合指数用加权平均。",
    "hintEn": "(a) Compute the means then use the product-moment formula for $r$; (b) price relative $=\\dfrac{\\text{current price}}{\\text{base price}}\\times100$, and the composite index is the weighted mean.",
    "solution": [
@@ -1689,7 +1689,7 @@
    "topicZh": "切线、极值与变率",
    "topicEn": "Tangent, extrema and rate of change",
    "zh": "本题有 (a)、(b)、(c) 三个小题，彼此独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 隐函数求导后代入点；(b) 先展开再求导，$f'=0$ 找极值、$f''=0$ 找拐点；(c) 球面积 $A=4\\pi r^{2}$，对 $t$ 求导。",
    "hintEn": "(a) Differentiate implicitly and substitute the point; (b) expand first, then use $f'=0$ for extrema and $f''=0$ for the point of inflexion; (c) $A=4\\pi r^{2}$, differentiate with respect to $t$.",
    "solution": [

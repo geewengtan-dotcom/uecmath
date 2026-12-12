@@ -1,0 +1,12 @@
+[
+  {
+    "paper": "2026-payfong",
+    "old": "so $\\angle VMO$ is the required angle between the planes. $VM$ is the height of the equilateral triangle of side $4$, so $VM=2\\sqrt3$; $OM$ is half the base edge, so $OM=2$. Thus $\\cos\\angle VMO=\\dfrac{OM}{VM}=\\dfrac{2}{2\\sqrt3}=\\dfrac{1}{\\sqrt3}$ and $\\angle VMO=54.74^{\\circ}$.",
+    "new": "so $\\angle VMO$ is the angle between the planes. $VM$ is the height of the equilateral triangle of side $4$, so $VM=2\\sqrt3$. $OM$ is half the base edge, so $OM=2$. Hence $\\cos\\angle VMO=\\dfrac{OM}{VM}=\\dfrac{2}{2\\sqrt3}=\\dfrac{1}{\\sqrt3}$, giving $\\angle VMO=54.74^{\\circ}$."
+  },
+  {
+    "paper": "2024-pinhua-I",
+    "old": "There is only one stationary point ($x=0$), so A is wrong; there is no point of inflexion and the curve is concave upwards everywhere, so D is right and B is wrong; $y'<0$ for $x<0$, so the curve increases on $(0,\\infty)$ and C is wrong.",
+    "new": "There is only one stationary point ($x=0$), so A is wrong. There is no point of inflexion and the curve is concave upwards everywhere, so D is right and B is wrong. Finally $y'<0$ for $x<0$, so the curve increases on $(0,\\infty)$ and C is wrong."
+  }
+]

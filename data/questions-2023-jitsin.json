@@ -706,7 +706,7 @@
    "topicZh": "曲线与直线围成的面积",
    "topicEn": "Area between curve and line",
    "zh": "如图 1 所示，求曲线 $y=2x^{2}$ 与直线 $y=2x$ 所围成的阴影部分面积。",
-   "en": "As shown in Figure 1, find the area of the shaded region bounded by the curve $y=2x^{2}$ and the line $y=2x$.",
+   "en": "In Figure 1, find the area of the shaded region bounded by the curve $y=2x^{2}$ and the line $y=2x$.",
    "options": [
     "$\\dfrac16$",
     "$\\dfrac15$",
@@ -971,7 +971,7 @@
    "topicZh": "多项式、等比数列与部分分式",
    "topicEn": "Polynomials, geometric progression and partial fractions",
    "zh": "试回答下列各小题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 余式是二次以下的多项式，设为 $ax+b$，用 $f(1)$、$f(2)$ 两点定系数。(b) 等比给 $b=a^{2}$，等差给 $2b=10+a$，消去 $b$。(c) 分子次数等于分母次数，先做除法分离出 $1$，再把剩下的真分式拆开。",
    "hintEn": "(a) Write the remainder as $ax+b$ and use $f(1)$, $f(2)$. (b) The GP gives $b=a^{2}$, the AP gives $2b=10+a$. (c) Divide first to take out $1$, then split the proper fraction.",
    "solution": [
@@ -1026,7 +1026,7 @@
    "topicZh": "不等式、二项式与根的恒等式",
    "topicEn": "Inequalities, binomial expansion and root identities",
    "zh": "试回答下列各小题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 移项通分，分子因式分解成 $(x-2)(x-3)$，再在数轴上定号，注意 $x\\ne0,1$。(b) 比较 $x$ 与 $x^{2}$ 的系数。(c) 用 $\\beta^{2}=3\\beta-4$ 一路降次，把 $\\alpha^{3}+\\beta^{3}$ 弄成 $5(\\alpha+\\beta)-24$。",
    "hintEn": "(a) Combine into one fraction, factor the numerator as $(x-2)(x-3)$ and use a sign chart; note $x\\ne0,1$. (b) Compare coefficients of $x$ and $x^{2}$. (c) Reduce powers with $\\beta^{2}=3\\beta-4$.",
    "solution": [
@@ -1081,7 +1081,7 @@
    "topicZh": "三角恒等式与合成",
    "topicEn": "Trigonometric identities and harmonic form",
    "zh": "试回答下列各小题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 把 $\\sin^{4}\\theta+\\cos^{4}\\theta$ 看成 $\\left(\\sin^{2}+\\cos^{2}\\right)^{2}-2\\sin^{2}\\cos^{2}$，再用 $\\sin2\\theta=2\\sin\\theta\\cos\\theta$。(b) 比较系数得 $R=5$、$\\cos\\alpha=\\dfrac45$、$\\sin\\alpha=\\dfrac35$。",
    "hintEn": "(a) Regard $\\sin^{4}\\theta+\\cos^{4}\\theta$ as $\\left(\\sin^{2}+\\cos^{2}\\right)^{2}-2\\sin^{2}\\cos^{2}$, then use $\\sin2\\theta=2\\sin\\theta\\cos\\theta$. (b) Compare coefficients: $R=5$, $\\cos\\alpha=\\dfrac45$, $\\sin\\alpha=\\dfrac35$.",
    "solution": [
@@ -1130,7 +1130,7 @@
    "topicZh": "解析几何：中垂线与圆",
    "topicEn": "Coordinate geometry: perpendicular bisector and circle",
    "zh": "试回答下列各小题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 中垂线的斜率是 $AC$ 斜率的负倒数，且过 $AC$ 的中点 $M$；$B$ 落在 $x$ 轴上（见图 1），代入 $x$ 轴即得 $B$；再用 $2BD=7BM$ 求 $D$。(b) 圆心在 $y=0$ 上（弦 $y$ 轴方向的垂直平分线），设圆心 $(h,0)$，用相切条件与过点条件等式。",
    "hintEn": "(a) The perpendicular bisector has gradient $-1/m_{AC}$ and passes through the midpoint $M$; $B$ lies on the $x$-axis (see Figure 1); then use $2BD=7BM$ for $D$. (b) Put the centre at $(h,0)$ and equate the radius to the distance to the line $x=2$.",
    "solution": [
@@ -1191,7 +1191,7 @@
    "topicZh": "近似值与旋转体体积",
    "topicEn": "Approximation and volume of revolution",
    "zh": "试回答下列各小题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 把 $\\dfrac{1}{\\sqrt x}$ 写成 $x^{-1/2}$ 求导，再用 $f(a+\\Delta x)\\approx f(a)+f'(a)\\Delta x$，取 $a=64$、$\\Delta x=-0.1$。(b) 绕 $y$ 轴转，用水平薄片：$\\int\\pi\\left(x_{\\text{外}}^{2}-x_{\\text{内}}^{2}\\right)dy$，实际转了 $180^{\\circ}$，所以只要全旋转体积的一半。",
    "hintEn": "(a) Write $\\dfrac1{\\sqrt x}=x^{-1/2}$ and use $f(a+\\Delta x)\\approx f(a)+f'(a)\\Delta x$ with $a=64$, $\\Delta x=-0.1$. (b) Rotating about the $y$-axis: $\\int\\pi\\left(x_{\\text{outer}}^{2}-x_{\\text{inner}}^{2}\\right)dy$, then halve it for $180^{\\circ}$.",
    "solution": [
@@ -1254,7 +1254,7 @@
    "topicZh": "统计、概率与排列组合",
    "topicEn": "Statistics, probability and counting",
    "zh": "试回答下列各小题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用组中值 $44.5,54.5,\\dots,94.5$ 算平均数，中位数用累加次数定位到 $70-79$ 组。(b) 恰有两人通过 $=$ 三种情形相加。(c) 按末位分类：末位为 $0$ 与末位为其它偶数，注意首位不能是 $9$、数字不可重复。",
    "hintEn": "(a) Use class midpoints; locate the median class by cumulative frequency. (b) Add the three ways exactly two pass. (c) Split by the last digit ($0$ vs other even digits), with no repeated digits and first digit from $4$ to $8$.",
    "solution": [
@@ -1343,7 +1343,7 @@
    "topicZh": "求导与相关变率",
    "topicEn": "Differentiation and rates of change",
    "zh": "试回答下列各小题，各小题各自独立。",
-   "en": "Answer the following parts; each part is independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用乘积法则求导，整理后会得到分母为 $2\\sqrt{3x+1}$ 的形式；积分时注意 $18x+4=2(9x+2)$，正好凑成 $2y'$。(b) 顶点角 $45^{\\circ}$ 表示 $\\tan45^{\\circ}=\\dfrac rh=1$，即 $r=h$，把 $V$ 化成只含 $h$ 的函数再对 $t$ 求导。",
    "hintEn": "(a) Differentiate by the product rule and tidy up; in the integral note $18x+4=2(9x+2)$. (b) A semi-vertical angle of $45^{\\circ}$ gives $r=h$, so write $V$ in terms of $h$ and differentiate with respect to $t$.",
    "solution": [

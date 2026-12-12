@@ -1070,7 +1070,7 @@
    "topicZh": "三角方程与三角形面积",
    "topicEn": "Trigonometric equation and area of a triangle",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 展开 $\\sin\\left(x+\\dfrac{\\pi}{6}\\right)$，把 $\\sin x$、$\\cos x$ 并项后得 $\\tan x=\\dfrac{2-\\sqrt{3}}{3}$。(b)(i) 用正弦定理把条件变成边的关系，再由余弦定理得 $\\cos B=-\\dfrac{1}{2}$；(ii) 用 $a=2R\\sin A$、$c=2R\\sin C$ 与积化和差。",
    "hintEn": "(a) Expand $\\sin\\left(x+\\dfrac{\\pi}{6}\\right)$ and combine the $\\sin x$, $\\cos x$ terms to get $\\tan x=\\dfrac{2-\\sqrt{3}}{3}$. (b)(i) Convert the condition into sides with the sine rule, then use the cosine rule. (ii) Use $a=2R\\sin A$, $c=2R\\sin C$ and the product-to-sum formula.",
    "solution": [
@@ -1149,7 +1149,7 @@
    "topicZh": "余式定理、无理方程与排列",
    "topicEn": "Remainder theorem, irrational equation and permutations",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 余式设为 $ax^{2}+bx+c$，用三个余式条件算出 $f(-1),f(3),f(-2)$ 再解三元一次方程组。(b) 先把根式移到一边再平方，最后必须检验（可能产生增根）。(c) 男女相间只有「男女男女男女」和「女男女男女男」两种骨架。",
    "hintEn": "(a) Write the remainder as $ax^{2}+bx+c$ and use $f(-1)$, $f(3)$, $f(-2)$ from the two given remainders. (b) Isolate a radical, square, and check for extraneous roots. (c) Alternating arrangements have only two skeletons.",
    "solution": [
@@ -1240,7 +1240,7 @@
    "topicZh": "向量与对数方程",
    "topicEn": "Vectors and logarithmic equations",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}$，先把三边长度写出来再解方程，注意 $5-x>0$。(b) 令 $t=\\log_{a}b$，利用 $\\log_{b}a=\\dfrac{1}{t}$ 得二次方程，再用 $a\\ge b$ 取舍。",
    "hintEn": "(a) Use $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}$ and solve for the sides. (b) Let $t=\\log_{a}b$ so that $\\log_{b}a=\\dfrac{1}{t}$, then use $a\\ge b$ to choose.",
    "solution": [
@@ -1307,7 +1307,7 @@
    "topicZh": "级数、复数与二项展开",
    "topicEn": "Series, complex numbers and the binomial expansion",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 拆成 $\\sum k^{2}-5\\sum k-\\sum6$。(b) 配方 $z^{2}-2z+1=1+\\sqrt{3}i$，再求 $1+\\sqrt{3}i$ 的平方根。(c) $x$ 取 $\\dfrac{1}{16}$：$\\sqrt{17}=4\\sqrt{1+\\frac{1}{16}}$。",
    "hintEn": "(a) Split into $\\sum k^{2}-5\\sum k-\\sum6$. (b) Complete the square. (c) Put $x=\\dfrac{1}{16}$ so $\\sqrt{17}=4\\sqrt{1+\\frac{1}{16}}$.",
    "solution": [
@@ -1380,7 +1380,7 @@
    "topicZh": "数学归纳法与逻辑",
    "topicEn": "Mathematical induction and logic",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 归纳步由 $2^{k}\\ge2k$ 推出 $2^{k+1}\\ge4k$，再说明 $4k\\ge2(k+1)$。(b) 三个命题共 $8$ 行；只要找到一行「前件真、后件假」即非重言式。",
    "hintEn": "(a) From $2^{k}\\ge2k$ deduce $2^{k+1}\\ge4k\\ge2(k+1)$. (b) Eight rows; one row with true antecedent and false consequent disproves the tautology.",
    "solution": [
@@ -1526,7 +1526,7 @@
    "topicZh": "坐标平移与抛物线法线",
    "topicEn": "Translation of axes and normals to a parabola",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 以 $(2,-3)$ 为新原点即 $x=x'+2$、$y=y'-3$，代入后按 $x'$、$y'$ 归并。(b) 设切点 $(2t,t^{2})$，法线为 $x+ty=t^{3}+2t$，代入 $P$ 得关于 $t$ 的三次方程。",
    "hintEn": "(a) With the new origin $(2,-3)$, $x=x'+2$, $y=y'-3$; substitute and collect terms. (b) Write the normal at $(2t,t^{2})$ as $x+ty=t^{3}+2t$ and substitute $P$.",
    "solution": [
@@ -1587,7 +1587,7 @@
    "topicZh": "椭圆、圆与双曲线",
    "topicEn": "Ellipse, circles and hyperbola",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用椭圆定义 $PF+PF'=2a$。(b) 先化两圆为标准式求圆心与半径，外切即圆心距等于半径和。(c) 同渐近线的双曲线族为 $\\dfrac{(x-1)^{2}}{9}-\\dfrac{(y+3)^{2}}{16}=k$。",
    "hintEn": "(a) Use $PF+PF'=2a$. (b) Reduce both circles to standard form; external tangency means $d=r_{1}+r_{2}$. (c) Hyperbolas with the same asymptotes form $\\dfrac{(x-1)^{2}}{9}-\\dfrac{(y+3)^{2}}{16}=k$.",
    "solution": [
@@ -1660,7 +1660,7 @@
    "topicZh": "运动学与二阶微分方程",
    "topicEn": "Kinematics and a second-order ODE",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 静止即 $v=0$，加速度 $a=\\dfrac{dv}{dt}$；路程要把各段位移取绝对值相加。(b) 特征方程 $2r^{2}-5r+2=0$ 的两根为 $2$、$\\dfrac{1}{2}$。",
    "hintEn": "(a) Rest means $v=0$; total distance sums the absolute displacements. (b) The characteristic roots are $2$ and $\\dfrac{1}{2}$.",
    "solution": [
@@ -1733,7 +1733,7 @@
    "topicZh": "部分分式、隐函数求导与驻点",
    "topicEn": "Partial fractions, implicit differentiation and stationary points",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先由恒等式定 $A,B,C$，再逐项积分。(b) 两边对 $x$ 求导，$-\\sin y\\cdot y'$ 在左，右边用连锁律。(c) 令 $u=e^{x}$ 解 $y'=0$，再用 $y''$ 判断。",
    "hintEn": "(a) Find $A,B,C$ from the identity, then integrate term by term. (b) Differentiate both sides, using the chain rule. (c) Solve $y'=0$ with $u=e^{x}$ and use $y''$.",
    "solution": [
@@ -1806,7 +1806,7 @@
    "topicZh": "极限、辛普森法与牛顿法",
    "topicEn": "Limit, Simpson's rule and Newton's method",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 令 $u=2x\\to\\pi$，用倍角式把 $\\tan4x$ 写成 $\\tan u$ 的式子。(b) $n=3$ 等分 $[0,3]$，用辛普森 $\\dfrac{3}{8}$ 法。(c) 先用零点定理证明有根，再逐次迭代 $x_{n+1}=x_{n}-\\dfrac{f(x_{n})}{f'(x_{n})}$。",
    "hintEn": "(a) Put $u=2x\\to\\pi$ and use the double-angle formula. (b) Use Simpson's $\\dfrac{3}{8}$ rule with $h=1$. (c) Prove a root exists, then iterate Newton's formula.",
    "solution": [
@@ -1885,7 +1885,7 @@
    "topicZh": "求导、积分与旋转体体积",
    "topicEn": "Differentiation, integration and a volume of revolution",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 三层复合：外层指数、中层三次方、内层 $\\ln(\\ln x)$。(b) 用 $\\displaystyle\\int e^{x}\\sin3x\\,dx=\\dfrac{e^{x}\\left(\\sin3x-3\\cos3x\\right)}{10}$。(c) 绕 $y=-1$ 旋转用垫圈法，外半径 $2e^{-x}+1$、内半径 $1$。",
    "hintEn": "(a) Chain rule through three layers. (b) Use $\\displaystyle\\int e^{x}\\sin3x\\,dx=\\dfrac{e^{x}\\left(\\sin3x-3\\cos3x\\right)}{10}$. (c) Washers about $y=-1$ with outer radius $2e^{-x}+1$ and inner radius $1$.",
    "solution": [

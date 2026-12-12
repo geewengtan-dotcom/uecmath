@@ -1186,7 +1186,7 @@
    "topicZh": "矩阵与直线和曲线的交点",
    "topicEn": "Matrices, and a line meeting a curve",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) $2\\times2$ 逆矩阵公式 $\\dfrac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$；(ii) 行列式 $=0$。(b) 联立后令判别式 $<0$。",
    "hintEn": "(a) Use $A^{-1}=\\dfrac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$; (ii) set $|B|=0$. (b) Equate and require the discriminant to be negative.",
    "solution": [
@@ -1247,7 +1247,7 @@
    "topicZh": "二次方程、共线与对数方程",
    "topicEn": "Quadratic, collinearity and a logarithmic equation",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 两个等根即判别式为 $0$。(b) 三点共线用斜率相等（或用行列式为 $0$）。(c) 令 $t=\\log_{2}x$，注意 $\\log_{x}2=\\dfrac{1}{t}$。",
    "hintEn": "(a) Equal roots mean zero discriminant. (b) Equate two slopes. (c) Put $t=\\log_{2}x$ and use $\\log_{x}2=\\dfrac{1}{t}$.",
    "solution": [
@@ -1320,7 +1320,7 @@
    "topicZh": "圆的极值距离与三角方程",
    "topicEn": "Extreme distance to a circle, and a trigonometric equation",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 最长距离 $=d+r$，先配方求圆心与半径。(b) 令 $u=\\sin x+\\cos x$，则 $\\sin2x=u^{2}-1$，解出 $u$ 后逐个还原 $x$。",
    "hintEn": "(a) Greatest distance is $d+r$. (b) Put $u=\\sin x+\\cos x$ so $\\sin2x=u^{2}-1$, solve for $u$, then recover $x$.",
    "solution": [
@@ -1393,7 +1393,7 @@
    "topicZh": "平均数、方差与概率",
    "topicEn": "Mean, variance and probability",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先用平均数求 $x$，再算方差。(b) 饼图整圆 $360^{\\circ}$，概率 $=$ 圆心角 $\\div360^{\\circ}$。",
    "hintEn": "(a) Find $x$ from the mean, then compute the variance. (b) Probability is the sector angle over $360^{\\circ}$.",
    "solution": [
@@ -1460,7 +1460,7 @@
    "topicZh": "物价指数与频数分布",
    "topicEn": "Price index and a frequency distribution",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 价比 $=\\dfrac{\\text{当年价}}{\\text{基年价}}\\times100$；加权物价指数 $=\\dfrac{\\sum I w}{\\sum w}$。(b) 用组中值代入平均数公式，中位数用 $L+\\dfrac{\\frac{N}{2}-F}{f}\\times c$。",
    "hintEn": "(a) Price ratio $=\\dfrac{\\text{price now}}{\\text{base price}}\\times100$ and index $=\\dfrac{\\sum Iw}{\\sum w}$. (b) Use class midpoints for the mean and $L+\\dfrac{\\frac{N}{2}-F}{f}\\times c$ for the median.",
    "solution": [
@@ -1610,7 +1610,7 @@
    "topicZh": "法线与定积分",
    "topicEn": "A normal line and a definite integral",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先求与 $x$ 轴的交点（解三次方程），再用 $f'(x)=12x^{2}-27$ 求斜率，法线斜率取负倒数。(b) 把右式拆开正好是左式的导数乘常数。",
    "hintEn": "(a) Find the $x$-intercept, use $f'(x)=12x^{2}-27$ and take the negative reciprocal. (b) The integrand is a constant multiple of the derivative shown.",
    "solution": [

@@ -1279,7 +1279,7 @@
    "topicZh": "对数方程与圆",
    "topicEn": "Logarithmic equation and circles",
    "zh": "(a)、(b)、(c) 三小题各自独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 合并成单一对数后化成指数式，别忘了检验 $x>3$。(b) 先整式除以 3 再配方。(c) 设 $x^{2}+y^{2}+Dx+Ey+F=0$，三点代入解三元一次方程组。",
    "hintEn": "(a) Combine into a single logarithm, convert to exponential form, and check $x>3$. (b) Divide the whole equation by 3, then complete the square. (c) Put $x^{2}+y^{2}+Dx+Ey+F=0$ and substitute the three points to solve a $3\\times3$ linear system.",
    "solution": [
@@ -1358,7 +1358,7 @@
    "topicZh": "克兰姆法则与三角",
    "topicEn": "Cramer's rule and trigonometry",
    "zh": "(a)、(b)、(c) 三小题各自独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先算 $D$，再逐个用常数列替换算 $D_{x},D_{y},D_{z}$。(b) 移项得 $\\sin x(2\\cos x-1)=0$，两个因式分别解。(c) 由面积公式求 $\\sin Q$，$Q$ 为钝角故取 $120^{\\circ}$，再用余弦定理。",
    "hintEn": "(a) Compute $D$ first, then replace one column at a time by the constants to get $D_{x},D_{y},D_{z}$. (b) Rearrange to $\\sin x(2\\cos x-1)=0$ and solve each factor. (c) Use the area formula for $\\sin Q$; since $Q$ is obtuse take $120^{\\circ}$, then apply the cosine rule.",
    "solution": [
@@ -1437,7 +1437,7 @@
    "topicZh": "向量与共线",
    "topicEn": "Vectors and collinearity",
    "zh": "已知正方形 $PQRS$ 的三个顶点 $P(1,2)$、$Q(5,4)$ 及 $R(3,8)$。(a)、(b) 两小题各自独立。",
-   "en": "The three vertices $P(1,2)$, $Q(5,4)$ and $R(3,8)$ of a square $PQRS$ are given. Parts (a) and (b) are independent.",
+   "en": "The three vertices $P(1,2)$, $Q(5,4)$ and $R(3,8)$ of a square $PQRS$ are given. Answer all parts; each part is independent.",
    "hint": "(a) 正方形中 $\\overrightarrow{PS}=\\overrightarrow{QR}$，即 $S=P+R-Q$；面积用 $|PQ|^{2}$（或 $|QR|^{2}$），先验证两边垂直且等长。(b) 先由 $A$、$D$ 定出直线方程，$C$ 在此线上求 $q$，再由 $B$ 的 $y$ 坐标 $-q$ 求 $p$。",
    "hintEn": "(a) In a square $\\overrightarrow{PS}=\\overrightarrow{QR}$, so $S=P+R-Q$; the area is $|PQ|^{2}$ (or $|QR|^{2}$) — first check the sides are equal and perpendicular. (b) Find the line through $A$ and $D$, use it with $C$ to get $q$, then use the $y$-coordinate $-q$ of $B$ to get $p$.",
    "solution": [
@@ -1504,7 +1504,7 @@
    "topicZh": "排列与标准差",
    "topicEn": "Permutations and standard deviation",
    "zh": "取英文字 $\\text{BALLOON}$ 的全部字母加以排列，试求其不同排列之数目。(a)、(b) 两小题各自独立。",
-   "en": "Consider all the arrangements of the letters in the word $\\text{BALLOON}$. Parts (a) and (b) are independent.",
+   "en": "Consider all the arrangements of the letters in the word $\\text{BALLOON}$. Answer all parts; each part is independent.",
    "hint": "(a) BALLOON 共 7 个字母，$L$ 与 $O$ 各重复 2 次。(ii) 用「总数 − 两个 $L$ 相邻」，把 $LL$ 捆成一个单位。(b) 由平均数得 $x+y$，由方差得 $x^{2}+y^{2}$，再用 $(x+y)^{2}-(x^{2}+y^{2})=2xy$。",
    "hintEn": "(a) BALLOON has 7 letters with $L$ and $O$ each repeated twice. For (ii) use (total − two $L$s adjacent), treating $LL$ as one unit. (b) Get $x+y$ from the mean and $x^{2}+y^{2}$ from the variance, then use $(x+y)^{2}-(x^{2}+y^{2})=2xy$.",
    "solution": [
@@ -1656,7 +1656,7 @@
    "topicZh": "微分与旋转体体积",
    "topicEn": "Differentiation and volume of revolution",
    "zh": "已知函数 $y=\\dfrac{2x}{3x^{2}+7}$。图 1 中的阴影区域由曲线 $x^{2}=4y$ 与直线 $y=x$ 围成。(a)、(b) 两小题各自独立。",
-   "en": "Given the function $y=\\dfrac{2x}{3x^{2}+7}$. In Figure 1 the shaded region is bounded by the curve $x^{2}=4y$ and the line $y=x$. Parts (a) and (b) are independent.",
+   "en": "Given the function $y=\\dfrac{2x}{3x^{2}+7}$. In Figure 1, the shaded region is bounded by the curve $x^{2}=4y$ and the line $y=x$. Answer all parts; each part is independent.",
    "hint": "(a)(i) 用商的法则。(ii) 观察 $\\dfrac{7-3x^{2}}{(3x^{2}+7)^{2}}$ 正是 $\\dfrac{1}{2}y'$，所以积分就是 $\\dfrac{1}{2}\\left[y\\right]_{0}^{1}$，不必再找原函数。(b) 联立求交点；绕 $x$ 轴旋转用 $\\pi\\int\\left(y_{\\text{上}}^{2}-y_{\\text{下}}^{2}\\right)dx$，直线 $y=x$ 在上。",
    "hintEn": "(a)(i) Use the quotient rule. (ii) Note that $\\dfrac{7-3x^{2}}{(3x^{2}+7)^{2}}$ is exactly $\\dfrac{1}{2}y'$, so the integral is $\\dfrac{1}{2}\\left[y\\right]_{0}^{1}$ — no new antiderivative is needed. (b) Solve simultaneously for the intersection; for rotation about the $x$-axis use $\\pi\\int\\left(y_{\\text{upper}}^{2}-y_{\\text{lower}}^{2}\\right)dx$, with the line $y=x$ on top.",
    "solution": [

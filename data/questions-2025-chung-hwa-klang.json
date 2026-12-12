@@ -671,7 +671,7 @@
    "answer": 0,
    "status": "checked",
    "hint": "取底边中点 $M$，$VM\\perp$ 底边、$OM\\perp$ 底边（$O$ 为底面中心），二面角就是 $\\angle VMO$，其中 $OM$ 为半边长。",
-   "hintEn": "Take the midpoint $M$ of a base edge: $VM\\perp$ that edge and $OM\\perp$ that edge ($O$ the centre), so the dihedral angle is $\\angle VMO$, with $OM$ equal to half the side.",
+   "hintEn": "Take the midpoint $M$ of a base edge. Then $VM\\perp$ that edge and $OM\\perp$ that edge ($O$ the centre), so the dihedral angle is $\\angle VMO$, and $OM$ is half the side.",
    "solution": [
     {
      "label": "找角",
@@ -1040,7 +1040,7 @@
    "zh": "在右图 1 所示的棱锥中，$ABV$、$DAV$ 及 $DCV$ 都是直角三角形，$ABCD$ 是一个矩形。已知 $AB=7$ cm，$AV=22$ cm，$VC=15$ cm。求",
    "en": "In the pyramid of Figure 1, $ABV$, $DAV$ and $DCV$ are right-angled triangles and $ABCD$ is a rectangle. Given $AB=7$ cm, $AV=22$ cm and $VC=15$ cm, find",
    "hint": "由图与「$DAV$ 直角」可定出 $VA\\perp AD$，再由 $ABV$ 直角得 $VA\\perp AB$，于是 $VA\\perp$ 底面；$DCV$ 直角给出 $VC\\perp DC$，配合矩形条件可判定 $VC$ 就是棱锥的高，剩下用勾股定理与三垂线找夹角。",
-   "hintEn": "From the figure and the right angle in $DAV$ we get $VA\\perp AD$, and the right angle in $ABV$ gives $VA\\perp AB$, so $VA\\perp$ the base; the right angle in $DCV$ gives $VC\\perp DC$, and with the rectangle this forces $VC$ to be the height. The rest is Pythagoras and the three-perpendiculars theorem.",
+   "hintEn": "From the figure, the right angle in $DAV$ gives $VA\\perp AD$ and the right angle in $ABV$ gives $VA\\perp AB$, so $VA\\perp$ the base. The right angle in $DCV$ gives $VC\\perp DC$, and with the rectangle this forces $VC$ to be the height. The rest is Pythagoras and the three-perpendiculars theorem.",
    "solution": [
     {
      "label": "(a) 定高",
@@ -1266,7 +1266,7 @@
    "topicZh": "等比数列、矩阵与不等式组",
    "topicEn": "Geometric progression, matrices and a system of inequalities",
    "zh": "(a)、(b)、(c) 三小题独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 三项成等比可设为 $a,ar,ar^{2}$，积 $=a^{3}r^{3}=(ar)^{3}$，先得中间项。(b) 由 $XA=B$ 得 $X=BA^{-1}$。(c) 两式分别解出区间，再取交集，注意 $|x+1|\\ne0$。",
    "hintEn": "(a) Write the three terms as $a,ar,ar^{2}$; the product is $(ar)^{3}$, which fixes the middle term. (b) From $XA=B$ we get $X=BA^{-1}$. (c) Solve each inequality separately and intersect, remembering $|x+1|\\ne0$.",
    "solution": [
@@ -1351,7 +1351,7 @@
    "topicZh": "克莱姆法则与圆的方程",
    "topicEn": "Cramer's rule and the equation of a circle",
    "zh": "(a)、(b) 两小题独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先算系数行列式 $D$，再逐个用常数列替换求 $D_{x},D_{y},D_{z}$。(b) 圆心在 $2x-3y=6$ 上，又到 $P,B$ 等距，故圆心是这条直线与 $PB$ 中垂线的交点。",
    "hintEn": "(a) Compute the determinant $D$ of the coefficients, then replace each column by the constants to get $D_{x},D_{y},D_{z}$. (b) The centre lies on $2x-3y=6$ and is equidistant from $P$ and $B$, so it is the intersection of that line with the perpendicular bisector of $PB$.",
    "solution": [
@@ -1418,7 +1418,7 @@
    "topicZh": "相关变化率与极值应用",
    "topicEn": "Related rates and an optimisation problem",
    "zh": "(a)、(b) 两小题独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 顶点朝下的圆锥中水面半径与深度成正比（$\\dfrac rR=\\dfrac hH$），把 $V$ 写成 $h$ 的函数再对时间求导。(b) 设正方形用去 $x$ cm，圆用去 $(150-x)$ cm，写出总面积再求导。",
    "hintEn": "(a) In an inverted cone the water radius is proportional to the depth ($\\dfrac rR=\\dfrac hH$); write $V$ as a function of $h$ and differentiate with respect to time. (b) Let $x$ cm go to the square and $(150-x)$ cm to the circle, write down the total area and differentiate.",
    "solution": [
@@ -1485,7 +1485,7 @@
    "topicZh": "物价指数、环形排列与概率",
    "topicEn": "Price index, circular permutations and probability",
    "zh": "(a)、(b)、(c) 三小题独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 价比 $=\\dfrac{2025\\ \\text{价格}}{2024\\ \\text{价格}}\\times100$，加权物价指数 $=\\dfrac{\\sum Iw}{\\sum w}$。(b) 环形排列先排 $6$ 个杯子（$(6-1)!$），再把 $4$ 罐饮料放进 $6$ 个空隙中的 $4$ 个。(c) 三种灯的时长比即为概率，四盏灯独立。",
    "hintEn": "(a) The price relative is $\\dfrac{\\text{2025 price}}{\\text{2024 price}}\\times100$ and the weighted index is $\\dfrac{\\sum Iw}{\\sum w}$. (b) Arrange the $6$ cups in a circle first, $(6-1)!$, then place the $4$ cans in $4$ of the $6$ gaps. (c) The durations give the probabilities, and the four lights are independent.",
    "solution": [
@@ -1558,7 +1558,7 @@
    "topicZh": "极值、拐点与近似值",
    "topicEn": "Extrema, inflection points and an approximation",
    "zh": "(a)、(b) 两小题独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) $f'(x)=2(x-1)^{2}(2x+1)$，注意 $x=1$ 只是驻点不是极值点；凹凸性看 $f''(x)=12x(x-1)$ 的符号。(b) $y=x^{-1/5}$，用 $\\Delta y\\approx\\dfrac{dy}{dx}\\Delta x$，取 $x=243$、$\\Delta x=-2$。",
    "hintEn": "(a) $f'(x)=2(x-1)^{2}(2x+1)$: note $x=1$ is a stationary point but not an extremum; concavity comes from the sign of $f''(x)=12x(x-1)$. (b) With $y=x^{-1/5}$ use $\\Delta y\\approx\\dfrac{dy}{dx}\\Delta x$, taking $x=243$ and $\\Delta x=-2$.",
    "solution": [
@@ -1637,7 +1637,7 @@
    "topicZh": "换元积分、切线方程与最大值",
    "topicEn": "Integration by substitution, a tangent and a maximum",
    "zh": "(a)、(b)、(c) 三小题独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 令 $u=x+1$，则 $3x-2=3u-5$，上下限换成 $1$ 与 $9$。(b) 点 $(4,7)$ 处的切线斜率就是该点的导数。(c) 由 $2x^{2}+y^{2}=6x$ 得 $y^{2}=6x-2x^{2}\\ge0$，从而得到 $x$ 的范围，再把目标式化为 $x$ 的一元函数。",
    "hintEn": "(a) Put $u=x+1$, so $3x-2=3u-5$, with limits $1$ and $9$. (b) The tangent gradient at $(4,7)$ is the derivative there. (c) From $2x^{2}+y^{2}=6x$ we get $y^{2}=6x-2x^{2}\\ge0$, which bounds $x$; then the expression becomes a function of $x$ alone.",
    "solution": [
@@ -1716,7 +1716,7 @@
    "topicZh": "导数与积分、法线斜率与旋转体体积",
    "topicEn": "Differentiation, normal gradient and a volume of revolution",
    "zh": "(a)、(b)、(c) 三小题独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用积法则求导后，把被积式凑成 $6f'(x)$。(b) 隐函数求导得 $y'$，法线斜率为 $-\\dfrac{1}{y'}$。(c) 先求交点定上下限，再用 $\\pi\\displaystyle\\int\\left(y_{1}^{2}-y_{2}^{2}\\right)dx$。",
    "hintEn": "(a) Differentiate with the product rule and then write the integrand as $6f'(x)$. (b) Find $y'$ implicitly; the normal gradient is $-\\dfrac{1}{y'}$. (c) Find the intersections for the limits, then use $\\pi\\displaystyle\\int\\left(y_{1}^{2}-y_{2}^{2}\\right)dx$.",
    "solution": [

@@ -443,7 +443,7 @@
       "answer": 0,
       "status": "checked",
       "hint": "$5$ 弧度约 $286.5°$，已超出 $\\sin^{-1}$ 的值域 $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$，所以不能直接写 $5$。要把 $5$ 平移整数个周期落进值域：$5-2\\pi\\approx-1.283$。",
-      "hintEn": "$5$ radians is about $286.5°$, outside the range of $\\sin^{-1}$, namely $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$, so the answer cannot simply be $5$. Shift $5$ by whole periods until it lands in the range: $5-2\\pi\\approx-1.283$.",
+      "hintEn": "$5$ radians is about $286.5°$, outside the range of $\\sin^{-1}$, namely $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$, so the answer cannot simply be $5$. Shift $5$ by whole periods until it lands in the range.",
       "solution": [
         {
           "label": "判断范围",
@@ -530,7 +530,7 @@
       "marks": "2%",
       "topicZh": "抛物线与圆的切线弦",
       "topicEn": "Chord of a parabola cut by two tangents to a circle",
-      "en": "As shown in Figure 1, three points $A(2,2)$, $B$ and $C$ lying on the parabola $y^{2}=2px$. If lines $AB$ and $AC$ are two tangent lines to the circle $(x-2)^{2}+y^{2}=1$, find the equation of the line $BC$.",
+      "en": "In Figure 1, three points $A(2,2)$, $B$ and $C$ lying on the parabola $y^{2}=2px$. If lines $AB$ and $AC$ are two tangent lines to the circle $(x-2)^{2}+y^{2}=1$, find the equation of the line $BC$.",
       "zh": "如图 (1)，三点 $A(2,2)$、$B$、$C$ 都在抛物线 $y^{2}=2px$ 上。若直线 $AB$ 与 $AC$ 都是圆 $(x-2)^{2}+y^{2}=1$ 的切线，求直线 $BC$ 的方程式。",
       "options": [
         {

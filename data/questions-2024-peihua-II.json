@@ -937,7 +937,7 @@
    "topicZh": "三角恒等式与三维几何",
    "topicEn": "Trigonometric identities and 3-D geometry",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 令 $A=\\tan^{-1}x$ 等，利用 $A+B+C=\\pi\\Rightarrow\\tan(A+B)=\\tan(\\pi-C)=-\\tan C$。(b) 先右边化积验证恒等式，再解 $\\cos3\\theta=0$ 与 $\\sin\\theta=0$。(c) 由 $R$ 是 $BC$ 中点得 $AR\\perp BC$，二面角就是 $\\angle PRQ$；$\\angle PBQ$ 在直角 $\\triangle PBQ$ 中算。",
    "hintEn": "(a) Let $A=\\tan^{-1}x$ etc.; from $A+B+C=\\pi$ get $\\tan(A+B)=\\tan(\\pi-C)=-\\tan C$. (b) Convert the right side into a product to verify, then solve $\\cos3\\theta=0$ and $\\sin\\theta=0$. (c) Since $R$ is the midpoint of $BC$, $AR\\perp BC$, so the dihedral angle is $\\angle PRQ$; compute $\\angle PBQ$ in the right triangle $PBQ$.",
    "solution": [
@@ -1034,7 +1034,7 @@
    "topicZh": "三角形与三角方程",
    "topicEn": "Triangles and trigonometric equations",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用 $P+R=2Q$ 与和差化积。(b)(i) 展开 $\\sin(A-B)$；(ii) 先把 $\\cos^{-1}x$ 换成 $\\dfrac{\\pi}{2}-\\sin^{-1}x$，两边取正弦。(c) 用万能代换 $\\sin2x=\\dfrac{2t}{1+t^{2}}$、$\\cos2x=\\dfrac{1-t^{2}}{1+t^{2}}$。",
    "hintEn": "(a) Use $P+R=2Q$ with sum-to-product. (b)(i) Expand $\\sin(A-B)$; (ii) replace $\\cos^{-1}x$ by $\\dfrac{\\pi}{2}-\\sin^{-1}x$ and take sines. (c) Use the $t$-substitution $\\sin2x=\\dfrac{2t}{1+t^{2}}$, $\\cos2x=\\dfrac{1-t^{2}}{1+t^{2}}$.",
    "solution": [
@@ -1137,7 +1137,7 @@
    "topicZh": "数学归纳法与向量",
    "topicEn": "Induction and vectors",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 验证 $n=1$，假设 $n=k$ 成立后加上第 $k+1$ 项，目标是把 $6+2^{k+1}(2k-3)$ 化成 $6+2^{k+2}(2k-1)$。(b) 先写 $\\overrightarrow{AB}=2x-3y$、$\\overrightarrow{BC}=x+(k+1)y$，用 $x\\cdot y=0$ 与 $|x|=|y|$ 解 $k$。",
    "hintEn": "(a) Check $n=1$, assume the case $n=k$, add the $(k+1)$-th term and reshape to $6+2^{k+2}(2k-1)$. (b) Write $\\overrightarrow{AB}=2x-3y$ and $\\overrightarrow{BC}=x+(k+1)y$, then use $x\\cdot y=0$ and $|x|=|y|$.",
    "solution": [
@@ -1204,7 +1204,7 @@
    "topicZh": "余式定理、逻辑与排列",
    "topicEn": "Remainder theorem, logic and permutations",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 所求余式设为 $ax+b$，用 $f(3)=0$（因 $x-3$ 是因式）与 $f(-2)=5$（由另一条件算出）联立。(b) 列真值表，看两条前提同时为真的行。(c) 先算全排列（$M$、$E$ 各重复），再用插空法处理 $A$、$E$、$I$ 互不相邻。",
    "hintEn": "(a) Write the remainder as $ax+b$ and use $f(3)=0$ (since $x-3$ is a factor) together with $f(-2)=5$ from the other condition. (b) Build a truth table and look at rows where both premises are true. (c) Count all arrangements ($M$, $E$ repeated) first, then use the gap method for $A$, $E$, $I$ non-adjacent.",
    "solution": [
@@ -1295,7 +1295,7 @@
    "topicZh": "值域与概率",
    "topicEn": "Range of a function and probability",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 把 $y=\\dfrac{x^{2}+4x-17}{2(x-3)}$ 整理成关于 $x$ 的二次方程，用 $\\Delta\\ge0$ 求 $y$ 的范围，并检验 $x=3$ 对应的 $y$。(b) 用全概率公式与贝氏定理，三家被选中的概率各为 $\\dfrac{1}{3}$。",
    "hintEn": "(a) Rearrange $y=\\dfrac{x^{2}+4x-17}{2(x-3)}$ into a quadratic in $x$, use $\\Delta\\ge0$ for the range of $y$, and check the value of $y$ at $x=3$. (b) Use the total-probability formula and Bayes' theorem, each airline being chosen with probability $\\dfrac{1}{3}$.",
    "solution": [
@@ -1362,7 +1362,7 @@
    "topicZh": "三次方程、对数与无理方程",
    "topicEn": "Cubic equations, logarithms and radicals",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 用根与系数关系：$\\alpha^{2}+\\beta^{2}+\\gamma^{2}=(\\sum\\alpha)^{2}-2\\sum\\alpha\\beta$；求以 $\\alpha+1$ 等为根的方程用代换 $x\\to x-1$。(b) 令 $u=3^{\\log x}$，得到关于 $u$ 的二次方程。(c) 移项后平方，务必检验增根。",
    "hintEn": "(a) Use Vieta: $\\alpha^{2}+\\beta^{2}+\\gamma^{2}=(\\sum\\alpha)^{2}-2\\sum\\alpha\\beta$; for roots $\\alpha+1,\\dots$ substitute $x\\to x-1$. (b) Put $u=3^{\\log x}$ to get a quadratic in $u$. (c) Rearrange, square and reject extraneous roots.",
    "solution": [
@@ -1453,7 +1453,7 @@
    "topicZh": "圆锥曲线与直线",
    "topicEn": "Conic sections and lines",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 过 $(1,0)$ 的直线设为 $y=m(x-1)$，代入后令判别式为 $0$；并检查竖直线 $x=1$ 是否相切。(b) 设 $y=mx+c$，由中点 $(1,1)$ 在直线上得 $c=1-m$，再用韦达定理。",
    "hintEn": "(a) Take $y=m(x-1)$ through $(1,0)$, substitute and set the discriminant to zero; also test the vertical line $x=1$. (b) Take $y=mx+c$; since the midpoint $(1,1)$ lies on the line, $c=1-m$, then use Vieta.",
    "solution": [
@@ -1526,7 +1526,7 @@
    "topicZh": "抛物线与圆",
    "topicEn": "Parabola and circles",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a)(i) 先求切线 $tx=y+at^{2}$，令 $y=0$ 得 $Q(at,0)$，再算 $\\overrightarrow{PQ}\\cdot\\overrightarrow{SQ}$。(ii) 求 $PS$ 中点坐标，消去参数 $t$。(b) 圆 $C_{1}$ 的半径平方要为正，正交条件为 $d^{2}=r_{1}^{2}+r_{2}^{2}$；两圆交点弦用根轴求。",
    "hintEn": "(a)(i) Find the tangent $tx=y+at^{2}$, put $y=0$ for $Q(at,0)$, then compute $\\overrightarrow{PQ}\\cdot\\overrightarrow{SQ}$. (ii) Write the midpoint of $PS$ and eliminate $t$. (b) $C_{1}$'s radius squared must be positive; orthogonality is $d^{2}=r_{1}^{2}+r_{2}^{2}$; get the common chord from the radical axis.",
    "solution": [
@@ -1599,7 +1599,7 @@
    "topicZh": "极限、牛顿法与微分方程",
    "topicEn": "Limits, Newton's method and ODEs",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 拆成 $\\dfrac{\\sin7x}{7x}$ 与 $\\dfrac{\\sin5x}{5x}$。(b) 牛顿法 $x_{n+1}=x_n-\\dfrac{f(x_n)}{f'(x_n)}$，$f'(x)=5x^{4}+1$。(c) 令 $y=ux$，得 $u'=1$。",
    "hintEn": "(a) Split into $\\dfrac{\\sin7x}{7x}$ and $\\dfrac{\\sin5x}{5x}$. (b) Newton: $x_{n+1}=x_n-\\dfrac{f(x_n)}{f'(x_n)}$ with $f'(x)=5x^{4}+1$. (c) Put $y=ux$ to get $u'=1$.",
    "solution": [
@@ -1666,7 +1666,7 @@
    "topicZh": "部分分式与旋转体体积",
    "topicEn": "Partial fractions and volume of revolution",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 通分比较系数求 $A$、$B$、$C$，再逐项积分（$\\dfrac{2x}{x^{2}+1}$ 与 $\\dfrac{1}{x^{2}+1}$ 分别对应对数与反正切）。(b) 绕 $y=1$ 旋转用垫圈法：外半径 $1-0=1$，内半径 $1-y$，其中 $y=x(2-x)$。",
    "hintEn": "(a) Compare coefficients for $A,B,C$, then integrate term by term ($\\dfrac{2x}{x^{2}+1}$ gives a logarithm, $\\dfrac{1}{x^{2}+1}$ an arctangent). (b) Washers about $y=1$: outer radius $1$, inner radius $1-y$ with $y=x(2-x)$.",
    "solution": [
@@ -1727,7 +1727,7 @@
    "topicZh": "曲线讨论与积分",
    "topicEn": "Curve analysis and integration",
    "zh": "(a)、(b)、(c) 三小题相互独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) $y'=e^{2x}-8e^{x}+12$，令 $u=e^{x}$ 解二次方程；二阶导 $y''=2e^{x}(e^{x}-4)$ 定凹凸。(b) 分部积分，取 $u=x$、$dv=\\sin2x\\,dx$。(c) 令 $u=\\sin\\theta$。",
    "hintEn": "(a) $y'=e^{2x}-8e^{x}+12$; put $u=e^{x}$ and solve the quadratic; $y''=2e^{x}(e^{x}-4)$ decides concavity. (b) Integrate by parts with $u=x$, $dv=\\sin2x\\,dx$. (c) Put $u=\\sin\\theta$.",
    "solution": [
@@ -1747,7 +1747,7 @@
      "label": "(a)(ii) 凹凸",
      "labelEn": "(a)(ii) Concavity",
      "text": "$y''=0\\Rightarrow e^{x}=4\\Rightarrow x=\\ln4$。$x<\\ln4$ 时 $y''<0$（凹向下），$x>\\ln4$ 时 $y''>0$（凹向上），拐点为 $\\left(\\ln4,\\ y(\\ln4)\\right)$。",
-     "textEn": "$y''=0\\Rightarrow e^{x}=4\\Rightarrow x=\\ln4$. For $x<\\ln4$, $y''<0$ (concave downwards); for $x>\\ln4$, $y''>0$ (concave upwards), with an point of inflexion at $\\left(\\ln4,\\ y(\\ln4)\\right)$."
+     "textEn": "$y''=0\\Rightarrow e^{x}=4\\Rightarrow x=\\ln4$. For $x<\\ln4$, $y''<0$ (concave downwards); for $x>\\ln4$, $y''>0$ (concave upwards), with a point of inflexion at $\\left(\\ln4,\\ y(\\ln4)\\right)$."
     },
     {
      "label": "(b) 分部积分",
@@ -1800,7 +1800,7 @@
    "topicZh": "求导与微分方程应用",
    "topicEn": "Differentiation and a growth model",
    "zh": "(a)、(b) 两小题相互独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a)(i) 链式法则 $(\\log_{3}u)'=\\dfrac{u'}{u\\ln3}$；(ii) 积的法则。(b) 分离变量：$\\dfrac{dN}{\\sqrt{N}}=1.2e^{-0.02t}dt$，两边积分后用 $N(0)=100$ 定常数；再令 $t\\to\\infty$。",
    "hintEn": "(a)(i) Chain rule: $(\\log_{3}u)'=\\dfrac{u'}{u\\ln3}$; (ii) product rule. (b) Separate: $\\dfrac{dN}{\\sqrt{N}}=1.2e^{-0.02t}dt$, integrate and use $N(0)=100$; then let $t\\to\\infty$.",
    "solution": [

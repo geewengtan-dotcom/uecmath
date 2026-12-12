@@ -632,7 +632,7 @@
      "label": "逐个判断",
      "labelEn": "Check each pair",
      "text": "身高与得分无明显关系；备考时间越多得分越高（正相关）；身高与体重一般同向变化（正相关）；海拔越高气温越低，明显反向。",
-     "textEn": "Height and score show no clear relation; more revision time gives a higher score (positive); taller people tend to weigh more (positive); the higher the altitude the lower the temperature, clearly in opposite directions."
+     "textEn": "Height and score show no clear relation. More revision time gives a higher score (positive); taller people tend to weigh more (positive); the higher the altitude, the lower the temperature — clearly opposite directions."
     },
     {
      "label": "结论",
@@ -1212,7 +1212,7 @@
    "topicZh": "根式、三次方程与平行线",
    "topicEn": "Surds, cubic equations and parallel lines",
    "zh": "(a)、(b)、(c) 三小题各自独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 设 $\\sqrt{68-48\\sqrt{2}}=a-b\\sqrt{2}$ 后平方比较系数；(b) 先试 $x=1$ 找到一根再降次；(c) 两直线没有交点即平行且不重合。",
    "hintEn": "(a) Put $\\sqrt{68-48\\sqrt{2}}=a-b\\sqrt{2}$, square and compare coefficients; (b) test $x=1$ to find one root, then reduce the degree; (c) no intersection means the lines are parallel and distinct.",
    "solution": [
@@ -1285,7 +1285,7 @@
    "topicZh": "菱形与圆",
    "topicEn": "Rhombus and circle",
    "zh": "(a)、(b) 两小题各自独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 菱形的四边相等，所以 $B$ 到 $A$、$C$ 等距——$B$ 在 $AC$ 的垂直平分线上，与 $y$ 轴联立即可；对角线互相平分可定出 $D$，面积用 $\\dfrac{1}{2}d_{1}d_{2}$。(b) $Q$ 内分 $OP$ 且 $OQ:QP=3:2$，用定比分点公式。",
    "hintEn": "(a) A rhombus has four equal sides, so $B$ is equidistant from $A$ and $C$ — it lies on the perpendicular bisector of $AC$; intersect with the $y$-axis. The diagonals bisect each other, giving $D$, and the area is $\\dfrac{1}{2}d_{1}d_{2}$. (b) $Q$ divides $OP$ internally with $OQ:QP=3:2$; use the section formula.",
    "solution": [
@@ -1370,7 +1370,7 @@
    "topicZh": "三角恒等式与解三角形",
    "topicEn": "Trigonometric identities and solving triangles",
    "zh": "(a)、(b)、(c) 三小题各自独立。",
-   "en": "Parts (a), (b) and (c) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 通分成一个分式后合角；(b) 右边用平方差化简成 $\\cos x$；(c) 三边已知用海伦公式。",
    "hintEn": "(a) Combine into one fraction and use the compound-angle formula; (b) simplify the right side with a difference of squares to get $\\cos x$; (c) with three sides known, use Heron's formula.",
    "solution": [
@@ -1437,7 +1437,7 @@
    "topicZh": "克莱姆法则与行列式",
    "topicEn": "Cramer's rule and determinants",
    "zh": "(a)、(b) 两小题各自独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) 先求系数行列式 $D$，再分别把常数列换入各列求 $D_{x}$、$D_{y}$、$D_{z}$；(b) 沿第一行展开后因式分解。",
    "hintEn": "(a) Find the coefficient determinant $D$, then replace each column by the constant column to get $D_{x}$, $D_{y}$, $D_{z}$; (b) expand along the first row and factorise.",
    "solution": [
@@ -1593,7 +1593,7 @@
    "topicZh": "单调区间与相关变率",
    "topicEn": "Monotonicity and related rates",
    "zh": "(a)、(b) 两小题各自独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a) $f'(x)$ 的正负决定增减区间；(b) 倒立圆锥中水面半径与水深成比例（$r=\\dfrac{h}{3}$），把 $V$、$A$ 都写成 $h$ 的函数后再对 $t$ 求导。",
    "hintEn": "(a) The sign of $f'(x)$ determines where the function increases or decreases; (b) in an inverted cone the surface radius is proportional to the depth ($r=\\dfrac{h}{3}$), so express $V$ and $A$ in terms of $h$ and differentiate with respect to $t$.",
    "solution": [
@@ -1666,7 +1666,7 @@
    "topicZh": "不定积分与旋转体体积",
    "topicEn": "Indefinite integrals and volume of revolution",
    "zh": "(a)、(b) 两小题各自独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "en": "Answer all parts; each part is independent.",
    "hint": "(a)(i) 令 $u=\\tan x$；(ii) 令 $u=4x^{2}-1$；(b) 先画图确定区域：$y=x^{2}$ 与 $y=1$ 交于 $x=1$，区域在 $x=1$ 到 $x=3$ 之间，绕 $x$ 轴用垫圈法 $\\pi\\int(y_{\\text{上}}^{2}-y_{\\text{下}}^{2})dx$。",
    "hintEn": "(a)(i) Let $u=\\tan x$; (ii) let $u=4x^{2}-1$; (b) sketch the region first: $y=x^{2}$ meets $y=1$ at $x=1$, so $x$ runs from $1$ to $3$; about the $x$-axis use the washer method $\\pi\\int(y_{\\text{top}}^{2}-y_{\\text{bottom}}^{2})dx$.",
    "solution": [

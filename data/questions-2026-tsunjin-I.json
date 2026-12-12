@@ -266,7 +266,7 @@
       "answer": 3,
       "status": "checked",
       "hint": "配方得圆心 $(5,-1)$、半径 $6$；最远距离是「$Q$ 到圆心的距离 $+$ 半径」，不是减。选项里的 $13$ 就是只算到圆心的距离。",
-      "hintEn": "Complete the square: centre $(5,-1)$, radius $6$. The farthest point gives $d+r$, not $d-r$ — $13$ is the trap answer.",
+      "hintEn": "Complete the square: centre $(5,-1)$, radius $6$. The farthest point gives $d+r$, not $d-r$; check which of the two the question asks for.",
       "solution": [
         {
           "label": "化圆",
@@ -548,7 +548,7 @@
       "answer": 0,
       "status": "checked",
       "hint": "令 $u=f(2x)$，则 $du=2f'(2x)dx$，分子上少一个 $2$，所以要补 $\\dfrac12$——这正是选项 B 的陷阱。",
-      "hintEn": "With $u=f(2x)$, $du=2f'(2x)dx$, so a factor $\\dfrac12$ is needed — option B is the trap.",
+      "hintEn": "With $u=f(2x)$, $du=2f'(2x)dx$, so a factor $\\dfrac12$ is needed from the inner derivative.",
       "solution": [
         {
           "label": "换元",
@@ -972,7 +972,7 @@
       "topic": "integration-optimisation",
       "topicZh": "不定积分与最优化",
       "topicEn": "Indefinite integral and optimisation",
-      "en": "Answer both parts.",
+      "en": "Answer all parts.",
       "zh": "回答以下两部分。",
       "parts": [
         {
@@ -1027,7 +1027,7 @@
       "topic": "area-volume",
       "topicZh": "面积与旋转体体积",
       "topicEn": "Area and volume of revolution",
-      "en": "Answer both parts.",
+      "en": "Answer all parts.",
       "zh": "回答以下两部分。",
       "parts": [
         {

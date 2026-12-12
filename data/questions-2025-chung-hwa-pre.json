@@ -663,7 +663,7 @@
    "topic": "expectation",
    "topicZh": "期望值",
    "topicEn": "Expected value",
-   "en": "As shown in Figure 2, a disc is divided into four regions labelled $1,2,3$ and $4$. After the disc is spun at random, the arrow on the right points to a region. If the arrow points to region $x$, a score of $2x$ is obtained. Given that the probability of the arrow pointing to region $x$ is $\\dfrac{x}{10}$, find the expected score of one spin.",
+   "en": "In Figure 2, a disc is divided into four regions labelled $1,2,3$ and $4$. After the disc is spun at random, the arrow on the right points to a region. If the arrow points to region $x$, a score of $2x$ is obtained. Given that the probability of the arrow pointing to region $x$ is $\\dfrac{x}{10}$, find the expected score of one spin.",
    "zh": "如图 2 所示，有一圆盘被划分为四个区域，分别标有标号 $1$、$2$、$3$ 和 $4$。若随机旋转圆盘后，右边的箭头指向标号为 $x$ 的区域可得 $2x$ 分。已知箭头指向标号为 $x$ 的区域的概率为 $\\dfrac{x}{10}$，求旋转该圆盘一次后可得分数的期望值。",
    "options": [
     {
@@ -812,7 +812,7 @@
    "answer": 0,
    "status": "checked",
    "hint": "外分点的公式是「交叉相减」：$P=\\dfrac{5B-2A}{5-2}$。若误用内分公式 $\\dfrac{5B+2A}{7}$ 就会得到 C。",
-   "hintEn": "For external division the formula subtracts: $P=\\dfrac{5B-2A}{5-2}$. Using the internal formula $\\dfrac{5B+2A}{7}$ by mistake produces option C.",
+   "hintEn": "For external division the formula subtracts: $P=\\dfrac{5B-2A}{5-2}$. Using the internal formula $\\dfrac{5B+2A}{7}$ by mistake is the usual slip.",
    "solution": [
     {
      "label": "化成比例",
@@ -1528,7 +1528,7 @@
    "zh": "试证明 $\\dfrac23-\\dfrac{1}{x+3}=\\dfrac{2x+3}{3x+9}$。据此，求 $\\displaystyle\\int\\frac{2x+3}{3x+9}\\,dx$。",
    "status": "checked",
    "hint": "通分即可证；积分时把被积函数换回「常数 $-$ 简单分式」，两项都能直接积。",
-   "hintEn": "Prove it by putting the left side over a common denominator; for the integral, rewrite the integrand as a constant minus a simple fraction, both of which integrate at once.",
+   "hintEn": "Put the left side over a common denominator. For the integral, write the integrand as a constant minus a simple fraction; both parts integrate at once.",
    "solution": [
     {
      "label": "通分证明",
@@ -1735,7 +1735,7 @@
    "topic": "coordinate-geometry-circle",
    "topicZh": "解析几何（直线与圆）",
    "topicEn": "Coordinate geometry: lines and circles",
-   "en": "As shown in Figure 1, $ABC$ is a right-angled triangle on the coordinate plane with $\\angle A=90^\\circ$ and vertices $A(0,-10)$, $B(-6,a)$ and $C(8,2a)$, where $a$ is a constant. The equation of the segment $AB$ is $4x+3y+30=0$, and $D$ is a point on the segment $BC$.",
+   "en": "In Figure 1, $ABC$ is a right-angled triangle on the coordinate plane with $\\angle A=90^\\circ$ and vertices $A(0,-10)$, $B(-6,a)$ and $C(8,2a)$, where $a$ is a constant. The equation of the segment $AB$ is $4x+3y+30=0$, and $D$ is a point on the segment $BC$.",
    "zh": "如图 1 所示，在坐标平面上有一直角三角形 $ABC$，$\\angle A=90^\\circ$，其顶点为 $A(0,-10)$、$B(-6,a)$ 及 $C(8,2a)$，$a$ 为常数。已知线段 $AB$ 的方程式为 $4x+3y+30=0$，点 $D$ 为线段 $BC$ 上一点。",
    "status": "checked",
    "hint": "(a) $AB$ 的斜率是 $-\\frac43$，与它垂直的 $AC$ 斜率就是 $\\frac34$，且过 $A$。(b) 把 $B$ 的坐标代入 $AB$ 的方程即得 $a$；$BD=\\frac12BC$ 说明 $D$ 是 $BC$ 的中点。(c) $BC$ 为直径 $\\Rightarrow$ 圆心是中点 $D$，半径 $DB$。",
@@ -2042,7 +2042,7 @@
    "topic": "integration-substitution",
    "topicZh": "代换积分与隐函数求导",
    "topicEn": "Substitution and implicit differentiation",
-   "en": "It is given that the tangent to the curve $4x^2+xy+y^2=240$ at the point $A$ is parallel to the $x$-axis, and that $A$ lies in the fourth quadrant.",
+   "en": "Given that the tangent to the curve $4x^2+xy+y^2=240$ at the point $A$ is parallel to the $x$-axis, and that $A$ lies in the fourth quadrant.",
    "zh": "已知曲线 $4x^2+xy+y^2=240$ 在点 $A$ 处的切线与 $x$ 轴平行，且点 $A$ 在第四象限。",
    "status": "checked",
    "hint": "(a) $x=\\dfrac{u-1}{2}$、$dx=\\dfrac{du}{2}$，上下限变成 $1$ 与 $9$。(b)(i) 两边对 $x$ 求导，$xy$ 要用乘积法则。(ii) 切线平行 $x$ 轴 $\\Rightarrow\\dfrac{dy}{dx}=0\\Rightarrow y=-8x$，代回曲线求 $x$；法线垂直于水平切线，故为竖直线。",

@@ -9,7 +9,7 @@
    "topic": "proof-by-contradiction",
    "topicZh": "反证法的反设",
    "topicEn": "Setting up a contradiction",
-   "en": "When proving by contradiction the statement 'if the quadratic equation $ax^2+bx+c=0$ $(a\\ne0)$ with integer coefficients has a rational root, then at least one of $a,b,c$ is even', which assumption is correct?",
+   "en": "The statement 'if the quadratic equation $ax^2+bx+c=0$ $(a\\ne0)$ with integer coefficients has a rational root, then at least one of $a,b,c$ is even' is to be proved by contradiction. Which assumption is correct?",
    "zh": "用反证法证明命题「若整系数一元二次方程 $ax^2+bx+c=0$ $(a\\ne0)$ 有有理数根，那么 $a,b,c$ 中至少有一个是偶数」时，下列哪个假设正确？",
    "options": [
     {
@@ -32,13 +32,13 @@
    "answer": 3,
    "status": "checked",
    "hint": "反证法要否定的是「至少有一个」，它的否定是「一个也没有」——不是「至多一个」。",
-   "hintEn": "What contradiction must be assumed is the negation of 'at least one', and the negation of 'at least one' is 'none at all' — not 'at most one'.",
+   "hintEn": "The assumption must be the negation of 'at least one'. That negation is 'none at all', not 'at most one'.",
    "solution": [
     {
      "label": "否定结论",
      "labelEn": "Negate",
      "text": "命题的结论是「$a,b,c$ 中至少有一个是偶数」。",
-     "textEn": "At the end of the proof only one line is needed to conclude the result. To do that the proof must start from the exact opposite of the conclusion, so the first task is to write the conclusion down clearly and then negate it word by word."
+     "textEn": "At the end of the proof only one line is needed to conclude the result. So the proof must start from the exact opposite of the conclusion. Write the conclusion down clearly first, then negate it word by word."
     },
     {
      "label": "逐字取否定",
@@ -50,7 +50,7 @@
      "label": "排除干扰项",
      "labelEn": "Rule out",
      "text": "A、B 仍允许有一个或两个偶数，等于没有否定原结论。",
-     "textEn": "Options A and B still allow one or two even numbers, so the original conclusion is not contradicted; a contradiction proof started from those assumptions proves nothing about the case that is actually being excluded."
+     "textEn": "Options A and B still allow one or two even numbers, so they do not contradict the original conclusion. A proof that starts from either of them says nothing about the case actually being excluded."
     },
     {
      "label": "答案",
@@ -225,7 +225,7 @@
    "topic": "prism-angle-vectors",
    "topicZh": "直三棱柱中的夹角",
    "topicEn": "An angle inside a right prism",
-   "en": "As shown in Figure 1, $ABC$–$DEF$ is a right triangular prism with $\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$ and $CA=CF=2CB$. Find the cosine of the angle between the lines $BF$ and $AE$.",
+   "en": "In Figure 1, $ABC$–$DEF$ is a right triangular prism with $\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$ and $CA=CF=2CB$. Find the cosine of the angle between the lines $BF$ and $AE$.",
    "zh": "图 1 所示为一直三棱柱，其中 $\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$，且 $CA=CF=2CB$，求直线 $BF$ 与直线 $AE$ 夹角的余弦值。",
    "options": [
     "$\\dfrac{\\sqrt5}{3}$",
@@ -702,7 +702,7 @@
    "topic": "accumulated-area-graph",
    "topicZh": "变上限积分的图像",
    "topicEn": "The graph of an accumulated area",
-   "en": "As shown in Figure 2, the graph of $y=\\sin x$, $x\\in[0,\\pi]$, together with the $x$-axis and the line $x=t$ $(t\\in[0,\\pi])$ encloses a region of area $S$. Which graph shows $S=f(t)$?",
+   "en": "In Figure 2, the graph of $y=\\sin x$, $x\\in[0,\\pi]$, together with the $x$-axis and the line $x=t$ $(t\\in[0,\\pi])$ encloses a region of area $S$. Which graph shows $S=f(t)$?",
    "zh": "如图 2 所示，函数 $y=\\sin x$，$x\\in[0,\\pi]$ 的图像与 $x$ 轴及直线 $x=t$（$t\\in[0,\\pi]$）围成封闭图形（阴影部分）的面积为 $S$。下列哪个图像可表示 $S$ 关于 $t$ 的函数关系 $S=f(t)$？",
    "options": [
     {
@@ -1250,7 +1250,7 @@
    "topic": "volume-partial-fraction",
    "topicZh": "部分分式求旋转体体积",
    "topicEn": "A volume via partial fractions",
-   "en": "As shown in Figure 1, the region $R$ is bounded by the curve $y=\\dfrac{1}{x^2+5x+6}$, the lines $x=0$, $x=1$ and the $x$-axis. Find the volume of the solid generated when $R$ is rotated through one revolution about the $x$-axis.",
+   "en": "In Figure 1, the region $R$ is bounded by the curve $y=\\dfrac{1}{x^2+5x+6}$, the lines $x=0$, $x=1$ and the $x$-axis. Find the volume of the solid generated when $R$ is rotated through one revolution about the $x$-axis.",
    "zh": "如图 1 所示，曲线 $y=\\dfrac{1}{x^2+5x+6}$、直线 $x=0$、$x=1$ 与 $x$ 轴所围成区域为 $R$。求区域 $R$ 绕 $x$ 轴旋转一周所得的旋转体体积。",
    "status": "checked",
    "figure": {
@@ -1526,7 +1526,7 @@
    "topic": "hyperbola-tangent-area",
    "topicZh": "双曲线、切线与面积",
    "topicEn": "Hyperbola, tangent line and area",
-   "en": "A research team sets up two acoustic monitoring stations $F_1(-3,1)$ and $F_2(5,1)$ in a mangrove wetland, with coordinates in kilometres. Two mutually perpendicular coastal roads cross at the origin $O$, and the $x$-axis and $y$-axis are taken along these roads. At a certain moment the team receives a signal from a positioning device on a migratory bird. Because the bird is at different distances from the two stations, the signal arrives at the two stations at different times; after processing, the difference between the distances from the signal source to $F_1$ and to $F_2$ is always $4$ km. At that moment the bird is at $P(5,7)$.",
+   "en": "A research team sets up two acoustic monitoring stations $F_1(-3,1)$ and $F_2(5,1)$ in a mangrove wetland, with coordinates in kilometres. Two mutually perpendicular coastal roads cross at the origin $O$, and the $x$-axis and $y$-axis are taken along these roads. At a certain moment the team receives a signal from a positioning device on a migratory bird. The bird is at different distances from the two stations, so the signal reaches them at different times. After processing, the difference between the distances from the signal source to $F_1$ and to $F_2$ is always $4$ km. At that moment the bird is at $P(5,7)$.",
    "zh": "某科研团队在一片红树林湿地设置两个声波监测站 $F_1(-3,1)$、$F_2(5,1)$，其中坐标单位为公里（km）。科研人员将两条互相垂直的海岸公路交叉处设为坐标原点 $O$，并规定 $x$ 轴和 $y$ 轴分别沿两条公路方向。某时刻，科研人员接收到一只候鸟身上定位装置发出的声波信号。由于候鸟与两个监测站的距离不同，两站接收到信号的时间存在差异。经换算，信号到 $F_1$ 与 $F_2$ 的距离之差恒为 $4$ km。已知此刻候鸟位于 $P(5,7)$ 处。",
    "status": "checked",
    "parts": [

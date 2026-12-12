@@ -299,7 +299,7 @@
       "answer": 3,
       "status": "checked",
       "hint": "题目说的是「总体」标准差，分母是 $n=5$；若误用样本公式（除 $n-1$）会得到 $3.16$，正好是干扰项 C。",
-      "hintEn": "It says population standard deviation, so divide by $n=5$; using the sample formula with $n-1$ gives $3.16$, which is the distractor in option C.",
+      "hintEn": "It says population standard deviation, so divide by $n=5$; using the sample formula with $n-1$ instead is the usual slip.",
       "solution": [
         {
           "label": "平均数",
@@ -1206,7 +1206,7 @@
         }
       ],
       "hint": "(a) 分部积分做两次：$u=x^2$ 逐步降到常数，每次 $dv$ 都取 $\\cos 2x\\,dx$。(b) 把分母展开成 $x^2-5x+4$，用 $y=u^{-1}$ 的链式法则；二阶导整理后分子只剩 $6(x^2-5x+7)$，判别式小于 0，可见曲线没有拐点。描图先定 $x=1$、$x=4$ 两条竖直渐近线与 $y=0$ 的水平渐近线。",
-      "hintEn": "(a) Integrate by parts twice, letting $u=x^2$ drop to a constant while $dv=\\cos 2x\\,dx$ each time. (b) Expand the denominator to $x^2-5x+4$ and use the chain rule on $y=u^{-1}$; the second derivative simplifies to a numerator $6(x^2-5x+7)$ whose discriminant is negative, so there is no point of inflexion. For the sketch, locate the vertical asymptotes $x=1$, $x=4$ and the horizontal one $y=0$ first.",
+      "hintEn": "(a) Integrate by parts twice, letting $u=x^2$ drop to a constant while $dv=\\cos 2x\\,dx$ each time. (b) Expand the denominator to $x^2-5x+4$ and use the chain rule on $y=u^{-1}$. The numerator of the second derivative simplifies to $6(x^2-5x+7)$, whose discriminant is negative, so there is no point of inflexion. For the sketch, locate the vertical asymptotes $x=1$, $x=4$ and the horizontal one $y=0$ first.",
       "solution": [
         {
           "label": "(a) 第一次分部",
