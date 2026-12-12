@@ -64,7 +64,8 @@
     "titleEn": "sketch the number line first",
     "body": "在数轴上先涂 $x\\ge\\frac35$（左端实心），再把 $x=2$ 挖成空心点，读出来的就是「$x\\ge\\frac35$ 且 $x\\ne2$」。凡是有「分母」的题，养成先挖点再读区间的习惯，比背结论稳。",
     "bodyEn": "Mark $x\\ge\\frac35$ on a number line with a solid dot, then punch a hollow dot at $x=2$; what remains reads exactly 'from $\\frac35$ inclusive, except $2$'. Whenever a denominator is present, punch the forbidden points first and then read the interval — safer than memorising a rule."
-   }
+   },
+   "ch": 5
   },
   {
    "no": 2,
@@ -133,7 +134,9 @@
     "titleEn": "long division in one go",
     "body": "$2x^3\\div x^2=2x$，乘回去减，得 $-x^2+(-k+10)x$；再 $-x^2\\div x^2=-1$，乘回去减，余式是 $(-k+14)x+(5-h)$。整除要求余式为 $0$，故 $k=14$、$h=5$。长除法的好处是 $k$ 与 $h$ 同时到手，不必解方程组。",
     "bodyEn": "$2x^3\\div x^2=2x$; subtracting gives $-x^2+(-k+10)x$. Then $-x^2\\div x^2=-1$, and the remainder is $(-k+14)x+(5-h)$. Exact divisibility forces this remainder to vanish, so $k=14$ and $h=5$ — both unknowns at once, with no simultaneous equations."
-   }
+   },
+   "ch": 3,
+   "sec": "3.3"
   },
   {
    "no": 3,
@@ -196,7 +199,9 @@
     "titleEn": "express everything through $a_3$",
     "body": "设 $a_3=t$、公差 $d$，则 $a_6=t+3d$、$a_1=t-2d$、$a_2=t-d$。条件变成 $t+3d=2t$（即 $t=3d$）与 $(t-2d)+(t-d)=15$，代入得 $3d=15\\Rightarrow d=5,\\ t=15$，首项 $a=5$。绕开 $a$ 与 $d$ 的联立，心算更快。",
     "bodyEn": "Let $a_3=t$ with common difference $d$; then $a_6=t+3d$, $a_1=t-2d$, $a_2=t-d$. The conditions become $t+3d=2t$ (so $t=3d$) and $(t-2d)+(t-d)=15$. Substituting gives $3d=15$, hence $d=5$, $t=15$ and $a=5$ — no simultaneous equations needed."
-   }
+   },
+   "ch": 13,
+   "sec": "13.2"
   },
   {
    "no": 4,
@@ -259,7 +264,8 @@
     "titleEn": "estimate, then verify",
     "body": "$4\\binom{n}{2}\\approx 2n^2=180\\Rightarrow n\\approx 9.5$，只可能是 $9$ 或 $10$。$n=9$ 给 $4\\times36=144$，$n=10$ 给 $180$，选 B。选择题不必把二次方程完整解出来。",
     "bodyEn": "$4\\binom{n}{2}\\approx 2n^2=180$ gives $n\\approx 9.5$, so $n$ must be $9$ or $10$. Testing: $n=9$ gives $4\\times36=144$, $n=10$ gives $180$ — option B. For a multiple-choice question the quadratic need not be solved in full."
-   }
+   },
+   "ch": 20
   },
   {
    "no": 5,
@@ -322,7 +328,9 @@
     "titleEn": "check with the signs of sine and cosine",
     "body": "$t=-1$ 说明 $|\\sin B|=|\\cos B|$，即 $\\sin B=\\pm\\frac{\\sqrt2}{2}$。第二象限 $\\sin>0$、$\\cos<0$，故取正。这一步同时也排除了 D（$\\frac{5\\sqrt{29}}{29}>0$ 但对应 $\\tan B=\\frac52$，与 $t=-1$ 矛盾）。",
     "bodyEn": "$t=-1$ forces $|\\sin B|=|\\cos B|$, i.e. $\\sin B=\\pm\\frac{\\sqrt2}{2}$. In the second quadrant $\\sin>0$ and $\\cos<0$, so the positive value is taken. This also rules out D, since $\\frac{5\\sqrt{29}}{29}>0$ would require $\\tan B=\\frac52$, contradicting $t=-1$."
-   }
+   },
+   "ch": 11,
+   "sec": "11.2"
   },
   {
    "no": 6,
@@ -385,7 +393,9 @@
     "titleEn": "spot that the triangle is obtuse",
     "body": "$3.58^2+8.67^2=87.99<11.73^2=137.59$，故 $\\angle B$ 是钝角。钝角三角形的外角都是锐角，答案只能是 $36^\\circ57'$ 或 $10^\\circ32'$；而 $10^\\circ32'$ 意味着内角 $169^\\circ28'$，$\\cos$ 会接近 $-1$，与 $-0.799$ 不符。",
     "bodyEn": "Since $3.58^2+8.67^2=87.99<11.73^2=137.59$, $\\angle B$ is obtuse, so every exterior angle is acute and only $36^\\circ57'$ or $10^\\circ32'$ is possible. The value $10^\\circ32'$ would mean an interior angle of $169^\\circ28'$, i.e. $\\cos\\approx-1$, not $-0.799$."
-   }
+   },
+   "ch": 10,
+   "sec": "10.2"
   },
   {
    "no": 7,
@@ -460,7 +470,9 @@
     "titleEn": "find the observer-to-top distance first",
     "body": "在三角形「观测者—杆脚—杆顶」中，边 $18$ m 对着 $74^\\circ$ 的外角，用正弦定理可先求出观测者到杆顶的距离 $d=\\dfrac{18\\sin\\theta}{\\sin74^\\circ}$……实际操作仍是回到同一个方程，但在图上标清「哪个角对着哪条边」可以避免把 $74^\\circ$ 当成三角形内角。",
     "bodyEn": "In the triangle observer–foot–top, the side of $18$ m faces the exterior angle $74^\\circ$, so the sine rule gives the observer-to-top distance first. The algebra ends at the same equation, but marking clearly which angle faces which side prevents the common error of treating $74^\\circ$ as an interior angle of the triangle."
-   }
+   },
+   "ch": 10,
+   "sec": "10.1"
   },
   {
    "no": 8,
@@ -523,7 +535,9 @@
     "titleEn": "go through the degree form",
     "body": "$25=\\dfrac{\\theta}{360^\\circ}\\pi(40)\\Rightarrow \\theta=\\dfrac{25\\times360^\\circ}{40\\pi}=\\dfrac{225^\\circ}{\\pi}\\approx71.62^\\circ$。两种写法等价，但度数公式省掉「先弧度后度」的换算，也更不容易把 $\\pi$ 丢掉。",
     "bodyEn": "$25=\\dfrac{\\theta}{360^\\circ}\\pi(40)$ gives $\\theta=\\dfrac{25\\times360^\\circ}{40\\pi}=\\dfrac{225^\\circ}{\\pi}\\approx71.62^\\circ$. The two forms are equivalent, but the degree version skips the radian round-trip and makes it harder to drop a factor of $\\pi$."
-   }
+   },
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 9,
@@ -586,7 +600,8 @@
     "titleEn": "count the complement",
     "body": "两局结束的反面是「打成 $1:1$」：$2\\times0.35\\times0.65=0.455$。故所求 $=1-0.455=0.545$。这与正面相加完全一致，而且只用算一个乘积。",
     "bodyEn": "The complement is a $1:1$ split after two games, with probability $2\\times0.35\\times0.65=0.455$. Hence the answer is $1-0.455=0.545$ — identical to the direct sum but with only one product to compute."
-   }
+   },
+   "ch": 26
   },
   {
    "no": 10,
@@ -655,7 +670,9 @@
     "titleEn": "anchor on P(|Z| ≤ 1) = 0.6826",
     "body": "$P(0\\le Z\\le1)=0.3413>0.2501$，所以 $k<1$；又 $P(0\\le Z\\le0.67)\\approx0.2486$，与 $0.2501$ 极近，故 $k\\approx0.674$，尾部 $0.2499$。四个选项中只有 A 小于 $0.25$。",
     "bodyEn": "$P(0\\le Z\\le1)=0.3413>0.2501$, so $k<1$; and $P(0\\le Z\\le0.67)\\approx0.2486$ is very close to $0.2501$, so $k\\approx0.674$ and the tail is $0.2499$. Among the options only A lies below $0.25$."
-   }
+   },
+   "ch": 26,
+   "sec": "26.7"
   },
   {
    "no": 11,
@@ -724,7 +741,9 @@
     "titleEn": "factor the pattern out",
     "body": "$E=\\sum (2x)\\cdot\\frac{x}{10}=\\frac{2}{10}\\sum_{x=1}^{4}x^2=\\frac{2}{10}\\times30=6$。看到「概率与标号成正比、得分也与标号成正比」就直接用平方和，省去逐项展开。",
     "bodyEn": "$E=\\sum(2x)\\cdot\\frac{x}{10}=\\frac{2}{10}\\sum_{x=1}^{4}x^2=\\frac{2}{10}\\times30=6$. When both the probability and the score are proportional to the label, use the sum of squares and skip the term-by-term expansion."
-   }
+   },
+   "ch": 26,
+   "sec": "26.5"
   },
   {
    "no": 12,
@@ -781,7 +800,9 @@
     "titleEn": "compute it once as a check (optional)",
     "body": "$\\sum x=50$，$n=10$，$\\bar x=5$；$\\sum(x-\\bar x)^2=4+0+1+0+4+1+4+0+1+9=24$，故 $x=2.4$。加 $9$ 后数据为 $12,14,\\dots,17$，均值 $14$，离差一模一样，$y=2.4$，$x-y=0$。",
     "bodyEn": "$\\sum x=50$ with $n=10$ gives $\\bar x=5$, and $\\sum(x-\\bar x)^2=4+0+1+0+4+1+4+0+1+9=24$, so $x=2.4$. After adding $9$ the data become $12,14,\\dots,17$ with mean $14$; the deviations are identical, so $y=2.4$ and $x-y=0$."
-   }
+   },
+   "ch": 25,
+   "sec": "25.2"
   },
   {
    "no": 13,
@@ -844,7 +865,9 @@
     "titleEn": "write it as a vector step",
     "body": "外分意味着 $B$ 在 $A$ 与 $P$ 之间，$\\vec{AP}=\\frac52\\vec{PB}$，即 $P-A=\\frac52(B-P)\\Rightarrow 7P=2A+5B$？——注意这里 $A$ 的系数是 $2$、$B$ 是 $5$，但符号方向要对：解得 $P=\\frac{5B-2A}{3}$，与公式一致。凡是「外分」，先判断 $P$ 在哪一侧，符号就不会错。",
     "bodyEn": "External division means $B$ lies between $A$ and $P$ with $\\vec{AP}=\\frac52\\vec{PB}$. Solving the vector equation returns $P=\\frac{5B-2A}{3}$, matching the formula. Deciding first on which side $P$ lies is what keeps the signs right."
-   }
+   },
+   "ch": 1,
+   "sec": "1.2"
   },
   {
    "no": 14,
@@ -907,7 +930,9 @@
     "titleEn": "estimate the size first",
     "body": "$80^\\circ$ 经度差在赤道上约 $4800$ 海里；$58^\\circ$ 纬线的周长只有赤道的 $\\cos58^\\circ\\approx0.53$，所以答案应在 $2500$ 海里上下。只有 A 在这个量级，B、C、D 都可以直接排除。",
     "bodyEn": "$80^\\circ$ of longitude is about $4800$ nautical miles at the equator, and a parallel at $58^\\circ$ has only $\\cos58^\\circ\\approx0.53$ of the equatorial circumference, so the answer must be near $2500$. Only A is of that size, so B, C and D fall away at once."
-   }
+   },
+   "ch": 16,
+   "sec": "16.4"
   },
   {
    "no": 15,
@@ -970,7 +995,9 @@
     "titleEn": "find the height from the area",
     "body": "$S=\\frac12|x_A(y_B-y_C)+x_B(y_C-y_A)+x_C(y_A-y_B)|=\\frac12|-2(3+2)+0+2(0-3)|=\\frac12|-10-6|=8$。又 $AC=\\sqrt{16+4}=2\\sqrt5$，由 $\\frac12\\cdot AC\\cdot h=8$ 得 $h=\\dfrac{16}{2\\sqrt5}=\\dfrac{8\\sqrt5}{5}$。两条路结果一致，面积法在坐标凌乱时更稳。",
     "bodyEn": "The area is $\\frac12|-2(5)+0+2(-3)|=8$, and $AC=2\\sqrt5$. From $\\frac12\\cdot AC\\cdot h=8$ we get $h=\\dfrac{16}{2\\sqrt5}=\\dfrac{8\\sqrt5}{5}$, agreeing with the distance formula. The area route is often safer when the coordinates look messy."
-   }
+   },
+   "ch": 1,
+   "sec": "1.7"
   },
   {
    "no": 16,
@@ -1035,7 +1062,9 @@
     "titleEn": "plug into r = ½√(D² + E² − 4F)",
     "body": "$D=-2$，$E=-3$，$F=-6.99$：$r=\\frac12\\sqrt{4+9+27.96}=\\frac12\\sqrt{40.96}=\\frac12(6.4)=3.2$。与配方结果相同，但当 $D,E$ 是整数时这个公式更快。",
     "bodyEn": "With $D=-2$, $E=-3$, $F=-6.99$: $r=\\frac12\\sqrt{4+9+27.96}=\\frac12\\sqrt{40.96}=\\frac12(6.4)=3.2$. Same answer as completing the square, and quicker when $D$ and $E$ are integers."
-   }
+   },
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 17,
@@ -1098,7 +1127,9 @@
     "titleEn": "logarithmic differentiation",
     "body": "$\\ln f=3\\ln\\sec5x$，两边求导：$\\dfrac{f'}{f}=3\\cdot\\dfrac{5\\sec5x\\tan5x}{\\sec5x}=15\\tan5x$，故 $f'=15\\sec^35x\\tan5x$。幂次高时用对数求导不容易漏掉最外层的系数。",
     "bodyEn": "$\\ln f=3\\ln\\sec5x$, so $\\dfrac{f'}{f}=3\\cdot\\dfrac{5\\sec5x\\tan5x}{\\sec5x}=15\\tan5x$, giving $f'=15\\sec^35x\\tan5x$. With high powers, logarithmic differentiation makes it hard to lose the outermost coefficient."
-   }
+   },
+   "ch": 22,
+   "sec": "22.3"
   },
   {
    "no": 18,
@@ -1161,7 +1192,9 @@
     "titleEn": "note that the upper limit kills the root",
     "body": "$x=\\frac25$ 时 $\\sqrt{2-5x}=0$，这是原卷特意选的上限，使 $\\left[-\\frac25\\sqrt{2-5x}\\right]_a^{2/5}$ 只剩一项。若把上限看成 $2$，被开方式为负、根号失去意义——先检查这一点再动手，可以避免整题走偏。",
     "bodyEn": "At $x=\\frac25$ the root $\\sqrt{2-5x}$ is $0$, which is exactly why the examiner chose that upper limit: one term of the bracket vanishes. Reading the upper limit as $2$ would make the radicand negative, so checking it first keeps the whole question on track."
-   }
+   },
+   "ch": 24,
+   "sec": "24.2"
   },
   {
    "no": 19,
@@ -1224,7 +1257,9 @@
     "titleEn": "settle the sign first",
     "body": "$y$ 在增加（$\\frac{dy}{dt}>0$），而 $x=\\frac13$ 处 $y$ 关于 $x$ 递减（$\\frac{dy}{dx}<0$）。要让 $y$ 变大，$x$ 只能变小——不用算就知道答案是「减少」，只剩 A、B 二选一。",
     "bodyEn": "$y$ is increasing while $\\frac{dy}{dx}<0$ at $x=\\frac13$, so for $y$ to grow $x$ must shrink. The answer is therefore a decrease before any arithmetic, leaving only A or B."
-   }
+   },
+   "ch": 22,
+   "sec": "22.9"
   },
   {
    "no": 20,
@@ -1293,7 +1328,9 @@
     "titleEn": "read the region as a difference of areas",
     "body": "阴影 $=\\int_0^2f-\\int_0^2\\left(\\frac12\\right)^x=18-\\frac{3}{\\ln16}$。注意两条曲线在 $x=0$ 处都过 $(0,1)$，所以左边界就是 $y$ 轴，$f$ 一直位于上方，不必分段也不必取绝对值。",
     "bodyEn": "Shaded $=\\int_0^2f-\\int_0^2\\left(\\frac12\\right)^x=18-\\frac{3}{\\ln16}$. Both curves pass through $(0,1)$, so the left boundary is the $y$-axis and $f$ stays above the exponential throughout — no splitting into pieces and no absolute values needed."
-   }
+   },
+   "ch": 24,
+   "sec": "24.3"
   },
   {
    "no": 21,
@@ -1346,7 +1383,9 @@
     "titleEn": "solve the second equation for $x$",
     "body": "$xy=6+2y-2y^2\\Rightarrow x=\\dfrac{6+2y-2y^2}{y}$（$y\\ne0$），再与 $x=3-y$ 相等：$6+2y-2y^2=3y-y^2\\Rightarrow y^2+y-6=0$。结果相同，但在 $y$ 可能为 $0$ 时要先声明 $y\\ne0$，比直接代入多一个隐患。",
     "bodyEn": "$xy=6+2y-2y^2$ gives $x=\\dfrac{6+2y-2y^2}{y}$ for $y\\ne0$, and equating with $x=3-y$ returns $y^2+y-6=0$. Same answer, but one has to exclude $y=0$ explicitly, which is an extra thing to remember."
-   }
+   },
+   "ch": 15,
+   "sec": "15.4"
   },
   {
    "no": 22,
@@ -1399,7 +1438,9 @@
     "titleEn": "combine into a single sine",
     "body": "$5\\cos2x-2\\sin2x=2\\Rightarrow\\sqrt{29}\\cos(2x+\\alpha)=2$，$\\alpha=\\tan^{-1}\\frac{2}{5}=21.8^\\circ$，$\\cos(2x+21.8^\\circ)=0.3714\\Rightarrow 2x+21.8^\\circ=68.2^\\circ$ 或 $291.8^\\circ$ ……得 $x=23.2^\\circ$ 或 $135^\\circ$，落在范围内的仍是 $135^\\circ$ 与 $203.2^\\circ$。这条路的优点是无需限制 $\\tan x$，缺点是 $\\alpha$ 不是特殊角。",
     "bodyEn": "$5\\cos2x-2\\sin2x=2$ becomes $\\sqrt{29}\\cos(2x+\\alpha)=2$ with $\\alpha=21.8^\\circ$, giving $\\cos(2x+21.8^\\circ)=0.3714$ and hence $x=23.2^\\circ$ or $135^\\circ$; inside the stated range these yield $135^\\circ$ and $203.2^\\circ$. It avoids restricting $\\tan x$, at the cost of a non-special reference angle."
-   }
+   },
+   "ch": 11,
+   "sec": "11.4"
   },
   {
    "no": 23,
@@ -1452,13 +1493,17 @@
      "label": "(a)",
      "marks": "1%",
      "en": "If all members of the committee are boys, how many different committees can be formed?",
-     "zh": "若团员全部都是男学生，可组成多少种不同的筹主团？"
+     "zh": "若团员全部都是男学生，可组成多少种不同的筹主团？",
+     "ch": 19,
+     "sec": "19.6"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "If the committee contains at least $3$ girls, how many different committees can be formed?",
-     "zh": "若团员中至少 $3$ 名女学生，可组成多少种不同的筹主团？"
+     "zh": "若团员中至少 $3$ 名女学生，可组成多少种不同的筹主团？",
+     "ch": 19,
+     "sec": "19.6"
     }
    ],
    "alt": {
@@ -1466,7 +1511,9 @@
     "titleEn": "count the complement",
     "body": "全部选法 $\\binom{16}{4}=1820$，减去「$0$ 女」「$1$ 女」「$2$ 女」：$1820-(126+588+756)=350$。当「至少 $3$」变成「至少 $5$」（例如选 $6$ 人）时，补集往往项数更少，值得养成习惯。",
     "bodyEn": "All choices are $\\binom{16}{4}=1820$; subtract the cases with $0$, $1$ or $2$ girls: $1820-(126+588+756)=350$. When 'at least $3$' turns into 'at least $5$' (say, choosing $6$ students), the complement usually has fewer terms — a habit worth keeping."
-   }
+   },
+   "ch": 19,
+   "sec": "19.6"
   },
   {
    "no": 24,
@@ -1513,7 +1560,9 @@
     "titleEn": "use the pencil l₁ + λl₂ = 0",
     "body": "设所求直线为 $2x+5y+\\lambda(x-4y-4)=0$，令 $x=0$ 得 $y$ 截距 $\\dfrac{4\\lambda}{5-4\\lambda}=-3\\Rightarrow 4\\lambda=-15+12\\lambda\\Rightarrow\\lambda=\\dfrac{15}{8}$，回代整理得 $31x-20y-60=0$。不需要先求交点坐标，适合「交点不必写出」的题。",
     "bodyEn": "Write the family $2x+5y+\\lambda(x-4y-4)=0$. Setting $x=0$ gives intercept $\\dfrac{4\\lambda}{5-4\\lambda}=-3$, so $\\lambda=\\dfrac{15}{8}$, and simplifying returns $31x-20y-60=0$ without ever computing the intersection point."
-   }
+   },
+   "ch": 1,
+   "sec": "1.5"
   },
   {
    "no": 25,
@@ -1566,7 +1615,9 @@
     "titleEn": "divide out directly",
     "body": "$\\dfrac{2x+3}{3x+9}$ 分子分母同次，先除：$\\dfrac{2x+3}{3x+9}=\\dfrac{2}{3}\\cdot\\dfrac{x+1.5}{x+3}=\\dfrac23\\left(1-\\dfrac{1.5}{x+3}\\right)=\\dfrac23-\\dfrac{1}{x+3}$。题目给的恒等式其实就是这一步的结果，考试时「据此」二字提醒你必须先用它，直接长除虽然也对，但拿不到证明分。",
     "bodyEn": "Numerator and denominator have the same degree, so divide first: $\\dfrac{2x+3}{3x+9}=\\dfrac23\\cdot\\dfrac{x+1.5}{x+3}=\\dfrac23-\\dfrac{1}{x+3}$. The given identity is exactly this reduction; the word 'hence' means the marks for the proof are separate, so the division alone does not earn them."
-   }
+   },
+   "ch": 29,
+   "sec": "29.2"
   },
   {
    "no": 26,
@@ -1625,13 +1676,17 @@
      "label": "(a)",
      "marks": "6%",
      "en": "Use Cramer's rule to solve the system $\\begin{cases} x+y-3z=3\\\\ x+3y+z=11\\\\ 2x+5y-2z=16\\end{cases}$.",
-     "zh": "利用克拉默法则解方程组 $\\begin{cases} x+y-3z=3\\\\ x+3y+z=11\\\\ 2x+5y-2z=16\\end{cases}$。"
+     "zh": "利用克拉默法则解方程组 $\\begin{cases} x+y-3z=3\\\\ x+3y+z=11\\\\ 2x+5y-2z=16\\end{cases}$。",
+     "ch": 14,
+     "sec": "14.3"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "Given the function $g(x)=\\dfrac{6-3x}{2}$ with $x\\ge0$. If $g(x)=g^{-1}(x)$, find the solution for $x$.",
-     "zh": "已知函数 $g(x)=\\dfrac{6-3x}{2}$，且 $x\\ge0$。若 $g(x)=g^{-1}(x)$，求 $x$ 的解。"
+     "zh": "已知函数 $g(x)=\\dfrac{6-3x}{2}$，且 $x\\ge0$。若 $g(x)=g^{-1}(x)$，求 $x$ 的解。",
+     "ch": 14,
+     "sec": "14.3"
     }
    ],
    "alt": {
@@ -1639,7 +1694,9 @@
     "titleEn": "the intersection lies on y = x",
     "body": "$g$ 是递减的一次函数，它与反函数的图象交点一定在 $y=x$ 上，于是直接解 $g(x)=x$：$\\dfrac{6-3x}{2}=x\\Rightarrow 6=5x\\Rightarrow x=\\dfrac65$。省掉求反函数的一步，也少一个定义域限制要检查。",
     "bodyEn": "Because $g$ is a decreasing linear function, its graph meets the graph of $g^{-1}$ on $y=x$, so solve $g(x)=x$: $\\dfrac{6-3x}{2}=x$ gives $x=\\dfrac65$. This skips inverting the function and gives one less domain restriction to check."
-   }
+   },
+   "ch": 14,
+   "sec": "14.3"
   },
   {
    "no": 27,
@@ -2102,19 +2159,25 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Using the substitution $u=1+2x$, find $\\displaystyle\\int_0^4 x\\sqrt{1+2x}\\,dx$.",
-     "zh": "利用代换 $u=1+2x$，求 $\\displaystyle\\int_0^4 x\\sqrt{1+2x}\\,dx$。"
+     "zh": "利用代换 $u=1+2x$，求 $\\displaystyle\\int_0^4 x\\sqrt{1+2x}\\,dx$。",
+     "ch": 23,
+     "sec": "23.3"
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "en": "Prove that $\\dfrac{dy}{dx}=\\dfrac{-8x-y}{x+2y}$.",
-     "zh": "证明 $\\dfrac{dy}{dx}=\\dfrac{-8x-y}{x+2y}$。"
+     "zh": "证明 $\\dfrac{dy}{dx}=\\dfrac{-8x-y}{x+2y}$。",
+     "ch": 23,
+     "sec": "23.3"
     },
     {
      "label": "(b)(ii)",
      "marks": "4%",
      "en": "Find the coordinates of $A$ and the equation of the normal to the curve at $A$.",
-     "zh": "求点 $A$ 的坐标及经过点 $A$ 的法线方程式。"
+     "zh": "求点 $A$ 的坐标及经过点 $A$ 的法线方程式。",
+     "ch": 23,
+     "sec": "23.3"
     }
    ],
    "alt": {
@@ -2122,7 +2185,9 @@
     "titleEn": "scan the curve for a vertical tangent",
     "body": "水平切线要求分子 $-8x-y=0$，同时曲线要有定义（分母 $x+2y\\ne0$）。代入 $y=-8x$ 后分母为 $x-16x=-15x$，只要 $x\\ne0$ 就合法；再由第四象限取出 $x=2$。顺手检查分母，可以避免选到 $\\dfrac{dy}{dx}$ 不存在的点。",
     "bodyEn": "A horizontal tangent needs the numerator $-8x-y=0$ while the derivative stays defined, i.e. $x+2y\\ne0$. With $y=-8x$ the denominator is $-15x$, non-zero for $x\\ne0$, and the fourth quadrant then fixes $x=2$. Checking the denominator guards against picking a point where the derivative does not exist."
-   }
+   },
+   "ch": 23,
+   "sec": "23.3"
   },
   {
    "no": 32,

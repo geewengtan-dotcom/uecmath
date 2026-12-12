@@ -58,7 +58,8 @@
     "titleEn": "locate x first, then compute",
     "body": "选择题不必硬解：$x=8,9,10,11$ 四个候选都落在 $7$ 与 $12$ 之间，于是中位数公式统一是 $\\dfrac{7+x}{2}$，只需把四个数代进 $\\dfrac{61+x}{8}$ 比一比，哪个相等就选哪个 —— 代 $x=11$ 时两边都是 $9$。",
     "bodyEn": "In a multiple-choice setting you need not solve: all four candidates $8,9,10,11$ lie between $7$ and $12$, so the median formula is always $\\dfrac{7+x}{2}$; just substitute each candidate into $\\dfrac{61+x}{8}$ and see which one matches — at $x=11$ both sides equal $9$."
-   }
+   },
+   "ch": 25
   },
   {
    "no": 2,
@@ -103,7 +104,8 @@
      "text": "系数 $960$（C）。A 的 $120$ 是漏乘 $2^3$，D 的 $3360$ 是把 $2$ 的次方数用成了 $5$ 次。",
      "textEn": "Coefficient $960$ (C). Option A's $120$ forgets the factor $2^3$; option D's $3360$ uses $2^5$ instead of $2^3$."
     }
-   ]
+   ],
+   "ch": 20
   },
   {
    "no": 3,
@@ -148,7 +150,9 @@
      "text": "$x=2$（A）。代回验算：$A=\\begin{pmatrix}3&2\\\\6&4\\end{pmatrix}$，$|A|=12-12=0$，确实不可逆。",
      "textEn": "$x=2$ (A). Check: $A=\\begin{pmatrix}3&2\\\\6&4\\end{pmatrix}$ gives $|A|=12-12=0$, indeed singular."
     }
-   ]
+   ],
+   "ch": 15,
+   "sec": "15.3"
   },
   {
    "no": 4,
@@ -189,7 +193,8 @@
     }
    ],
    "issue": "原卷方程式按字面只得单解 $x=-2$，与题干「两解 $\\alpha<\\beta$」矛盾，疑印刷漏项；答案暂按选项记 C（6），未经数值核对。",
-   "issueEn": "Taken literally the printed equation has the single solution $x=-2$, contradicting the 'two solutions' in the stem; a term is probably missing. The answer is provisionally recorded as C (6) from the options and has not been verified numerically."
+   "issueEn": "Taken literally the printed equation has the single solution $x=-2$, contradicting the 'two solutions' in the stem; a term is probably missing. The answer is provisionally recorded as C (6) from the options and has not been verified numerically.",
+   "ch": 12
   },
   {
    "no": 5,
@@ -234,7 +239,8 @@
      "text": "$-1<x\\le 2$（A）。左端 $x=-1$ 使分母为 $0$，不能取，所以是开区间；右端 $x=2$ 使分子为 $0$，可以取。",
      "textEn": "$-1<x\\le 2$ (A). At $x=-1$ the denominator vanishes, so the left end is open; at $x=2$ the numerator vanishes, so the right end is included."
     }
-   ]
+   ],
+   "ch": 6
   },
   {
    "no": 6,
@@ -279,7 +285,9 @@
      "text": "$-\\dfrac{63}{65}$（A）。若把 $\\sin A$ 误取 $+\\dfrac35$，会得到 $-\\dfrac{33}{65}$，正是 B 的陷阱。",
      "textEn": "$-\\dfrac{63}{65}$ (A). Taking $\\sin A=+\\dfrac35$ by mistake gives $-\\dfrac{33}{65}$, exactly the trap in B."
     }
-   ]
+   ],
+   "ch": 11,
+   "sec": "11.2"
   },
   {
    "no": 7,
@@ -324,7 +332,9 @@
      "text": "$35^\\circ\\text{S}$ 是负纬度，$35^\\circ-45^\\circ=-10^\\circ$ 才是往南走的情形；本题往北，所以是 $10^\\circ\\text{N}$，D 的 $10^\\circ\\text{S}$ 就是把方向搞反。",
      "textEn": "With $35^\\circ\\text{S}$ negative, going south would give $35^\\circ-45^\\circ=-10^\\circ$; here we go north, hence $10^\\circ\\text{N}$. Option D ($10^\\circ\\text{S}$) reverses the direction."
     }
-   ]
+   ],
+   "ch": 10,
+   "sec": "10.4"
   },
   {
    "no": 8,
@@ -380,7 +390,9 @@
     "titleEn": "four pieces bound the shading",
     "body": "阴影的边界是四条线：弧 $AB$、弧 $CD$、线段 $AC$、线段 $BD$。所以周长一定是「两弧 + 两段直线」；只加弧长会漏掉 $20$，只加直线会漏掉 $6\\pi$，D 与 A 的区别就在这里。",
     "bodyEn": "The shading is bounded by four pieces: arc $AB$, arc $CD$, segment $AC$ and segment $BD$. Its perimeter is therefore 'two arcs plus two straight pieces'; adding only the arcs loses $20$, adding only the straight pieces loses $6\\pi$ — that is exactly the difference between D and A."
-   }
+   },
+   "ch": 8,
+   "sec": "8.2"
   },
   {
    "no": 9,
@@ -425,7 +437,9 @@
      "text": "$h+k=-3+6=3$（C）。验算：$A(2,-3)$、$B(6,-1)$，$C(8,0)$ 满足 $\\overrightarrow{AC}=(6,3)=3\\overrightarrow{CB}=3(2,1)$，比例 $3:1$ 且 $C$ 在 $AB$ 延长线上。",
      "textEn": "$h+k=-3+6=3$ (C). Check: $A(2,-3)$, $B(6,-1)$, $C(8,0)$ give $\\overrightarrow{AC}=(6,3)=3\\overrightarrow{CB}=3(2,1)$ — ratio $3:1$ with $C$ beyond $B$."
     }
-   ]
+   ],
+   "ch": 1,
+   "sec": "1.2"
   },
   {
    "no": 10,
@@ -470,7 +484,9 @@
      "text": "最长距离 $8$（D）。",
      "textEn": "Greatest distance $8$ (D)."
     }
-   ]
+   ],
+   "ch": 16,
+   "sec": "16.4"
   },
   {
    "no": 11,
@@ -515,7 +531,9 @@
      "text": "和 $=30^\\circ+150^\\circ+210^\\circ+330^\\circ=720^\\circ$（B）。四个解两两相差 $180^\\circ$，平均是 $180^\\circ$，所以和为 $4\\times180^\\circ$，可作快速验算。",
      "textEn": "Sum $=30^\\circ+150^\\circ+210^\\circ+330^\\circ=720^\\circ$ (B). The four roots are spaced $180^\\circ$ apart with average $180^\\circ$, so the sum is $4\\times180^\\circ$ — a quick check."
     }
-   ]
+   ],
+   "ch": 11,
+   "sec": "11.4"
   },
   {
    "no": 12,
@@ -560,7 +578,9 @@
      "text": "$(x-1)^2+y^2=1$，展开为 $x^2+y^2-2x=0$（C）。验算：$x=2$ 与圆只交于 $(2,0)$ 一点，确为切线。",
      "textEn": "$(x-1)^2+y^2=1$, i.e. $x^2+y^2-2x=0$ (C). Check: $x=2$ meets the circle only at $(2,0)$, so it is indeed a tangent."
     }
-   ]
+   ],
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 13,
@@ -599,7 +619,9 @@
      "text": "$Q(5a,-2b)$（D）。取 $a=b=1$ 验算：$A(1,2)$、$B(2,1)$、$Q(5,-2)$，$\\overrightarrow{AQ}=(4,-4)$、$\\overrightarrow{QB}=(-3,3)$，恰好 $AQ:QB=4:3$ 且方向相反（外分）。",
      "textEn": "$Q(5a,-2b)$ (D). With $a=b=1$: $A(1,2)$, $B(2,1)$, $Q(5,-2)$ give $\\overrightarrow{AQ}=(4,-4)$ and $\\overrightarrow{QB}=(-3,3)$ — magnitudes $4:3$ with opposite directions, i.e. external division."
     }
-   ]
+   ],
+   "ch": 1,
+   "sec": "1.2"
   },
   {
    "no": 14,
@@ -644,7 +666,9 @@
      "text": "$2494800-453600=2041200$（C）。",
      "textEn": "$2494800-453600=2041200$ (C)."
     }
-   ]
+   ],
+   "ch": 19,
+   "sec": "19.2"
   },
   {
    "no": 15,
@@ -689,7 +713,9 @@
      "text": "$g(x)=x^2-3x+1$（A）。验算：$g(2x^2+7)=(2x^2+7)^2-3(2x^2+7)+1=4x^4+28x^2+49-6x^2-21+1=4x^4+22x^2+29$ ✓。",
      "textEn": "$g(x)=x^2-3x+1$ (A). Check: $g(2x^2+7)=(2x^2+7)^2-3(2x^2+7)+1=4x^4+28x^2+49-6x^2-21+1=4x^4+22x^2+29$ ✓."
     }
-   ]
+   ],
+   "ch": 5,
+   "sec": "5.4"
   },
   {
    "no": 16,
@@ -728,7 +754,8 @@
      "text": "$\\dfrac43$（D）。$f(2)=\\ln 9$ 只是函数值，不是导数值；A、B 的 $\\ln 9$ 就是在这一点上被误导。",
      "textEn": "$\\dfrac43$ (D). $f(2)=\\ln9$ is the value of the function, not of the derivative; options A and B with $\\ln9$ fall for exactly that."
     }
-   ]
+   ],
+   "ch": 22
   },
   {
    "no": 17,
@@ -767,7 +794,9 @@
      "text": "积分 $=0-1=-1$（A）。若真的去求商法则的导数再积分，会绕一大圈还容易错符号。",
      "textEn": "The integral is $0-1=-1$ (A). Actually differentiating by the quotient rule and then integrating wastes time and invites sign errors."
     }
-   ]
+   ],
+   "ch": 24,
+   "sec": "24.1"
   },
   {
    "no": 18,
@@ -817,7 +846,9 @@
     "src": "fig-p1q18-1.svg",
     "caption": "Figure 2: the region between $y=f(x)$ and $2x-y=6$",
     "captionZh": "图 2：$y=f(x)$ 与直线 $2x-y=6$ 之间的阴影区"
-   }
+   },
+   "ch": 24,
+   "sec": "24.2"
   },
   {
    "no": 19,
@@ -864,7 +895,9 @@
     }
    ],
    "issue": "原卷此题的速率单位印作 $\\text{cm s}^{-1}$，按题意应为 $\\text{cm}^2\\text{s}^{-1}$（面积变率）。",
-   "issueEn": "The paper prints the rate unit as $\\text{cm s}^{-1}$; for a rate of change of area it should be $\\text{cm}^2\\text{s}^{-1}$."
+   "issueEn": "The paper prints the rate unit as $\\text{cm s}^{-1}$; for a rate of change of area it should be $\\text{cm}^2\\text{s}^{-1}$.",
+   "ch": 22,
+   "sec": "22.9"
   },
   {
    "no": 20,
@@ -909,7 +942,8 @@
      "text": "「大于 $9$」不含 $9$；若误把和为 $9$ 的 $4$ 个结果算进去会得 $\\dfrac{10}{36}$，四个选项都没有，说明边界读对了才可能选到答案。",
      "textEn": "'Greater than $9$' excludes $9$. Including the four outcomes with sum $9$ by mistake gives $\\dfrac{10}{36}$, which is not among the options — a warning to read the boundary carefully."
     }
-   ]
+   ],
+   "ch": 26
   },
   {
    "no": 1,
@@ -950,7 +984,9 @@
      "text": "$-3<k<1$。验算 $k=0$：$x^2+x+1=0$ 的 $\\Delta=1-4=-3<0$，确实无交点。",
      "textEn": "$-3<k<1$. Check with $k=0$: $x^2+x+1=0$ has $\\Delta=1-4=-3<0$, so there is indeed no intersection."
     }
-   ]
+   ],
+   "ch": 2,
+   "sec": "2.1"
   },
   {
    "no": 2,
@@ -1009,13 +1045,15 @@
      "label": "(a)",
      "marks": "2%",
      "en": "find the angle between the line $DT$ and the plane $PQRS$;",
-     "zh": "求直线 $DT$ 与平面 $PQRS$ 所成的角；"
+     "zh": "求直线 $DT$ 与平面 $PQRS$ 所成的角；",
+     "ch": 18
     },
     {
      "label": "(b)",
      "marks": "2%",
      "en": "find the angle between the plane $TDC$ and the plane $CDSR$.",
-     "zh": "求平面 $TDC$ 与平面 $CDSR$ 所成的角。"
+     "zh": "求平面 $TDC$ 与平面 $CDSR$ 所成的角。",
+     "ch": 18
     }
    ],
    "figure": {
@@ -1028,7 +1066,8 @@
     "titleEn": "keep sine and cosine in the right place",
     "body": "线面角用 $|$方向向量 $\\cdot$ 法向量$|$ 除以模长得的是 $\\sin\\theta$；面面角用两个法向量的夹角余弦。$T$ 的坐标是 $(2,0,0)$ 而不是 $(0,2,0)$ —— 先想清楚哪条轴是 $x$。",
     "bodyEn": "For a line-plane angle the ratio $|$direction $\\cdot$ normal$|/($moduli$)$ gives $\\sin\\theta$; for two planes you take the cosine between their normals. Note $T$ is $(2,0,0)$, not $(0,2,0)$ — fix the axes first."
-   }
+   },
+   "ch": 18
   },
   {
    "no": 3,
@@ -1069,7 +1108,8 @@
      "text": "概率约为 $0.036$（即 $3.59\\%$）。若改用「逐个抽」的乘法：$\\dfrac{64}{192}\\cdot\\dfrac{63}{191}\\cdot\\dfrac{62}{190}$，结果完全相同，可作验算。",
      "textEn": "The probability is about $0.036$ (i.e. $3.59\\%$). Multiplying successively, $\\dfrac{64}{192}\\cdot\\dfrac{63}{191}\\cdot\\dfrac{62}{190}$, gives the same value — a useful check."
     }
-   ]
+   ],
+   "ch": 26
   },
   {
    "no": 4,
@@ -1110,7 +1150,9 @@
      "text": "$x^2+(y-1)^2=10$，即 $x^2+y^2-2y-9=0$。验算：$P$、$Q$ 代入都成立。",
      "textEn": "$x^2+(y-1)^2=10$, i.e. $x^2+y^2-2y-9=0$. Both $P$ and $Q$ satisfy it."
     }
-   ]
+   ],
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 5,
@@ -1157,7 +1199,9 @@
      "text": "$a=-3$，$b=4$。此时 $f'(x)=4x^3+6x^2-6x-4$ 在 $x=1$ 与 $x=-2$ 确实为 $0$，可再验 $f''$ 符号确认是极值。",
      "textEn": "$a=-3$, $b=4$. Then $f'(x)=4x^3+6x^2-6x-4$ does vanish at $x=1$ and $x=-2$; check the sign of $f''$ to confirm they are extrema."
     }
-   ]
+   ],
+   "ch": 22,
+   "sec": "22.7"
   },
   {
    "no": 6,
@@ -1398,31 +1442,41 @@
      "label": "(a)",
      "marks": "3%",
      "en": "Find the distance between $A$ and $C$.",
-     "zh": "求 $A$ 与 $C$ 的距离。"
+     "zh": "求 $A$ 与 $C$ 的距离。",
+     "ch": 10,
+     "sec": "10.4"
     },
     {
      "label": "(b)",
      "marks": "1%",
      "en": "Find the bearing of $B$ from $C$.",
-     "zh": "求从 $C$ 测量 $B$ 的方位角。"
+     "zh": "求从 $C$ 测量 $B$ 的方位角。",
+     "ch": 10,
+     "sec": "10.4"
     },
     {
      "label": "(c)",
      "marks": "2%",
      "en": "A rest station $D$ is set on $BC$ at the point closest to $A$. Find the distance between $A$ and $D$.",
-     "zh": "休息站 $D$ 设在 $BC$ 上且最接近 $A$，求 $A$ 与 $D$ 的距离。"
+     "zh": "休息站 $D$ 设在 $BC$ 上且最接近 $A$，求 $A$ 与 $D$ 的距离。",
+     "ch": 10,
+     "sec": "10.4"
     },
     {
      "label": "(d)",
      "marks": "2%",
      "en": "A helicopter $H$ hovers $3000\\text{ m}$ vertically above $A$. Find the angle of elevation of $H$ from $B$.",
-     "zh": "一架直升机 $H$ 悬停在 $A$ 的垂直上空 $3000\\text{ m}$ 处。求从 $B$ 测量直升机 $H$ 的仰角。"
+     "zh": "一架直升机 $H$ 悬停在 $A$ 的垂直上空 $3000\\text{ m}$ 处。求从 $B$ 测量直升机 $H$ 的仰角。",
+     "ch": 10,
+     "sec": "10.4"
     },
     {
      "label": "(e)",
      "marks": "2%",
      "en": "Health workers are to disinfect the region inside the circumcircle of $\\triangle ABC$. Find the radius of that region. (Answers correct to $0.01$.)",
-     "zh": "卫生人员要在 $\\triangle ABC$ 的外接圆内进行消毒。求消毒区域的半径。（答案准确至 $0.01$）"
+     "zh": "卫生人员要在 $\\triangle ABC$ 的外接圆内进行消毒。求消毒区域的半径。（答案准确至 $0.01$）",
+     "ch": 10,
+     "sec": "10.4"
     }
    ],
    "figure": {
@@ -1435,7 +1489,9 @@
     "titleEn": "turn bearings into an interior angle first",
     "body": "方位角都是从北顺时针量，$180^\\circ$ 差就是「反过来看」。$BA$ 的方位角 $300^\\circ$ 与 $BC$ 的 $340^\\circ$ 一减，得到 $\\angle ABC=40^\\circ$ —— 后面 (a)(c)(e) 全部靠这个 $40^\\circ$，算错它整题都错。",
     "bodyEn": "Bearings are measured clockwise from north, and adding $180^\\circ$ reverses the direction. Subtracting the bearing $300^\\circ$ of $BA$ from $340^\\circ$ of $BC$ gives $\\angle ABC=40^\\circ$; parts (a), (c) and (e) all rest on that $40^\\circ$, so an error here ruins the whole question."
-   }
+   },
+   "ch": 10,
+   "sec": "10.4"
   },
   {
    "no": 9,
@@ -1506,27 +1562,32 @@
      "label": "(a)",
      "marks": "3%",
      "en": "Prove that $\\cos4\\theta=8\\cos^4\\theta-8\\cos^2\\theta+1$.",
-     "zh": "证明 $\\cos4\\theta=8\\cos^4\\theta-8\\cos^2\\theta+1$。"
+     "zh": "证明 $\\cos4\\theta=8\\cos^4\\theta-8\\cos^2\\theta+1$。",
+     "ch": 9
     },
     {
      "label": "(b)(i)",
      "marks": "3%",
      "en": "Given that $\\sqrt3\\cos\\theta-\\sin\\theta=R\\cos(\\theta+\\alpha)$, where $R>0$ and $0^\\circ<\\alpha<90^\\circ$, find $R$ and $\\alpha$.",
-     "zh": "已知 $\\sqrt3\\cos\\theta-\\sin\\theta=R\\cos(\\theta+\\alpha)$，其中 $R>0$ 且 $0^\\circ<\\alpha<90^\\circ$，求 $R$ 及 $\\alpha$ 的值。"
+     "zh": "已知 $\\sqrt3\\cos\\theta-\\sin\\theta=R\\cos(\\theta+\\alpha)$，其中 $R>0$ 且 $0^\\circ<\\alpha<90^\\circ$，求 $R$ 及 $\\alpha$ 的值。",
+     "ch": 9
     },
     {
      "label": "(b)(ii)",
      "marks": "1%",
      "en": "Find the maximum value of $\\sqrt3\\cos\\theta-\\sin\\theta$.",
-     "zh": "求 $\\sqrt3\\cos\\theta-\\sin\\theta$ 的最大值。"
+     "zh": "求 $\\sqrt3\\cos\\theta-\\sin\\theta$ 的最大值。",
+     "ch": 9
     },
     {
      "label": "(b)(iii)",
      "marks": "3%",
      "en": "Solve the equation $\\sqrt3\\cos\\theta-\\sin\\theta=1$ for $-180^\\circ<\\theta<180^\\circ$.",
-     "zh": "解方程式 $\\sqrt3\\cos\\theta-\\sin\\theta=1$，$-180^\\circ<\\theta<180^\\circ$。"
+     "zh": "解方程式 $\\sqrt3\\cos\\theta-\\sin\\theta=1$，$-180^\\circ<\\theta<180^\\circ$。",
+     "ch": 9
     }
-   ]
+   ],
+   "ch": 9
   },
   {
    "no": 10,
@@ -1731,19 +1792,22 @@
      "label": "(a)",
      "marks": "3%",
      "en": "Given $y=\\dfrac{\\ln x}{x}$, find the value of $x$ for which $\\dfrac{dy}{dx}=0$.",
-     "zh": "已知 $y=\\dfrac{\\ln x}{x}$，求 $\\dfrac{dy}{dx}=0$ 时 $x$ 的值。"
+     "zh": "已知 $y=\\dfrac{\\ln x}{x}$，求 $\\dfrac{dy}{dx}=0$ 时 $x$ 的值。",
+     "ch": 22
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Evaluate $\\displaystyle\\int_0^{\\pi/2}\\sin^2x\\cos x\\,dx$.",
-     "zh": "求 $\\displaystyle\\int_0^{\\pi/2}\\sin^2x\\cos x\\,dx$。"
+     "zh": "求 $\\displaystyle\\int_0^{\\pi/2}\\sin^2x\\cos x\\,dx$。",
+     "ch": 22
     },
     {
      "label": "(c)",
      "marks": "4%",
      "en": "Find the equation of the normal to the curve $x^2+xy-y^2=5$ at the point $(2,1)$.",
-     "zh": "求曲线 $x^2+xy-y^2=5$ 在点 $(2,1)$ 的法线方程式。"
+     "zh": "求曲线 $x^2+xy-y^2=5$ 在点 $(2,1)$ 的法线方程式。",
+     "ch": 22
     }
    ],
    "alt": {
@@ -1751,7 +1815,8 @@
     "titleEn": "a normal need not have a gradient",
     "body": "(c) 一看到 $y'$ 的分母是 $0$，就该想到「切线竖直」这种情形，此时法线是水平的 $y=1$。若硬套 $y-1=-\\dfrac{1}{m}(x-2)$ 会算不下去 —— 这也是本题特意设计的地方。",
     "bodyEn": "In (c), the moment the denominator of $y'$ is $0$ you should think 'vertical tangent', whose normal is the horizontal line $y=1$. Blindly using $y-1=-\\dfrac{1}{m}(x-2)$ leads nowhere — that is exactly what this part is testing."
-   }
+   },
+   "ch": 22
   },
   {
    "no": 12,
@@ -1828,25 +1893,29 @@
      "label": "(a)(i)",
      "marks": "2%",
      "en": "If $y=\\dfrac{1}{\\sqrt[3]{x}}$, find $\\dfrac{dy}{dx}$. Hence write down an expression for the approximate change $\\Delta y$ in $y$ when $x$ changes by a small amount $\\Delta x$.",
-     "zh": "若 $y=\\dfrac{1}{\\sqrt[3]{x}}$，求 $\\dfrac{dy}{dx}$。据此，求当 $x$ 有微小的变量 $\\Delta x$ 时 $y$ 的近似变量 $\\Delta y$ 的表达式。"
+     "zh": "若 $y=\\dfrac{1}{\\sqrt[3]{x}}$，求 $\\dfrac{dy}{dx}$。据此，求当 $x$ 有微小的变量 $\\Delta x$ 时 $y$ 的近似变量 $\\Delta y$ 的表达式。",
+     "ch": 22
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "en": "Using the result of (i), find an approximate value of $\\dfrac{1}{\\sqrt[3]{33}}$, correct to four decimal places.",
-     "zh": "利用 (i) 的结果，求 $\\dfrac{1}{\\sqrt[3]{33}}$ 的近似值。（答案准确至四位小数）"
+     "zh": "利用 (i) 的结果，求 $\\dfrac{1}{\\sqrt[3]{33}}$ 的近似值。（答案准确至四位小数）",
+     "ch": 22
     },
     {
      "label": "(b)(i)",
      "marks": "1%",
      "en": "Sketch the graph of the parabola $y=x(x-6)$.",
-     "zh": "描绘抛物线 $y=x(x-6)$ 的图形。"
+     "zh": "描绘抛物线 $y=x(x-6)$ 的图形。",
+     "ch": 22
     },
     {
      "label": "(b)(ii)",
      "marks": "4%",
      "en": "Find the volume of the solid formed when the region bounded by $y=x(x-6)$ and the $x$-axis is rotated through $360^\\circ$ about the $x$-axis.",
-     "zh": "求由抛物线 $y=x(x-6)$ 与 $x$ 轴所围成的区域绕 $x$ 轴旋转 $360^\\circ$ 所得旋转体的体积。"
+     "zh": "求由抛物线 $y=x(x-6)$ 与 $x$ 轴所围成的区域绕 $x$ 轴旋转 $360^\\circ$ 所得旋转体的体积。",
+     "ch": 22
     }
    ],
    "alt": {
@@ -1854,7 +1923,8 @@
     "titleEn": "which base point for the approximation",
     "body": "近似的精度取决于 $|\\Delta x|$ 相对基点有多大。$33$ 附近的「立方数」只有 $27$（$\\Delta x=6$，较远）与 $64$（$\\Delta x=-31$，更远）；若想更准，可用 $x=32$ 虽然不是立方数，但 $\\Delta x=1$ 很小，算得 $0.3117$，更贴真值 $0.3118$。考试若只给「准确至四位小数」，写 $0.3086$ 即可，方法分主要在这里。",
     "bodyEn": "The accuracy depends on how large $|\\Delta x|$ is compared with the base point. Near $33$ the perfect cubes are $27$ ($\\Delta x=6$, rather far) and $64$ ($\\Delta x=-31$, farther). For better accuracy you may use $x=32$ — not a cube, but $\\Delta x=1$ is tiny — obtaining $0.3117$ against the true $0.3118$. If the paper only asks for four decimal places, $0.3086$ is acceptable; the marks are mainly for the method."
-   }
+   },
+   "ch": 22
   }
  ]
 }

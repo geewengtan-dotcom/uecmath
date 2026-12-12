@@ -23,7 +23,8 @@
   "sec": "1.7",
   "keys": [
    "distance-line",
-   "distance-from-line"
+   "distance-from-line",
+   "line-distance"
   ]
  },
  {
@@ -71,14 +72,6 @@
   ]
  },
  {
-  "canon": "area-of-region",
-  "ch": 24,
-  "sec": "24.3",
-  "keys": [
-   "area"
-  ]
- },
- {
   "canon": "normal-line",
   "ch": 22,
   "sec": "22.5",
@@ -108,8 +101,7 @@
   "ch": 1,
   "sec": "1.5",
   "keys": [
-   "lines",
-   "line"
+   "lines"
   ]
  },
  {
@@ -248,8 +240,7 @@
   "ch": 25,
   "sec": "25.2",
   "keys": [
-   "coefficient-of-variation",
-   "cv"
+   "coefficient-of-variation"
   ]
  },
  {
@@ -304,8 +295,7 @@
   "ch": 25,
   "sec": null,
   "keys": [
-   "statistic",
-   "mean"
+   "statistic"
   ]
  },
  {
@@ -369,8 +359,7 @@
   "ch": 31,
   "sec": null,
   "keys": [
-   "mathematical-method",
-   "proof"
+   "mathematical-method"
   ]
  },
  {
@@ -391,7 +380,9 @@
   "keys": [
    "first-order-linear",
    "linear-differential",
-   "integrating-factor"
+   "integrating-factor",
+   "linear-ode",
+   "linear-differential-equation"
   ]
  },
  {
@@ -400,8 +391,8 @@
   "sec": null,
   "keys": [
    "differential-equation",
-   "ode",
-   "dx-dy"
+   "dx-dy",
+   "differential-equations"
   ]
  },
  {
@@ -685,7 +676,9 @@
    "area-under",
    "area-bounded",
    "shaded-area",
-   "polar-area"
+   "polar-area",
+   "area-of-region",
+   "region-bounded"
   ]
  },
  {
@@ -695,7 +688,8 @@
   "keys": [
    "rectilinear",
    "motion",
-   "velocity-time"
+   "velocity-time",
+   "kinematics"
   ]
  },
  {
@@ -965,8 +959,7 @@
   "keys": [
    "geometric-series",
    "geometric-sequence",
-   "geometric-progression",
-   "gp"
+   "geometric-progression"
   ]
  },
  {
@@ -976,8 +969,7 @@
   "keys": [
    "arithmetic-series",
    "arithmetic-sequence",
-   "arithmetic-progression",
-   "ap"
+   "arithmetic-progression"
   ]
  },
  {
@@ -1091,7 +1083,9 @@
   "keys": [
    "triangle-area",
    "area-of-triangle",
-   "heron"
+   "heron",
+   "inradius",
+   "circumradius"
   ]
  },
  {
@@ -1170,7 +1164,10 @@
   "keys": [
    "sector",
    "arc-length",
-   "radian"
+   "radian",
+   "sector-area",
+   "arc-of-sector",
+   "perimeter-of-sector"
   ]
  },
  {
@@ -1443,7 +1440,9 @@
    "two-line",
    "position-of-lines",
    "parallel-and-perpendicular",
-   "angle-between-lines"
+   "angle-between-lines",
+   "line-intersection",
+   "perpendicular-line"
   ]
  },
  {
@@ -1456,7 +1455,8 @@
    "straight-line",
    "slope-intercept",
    "point-slope",
-   "intercept-form"
+   "intercept-form",
+   "intercepts"
   ]
  },
  {

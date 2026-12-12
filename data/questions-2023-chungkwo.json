@@ -42,7 +42,8 @@
      "textEn": "The discriminants are then $m^{2}-8<0$ and $9-64<0$, so both equations have conjugate complex roots; Vieta's relations still hold, so both values are admissible."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 2
   },
   {
    "no": 2,
@@ -95,13 +96,15 @@
      "label": "(a)",
      "marks": "1%",
      "zh": "写出直线 $CE$ 与平面 $ABCD$ 所成的角。",
-     "en": "Write down the angle between the line $CE$ and the plane $ABCD$."
+     "en": "Write down the angle between the line $CE$ and the plane $ABCD$.",
+     "ch": 18
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "求平面 $ABGH$ 与平面 $BFEA$ 所成的角。（答案准确至 $0.01^{\\circ}$）",
-     "en": "Find the angle between the planes $ABGH$ and $BFEA$, correct to $0.01^{\\circ}$."
+     "en": "Find the angle between the planes $ABGH$ and $BFEA$, correct to $0.01^{\\circ}$.",
+     "ch": 18
     }
    ],
    "figure": {
@@ -109,7 +112,8 @@
     "alt": "三个互相垂直的长方形构成的立体",
     "caption": "图 1：$ABCD$、$BFEA$、$CDHG$ 三个长方形",
     "captionEn": "Figure 1: the rectangles $ABCD$, $BFEA$ and $CDHG$"
-   }
+   },
+   "ch": 18
   },
   {
    "no": 3,
@@ -156,15 +160,21 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "没有任何条件的排法有多少种？",
-     "en": "How many arrangements are there with no restriction?"
+     "en": "How many arrangements are there with no restriction?",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "两个字母「M」一定要排在最前面，而两个字母「I」则要排在最后面的排法有多少种？",
-     "en": "How many arrangements have the two letters M at the very front and the two letters I at the very end?"
+     "en": "How many arrangements have the two letters M at the very front and the two letters I at the very end?",
+     "ch": 19,
+     "sec": "19.2"
     }
-   ]
+   ],
+   "ch": 19,
+   "sec": "19.2"
   },
   {
    "no": 4,
@@ -205,7 +215,8 @@
      "textEn": "$f\\left(\\dfrac32\\right)=2\\cdot\\dfrac{27}{8}-9\\cdot\\dfrac94-36-12=\\dfrac{27}{4}-\\dfrac{81}{4}-48=-\\dfrac{123}{2}$, so the point is $\\left(\\dfrac32,-\\dfrac{123}{2}\\right)$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 28
   },
   {
    "no": 5,
@@ -252,13 +263,17 @@
      "label": "(a)",
      "marks": "1.5%",
      "zh": "求 $Q$ 及 $M$ 的坐标。",
-     "en": "Find the coordinates of $Q$ and $M$."
+     "en": "Find the coordinates of $Q$ and $M$.",
+     "ch": 1,
+     "sec": "1.1"
     },
     {
      "label": "(b)",
      "marks": "2.5%",
      "zh": "求 $S$ 的坐标。",
-     "en": "Find the coordinates of $S$."
+     "en": "Find the coordinates of $S$.",
+     "ch": 1,
+     "sec": "1.1"
     }
    ],
    "figure": {
@@ -266,7 +281,9 @@
     "alt": "风筝形 PQRS 与直线 QS",
     "caption": "图 2：风筝形 $PQRS$ 及中垂线 $QS$",
     "captionEn": "Figure 2: the kite $PQRS$ with the perpendicular bisector $QS$"
-   }
+   },
+   "ch": 1,
+   "sec": "1.1"
   },
   {
    "no": 6,
@@ -331,21 +348,29 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "已知一等比数列的第 $3$ 项是第 $6$ 项的 $8$ 倍，且首 $6$ 项之和为 $31\\dfrac12$。(i) 求首项；(ii) 求无穷等比级数之和 $S_{\\infty}$。",
-     "en": "The third term of a geometric series is 8 times the sixth term and the sum of the first 6 terms is $31\\dfrac12$. (i) Find the first term. (ii) Find the sum to infinity $S_{\\infty}$."
+     "en": "The third term of a geometric series is 8 times the sixth term and the sum of the first 6 terms is $31\\dfrac12$. (i) Find the first term. (ii) Find the sum to infinity $S_{\\infty}$.",
+     "ch": 13,
+     "sec": "13.3"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "已知一直角三角形 $ABC$ 的直角边 $AB$ 与 $BC$ 分别为 $(11-2\\sqrt{10})$ cm 与 $4$ cm，且其面积为 $x^{2}$ cm$^{2}$。求 $x$ 的值。（答案以根式表示）",
-     "en": "In a right triangle $ABC$, the legs $AB$ and $BC$ are $(11-2\\sqrt{10})$ cm and $4$ cm and its area is $x^{2}$ cm$^{2}$. Find $x$ in surd form."
+     "en": "In a right triangle $ABC$, the legs $AB$ and $BC$ are $(11-2\\sqrt{10})$ cm and $4$ cm and its area is $x^{2}$ cm$^{2}$. Find $x$ in surd form.",
+     "ch": 13,
+     "sec": "13.3"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "已知函数 $f(x)=x-3$ 及 $g(x)=2x+1$，若 $fg^{-1}\\left(\\dfrac p2\\right)=-1$，求 $p$ 的值。",
-     "en": "Given $f(x)=x-3$ and $g(x)=2x+1$, if $fg^{-1}\\left(\\dfrac p2\\right)=-1$, find $p$."
+     "en": "Given $f(x)=x-3$ and $g(x)=2x+1$, if $fg^{-1}\\left(\\dfrac p2\\right)=-1$, find $p$.",
+     "ch": 13,
+     "sec": "13.3"
     }
-   ]
+   ],
+   "ch": 13,
+   "sec": "13.3"
   },
   {
    "no": 7,
@@ -416,21 +441,25 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "已知 $\\log_{3}x+2\\log_{9}y=2$，证明 $xy=9$。据此，解联立方程组 $\\begin{cases}\\log_{2}(2x+y-1)=3\\\\ \\log_{3}x+2\\log_{9}y=2\\end{cases}$。",
-     "en": "Given $\\log_{3}x+2\\log_{9}y=2$, prove that $xy=9$. Hence solve $\\begin{cases}\\log_{2}(2x+y-1)=3\\\\ \\log_{3}x+2\\log_{9}y=2\\end{cases}$."
+     "en": "Given $\\log_{3}x+2\\log_{9}y=2$, prove that $xy=9$. Hence solve $\\begin{cases}\\log_{2}(2x+y-1)=3\\\\ \\log_{3}x+2\\log_{9}y=2\\end{cases}$.",
+     "ch": 12
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "若 $(1-3x)^{6}+(1+ax)^{5}$ 的展开式中的 $x^{3}$ 项系数为 $100$，求 $a$ 的值。",
-     "en": "If the coefficient of $x^{3}$ in the expansion of $(1-3x)^{6}+(1+ax)^{5}$ is $100$, find $a$."
+     "en": "If the coefficient of $x^{3}$ in the expansion of $(1-3x)^{6}+(1+ax)^{5}$ is $100$, find $a$.",
+     "ch": 12
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "解三元一次方程组 $\\begin{cases}x+3y-z=-2\\\\ 3x+6y-2z=-5\\\\ 2x+4y+z=m\\end{cases}$ 时，得 $z=3$。试以克兰姆法则求 $m$ 的值。",
-     "en": "When solving $\\begin{cases}x+3y-z=-2\\\\ 3x+6y-2z=-5\\\\ 2x+4y+z=m\\end{cases}$ it is given that $z=3$. Use Cramer's rule to find $m$."
+     "en": "When solving $\\begin{cases}x+3y-z=-2\\\\ 3x+6y-2z=-5\\\\ 2x+4y+z=m\\end{cases}$ it is given that $z=3$. Use Cramer's rule to find $m$.",
+     "ch": 12
     }
-   ]
+   ],
+   "ch": 12
   },
   {
    "no": 8,
@@ -483,21 +512,29 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "求此圆的圆心及半径。",
-     "en": "Find the centre and radius of the circle."
+     "en": "Find the centre and radius of the circle.",
+     "ch": 16,
+     "sec": "16.2"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "若直线 $y=5-2x$ 与此圆相交于点 $M$ 及点 $N$，其中 $N$ 的 $x$ 坐标为整数。求点 $M$ 及点 $N$ 的坐标。",
-     "en": "The line $y=5-2x$ meets the circle at $M$ and $N$, where $N$ has an integer $x$-coordinate. Find the coordinates of $M$ and $N$."
+     "en": "The line $y=5-2x$ meets the circle at $M$ and $N$, where $N$ has an integer $x$-coordinate. Find the coordinates of $M$ and $N$.",
+     "ch": 16,
+     "sec": "16.2"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "求在点 $N$ 的切线方程式。",
-     "en": "Find the equation of the tangent at $N$."
+     "en": "Find the equation of the tangent at $N$.",
+     "ch": 16,
+     "sec": "16.2"
     }
-   ]
+   ],
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 9,
@@ -896,19 +933,22 @@
      "label": "(a)(i)",
      "marks": "2.5%",
      "zh": "求 $\\dfrac{dy}{dx}$。",
-     "en": "Find $\\dfrac{dy}{dx}$."
+     "en": "Find $\\dfrac{dy}{dx}$.",
+     "ch": 23
     },
     {
      "label": "(a)(ii)",
      "marks": "3.5%",
      "zh": "求曲线方程式。",
-     "en": "Find the equation of the curve."
+     "en": "Find the equation of the curve.",
+     "ch": 23
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "求阴影部分绕 $x$ 轴旋转一周所形成的旋转体的体积。",
-     "en": "Find the volume formed when the shaded region is rotated through one revolution about the $x$-axis."
+     "en": "Find the volume formed when the shaded region is rotated through one revolution about the $x$-axis.",
+     "ch": 23
     }
    ],
    "figure": {
@@ -918,7 +958,8 @@
     "captionEn": "Figure 5: the ellipse $x^{2}+4y^{2}=16$ (shaded part in the first quadrant)"
    },
    "issue": "原卷写「在 $x=2$ 时其极小值为 $40$」，但由 $\\dfrac{d^2y}{dx^2}=-5x^{2}$ 得 $y''(2)=-20<0$，该点是极大值点。仍按原卷的 $y'(2)=0$、$y(2)=40$ 计算。",
-   "issueEn": "The paper says the curve has a minimum value 40 at $x=2$, but $y''(2)=-20<0$, so it is a maximum. The computation still uses $y'(2)=0$ and $y(2)=40$ as given."
+   "issueEn": "The paper says the curve has a minimum value 40 at $x=2$, but $y''(2)=-20<0$, so it is a maximum. The computation still uses $y'(2)=0$ and $y(2)=40$ as given.",
+   "ch": 23
   }
  ]
 }

@@ -91,7 +91,9 @@
     "titleEn": "rewrite as a power of e",
     "body": "$y=e^{(\\ln x)^2}$，直接链式法则：$y'=e^{(\\ln x)^2}\\cdot\\dfrac{2\\ln x}{x}$，与取对数法同一结果，适合不想记幂指函数公式的人。",
     "bodyEn": "$y=e^{(\\ln x)^2}$, so $y'=e^{(\\ln x)^2}\\cdot\\dfrac{2\\ln x}{x}$ — same result without a special formula."
-   }
+   },
+   "ch": 28,
+   "sec": "28.3"
   },
   {
    "no": 3,
@@ -136,7 +138,9 @@
     "titleEn": "use the definition",
     "body": "到焦点与到准线等距：$(x-3)^2+(y+3)^2=(y-1)^2$，展开即得 $(x-3)^2=-8(y+1)$，不必先求顶点。",
     "bodyEn": "Equal distances: $(x-3)^2+(y+3)^2=(y-1)^2$ expands straight to $(x-3)^2=-8(y+1)$."
-   }
+   },
+   "ch": 33,
+   "sec": "33.3"
   },
   {
    "no": 4,
@@ -181,7 +185,9 @@
     "titleEn": "treat it as an ODE",
     "body": "$f'+f=1$ 是一阶线性方程，积分因子 $e^{x}$：$(fe^{x})'=e^{x}\\Rightarrow fe^{x}=e^{x}+C\\Rightarrow f=1+Ce^{-x}$。",
     "bodyEn": "$f'+f=1$ with integrating factor $e^x$ gives $(fe^x)'=e^x$, hence $f=1+Ce^{-x}$."
-   }
+   },
+   "ch": 30,
+   "sec": "30.3"
   },
   {
    "no": 5,
@@ -226,7 +232,9 @@
     "titleEn": "point first, gradient second",
     "body": "切点纵坐标 $ae$ 必须等于 $2(1)+b$，而 $\\ln1=0$ 让曲线过 $(1,ae)$ 变得很干净——先由斜率定 $a$，$b$ 自动落下。",
     "bodyEn": "Since $\\ln 1=0$ the point is exactly $(1,ae)$; the gradient fixes $a=e^{-1}$ and then $b=-1$ follows."
-   }
+   },
+   "ch": 22,
+   "sec": "22.5"
   },
   {
    "no": 6,
@@ -271,7 +279,8 @@
     "titleEn": "square first",
     "body": "$\\left(\\dfrac{\\sqrt2i}{1+i}\\right)^2=\\dfrac{-2}{2i}=i$，于是 $100$ 次 $=i^{50}=(-1)^{25}=-1$——只用两次运算，连辐角都不用想。",
     "bodyEn": "Square it: $\\dfrac{-2}{2i}=i$, then $i^{50}=(-1)^{25}=-1$."
-   }
+   },
+   "ch": 34
   },
   {
    "no": 7,
@@ -316,7 +325,8 @@
     "titleEn": "test the options",
     "body": "四个选项的 $c/a$ 依次是 $9$、$-9$、$9$、$3$，只筛掉 B、D，剩 A、C。再用两根之和：$z+\\bar z=\\dfrac23$，即 $-\\dfrac{b}{a}=\\dfrac23$——A 的为 $-\\dfrac23$，不合；只剩 C。",
     "bodyEn": "The values of $c/a$ are $9$, $-9$, $9$, $3$, which removes only B and D, leaving A and C. Then use the sum of roots: $z+\\bar z=\\dfrac23$, i.e. $-\\dfrac{b}{a}=\\dfrac23$ — option A gives $-\\dfrac23$, so it fails; only C remains."
-   }
+   },
+   "ch": 2
   },
   {
    "no": 8,
@@ -361,7 +371,8 @@
     "titleEn": "expand instead",
     "body": "$\\vec a\\cdot\\vec c=2|\\vec a|^2-\\sqrt5\\,\\vec a\\cdot\\vec b=2$；$|\\vec c|^2=4|\\vec a|^2-4\\sqrt5\\,\\vec a\\cdot\\vec b+5|\\vec b|^2=9$，同样是 $\\dfrac23$。",
     "bodyEn": "$\\vec a\\cdot\\vec c=2$ and $|\\vec c|^2=9$, so $\\cos\\theta=\\dfrac23$."
-   }
+   },
+   "ch": 17
   },
   {
    "no": 9,
@@ -457,7 +468,8 @@
     "titleEn": "count right and obtuse instead",
     "body": "$3$ 条直径各配剩下 $4$ 点，给出 $12$ 个直角三角形；钝角三角形 $6$ 个（三点落在同一个半圆内）；合起来 $18$，剩下才 $2$ 个锐角。",
     "bodyEn": "$3$ diameters times $4$ remaining points give $12$ right triangles, plus $6$ obtuse ones: $18$ in all, leaving only $2$ acute."
-   }
+   },
+   "ch": 26
   },
   {
    "no": 11,
@@ -502,7 +514,9 @@
     "titleEn": "area first, shape second",
     "body": "面积为 $8$ 只锁定 $ab=8$，焦距却随 $a/b$ 变化；要最短就必须让 $a=b$（正方形那双曲线），$c=\\sqrt{16}=4$，$2c=8$。",
     "bodyEn": "Area $8$ only fixes $ab=8$; the focal distance is smallest for $a=b$, giving $2c=8$."
-   }
+   },
+   "ch": 33,
+   "sec": "33.5"
   },
   {
    "no": 12,
@@ -549,7 +563,9 @@
     "titleEn": "quadrant first",
     "body": "点落在第二象限，$\\tan\\theta=-\\dfrac43$。取 $r=-5$ 相当于把方向反转 $180^{\\circ}$，角就取第四象限的 $-53.13^{\\circ}$，C 正是这个写法：$x=-5\\cos(-53.13^{\\circ})=-3$，$y=-5\\sin(-53.13^{\\circ})=4$。",
     "bodyEn": "The point lies in the second quadrant with $\\tan\\theta=-\\dfrac43$. Taking $r=-5$ reverses the direction by $180^{\\circ}$, so the angle becomes the fourth-quadrant $-53.13^{\\circ}$ — exactly what C writes: $x=-5\\cos(-53.13^{\\circ})=-3$ and $y=-5\\sin(-53.13^{\\circ})=4$."
-   }
+   },
+   "ch": 1,
+   "sec": "1.1"
   },
   {
    "no": 13,
@@ -594,7 +610,9 @@
     "titleEn": "work backwards from the definition",
     "body": "平移公式写成 $x=x'+h$、$y=y'+k$，则新原点 $(0,0)$ 对应旧点 $(h,k)=(1,-1)$；题目问的是反过来，所以答案是 $(-1,1)$。",
     "bodyEn": "With $x=x'+h$, $y=y'+k$ the new origin sits at $(1,-1)$ in the old system; the question asks the reverse, so $(-1,1)$."
-   }
+   },
+   "ch": 32,
+   "sec": "32.1"
   },
   {
    "no": 14,
@@ -633,7 +651,9 @@
      "text": "$=\\dfrac12\\left(-\\dfrac13-\\dfrac19\\right)=-\\dfrac29$（B）。",
      "textEn": "$-\\dfrac29$ (B)."
     }
-   ]
+   ],
+   "ch": 24,
+   "sec": "24.2"
   },
   {
    "no": 15,
@@ -678,7 +698,9 @@
     "titleEn": "test the options",
     "body": "选项 A 的 $0.750$ 正是 $2k$ 而不是 $k$——这是本题最常见的陷阱；题目给的是 $2k$，算出 $0.75$ 之后还要除 $2$。",
     "bodyEn": "Option A is the value of $2k$, not of $k$: remember to halve $0.75$."
-   }
+   },
+   "ch": 26,
+   "sec": "26.7"
   },
   {
    "no": 16,
@@ -737,7 +759,8 @@
      "text": "乘积 $>8$，证毕。",
      "textEn": "The product exceeds $8$, as claimed."
     }
-   ]
+   ],
+   "ch": 6
   },
   {
    "no": 17,
@@ -756,13 +779,17 @@
      "label": "(a)",
      "marks": "3%",
      "en": "Find the sum $\\displaystyle\\sum_{k=1}^{5}\\frac{1}{4k^2-1}$.",
-     "zh": "求级数 $\\displaystyle\\sum_{k=1}^{5}\\frac{1}{4k^2-1}$。"
+     "zh": "求级数 $\\displaystyle\\sum_{k=1}^{5}\\frac{1}{4k^2-1}$。",
+     "ch": 13,
+     "sec": "13.5"
     },
     {
      "label": "(b)",
      "marks": "1%",
      "en": "Evaluate $\\displaystyle\\sum_{k=1}^{12}\\left(\\frac{1}{4k^2-1}-1\\right)$.",
-     "zh": "计算 $\\displaystyle\\sum_{k=1}^{12}\\left(\\frac{1}{4k^2-1}-1\\right)$。"
+     "zh": "计算 $\\displaystyle\\sum_{k=1}^{12}\\left(\\frac{1}{4k^2-1}-1\\right)$。",
+     "ch": 13,
+     "sec": "13.5"
     }
    ],
    "hint": "(a) 先拆项：$\\dfrac{1}{4k^2-1}=\\dfrac{1}{(2k-1)(2k+1)}=\\dfrac12\\left(\\dfrac{1}{2k-1}-\\dfrac{1}{2k+1}\\right)$，求和时中间项全部抵消，只剩首尾。(b) 注意上限是 $12$ 而不是 $5$，拆项后照样只剩两项，再减去 $12$ 个 $1$。",
@@ -792,7 +819,9 @@
      "text": "$\\dfrac{12}{25}-12=\\dfrac{12-300}{25}=\\boxed{-\\dfrac{288}{25}}=-11.52$。",
      "textEn": "$\\dfrac{12}{25}-12=\\boxed{-\\dfrac{288}{25}}=-11.52$."
     }
-   ]
+   ],
+   "ch": 13,
+   "sec": "13.5"
   },
   {
    "no": 18,
@@ -833,7 +862,8 @@
      "text": "$\\dfrac{\\ln5}{\\ln4}\\approx1.1610$。",
      "textEn": "$\\dfrac{\\ln5}{\\ln4}\\approx1.1610$."
     }
-   ]
+   ],
+   "ch": 21
   },
   {
    "no": 19,
@@ -880,7 +910,9 @@
      "text": "$\\csc\\theta=\\dfrac1x$，$\\cot\\theta=\\dfrac{\\sqrt{1-x^2}}{x}$，故 $\\boxed{\\ln\\left|\\dfrac{1-\\sqrt{1-x^2}}{x}\\right|-\\dfrac{2\\sqrt{1-x^2}}{x}+C}$。",
      "textEn": "Since $\\csc\\theta=\\dfrac1x$ and $\\cot\\theta=\\dfrac{\\sqrt{1-x^{2}}}{x}$, the answer is $\\boxed{\\ln\\left|\\dfrac{1-\\sqrt{1-x^{2}}}{x}\\right|-\\dfrac{2\\sqrt{1-x^{2}}}{x}+C}$."
     }
-   ]
+   ],
+   "ch": 29,
+   "sec": "29.4"
   },
   {
    "no": 20,
@@ -927,7 +959,8 @@
      "text": "投影 $=\\dfrac{10}{2\\sqrt6}=\\dfrac{5\\sqrt6}{6}\\approx2.041$。",
      "textEn": "Projection $=\\dfrac{5\\sqrt6}{6}\\approx2.041$."
     }
-   ]
+   ],
+   "ch": 17
   },
   {
    "no": 21,
@@ -946,13 +979,17 @@
      "label": "(a)",
      "marks": "2%",
      "en": "A particle moves along the positive $x$-axis with velocity $v(t)=e^{t}\\sin t$ (m/s). Find its acceleration at the first instant (other than $t=0$) when it is momentarily at rest.",
-     "zh": "一质点作直线运动，当质点过一定点 $O$ 后，朝 $x$ 轴的正方向移动，其速度为 $v(t)=e^{t}\\sin t$（$\\mathrm{m\\,s^{-1}}$）。求质点第一次瞬时静止（除 $t=0$）时的加速度。"
+     "zh": "一质点作直线运动，当质点过一定点 $O$ 后，朝 $x$ 轴的正方向移动，其速度为 $v(t)=e^{t}\\sin t$（$\\mathrm{m\\,s^{-1}}$）。求质点第一次瞬时静止（除 $t=0$）时的加速度。",
+     "ch": 24,
+     "sec": "24.5"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "At $t=2\\pi$ seconds, find the displacement of the particle and the total distance travelled during the first $2\\pi$ seconds.",
-     "zh": "当 $t=2\\pi$ 秒时，求质点的位移及在首 $2\\pi$ 秒内所经过的总路程。"
+     "zh": "当 $t=2\\pi$ 秒时，求质点的位移及在首 $2\\pi$ 秒内所经过的总路程。",
+     "ch": 24,
+     "sec": "24.5"
     }
    ],
    "hint": "(a) 静止就是 $v(t)=0$；除 $t=0$ 外第一个解是 $t=\\pi$，加速度是 $v$ 的导数。(b) 位移直接积 $v$；路程要先看 $v$ 在 $(0,\\pi)$ 与 $(\\pi,2\\pi)$ 上的正负，把两段取绝对值相加。",
@@ -994,7 +1031,9 @@
      "text": "路程 $=12.07+279.32\\approx291.39\\ \\mathrm{m}$。",
      "textEn": "Distance is the sum of the magnitudes: $12.07+279.32\\approx291.39\\ \\mathrm{m}$."
     }
-   ]
+   ],
+   "ch": 24,
+   "sec": "24.5"
   },
   {
    "no": 22,
@@ -1047,7 +1086,9 @@
      "text": "得 $\\dfrac{\\sin2(k+1)x}{2\\sin x}$，由归纳原理对一切正整数 $n$ 成立。",
      "textEn": "Gives $\\dfrac{\\sin2(k+1)x}{2\\sin x}$, so the statement holds for all $n$."
     }
-   ]
+   ],
+   "ch": 31,
+   "sec": "31.1"
   },
   {
    "no": 23,
@@ -1066,13 +1107,17 @@
      "label": "(a)",
      "marks": "2%",
      "en": "The equation is $xe^{x}=1$. Show that it has a real root between $x=0$ and $x=1$.",
-     "zh": "已知方程式 $xe^{x}=1$。试证此方程式在 $x=0$ 与 $x=1$ 之间有实数根。"
+     "zh": "已知方程式 $xe^{x}=1$。试证此方程式在 $x=0$ 与 $x=1$ 之间有实数根。",
+     "ch": 31,
+     "sec": "31.4"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "Taking $x_0=0$ as the initial value, use Newton's method to find approximations $x_1$ and $x_2$ (correct to $0.001$).",
-     "zh": "以 $x_0=0$ 为初始值，利用牛顿法求近似解 $x_1$ 与 $x_2$。（答案准确至 $0.001$）"
+     "zh": "以 $x_0=0$ 为初始值，利用牛顿法求近似解 $x_1$ 与 $x_2$。（答案准确至 $0.001$）",
+     "ch": 31,
+     "sec": "31.4"
     }
    ],
    "hint": "(a) 只要证明连续且两端异号：$f(0)=-1<0$、$f(1)=e-1>0$。(b) $f'(x)=e^{x}(1+x)$，先写清迭代式 $x_{n+1}=x_n-\\dfrac{x_ne^{x_n}-1}{e^{x_n}(1+x_n)}$，再老老实实代两次，中间保留四位以上小数。",
@@ -1114,7 +1159,9 @@
      "text": "真根约 $0.5671$，继续迭代两三次即可到四位准确——$x_1=1$ 离根还远，属正常现象。",
      "textEn": "The true root is about $0.5671$; two more iterations give four-figure accuracy."
     }
-   ]
+   ],
+   "ch": 31,
+   "sec": "31.4"
   },
   {
    "no": 24,
@@ -1167,7 +1214,9 @@
      "text": "$\\dfrac{0.5}{2}\\left[4.7113+2(15.2729)\\right]=0.25\\times35.2571\\approx\\boxed{8.814}$。",
      "textEn": "$0.25\\times35.2571\\approx\\boxed{8.814}$."
     }
-   ]
+   ],
+   "ch": 31,
+   "sec": "31.4"
   },
   {
    "no": 25,
@@ -1226,15 +1275,21 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "求解上述微分方程，并推导该元素的半衰期 $T_{1/2}$ 与 $\\lambda$ 的关系式（设 $t=0$ 时，$N=N_0$）。已知某钚的同位素的半衰期为 $139$ 天，求其衰变常数 $\\lambda$（答案准确至 $0.001$）。",
-     "en": "Solve the differential equation above and derive the relation between the half-life $T_{1/2}$ of the element and $\\lambda$ (take $N=N_0$ when $t=0$). A plutonium isotope has a half-life of $139$ days; find its decay constant $\\lambda$ (correct to $0.001$)."
+     "en": "Solve the differential equation above and derive the relation between the half-life $T_{1/2}$ of the element and $\\lambda$ (take $N=N_0$ when $t=0$). A plutonium isotope has a half-life of $139$ days; find its decay constant $\\lambda$ (correct to $0.001$).",
+     "ch": 30,
+     "sec": "30.2"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "若该钚样品从制备到送达使用者手中的过程中，已有 $95\\%$ 的原子核发生衰变。试问从制备到样品送达使用者手中大约经过了多少天？",
-     "en": "By the time this plutonium sample reaches the user, $95\\%$ of its nuclei have already decayed. About how many days elapsed between the sample being prepared and its reaching the user?"
+     "en": "By the time this plutonium sample reaches the user, $95\\%$ of its nuclei have already decayed. About how many days elapsed between the sample being prepared and its reaching the user?",
+     "ch": 30,
+     "sec": "30.2"
     }
-   ]
+   ],
+   "ch": 30,
+   "sec": "30.2"
   },
   {
    "no": 26,
@@ -1338,19 +1393,25 @@
      "label": "(a)",
      "marks": "6%",
      "en": "Given the degree-six equation $x^6+x^3+1=0$, prove that $x^3=\\cos\\dfrac{2\\pi}{3}\\pm i\\sin\\dfrac{2\\pi}{3}$, and solve the equation for its six roots.",
-     "zh": "已知一元六次方程式 $x^6+x^3+1=0$，证明 $x^3=\\cos\\dfrac{2\\pi}{3}\\pm i\\sin\\dfrac{2\\pi}{3}$，并解此方程式的六个根。"
+     "zh": "已知一元六次方程式 $x^6+x^3+1=0$，证明 $x^3=\\cos\\dfrac{2\\pi}{3}\\pm i\\sin\\dfrac{2\\pi}{3}$，并解此方程式的六个根。",
+     "ch": 34,
+     "sec": "34.5"
     },
     {
      "label": "(b)(i)",
      "marks": "1%",
      "en": "Simplify $\\left[x-(\\cos\\theta+i\\sin\\theta)\\right]\\left[x-(\\cos\\theta-i\\sin\\theta)\\right]$.",
-     "zh": "化简 $\\left[x-(\\cos\\theta+i\\sin\\theta)\\right]\\left[x-(\\cos\\theta-i\\sin\\theta)\\right]$。"
+     "zh": "化简 $\\left[x-(\\cos\\theta+i\\sin\\theta)\\right]\\left[x-(\\cos\\theta-i\\sin\\theta)\\right]$。",
+     "ch": 34,
+     "sec": "34.5"
     },
     {
      "label": "(b)(ii)",
      "marks": "3%",
      "en": "Using the result in (i), factorise $x^6+x^3+1$ as a product of three quadratic expressions.",
-     "zh": "利用 (i) 的结果，分解 $x^6+x^3+1$ 为三个二次式的乘积。"
+     "zh": "利用 (i) 的结果，分解 $x^6+x^3+1$ 为三个二次式的乘积。",
+     "ch": 34,
+     "sec": "34.5"
     }
    ],
    "issue": "原卷此题的 $x$ 指数与 (a) 的等式印刷模糊。若按「$x^7+x^5+1=0$ 且 $x=\\cos\\frac{2\\pi}{3}\\pm i\\sin\\frac{2\\pi}{3}$」理解，(b)(ii) 不可能分解成三个二次式，与「六次、六个根」也矛盾；本站按「$x^6+x^3+1=0$、$x^3=\\omega$ 或 $\\omega^2$」理解，此时 (a)(b) 完全自洽。建议核对原卷。",
@@ -1406,7 +1467,9 @@
      "text": "$x^6+x^3+1=\\left(x^2-2x\\cos\\dfrac{2\\pi}{9}+1\\right)\\left(x^2-2x\\cos\\dfrac{4\\pi}{9}+1\\right)\\left(x^2-2x\\cos\\dfrac{8\\pi}{9}+1\\right)$，其中 $\\cos\\dfrac{8\\pi}{9}=-\\cos\\dfrac{\\pi}{9}$。",
      "textEn": "$x^6+x^3+1=\\prod_{k=1,2,4}\\left(x^2-2x\\cos\\dfrac{2k\\pi}{9}+1\\right)$, with $\\cos\\dfrac{8\\pi}{9}=-\\cos\\dfrac{\\pi}{9}$."
     }
-   ]
+   ],
+   "ch": 34,
+   "sec": "34.5"
   }
  ]
 }

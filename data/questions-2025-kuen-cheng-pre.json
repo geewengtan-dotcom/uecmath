@@ -35,7 +35,8 @@
      "textEn": "Since $(k-x)x=kx-x^{2}$, the equation becomes $2x^{2}+kx+(2-k^{2})=0$. The roots are real when $\\Delta=k^{2}-8(2-k^{2})=9k^{2}-16\\ge0$, i.e. $k^{2}\\ge\\dfrac{16}{9}$, so $k\\le-\\dfrac43$ or $k\\ge\\dfrac43$. Answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 2
   },
   {
    "no": 2,
@@ -94,7 +95,8 @@
      "textEn": "The coefficient of $x^{2}$ is $\\dbinom{24}{2}a^{2}=276a^{2}=69$, so $a^{2}=\\dfrac14$ and, since $a>0$, $a=\\dfrac12$. The coefficient of $x^{3}$ is $-\\dbinom{24}{3}a^{3}=-2024\\times\\dfrac18=-253$. Answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 20
   },
   {
    "no": 4,
@@ -122,7 +124,9 @@
      "textEn": "The remainder is $f(-1+2)=f(1)=1-2+1=0$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 3,
+   "sec": "3.2"
   },
   {
    "no": 5,
@@ -152,7 +156,8 @@
    ],
    "status": "checked",
    "issue": "按原卷所给答案取 A。不过按阶数检验，$RQP$ 其实也有定义（$RQ$ 为 $3\\times1$，再乘 $P$ 得 $2\\times1$），本题应只有一个正确答案，属原卷疏漏。",
-   "issueEn": "The paper's answer, A, is adopted here. Strictly, however, $RQP$ is also defined ($RQ$ is $3\\times1$, and multiplying by $P$ gives $2\\times1$); the question should have a unique answer, so this is a slip in the original paper."
+   "issueEn": "The paper's answer, A, is adopted here. Strictly, however, $RQP$ is also defined ($RQ$ is $3\\times1$, and multiplying by $P$ gives $2\\times1$); the question should have a unique answer, so this is a slip in the original paper.",
+   "ch": 15
   },
   {
    "no": 6,
@@ -192,7 +197,8 @@
      "textEn": "$\\dfrac{1}{x}-\\dfrac{2}{x^{2}(x-1)}=\\dfrac{x(x-1)-2}{x^{2}(x-1)}=\\dfrac{(x-2)(x+1)}{x^{2}(x-1)}<0$. The critical values are $-1,0,1,2$. From the sign table the expression is negative on $x<-1$, positive on $(-1,0)$, positive on $(0,1)$, negative on $(1,2)$ and positive on $x>2$. Hence the solution is $x<-1$ or $1<x<2$. Answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 6
   },
   {
    "no": 7,
@@ -220,7 +226,9 @@
      "textEn": "$a_{6}+a_{20}=2a_{1}+24d=8$. Then $S_{25}=\\dfrac{25}{2}(2a_{1}+24d)=\\dfrac{25}{2}\\times8=100$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 13,
+   "sec": "13.2"
   },
   {
    "no": 8,
@@ -248,7 +256,9 @@
      "textEn": "The angular distance is $6480\\div60=108^{\\circ}$. Take $B(29^{\\circ}N,55^{\\circ}E)$: its longitude differs from that of $A$ by $180^{\\circ}$ ($125^{\\circ}W$ and $55^{\\circ}E$ are opposite meridians of the same great circle), and $\\cos d=\\sin43^{\\circ}\\sin29^{\\circ}+\\cos43^{\\circ}\\cos29^{\\circ}\\cos180^{\\circ}=0.3306-0.6397=-0.3091$, giving $d=108^{\\circ}$, as required. The other options give angular distances of about $84^{\\circ}$, $0^{\\circ}$ and $86^{\\circ}$. Answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 10,
+   "sec": "10.4"
   },
   {
    "no": 9,
@@ -276,7 +286,8 @@
      "textEn": "$\\cos\\left(\\dfrac{\\pi}{2}+\\theta\\right)=-\\sin\\theta$. Since $\\theta$ is in the third quadrant, $\\sin\\theta<0$; also $\\sin^{2}\\theta=1-\\dfrac{k^{2}}{4}=\\dfrac{4-k^{2}}{4}$, so $\\sin\\theta=-\\dfrac{\\sqrt{4-k^{2}}}{2}$ and therefore $\\cos\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\dfrac{\\sqrt{4-k^{2}}}{2}$. Answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 9
   },
   {
    "no": 10,
@@ -304,7 +315,9 @@
      "textEn": "Let $a+b=4t$, $b+c=5t$, $a+c=6t$. Adding gives $2(a+b+c)=15t$, so $a+b+c=7.5t$, hence $a=2.5t$, $b=1.5t$, $c=3.5t$ and $a:b:c=5:3:7$. By the sine rule $\\sin A:\\sin B:\\sin C=a:b:c=5:3:7$. Answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 10,
+   "sec": "10.1"
   },
   {
    "no": 11,
@@ -334,7 +347,8 @@
    ],
    "status": "checked",
    "issue": "精确最小值为 $2-\\dfrac{3\\sqrt2}{2}\\approx-0.12$，四个选项都没有这个数，按最接近者取 B（$-1$）。原卷选项应有误。",
-   "issueEn": "The exact minimum is $2-\\dfrac{3\\sqrt2}{2}\\approx-0.12$, which appears in none of the options; the nearest option, B ($-1$), is adopted. The options of the original paper appear to be in error."
+   "issueEn": "The exact minimum is $2-\\dfrac{3\\sqrt2}{2}\\approx-0.12$, which appears in none of the options; the nearest option, B ($-1$), is adopted. The options of the original paper appear to be in error.",
+   "ch": 9
   },
   {
    "no": 12,
@@ -362,7 +376,9 @@
      "textEn": "Arrange the 5 boys first: $5!=120$ ways. This leaves 6 gaps (including the two ends); choose 3 of them and permute the girls: $\\dbinom{6}{3}\\times3!=20\\times6=120$ ways. Altogether $120\\times120=14400$ arrangements. Answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 19,
+   "sec": "19.2"
   },
   {
    "no": 13,
@@ -390,7 +406,8 @@
      "textEn": "Same-colour cases: $\\dbinom{6}{2}+\\dbinom{4}{2}=15+6=21$; total pairs: $\\dbinom{10}{2}=45$. The probability is $\\dfrac{21}{45}=\\dfrac{7}{15}$. Answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 26
   },
   {
    "no": 14,
@@ -418,7 +435,9 @@
      "textEn": "Total prize money $=250+150+100+50+50=600$, so the expected prize per ticket is $\\dfrac{600}{500}=1.20$. Subtracting the price of $5$: the expected net gain is $1.20-5=-3.80$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 26,
+   "sec": "26.5"
   },
   {
    "no": 15,
@@ -446,7 +465,9 @@
      "textEn": "The gradient of $2x+3y-1=0$ is $-\\dfrac23$, so $l$ has gradient $\\dfrac32$; with $y$-intercept $\\dfrac52$, $l$ is $y=\\dfrac32x+\\dfrac52$. Substituting $(a,1-a)$: $1-a=\\dfrac32a+\\dfrac52$, so $-\\dfrac32=\\dfrac52a$ and $a=-\\dfrac35$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 1,
+   "sec": "1.5"
   },
   {
    "no": 16,
@@ -474,7 +495,9 @@
      "textEn": "Completing squares: $(x-3)^{2}+(y+7)^{2}=9$, so the centre is $C(3,-7)$ and $r=3$. $PC=\\sqrt{(7-3)^{2}+(-4+7)^{2}}=\\sqrt{16+9}=5$. The longest distance is $PC+r=5+3=8$. Answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 17,
@@ -502,7 +525,8 @@
      "textEn": "$\\left(\\dfrac{x}{x-3}\\right)^{x-3}=\\left(1+\\dfrac{3}{x-3}\\right)^{x-3}=\\left[\\left(1+\\dfrac{3}{x-3}\\right)^{\\frac{x-3}{3}}\\right]^{3}\\to e^{3}$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 21
   },
   {
    "no": 18,
@@ -530,7 +554,9 @@
      "textEn": "Differentiating both sides with respect to $x$: $2xy+x^{2}y'+y^{2}+2xyy'=0$. Substituting $(-1,-1)$: $2+y'+1+2y'=0$, giving $y'=-1$. The normal has gradient $1$ and passes through $(-1,-1)$: $y+1=x+1$, i.e. $x-y=0$. Answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 22,
+   "sec": "22.5"
   },
   {
    "no": 19,
@@ -558,7 +584,9 @@
      "textEn": "$\\int_{0}^{4}f(2x)dx=\\dfrac12\\int_{0}^{8}f(x)dx=\\dfrac12(5+7)=6$, and $\\int_{0}^{4}1\\,dx=4$. Hence the integral equals $6-4=2$. Answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 24,
+   "sec": "24.2"
   },
   {
    "no": 20,
@@ -586,7 +614,9 @@
      "textEn": "$f'(x)=\\dfrac{1}{\\sin(x^{2}-2)}\\cdot\\cos(x^{2}-2)\\cdot2x=2x\\cot(x^{2}-2)$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 22,
+   "sec": "22.3"
   },
   {
    "no": 1,
@@ -628,7 +658,8 @@
     }
    ],
    "status": "checked",
-   "parts": []
+   "parts": [],
+   "ch": 2
   },
   {
    "no": 2,
@@ -670,7 +701,8 @@
     "alt": "正四面体 VABC，V 在顶端，A 在左前，B 在前下，C 在右后，AC 为隐藏棱（虚线）",
     "caption": "图一（甲 2）",
     "captionEn": "Diagram 1 (A2)"
-   }
+   },
+   "ch": 18
   },
   {
    "no": 3,
@@ -729,15 +761,21 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "从十八名委员中选出三名执委，共有多少种不同的选法？",
-     "en": "How many different way are there of selecting three executive committee members from eighteen general committee members?"
+     "en": "How many different way are there of selecting three executive committee members from eighteen general committee members?",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "用数字 $1,5,7,7,7,8$ 可以组成多少个大于 $500000$ 的六位奇数？",
-     "en": "How many different 6 digit odd numbers greater than 500,000 can be formed by using the digits 1, 5, 7, 7, 7, 8?"
+     "en": "How many different 6 digit odd numbers greater than 500,000 can be formed by using the digits 1, 5, 7, 7, 7, 8?",
+     "ch": 19,
+     "sec": "19.2"
     }
-   ]
+   ],
+   "ch": 19,
+   "sec": "19.2"
   },
   {
    "no": 4,
@@ -773,7 +811,9 @@
     }
    ],
    "status": "checked",
-   "parts": []
+   "parts": [],
+   "ch": 16,
+   "sec": "16.1"
   },
   {
    "no": 5,
@@ -809,7 +849,8 @@
     }
    ],
    "status": "checked",
-   "parts": []
+   "parts": [],
+   "ch": 22
   },
   {
    "no": 6,
@@ -947,21 +988,25 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "一等差数列的前三项为 $-\\dfrac98$、$-\\dfrac58$、$-\\dfrac18$。证明其前 $n$ 项之和为 $S_{n}=\\dfrac{n}{8}(2n-11)$。",
-     "en": "The first three terms of an arithmetic progression are $-\\dfrac98$, $-\\dfrac58$, $-\\dfrac18$. Show that the sum, $S_{n}$, of the first $n$ terms of this series is $S_{n}=\\dfrac{n}{8}(2n-11)$."
+     "en": "The first three terms of an arithmetic progression are $-\\dfrac98$, $-\\dfrac58$, $-\\dfrac18$. Show that the sum, $S_{n}$, of the first $n$ terms of this series is $S_{n}=\\dfrac{n}{8}(2n-11)$.",
+     "ch": 4
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "解方程式 $\\sqrt{2x+8}-\\sqrt{6x+1}=1$。",
-     "en": "Solve $\\sqrt{2x+8}-\\sqrt{6x+1}=1$."
+     "en": "Solve $\\sqrt{2x+8}-\\sqrt{6x+1}=1$.",
+     "ch": 4
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "已知 $\\dfrac{x^{2}-2x-1}{x^{3}-x^{2}+x-1}\\equiv\\dfrac{A}{x-1}+\\dfrac{Bx+C}{x^{2}+1}$，求 $A$、$B$、$C$ 的值。",
-     "en": "Given that $\\dfrac{x^{2}-2x-1}{x^{3}-x^{2}+x-1}\\equiv\\dfrac{A}{x-1}+\\dfrac{Bx+C}{x^{2}+1}$, find the value of $A$, $B$ and $C$."
+     "en": "Given that $\\dfrac{x^{2}-2x-1}{x^{3}-x^{2}+x-1}\\equiv\\dfrac{A}{x-1}+\\dfrac{Bx+C}{x^{2}+1}$, find the value of $A$, $B$ and $C$.",
+     "ch": 4
     }
-   ]
+   ],
+   "ch": 4
   },
   {
    "no": 8,
@@ -1014,21 +1059,25 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "证明 $\\cos2x=\\dfrac{1-\\tan^{2}x}{1+\\tan^{2}x}$。",
-     "en": "Prove that $\\cos2x=\\dfrac{1-\\tan^{2}x}{1+\\tan^{2}x}$."
+     "en": "Prove that $\\cos2x=\\dfrac{1-\\tan^{2}x}{1+\\tan^{2}x}$.",
+     "ch": 9
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "已知 $\\sin\\alpha\\sin\\beta=-\\dfrac{3}{13}$ 且 $\\cos(\\alpha+\\beta)=-\\dfrac{33}{65}$，求 $\\dfrac{1}{\\cot\\alpha\\cot\\beta}$ 的值。",
-     "en": "Given that $\\sin\\alpha\\sin\\beta=-\\dfrac{3}{13}$ and $\\cos(\\alpha+\\beta)=-\\dfrac{33}{65}$, find the value of $\\dfrac{1}{\\cot\\alpha\\cot\\beta}$."
+     "en": "Given that $\\sin\\alpha\\sin\\beta=-\\dfrac{3}{13}$ and $\\cos(\\alpha+\\beta)=-\\dfrac{33}{65}$, find the value of $\\dfrac{1}{\\cot\\alpha\\cot\\beta}$.",
+     "ch": 9
     },
     {
      "label": "(c)",
      "marks": "5%",
      "zh": "将 $\\sqrt3\\sin x+\\cos x$ 表成 $R\\sin(x+\\theta)$ 的形式，其中 $R>0$、$\\theta$ 为锐角。据此解 $3\\sin x+\\sqrt3\\cos x=-1$，$0\\le x\\le2\\pi$。",
-     "en": "Express $\\sqrt3\\sin x+\\cos x$ in form of $R\\sin(x+\\theta)$, where $R>0$ and $\\theta$ is an acute angle. Hence, solve $3\\sin x+\\sqrt3\\cos x=-1$ for $0\\le x\\le2\\pi$."
+     "en": "Express $\\sqrt3\\sin x+\\cos x$ in form of $R\\sin(x+\\theta)$, where $R>0$ and $\\theta$ is an acute angle. Hence, solve $3\\sin x+\\sqrt3\\cos x=-1$ for $0\\le x\\le2\\pi$.",
+     "ch": 9
     }
-   ]
+   ],
+   "ch": 9
   },
   {
    "no": 9,
@@ -1148,31 +1197,36 @@
      "label": "(a)(i)",
      "marks": "1%",
      "zh": "若众数为 $2$，求 $x$ 的最大值。",
-     "en": "If the mode is $2$, find the maximum value of $x$."
+     "en": "If the mode is $2$, find the maximum value of $x$.",
+     "ch": 25
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "zh": "若平均数大于 $2.6$，求 $x$ 的最小值。",
-     "en": "If the mean is greater than $2.6$, find the minimum value of $x$."
+     "en": "If the mean is greater than $2.6$, find the minimum value of $x$.",
+     "ch": 25
     },
     {
      "label": "(b)(i)",
      "marks": "3%",
      "zh": "已知六个数 $2,x,y,9,11,15$ 按递增次序排列，且平均数与中位数同为 $8$。求 $x$ 与 $y$ 的值。",
-     "en": "Given that six numbers $2,x,y,9,11$ and $15$ are arranged in an ascending order. Given that the mean is same as its median, that is $8$. Find the value of $x$ and of $y$."
+     "en": "Given that six numbers $2,x,y,9,11$ and $15$ are arranged in an ascending order. Given that the mean is same as its median, that is $8$. Find the value of $x$ and of $y$.",
+     "ch": 25
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "求标准差。",
-     "en": "Find the standard deviation."
+     "en": "Find the standard deviation.",
+     "ch": 25
     },
     {
      "label": "(b)(iii)",
      "marks": "2%",
      "zh": "求变异系数。",
-     "en": "Find the coefficient of variation."
+     "en": "Find the coefficient of variation.",
+     "ch": 25
     }
    ],
    "table": {
@@ -1200,7 +1254,8 @@
       "1"
      ]
     ]
-   }
+   },
+   "ch": 25
   },
   {
    "no": 11,
@@ -1326,13 +1381,15 @@
      "label": "(a)",
      "marks": "6%",
      "zh": "图二中，证明由曲线 $y=e^{x}$、$y=e^{-x+1}$、$y$ 轴与直线 $x=1$ 所围成的区域面积为 $2e+2-4\\sqrt e$。",
-     "en": "In Diagram 2, show that the area bounded by the curves $y=e^{x}$, $y=e^{-x+1}$, $y$-axis and $x=1$ is $2e+2-4\\sqrt e$."
+     "en": "In Diagram 2, show that the area bounded by the curves $y=e^{x}$, $y=e^{-x+1}$, $y$-axis and $x=1$ is $2e+2-4\\sqrt e$.",
+     "ch": 23
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "已知 $y=2x^{3}$。若 $x$ 增加 $0.2\\%$，求 $y$ 的近似百分比变化。",
-     "en": "Given that $y=2x^{3}$. If $x$ increased by $0.2\\%$, find the approximate percentage change in $y$."
+     "en": "Given that $y=2x^{3}$. If $x$ increased by $0.2\\%$, find the approximate percentage change in $y$.",
+     "ch": 23
     }
    ],
    "figure": {
@@ -1340,7 +1397,8 @@
     "alt": "两条曲线 y = e^x 与 y = e^(−x+1) 在 y 轴与 x = 1 之间围成的区域",
     "caption": "图二（乙 12）",
     "captionEn": "Diagram 2 (B12)"
-   }
+   },
+   "ch": 23
   }
  ]
 }

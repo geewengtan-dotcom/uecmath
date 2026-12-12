@@ -64,7 +64,9 @@
     "titleEn": "use the at-most / at-least duality",
     "body": "「至少一个」↔「至多零个」，四个选项里只有 D 说的是「零个」（都不是偶数）；A、B 都还允许有一个或两个偶数，等于没有否定原结论。",
     "bodyEn": "'At least one' pairs with 'at most zero' even numbers. Among the four options only D says 'zero' (none of them is even); A and B still admit one or two even numbers, so neither of them denies the conclusion at all."
-   }
+   },
+   "ch": 31,
+   "sec": "31.3"
   },
   {
    "no": 2,
@@ -115,7 +117,8 @@
     "titleEn": "modulus and argument in one step",
     "body": "$|z_1|=|z_2|=\\sqrt5$，所以商的模是 $1$；对称于 $y$ 轴相当于把辐角换成 $\\pi-\\theta$，商的角度是 $\\theta-(\\pi-\\theta)=2\\theta-\\pi$。$\\theta=\\tan^{-1}\\left(-\\frac12\\right)$，落在第四象限附近，只有 A 的模为 $1$ 且实部为负。",
     "bodyEn": "$|z_1|=|z_2|=\\sqrt5$, so the quotient has modulus $1$. Reflecting in the $y$-axis replaces the argument $\\theta$ by $\\pi-\\theta$, so the quotient has argument $2\\theta-\\pi$ with $\\theta$ in the fourth quadrant; only A has modulus $1$ and a negative real part."
-   }
+   },
+   "ch": 34
   },
   {
    "no": 3,
@@ -166,7 +169,9 @@
     "titleEn": "pick the pair first",
     "body": "先选 2 本成一组：$\\binom{12}{2}=66$；剩下 10 本分两组各 5 本且不可区分：$\\dfrac{\\binom{10}{5}}{2}=126$。$66\\times126=8316$，而且分母里那个 $2$ 的来源一目了然。",
     "bodyEn": "Choose the pair first: $\\binom{12}{2}=66$. The remaining ten books split into two indistinguishable groups of five: $\\dfrac{\\binom{10}{5}}{2}=126$. Then $66\\times126=8316$, and the reason for the factor $2$ is obvious at every step."
-   }
+   },
+   "ch": 19,
+   "sec": "19.2"
   },
   {
    "no": 4,
@@ -217,7 +222,8 @@
     "titleEn": "one series, the rest by hand",
     "body": "只要记住 $(1+u)^{n}=1+nu+\\dfrac{n(n-1)}{2}u^2$ 就够了：$n=-\\frac12$、$u=-2x$ 给出 $1+x+\\frac32x^2$，乘开时按「$x^2$、$x\\cdot x$、$1\\cdot x^2$」三种配对，不会漏项。",
     "bodyEn": "Only the series $(1+u)^n=1+nu+\\frac{n(n-1)}{2}u^2$ is needed. With $n=-\\frac12$ and $u=-2x$ it gives $1+x+\\frac32x^2$, and the three ways of forming an $x^2$ term are easy to enumerate, so nothing gets lost."
-   }
+   },
+   "ch": 20
   },
   {
    "no": 5,
@@ -280,7 +286,8 @@
     "titleEn": "scaling to CB = 1 is the key",
     "body": "题给的是比例 $CA=CF=2CB$，夹角与整体缩放无关，所以直接令 $CB=1$，所有坐标变成整数，点积是 $3$、模是 $\\sqrt5$ 与 $3$——不必带字母 $a$ 一路算到底。",
     "bodyEn": "The data are a ratio, $CA=CF=2CB$, and an angle is unchanged by scaling, so set $CB=1$ immediately. Every coordinate then becomes an integer and the whole computation reduces to $3/(\\sqrt5\\cdot3)$ instead of dragging a parameter $a$ to the end."
-   }
+   },
+   "ch": 17
   },
   {
    "no": 6,
@@ -343,7 +350,9 @@
     "titleEn": "reverse-engineer from equality",
     "body": "柯西取等要求 $\\dfrac{x}{\\sqrt a}=\\dfrac{y}{\\sqrt b}$。若 $a=1,b=9$，则 $x:y=1:3$，配 $x+y=16$ 得 $x=4,y=12$，回代 $\\frac1{4}+\\frac9{12}=1$ ✓；若 $a=4,b=6$，$x:y=2:\\sqrt6$，$\\sqrt a+\\sqrt b=2+\\sqrt6\\ne4$，最小值不是 $16$，直接排除。",
     "bodyEn": "Equality in Cauchy needs $\\dfrac{x}{\\sqrt a}=\\dfrac{y}{\\sqrt b}$. For $a=1,b=9$ we get $x:y=1:3$, and $x+y=16$ gives $x=4,y=12$, which satisfies $\\frac14+\\frac9{12}=1$. For $a=4,b=6$, $\\sqrt a+\\sqrt b=2+\\sqrt6\\ne4$, so the minimum is not $16$ and that option dies at once."
-   }
+   },
+   "ch": 31,
+   "sec": "31.2"
   },
   {
    "no": 7,
@@ -394,7 +403,9 @@
     "titleEn": "spot the 5-12-13 triple",
     "body": "$13$ 与 $12$ 摆在一起就是勾股数 $5,12,13$：$|m|=\\sqrt{13^2-12^2}=5$。这题真正考的是「$m$ 可为负」，漏掉负号就会选 C。",
     "bodyEn": "$13$ and $12$ together are the $5$-$12$-$13$ triple, so $|m|=\\sqrt{13^2-12^2}=5$. What is really being tested is that $m$ may be negative: forgetting the minus sign leads straight to option C."
-   }
+   },
+   "ch": 9,
+   "sec": "9.3"
   },
   {
    "no": 8,
@@ -445,7 +456,9 @@
     "titleEn": "test an equilateral triangle",
     "body": "令 $B=C=\\frac\\pi3$，则三角形为边长 $2$ 的正三角形，周长 $6$。把 $B=\\frac\\pi3$ 代入四个选项：只有 D 给出 $2+4\\sin\\frac\\pi2=6$。选择题用特殊值最快。",
     "bodyEn": "Take $B=C=\\frac\\pi3$: the triangle is equilateral with side $2$, so the perimeter is $6$. Substituting $B=\\frac\\pi3$ into the four options, only D gives $2+4\\sin\\frac\\pi2=6$ — the fastest way to settle a multiple choice item."
-   }
+   },
+   "ch": 10,
+   "sec": "10.1"
   },
   {
    "no": 9,
@@ -490,7 +503,9 @@
     "titleEn": "look at the vertex",
     "body": "抛物线顶点是 $(-3,2)$，而平移把 $(-1,-3)$ 送到 $(2,-5)$，也就是把 $(-3,2)$ 送到 $(0,0)$——顶点正好落在新原点，所以新方程没有一次项，只能是 $x'^2=y'$ 这一类。",
     "bodyEn": "The vertex of the parabola is $(-3,2)$. The same translation sends $(-3,2)$ to $(0,0)$, so the vertex lands exactly on the new origin; a parabola with vertex at the origin and vertical axis has no linear terms, leaving only $x'^2=y'$ among the options."
-   }
+   },
+   "ch": 32,
+   "sec": "32.1"
   },
   {
    "no": 10,
@@ -592,7 +607,9 @@
     "titleEn": "one step with the focal radius",
     "body": "$M$ 在抛物线上，焦半径 $FM=x_M+\\dfrac p2=1+2=3$；而 $M$ 是中点，所以 $FN=2FM=6$——连 $n$ 都不必求。",
     "bodyEn": "For a point on $y^2=8x$ the focal radius is $FM=x_M+\\dfrac p2=1+2=3$, and $M$ is the midpoint of $FN$, so $FN=2FM=6$ without ever finding $n$."
-   }
+   },
+   "ch": 33,
+   "sec": "33.3"
   },
   {
    "no": 12,
@@ -643,7 +660,8 @@
     "titleEn": "factor out 2x first",
     "body": "分子 $=2x\\left(\\dfrac{\\sin2x}{2x}-\\cos2x\\right)$。括号里两项都在 $x\\to0$ 时趋于 $1$，差是二阶小量；用 $\\sin u-u\\cos u\\sim\\frac{u^3}{3}$（$u=2x$）一步得到 $\\frac{8x^3}{3}$。",
     "bodyEn": "The numerator is $2x\\left(\\dfrac{\\sin2x}{2x}-\\cos2x\\right)$; both terms in the bracket tend to $1$, so their difference is of order two. Using $\\sin u-u\\cos u\\sim\\dfrac{u^3}{3}$ with $u=2x$ gives $\\dfrac{8x^3}{3}$ in one line."
-   }
+   },
+   "ch": 21
   },
   {
    "no": 13,
@@ -867,7 +885,9 @@
      "text": "这就是 $n=k+1$ 时的命题形式。由数学归纳法，等式对所有正整数 $n$ 成立。",
      "textEn": "This is exactly the statement for $n=k+1$. By the principle of mathematical induction the identity holds for every positive integer $n$."
     }
-   ]
+   ],
+   "ch": 31,
+   "sec": "31.1"
   },
   {
    "no": 17,
@@ -981,7 +1001,9 @@
      "text": "$b=17$，$\\theta\\approx298.07^\\circ$（与 $-61.93^\\circ$ 相差 $360^\\circ$，落在题目要求范围内）。",
      "textEn": "$b=17$ and $\\theta\\approx298.07^\\circ$, which differs from $-61.93^\\circ$ by $360^\\circ$ and therefore lies in the required range."
     }
-   ]
+   ],
+   "ch": 32,
+   "sec": "32.2"
   },
   {
    "no": 19,
@@ -1087,7 +1109,9 @@
      "text": "$y'=2\\cos x-4\\sin x$，$y'+y\\tan x=2\\cos x-4\\sin x+(2\\sin x+4\\cos x)\\dfrac{\\sin x}{\\cos x}=\\dfrac{2\\cos^2x+2\\sin^2x}{\\cos x}=2\\sec x$ ✓。",
      "textEn": "$y'=2\\cos x-4\\sin x$, so $y'+y\\tan x=\\dfrac{2\\cos^2x+2\\sin^2x}{\\cos x}=2\\sec x$, as required."
     }
-   ]
+   ],
+   "ch": 30,
+   "sec": "30.3"
   },
   {
    "no": 21,
@@ -1185,13 +1209,17 @@
      "label": "(a)",
      "marks": "3%",
      "en": "Evaluate $\\displaystyle\\int_1^2 f(x)\\,dx$.",
-     "zh": "求 $\\displaystyle\\int_1^2 f(x)\\,dx$。"
+     "zh": "求 $\\displaystyle\\int_1^2 f(x)\\,dx$。",
+     "ch": 31,
+     "sec": "31.4"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Using the trapezoidal rule with $n=4$, find an approximate value of $\\displaystyle\\int_1^2 f(x)\\,dx$ (correct to four decimal places).",
-     "zh": "利用梯形法，取 $n=4$，求 $\\displaystyle\\int_1^2 f(x)\\,dx$ 的近似值（答案准确至四位小数）。"
+     "zh": "利用梯形法，取 $n=4$，求 $\\displaystyle\\int_1^2 f(x)\\,dx$ 的近似值（答案准确至四位小数）。",
+     "ch": 31,
+     "sec": "31.4"
     }
    ],
    "alt": {
@@ -1239,7 +1267,9 @@
      "text": "$\\dfrac{0.25}{2}\\left[0.6931+2(1.1882)\\right]=0.125\\times3.0695\\approx\\boxed{0.3837}$。",
      "textEn": "$\\dfrac{0.25}{2}\\left[0.6931+2(1.1882)\\right]=0.125\\times3.0695\\approx\\boxed{0.3837}$."
     }
-   ]
+   ],
+   "ch": 31,
+   "sec": "31.4"
   },
   {
    "no": 23,
@@ -1298,7 +1328,9 @@
      "text": "$V=\\pi\\left(\\dfrac16+\\dfrac1{12}-2\\ln\\dfrac98\\right)=\\pi\\left(\\dfrac14-2\\ln\\dfrac98\\right)\\approx\\boxed{0.0453}$。",
      "textEn": "$V=\\pi\\left(\\dfrac16+\\dfrac1{12}-2\\ln\\dfrac98\\right)=\\pi\\left(\\dfrac14-2\\ln\\dfrac98\\right)\\approx\\boxed{0.0453}$."
     }
-   ]
+   ],
+   "ch": 29,
+   "sec": "29.2"
   },
   {
    "no": 24,
@@ -1424,7 +1456,8 @@
      "text": "五个根：$x=1\\pm i,\\ 2,\\ -1\\pm\\sqrt3\\,i$。",
      "textEn": "The five roots are $x=1\\pm i,\\ 2,\\ -1\\pm\\sqrt3i$."
     }
-   ]
+   ],
+   "ch": 34
   },
   {
    "no": 26,

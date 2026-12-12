@@ -54,7 +54,8 @@
     "titleEn": "the difference has no zero",
     "body": "「没有交点」就是差函数 $g(x)=(k-1)x^{2}+8-4k$ 无零点。它要么是一条永不平行的水平线 $4$（$k=1$），要么开口方向与常数项异号的抛物线，所以条件写成 $(k-1)(8-4k)\\le0$ 且 $k\\ne1$，一步出 $1\\le k<2$。",
     "bodyEn": "No intersection means $g(x)=(k-1)x^{2}+8-4k$ has no zero: either the constant $4$ (when $k=1$), or a parabola whose leading coefficient and constant term have opposite signs, i.e. $(k-1)(8-4k)\\le0$ with $k\\ne1$."
-   }
+   },
+   "ch": 2
   },
   {
    "no": 2,
@@ -95,7 +96,9 @@
     }
    ],
    "issue": "原卷此题的第一列与 $A^{-1}$ 的第三行第三格都被墨水遮盖。本站按仍可辨认的第二列 $(2,0,1)^{T}$、第三列 $(3,2,x)^{T}$ 复原，答案与官方一致为 $x=3$；若原矩阵另有不同，答案会随之改变。",
-   "issueEn": "On the original paper the first column and part of the inverse are blotted out. This entry is reconstructed from the legible columns $(2,0,1)^T$ and $(3,2,x)^T$; it reproduces the official $x=3$, but a different original matrix would change the answer."
+   "issueEn": "On the original paper the first column and part of the inverse are blotted out. This entry is reconstructed from the legible columns $(2,0,1)^T$ and $(3,2,x)^T$; it reproduces the official $x=3$, but a different original matrix would change the answer.",
+   "ch": 15,
+   "sec": "15.3"
   },
   {
    "no": 3,
@@ -140,7 +143,8 @@
     "titleEn": "compute f(x)+f(-x) once",
     "body": "$f(x)+f(-x)=2\\left(ax^{2024}+\\dfrac{b}{\\cos x}\\right)+6$，把 $x=2$、$f(-2)=0$ 代进去：$f(2)+0=2(-5)+6=-4$，一步到底。",
     "bodyEn": "$f(x)+f(-x)=2\\left(ax^{2024}+\\frac{b}{\\cos x}\\right)+6$; at $x=2$ with $f(-2)=0$ this gives $f(2)=-4$ at once."
-   }
+   },
+   "ch": 5
   },
   {
    "no": 4,
@@ -226,7 +230,8 @@
     }
    ],
    "issue": "原卷写「按 $x$ 降幂排列」，但 $\\left(\\sqrt[3]{x}+\\frac1x\\right)^{n}$ 逐项是降幂，若把两项对调（$\\frac1x$ 在前）则「中间项」不变、项号却会翻过来。本站按原卷给出的顺序取第 9 项，与官方一致。",
-   "issueEn": "The paper says the terms are in descending powers of $x$; reversing the two terms would keep the same middle term but renumber it. This entry follows the order printed on the paper, matching the official key."
+   "issueEn": "The paper says the terms are in descending powers of $x$; reversing the two terms would keep the same middle term but renumber it. This entry follows the order printed on the paper, matching the official key.",
+   "ch": 20
   },
   {
    "no": 6,
@@ -322,7 +327,8 @@
      "text": "$\\cos\\theta=-\\dfrac13$，$\\boxed{\\text{B}}$。",
      "textEn": "Since $k\\neq0$, $\\cos\\theta=-\\dfrac13$, i.e. $\\boxed{\\text{B}}$."
     }
-   ]
+   ],
+   "ch": 17
   },
   {
    "no": 8,
@@ -361,7 +367,9 @@
      "text": "$-\\dfrac43\\le x\\le2$，$\\boxed{\\text{B}}$。",
      "textEn": "$-\\frac43\\le x\\le2$: $\\boxed{\\text{B}}$."
     }
-   ]
+   ],
+   "ch": 5,
+   "sec": "5.2"
   },
   {
    "no": 9,
@@ -402,7 +410,8 @@
     }
    ],
    "issue": "官方解法默认分母恒正（否则 $f$ 会出现负值，「最小值为 1」不成立），据此取 $a=3$。原题未说明 $a$ 的符号，严格说应补上这个前提。",
-   "issueEn": "The official solution silently assumes the denominator stays positive; otherwise $f$ takes negative values and the minimum would not be $1$. The paper does not state the sign of $a$."
+   "issueEn": "The official solution silently assumes the denominator stays positive; otherwise $f$ takes negative values and the minimum would not be $1$. The paper does not state the sign of $a$.",
+   "ch": 9
   },
   {
    "no": 10,
@@ -441,7 +450,8 @@
      "text": "$\\cos C=\\dfrac{ab}{2ab}=\\dfrac12\\Rightarrow C=\\boxed{\\dfrac{\\pi}{3}}$（B）。",
      "textEn": "$\\cos C=\\frac12\\Rightarrow C=\\boxed{\\frac{\\pi}{3}}$ (B)."
     }
-   ]
+   ],
+   "ch": 12
   },
   {
    "no": 11,
@@ -531,7 +541,9 @@
      "text": "共 $\\boxed{2}$ 个（C）。",
      "textEn": "$\\boxed{2}$ (C)."
     }
-   ]
+   ],
+   "ch": 33,
+   "sec": "33.5"
   },
   {
    "no": 13,
@@ -576,7 +588,9 @@
     "titleEn": "just add the denominators",
     "body": "双曲线的 $c^{2}=a^{2}+b^{2}$ 恰是两个分母之和（一项正、一项取负号后相加），$(147-k)+(k-141)=6$，$k$ 自动消掉，$c=\\sqrt6$ 一行写完。",
     "bodyEn": "For a hyperbola $c^{2}=a^{2}+b^{2}$ is exactly the sum of the two denominators: $(147-k)+(k-141)=6$, so $c=\\sqrt6$ without ever pinning down $k$."
-   }
+   },
+   "ch": 33,
+   "sec": "33.5"
   },
   {
    "no": 14,
@@ -621,7 +635,9 @@
     "titleEn": "add the two rotation equations squared",
     "body": "写成 $\\begin{pmatrix}-3\\\\7\\end{pmatrix}=\\begin{pmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{pmatrix}\\begin{pmatrix}\\sqrt{22}\\\\k\\end{pmatrix}$，两式平方相加，$\\theta$ 被 $1$ 吃掉，同样得 $k^{2}=36$。",
     "bodyEn": "Square and add the two rotation equations; $\\theta$ disappears through $\\cos^{2}+\\sin^{2}=1$ and you again get $k^{2}=36$."
-   }
+   },
+   "ch": 32,
+   "sec": "32.2"
   },
   {
    "no": 15,
@@ -660,7 +676,9 @@
      "text": "$=8+2a-3-2a=\\boxed{5}$（A）。",
      "textEn": "$=\\boxed{5}$ (A)."
     }
-   ]
+   ],
+   "ch": 33,
+   "sec": "33.3"
   },
   {
    "no": 16,
@@ -705,7 +723,9 @@
      "text": "$\\boxed{\\text{B}}$。",
      "textEn": "$\\boxed{\\text{B}}$."
     }
-   ]
+   ],
+   "ch": 22,
+   "sec": "22.5"
   },
   {
    "no": 17,
@@ -750,7 +770,9 @@
      "text": "$\\boxed{\\text{D}}$。",
      "textEn": "$\\boxed{\\text{D}}$."
     }
-   ]
+   ],
+   "ch": 22,
+   "sec": "22.3"
   },
   {
    "no": 18,
@@ -789,7 +811,9 @@
      "text": "$\\boxed{-21}$（A）。",
      "textEn": "$\\boxed{-21}$ (A)."
     }
-   ]
+   ],
+   "ch": 28,
+   "sec": "28.5"
   },
   {
    "no": 19,
@@ -840,7 +864,9 @@
     "titleEn": "differentiate the options instead",
     "body": "把四个选项各求一次导，只有 $\\ln(x^{2}+4)$ 能给出 $\\frac{2x}{x^{2}+4}$，而 $\\frac12\\tan^{-1}\\frac x2$ 求导是 $\\frac{1}{x^{2}+4}$。多选题里，反求导往往比正积分快。",
     "bodyEn": "Differentiate the options: only $\\ln(x^{2}+4)$ gives $\\frac{2x}{x^{2}+4}$, and $\\frac12\\tan^{-1}\\frac x2$ gives $\\frac{1}{x^{2}+4}$."
-   }
+   },
+   "ch": 29,
+   "sec": "29.2"
   },
   {
    "no": 20,
@@ -879,7 +905,9 @@
      "text": "记 $C_{1}=A$、$C_{2}=B$，即 $\\boxed{y=A+Be^{5x}}$（D）。",
      "textEn": "$\\boxed{y=A+Be^{5x}}$ (D)."
     }
-   ]
+   ],
+   "ch": 30,
+   "sec": "30.3"
   },
   {
    "no": 21,
@@ -898,19 +926,25 @@
      "label": "(a)",
      "marks": "6%",
      "en": "Prove that $\\sec2x+\\tan2x=\\tan\\left(\\dfrac{\\pi}{4}+x\\right)$. Hence, or otherwise, find the general solution of $\\sec2x+\\tan2x=\\sin\\left(\\dfrac{\\pi}{4}+x\\right)$.",
-     "zh": "证明 $\\sec2x+\\tan2x=\\tan\\left(\\dfrac{\\pi}{4}+x\\right)$。据此，或用其他方法，求方程式 $\\sec2x+\\tan2x=\\sin\\left(\\dfrac{\\pi}{4}+x\\right)$ 的一般解。"
+     "zh": "证明 $\\sec2x+\\tan2x=\\tan\\left(\\dfrac{\\pi}{4}+x\\right)$。据此，或用其他方法，求方程式 $\\sec2x+\\tan2x=\\sin\\left(\\dfrac{\\pi}{4}+x\\right)$ 的一般解。",
+     "ch": 18,
+     "sec": "18.4"
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "en": "Figure 1 shows a rescue tripod: a regular tetrahedron with four congruent equilateral triangular faces, each edge $2$ m, whose hoist hangs directly above the centroid of the base triangle. Find the height of the tripod, correct to 2 decimal places.",
-     "zh": "如图 1，救援三脚架采用最为稳固的三角形金字塔结构，其吊索位于底面三角形的重心正上方。已知救援三脚架是一个与地面形成边长为 $2$ 米的四个全等正三角形的正四面体，求救援三脚架的高。（答案准确至二位小数）"
+     "zh": "如图 1，救援三脚架采用最为稳固的三角形金字塔结构，其吊索位于底面三角形的重心正上方。已知救援三脚架是一个与地面形成边长为 $2$ 米的四个全等正三角形的正四面体，求救援三脚架的高。（答案准确至二位小数）",
+     "ch": 18,
+     "sec": "18.4"
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "en": "Find the angle between the adjacent faces $ABD$ and $BCD$, correct to $0.01^{\\circ}$.",
-     "zh": "求救援三脚架平面 $ABD$ 与平面 $BCD$ 相邻两侧面的夹角。（答案准确至 $0.01^{\\circ}$）"
+     "zh": "求救援三脚架平面 $ABD$ 与平面 $BCD$ 相邻两侧面的夹角。（答案准确至 $0.01^{\\circ}$）",
+     "ch": 18,
+     "sec": "18.4"
     }
    ],
    "figure": {
@@ -952,7 +986,9 @@
      "text": "$AN=CN=\\sqrt3$，$AC=2$，$\\cos\\angle ANC=\\frac{3+3-4}{2\\cdot3}=\\frac13$，故 $\\angle ANC\\approx\\boxed{70.53^{\\circ}}$。",
      "textEn": "Let $N$ be the midpoint of $BD$. Then $AN=CN=\\sqrt3$ (heights of the equilateral faces) with $AC=2$, so $\\cos\\angle ANC=\\dfrac{3+3-4}{2\\cdot3}=\\dfrac13$ and $\\angle ANC\\approx\\boxed{70.53^{\\circ}}$."
     }
-   ]
+   ],
+   "ch": 18,
+   "sec": "18.4"
   },
   {
    "no": 22,
@@ -971,25 +1007,33 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Solve $\\tan^{-1}x+\\tan^{-1}(1-x)=2\\tan^{-1}\\sqrt{x-x^{2}}$.",
-     "zh": "解方程式 $\\tan^{-1}x+\\tan^{-1}(1-x)=2\\tan^{-1}\\sqrt{x-x^{2}}$。"
+     "zh": "解方程式 $\\tan^{-1}x+\\tan^{-1}(1-x)=2\\tan^{-1}\\sqrt{x-x^{2}}$。",
+     "ch": 22,
+     "sec": "22.5"
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "en": "A wireless earbud dropped on a football pitch ($100$ m by $60$ m) reconnects at $A$, $B$ and $C$, where $AB=17.89$ m, $AC=35.78$ m and $\\angle CAB=36.87^{\\circ}$. Find $BC$.",
-     "zh": "如图 2，一无线蓝芽耳机掉落在长 $100$ 米、宽 $60$ 米的足球场上，沿着来时的路途尝试连接蓝芽，恰好在 $A$、$B$、$C$ 三处重新连接上蓝芽耳机，已知 $AB=17.89$ 米，$AC=35.78$ 米，$\\angle CAB=36.87^{\\circ}$，求 $BC$。"
+     "zh": "如图 2，一无线蓝芽耳机掉落在长 $100$ 米、宽 $60$ 米的足球场上，沿着来时的路途尝试连接蓝芽，恰好在 $A$、$B$、$C$ 三处重新连接上蓝芽耳机，已知 $AB=17.89$ 米，$AC=35.78$ 米，$\\angle CAB=36.87^{\\circ}$，求 $BC$。",
+     "ch": 22,
+     "sec": "22.5"
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "en": "The earbud's maximum range is a circle of radius $R$ m. Find $R$.",
-     "zh": "蓝芽耳机的最大有效范围是半径为 $R$ 米的圆，求 $R$ 的值。"
+     "zh": "蓝芽耳机的最大有效范围是半径为 $R$ 米的圆，求 $R$ 的值。",
+     "ch": 22,
+     "sec": "22.5"
     },
     {
      "label": "(b)(iii)",
      "marks": "2%",
      "en": "Standing at a random point of the pitch, find the probability of connecting to the earbud. (Correct to 4 decimal places.)",
-     "zh": "随机站在足球场上任一处，求连接到无线蓝芽耳机的概率。（答案准确至四位小数）"
+     "zh": "随机站在足球场上任一处，求连接到无线蓝芽耳机的概率。（答案准确至四位小数）",
+     "ch": 22,
+     "sec": "22.5"
     }
    ],
    "figure": {
@@ -1037,7 +1081,9 @@
      "text": "$P=\\dfrac{\\pi(20)^{2}}{100\\times60}\\approx\\boxed{0.2094}$。",
      "textEn": "$P=\\dfrac{\\pi(20)^{2}}{100\\times60}=\\dfrac{400\\pi}{6000}\\approx\\boxed{0.2094}$."
     }
-   ]
+   ],
+   "ch": 22,
+   "sec": "22.5"
   },
   {
    "no": 23,
@@ -1137,13 +1183,15 @@
      "label": "(a)",
      "marks": "6%",
      "en": "Given $f(n)=1+\\dfrac12+\\dfrac13+\\cdots+\\dfrac1n$, use mathematical induction to prove that $n+f(1)+f(2)+\\cdots+f(n-1)=nf(n)$ for $n\\ge2$, $n\\in\\mathbb{N}$.",
-     "zh": "已知 $f(n)=1+\\dfrac12+\\dfrac13+\\cdots+\\dfrac1n$，利用数学归纳法证明 $n+f(1)+f(2)+\\cdots+f(n-1)=nf(n)$，且 $n\\ge2$，$n\\in\\mathbb{N}$。"
+     "zh": "已知 $f(n)=1+\\dfrac12+\\dfrac13+\\cdots+\\dfrac1n$，利用数学归纳法证明 $n+f(1)+f(2)+\\cdots+f(n-1)=nf(n)$，且 $n\\ge2$，$n\\in\\mathbb{N}$。",
+     "ch": 7
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "Use a truth table to test the validity of $p\\to\\sim q$, $r\\to p$, $q\\ \\therefore\\ \\sim r$.",
-     "zh": "试用真值表检验推理 $p\\to\\sim q$，$r\\to p$，$q\\ \\therefore\\ \\sim r$ 的有效性。"
+     "zh": "试用真值表检验推理 $p\\to\\sim q$，$r\\to p$，$q\\ \\therefore\\ \\sim r$ 的有效性。",
+     "ch": 7
     }
    ],
    "hint": "(a) 归纳法两步：$n=2$ 时左右都是 $3$；设 $n=k$ 成立，则 $n=k+1$ 时左边多出 $f(k)$，把 $kf(k)+1+f(k)$ 提公因式 $(k+1)$，再补上 $\\frac{1}{k+1}$ 凑成 $(k+1)f(k+1)$。(b) 作八行真值表，只看「三个前提全真」的那一行（$p=1,q=0,r=0$），结论 $\\sim r$ 也为真，即为重言式。",
@@ -1179,7 +1227,8 @@
      "text": "$\\left[(p\\to\\sim q)\\wedge(r\\to p)\\wedge q\\right]\\to\\sim r$ 为重言式，推理有效。",
      "textEn": "The implication is a tautology, so the argument is valid."
     }
-   ]
+   ],
+   "ch": 7
   },
   {
    "no": 25,
@@ -1429,19 +1478,25 @@
      "label": "(a)(i)",
      "marks": "4%",
      "en": "Figure 3 shows $C:y=x^{2}+1$ with $A(-1,2)$ and $B(2,5)$ on it. Find the area of the region bounded by the curve $C$ and the chord $AB$.",
-     "zh": "如图 3，已知曲线 $C:y=x^{2}+1$ 上有两点 $A(-1,2)$ 和 $B(2,5)$，求曲线 $C$ 与线段 $AB$ 所围成的区域的面积。"
+     "zh": "如图 3，已知曲线 $C:y=x^{2}+1$ 上有两点 $A(-1,2)$ 和 $B(2,5)$，求曲线 $C$ 与线段 $AB$ 所围成的区域的面积。",
+     "ch": 28,
+     "sec": "28.3"
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "en": "A line $L$ is tangent to $C$ and parallel to $AB$. Find the point of contact.",
-     "zh": "一直线 $L$ 与曲线 $C$ 相切并平行于 $AB$，求其切点。"
+     "zh": "一直线 $L$ 与曲线 $C$ 相切并平行于 $AB$，求其切点。",
+     "ch": 28,
+     "sec": "28.3"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Given $e^{2\\ln y}=(\\cos x)^{x}$, find $\\dfrac{dy}{dx}$.",
-     "zh": "已知 $e^{2\\ln y}=(\\cos x)^{x}$，求 $\\dfrac{dy}{dx}$。"
+     "zh": "已知 $e^{2\\ln y}=(\\cos x)^{x}$，求 $\\dfrac{dy}{dx}$。",
+     "ch": 28,
+     "sec": "28.3"
     }
    ],
    "figure": {
@@ -1489,7 +1544,9 @@
      "text": "$\\dfrac{dy}{dx}=\\dfrac y2\\left(\\ln\\cos x-x\\tan x\\right)$。",
      "textEn": "$\\frac{dy}{dx}=\\frac y2(\\ln\\cos x-x\\tan x)$."
     }
-   ]
+   ],
+   "ch": 28,
+   "sec": "28.3"
   },
   {
    "no": 29,
@@ -1508,13 +1565,17 @@
      "label": "(a)",
      "marks": "5%",
      "en": "Divide $[0,2]$ into six equal subintervals and use the trapezoidal rule to estimate the area bounded by $y=\\sqrt{4-x^{2}}$, the positive $x$-axis and the positive $y$-axis. (Correct to 3 decimal places.)",
-     "zh": "将区间 $[0,2]$ 等分为六个小区间，用梯形法计算由曲线 $y=\\sqrt{4-x^{2}}$、正 $x$ 轴及正 $y$ 轴所围成的区域面积的近似值。（答案准确至 $0.001$）"
+     "zh": "将区间 $[0,2]$ 等分为六个小区间，用梯形法计算由曲线 $y=\\sqrt{4-x^{2}}$、正 $x$ 轴及正 $y$ 轴所围成的区域面积的近似值。（答案准确至 $0.001$）",
+     "ch": 24,
+     "sec": "24.3"
     },
     {
      "label": "(b)",
      "marks": "5%",
      "en": "Find the area of the shaded region bounded by $r=\\sqrt3\\sin\\theta$ and $r=3\\cos\\theta$.",
-     "zh": "如图 4，求曲线 $r=\\sqrt3\\sin\\theta$ 与 $r=3\\cos\\theta$ 所围成阴影部分的面积。"
+     "zh": "如图 4，求曲线 $r=\\sqrt3\\sin\\theta$ 与 $r=3\\cos\\theta$ 所围成阴影部分的面积。",
+     "ch": 24,
+     "sec": "24.3"
     }
    ],
    "figure": {
@@ -1562,7 +1623,9 @@
      "text": "$=\\dfrac{5\\pi}{8}-\\dfrac{3\\sqrt3}{4}\\approx\\boxed{0.665}$。",
      "textEn": "Using $\\sin^{2}\\theta=\\dfrac{1-\\cos2\\theta}{2}$ and $\\cos^{2}\\theta=\\dfrac{1+\\cos2\\theta}{2}$ gives $A=\\dfrac{5\\pi}{8}-\\dfrac{3\\sqrt3}{4}\\approx\\boxed{0.665}$."
     }
-   ]
+   ],
+   "ch": 24,
+   "sec": "24.3"
   },
   {
    "no": 30,

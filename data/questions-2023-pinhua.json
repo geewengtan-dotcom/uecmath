@@ -29,7 +29,8 @@
      "textEn": "$p(-2)=-16-4k-12=-4k-28=-40$, so $k=3$ and $p(x)=2x^{3}-3x^{2}+3x-6$. Dividing by $x^{2}-x-3$ gives quotient $2x-1$ and remainder $8x-9$. Answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 3
   },
   {
    "no": 2,
@@ -57,7 +58,8 @@
      "textEn": "Let the roots be $r$ and $r^{3}$. Then $r^{4}=\\dfrac{1}{16}$, so $r=\\pm\\dfrac12$. Since $r+r^{3}=-\\dfrac{a}{16}$: for $r=\\dfrac12$ the sum is $\\dfrac58$ giving $a=-10$; for $r=-\\dfrac12$ the sum is $-\\dfrac58$ giving $a=10$. Answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 2
   },
   {
    "no": 3,
@@ -85,7 +87,8 @@
      "textEn": "The general term is $T_{r+1}=C(6,r)(x^{2})^{6-r}\\left(-\\dfrac{2a}{x^{3}}\\right)^{r}$ with index $12-5r$. Setting $12-5r=7$ gives $r=1$, so the coefficient is $-12a=-48$, hence $a=4$. Answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 20
   },
   {
    "no": 4,
@@ -113,7 +116,8 @@
      "textEn": "Bringing to one side gives $\\dfrac{2x-5}{(2-x)(x-3)}\\le0$, i.e. $\\dfrac{2x-5}{(x-2)(x-3)}\\ge0$. With critical points $2,\\dfrac52,3$ a sign chart gives $2<x\\le\\dfrac52$ or $x>3$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 6
   },
   {
    "no": 5,
@@ -141,7 +145,8 @@
      "textEn": "$\\log_{x}a=\\dfrac12$, $\\log_{x}b=\\dfrac13$, $\\log_{x}c=\\dfrac15$, so $\\log_{abc}x=\\dfrac{1}{\\frac12+\\frac13+\\frac15}=\\dfrac{30}{31}$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 12
   },
   {
    "no": 6,
@@ -169,7 +174,8 @@
      "textEn": "Subtract $2\\times$row 3 from row 1 and add $3\\times$row 2 to row 3 (neither changes the value); the determinant is $\\begin{vmatrix}a&b&c\\\\p&q&r\\\\x&y&z\\end{vmatrix}$. Two row swaps give $-4$, since the original determinant is $4$. Answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 14
   },
   {
    "no": 7,
@@ -200,7 +206,8 @@
      "textEn": "$a_{n}=n^{2}+5n-[(n-1)^{2}+5(n-1)]=2n+4=2(n+2)$; also $a_{1}=S_{1}=6=2(1+2)$, so it holds for all $n$. Answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 13
   },
   {
    "no": 8,
@@ -228,7 +235,8 @@
      "textEn": "Area $=\\dfrac12(AC)(5)\\sin60^{\\circ}=\\dfrac{25\\sqrt3}{2}$ gives $AC=10$. By the cosine rule $AB^{2}=100+25-50=75$, so $AB=5\\sqrt3$. Then $\\sin A=\\dfrac{5\\sin60^{\\circ}}{5\\sqrt3}=\\dfrac12$, so $A=30^{\\circ}$ or $150^{\\circ}$; $A=150^{\\circ}$ is impossible since $150^{\\circ}+60^{\\circ}>180^{\\circ}$. Answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 10
   },
   {
    "no": 9,
@@ -268,7 +276,9 @@
      "textEn": "The longitude difference is $70^{\\circ}$, so $AB=70\\times60\\cos60^{\\circ}=2100$ n mi; the latitude difference is $80^{\\circ}$, so $BC=80\\times60=4800$ n mi. Total $6900$ n mi, time $=\\dfrac{6900}{480}=14.375\\approx14.38$ hours. Answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 10,
+   "sec": "10.4"
   },
   {
    "no": 10,
@@ -304,7 +314,9 @@
     "captionEn": "Figure 1 (Q10)"
    },
    "issue": "原卷阴影区域由 $PA$、$PB$ 与弧 $AB$ 围成。由 $PA=PB=PO=10$ 可定出扇形半径 $OA=10\\sqrt3$ 与圆心角 $\\angle AOB=60^{\\circ}$，据此求得周长为 $20+\\dfrac{10\\sqrt3\\pi}{3}$。",
-   "issueEn": "The shaded region is bounded by $PA$, $PB$ and arc $AB$. From $PA=PB=PO=10$ we get $OA=10\\sqrt3$ and $\\angle AOB=60^{\\circ}$, giving a perimeter of $20+\\dfrac{10\\sqrt3\\pi}{3}$."
+   "issueEn": "The shaded region is bounded by $PA$, $PB$ and arc $AB$. From $PA=PB=PO=10$ we get $OA=10\\sqrt3$ and $\\angle AOB=60^{\\circ}$, giving a perimeter of $20+\\dfrac{10\\sqrt3\\pi}{3}$.",
+   "ch": 8,
+   "sec": "8.2"
   },
   {
    "no": 11,
@@ -332,7 +344,9 @@
      "textEn": "Since $(\\cos x+\\sin x)(\\cos x-\\sin x)=\\cos2x$, the equation becomes $2\\cos2x=1$, i.e. $\\cos2x=\\dfrac12$. Then $2x=60^{\\circ},300^{\\circ},420^{\\circ},660^{\\circ}$, so $x=30^{\\circ},150^{\\circ},210^{\\circ},330^{\\circ}$ and their sum is $720^{\\circ}$. Answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 11,
+   "sec": "11.4"
   },
   {
    "no": 12,
@@ -360,7 +374,9 @@
      "textEn": "The perpendicular bisector of the chord is $y=0$; let the centre be $(h,0)$ with radius $r$. Tangency to $x=2$ gives $r=|2-h|$, and $(1,1)$ gives $r^{2}=(h-1)^{2}+1$. Hence $(2-h)^{2}=(h-1)^{2}+1$, so $h=1$, $r=1$, and the circle is $x^{2}+y^{2}-2x=0$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 13,
@@ -388,7 +404,9 @@
      "textEn": "$Q=\\dfrac{4A-3B}{1}=(4a-6a,\\ 8b-3b)=(-2a,5b)$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 1,
+   "sec": "1.1"
   },
   {
    "no": 15,
@@ -416,7 +434,9 @@
      "textEn": "The five men form a circle in $(5-1)!=24$ ways; the five women fill the five gaps in $5!=120$ ways. Total $24\\times120=2880$. Answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 19,
+   "sec": "19.2"
   },
   {
    "no": 16,
@@ -444,7 +464,8 @@
      "textEn": "$g\\circ f(x)=\\log_{10}(x^{2}+3-3)=\\log_{10}x^{2}=2\\log_{10}|x|$ with domain $x\\ne0$. Options A, C and D all equal $2\\log_{10}|x|$; only B has domain $x>0$, which does not match the composite, so B is incorrect. Answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 5
   },
   {
    "no": 17,
@@ -475,7 +496,8 @@
      "textEn": "The expression equals $\\lim\\limits_{x\\to2}\\dfrac{(x+2)-4}{(x-2)(x+2)}=\\lim\\limits_{x\\to2}\\dfrac{1}{x+2}=\\dfrac14$. Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 21
   },
   {
    "no": 18,
@@ -503,7 +525,8 @@
      "textEn": "$f'(x)=2x\\sin^{3}x+3x^{2}\\sin^{2}x\\cos x$. At $x=\\dfrac{\\pi}{2}$, $\\sin=1$ and $\\cos=0$, so $f'\\left(\\dfrac{\\pi}{2}\\right)=\\pi$. Answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 22
   },
   {
    "no": 19,
@@ -531,7 +554,8 @@
      "textEn": "$\\int_{0}^{m}\\dfrac{4x}{(x^{2}+2)^{2}}dx=\\dfrac13\\left[\\dfrac{3x^{2}}{x^{2}+2}\\right]_{0}^{m}=\\dfrac{m^{2}}{m^{2}+2}$. Answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 23
   },
   {
    "no": 20,
@@ -565,7 +589,8 @@
     "alt": "曲线 y=f(x) 与直线 y=x-3 围成的阴影区域",
     "caption": "图 2（Q20）",
     "captionEn": "Figure 2 (Q20)"
-   }
+   },
+   "ch": 23
   },
   {
    "no": 1,
@@ -600,15 +625,18 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "不许使用计算机，将多项式 $6x^{3}+13x^{2}+x-2$ 因式分解。",
-     "en": "Without using a calculator, factorise the polynomial $6x^{3}+13x^{2}+x-2$ completely."
+     "en": "Without using a calculator, factorise the polynomial $6x^{3}+13x^{2}+x-2$ completely.",
+     "ch": 3
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "据此，解方程式 $6x^{3}+13x^{2}+x-2=0$。",
-     "en": "Hence solve the equation $6x^{3}+13x^{2}+x-2=0$."
+     "en": "Hence solve the equation $6x^{3}+13x^{2}+x-2=0$.",
+     "ch": 3
     }
-   ]
+   ],
+   "ch": 3
   },
   {
    "no": 2,
@@ -649,13 +677,15 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "求 $AM$ 与 $BM$ 之长（$M$ 是 $CD$ 的中点）。",
-     "en": "Find the lengths of $AM$ and $BM$, where $M$ is the midpoint of $CD$."
+     "en": "Find the lengths of $AM$ and $BM$, where $M$ is the midpoint of $CD$.",
+     "ch": 18
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "求 $\\angle AMB$。",
-     "en": "Find $\\angle AMB$."
+     "en": "Find $\\angle AMB$.",
+     "ch": 18
     }
    ],
    "figure": {
@@ -663,7 +693,8 @@
     "alt": "四面体 ABCD，M 为 CD 中点",
     "caption": "图 1（甲 2）",
     "captionEn": "Figure 1 (Q2)"
-   }
+   },
+   "ch": 18
   },
   {
    "no": 3,
@@ -698,9 +729,13 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "求通过点 $P$ 且平行于 $x+3y=0$ 的直线方程式，其中 $P$ 是直线 $5x-y+10=0$ 与 $8x+4y+9=0$ 的交点。",
-     "en": "Find the equation of the line through $P$ parallel to $x+3y=0$, where $P$ is the point of intersection of $5x-y+10=0$ and $8x+4y+9=0$."
+     "en": "Find the equation of the line through $P$ parallel to $x+3y=0$, where $P$ is the point of intersection of $5x-y+10=0$ and $8x+4y+9=0$.",
+     "ch": 1,
+     "sec": "1.5"
     }
-   ]
+   ],
+   "ch": 1,
+   "sec": "1.5"
   },
   {
    "no": 4,
@@ -729,9 +764,11 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "已知有五个数，其平均数为 $\\sqrt{p}$，标准差为 $2q$。求以 $p$，$q$ 表示这五个数的平方和。",
-     "en": "Five numbers have mean $\\sqrt{p}$ and standard deviation $2q$. Express the sum of the squares of the five numbers in terms of $p$ and $q$."
+     "en": "Five numbers have mean $\\sqrt{p}$ and standard deviation $2q$. Express the sum of the squares of the five numbers in terms of $p$ and $q$.",
+     "ch": 25
     }
-   ]
+   ],
+   "ch": 25
   },
   {
    "no": 5,
@@ -772,7 +809,8 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "图 2 中的阴影部分是由曲线 $y=8x^{3}$ 与 $y^{2}=2x$ 所围成。求此区域绕 $y$ 轴旋转 $360^{\\circ}$ 所形成的旋转体体积。",
-     "en": "The shaded region in Figure 2 is bounded by $y=8x^{3}$ and $y^{2}=2x$. Find the volume of the solid formed when the region is rotated through $360^{\\circ}$ about the $y$-axis."
+     "en": "The shaded region in Figure 2 is bounded by $y=8x^{3}$ and $y^{2}=2x$. Find the volume of the solid formed when the region is rotated through $360^{\\circ}$ about the $y$-axis.",
+     "ch": 23
     }
    ],
    "figure": {
@@ -780,7 +818,8 @@
     "alt": "y=8x³ 与 y²=2x 围成的阴影区域",
     "caption": "图 2（甲 5）",
     "captionEn": "Figure 2 (Q5)"
-   }
+   },
+   "ch": 23
   },
   {
    "no": 6,
@@ -876,15 +915,18 @@
      "label": "(a)",
      "marks": "5%",
      "zh": "已知 $\\alpha$，$\\beta$ 为一元二次方程式 $x^{2}-2x+3=0$ 的两个根，求以 $\\alpha^{2}+\\beta^{2}$ 与 $2\\alpha\\beta$ 为两根的一元二次方程式。",
-     "en": "Given that $\\alpha$ and $\\beta$ are the roots of $x^{2}-2x+3=0$, form the quadratic equation whose roots are $\\alpha^{2}+\\beta^{2}$ and $2\\alpha\\beta$."
+     "en": "Given that $\\alpha$ and $\\beta$ are the roots of $x^{2}-2x+3=0$, form the quadratic equation whose roots are $\\alpha^{2}+\\beta^{2}$ and $2\\alpha\\beta$.",
+     "ch": 2
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "用克拉默法则解三元一次方程组 $\\begin{cases}x-2y+3z=6\\\\2x+3y-4z=20\\\\3x-2y-5z=6\\end{cases}$。",
-     "en": "Use Cramer's rule to solve the system $\\begin{cases}x-2y+3z=6\\\\2x+3y-4z=20\\\\3x-2y-5z=6\\end{cases}$."
+     "en": "Use Cramer's rule to solve the system $\\begin{cases}x-2y+3z=6\\\\2x+3y-4z=20\\\\3x-2y-5z=6\\end{cases}$.",
+     "ch": 2
     }
-   ]
+   ],
+   "ch": 2
   },
   {
    "no": 8,
@@ -925,21 +967,25 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "若 $\\sin\\theta$ 为 $4x^{2}+4x-3=0$ 的一个根，求 $\\cos2\\theta$ 之值。",
-     "en": "If $\\sin\\theta$ is a root of $4x^{2}+4x-3=0$, find the value of $\\cos2\\theta$."
+     "en": "If $\\sin\\theta$ is a root of $4x^{2}+4x-3=0$, find the value of $\\cos2\\theta$.",
+     "ch": 9
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "已知 $\\sin\\alpha=\\dfrac35$，$\\dfrac{\\pi}{2}<\\alpha<\\pi$。不使用计算机，求 $\\sin\\dfrac{\\alpha}{2}$ 之值。",
-     "en": "Given $\\sin\\alpha=\\dfrac35$ with $\\dfrac{\\pi}{2}<\\alpha<\\pi$, find $\\sin\\dfrac{\\alpha}{2}$ without using a calculator."
+     "en": "Given $\\sin\\alpha=\\dfrac35$ with $\\dfrac{\\pi}{2}<\\alpha<\\pi$, find $\\sin\\dfrac{\\alpha}{2}$ without using a calculator.",
+     "ch": 9
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "已知函数 $f(x)=\\cos^{2}x-3\\cos x+3$。用完全平方法求 $f(x)$ 的最大值。",
-     "en": "Given $f(x)=\\cos^{2}x-3\\cos x+3$, use completing the square to find the maximum value of $f(x)$."
+     "en": "Given $f(x)=\\cos^{2}x-3\\cos x+3$, use completing the square to find the maximum value of $f(x)$.",
+     "ch": 9
     }
-   ]
+   ],
+   "ch": 9
   },
   {
    "no": 9,
@@ -980,21 +1026,29 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "三条直线 $ax+2y+8=0$，$4x+3y-10=0$ 和 $2x-y-10=0$ 相交于一点，求 $a$ 之值。",
-     "en": "The three lines $ax+2y+8=0$, $4x+3y-10=0$ and $2x-y-10=0$ are concurrent. Find the value of $a$."
+     "en": "The three lines $ax+2y+8=0$, $4x+3y-10=0$ and $2x-y-10=0$ are concurrent. Find the value of $a$.",
+     "ch": 1,
+     "sec": "1.1"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "已知一四边形 $PQRS$ 的顶点分别是 $P(0,5)$，$Q(-2,1)$，$R(1,-2)$ 及 $S(k,1)$，且四边形的面积大小为 14 平方单位。求 $k$ 的所有可能值。",
-     "en": "The vertices of quadrilateral $PQRS$ are $P(0,5)$, $Q(-2,1)$, $R(1,-2)$ and $S(k,1)$, and its area is 14 square units. Find all possible values of $k$."
+     "en": "The vertices of quadrilateral $PQRS$ are $P(0,5)$, $Q(-2,1)$, $R(1,-2)$ and $S(k,1)$, and its area is 14 square units. Find all possible values of $k$.",
+     "ch": 1,
+     "sec": "1.1"
     },
     {
      "label": "(c)",
      "marks": "5%",
      "zh": "求圆心在直线 $x-2y=4$ 上，且通过点 $(1,4)$ 与 $(0,-3)$ 的圆的方程式。",
-     "en": "Find the equation of the circle whose centre lies on $x-2y=4$ and which passes through $(1,4)$ and $(0,-3)$."
+     "en": "Find the equation of the circle whose centre lies on $x-2y=4$ and which passes through $(1,4)$ and $(0,-3)$.",
+     "ch": 1,
+     "sec": "1.1"
     }
-   ]
+   ],
+   "ch": 1,
+   "sec": "1.1"
   },
   {
    "no": 10,
@@ -1041,25 +1095,29 @@
      "label": "(a)(i)",
      "marks": "2%",
      "zh": "求 $h$ 与 $k$ 之值。",
-     "en": "Find the values of $h$ and $k$."
+     "en": "Find the values of $h$ and $k$.",
+     "ch": 25
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "zh": "求该商品于 2022 年的综合指数（以 2020 年为基期）。",
-     "en": "Find the composite index of the product for 2022 with 2020 as the base year."
+     "en": "Find the composite index of the product for 2022 with 2020 as the base year.",
+     "ch": 25
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "某班在一次高数预考中的成绩是呈常态分布，已知该班平均分为 62 分，标准差为 10 分。求考生考获 68 至 75 分的人数百分率（答案准确至二位小数）。",
-     "en": "The marks of a class in a Mathematics trial examination are normally distributed with mean 62 and standard deviation 10. Find the percentage of candidates scoring between 68 and 75 (2 decimal places)."
+     "en": "The marks of a class in a Mathematics trial examination are normally distributed with mean 62 and standard deviation 10. Find the percentage of candidates scoring between 68 and 75 (2 decimal places).",
+     "ch": 25
     },
     {
      "label": "(c)",
      "marks": "2%",
      "zh": "同时掷两粒骰子，求两颗骰子的点数和为 8 的概率。",
-     "en": "Two dice are thrown together. Find the probability that the sum of the two numbers is 8."
+     "en": "Two dice are thrown together. Find the probability that the sum of the two numbers is 8.",
+     "ch": 25
     }
    ],
    "table": {
@@ -1113,7 +1171,8 @@
     "alt": "四种成份占比的饼图",
     "caption": "图 3（乙 10）",
     "captionEn": "Figure 3 (Q10)"
-   }
+   },
+   "ch": 25
   },
   {
    "no": 11,
@@ -1160,27 +1219,32 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "求不定积分 $\\displaystyle\\int\\dfrac{x}{\\sqrt{3-2x^{2}}}\\,dx$。",
-     "en": "Find the indefinite integral $\\displaystyle\\int\\dfrac{x}{\\sqrt{3-2x^{2}}}\\,dx$."
+     "en": "Find the indefinite integral $\\displaystyle\\int\\dfrac{x}{\\sqrt{3-2x^{2}}}\\,dx$.",
+     "ch": 22
     },
     {
      "label": "(b)(i)",
      "marks": "3%",
      "zh": "求函数 $f(x)=\\dfrac{x}{x^{2}+1}$ 的驻点坐标。",
-     "en": "Find the coordinates of the stationary points of $f(x)=\\dfrac{x}{x^{2}+1}$."
+     "en": "Find the coordinates of the stationary points of $f(x)=\\dfrac{x}{x^{2}+1}$.",
+     "ch": 22
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "判定函数在哪一个区间是增函数，在哪一个区间是减函数？",
-     "en": "On which intervals is the function increasing and on which is it decreasing?"
+     "en": "On which intervals is the function increasing and on which is it decreasing?",
+     "ch": 22
     },
     {
      "label": "(b)(iii)",
      "marks": "3%",
      "zh": "求函数的凸向区间及拐点坐标。",
-     "en": "Find the intervals where the curve is concave upwards or downwards, and the coordinates of the points of inflexion."
+     "en": "Find the intervals where the curve is concave upwards or downwards, and the coordinates of the points of inflexion.",
+     "ch": 22
     }
-   ]
+   ],
+   "ch": 22
   },
   {
    "no": 12,

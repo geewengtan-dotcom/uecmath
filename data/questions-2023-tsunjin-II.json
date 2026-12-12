@@ -26,19 +26,25 @@
      "label": "(a)(i)",
      "marks": "3%",
      "zh": "求 A 与 O 的距离（两位小数）。",
-     "en": "Find the distance AO (2 d.p.)."
+     "en": "Find the distance AO (2 d.p.).",
+     "ch": 9,
+     "sec": "9.4"
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "zh": "求 A 望上旗杆顶端 P 的仰角（两位小数）。",
-     "en": "Find the angle of elevation of P from A (2 d.p.)."
+     "en": "Find the angle of elevation of P from A (2 d.p.).",
+     "ch": 9,
+     "sec": "9.4"
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "解 $2\\cos^{-1}2x+\\cos^{-1}x=\\dfrac{\\pi}{2}$。",
-     "en": "Solve $2\\cos^{-1}2x+\\cos^{-1}x=\\dfrac{\\pi}{2}$."
+     "en": "Solve $2\\cos^{-1}2x+\\cos^{-1}x=\\dfrac{\\pi}{2}$.",
+     "ch": 9,
+     "sec": "9.4"
     }
    ],
    "solution": [
@@ -79,7 +85,9 @@
      "textEn": "Checking shows $x=0$ and $x=-\\dfrac{\\sqrt{15}}{8}$ are extraneous, so $x=\\dfrac{\\sqrt{15}}{8}$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 9,
+   "sec": "9.4"
   },
   {
    "no": 2,
@@ -98,25 +106,33 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "证明 $\\cos^{2}A+\\cos^{2}\\left(\\dfrac{\\pi}{3}-A\\right)+\\cos^{2}\\left(\\dfrac{\\pi}{3}+A\\right)=\\dfrac32$。",
-     "en": "Prove $\\cos^{2}A+\\cos^{2}\\left(\\dfrac{\\pi}{3}-A\\right)+\\cos^{2}\\left(\\dfrac{\\pi}{3}+A\\right)=\\dfrac32$."
+     "en": "Prove $\\cos^{2}A+\\cos^{2}\\left(\\dfrac{\\pi}{3}-A\\right)+\\cos^{2}\\left(\\dfrac{\\pi}{3}+A\\right)=\\dfrac32$.",
+     "ch": 11,
+     "sec": "11.1"
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "zh": "求 $R$ 及 $\\alpha$。",
-     "en": "Find $R$ and $\\alpha$."
+     "en": "Find $R$ and $\\alpha$.",
+     "ch": 11,
+     "sec": "11.1"
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "求 $f(x)$ 的波幅与周期。",
-     "en": "Find the amplitude and period of $f(x)$."
+     "en": "Find the amplitude and period of $f(x)$.",
+     "ch": 11,
+     "sec": "11.1"
     },
     {
      "label": "(b)(iii)",
      "marks": "3%",
      "zh": "求 $\\sqrt3\\cos2x-\\sin2x=1$ 的一般解。",
-     "en": "Find the general solution of $\\sqrt3\\cos2x-\\sin2x=1$."
+     "en": "Find the general solution of $\\sqrt3\\cos2x-\\sin2x=1$.",
+     "ch": 11,
+     "sec": "11.1"
     }
    ],
    "solution": [
@@ -157,7 +173,9 @@
      "textEn": "$x=n\\pi+\\dfrac{\\pi}{12}$ or $x=n\\pi-\\dfrac{\\pi}{4}$, $n\\in\\mathbb{Z}$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 11,
+   "sec": "11.1"
   },
   {
    "no": 3,
@@ -662,19 +680,25 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "求 $\\displaystyle\\int x\\tan^{-1}x\\,dx$。",
-     "en": "Find $\\displaystyle\\int x\\tan^{-1}x\\,dx$."
+     "en": "Find $\\displaystyle\\int x\\tan^{-1}x\\,dx$.",
+     "ch": 24,
+     "sec": "24.3"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "求图 2 中阴影部分的面积。",
-     "en": "Find the shaded area in Figure 2."
+     "en": "Find the shaded area in Figure 2.",
+     "ch": 24,
+     "sec": "24.3"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "证明 $\\displaystyle\\int_{0}^{a}\\sqrt{2ax-x^{2}}\\,dx=\\dfrac{\\pi}{4}a^{2}$。",
-     "en": "Prove $\\displaystyle\\int_{0}^{a}\\sqrt{2ax-x^{2}}\\,dx=\\dfrac{\\pi}{4}a^{2}$."
+     "en": "Prove $\\displaystyle\\int_{0}^{a}\\sqrt{2ax-x^{2}}\\,dx=\\dfrac{\\pi}{4}a^{2}$.",
+     "ch": 24,
+     "sec": "24.3"
     }
    ],
    "solution": [
@@ -727,7 +751,9 @@
      "textEn": "$=\\dfrac{a^{2}}{2}\\displaystyle\\int_{-\\pi/2}^{0}(1+\\cos2\\theta)d\\theta=\\dfrac{a^{2}}{2}\\left[\\theta+\\dfrac{\\sin2\\theta}{2}\\right]_{-\\pi/2}^{0}=\\dfrac{\\pi}{4}a^{2}$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 24,
+   "sec": "24.3"
   },
   {
    "no": 10,
@@ -752,31 +778,41 @@
      "label": "(a)",
      "marks": "2%",
      "zh": "求渐近线。",
-     "en": "Find the asymptotes."
+     "en": "Find the asymptotes.",
+     "ch": 28,
+     "sec": "28.6"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "求驻点。",
-     "en": "Find the stationary points."
+     "en": "Find the stationary points.",
+     "ch": 28,
+     "sec": "28.6"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "求增减区间与极值（注明极大或极小）。",
-     "en": "Find intervals of increase/decrease and the extreme value (state max or min)."
+     "en": "Find intervals of increase/decrease and the extreme value (state max or min).",
+     "ch": 28,
+     "sec": "28.6"
     },
     {
      "label": "(d)",
      "marks": "2%",
      "zh": "求凸向区间。",
-     "en": "Find the intervals of concavity."
+     "en": "Find the intervals of concavity.",
+     "ch": 28,
+     "sec": "28.6"
     },
     {
      "label": "(e)",
      "marks": "1%",
      "zh": "画出简图。",
-     "en": "Sketch the graph."
+     "en": "Sketch the graph.",
+     "ch": 28,
+     "sec": "28.6"
     }
    ],
    "solution": [
@@ -836,7 +872,9 @@
      "figure": true
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 28,
+   "sec": "28.6"
   },
   {
    "no": 11,
@@ -945,19 +983,25 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "求 $t=\\dfrac{\\pi}{2}$ 秒时的速度。",
-     "en": "Find the speed at $t=\\dfrac{\\pi}{2}$ s."
+     "en": "Find the speed at $t=\\dfrac{\\pi}{2}$ s.",
+     "ch": 24,
+     "sec": "24.5"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "用牛顿法求 $[2,3]$ 上的根（准确至 0.0001）。",
-     "en": "Use Newton's method for the root in $[2,3]$ (to 0.0001)."
+     "en": "Use Newton's method for the root in $[2,3]$ (to 0.0001).",
+     "ch": 24,
+     "sec": "24.5"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "证明 $v=Re^{-kt}-\\dfrac{\\rho}{k}(1-e^{-kt})$。",
-     "en": "Prove $v=Re^{-kt}-\\dfrac{\\rho}{k}(1-e^{-kt})$."
+     "en": "Prove $v=Re^{-kt}-\\dfrac{\\rho}{k}(1-e^{-kt})$.",
+     "ch": 24,
+     "sec": "24.5"
     }
    ],
    "solution": [
@@ -1010,7 +1054,9 @@
      "textEn": "$v=-\\dfrac{\\rho}{k}+\\left(R+\\dfrac{\\rho}{k}\\right)e^{-kt}=Re^{-kt}-\\dfrac{\\rho}{k}\\left(1-e^{-kt}\\right)$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 24,
+   "sec": "24.5"
   }
  ]
 }

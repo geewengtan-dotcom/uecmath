@@ -41,7 +41,8 @@
      "textEn": "So $2b^{2}=-9ac$, answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 2
   },
   {
    "no": 2,
@@ -81,7 +82,8 @@
      "textEn": "$M\\cap N=\\{x\\mid -1<x<1\\}$, answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 5
   },
   {
    "no": 3,
@@ -121,7 +123,8 @@
      "textEn": "$a-b=4-1=3$, answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 4
   },
   {
    "no": 4,
@@ -161,7 +164,8 @@
      "textEn": "The value is $1$, answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 12
   },
   {
    "no": 5,
@@ -207,7 +211,8 @@
      "textEn": "$n=6$, answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 20
   },
   {
    "no": 6,
@@ -247,7 +252,9 @@
      "textEn": "$a_{n}=8\\left(\\dfrac12\\right)^{n-1}=2^{3}\\cdot2^{-(n-1)}=2^{4-n}$, answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 13,
+   "sec": "13.3"
   },
   {
    "no": 7,
@@ -287,7 +294,8 @@
      "textEn": "Comparing gives $a=-1$, answer B. (In the printed matrix the entries $(2,3)$ and $(3,2)$ read $1$ and $2$ instead of $2$ and $1$; the value of $a$ is unaffected.)"
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 15
   },
   {
    "no": 8,
@@ -321,7 +329,9 @@
      "textEn": "$2^{5}=32$, answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 19,
+   "sec": "19.2"
   },
   {
    "no": 9,
@@ -392,7 +402,9 @@
       "$115$"
      ]
     ]
-   }
+   },
+   "ch": 25,
+   "sec": "25.4"
   },
   {
    "no": 10,
@@ -483,7 +495,8 @@
       "9"
      ]
     ]
-   }
+   },
+   "ch": 25
   },
   {
    "no": 11,
@@ -535,7 +548,8 @@
      "textEn": "Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 9
   },
   {
    "no": 12,
@@ -587,7 +601,9 @@
      "textEn": "$t=\\dfrac{2700}{400}=6.75$ hours, i.e. 6 h 45 min, answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 10,
+   "sec": "10.4"
   },
   {
    "no": 13,
@@ -627,7 +643,9 @@
      "textEn": "$BC=7$, answer B."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 10,
+   "sec": "10.2"
   },
   {
    "no": 14,
@@ -667,7 +685,9 @@
      "textEn": "$\\sqrt{68-28}=\\sqrt{40}=2\\sqrt{10}$, answer D."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 16,
+   "sec": "16.4"
   },
   {
    "no": 15,
@@ -701,7 +721,9 @@
      "textEn": "$C=(10,-11)$, answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 1,
+   "sec": "1.2"
   },
   {
    "no": 16,
@@ -741,7 +763,9 @@
      "textEn": "Answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 1,
+   "sec": "1.1"
   },
   {
    "no": 17,
@@ -781,7 +805,8 @@
      "textEn": "$f\\left(\\dfrac12\\right)=\\dfrac14-\\dfrac34-6+8=\\dfrac32$; $f''$ changes sign there, so answer A."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 28
   },
   {
    "no": 18,
@@ -821,7 +846,9 @@
      "textEn": "Maximum $1$ and minimum $-80$ give a sum of $-79$, answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 22,
+   "sec": "22.7"
   },
   {
    "no": 19,
@@ -861,7 +888,8 @@
      "textEn": "$m=5$, answer C."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 23
   },
   {
    "no": 20,
@@ -907,7 +935,9 @@
     "alt": "y=32x、y=x³ 与 y=64 所围的阴影区域",
     "caption": "图 1",
     "captionEn": "Figure 1"
-   }
+   },
+   "ch": 24,
+   "sec": "24.3"
   },
   {
    "no": 1,
@@ -948,7 +978,9 @@
      "textEn": "$x\\approx21.1$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 12,
+   "sec": "12.3"
   },
   {
    "no": 2,
@@ -1001,13 +1033,15 @@
      "label": "(a)",
      "marks": "1%",
      "zh": "写出直线 $AG$ 与平面 $ABCD$ 所成的角。",
-     "en": "Write down the angle between the line $AG$ and the plane $ABCD$."
+     "en": "Write down the angle between the line $AG$ and the plane $ABCD$.",
+     "ch": 18
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "求平面 $EFGH$ 与平面 $ABEF$ 所成的角。（答案准确至 $0.01^{\\circ}$）",
-     "en": "Find the angle between the planes $EFGH$ and $ABEF$, correct to $0.01^{\\circ}$."
+     "en": "Find the angle between the planes $EFGH$ and $ABEF$, correct to $0.01^{\\circ}$.",
+     "ch": 18
     }
    ],
    "figure": {
@@ -1015,7 +1049,8 @@
     "alt": "立体 ABCD-BFEA-CDGH",
     "caption": "图 2",
     "captionEn": "Figure 2"
-   }
+   },
+   "ch": 18
   },
   {
    "no": 3,
@@ -1062,15 +1097,21 @@
      "label": "(a)",
      "marks": "1%",
      "zh": "没有任何条件的排法有多少种？",
-     "en": "How many arrangements are there with no restriction?"
+     "en": "How many arrangements are there with no restriction?",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "三个数字不能相邻的排法有多少种？",
-     "en": "How many arrangements have no two of the three digits adjacent?"
+     "en": "How many arrangements have no two of the three digits adjacent?",
+     "ch": 19,
+     "sec": "19.2"
     }
-   ]
+   ],
+   "ch": 19,
+   "sec": "19.2"
   },
   {
    "no": 4,
@@ -1105,7 +1146,9 @@
      "textEn": "The normal has gradient $-1$: $y-1=-(x-1)$, i.e. $x+y-2=0$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 22,
+   "sec": "22.5"
   },
   {
    "no": 5,
@@ -1140,7 +1183,9 @@
      "textEn": "The perpendicular distance is $0.6$ units."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 1,
+   "sec": "1.7"
   },
   {
    "no": 6,
@@ -1199,21 +1244,25 @@
      "label": "(a)(i)",
      "marks": "3%",
      "zh": "求 $m$ 与 $n$ 的值；",
-     "en": "find the values of $m$ and $n$;"
+     "en": "find the values of $m$ and $n$;",
+     "ch": 3
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "zh": "解不等式 $f(x)>0$。",
-     "en": "solve the inequality $f(x)>0$."
+     "en": "solve the inequality $f(x)>0$.",
+     "ch": 3
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "已知 $f(x)=3x+2$ 及 $g(x)=4x-12$，解方程式 $f^{-1}(x)=g^{-1}(f(x))$。",
-     "en": "Given $f(x)=3x+2$ and $g(x)=4x-12$, solve $f^{-1}(x)=g^{-1}(f(x))$."
+     "en": "Given $f(x)=3x+2$ and $g(x)=4x-12$, solve $f^{-1}(x)=g^{-1}(f(x))$.",
+     "ch": 3
     }
-   ]
+   ],
+   "ch": 3
   },
   {
    "no": 7,
@@ -1351,21 +1400,29 @@
      "label": "(a)",
      "marks": "3%",
      "zh": "求此圆的半径与圆的一般式；",
-     "en": "find the radius and the general equation of the circle;"
+     "en": "find the radius and the general equation of the circle;",
+     "ch": 16,
+     "sec": "16.2"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "求该切线的切点 $A$ 的坐标；",
-     "en": "find the coordinates of the point of contact $A$;"
+     "en": "find the coordinates of the point of contact $A$;",
+     "ch": 16,
+     "sec": "16.2"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "若圆外有一点 $B$，切点 $A$ 内分直线 $BC$ 成 $3:2$，求点 $B$ 的坐标。",
-     "en": "if $A$ divides $BC$ internally in the ratio $3:2$ for a point $B$ outside the circle, find $B$."
+     "en": "if $A$ divides $BC$ internally in the ratio $3:2$ for a point $B$ outside the circle, find $B$.",
+     "ch": 16,
+     "sec": "16.2"
     }
-   ]
+   ],
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 9,
@@ -1418,15 +1475,21 @@
      "label": "(a)",
      "marks": "6%",
      "zh": "试将 $1+\\cos x\\cot x=5\\sin x$ 化为 $6\\sin^{2}x-\\sin x-1=0$。据此，解 $1+\\cos x\\cot x=5\\sin x$，其中 $0^{\\circ}\\le x\\le180^{\\circ}$。",
-     "en": "Show that $1+\\cos x\\cot x=5\\sin x$ can be written as $6\\sin^{2}x-\\sin x-1=0$, and hence solve it for $0^{\\circ}\\le x\\le180^{\\circ}$."
+     "en": "Show that $1+\\cos x\\cot x=5\\sin x$ can be written as $6\\sin^{2}x-\\sin x-1=0$, and hence solve it for $0^{\\circ}\\le x\\le180^{\\circ}$.",
+     "ch": 11,
+     "sec": "11.4"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "已知 $\\cos(\\alpha+\\beta)=\\dfrac15$ 及 $\\cos(\\alpha-\\beta)=\\dfrac35$，求 $\\tan\\alpha\\tan\\beta$ 的值。",
-     "en": "Given $\\cos(\\alpha+\\beta)=\\dfrac15$ and $\\cos(\\alpha-\\beta)=\\dfrac35$, find $\\tan\\alpha\\tan\\beta$."
+     "en": "Given $\\cos(\\alpha+\\beta)=\\dfrac15$ and $\\cos(\\alpha-\\beta)=\\dfrac35$, find $\\tan\\alpha\\tan\\beta$.",
+     "ch": 11,
+     "sec": "11.4"
     }
-   ]
+   ],
+   "ch": 11,
+   "sec": "11.4"
   },
   {
    "no": 10,
@@ -1598,27 +1661,32 @@
      "label": "(a)(i)",
      "marks": "3%",
      "zh": "求半径为 $20$ cm 时该球半径的变率；",
-     "en": "find the rate of change of the radius when $r=20$ cm;"
+     "en": "find the rate of change of the radius when $r=20$ cm;",
+     "ch": 21
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "zh": "若半径自 $20$ cm 减至 $19.8$ cm，以微积分法求体积的近似减量。（答案以 $\\pi$ 表示）",
-     "en": "if the radius drops from $20$ cm to $19.8$ cm, use calculus to approximate the decrease in volume (in terms of $\\pi$)."
+     "en": "if the radius drops from $20$ cm to $19.8$ cm, use calculus to approximate the decrease in volume (in terms of $\\pi$).",
+     "ch": 21
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "zh": "求 $\\lim\\limits_{x\\to0}\\tan x$；",
-     "en": "find $\\lim\\limits_{x\\to0}\\tan x$;"
+     "en": "find $\\lim\\limits_{x\\to0}\\tan x$;",
+     "ch": 21
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "zh": "求 $\\lim\\limits_{x\\to\\infty}\\left(\\dfrac{x+3}{x}\\right)^{2x}$。",
-     "en": "find $\\lim\\limits_{x\\to\\infty}\\left(\\dfrac{x+3}{x}\\right)^{2x}$."
+     "en": "find $\\lim\\limits_{x\\to\\infty}\\left(\\dfrac{x+3}{x}\\right)^{2x}$.",
+     "ch": 21
     }
-   ]
+   ],
+   "ch": 21
   },
   {
    "no": 12,
@@ -1665,19 +1733,22 @@
      "label": "(a)(i)",
      "marks": "3%",
      "zh": "求 $\\dfrac{dy}{dx}$；",
-     "en": "find $\\dfrac{dy}{dx}$;"
+     "en": "find $\\dfrac{dy}{dx}$;",
+     "ch": 22
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "zh": "求曲线方程式。",
-     "en": "find the equation of the curve."
+     "en": "find the equation of the curve.",
+     "ch": 22
     },
     {
      "label": "(b)",
      "marks": "4%",
      "zh": "图 3 所示曲线 $x^{2}+y^{2}=25$ 与直线 $y=2$ 所围成的区域。求阴影部分绕 $y$ 轴旋转 $180^{\\circ}$ 所形成的旋转体的体积。（答案以 $\\pi$ 表示）",
-     "en": "The shaded region in Figure 3 is bounded by $x^{2}+y^{2}=25$ and the line $y=2$. Find the volume of the solid formed when it is rotated $180^{\\circ}$ about the $y$-axis (in terms of $\\pi$)."
+     "en": "The shaded region in Figure 3 is bounded by $x^{2}+y^{2}=25$ and the line $y=2$. Find the volume of the solid formed when it is rotated $180^{\\circ}$ about the $y$-axis (in terms of $\\pi$).",
+     "ch": 22
     }
    ],
    "figure": {
@@ -1685,7 +1756,8 @@
     "alt": "半圆与直线 y=2 所围的阴影区域",
     "caption": "图 3",
     "captionEn": "Figure 3"
-   }
+   },
+   "ch": 22
   }
  ]
 }

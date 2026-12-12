@@ -41,7 +41,8 @@
      "textEn": "$\\boxed{\\text{A}}$."
     }
    ],
-   "hintEn": "Think first about what a logarithm's argument must satisfy: it must be positive, and the denominator cannot be zero. Treat $\\dfrac{x^{2}-9}{x}$ as a single expression, put it over a common denominator, and watch how the signs of $x^{2}-9$ and $x$ change."
+   "hintEn": "Think first about what a logarithm's argument must satisfy: it must be positive, and the denominator cannot be zero. Treat $\\dfrac{x^{2}-9}{x}$ as a single expression, put it over a common denominator, and watch how the signs of $x^{2}-9$ and $x$ change.",
+   "ch": 12
   },
   {
    "no": 2,
@@ -81,7 +82,8 @@
      "textEn": "$\\boxed{8x^{2}+15x+8=0}$ (C)."
     }
    ],
-   "hintEn": "You do not need to find $\\alpha$ and $\\beta$. Use the sum and product of roots to write down $\\alpha+\\beta$ and $\\alpha\\beta$, then put $\\dfrac{\\alpha}{\\beta}+\\dfrac{\\beta}{\\alpha}$ over a common denominator so that only those two quantities appear."
+   "hintEn": "You do not need to find $\\alpha$ and $\\beta$. Use the sum and product of roots to write down $\\alpha+\\beta$ and $\\alpha\\beta$, then put $\\dfrac{\\alpha}{\\beta}+\\dfrac{\\beta}{\\alpha}$ over a common denominator so that only those two quantities appear.",
+   "ch": 2
   },
   {
    "no": 3,
@@ -121,7 +123,9 @@
      "textEn": "$p+q=\\boxed{0}$ (A)."
     }
    ],
-   "hintEn": "Let the quotient be $3x+a$ (its leading term must produce $3x^{3}$), multiply out by $x^{2}-x+1$ and compare term by term with $3x^{3}-4x^{2}+px-q$. The remainder is already given; for the $x$-term remember to add the quotient's contribution and the remainder's together."
+   "hintEn": "Let the quotient be $3x+a$ (its leading term must produce $3x^{3}$), multiply out by $x^{2}-x+1$ and compare term by term with $3x^{3}-4x^{2}+px-q$. The remainder is already given; for the $x$-term remember to add the quotient's contribution and the remainder's together.",
+   "ch": 3,
+   "sec": "3.2"
   },
   {
    "no": 4,
@@ -169,7 +173,8 @@
     }
    ],
    "hintEn": "Turn every radical into an index: $\\sqrt{y^{3}}=y^{3/2}$ and $\\sqrt{\\sqrt{y^{3}}}=y^{3/4}$. The numerator multiplies two radicals, so the indices add; then divide by the denominator.",
-   "issueEn": "In the scan it is unclear how far the radicals extend (whether the second term of the numerator is √(x·√y³) or √(xy·√(x√y³))). The two readings give $x\\sqrt y$ and $xy$, and neither matches the options. The student marked C. The original paper or the teacher needs to be consulted."
+   "issueEn": "In the scan it is unclear how far the radicals extend (whether the second term of the numerator is √(x·√y³) or √(xy·√(x√y³))). The two readings give $x\\sqrt y$ and $xy$, and neither matches the options. The student marked C. The original paper or the teacher needs to be consulted.",
+   "ch": 12
   },
   {
    "no": 5,
@@ -215,7 +220,9 @@
      "textEn": "$a_{2}=a+d=15-2=\\boxed{13}$, i.e. (B)."
     }
    ],
-   "hintEn": "Write $a_{2}$, $a_{5}$, $a_{3}$, $a_{9}$ each as $a$ plus a multiple of $d$; that gives two linear equations in two unknowns. Or subtract one equation from the other and see whether $d$ drops out directly."
+   "hintEn": "Write $a_{2}$, $a_{5}$, $a_{3}$, $a_{9}$ each as $a$ plus a multiple of $d$; that gives two linear equations in two unknowns. Or subtract one equation from the other and see whether $d$ drops out directly.",
+   "ch": 13,
+   "sec": "13.2"
   },
   {
    "no": 6,
@@ -255,7 +262,8 @@
      "textEn": "$\\boxed{\\text{D}}$; the sign comes from the odd power."
     }
    ],
-   "hintEn": "The expansion of a sixth power has $7$ terms and the middle one is the $4$th, i.e. $r=3$. Watch the minus sign in the general term: $\\left(-\\dfrac{1}{x}\\right)^{3}$ is negative."
+   "hintEn": "The expansion of a sixth power has $7$ terms and the middle one is the $4$th, i.e. $r=3$. Watch the minus sign in the general term: $\\left(-\\dfrac{1}{x}\\right)^{3}$ is negative.",
+   "ch": 20
   },
   {
    "no": 7,
@@ -295,7 +303,8 @@
      "textEn": "Hence $\\dfrac{505}{3}+10=\\dfrac{505+30}{3}=\\dfrac{535}{3}$, i.e. $\\boxed{\\dfrac{535}{3}}$ (D)."
     }
    ],
-   "hintEn": "Split the sum into $\\dfrac13\\sum n^{2}$ and $\\sum 1$. For the sum of squares use $\\dfrac{n(n+1)(2n+1)}{6}$, but note the lower limit is $n=2$, not $1$."
+   "hintEn": "Split the sum into $\\dfrac13\\sum n^{2}$ and $\\sum 1$. For the sum of squares use $\\dfrac{n(n+1)(2n+1)}{6}$, but note the lower limit is $n=2$, not $1$.",
+   "ch": 13
   },
   {
    "no": 8,
@@ -341,7 +350,8 @@
      "textEn": "$\\boxed{\\text{B}}$; $-3$ excluded, $\\dfrac92$ included."
     }
    ],
-   "hintEn": "Do not multiply both sides by $x(x+3)$ — you do not know its sign. Move everything to one side, combine into a single fraction, then use a sign chart on the number line."
+   "hintEn": "Do not multiply both sides by $x(x+3)$ — you do not know its sign. Move everything to one side, combine into a single fraction, then use a sign chart on the number line.",
+   "ch": 6
   },
   {
    "no": 9,
@@ -381,7 +391,8 @@
      "textEn": "$\\boxed{1}$ (C)."
     }
    ],
-   "hintEn": "Expanding along the first row is cheapest: $1\\cdot\\begin{vmatrix}-1&1\\\\p&q\\end{vmatrix}-0+(-2)\\cdot\\begin{vmatrix}-2&-1\\\\3&p\\end{vmatrix}$. Once expanded the combination $3p-q$ appears — exactly what the question gives you."
+   "hintEn": "Expanding along the first row is cheapest: $1\\cdot\\begin{vmatrix}-1&1\\\\p&q\\end{vmatrix}-0+(-2)\\cdot\\begin{vmatrix}-2&-1\\\\3&p\\end{vmatrix}$. Once expanded the combination $3p-q$ appears — exactly what the question gives you.",
+   "ch": 14
   },
   {
    "no": 10,
@@ -427,7 +438,9 @@
      "textEn": "$=\\boxed{130.82^{\\circ}}$ (C). The only trap here is that the $20\\text{ cm}$ belongs to the major arc, not to the whole circumference."
     }
    ],
-   "hintEn": "Note that the $20\\text{ cm}$ is the major arc. The whole circumference is $2\\pi(5)\\approx31.4\\text{ cm}$, so the major arc subtends more than $180^{\\circ}$, while the $\\theta$ in the figure sits on the minor-arc side."
+   "hintEn": "Note that the $20\\text{ cm}$ is the major arc. The whole circumference is $2\\pi(5)\\approx31.4\\text{ cm}$, so the major arc subtends more than $180^{\\circ}$, while the $\\theta$ in the figure sits on the minor-arc side.",
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 11,
@@ -473,7 +486,9 @@
      "textEn": "$\\boxed{\\dfrac{1+k^{2}}{k^{2}}}$ (D)."
     }
    ],
-   "hintEn": "Simplify $\\sec^{2}(\\pi-x)$ first: $\\sec(\\pi-x)=-\\sec x$, and squaring removes the minus sign, so it equals $\\sec^{2}x$. Then use $1+\\tan^{2}x=\\sec^{2}x$ together with $\\tan x=\\dfrac{1}{\\cot x}$."
+   "hintEn": "Simplify $\\sec^{2}(\\pi-x)$ first: $\\sec(\\pi-x)=-\\sec x$, and squaring removes the minus sign, so it equals $\\sec^{2}x$. Then use $1+\\tan^{2}x=\\sec^{2}x$ together with $\\tan x=\\dfrac{1}{\\cot x}$.",
+   "ch": 11,
+   "sec": "11.1"
   },
   {
    "no": 12,
@@ -513,7 +528,8 @@
      "textEn": "$\\theta\\approx\\boxed{20.74^{\\circ}}$ (A)."
     }
    ],
-   "hintEn": "The smallest angle faces the shortest side. The sides are $2$, $3$ and $4.5$, so the angle opposite $2$ is the smallest; substitute into the cosine rule."
+   "hintEn": "The smallest angle faces the shortest side. The sides are $2$, $3$ and $4.5$, so the angle opposite $2$ is the smallest; substitute into the cosine rule.",
+   "ch": 10
   },
   {
    "no": 13,
@@ -559,7 +575,9 @@
      "textEn": "$b=68$ (D)."
     }
    ],
-   "hintEn": "Arc length between two points on the equator is $s=R\\Delta\\lambda$, with $\\Delta\\lambda$ in radians. Take $R\\approx6371\\text{ km}$, find the difference in longitude, then decide whether $b$ is larger or smaller than $35$."
+   "hintEn": "Arc length between two points on the equator is $s=R\\Delta\\lambda$, with $\\Delta\\lambda$ in radians. Take $R\\approx6371\\text{ km}$, find the difference in longitude, then decide whether $b$ is larger or smaller than $35$.",
+   "ch": 10,
+   "sec": "10.4"
   },
   {
    "no": 14,
@@ -599,7 +617,8 @@
      "textEn": "With $20$ balls in total, $P(\\text{red})=\\dfrac{8}{20}=\\boxed{0.4}$ (A)."
     }
    ],
-   "hintEn": "Start from the probability of not drawing green: red plus yellow, $8+n$ balls out of $13+n$. Once $n$ is found, the probability of red is $\\dfrac{8}{13+n}$."
+   "hintEn": "Start from the probability of not drawing green: red plus yellow, $8+n$ balls out of $13+n$. Once $n$ is found, the probability of red is $\\dfrac{8}{13+n}$.",
+   "ch": 26
   },
   {
    "no": 15,
@@ -645,7 +664,8 @@
      "textEn": "$\\boxed{\\text{B}}$; A is the s.d. itself."
     }
    ],
-   "hintEn": "The coefficient of variation is $\\dfrac{\\sigma}{\\bar x}$, so find the standard deviation $\\sigma$ first. The question asks for the variance, so remember to square it."
+   "hintEn": "The coefficient of variation is $\\dfrac{\\sigma}{\\bar x}$, so find the standard deviation $\\sigma$ first. The question asks for the variance, so remember to square it.",
+   "ch": 25
   },
   {
    "no": 16,
@@ -685,7 +705,9 @@
      "textEn": "$PT\\approx2.94$ (B)."
     }
    ],
-   "hintEn": "Tangent length formula: $PT^{2}=d^{2}-r^{2}$, where $d$ is the distance from $P$ to the centre. Divide the circle's equation by $3$ to reach standard form, then read off the centre and radius."
+   "hintEn": "Tangent length formula: $PT^{2}=d^{2}-r^{2}$, where $d$ is the distance from $P$ to the centre. Divide the circle's equation by $3$ to reach standard form, then read off the centre and radius.",
+   "ch": 16,
+   "sec": "16.4"
   },
   {
    "no": 17,
@@ -731,7 +753,8 @@
      "textEn": "$\\boxed{\\tfrac75}$ (D)."
     }
    ],
-   "hintEn": "Use the standard limit $\\lim\\limits_{u\\to0}\\dfrac{\\sin u}{u}=1$. Build the $5x$ in the denominator: $\\dfrac{7x}{\\sin5x}=\\dfrac75\\cdot\\dfrac{5x}{\\sin5x}$."
+   "hintEn": "Use the standard limit $\\lim\\limits_{u\\to0}\\dfrac{\\sin u}{u}=1$. Build the $5x$ in the denominator: $\\dfrac{7x}{\\sin5x}=\\dfrac75\\cdot\\dfrac{5x}{\\sin5x}$.",
+   "ch": 21
   },
   {
    "no": 18,
@@ -777,7 +800,8 @@
      "textEn": "$\\boxed{\\text{C}}$ — $y''=0$ is only necessary."
     }
    ],
-   "hintEn": "Expand to $y=2x^{6}-5x^{4}$ first, then differentiate twice and factorise. A point of inflexion needs a change of sign in the second derivative, not merely a zero."
+   "hintEn": "Expand to $y=2x^{6}-5x^{4}$ first, then differentiate twice and factorise. A point of inflexion needs a change of sign in the second derivative, not merely a zero.",
+   "ch": 28
   },
   {
    "no": 19,
@@ -823,7 +847,8 @@
      "textEn": "$y=x^{3}-2x^{2}+5x-7$, i.e. (D)."
     }
    ],
-   "hintEn": "Integrate $\\dfrac{dy}{dx}$ to get the general $y$, then substitute $(2,3)$ to fix the constant."
+   "hintEn": "Integrate $\\dfrac{dy}{dx}$ to get the general $y$, then substitute $(2,3)$ to fix the constant.",
+   "ch": 23
   },
   {
    "no": 20,
@@ -869,7 +894,8 @@
      "textEn": "$\\boxed{\\dfrac12x+\\dfrac{\\sin8x}{16}+C}$ (C)."
     }
    ],
-   "hintEn": "$\\cos^{2}\\theta$ cannot be integrated directly. Reduce the power first with $\\cos^{2}\\theta=\\dfrac{1+\\cos2\\theta}{2}$, where here $\\theta=4x$."
+   "hintEn": "$\\cos^{2}\\theta$ cannot be integrated directly. Reduce the power first with $\\cos^{2}\\theta=\\dfrac{1+\\cos2\\theta}{2}$, where here $\\theta=4x$.",
+   "ch": 9
   },
   {
    "no": 21,
@@ -904,7 +930,9 @@
      "labelEn": "Answer"
     }
    ],
-   "hintEn": "The same bracket appears twice — that is the signal for a substitution. What you get is a quadratic, so resist expanding it into a quartic."
+   "hintEn": "The same bracket appears twice — that is the signal for a substitution. What you get is a quadratic, so resist expanding it into a quartic.",
+   "ch": 23,
+   "sec": "23.3"
   },
   {
    "no": 22,
@@ -923,13 +951,15 @@
      "label": "(a)",
      "marks": "2%",
      "en": "Find $VO$.",
-     "zh": "求 $VO$。"
+     "zh": "求 $VO$。",
+     "ch": 18
     },
     {
      "label": "(b)",
      "marks": "2%",
      "en": "Find the angle between the plane $VAB$ and the plane $ABCD$.",
-     "zh": "求平面 $VAB$ 与平面 $ABCD$ 的夹角。"
+     "zh": "求平面 $VAB$ 与平面 $ABCD$ 的夹角。",
+     "ch": 18
     }
    ],
    "hint": "侧面是边长 4 的等边三角形，所以棱 $VA=4$。先在对角线的一半上做文章；(b) 要找一个同时垂直于两平面交线 $AB$ 的线段，把它画出来。",
@@ -959,7 +989,8 @@
     "caption": "图 1 · 原卷 p.4",
     "captionEn": "Figure 1 · original p.4"
    },
-   "hintEn": "Every slant face is an equilateral triangle of side $4$, so the slant edge $VA=4$. Start from half the base diagonal; for (b) look for a segment perpendicular to the common line $AB$ of the two planes and draw it."
+   "hintEn": "Every slant face is an equilateral triangle of side $4$, so the slant edge $VA=4$. Start from half the base diagonal; for (b) look for a segment perpendicular to the common line $AB$ of the two planes and draw it.",
+   "ch": 18
   },
   {
    "no": 23,
@@ -994,7 +1025,9 @@
      "labelEn": "Answer"
     }
    ],
-   "hintEn": "A perpendicular bisector needs two things: it passes through the midpoint, and its gradient times that of $AB$ equals $-1$."
+   "hintEn": "A perpendicular bisector needs two things: it passes through the midpoint, and its gradient times that of $AB$ equals $-1$.",
+   "ch": 1,
+   "sec": "1.5"
   },
   {
    "no": 24,
@@ -1035,13 +1068,15 @@
      "label": "(a)",
      "marks": "2%",
      "en": "Find the mode.",
-     "zh": "求众数。"
+     "zh": "求众数。",
+     "ch": 25
     },
     {
      "label": "(b)",
      "marks": "2%",
      "en": "Find the median.",
-     "zh": "求中位数。"
+     "zh": "求中位数。",
+     "ch": 25
     }
    ],
    "hint": "两组数据都是分组数据，不能直接指着某一组说「就是它」。众数用最高频那一组的组内插值公式；中位数先累计到第 20 个数据落在哪一组。",
@@ -1071,7 +1106,8 @@
      "textEn": "Mode $\\approx63.94$; median $\\approx63.67$. (Starting from the lower class limit $60$ would give $64.44$ and $64.17$, which is inconsistent with class boundaries.)"
     }
    ],
-   "hintEn": "Both answers come from grouped data, so you cannot simply point at a class. For the mode use the interpolation formula inside the modal class; for the median find first the class containing the $20$th value."
+   "hintEn": "Both answers come from grouped data, so you cannot simply point at a class. For the mode use the interpolation formula inside the modal class; for the median find first the class containing the $20$th value.",
+   "ch": 25
   },
   {
    "no": 25,
@@ -1106,7 +1142,9 @@
      "labelEn": "Answer"
     }
    ],
-   "hintEn": "$y$ is a function of $x$, so each product needs the product rule and neither factor may lose its $\\dfrac{dy}{dx}$. Substitute the point to get the gradient, then notice what kind of gradient it is."
+   "hintEn": "$y$ is a function of $x$, so each product needs the product rule and neither factor may lose its $\\dfrac{dy}{dx}$. Substitute the point to get the gradient, then notice what kind of gradient it is.",
+   "ch": 28,
+   "sec": "28.1"
   },
   {
    "no": 26,
@@ -1125,25 +1163,29 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Solve the equation $\\sqrt{2x-1}+\\sqrt{x+3}=3$.",
-     "zh": "解方程 $\\sqrt{2x-1}+\\sqrt{x+3}=3$。"
+     "zh": "解方程 $\\sqrt{2x-1}+\\sqrt{x+3}=3$。",
+     "ch": 12
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Solve the equation $2\\log_{4}x-3\\log_{x}4=5$.",
-     "zh": "解方程 $2\\log_{4}x-3\\log_{x}4=5$。"
+     "zh": "解方程 $2\\log_{4}x-3\\log_{x}4=5$。",
+     "ch": 12
     },
     {
      "label": "(c)(i)",
      "marks": "1%",
      "en": "Given $f(x)=\\dfrac{2x+3}{2x-3}$, $x\\in R$, $x\\neq\\dfrac{3}{2}$, state the range of $f(x)$.",
-     "zh": "已知 $f(x)=\\dfrac{2x+3}{2x-3}$，$x\\in R$，$x\\neq\\dfrac{3}{2}$，写出 $f(x)$ 的值域。"
+     "zh": "已知 $f(x)=\\dfrac{2x+3}{2x-3}$，$x\\in R$，$x\\neq\\dfrac{3}{2}$，写出 $f(x)$ 的值域。",
+     "ch": 12
     },
     {
      "label": "(c)(ii)",
      "marks": "2%",
      "en": "Find $f^{-1}(x)$.",
-     "zh": "求 $f^{-1}(x)$。"
+     "zh": "求 $f^{-1}(x)$。",
+     "ch": 12
     }
    ],
    "hint": "(a) 移项后只留一个根号再平方，平方完一定要回代检验（会产生增根）。(b) 两个对数互为倒数，设 $t=\\log_{4}x$ 就变成一元二次。(c) 先把分子凑成分母的倍数，值域一眼可见。",
@@ -1179,7 +1221,8 @@
      "labelEn": "Answer"
     }
    ],
-   "hintEn": "(a) Isolate a single square root before squaring, and always substitute back — extraneous roots appear. (b) The two logarithms are reciprocals, so put $t=\\log_{4}x$ and it becomes a quadratic. (c) Rewrite the numerator as a multiple of the denominator and the range is immediate."
+   "hintEn": "(a) Isolate a single square root before squaring, and always substitute back — extraneous roots appear. (b) The two logarithms are reciprocals, so put $t=\\log_{4}x$ and it becomes a quadratic. (c) Rewrite the numerator as a multiple of the denominator and the range is immediate.",
+   "ch": 12
   },
   {
    "no": 27,
@@ -1198,19 +1241,25 @@
      "label": "(a)",
      "marks": "4%",
      "en": "At the beginning of each year, a man deposits RM3000 into his bank account. The annual interest rate is $3\\%$ and interest is compounded annually. Find the total amount of the deposit and interest in the account after ten years.",
-     "zh": "每年年初，某人存入 RM3000。年利率 $3\\%$，按年复利。求十年后账户内的本息总额。"
+     "zh": "每年年初，某人存入 RM3000。年利率 $3\\%$，按年复利。求十年后账户内的本息总额。",
+     "ch": 6,
+     "sec": "6.6"
     },
     {
      "label": "(b)(i)",
      "marks": "3%",
      "en": "On a graph paper, draw the feasible region $R$ defined by $x+3y\\geq3$, $x-4y+4\\geq0$, $2x-y-6\\leq0$.",
-     "zh": "在方格纸上画出不等式组 $x+3y\\geq3$、$x-4y+4\\geq0$、$2x-y-6\\leq0$ 所定义的可容区域 $R$。"
+     "zh": "在方格纸上画出不等式组 $x+3y\\geq3$、$x-4y+4\\geq0$、$2x-y-6\\leq0$ 所定义的可容区域 $R$。",
+     "ch": 6,
+     "sec": "6.6"
     },
     {
      "label": "(b)(ii)",
      "marks": "3%",
      "en": "Use the graphical method to find the point in $R$ that gives a minimum value of $z=x-y$, and find that minimum value.",
-     "zh": "用图解法求区域 $R$ 内使 $z=x-y$ 取最小值的点，并求该最小值。"
+     "zh": "用图解法求区域 $R$ 内使 $z=x-y$ 取最小值的点，并求该最小值。",
+     "ch": 6,
+     "sec": "6.6"
     }
    ],
    "hint": "(a) 是「年初存」，所以每一笔都多滚一年——比普通年金多乘一个 $(1.03)$。(b)(ii) 不用真的画得很准：把三条边界两两求交点，代 $z$ 比较即可。",
@@ -1240,7 +1289,9 @@
      "labelEn": "Answer"
     }
    ],
-   "hintEn": "(a) Deposits are made at the start of each year, so every deposit earns one extra year — one more factor of $1.03$ than an ordinary annuity. (b)(ii) The sketch need not be accurate: find the three pairwise intersections and compare $z$ there."
+   "hintEn": "(a) Deposits are made at the start of each year, so every deposit earns one extra year — one more factor of $1.03$ than an ordinary annuity. (b)(ii) The sketch need not be accurate: find the three pairwise intersections and compare $z$ there.",
+   "ch": 6,
+   "sec": "6.6"
   },
   {
    "no": 28,
@@ -1259,19 +1310,22 @@
      "label": "(a)(i)",
      "marks": "3%",
      "en": "In $\\triangle ABC$, $a=4.8$, $b=3.6$, $c=6$. Find $\\angle A$ (correct to $0.01^{\\circ}$).",
-     "zh": "在 $\\triangle ABC$ 中，$a=4.8$、$b=3.6$、$c=6$，求 $\\angle A$（准确到 $0.01^{\\circ}$）。"
+     "zh": "在 $\\triangle ABC$ 中，$a=4.8$、$b=3.6$、$c=6$，求 $\\angle A$（准确到 $0.01^{\\circ}$）。",
+     "ch": 10
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "en": "Find the area of $\\triangle ABC$.",
-     "zh": "求 $\\triangle ABC$ 的面积。"
+     "zh": "求 $\\triangle ABC$ 的面积。",
+     "ch": 10
     },
     {
      "label": "(b)",
      "marks": "5%",
      "en": "Express $\\cos x+\\sqrt{3}\\sin x$ in the form $R\\cos(x-\\alpha)$, where $R>0$, $0^{\\circ}<\\alpha<90^{\\circ}$. Hence solve $\\cos x+\\sqrt{3}\\sin x=1$, $0^{\\circ}<x<360^{\\circ}$.",
-     "zh": "把 $\\cos x+\\sqrt{3}\\sin x$ 表成 $R\\cos(x-\\alpha)$ 的形式（$R>0$，$0^{\\circ}<\\alpha<90^{\\circ}$）。由此解方程 $\\cos x+\\sqrt{3}\\sin x=1$，$0^{\\circ}<x<360^{\\circ}$。"
+     "zh": "把 $\\cos x+\\sqrt{3}\\sin x$ 表成 $R\\cos(x-\\alpha)$ 的形式（$R>0$，$0^{\\circ}<\\alpha<90^{\\circ}$）。由此解方程 $\\cos x+\\sqrt{3}\\sin x=1$，$0^{\\circ}<x<360^{\\circ}$。",
+     "ch": 10
     }
    ],
    "hint": "(a) 给了三边就先想余弦定理；求面积时用 $\\dfrac{1}{2}bc\\sin A$ 比海伦公式快。(b) 展开 $R\\cos(x-\\alpha)$ 与左边逐项比对，$R=\\sqrt{1+3}$。",
@@ -1301,7 +1355,8 @@
      "labelEn": "Answer"
     }
    ],
-   "hintEn": "(a) With three sides given, reach for the cosine rule; for the area, $\\dfrac12bc\\sin A$ is faster than Heron. (b) Expand $R\\cos(x-\\alpha)$ and match coefficients with the left side; $R=\\sqrt{1+3}$."
+   "hintEn": "(a) With three sides given, reach for the cosine rule; for the area, $\\dfrac12bc\\sin A$ is faster than Heron. (b) Expand $R\\cos(x-\\alpha)$ and match coefficients with the left side; $R=\\sqrt{1+3}$.",
+   "ch": 10
   },
   {
    "no": 29,
@@ -1393,31 +1448,41 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Find the equation of the circle passing through $A(-4,1)$ and $B(0,-3)$ with its centre on the $x$-axis.",
-     "zh": "求经过 $A(-4,1)$、$B(0,-3)$ 且圆心在 $x$ 轴上的圆方程。"
+     "zh": "求经过 $A(-4,1)$、$B(0,-3)$ 且圆心在 $x$ 轴上的圆方程。",
+     "ch": 16,
+     "sec": "16.2"
     },
     {
      "label": "(b)",
      "marks": "6%",
      "en": "The equation of a circle is $x^{2}+y^{2}-8x+6y-11=0$.",
-     "zh": "已知圆方程 $x^{2}+y^{2}-8x+6y-11=0$。"
+     "zh": "已知圆方程 $x^{2}+y^{2}-8x+6y-11=0$。",
+     "ch": 16,
+     "sec": "16.2"
     },
     {
      "label": "(b)(i)",
      "marks": "2%",
      "en": "Find the radius and the centre.",
-     "zh": "求半径与圆心。"
+     "zh": "求半径与圆心。",
+     "ch": 16,
+     "sec": "16.2"
     },
     {
      "label": "(b)(ii)",
      "marks": "2%",
      "en": "Find the longest and shortest distances from $A(-4,2)$ to the circle.",
-     "zh": "求点 $A(-4,2)$ 到圆的最远距离与最近距离。"
+     "zh": "求点 $A(-4,2)$ 到圆的最远距离与最近距离。",
+     "ch": 16,
+     "sec": "16.2"
     },
     {
      "label": "(b)(iii)",
      "marks": "2%",
      "en": "If the line $3x-4y+k=0$ is tangent to the circle, find $k$.",
-     "zh": "若直线 $3x-4y+k=0$ 与圆相切，求 $k$。"
+     "zh": "若直线 $3x-4y+k=0$ 与圆相切，求 $k$。",
+     "ch": 16,
+     "sec": "16.2"
     }
    ],
    "hint": "(a) 设圆心为 $(h,0)$，用「到两定点距离相等」立方程，$h^{2}$ 会相消。(b)(ii) 最远、最近都在「圆心到 $A$ 的连线」上，加、减半径即可。(b)(iii) 相切 = 圆心到直线距离等于半径，记得绝对值有正负两支。",
@@ -1453,7 +1518,9 @@
      "labelEn": "Answer"
     }
    ],
-   "hintEn": "(a) Let the centre be $(h,0)$ and use 'equidistant from the two given points'; the $h^{2}$ cancels. (b)(ii) The farthest and nearest points lie on the line from the centre through $A$: add and subtract the radius. (b)(iii) Tangency means the distance from the centre to the line equals the radius; the absolute value gives two branches."
+   "hintEn": "(a) Let the centre be $(h,0)$ and use 'equidistant from the two given points'; the $h^{2}$ cancels. (b)(ii) The farthest and nearest points lie on the line from the centre through $A$: add and subtract the radius. (b)(iii) Tangency means the distance from the centre to the line equals the radius; the absolute value gives two branches.",
+   "ch": 16,
+   "sec": "16.2"
   },
   {
    "no": 31,
@@ -1472,19 +1539,22 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Given $f(x)=3x^{2}e^{3x}$, on which intervals is $f(x)$ increasing, and on which is it decreasing?",
-     "zh": "已知 $f(x)=3x^{2}e^{3x}$，求 $f(x)$ 递增与递减的区间。"
+     "zh": "已知 $f(x)=3x^{2}e^{3x}$，求 $f(x)$ 递增与递减的区间。",
+     "ch": 22
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "The radius of a spherical balloon increases at $0.015\\text{ cm/min}$. Find the rate of change of the volume when the radius is $8\\text{ cm}$.",
-     "zh": "球形气球的半径以 $0.015\\text{ cm/min}$ 增加。求半径 $8\\text{ cm}$ 时体积的变化率。"
+     "zh": "球形气球的半径以 $0.015\\text{ cm/min}$ 增加。求半径 $8\\text{ cm}$ 时体积的变化率。",
+     "ch": 22
     },
     {
      "label": "(c)",
      "marks": "3%",
      "en": "If $y=\\dfrac{1}{\\sqrt{x}}$, find $\\dfrac{dy}{dx}$. Hence find the approximate value of $\\dfrac{1}{\\sqrt{99.4}}$ (4 decimal places).",
-     "zh": "若 $y=\\dfrac{1}{\\sqrt{x}}$，求 $\\dfrac{dy}{dx}$。由此求 $\\dfrac{1}{\\sqrt{99.4}}$ 的近似值（四位小数）。"
+     "zh": "若 $y=\\dfrac{1}{\\sqrt{x}}$，求 $\\dfrac{dy}{dx}$。由此求 $\\dfrac{1}{\\sqrt{99.4}}$ 的近似值（四位小数）。",
+     "ch": 22
     }
    ],
    "hint": "(a) 求导后一定提取公因式，$3xe^{3x}(2+3x)$ 的符号只看 $x(2+3x)$，$e^{3x}$ 永远为正。(b) 链式法则写清 $\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\cdot\\dfrac{dr}{dt}$。(c) 取 $x=100$ 为基准点，$\\delta x=-0.6$。",
@@ -1514,7 +1584,8 @@
      "labelEn": "Answer"
     }
    ],
-   "hintEn": "(a) Always factorise after differentiating; the sign of $3xe^{3x}(2+3x)$ depends only on $x(2+3x)$ since $e^{3x}>0$. (b) Write the chain rule explicitly: $\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\cdot\\dfrac{dr}{dt}$. (c) Use $x=100$ as the base point with $\\delta x=-0.6$."
+   "hintEn": "(a) Always factorise after differentiating; the sign of $3xe^{3x}(2+3x)$ depends only on $x(2+3x)$ since $e^{3x}>0$. (b) Write the chain rule explicitly: $\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\cdot\\dfrac{dr}{dt}$. (c) Use $x=100$ as the base point with $\\delta x=-0.6$.",
+   "ch": 22
   },
   {
    "no": 32,
@@ -1533,13 +1604,15 @@
      "label": "(a)",
      "marks": "5%",
      "en": "Given $y=\\dfrac{2}{x\\ln x}$, find $\\dfrac{dy}{dx}$. Hence find $\\displaystyle\\int_{2}^{4}\\dfrac{\\ln x+1}{(x\\ln x)^{2}}\\,dx$.",
-     "zh": "已知 $y=\\dfrac{2}{x\\ln x}$，求 $\\dfrac{dy}{dx}$。由此求 $\\displaystyle\\int_{2}^{4}\\dfrac{\\ln x+1}{(x\\ln x)^{2}}\\,dx$。"
+     "zh": "已知 $y=\\dfrac{2}{x\\ln x}$，求 $\\dfrac{dy}{dx}$。由此求 $\\displaystyle\\int_{2}^{4}\\dfrac{\\ln x+1}{(x\\ln x)^{2}}\\,dx$。",
+     "ch": 23
     },
     {
      "label": "(b)",
      "marks": "5%",
      "en": "The shaded region in Figure 3 is bounded by the curve $y^{2}=2x$ and the line $x-y=4$. Find the volume of the solid generated when the region rotates about the $y$-axis through $360^{\\circ}$.",
-     "zh": "图 3 中阴影区域由曲线 $y^{2}=2x$ 与直线 $x-y=4$ 围成。求该区域绕 $y$ 轴旋转 $360^{\\circ}$ 所生成的立体体积。"
+     "zh": "图 3 中阴影区域由曲线 $y^{2}=2x$ 与直线 $x-y=4$ 围成。求该区域绕 $y$ 轴旋转 $360^{\\circ}$ 所生成的立体体积。",
+     "ch": 23
     }
    ],
    "hint": "(a) 这是「套好壳」的题：给的函数导数里正好含 $\\dfrac{\\ln x+1}{(x\\ln x)^{2}}$，积出来的答案就是 $-\\dfrac{1}{2}$ 乘原函数在端点的差。(b) 绕 $y$ 轴转，就把两条曲线都写成 $x=f(y)$，沿 $y$ 积分，用 π 乘「右减左」的平方差。",
@@ -1581,7 +1654,8 @@
     "caption": "图 3 · 原卷 p.5",
     "captionEn": "Figure 3 · original p.5"
    },
-   "hintEn": "(a) The question is set up for you: the derivative of the given function already contains $\\dfrac{\\ln x+1}{(x\\ln x)^{2}}$, so the integral is $-\\dfrac12$ times the difference of the function at the two limits. (b) For rotation about the $y$-axis, write both curves as $x=f(y)$, integrate along $y$, and use $\\pi$ times the difference of squares 'right minus left'."
+   "hintEn": "(a) The question is set up for you: the derivative of the given function already contains $\\dfrac{\\ln x+1}{(x\\ln x)^{2}}$, so the integral is $-\\dfrac12$ times the difference of the function at the two limits. (b) For rotation about the $y$-axis, write both curves as $x=f(y)$, integrate along $y$, and use $\\pi$ times the difference of squares 'right minus left'.",
+   "ch": 23
   }
  ]
 }
