@@ -455,7 +455,7 @@ const card = (p) => `
 const FONTLINK = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">`;
 
 const indexHtml = `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>uecmath · UEC Advanced Maths by topic</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
@@ -681,7 +681,7 @@ const paperHtml = (p) => {
   const gallery = p.pagesFiles.map((f, i) => `
       <a href="../${f}" target="_blank" rel="noopener"><img src="../${f}" alt="第 ${i + 1} 页" loading="lazy"><span>p.${i + 1}</span></a>`).join("");
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
@@ -725,7 +725,7 @@ ${LANGJS}
 
 /* ---------- 说明页 ---------- */
 const aboutHtml = `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>About · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
@@ -927,16 +927,16 @@ const CH_CSS = `
 .nq{font-family:var(--mono);font-size:11px;color:var(--accent);background:none;border:1px solid var(--border);border-radius:3px;padding:1px 6px;cursor:pointer;line-height:1.5}
 .nq:hover{border-color:var(--fg);background:var(--sheet)}
 .nmark{position:fixed;background:rgba(255,214,0,.30);border-top:2px solid #f0a800;pointer-events:none;z-index:95;display:none}
-.nlb{position:fixed;inset:0;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.nlb{position:fixed;inset:0;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px;touch-action:none}
 .nlb.on{display:flex}
-.nlb img{max-width:97vw;max-height:86vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5)}
+.nlb img{max-width:97vw;max-height:86vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5);transform-origin:0 0;will-change:transform;touch-action:none}
 .nlb .nbar{margin-top:12px;display:flex;gap:16px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
 .nlb button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .nlb button:hover{border-color:#eee}
-.ncr{position:fixed;inset:0;background:rgba(18,18,16,.9);display:none;z-index:92;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.ncr{position:fixed;inset:0;background:rgba(18,18,16,.9);display:none;z-index:92;flex-direction:column;align-items:center;justify-content:center;padding:18px;touch-action:none}
 .ncr.on{display:flex}
 .ncr .crbox{background:#fff;border-radius:3px;box-shadow:0 8px 40px rgba(0,0,0,.5);overflow:hidden;max-width:97vw}
-.ncr .crimg{background-repeat:no-repeat;background-color:#fff;width:min(860px,94vw)}
+.ncr .crimg{background-repeat:no-repeat;background-color:#fff;width:min(860px,94vw);transform-origin:0 0;will-change:transform;touch-action:none}
 .ncr .crbar{margin-top:12px;display:flex;gap:14px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
 .ncr button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .ncr button:hover{border-color:#eee}
@@ -949,7 +949,7 @@ const CH_CSS = `
 const chHead = (sub, subEn, pre) => header(sub, pre, subEn);
 
 const chaptersIndexHtml = () => `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Chapters · uecmath</title>
 ${FONTLINK}
 <style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
@@ -981,7 +981,7 @@ ${LANGJS}
 
 /* 综合复习页：三份跨章综合卷的笔记，独立成页（页图 notes/mix/） */
 const mixedHtml = () => `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Mixed revision · uecmath</title>
 ${FONTLINK}
 <style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
@@ -1007,7 +1007,7 @@ ${chHead("综合复习", "Mixed revision", "../")}
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
 <div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
 <div class="nmark" id="nmark"></div>
-<script src="../assets/notes.js" defer></script>
+<script src="../assets/notes.js?v=4" defer></script>
 ${LANGJS}
 </body></html>`;
 
@@ -1051,7 +1051,7 @@ const chapterHtml = (c) => {
   </section>` : "";
 
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>CH ${c.no} ${esc(c.en)} · uecmath</title>
 ${FONTLINK}
 <style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
@@ -1073,8 +1073,8 @@ ${chHead(c.zh, c.en, "../")}
     ${nsrc.length ? `<a class="nlink" href="#notes" data-zh="笔记 ${nTotal} 页 →" data-en="Notes, ${nTotal} pages →">笔记 ${nTotal} 页 →</a>` : ""}
   </div>
   <div class="note" data-zh="这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。" data-en="This is a list, not a worksheet: each row jumps to the question on its paper page, where the full stem, hint and worked answer live. Stems here are plain-text previews only.">这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。</div>
-  <div class="chlist">${blocks || '<p class="note">这一章暂时没有题。</p>'}</div>
   ${notesBlock}
+  <div class="chlist">${blocks || '<p class="note">这一章暂时没有题。</p>'}</div>
 </div></main>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
 <div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
@@ -1083,7 +1083,7 @@ ${chHead(c.zh, c.en, "../")}
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
 </script>
-<script src="../assets/notes.js" defer></script>
+<script src="../assets/notes.js?v=4" defer></script>
 ${LANGJS}
 </body></html>`;
 };
@@ -1194,7 +1194,7 @@ const practiceHtml = (c) => {
   });
   const data = JSON.stringify(chData.get(c.no)).replace(/</g, "\\u003c");
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css"><style>${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}</style></head>
@@ -1282,3 +1282,4 @@ if (process.env.ONLY) {
 }
 
 console.log(`built: index.html, about.html, ${papers.length} paper pages, ${CHAPTERS.length} chapter pages, ${rows.length - 1} questions`);
+
