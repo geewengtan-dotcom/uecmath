@@ -39,21 +39,26 @@ a{color:inherit;text-decoration:none}
 .hero h1 .mk{background:var(--hi);padding:0 .1em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .hero p{margin:0;color:var(--body);max-width:44em;font-size:15px}
 ::selection{background:var(--hi);color:var(--ink)}
-.modes{display:grid;gap:12px;margin:26px 0 10px}
-.mode{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:20px 22px;background:var(--card);border:1px solid var(--border);border-radius:4px;box-shadow:3px 3px 0 var(--border);text-decoration:none;color:var(--ink);transition:transform .12s,box-shadow .12s}
-.mode:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
-.mode.primary{background:var(--ink);color:var(--bg);box-shadow:4px 4px 0 var(--hi)}
-.mode.primary:hover{box-shadow:6px 6px 0 var(--hi)}
-.mkick{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--hi);color:var(--ink);padding:1px 6px;margin-bottom:8px}
-.mode h2{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.2;margin:0 0 5px;color:inherit}
+.modes{display:grid;gap:11px;margin:16px 0 0;max-width:860px}
+.mode{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:18px 20px;background:var(--card);border:1px solid var(--border);border-left:3px solid var(--border-strong);border-radius:4px;box-shadow:2px 2px 0 var(--border);text-decoration:none;color:var(--ink);transition:box-shadow .12s,border-color .12s,transform .12s}
+.mode:hover{box-shadow:4px 4px 0 var(--ink);border-left-color:var(--ink);transform:translate(-1px,-1px)}
+.mode.primary{border-left-color:var(--accent);background:var(--sheet)}
+.mode.primary:hover{border-left-color:var(--accent)}
+.mkick{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:var(--hi);color:var(--ink);padding:1px 5px;margin-bottom:7px}
+.mode h2{font-family:var(--serif);font-weight:400;font-size:23px;line-height:1.2;margin:0 0 4px;color:var(--ink)}
 .mode p{margin:0;font-size:13.5px;line-height:1.6;color:var(--body)}
-.mode.primary p{color:#c9c6bd}
-.mode .arrow{font-family:var(--mono);font-size:20px;opacity:.8}
-.mode.off{opacity:.55}
-.recentbar{margin:14px 0 0;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:13.5px;color:var(--muted)}
-.recentbar a{color:var(--accent)}
-.modehead{margin:46px 0 16px}
-.modehead .mh{font-family:var(--serif);font-weight:400;font-size:26px;margin:8px 0 0;color:var(--ink)}
+.mode .arrow{font-family:var(--mono);font-size:18px;color:var(--faint)}
+.mode:hover .arrow{color:var(--ink)}
+.mode.off{opacity:.5;border-left-style:dotted}
+.homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
+.recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
+.recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
+.recentbar .rgo{font-family:var(--mono);font-size:12px;color:var(--accent);text-decoration:none;white-space:nowrap}
+.recentbar .rgo:hover{text-decoration:underline}
+.modehead{margin:44px 0 14px}
+.modehead .mh{font-family:var(--serif);font-weight:400;font-size:24px;margin:7px 0 0;color:var(--ink)}
 .tpdone{width:30px;height:24px;padding:0;display:inline-grid;place-items:center;font-family:var(--mono);font-size:12px;line-height:1;cursor:pointer;background:none}
 .tpdone::after{content:"✓"}
 .tpdone{margin-left:0;opacity:.35;border-style:dashed}
@@ -243,9 +248,9 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 </style></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
-  <a class="brand" href="index.html"><i>μ</i>uecmath<small data-zh="章节" data-en="Chapters">章节</small></a>
+  <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="章节" data-en="Chapters">章节</small></a>
   <div style="display:flex;align-items:center;gap:18px">
-    <nav class="nav"><a href="index.html" data-zh="题库" data-en="Papers">题库</a><a href="chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="about.html" data-zh="说明" data-en="About">说明</a></nav>
+    <nav class="nav"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="../about.html" data-zh="说明" data-en="About">说明</a></nav>
     <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
   </div>
 </div></div>

@@ -113,21 +113,26 @@ a{color:inherit;text-decoration:none}
 .hero h1 .mk{background:var(--hi);padding:0 .1em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .hero p{margin:0;color:var(--body);max-width:44em;font-size:15px}
 ::selection{background:var(--hi);color:var(--ink)}
-.modes{display:grid;gap:12px;margin:26px 0 10px}
-.mode{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:20px 22px;background:var(--card);border:1px solid var(--border);border-radius:4px;box-shadow:3px 3px 0 var(--border);text-decoration:none;color:var(--ink);transition:transform .12s,box-shadow .12s}
-.mode:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
-.mode.primary{background:var(--ink);color:var(--bg);box-shadow:4px 4px 0 var(--hi)}
-.mode.primary:hover{box-shadow:6px 6px 0 var(--hi)}
-.mkick{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--hi);color:var(--ink);padding:1px 6px;margin-bottom:8px}
-.mode h2{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.2;margin:0 0 5px;color:inherit}
+.modes{display:grid;gap:11px;margin:16px 0 0;max-width:860px}
+.mode{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:18px 20px;background:var(--card);border:1px solid var(--border);border-left:3px solid var(--border-strong);border-radius:4px;box-shadow:2px 2px 0 var(--border);text-decoration:none;color:var(--ink);transition:box-shadow .12s,border-color .12s,transform .12s}
+.mode:hover{box-shadow:4px 4px 0 var(--ink);border-left-color:var(--ink);transform:translate(-1px,-1px)}
+.mode.primary{border-left-color:var(--accent);background:var(--sheet)}
+.mode.primary:hover{border-left-color:var(--accent)}
+.mkick{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:var(--hi);color:var(--ink);padding:1px 5px;margin-bottom:7px}
+.mode h2{font-family:var(--serif);font-weight:400;font-size:23px;line-height:1.2;margin:0 0 4px;color:var(--ink)}
 .mode p{margin:0;font-size:13.5px;line-height:1.6;color:var(--body)}
-.mode.primary p{color:#c9c6bd}
-.mode .arrow{font-family:var(--mono);font-size:20px;opacity:.8}
-.mode.off{opacity:.55}
-.recentbar{margin:14px 0 0;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:13.5px;color:var(--muted)}
-.recentbar a{color:var(--accent)}
-.modehead{margin:46px 0 16px}
-.modehead .mh{font-family:var(--serif);font-weight:400;font-size:26px;margin:8px 0 0;color:var(--ink)}
+.mode .arrow{font-family:var(--mono);font-size:18px;color:var(--faint)}
+.mode:hover .arrow{color:var(--ink)}
+.mode.off{opacity:.5;border-left-style:dotted}
+.homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
+.recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
+.recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
+.recentbar .rgo{font-family:var(--mono);font-size:12px;color:var(--accent);text-decoration:none;white-space:nowrap}
+.recentbar .rgo:hover{text-decoration:underline}
+.modehead{margin:44px 0 14px}
+.modehead .mh{font-family:var(--serif);font-weight:400;font-size:24px;margin:7px 0 0;color:var(--ink)}
 .tpdone{width:30px;height:24px;padding:0;display:inline-grid;place-items:center;font-family:var(--mono);font-size:12px;line-height:1;cursor:pointer;background:none}
 .tpdone::after{content:"✓"}
 .tpdone{margin-left:0;opacity:.35;border-style:dashed}
@@ -355,16 +360,19 @@ ${header("题库", "", "Papers")}
        data-en="Questions regrouped by textbook chapter: one topic across every year and school, all on a single page. Whole past papers stay as the second stage.">题库按课本章节重排：同一考点跨年份、跨学校排在同一页，一页到底做完；历年整卷作为第二阶段，可逐题核对。</p>
   </div>
 
-  <div class="wrap homelayout">
-    <div class="homemodes">
-      <div class="homehead"><span class="kicker" data-zh="选择模式" data-en="Choose a mode">选择模式</span></div>
+  <div class="wrap">
+    <div class="homehead">
+      <span class="kicker" data-zh="选择模式" data-en="Choose a mode">选择模式</span>
+      <span class="kicker" data-zh="35 章 · 1401 题 · 48 份整卷" data-en="35 chapters · 1401 questions · 48 papers">35 章 · 1401 题 · 48 份整卷</span>
+    </div>
 
+    <div class="modes">
       <a class="mode primary" href="chapters/index.html">
         <div class="mbody">
           <span class="mkick">Topical</span>
           <h2 data-zh="按章节刷题" data-en="Practice by topic">按章节刷题</h2>
-          <p data-zh="${CHAPTERS.length} 章 · ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} 题，同一考点跨卷排在一起，配作答框、提示与参考解。"
-             data-en="${CHAPTERS.length} chapters · ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} questions, one topic across every paper, with answer box, hints and worked answers.">${CHAPTERS.length} 章 · ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} 题，同一考点跨卷排在一起，配作答框、提示与参考解。</p>
+          <p data-zh="同一考点跨年份、跨学校排在同一页，一页到底，配作答框、提示与参考解。"
+             data-en="One topic across every year and school, all on a single page, with answer box, hints and worked answers.">同一考点跨年份、跨学校排在同一页，一页到底，配作答框、提示与参考解。</p>
         </div>
         <span class="arrow">→</span>
       </a>
@@ -373,8 +381,8 @@ ${header("题库", "", "Papers")}
         <div class="mbody">
           <span class="mkick">Past papers</span>
           <h2 data-zh="整卷模考" data-en="Past papers">整卷模考</h2>
-          <p data-zh="${papers.length} 份历年毕业考与预考，从第一题做到最后一题。"
-             data-en="${papers.length} final and trial papers, start to finish.">${papers.length} 份历年毕业考与预考，从第一题做到最后一题。</p>
+          <p data-zh="48 份历年毕业考与预考，从第一题做到最后一题。"
+             data-en="48 final and trial papers, start to finish.">48 份历年毕业考与预考，从第一题做到最后一题。</p>
         </div>
         <span class="arrow">→</span>
       </a>
@@ -389,21 +397,16 @@ ${header("题库", "", "Papers")}
       </div>
     </div>
 
-    <aside class="homerecent">
-      <div class="rcard">
-        <span class="kicker">Recent</span>
+    <div class="recentbar">
+      <div>
+        <span class="lbl">Recent</span>
         <div id="recent">
-          <h3 data-zh="还没开始刷" data-en="Nothing yet">还没开始刷</h3>
+          <p class="rtitle" data-zh="还没开始刷" data-en="Nothing yet">还没开始刷</p>
           <p class="rsub" data-zh="从任意一章进去，回来这里就能接着做。" data-en="Open any chapter and it will show up here.">从任意一章进去，回来这里就能接着做。</p>
-          <a class="rgo" href="chapters/index.html" data-zh="去挑一章 →" data-en="Pick a chapter →">去挑一章 →</a>
-        </div>
-        <div class="rdots"></div>
-        <div class="rstat">
-          <div class="stat"><b>${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)}</b><span data-zh="题已录入" data-en="questions">题已录入</span></div>
-          <div class="stat"><b>${new Set(papers.map((p) => p.school)).size}</b><span data-zh="所学校" data-en="schools">所学校</span></div>
         </div>
       </div>
-    </aside>
+      <a class="rgo" id="recentgo" href="chapters/index.html" data-zh="去挑一章 →" data-en="Pick a chapter →">去挑一章 →</a>
+    </div>
   </div>
 
   <div class="wrap" id="papers">
@@ -450,10 +453,11 @@ document.querySelectorAll(".fbtn").forEach(btn=>{
 try{
   const r=JSON.parse(localStorage.getItem("uec-last")||"null");
   if(r&&r.id){
-    const box=document.getElementById("recent");
-    box.innerHTML='<h3><span data-lang="zh">第 '+r.no+' 章 · '+r.zh+'</span><span data-lang="en">Ch '+r.no+' · '+r.en+'</span></h3>'
-      +'<p class="rsub"><span data-lang="zh">'+(r.left||0)+' 题未标记做完</span><span data-lang="en">'+(r.left||0)+' left</span></p>'
-      +'<a class="rgo" href="chapters/practice-'+r.id+'.html"><span data-lang="zh">接着做 →</span><span data-lang="en">Resume →</span></a>';
+    document.getElementById("recent").innerHTML='<p class="rtitle"><span data-lang="zh">第 '+r.no+' 章 · '+r.zh+'</span><span data-lang="en">Ch '+r.no+' · '+r.en+'</span></p>'
+      +'<p class="rsub"><span data-lang="zh">还剩 '+(r.left||0)+' 题没勾完</span><span data-lang="en">'+(r.left||0)+' left</span></p>';
+    const go=document.getElementById("recentgo");
+    go.href="chapters/practice-"+r.id+".html";
+    go.innerHTML='<span data-lang="zh">接着做 →</span><span data-lang="en">Resume →</span>';
   }
 }catch(e){}
 </script>
@@ -721,7 +725,7 @@ const chaptersIndexHtml = () => `<!DOCTYPE html>
 ${FONTLINK}
 <style>${CSS}${CH_CSS}</style></head>
 <body data-lang="en">
-${chHead("章节", "Chapters", "")}
+${chHead("章节", "Chapters", "../")}
 <main><div class="wrap">
   <div class="hero" style="padding-bottom:8px">
     <span class="kicker" data-zh="按课本章节索引" data-en="Indexed by textbook chapter">按课本章节索引</span>
