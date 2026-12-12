@@ -817,6 +817,23 @@ const noteIndexHtml = (no, f) => {
   return nqBtns(o.pages, f, `../notes/ch${String(no).padStart(2, "0")}`, o.collage);
 };
 
+/* 章页的笔记区：以页缩图为主体，题号缩成缩图下方的小字按钮 */
+const notePagesHtml = (no, f, o) => {
+  const pre = `../notes/ch${String(no).padStart(2, "0")}`;
+  const pmap = new Map(((o && o.pages) || []).map((p) => [p.page, p.anchors]));
+  return `<div class="notegrid">${f.pages.map((pg) => {
+    const m = /-p(\d+)\.webp$/.exec(pg);
+    const pn = m ? Number(m[1]) : 0;
+    const list = (pmap.get(pn) || []).slice().sort((x, z) => (x.y == null ? 9 : x.y) - (z.y == null ? 9 : z.y));
+    const chips = list.map((a, k) => {
+      const label = a.group && a.group.length ? a.group.join("·") : a.no;
+      const isPage = a.y == null || (o && o.collage);
+      return `<button class="nq${isPage ? " pageonly" : ""}" data-full="${pre}/${pg}" data-cap="${esc(f.date)} · ${esc(a.no)}"${isPage ? "" : ` data-y="${a.y}" data-y2="${y2of(list, k)}"`} title="${isPage ? "该题在此页（不裁图）" : "看该题"}">${esc(label)}</button>`;
+    }).join("");
+    return `<figure class="npg"><button class="nthumb" data-full="${pre}/${pg}" data-cap="${esc(f.date)} · ${pn}/${f.pages.length}"><img loading="lazy" src="${pre}/${pg}" alt="${esc(f.date)} p${pn}"></button><figcaption class="npgb"><span class="npgn">p${pn}</span><span class="nqs">${chips}</span></figcaption></figure>`;
+  }).join("")}</div>`;
+};
+
 /* 综合卷的题号索引：页图在 notes/mix/，锚点来自 data/notes-mix-ocr.json */
 const mixIndexHtml = (f) => {
   const o = MIX_OCR[f.file];
@@ -901,6 +918,12 @@ const CH_CSS = `
 .nthumb:hover{border-color:var(--fg)}
 .nlink{font-family:var(--mono);font-size:11.5px;color:var(--accent);text-decoration:none;margin-left:14px}
 .nidx{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
+.npg{margin:0}
+.npgb{display:flex;gap:6px;align-items:flex-start;padding:5px 2px 0;font-family:var(--mono);font-size:10.5px;color:var(--muted,#7b766c);min-height:20px}
+.npgn{opacity:.8;line-height:1.6}
+.nqs{display:flex;flex-wrap:wrap;gap:4px;flex:1}
+.nqs .nq{font-size:10px;padding:0 5px;border-color:transparent;background:var(--sheet,var(--card));color:var(--ink-2,#4a463f)}
+.nqs .nq:hover{border-color:var(--fg);background:var(--sheet,var(--card));color:var(--accent)}
 .nq{font-family:var(--mono);font-size:11px;color:var(--accent);background:none;border:1px solid var(--border);border-radius:3px;padding:1px 6px;cursor:pointer;line-height:1.5}
 .nq:hover{border-color:var(--fg);background:var(--sheet)}
 .nmark{position:fixed;background:rgba(255,214,0,.30);border-top:2px solid #f0a800;pointer-events:none;z-index:95;display:none}
@@ -1023,8 +1046,7 @@ const chapterHtml = (c) => {
     <div class="note" data-zh="上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。" data-en="Scans of handwritten class work: the questions are in English, the explanations and jottings in Chinese. Tap a thumbnail to enlarge; arrow keys page through, Esc closes.">上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。</div>
     ${nsrc.map((f) => `<div class="notefile">
       <div class="nfhd"><b>${esc(f.date)}</b>${f.topicZh ? `<span class="nft" data-zh="${esc(f.topicZh)}" data-en="${esc(f.topicEn || "")}">${esc(f.topicZh)}</span>` : ""}<span class="nfc">${f.pages.length} <span data-zh="页" data-en="pages">页</span></span></div>
-      ${noteIndexHtml(c.no, f)}
-      <div class="notegrid">${f.pages.map((pg, i) => `<button class="nthumb" data-full="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" data-cap="${esc(f.date)} · ${i + 1}/${f.pages.length}"><img loading="lazy" src="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" alt="${esc(f.date)} p${i + 1}"></button>`).join("")}</div>
+      ${notePagesHtml(c.no, f, ocrOf(f.file))}
     </div>`).join("")}
   </section>` : "";
 
