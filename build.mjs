@@ -773,6 +773,9 @@ const plain = (s) =>
     .trim();
 const clip = (s, n = 120) => (s.length > n ? s.slice(0, n).replace(/[ ,;:.]$/, "") + "…" : s);
 
+/* ---------- 手写笔记（data/notes.json，页图在 notes/chNN/） ---------- */
+const NOTES = existsSync(join(ROOT, "data", "notes.json")) ? read("data/notes.json") : {};
+
 /* ---------- 难度分档：band（高数一/高数二/高级数学）+ level 1-5 ---------- */
 const DIFF = read("data/difficulty.json");
 const DBAND = DIFF.chapterBand, DCW = DIFF.chapterWeight, DML = DIFF.marksLevel, DOV = DIFF.overrides || {};
@@ -835,6 +838,22 @@ const CH_CSS = `
 .qrow .tx{font-size:14px;line-height:1.65}
 .qrow .mt{font-family:var(--mono);font-size:11px;color:var(--muted,#7b766c);text-align:right;white-space:nowrap}
 .qrow .note{color:var(--accent)}
+.notesec{margin:38px 0 20px}
+.notefile{margin:0 0 26px}
+.nfhd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 9px;padding-bottom:5px;border-bottom:1px solid var(--border);font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
+.nfhd b{color:var(--fg);font-weight:500}
+.notegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.nthumb{padding:0;border:1px solid var(--border);background:var(--card);border-radius:3px;overflow:hidden;cursor:zoom-in;line-height:0;display:block;width:100%}
+.nthumb img{width:100%;height:auto;display:block}
+.nthumb:hover{border-color:var(--fg)}
+.nlink{font-family:var(--mono);font-size:11.5px;color:var(--accent);text-decoration:none;margin-left:14px}
+.nlb{position:fixed;inset:0;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.nlb.on{display:flex}
+.nlb img{max-width:97vw;max-height:86vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5)}
+.nlb .nbar{margin-top:12px;display:flex;gap:16px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
+.nlb button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
+.nlb button:hover{border-color:#eee}
+@media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
 @media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
@@ -894,6 +913,19 @@ const chapterHtml = (c) => {
       }).join("")}`;
   }).join("");
 
+  const nsrc = NOTES[c.no] || [];
+  const nTotal = nsrc.reduce((s, f) => s + f.pages.length, 0);
+  const notesBlock = nsrc.length ? `
+  <section class="notesec" id="notes">
+    <h2 class="chsec"><b>NOTES</b><span data-zh="手写笔记" data-en="Handwritten notes">手写笔记</span>
+      <span style="font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);margin-left:auto">${nsrc.length} <span data-zh="份" data-en="sets">份</span> · ${nTotal} <span data-zh="页" data-en="pages">页</span></span></h2>
+    <div class="note" data-zh="上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。" data-en="Scans of handwritten class work: the questions are in English, the explanations and jottings in Chinese. Tap a thumbnail to enlarge; arrow keys page through, Esc closes.">上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。</div>
+    ${nsrc.map((f) => `<div class="notefile">
+      <div class="nfhd"><b>${esc(f.date)}</b><span>${f.pages.length} <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="notegrid">${f.pages.map((pg, i) => `<button class="nthumb" data-full="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" data-cap="${esc(f.date)} · ${i + 1}/${f.pages.length}"><img loading="lazy" src="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" alt="${esc(f.date)} p${i + 1}"></button>`).join("")}</div>
+    </div>`).join("")}
+  </section>` : "";
+
   return `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CH ${c.no} ${esc(c.en)} · uecmath</title>
@@ -914,14 +946,18 @@ ${chHead(c.zh, c.en, "../")}
       <div><b>${[...new Set(list.map((e) => e.p.year))].length}</b><span data-zh="个年份" data-en="years">个年份</span></div>
     </div>
     <a class="btn primary" href="practice-${c.id}.html" style="display:inline-block;margin-top:14px;text-decoration:none" data-zh="开始练习 →" data-en="Start practising →">开始练习 →</a>
+    ${nsrc.length ? `<a class="nlink" href="#notes" data-zh="笔记 ${nTotal} 页 →" data-en="Notes, ${nTotal} pages →">笔记 ${nTotal} 页 →</a>` : ""}
   </div>
   <div class="note" data-zh="这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。" data-en="This is a list, not a worksheet: each row jumps to the question on its paper page, where the full stem, hint and worked answer live. Stems here are plain-text previews only.">这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。</div>
   <div class="chlist">${blocks || '<p class="note">这一章暂时没有题。</p>'}</div>
+  ${notesBlock}
 </div></main>
+<div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
 </script>
+<script src="../assets/notes.js" defer></script>
 ${LANGJS}
 </body></html>`;
 };

@@ -273,6 +273,22 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 .qrow .tx{font-size:14px;line-height:1.65}
 .qrow .mt{font-family:var(--mono);font-size:11px;color:var(--muted,#7b766c);text-align:right;white-space:nowrap}
 .qrow .note{color:var(--accent)}
+.notesec{margin:38px 0 20px}
+.notefile{margin:0 0 26px}
+.nfhd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 9px;padding-bottom:5px;border-bottom:1px solid var(--border);font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
+.nfhd b{color:var(--fg);font-weight:500}
+.notegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.nthumb{padding:0;border:1px solid var(--border);background:var(--card);border-radius:3px;overflow:hidden;cursor:zoom-in;line-height:0;display:block;width:100%}
+.nthumb img{width:100%;height:auto;display:block}
+.nthumb:hover{border-color:var(--fg)}
+.nlink{font-family:var(--mono);font-size:11.5px;color:var(--accent);text-decoration:none;margin-left:14px}
+.nlb{position:fixed;inset:0;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.nlb.on{display:flex}
+.nlb img{max-width:97vw;max-height:86vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5)}
+.nlb .nbar{margin-top:12px;display:flex;gap:16px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
+.nlb button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
+.nlb button:hover{border-color:#eee}
+@media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
 @media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
@@ -374,6 +390,7 @@ body{background-image:none}
       <div><b>2</b><span data-zh="个年份" data-en="years">个年份</span></div>
     </div>
     <a class="btn primary" href="practice-27.html" style="display:inline-block;margin-top:14px;text-decoration:none" data-zh="开始练习 →" data-en="Start practising →">开始练习 →</a>
+    
   </div>
   <div class="note" data-zh="这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。" data-en="This is a list, not a worksheet: each row jumps to the question on its paper page, where the full stem, hint and worked answer live. Stems here are plain-text previews only.">这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。</div>
   <div class="chlist"><h2 class="chsec"><b>27.1</b><span data-zh="27.1 相关系数" data-en="27.1 Correlation Coefficient">27.1 相关系数</span></h2>
@@ -395,11 +412,14 @@ body{background-image:none}
           <span class="tx">A biologist assumes that there is a linear relationship between the amount of fertilizer supplied to tomato plants and t…</span>
           <span class="mt"><span class="dlv" data-zh="高数一 · L3" data-en="AM I · L3">高数一 · L3</span> · 2026 · 宽柔中学古来分校 · 试卷二 · 作答题 · 9 ↗</span>
         </a></div>
+  
 </div></main>
+<div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
 <footer><div class="wrap">uecmath · CH 27</div></footer>
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
 </script>
+<script src="../assets/notes.js" defer></script>
 <script>
 const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));

@@ -273,6 +273,22 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 .qrow .tx{font-size:14px;line-height:1.65}
 .qrow .mt{font-family:var(--mono);font-size:11px;color:var(--muted,#7b766c);text-align:right;white-space:nowrap}
 .qrow .note{color:var(--accent)}
+.notesec{margin:38px 0 20px}
+.notefile{margin:0 0 26px}
+.nfhd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 9px;padding-bottom:5px;border-bottom:1px solid var(--border);font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
+.nfhd b{color:var(--fg);font-weight:500}
+.notegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.nthumb{padding:0;border:1px solid var(--border);background:var(--card);border-radius:3px;overflow:hidden;cursor:zoom-in;line-height:0;display:block;width:100%}
+.nthumb img{width:100%;height:auto;display:block}
+.nthumb:hover{border-color:var(--fg)}
+.nlink{font-family:var(--mono);font-size:11.5px;color:var(--accent);text-decoration:none;margin-left:14px}
+.nlb{position:fixed;inset:0;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.nlb.on{display:flex}
+.nlb img{max-width:97vw;max-height:86vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5)}
+.nlb .nbar{margin-top:12px;display:flex;gap:16px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
+.nlb button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
+.nlb button:hover{border-color:#eee}
+@media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
 @media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
@@ -374,6 +390,7 @@ body{background-image:none}
       <div><b>4</b><span data-zh="个年份" data-en="years">个年份</span></div>
     </div>
     <a class="btn primary" href="practice-22.html" style="display:inline-block;margin-top:14px;text-decoration:none" data-zh="开始练习 →" data-en="Start practising →">开始练习 →</a>
+    <a class="nlink" href="#notes" data-zh="笔记 42 页 →" data-en="Notes, 42 pages →">笔记 42 页 →</a>
   </div>
   <div class="note" data-zh="这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。" data-en="This is a list, not a worksheet: each row jumps to the question on its paper page, where the full stem, hint and worked answer live. Stems here are plain-text previews only.">这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。</div>
   <div class="chlist"><h2 class="chsec"><b>22.2</b><span data-zh="22.2 微分法则" data-en="22.2 Rules of Differentiation">22.2 微分法则</span></h2>
@@ -925,11 +942,35 @@ body{background-image:none}
           <span class="tx">The equation of a curve is y=x2-4x+3.</span>
           <span class="mt"><span class="dlv" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span> · 2023 · 亚罗士打吉华独立中学 · 试卷二 · 甲组（必答，五题全做） · 2 ↗</span>
         </a></div>
+  
+  <section class="notesec" id="notes">
+    <h2 class="chsec"><b>NOTES</b><span data-zh="手写笔记" data-en="Handwritten notes">手写笔记</span>
+      <span style="font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);margin-left:auto">5 <span data-zh="份" data-en="sets">份</span> · 42 <span data-zh="页" data-en="pages">页</span></span></h2>
+    <div class="note" data-zh="上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。" data-en="Scans of handwritten class work: the questions are in English, the explanations and jottings in Chinese. Tap a thumbnail to enlarge; arrow keys page through, Esc closes.">上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。</div>
+    <div class="notefile">
+      <div class="nfhd"><b>2026-04-08</b><span>8 <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="notegrid"><button class="nthumb" data-full="../notes/ch22/2026-04-08-p01.webp" data-cap="2026-04-08 · 1/8"><img loading="lazy" src="../notes/ch22/2026-04-08-p01.webp" alt="2026-04-08 p1"></button><button class="nthumb" data-full="../notes/ch22/2026-04-08-p02.webp" data-cap="2026-04-08 · 2/8"><img loading="lazy" src="../notes/ch22/2026-04-08-p02.webp" alt="2026-04-08 p2"></button><button class="nthumb" data-full="../notes/ch22/2026-04-08-p03.webp" data-cap="2026-04-08 · 3/8"><img loading="lazy" src="../notes/ch22/2026-04-08-p03.webp" alt="2026-04-08 p3"></button><button class="nthumb" data-full="../notes/ch22/2026-04-08-p04.webp" data-cap="2026-04-08 · 4/8"><img loading="lazy" src="../notes/ch22/2026-04-08-p04.webp" alt="2026-04-08 p4"></button><button class="nthumb" data-full="../notes/ch22/2026-04-08-p05.webp" data-cap="2026-04-08 · 5/8"><img loading="lazy" src="../notes/ch22/2026-04-08-p05.webp" alt="2026-04-08 p5"></button><button class="nthumb" data-full="../notes/ch22/2026-04-08-p06.webp" data-cap="2026-04-08 · 6/8"><img loading="lazy" src="../notes/ch22/2026-04-08-p06.webp" alt="2026-04-08 p6"></button><button class="nthumb" data-full="../notes/ch22/2026-04-08-p07.webp" data-cap="2026-04-08 · 7/8"><img loading="lazy" src="../notes/ch22/2026-04-08-p07.webp" alt="2026-04-08 p7"></button><button class="nthumb" data-full="../notes/ch22/2026-04-08-p08.webp" data-cap="2026-04-08 · 8/8"><img loading="lazy" src="../notes/ch22/2026-04-08-p08.webp" alt="2026-04-08 p8"></button></div>
+    </div><div class="notefile">
+      <div class="nfhd"><b>2026-04-01</b><span>8 <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="notegrid"><button class="nthumb" data-full="../notes/ch22/2026-04-01-p01.webp" data-cap="2026-04-01 · 1/8"><img loading="lazy" src="../notes/ch22/2026-04-01-p01.webp" alt="2026-04-01 p1"></button><button class="nthumb" data-full="../notes/ch22/2026-04-01-p02.webp" data-cap="2026-04-01 · 2/8"><img loading="lazy" src="../notes/ch22/2026-04-01-p02.webp" alt="2026-04-01 p2"></button><button class="nthumb" data-full="../notes/ch22/2026-04-01-p03.webp" data-cap="2026-04-01 · 3/8"><img loading="lazy" src="../notes/ch22/2026-04-01-p03.webp" alt="2026-04-01 p3"></button><button class="nthumb" data-full="../notes/ch22/2026-04-01-p04.webp" data-cap="2026-04-01 · 4/8"><img loading="lazy" src="../notes/ch22/2026-04-01-p04.webp" alt="2026-04-01 p4"></button><button class="nthumb" data-full="../notes/ch22/2026-04-01-p05.webp" data-cap="2026-04-01 · 5/8"><img loading="lazy" src="../notes/ch22/2026-04-01-p05.webp" alt="2026-04-01 p5"></button><button class="nthumb" data-full="../notes/ch22/2026-04-01-p06.webp" data-cap="2026-04-01 · 6/8"><img loading="lazy" src="../notes/ch22/2026-04-01-p06.webp" alt="2026-04-01 p6"></button><button class="nthumb" data-full="../notes/ch22/2026-04-01-p07.webp" data-cap="2026-04-01 · 7/8"><img loading="lazy" src="../notes/ch22/2026-04-01-p07.webp" alt="2026-04-01 p7"></button><button class="nthumb" data-full="../notes/ch22/2026-04-01-p08.webp" data-cap="2026-04-01 · 8/8"><img loading="lazy" src="../notes/ch22/2026-04-01-p08.webp" alt="2026-04-01 p8"></button></div>
+    </div><div class="notefile">
+      <div class="nfhd"><b>2026-03-18</b><span>8 <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="notegrid"><button class="nthumb" data-full="../notes/ch22/2026-03-18-p01.webp" data-cap="2026-03-18 · 1/8"><img loading="lazy" src="../notes/ch22/2026-03-18-p01.webp" alt="2026-03-18 p1"></button><button class="nthumb" data-full="../notes/ch22/2026-03-18-p02.webp" data-cap="2026-03-18 · 2/8"><img loading="lazy" src="../notes/ch22/2026-03-18-p02.webp" alt="2026-03-18 p2"></button><button class="nthumb" data-full="../notes/ch22/2026-03-18-p03.webp" data-cap="2026-03-18 · 3/8"><img loading="lazy" src="../notes/ch22/2026-03-18-p03.webp" alt="2026-03-18 p3"></button><button class="nthumb" data-full="../notes/ch22/2026-03-18-p04.webp" data-cap="2026-03-18 · 4/8"><img loading="lazy" src="../notes/ch22/2026-03-18-p04.webp" alt="2026-03-18 p4"></button><button class="nthumb" data-full="../notes/ch22/2026-03-18-p05.webp" data-cap="2026-03-18 · 5/8"><img loading="lazy" src="../notes/ch22/2026-03-18-p05.webp" alt="2026-03-18 p5"></button><button class="nthumb" data-full="../notes/ch22/2026-03-18-p06.webp" data-cap="2026-03-18 · 6/8"><img loading="lazy" src="../notes/ch22/2026-03-18-p06.webp" alt="2026-03-18 p6"></button><button class="nthumb" data-full="../notes/ch22/2026-03-18-p07.webp" data-cap="2026-03-18 · 7/8"><img loading="lazy" src="../notes/ch22/2026-03-18-p07.webp" alt="2026-03-18 p7"></button><button class="nthumb" data-full="../notes/ch22/2026-03-18-p08.webp" data-cap="2026-03-18 · 8/8"><img loading="lazy" src="../notes/ch22/2026-03-18-p08.webp" alt="2026-03-18 p8"></button></div>
+    </div><div class="notefile">
+      <div class="nfhd"><b>2026-04-22</b><span>10 <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="notegrid"><button class="nthumb" data-full="../notes/ch22/2026-04-22-p01.webp" data-cap="2026-04-22 · 1/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p01.webp" alt="2026-04-22 p1"></button><button class="nthumb" data-full="../notes/ch22/2026-04-22-p02.webp" data-cap="2026-04-22 · 2/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p02.webp" alt="2026-04-22 p2"></button><button class="nthumb" data-full="../notes/ch22/2026-04-22-p03.webp" data-cap="2026-04-22 · 3/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p03.webp" alt="2026-04-22 p3"></button><button class="nthumb" data-full="../notes/ch22/2026-04-22-p04.webp" data-cap="2026-04-22 · 4/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p04.webp" alt="2026-04-22 p4"></button><button class="nthumb" data-full="../notes/ch22/2026-04-22-p05.webp" data-cap="2026-04-22 · 5/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p05.webp" alt="2026-04-22 p5"></button><button class="nthumb" data-full="../notes/ch22/2026-04-22-p06.webp" data-cap="2026-04-22 · 6/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p06.webp" alt="2026-04-22 p6"></button><button class="nthumb" data-full="../notes/ch22/2026-04-22-p07.webp" data-cap="2026-04-22 · 7/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p07.webp" alt="2026-04-22 p7"></button><button class="nthumb" data-full="../notes/ch22/2026-04-22-p08.webp" data-cap="2026-04-22 · 8/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p08.webp" alt="2026-04-22 p8"></button><button class="nthumb" data-full="../notes/ch22/2026-04-22-p09.webp" data-cap="2026-04-22 · 9/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p09.webp" alt="2026-04-22 p9"></button><button class="nthumb" data-full="../notes/ch22/2026-04-22-p10.webp" data-cap="2026-04-22 · 10/10"><img loading="lazy" src="../notes/ch22/2026-04-22-p10.webp" alt="2026-04-22 p10"></button></div>
+    </div><div class="notefile">
+      <div class="nfhd"><b>2026-03-25</b><span>8 <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="notegrid"><button class="nthumb" data-full="../notes/ch22/2026-03-25-p01.webp" data-cap="2026-03-25 · 1/8"><img loading="lazy" src="../notes/ch22/2026-03-25-p01.webp" alt="2026-03-25 p1"></button><button class="nthumb" data-full="../notes/ch22/2026-03-25-p02.webp" data-cap="2026-03-25 · 2/8"><img loading="lazy" src="../notes/ch22/2026-03-25-p02.webp" alt="2026-03-25 p2"></button><button class="nthumb" data-full="../notes/ch22/2026-03-25-p03.webp" data-cap="2026-03-25 · 3/8"><img loading="lazy" src="../notes/ch22/2026-03-25-p03.webp" alt="2026-03-25 p3"></button><button class="nthumb" data-full="../notes/ch22/2026-03-25-p04.webp" data-cap="2026-03-25 · 4/8"><img loading="lazy" src="../notes/ch22/2026-03-25-p04.webp" alt="2026-03-25 p4"></button><button class="nthumb" data-full="../notes/ch22/2026-03-25-p05.webp" data-cap="2026-03-25 · 5/8"><img loading="lazy" src="../notes/ch22/2026-03-25-p05.webp" alt="2026-03-25 p5"></button><button class="nthumb" data-full="../notes/ch22/2026-03-25-p06.webp" data-cap="2026-03-25 · 6/8"><img loading="lazy" src="../notes/ch22/2026-03-25-p06.webp" alt="2026-03-25 p6"></button><button class="nthumb" data-full="../notes/ch22/2026-03-25-p07.webp" data-cap="2026-03-25 · 7/8"><img loading="lazy" src="../notes/ch22/2026-03-25-p07.webp" alt="2026-03-25 p7"></button><button class="nthumb" data-full="../notes/ch22/2026-03-25-p08.webp" data-cap="2026-03-25 · 8/8"><img loading="lazy" src="../notes/ch22/2026-03-25-p08.webp" alt="2026-03-25 p8"></button></div>
+    </div>
+  </section>
 </div></main>
+<div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
 <footer><div class="wrap">uecmath · CH 22</div></footer>
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
 </script>
+<script src="../assets/notes.js" defer></script>
 <script>
 const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));
