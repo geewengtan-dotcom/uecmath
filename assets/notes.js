@@ -109,11 +109,17 @@
   function show(k) {
     i = (k + th.length) % th.length;
     var u = th[i].dataset.full;
+    var hdb = lb.querySelector(".nhd");
+    if (hdb) hdb.style.display = "none";
     if (USE_HD) {
       im.onerror = function () { im.onerror = null; im.src = u; };
+      im.onload = function () {
+        if (hdb) hdb.style.display = im.naturalWidth > 1600 ? "" : "none";
+      };
       im.src = hdOf(u);
     } else {
       im.onerror = null;
+      im.onload = null;
       im.src = u;
     }
     cap.textContent = th[i].dataset.cap;
