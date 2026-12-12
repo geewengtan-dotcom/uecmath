@@ -1055,6 +1055,10 @@ const TP_CSS = `
   .tpside{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--border);padding-right:0;margin-bottom:16px}
   .tplist{max-height:260px;overflow:auto}
 }
+.tpnb{margin:34px 0 10px;padding-top:14px;border-top:1px solid var(--border)}
+.tpnbs{display:flex;gap:8px;margin-top:10px}
+.tpnbs img{width:86px;border:1px solid var(--border);border-radius:2px;display:block}
+.tpnbs a:hover img{border-color:var(--ink)}
 `;
 
 const practiceHtml = (c) => {
@@ -1080,6 +1084,10 @@ ${header(c.zh, "../", c.en)}
         <h1><span data-lang="zh">${esc(c.zh)}</span><span data-lang="en">${esc(c.en)}</span></h1>
       </div>
       <div id="tpmain"></div>
+      ${notePageCount(c.no) ? `<div class="tpnb">
+        <a class="tpback" href="${c.id}.html#notes" data-zh="这一章的笔记 · ${notePageCount(c.no)} 页 →" data-en="Notes for this chapter · ${notePageCount(c.no)} pages →">这一章的笔记 · ${notePageCount(c.no)} 页 →</a>
+        <div class="tpnbs">${(NOTES[c.no] || []).slice(-1).map((f) => f.pages.slice(0, 3).map((pg) => `<a href="${c.id}.html#notes"><img loading="lazy" src="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" alt=""></a>`).join("")).join("")}</div>
+      </div>` : ""}
     </div>
   </div>
 </main>
