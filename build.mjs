@@ -856,12 +856,9 @@ const CH_CSS = `
 .chcard .en{font-size:12.5px;color:var(--muted,#7b766c)}
 .chcard .cnt{margin-top:10px;font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
 .chlist{margin:18px 0 60px}
-.mixcard{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:baseline;background:var(--sheet);border:1px solid var(--border-strong);border-radius:4px;padding:14px 16px;margin:20px 0 6px;color:inherit;text-decoration:none}
-.mixcard:hover{border-color:var(--fg)}
-.mixcard .no{font-family:var(--mono);font-size:11.5px;color:var(--accent);letter-spacing:.06em}
-.mixcard h3{font-family:var(--serif);font-size:17px;margin:0 0 3px}
-.mixcard .en{font-size:12.5px;color:var(--muted,#7b766c)}
-.mixcard .cnt{font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);text-align:right;white-space:nowrap}
+.chcard.mixcard{background:var(--sheet);border-style:dashed}
+.chcard.mixcard .no{color:var(--accent)}
+.mixcard .cnt{color:var(--accent)}
 .chsec{margin:30px 0 8px;font-family:var(--serif);font-size:16px;padding-bottom:6px;border-bottom:1px solid var(--border);display:flex;gap:10px;align-items:baseline}
 .chsec b{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:500}
 .qrow{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:baseline;padding:11px 4px;border-bottom:1px solid var(--border);text-decoration:none;color:inherit}
@@ -912,21 +909,18 @@ ${chHead("章节", "Chapters", "../")}
     <h1><span data-lang="zh">从这里，按<span class="mk">章节</span>刷题</span><span data-lang="en">Study <span class="mk">chapter</span> by chapter</span></h1>
     <p data-zh="按课本 35 章的目录归题，点进去是一份题单：只列题干与出处，解答在原卷页。跨章的题会按门槛章拆到各子题上。" data-en="All questions filed under the 35 textbook chapters. Each chapter page is a plain list of stems with their source; solutions stay on the paper pages. Multi-topic parts are split by the chapter you must have studied first.">按课本 35 章的目录归题，点进去是一份题单：只列题干与出处，解答在原卷页。跨章的题会按门槛章拆到各子题上。</p>
   </div>
-  ${MIXED.length ? `<a class="mixcard" href="mixed.html">
-    <span class="no">MIX</span>
-    <div>
-      <h3 data-zh="综合复习" data-en="Mixed revision">综合复习</h3>
-      <div class="en" data-zh="跨章综合卷的课堂笔记：不归单章，整卷按章节混编" data-en="Class notes from cross-chapter papers: mixed topics, filed outside the single-chapter list">跨章综合卷的课堂笔记：不归单章，整卷按章节混编</div>
-    </div>
-    <span class="cnt">${MIXED.length} <span data-zh="份" data-en="sets">份</span> · ${mixPages} <span data-zh="页" data-en="pages">页</span> →</span>
-  </a>` : ""}
   <div class="chgrid">
     ${CHAPTERS.map((c) => `<a class="chcard" href="${c.id}.html">
       <span class="no">CH ${String(c.no).padStart(2, "0")}</span>
       <h3>${esc(c.zh)}</h3>
       <div class="en">${esc(c.en)}</div>
       <div class="cnt">${entriesByCh.get(c.no).length} 题 · ${c.sections.length} 小节${notePageCount(c.no) ? ` · 笔记 ${notePageCount(c.no)} 页` : ""}</div>
-    </a>`).join("")}
+    </a>`).join("")}${MIXED.length ? `<a class="chcard mixcard" href="mixed.html">
+      <span class="no">MIX</span>
+      <h3 data-zh="综合复习" data-en="Mixed revision">综合复习</h3>
+      <div class="en" data-zh="跨章综合卷的课堂笔记" data-en="Cross-chapter papers, mixed topics">跨章综合卷的课堂笔记</div>
+      <div class="cnt">${MIXED.length} <span data-zh="份" data-en="sets">份</span> · ${mixPages} <span data-zh="页" data-en="pages">页</span> →</div>
+    </a>` : ""}
   </div>
 </div></main>
 <footer><div class="wrap" data-zh="章节号取自独中高数课本目录，题目的归章以「做这题之前必须先学到哪一章」为准。" data-en="Chapter numbers follow the UEC textbook contents; a question is filed under the earliest chapter you must have studied to attempt it.">章节号取自独中高数课本目录，题目的归章以「做这题之前必须先学到哪一章」为准。</div></footer>
