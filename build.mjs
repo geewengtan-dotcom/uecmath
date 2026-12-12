@@ -20,6 +20,23 @@ for (const f of qfiles) {
   qmap.set(d.paper, d);
 }
 
+/* 章节词表：data/chapters.json 是章节号的唯一权威 */
+const CHAPTERS = read("data/chapters.json");
+const CH = new Map(CHAPTERS.map((c) => [c.no, c]));
+const SEC = new Map();
+for (const c of CHAPTERS) for (const s of c.sections) SEC.set(s.no, { ch: c.no, zh: s.zh, en: s.en });
+
+/* 题卡上的章徽标：中英各一套，指向章页 */
+const chChip = (no, label) => {
+  const c = CH.get(no);
+  if (!c) return "";
+  return `<a class="chip ch" href="../chapters/${c.id}.html" title="第 ${no} 章">${esc(label || c.zh)}</a>`;
+};
+const chChipInline = (no) => {
+  const c = CH.get(no);
+  return c ? `<a class="cchip" href="../chapters/${c.id}.html">${no}</a>` : "";
+};
+
 const CONJ = `<span class="conj" data-zh="或" data-en="or">或</span>`;
 
 /* 行内 $...$ 与独立 $$...$$ 渲染；@@ 是选项连接词占位，避免与公式里的 C 冲突 */
@@ -252,7 +269,7 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 const header = (sub, pre = "", subEn = "") => `<div class="topbar"><div class="wrap">
   <a class="brand" href="${pre}index.html"><i>μ</i>uecmath<small${subEn ? ` data-zh="${esc(sub)}" data-en="${esc(subEn)}"` : ""}>${esc(sub)}</small></a>
   <div style="display:flex;align-items:center;gap:18px">
-    <nav class="nav"><a href="${pre}index.html" data-zh="题库" data-en="Papers">题库</a><a href="${pre}about.html" data-zh="说明" data-en="About">说明</a></nav>
+    <nav class="nav"><a href="${pre}index.html" data-zh="题库" data-en="Papers">题库</a><a href="${pre}chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="${pre}about.html" data-zh="说明" data-en="About">说明</a></nav>
     <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
   </div>
 </div></div>`;
@@ -377,6 +394,7 @@ const qcard = (q, p) => {
   const parts = (q.parts || []).map((pt) => `
           <div class="part">
             <span class="plabel">${pt.label}</span>
+            ${pt.ch ? chChipInline(pt.ch) : ""}
             <div class="pbody">
               <p class="stem" data-lang="en">${renderText(pt.en)}</p>
               <p class="stem" data-lang="zh">${renderText(pt.zh || pt.en)}</p>
@@ -398,6 +416,7 @@ const qcard = (q, p) => {
         <header class="qhead">
           <span class="qno">${q.label ?? q.no}</span>
           ${biSpan("chip", q.topicZh, q.topicEn)}
+          ${q.ch ? chChip(q.ch, `第 ${q.ch} 章`) : ""}
           ${q.marks ? `<span class="qmarks">${q.marks}</span>` : ""}
           <div class="right">
             ${badge}
@@ -536,10 +555,288 @@ ${header("说明", "", "About")}
 ${LANGJS}
 </body></html>`;
 
+/* ---------- 章节页 ---------- */
+/* 章节页只放题干摘要（纯文本，不渲染 KaTeX）：一个章动辄上百题，
+   逐题渲染公式会让页面到 10 MB 级；完整题干与解答留在原卷页，用锚点跳回。 */
+const NOTE_DIR = join(ROOT, "notes");
+const noteIndex = new Set();
+if (existsSync(NOTE_DIR)) {
+  for (const slug of readdirSync(NOTE_DIR)) {
+    for (const f of readdirSync(join(NOTE_DIR, slug)).filter((x) => x.endsWith(".svg")))
+      noteIndex.add(`${slug}/${f.replace(/\.svg$/, "")}`);
+  }
+}
+
+const plain = (s) =>
+  String(s || "")
+    .replace(/\$\$?/g, "")
+    .replace(/\\[a-zA-Z]+/g, " ")
+    .replace(/[{}^_]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+const clip = (s, n = 120) => (s.length > n ? s.slice(0, n).replace(/[ ,;:.]$/, "") + "…" : s);
+
+const entriesByCh = new Map(CHAPTERS.map((c) => [c.no, []]));
+const groupLabel = (q) => (SECTIONS[q.section || ""] || { zh: q.section || "试卷一" }).zh;
+for (const p of papers) {
+  const d = qmap.get(p.slug);
+  if (!d) continue;
+  for (const q of d.questions) {
+    const anchor = `${q.section ? `q${q.section}-` : "q"}${q.no}`;
+    const pchs = (q.parts || []).map((x) => x.ch).filter(Boolean);
+    const meta = `${p.year} · ${p.school} · ${groupLabel(q)} · ${q.label ?? q.no}`;
+    const push = (ch, sec, part, text) =>
+      entriesByCh.get(ch)?.push({ p, q, anchor, ch, sec, part, meta, text: plain(text) });
+    if (q.ch && new Set(pchs).size <= 1) {
+      push(q.ch, q.sec, null, q.en || q.zh || "");
+    } else {
+      if (q.ch) push(q.ch, q.sec, null, q.en || q.zh || "");
+      for (const pt of q.parts || [])
+        if (pt.ch) push(pt.ch, pt.sec || null, pt, (pt.en || pt.zh || "").length ? `${pt.label} ${pt.en || pt.zh}` : pt.label);
+    }
+  }
+}
+for (const list of entriesByCh.values())
+  list.sort((a, b) => (a.sec || "99").localeCompare(b.sec || "99", "zh") || b.p.year - a.p.year);
+
+const CH_CSS = `
+.chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:22px 0 40px}
+.chcard{display:block;background:var(--card);border:1px solid var(--border);border-radius:4px;padding:16px 16px 14px;color:inherit;text-decoration:none}
+.chcard:hover{border-color:var(--fg)}
+.chcard .no{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.04em}
+.chcard h3{font-family:var(--serif);font-size:19px;margin:5px 0 4px;line-height:1.25}
+.chcard .en{font-size:12.5px;color:var(--muted,#7b766c)}
+.chcard .cnt{margin-top:10px;font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
+.chlist{margin:18px 0 60px}
+.chsec{margin:30px 0 8px;font-family:var(--serif);font-size:16px;padding-bottom:6px;border-bottom:1px solid var(--border);display:flex;gap:10px;align-items:baseline}
+.chsec b{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:500}
+.qrow{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:baseline;padding:11px 4px;border-bottom:1px solid var(--border);text-decoration:none;color:inherit}
+.qrow:hover{background:var(--sheet)}
+.qrow .sid{font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
+.qrow .tx{font-size:14px;line-height:1.65}
+.qrow .mt{font-family:var(--mono);font-size:11px;color:var(--muted,#7b766c);text-align:right;white-space:nowrap}
+.qrow .note{color:var(--accent)}
+.chip.ch{text-decoration:none}
+.cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
+@media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
+`;
+
+const chHead = (sub, subEn, pre) => header(sub, pre, subEn);
+
+const chaptersIndexHtml = () => `<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapters · uecmath</title>
+${FONTLINK}
+<style>${CSS}${CH_CSS}</style></head>
+<body data-lang="en">
+${chHead("章节", "Chapters", "")}
+<main><div class="wrap">
+  <div class="hero" style="padding-bottom:8px">
+    <span class="kicker" data-zh="按课本章节索引" data-en="Indexed by textbook chapter">按课本章节索引</span>
+    <h1><span data-lang="zh">从这里，按<span class="mk">章节</span>刷题</span><span data-lang="en">Study <span class="mk">chapter</span> by chapter</span></h1>
+    <p data-zh="按课本 35 章的目录归题，点进去是一份题单：只列题干与出处，解答在原卷页。跨章的题会按门槛章拆到各子题上。" data-en="All questions filed under the 35 textbook chapters. Each chapter page is a plain list of stems with their source; solutions stay on the paper pages. Multi-topic parts are split by the chapter you must have studied first.">按课本 35 章的目录归题，点进去是一份题单：只列题干与出处，解答在原卷页。跨章的题会按门槛章拆到各子题上。</p>
+  </div>
+  <div class="chgrid">
+    ${CHAPTERS.map((c) => `<a class="chcard" href="${c.id}.html">
+      <span class="no">CH ${String(c.no).padStart(2, "0")}</span>
+      <h3>${esc(c.zh)}</h3>
+      <div class="en">${esc(c.en)}</div>
+      <div class="cnt">${entriesByCh.get(c.no).length} 题 · ${c.sections.length} 小节</div>
+    </a>`).join("")}
+  </div>
+</div></main>
+<footer><div class="wrap" data-zh="章节号取自独中高数课本目录，题目的归章以「做这题之前必须先学到哪一章」为准。" data-en="Chapter numbers follow the UEC textbook contents; a question is filed under the earliest chapter you must have studied to attempt it.">章节号取自独中高数课本目录，题目的归章以「做这题之前必须先学到哪一章」为准。</div></footer>
+${LANGJS}
+</body></html>`;
+
+const chapterHtml = (c) => {
+  const list = entriesByCh.get(c.no);
+  const bySec = new Map();
+  for (const e of list) {
+    const k = e.sec || "";
+    if (!bySec.has(k)) bySec.set(k, []);
+    bySec.get(k).push(e);
+  }
+  const schools = [...new Set(list.map((e) => e.p.school))];
+  const blocks = [...bySec.entries()].map(([sec, es]) => {
+    const s = SEC.get(sec);
+    const title = s ? `${sec} ${s.zh}` : "未标小节";
+    const titleEn = s ? `${sec} ${s.en}` : "Section not set";
+    return `<h2 class="chsec"><b>${sec || "—"}</b><span data-zh="${esc(title)}" data-en="${esc(titleEn)}">${esc(title)}</span></h2>
+      ${es.map((e) => {
+        const noteKey = `${e.p.slug}/${e.anchor}${e.part ? "--" + String(e.part.label || "").replace(/[^\w]+/g, "") : ""}`;
+        const hasNote = noteIndex.has(noteKey) || noteIndex.has(`${e.p.slug}/${e.anchor}`);
+        const prev = clip(e.text || "（题面见原卷）");
+        return `<a class="qrow" href="../papers/${e.p.slug}.html#${e.anchor}" data-school="${esc(e.p.school)}">
+          <span class="sid">${esc(e.sec || "")}</span>
+          <span class="tx">${esc(prev)}${hasNote ? ' <span class="note">· 笔记</span>' : ""}</span>
+          <span class="mt">${esc(e.meta)} ↗</span>
+        </a>`;
+      }).join("")}`;
+  }).join("");
+
+  return `<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CH ${c.no} ${esc(c.en)} · uecmath</title>
+${FONTLINK}
+<style>${CSS}${CH_CSS}</style></head>
+<body data-lang="en">
+${chHead(c.zh, c.en, "../")}
+<main><div class="wrap">
+  <div class="crumbs"><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a> / CH ${c.no}</div>
+  <div class="phead">
+    <span class="kicker">CH ${String(c.no).padStart(2, "0")} · ${c.sections.length} <span data-zh="小节" data-en="sections">小节</span></span>
+    <h1 data-zh="${esc(c.zh)}" data-en="${esc(c.en)}">${esc(c.zh)}</h1>
+    <div class="m" data-zh="${esc(c.en)}" data-en="${esc(c.zh)}">${esc(c.en)}</div>
+    ${c.blurb.zh ? `<p style="max-width:62ch;font-size:14.5px;line-height:1.9;color:var(--ink-2,#4a463f)" data-zh="${esc(c.blurb.zh)}" data-en="${esc(c.blurb.en || "")}">${esc(c.blurb.zh)}</p>` : ""}
+    <div class="pmeta">
+      <div><b>${list.length}</b><span data-zh="题" data-en="questions">题</span></div>
+      <div><b>${schools.length}</b><span data-zh="所学校" data-en="schools">所学校</span></div>
+      <div><b>${[...new Set(list.map((e) => e.p.year))].length}</b><span data-zh="个年份" data-en="years">个年份</span></div>
+    </div>
+    <a class="btn primary" href="practice-${c.id}.html" style="display:inline-block;margin-top:14px;text-decoration:none" data-zh="开始练习 →" data-en="Start practising →">开始练习 →</a>
+  </div>
+  <div class="note" data-zh="这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。" data-en="This is a list, not a worksheet: each row jumps to the question on its paper page, where the full stem, hint and worked answer live. Stems here are plain-text previews only.">这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。</div>
+  <div class="chlist">${blocks || '<p class="note">这一章暂时没有题。</p>'}</div>
+</div></main>
+<footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
+<script>
+document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
+</script>
+${LANGJS}
+</body></html>`;
+};
+
+/* ---------- 按章切分（Topical 视图用，数据内联进各章页面） ---------- */
+const chData = new Map(CHAPTERS.map((c) => [c.no, []]));
+for (const [ch, list] of entriesByCh) {
+  for (const e of list) {
+    const q = e.q, pt = e.part;
+    chData.get(ch).push({
+      a: e.anchor, s: e.p.slug, y: e.p.year, sc: e.p.school, scEn: e.p.schoolEn || e.p.school,
+      lv: e.p.level || "", pp: e.p.paper, sec: e.sec || "", lb: q.label ?? q.no, pl: pt ? pt.label : "",
+      tz: q.topicZh, te: q.topicEn, mk: (pt && pt.marks) || q.marks || "", pg: q.page,
+      en: q.en || "", zh: q.zh || "", op: q.options || [], an: q.options ? q.answer : null,
+      tbl: q.table || null, fig: q.figure || null,
+      parts: (q.parts || []).map((x) => ({ l: x.label, en: x.en || "", zh: x.zh || "", mk: x.marks || "", ch: x.ch || null, sec: x.sec || "", tbl: x.table || null })),
+      hint: q.hint || "", hintEn: q.hintEn || "", alt: q.alt || null, sol: q.solution || [],
+      st: q.status || "", iss: q.issue || "", issEn: q.issueEn || "",
+    });
+  }
+}
+
+/* ---------- Topical 练习页（一章一页，左目录右逐题） ---------- */
+const TP_CSS = `
+.tpwrap{display:grid;grid-template-columns:252px minmax(0,760px);gap:36px;max-width:1120px;margin:0 auto;padding:0 20px;align-items:start}
+.tpside{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:16px 14px 60px 0;border-right:1px solid var(--border);scrollbar-width:thin}
+.tphead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.tpback{color:var(--accent);text-decoration:none}
+.tpitem>a{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:baseline;padding:7px 6px;border-radius:3px;text-decoration:none;color:var(--body);font-size:13.5px;line-height:1.45}
+.tpitem>a b{font-family:var(--mono);font-size:11px;color:var(--faint);font-weight:500}
+.tpitem>a i{font-family:var(--mono);font-size:10.5px;font-style:normal;color:var(--faint)}
+.tpitem.on>a{background:var(--ink);color:var(--bg)}
+.tpitem.on>a b,.tpitem.on>a i{color:var(--bg);opacity:.75}
+.tpitem>a:hover{background:var(--card)}
+.tpsecs{margin:6px 0 14px 34px;border-left:1px solid var(--border);padding-left:10px}
+.tpsec{margin:2px 0}
+.tpsech{display:grid;grid-template-columns:36px 1fr auto;gap:6px;align-items:baseline;width:100%;background:none;border:0;padding:4px 0;text-align:left;cursor:pointer;font-size:12.5px;color:var(--muted)}
+.tpsech b{font-family:var(--mono);font-size:10.5px;color:var(--accent);font-weight:500}
+.tpsech i{font-family:var(--mono);font-size:10px;font-style:normal;color:var(--faint)}
+.tpqs{display:none;flex-wrap:wrap;gap:4px;padding:2px 0 8px}
+.tpsec.open .tpqs{display:flex}
+.tpq{font-family:var(--mono);font-size:11px;text-decoration:none;color:var(--body);border:1px solid var(--border);border-radius:3px;padding:2px 5px;line-height:1.4}
+.tpq small{font-size:9px;opacity:.7;margin-left:2px}
+.tpq:hover{border-color:var(--accent);color:var(--accent)}
+.tpq.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tpq.done{border-color:var(--ink);color:var(--ink);background:var(--card)}
+.tpq.done::after{content:"✓";margin-left:3px}
+.tpmain{padding:22px 0 80px;min-width:0}
+.tpqhead{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap;margin-bottom:12px}
+.tpqno span{font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.04em}
+.tpqno b{display:block;font-family:var(--serif);font-size:30px;font-weight:400;line-height:1.15;margin-top:2px}
+.tpqno b small{font-size:15px;color:var(--muted);margin-left:6px}
+.tpqno em{font-family:var(--mono);font-size:11px;font-style:normal;color:var(--faint)}
+.tpqmeta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tpdone{cursor:pointer;background:none;font:inherit}
+.tpdone.on{border-color:var(--ink);color:var(--ink);background:var(--hi)}
+.tpcard{background:var(--card);border:1px solid var(--border);border-radius:4px;padding:22px 22px 18px;box-shadow:3px 3px 0 var(--border)}
+.tpstem{font-size:15px;line-height:1.95;color:var(--ink);margin:0 0 12px}
+.tpopts{list-style:none;padding:0;margin:14px 0 0}
+.tpo{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--border);border-radius:3px;margin-bottom:6px;font-size:14px;line-height:1.8}
+.tpo .tpk{font-family:var(--mono);font-size:11px;color:var(--faint)}
+.tpo.ans{border-color:var(--ink);background:var(--hi)}
+.tpfig{margin:14px 0 4px;text-align:center}
+.tpfig img{max-width:100%;background:#fff;border:1px solid var(--border);border-radius:3px}
+.tpfig figcaption{font-size:12px;color:var(--faint);margin-top:6px}
+.tpask{margin:18px 0 10px}
+.tpask label{display:block;font-family:var(--mono);font-size:10.5px;color:var(--faint);margin-bottom:5px;letter-spacing:.03em}
+.tpask textarea{width:100%;border:1px solid var(--border-strong);border-radius:3px;padding:9px 11px;font:14px/1.7 "Hanken Grotesk",system-ui,sans-serif;background:var(--sheet);color:var(--ink);resize:vertical}
+.tpbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.tpbtns .btn,.tpnav .btn{border:1px solid var(--border-strong);background:var(--sheet);color:var(--ink);border-radius:3px;padding:7px 14px;font-size:13px;cursor:pointer}
+.tpbtns .btn:hover,.tpnav .btn:hover{border-color:var(--ink)}
+.tpbtns .btn:disabled,.tpnav .btn:disabled{opacity:.38;cursor:default}
+.tpnav{display:flex;justify-content:space-between;margin-top:20px;gap:10px}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tpblock{margin:0 0 34px;scroll-margin-top:14px}
+.tpblock+.tpblock{border-top:1px solid var(--border);padding-top:26px}
+.tpsechd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--ink);font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink)}
+.tpsechd b{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:500}
+.tpsechd i{font-family:var(--mono);font-size:11px;font-style:normal;color:var(--faint);margin-left:auto}
+.tpqcard{scroll-margin-top:14px}
+.tpqcard+.tpqcard{margin-top:18px}
+.tpqsrc{display:block;font-family:var(--mono);font-size:11px;font-style:normal;color:var(--faint);margin-top:5px}
+.tpo.ans{border-color:var(--ink);background:var(--hi)}
+#tpmore details{margin-top:10px}
+@media(max-width:860px){
+  .tpwrap{grid-template-columns:1fr;gap:0}
+  .tpside{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--border);padding-right:0;margin-bottom:16px}
+  .tplist{max-height:260px;overflow:auto}
+}
+`;
+
+const practiceHtml = (c) => {
+  const meta = CHAPTERS.map((x) => {
+    const list = chData.get(x.no) || [];
+    return { no: x.no, id: x.id, zh: x.zh, en: x.en, cnt: list.length,
+      secs: x.sections.map((ss) => ({ no: ss.no, zh: ss.zh, en: ss.en, cnt: list.filter((e) => String(e.sec || "") === ss.no).length })) };
+  });
+  const data = JSON.stringify(chData.get(c.no)).replace(/</g, "\\u003c");
+  return `<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
+${FONTLINK}
+<link rel="stylesheet" href="../assets/katex/katex.min.css"><style>${CSS}${CH_CSS}${TP_CSS}</style></head>
+<body data-lang="en" data-ch="${c.no}">
+${header(c.zh, "../", c.en)}
+<main>
+  <div class="tpwrap">
+    <aside class="tpside" id="tpside"></aside>
+    <div class="tpmain">
+      <div id="tpch" style="margin-bottom:18px">
+        <span class="kicker">CH ${String(c.no).padStart(2, "0")} · ${c.sections.length} <span data-zh="小节" data-en="sections">小节</span> · ${chData.get(c.no).length} <span data-zh="题" data-en="questions">题</span></span>
+        <h1><span data-lang="zh">${esc(c.zh)}</span><span data-lang="en">${esc(c.en)}</span></h1>
+      </div>
+      <div id="tpmain"></div>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap" data-zh="顺序按年份从新到旧；勾选与作答只存在本机浏览器，不做判分。" data-en="Newest year first. Ticks and drafts stay in your browser; nothing is graded.">顺序按年份从新到旧；勾选与作答只存在本机浏览器，不做判分。</div></footer>
+<script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
+<script id="q-data" type="application/json">${data}</script>
+<script src="../assets/katex/katex.min.js"></script>
+<script src="../assets/topical.js"></script>
+${LANGJS}
+</body></html>`;
+};
+
 /* ---------- 输出 ---------- */
 mkdirSync(join(ROOT, "papers"), { recursive: true });
+mkdirSync(join(ROOT, "chapters"), { recursive: true });
 writeFileSync(join(ROOT, "index.html"), indexHtml, "utf8");
 writeFileSync(join(ROOT, "about.html"), aboutHtml, "utf8");
+writeFileSync(join(ROOT, "chapters", "index.html"), chaptersIndexHtml(), "utf8");
+for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `${c.id}.html`), chapterHtml(c), "utf8");
+for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `practice-${c.id}.html`), practiceHtml(c), "utf8");
 for (const p of papers) writeFileSync(join(ROOT, "papers", `${p.slug}.html`), paperHtml(p), "utf8");
 
 /* 校对用 CSV */
@@ -570,4 +867,21 @@ if (process.env.ONLY) {
   console.log("preview:", picked.length, "questions");
 }
 
-console.log(`built: index.html, about.html, ${papers.length} paper pages, ${rows.length - 1} questions`);
+/* 输出后自检：双语属性里混进标签会把属性值截断，页面上直接露出 "data-en=…" 文本 */
+{
+  const bad = [];
+  const scan = (dir) =>
+    readdirSync(dir)
+      .filter((f) => f.endsWith(".html"))
+      .forEach((f) => {
+        const html = readFileSync(join(dir, f), "utf8");
+        const m = html.match(/data-(?:zh|en)="[^"\n]*</);
+        if (m) bad.push(`${dir.split(/[\\/]/).pop()}/${f}: ${m[0].slice(0, 60)}`);
+      });
+  scan(ROOT);
+  scan(join(ROOT, "chapters"));
+  scan(join(ROOT, "papers"));
+  if (bad.length) console.warn(`!! 双语属性含标签 ${bad.length} 处\n  ` + bad.slice(0, 5).join("\n  "));
+}
+
+console.log(`built: index.html, about.html, ${papers.length} paper pages, ${CHAPTERS.length} chapter pages, ${rows.length - 1} questions`);

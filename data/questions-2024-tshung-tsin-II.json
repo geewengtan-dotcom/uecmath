@@ -1813,16 +1813,14 @@
           "marks": "6%",
           "en": "Given that the equation of the curve is $y=\\dfrac{x^{2}-x-1}{x-2}$, $x\\in\\mathbb{R}$, find (i) the range of the curve, (ii) the asymptotes of the curve, (iii) the turning points of the curve. Sketch the graph of the curve.",
           "zh": "已知曲线方程为 $y=\\dfrac{x^{2}-x-1}{x-2}$，$x\\in\\mathbb{R}$，求 (i) 曲线的值域；(ii) 曲线的渐近线；(iii) 曲线的转折点。并画出该曲线的草图。",
-          "ch": 28,
-          "sec": "28.6"
+          "ch": 28
         },
         {
           "label": "(b)",
           "marks": "4%",
           "en": "Show that the equation $x^{3}-3x^{2}+3=0$ has a real root on the interval $[2,3]$. By using Newton's method, find the root correct to two decimal places.",
           "zh": "证明方程 $x^{3}-3x^{2}+3=0$ 在区间 $[2,3]$ 上有一实根。用牛顿法求该根，准确至两位小数。",
-          "ch": 28,
-          "sec": "28.6"
+          "ch": 28
         }
       ],
       "hint": "(a) 先做长除法：$\\dfrac{x^{2}-x-1}{x-2}=x+1+\\dfrac{1}{x-2}$，渐近线立刻看出；值域可设 $y$ 反解 $x$ 用判别式，或由 $\\dfrac{1}{x-2}$ 的取值直接判。(iii) 求导 $y'=\\dfrac{(x-1)(x-3)}{(x-2)^{2}}$，注意 $x=2$ 不在定义域内。(b) 先验 $f(2)<0<f(3)$ 说明有根；牛顿迭代 $x_{n+1}=x_{n}-\\dfrac{f(x_{n})}{f'(x_{n})}$，$f'(x)=3x^{2}-6x$，注意起点不要取 $x_{0}=2$（那里 $f'=0$），取 $x_{0}=2.5$。",

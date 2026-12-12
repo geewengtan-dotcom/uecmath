@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CH 16 Circles · uecmath</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f4f3ef; --card:#fcfbf8; --sheet:#fff;
+  --ink:#1c1a17; --body:#3a3730; --muted:#5e5a52; --faint:#6f6b62;
+  --line:#dedbd3; --line-strong:#bebab0;
+  --accent:#2238b5; --accent-soft:rgba(34,56,181,.07);
+  --hi:#ffe53d; --ok:#1e7f4b; --ok-soft:rgba(30,127,75,.08); --warn:#8c5a2a; --warn-soft:rgba(140,90,42,.08);
+  --sans:"Hanken Grotesk","Inter","Noto Sans SC","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;
+  --serif:"Newsreader","Noto Serif SC","Songti SC",Georgia,serif;
+  --mono:"IBM Plex Mono","JetBrains Mono","Cascadia Code",Consolas,monospace;
+  --shadow-hard:2px 2px 0 var(--line-strong);
+  --radius:4px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+  background-image:linear-gradient(rgba(28,26,23,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(28,26,23,.035) 1px,transparent 1px);
+  background-size:24px 24px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1000px;margin:0 auto;padding:0 26px}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(244,243,239,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--ink);font-size:15px;letter-spacing:-.01em}
+.brand i{width:20px;height:20px;border-radius:3px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 11px var(--mono);font-style:normal}
+.brand small{font-weight:400;color:var(--faint);font-size:12px;margin-left:5px;font-family:var(--serif);font-style:italic}
+.nav{display:flex;gap:18px;font-size:13.5px;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+.lang{display:flex;gap:0;border:1px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.lang button{border:0;background:transparent;font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--muted);padding:5px 10px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--accent);color:#fff}
+
+.hero{padding-top:52px;padding-bottom:10px}
+.kicker{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:42px;color:var(--ink);margin:14px 0 10px;letter-spacing:-1px;line-height:1.06}
+.hero h1 .mk{background:var(--hi);padding:0 .1em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p{margin:0;color:var(--body);max-width:44em;font-size:15px}
+.stats{display:flex;gap:0;margin-top:26px;flex-wrap:wrap;border-top:1px dashed var(--line-strong);padding-top:16px}
+.stat{padding:0 26px 0 0;margin-right:26px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0;margin-right:0;padding-right:0}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;color:var(--ink);line-height:1.2;letter-spacing:-.02em}
+.stat span{font-size:10.5px;color:var(--faint);font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding:16px 0;border-top:1px solid var(--line);margin-top:28px;max-width:100%}
+.filters .grp{display:flex;gap:6px;align-items:center;margin-right:14px;flex-wrap:wrap;min-width:0;max-width:100%}
+.filters .lbl{font-size:10.5px;color:var(--faint);font-family:var(--mono);letter-spacing:.09em;text-transform:uppercase;margin-right:2px}
+.fbtn{border:1px solid var(--line-strong);background:var(--card);border-radius:var(--radius);padding:3px 11px;font-size:13px;color:var(--body);cursor:pointer;font-family:var(--sans)}
+.fbtn:hover{background:var(--sheet)}
+.fbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0;border-top:1px solid var(--line-strong);border-left:1px solid var(--line-strong);margin-top:6px}
+.pcard{background:var(--card);border-right:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong);padding:13px 16px;display:flex;flex-direction:column;gap:5px;transition:background .12s}
+.pcard:hover{background:var(--sheet)}
+.pcard .row1{display:flex;align-items:center;gap:7px;font-size:10.5px;color:var(--faint);font-family:var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.pcard h3{margin:0;font-size:17px;color:var(--ink);font-family:var(--serif);font-weight:500;line-height:1.35;letter-spacing:-.01em}
+.pcard:hover h3{color:var(--accent)}
+.pcard .row2{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:12px;color:var(--muted);font-family:var(--mono)}
+.badge{font-size:10.5px;border-radius:2px;padding:1px 6px;border:1px solid var(--line-strong);color:var(--faint);background:transparent;font-family:var(--mono);letter-spacing:.04em}
+.badge.ok{color:var(--ok);background:var(--ok-soft);border-color:rgba(30,127,75,.35)}
+.badge.wait{color:var(--warn);background:var(--warn-soft);border-color:rgba(140,90,42,.3)}
+
+.crumbs{font-size:11.5px;color:var(--faint);font-family:var(--mono);letter-spacing:.05em;padding:22px 0 0}
+.crumbs a:hover{color:var(--accent)}
+.phead{background:var(--sheet);border:1px solid var(--line-strong);box-shadow:var(--shadow-hard);border-radius:var(--radius);padding:22px 24px;margin:12px 0 26px}
+.phead h1{font-family:var(--serif);font-weight:400;font-size:34px;color:var(--ink);margin:8px 0 6px;letter-spacing:-.8px;line-height:1.1}
+.phead .m{word-break:break-word;font-size:12px;color:var(--faint);font-family:var(--mono);letter-spacing:.03em}
+.pmeta{display:flex;gap:0;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line-strong);flex-wrap:wrap}
+.pmeta div{padding-right:24px;margin-right:24px;border-right:1px solid var(--line)}
+.pmeta div:last-child{border-right:0}
+.pmeta b{display:block;font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink);line-height:1.3}
+.pmeta span{font-size:10px;color:var(--faint);font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase}
+
+.qcard{background:var(--sheet);border:1px solid var(--line-strong);border-radius:var(--radius);margin-bottom:14px;overflow:hidden}
+.qhead{display:flex;align-items:center;gap:9px;padding:11px 16px;border-bottom:1px dashed var(--line);background:var(--sheet);flex-wrap:wrap}
+.qno{font-family:var(--serif);font-size:16px;color:var(--ink);background:transparent;border:0;border-radius:0;padding:0;letter-spacing:-.01em}
+.chip{font-size:10.5px;color:var(--accent);background:var(--accent-soft);border:1px solid rgba(34,56,181,.18);border-radius:2px;padding:1px 6px;font-family:var(--mono);letter-spacing:.03em}
+.qhead .right{margin-left:auto;display:flex;gap:7px;align-items:center}
+.qbody{padding:15px 16px 4px}
+.stem{margin:0 0 6px;color:var(--ink);font-size:15.5px;line-height:2}
+.stem.en{font-size:15px;color:var(--body)}
+.opts{list-style:none;margin:12px 0 14px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.opt{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:2px;padding:6px 11px;font-size:15px;background:var(--card)}
+.opt .mark{font-family:var(--mono);font-size:10.5px;color:var(--faint);width:12px;flex:none;text-transform:uppercase}
+.opt-body{flex:1;min-width:0;overflow-x:auto}
+.opt.is-answer{border-color:rgba(30,127,75,.45);background:var(--ok-soft)}
+.opt.is-answer .mark{color:var(--ok);font-weight:700}
+.tag-ans{font-size:10px;color:var(--ok);background:var(--sheet);border:1px solid rgba(30,127,75,.4);border-radius:2px;padding:0 6px;flex:none;font-family:var(--mono)}
+.conj{margin:0 .3em;color:var(--muted);font-size:.94em}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:3px 0}
+.katex-display>.katex{white-space:normal}
+.qmarks{font-family:var(--mono);font-size:11px;color:var(--faint);border:0;padding:0;letter-spacing:.02em}
+
+.part{display:flex;gap:10px;align-items:flex-start;margin:2px 0 12px}
+.part .plabel{flex:none;min-width:42px;font-family:var(--mono);font-size:12.5px;color:var(--accent);padding-top:3px}
+.part .pbody{flex:1;min-width:0}
+.part .pm{flex:none;font-family:var(--mono);font-size:11px;color:var(--faint);padding-top:5px}
+.part .stem{margin:0 0 2px}
+
+.ftab{border-collapse:collapse;margin:4px 0 16px;font-size:13.5px;width:auto}
+.ftab th,.ftab td{border:1px solid var(--line-strong);padding:6px 12px;text-align:center}
+.ftab thead th{background:var(--bg);color:var(--ink);font-weight:600;font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+.ftab tbody th{background:var(--card);font-weight:500;color:var(--body);text-align:left}
+
+.sech{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--ink);margin:36px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line-strong);letter-spacing:-.3px}
+.sech:first-of-type{margin-top:20px}
+
+.fold.fig .fico{color:var(--faint);font-size:10px}
+.figbox{text-align:center;padding-top:8px}
+.figbox img{max-width:100%;border:1px solid var(--line);border-radius:2px;background:var(--sheet)}
+.figcap{display:block;font-size:11.5px;color:var(--faint);margin-top:8px;font-family:var(--mono)}
+
+.fold.sol .fico{color:var(--ink);border-color:var(--line-strong);background:var(--bg)}
+.fold.sol .fold-body{padding:6px 16px 14px 14px}
+.srow{display:flex;gap:10px;align-items:flex-start;margin:0 0 8px}
+.srow .slabel{flex:none;min-width:56px;font-family:var(--mono);font-size:11.5px;color:var(--accent);padding-top:4px}
+.srow .stext{flex:1;min-width:0}
+.srow .stext p{margin:0 0 6px}
+
+.fold{border:1px solid var(--line);border-radius:2px;background:var(--card);margin:0 0 7px}
+.fold summary{display:flex;align-items:center;gap:8px;padding:7px 12px;cursor:pointer;list-style:none;font-size:13px;color:var(--muted)}
+.fold summary::-webkit-details-marker{display:none}
+.fold .fico{width:17px;height:17px;border-radius:50%;display:grid;place-items:center;font-size:10.5px;font-family:var(--mono);flex:none;background:var(--sheet);border:1px solid var(--line-strong);color:var(--faint)}
+.fold .ftitle{flex:1;min-width:0;line-height:1.7}
+.fold.alt summary{align-items:flex-start}
+.fold.alt .fico{margin-top:4px}
+.fold.alt .fchev{margin-top:3px}
+.fold .fchev{font-family:var(--mono);color:var(--faint);font-size:10.5px;flex:none;letter-spacing:.04em}
+.fold .fchev::after{content:"展开"}
+.fold[open] .fchev::after{content:"收起"}
+body[data-lang="en"] .fold .fchev::after{content:"open"}
+body[data-lang="en"] .fold[open] .fchev::after{content:"close"}
+.fold[open]{background:var(--sheet);border-color:var(--line-strong)}
+.fold-body{padding:2px 16px 14px 39px;font-size:14.5px;line-height:2;color:var(--ink)}
+.fold.hint .fico{color:var(--accent);border-color:rgba(34,56,181,.3);background:var(--accent-soft)}
+.fold.alt{border-color:rgba(30,127,75,.28)}
+.fold.alt .fico{color:var(--ok);border-color:rgba(30,127,75,.35);background:var(--ok-soft)}
+.fold.alt summary{color:var(--body)}
+.fold.alt[open]{border-color:rgba(30,127,75,.45);background:var(--sheet)}
+.fold.alt .ftitle{color:var(--ink)}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:8px 0 20px}
+.gallery a{border:1px solid var(--line);border-radius:2px;overflow:hidden;background:var(--sheet);display:block}
+.gallery img{width:100%;display:block}
+.gallery span{display:block;font-size:10.5px;color:var(--faint);text-align:center;padding:4px 0;font-family:var(--mono)}
+
+.note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--line-strong);border-radius:2px;padding:13px 16px;font-size:13px;color:var(--muted);margin:18px 0}
+footer{padding:38px 0 54px;color:var(--faint);font-size:12px;border-top:1px solid var(--line);margin-top:40px;font-family:var(--mono);letter-spacing:.02em}
+body[data-lang="zh"] [data-lang="en"]{display:none}
+body[data-lang="en"] [data-lang="zh"]{display:none}
+@media(max-width:820px){.opts{grid-template-columns:1fr}.hero h1{font-size:32px}}
+@media(max-width:640px){
+  .wrap{padding:0 16px}
+  .topbar .wrap{height:50px;gap:10px}
+  .brand small{display:none}
+  .brand{gap:7px;font-size:14.5px}
+  .nav{gap:13px;font-size:12.5px}
+  .lang button{padding:4px 8px;font-size:11px}
+  .hero{padding-top:30px;padding-bottom:6px}
+  .hero h1{font-size:27px;letter-spacing:-.6px}
+  .stats{gap:0;row-gap:12px}
+  .stat{padding-right:16px;margin-right:16px}
+  .stat b{font-size:21px}
+  .phead{padding:16px 16px}
+  .phead h1{font-size:25px}
+  .phead .m{font-size:11px}
+  .note{font-size:13px}
+  .qhead{flex-wrap:wrap;gap:7px}
+  .qhead .right{margin-left:0}
+  .qmarks{display:none}
+  .stem,.part .stem{font-size:15.5px}
+  .part{gap:6px}
+  .part .plabel{min-width:30px;font-size:11.5px}
+  .part .pm{font-size:10.5px}
+  .fold-body{padding-left:14px;padding-right:12px;font-size:14px}
+  .srow{gap:7px}
+  .srow .slabel{min-width:44px;font-size:11px}
+  .ftab{display:block;overflow-x:auto;font-size:12.5px}
+  .ftab th,.ftab td{padding:5px 9px}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+  .plist{grid-template-columns:1fr}
+  .filters{flex-direction:column;align-items:stretch;gap:6px}
+  .filters .grp{margin-right:0}
+}
+@media(max-width:360px){
+  .wrap{padding:0 13px}
+  .nav{gap:10px;font-size:12px}
+  .hero h1{font-size:22px}
+  .brand{font-size:14px}
+}
+
+.chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:22px 0 40px}
+.chcard{display:block;background:var(--card);border:1px solid var(--border);border-radius:4px;padding:16px 16px 14px;color:inherit;text-decoration:none}
+.chcard:hover{border-color:var(--fg)}
+.chcard .no{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.04em}
+.chcard h3{font-family:var(--serif);font-size:19px;margin:5px 0 4px;line-height:1.25}
+.chcard .en{font-size:12.5px;color:var(--muted,#7b766c)}
+.chcard .cnt{margin-top:10px;font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
+.chlist{margin:18px 0 60px}
+.chsec{margin:30px 0 8px;font-family:var(--serif);font-size:16px;padding-bottom:6px;border-bottom:1px solid var(--border);display:flex;gap:10px;align-items:baseline}
+.chsec b{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:500}
+.qrow{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:baseline;padding:11px 4px;border-bottom:1px solid var(--border);text-decoration:none;color:inherit}
+.qrow:hover{background:var(--sheet)}
+.qrow .sid{font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
+.qrow .tx{font-size:14px;line-height:1.65}
+.qrow .mt{font-family:var(--mono);font-size:11px;color:var(--muted,#7b766c);text-align:right;white-space:nowrap}
+.qrow .note{color:var(--accent)}
+.chip.ch{text-decoration:none}
+.cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
+@media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
+</style></head>
+<body data-lang="en">
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="圆" data-en="Circles">圆</small></a>
+  <div style="display:flex;align-items:center;gap:18px">
+    <nav class="nav"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="../about.html" data-zh="说明" data-en="About">说明</a></nav>
+    <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
+  </div>
+</div></div>
+<main><div class="wrap">
+  <div class="crumbs"><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a> / CH 16</div>
+  <div class="phead">
+    <span class="kicker">CH 16 · 5 <span data-zh="小节" data-en="sections">小节</span></span>
+    <h1 data-zh="圆" data-en="Circles">圆</h1>
+    <div class="m" data-zh="Circles" data-en="圆">Circles</div>
+    <p style="max-width:62ch;font-size:14.5px;line-height:1.9;color:var(--ink-2,#4a463f)" data-zh="圆的方程、点线圆与两圆的位置关系；与直线章常跨章出题。" data-en="">圆的方程、点线圆与两圆的位置关系；与直线章常跨章出题。</p>
+    <div class="pmeta">
+      <div><b>80</b><span data-zh="题" data-en="questions">题</span></div>
+      <div><b>18</b><span data-zh="所学校" data-en="schools">所学校</span></div>
+      <div><b>4</b><span data-zh="个年份" data-en="years">个年份</span></div>
+    </div>
+    <a class="btn primary" href="practice-16.html" style="display:inline-block;margin-top:14px;text-decoration:none" data-zh="开始练习 →" data-en="Start practising →">开始练习 →</a>
+  </div>
+  <div class="note" data-zh="这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。" data-en="This is a list, not a worksheet: each row jumps to the question on its paper page, where the full stem, hint and worked answer live. Stems here are plain-text previews only.">这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。</div>
+  <div class="chlist"><h2 class="chsec"><b>16.1</b><span data-zh="16.1 轨迹方程式" data-en="16.1 Equations of Loci">16.1 轨迹方程式</span></h2>
+      <a class="qrow" href="../papers/2026-chungkwo-I.html#q6" data-school="吉隆坡尊孔独立中学">
+          <span class="sid">16.1</span>
+          <span class="tx">A moving point P is twice as far from the point (2,-3) as it is from the x-axis. Find the equation of the locus of P.</span>
+          <span class="mt">2026 · 吉隆坡尊孔独立中学 · 试卷一 · 选择题 · 6 ↗</span>
+        </a><a class="qrow" href="../papers/2026-peimin.html#qp2b-29" data-school="美里培民中学">
+          <span class="sid">16.1</span>
+          <span class="tx">In Figure 4, ABCD is a kite with B on the x-axis and M the intersection of AC and BD. Given A(6,1), C(1,3) and 2BD=7BM,…</span>
+          <span class="mt">2026 · 美里培民中学 · 试卷二 · B 组（七选四） · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2026-wongngiesiong-I.html#qp2-18" data-school="诗巫黄乃裳中学">
+          <span class="sid">16.1</span>
+          <span class="tx">The coordinates of P and Q are (0,k) and (h,0). If the perpendicular bisector of PQ is x-2y+4=0, find the possible value…</span>
+          <span class="mt">2026 · 诗巫黄乃裳中学 · 试卷二 · 作答题 · 3 ↗</span>
+        </a><a class="qrow" href="../papers/2025-jitsin-I.html#qp2yi7-9" data-school="大山脚日新独立中学">
+          <span class="sid">16.1</span>
+          <span class="tx">(b) A moving point is twice as far from (3,2) as it is from (1,3). Find the locus of the moving point.</span>
+          <span class="mt">2025 · 大山脚日新独立中学 · 试卷二 · 乙组（七选四，共 40%） · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2025-kuen-cheng-I-pre.html#qp2a-4" data-school="吉隆坡坤成中学">
+          <span class="sid">16.1</span>
+          <span class="tx">A moving point P moves so that its distance from the x-axis is always twice its distance from (-1,3). Find the locus of…</span>
+          <span class="mt">2025 · 吉隆坡坤成中学 · 试卷二 · A 组（必答，五题全做） · 4 ↗</span>
+        </a><a class="qrow" href="../papers/2025-kuen-cheng-pre.html#qp2a-4" data-school="吉隆坡坤成中学">
+          <span class="sid">16.1</span>
+          <span class="tx">A moving point P moves such that its distance from x-axis is always 2 times its distance from (-1,3). Find the locus of…</span>
+          <span class="mt">2025 · 吉隆坡坤成中学 · 试卷二 · A 组（必答，五题全做） · 4 ↗</span>
+        </a><a class="qrow" href="../papers/2023-tsunjin-II.html#qp2c-8" data-school="吉隆坡循人中学">
+          <span class="sid">16.1</span>
+          <span class="tx">(c) Prove the locus of R is 4(xy-c2)(x2+y2)=l2xy.</span>
+          <span class="mt">2023 · 吉隆坡循人中学 · 试卷二 · 丙组 解析几何（选 1–2 题） · 8 ↗</span>
+        </a><h2 class="chsec"><b>16.2</b><span data-zh="16.2 圆的方程式" data-en="16.2 Equations of Circles">16.2 圆的方程式</span></h2>
+      <a class="qrow" href="../papers/2026-hinhua-II.html#qp2-19" data-school="巴生兴华中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Show that the line y=x+2 meets the circle x2+y2+2y-8=0 at two points A and B, and find |AB|.</span>
+          <span class="mt">2026 · 巴生兴华中学 · 试卷二 · 作答题 · 4 ↗</span>
+        </a><a class="qrow" href="../papers/2026-jitsin-I.html#qp2b-28" data-school="大山脚日新独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(b) Find the equation of the circle passing through (-1,1) and (1,3) whose centre lies on the x-axis.</span>
+          <span class="mt">2026 · 大山脚日新独立中学 · 试卷二 · B 组（七选四） · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2026-tsunjin.html#q11" data-school="吉隆坡循人中学">
+          <span class="sid">16.2</span>
+          <span class="tx">A circle has equation x2+y2-4x-2y+1=0. If the line ax+y-3=0 is an axis of symmetry of the circle, find the value of a.</span>
+          <span class="mt">2026 · 吉隆坡循人中学 · 试卷一 · 选择题 · 11 ↗</span>
+        </a><a class="qrow" href="../papers/2026-peihua.html#q14" data-school="利丰港培华独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">The equation of a circle is (x-2)2+(y+3)2=25. Find the shortest distance from the point (7,9) to this circle.</span>
+          <span class="mt">2026 · 利丰港培华独立中学 · 试卷一 · 选择题 · 14 ↗</span>
+        </a><a class="qrow" href="../papers/2026-payfong.html#q10" data-school="马六甲培风中学">
+          <span class="sid">16.2</span>
+          <span class="tx">The figure shows a circle with centre O, radius of 5 cm and major arc length PQ of 20 cm. Find the angle , in degree.</span>
+          <span class="mt">2026 · 马六甲培风中学 · 试卷一 · 选择题 · 10 ↗</span>
+        </a><a class="qrow" href="../papers/2026-payfong.html#qp2b-30" data-school="马六甲培风中学">
+          <span class="sid">16.2</span>
+          <span class="tx">（题面见原卷）</span>
+          <span class="mt">2026 · 马六甲培风中学 · 试卷二 · B 组（七选四） · 10 ↗</span>
+        </a><a class="qrow" href="../papers/2026-peimin.html#q14" data-school="美里培民中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the equation of the circle with (-1,2) and (5,4) as the endpoints of a diameter.</span>
+          <span class="mt">2026 · 美里培民中学 · 试卷一 · 选择题 · 14 ↗</span>
+        </a><a class="qrow" href="../papers/2026-peimin.html#qp2a-22" data-school="美里培民中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Figure 1 shows a sector PQR with centre P containing an inscribed circle with centre O and radius 2; A and B are the poi…</span>
+          <span class="mt">2026 · 美里培民中学 · 试卷二 · A 组（必答，五题全做） · 2 ↗</span>
+        </a><a class="qrow" href="../papers/2026-wongngiesiong-I.html#qp2-26" data-school="诗巫黄乃裳中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Answer all parts.</span>
+          <span class="mt">2026 · 诗巫黄乃裳中学 · 试卷二 · 作答题 · 11 ↗</span>
+        </a><a class="qrow" href="../papers/2026-sinmin.html#q8" data-school="双溪大年新民独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the radius of the circle C: x2+y2-8x+2y+8=0.</span>
+          <span class="mt">2026 · 双溪大年新民独立中学 · 试卷一 · 选择题 · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2025-chung-hwa-klang.html#qp2yi4-7" data-school="巴生中华独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(b) A circle passes through P(6,-4) and B(1,7) with its centre on the line 2x-3y=6. Find its equation.</span>
+          <span class="mt">2025 · 巴生中华独立中学 · 试卷二 · 乙组（七选四，每题十分） · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2025-jitsin.html#q16" data-school="大山脚日新独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the radius of the circle (x+2)2+(y-4)(y+2)=0.</span>
+          <span class="mt">2025 · 大山脚日新独立中学 · 试卷一 · 选择题 · 16 ↗</span>
+        </a><a class="qrow" href="../papers/2025-jitsin-I.html#q11" data-school="大山脚日新独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">In ABC, A=65 , B=55 and c=10 cm. Find the area of the circumcircle of ABC.</span>
+          <span class="mt">2025 · 大山脚日新独立中学 · 试卷一 · 选择题 · 11 ↗</span>
+        </a><a class="qrow" href="../papers/2025-kuen-cheng-pre.html#q16" data-school="吉隆坡坤成中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the longest distance from (7,-4) to x2+y2-6x+14y+49=0.</span>
+          <span class="mt">2025 · 吉隆坡坤成中学 · 试卷一 · 选择题 · 16 ↗</span>
+        </a><a class="qrow" href="../papers/2025-kuen-cheng-pre.html#qp2b-9" data-school="吉隆坡坤成中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(c) Find the equation of a circle which touches both x-axis and y-axis and passes through the point (1,2).</span>
+          <span class="mt">2025 · 吉隆坡坤成中学 · 试卷二 · B 组（七选四） · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2025-chung-hwa-pre.html#q8" data-school="吉隆坡中华独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">The equation of the circle containing the sector AOB is x2+y2-16x+2y+25=0. If the area of the sector AOB is 25 cm2, find…</span>
+          <span class="mt">2025 · 吉隆坡中华独立中学 · 试卷一 · 选择题 · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2025-chung-hwa-pre.html#q16" data-school="吉隆坡中华独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the length of the radius of the circle 100x2+100y2-200x-300y-699=0.</span>
+          <span class="mt">2025 · 吉隆坡中华独立中学 · 试卷一 · 选择题 · 16 ↗</span>
+        </a><a class="qrow" href="../papers/2025-chung-hwa-pre.html#qp2yi4-28" data-school="吉隆坡中华独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(c) If BC is a diameter of the circumcircle of ABC, find the equation of the circumcircle.</span>
+          <span class="mt">2025 · 吉隆坡中华独立中学 · 试卷二 · 乙组（七选四，每题十分） · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2025-peimin.html#qp2yi4-7" data-school="美里培民中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Answer all parts; each part is independent.</span>
+          <span class="mt">2025 · 美里培民中学 · 试卷二 · 乙组（七选四，每题十分） · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2024-pinhua-II.html#qp2c-7" data-school="巴生滨华中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Answer all parts; each part is independent.</span>
+          <span class="mt">2024 · 巴生滨华中学 · 试卷二 · 丙组 解析几何（选 1–2 题） · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2024-pei-chun-II.html#q15" data-school="笨珍培群独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the equation of the circle with centre (-3,5) that is tangent to the line 7x-24y+41=0.</span>
+          <span class="mt">2024 · 笨珍培群独立中学 · 试卷一 · 选择题 · 15 ↗</span>
+        </a><a class="qrow" href="../papers/2024-chungkwo.html#qp2yi4-8" data-school="吉隆坡尊孔独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">A circle has centre C(3,-2) and one of its tangents is 4x+3y-16=0.</span>
+          <span class="mt">2024 · 吉隆坡尊孔独立中学 · 试卷二 · 乙组（七选四，每题十分） · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2024-peiyuan.html#q14" data-school="金宝培元独中">
+          <span class="sid">16.2</span>
+          <span class="tx">If the circle x2+y2-6x-4y+k=0 is tangent to the x-axis, find the value of k.</span>
+          <span class="mt">2024 · 金宝培元独中 · 试卷一 · 选择题 · 14 ↗</span>
+        </a><a class="qrow" href="../papers/2024-tshung-tsin-I-pre.html#qp2jia-4" data-school="沙巴崇正中学">
+          <span class="sid">16.2</span>
+          <span class="tx">The circle x2+y2-4x+2y-4=0 meets the y-axis at A and B. Find:</span>
+          <span class="mt">2024 · 沙巴崇正中学 · 试卷二 · 甲组（必答，五题全做） · 4 ↗</span>
+        </a><a class="qrow" href="../papers/2024-tshung-tsin-II.html#qp2c-27" data-school="沙巴崇正中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(a) A circle whose centre is in the first quadrant touches the y-axis at the point (0,3) and is orthogonal to the circle…</span>
+          <span class="mt">2024 · 沙巴崇正中学 · 试卷二 · 丙组 解析几何（选 1–2 题） · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2023-jitsin.html#q11" data-school="大山脚日新独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the greatest distance from the fixed point B(8,18) to the circle x2+y2-6x-12y+29=0.</span>
+          <span class="mt">2023 · 大山脚日新独立中学 · 试卷一 · 选择题 · 11 ↗</span>
+        </a><a class="qrow" href="../papers/2023-jitsin.html#qp2yi7-29" data-school="大山脚日新独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(b) A circle passes through (1,1) and (1,-1) and is tangent to the line x-2=0. Find its equation.</span>
+          <span class="mt">2023 · 大山脚日新独立中学 · 试卷二 · 乙组（七选四，共 40%） · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2023-jitsin-pre.html#q5" data-school="大山脚日新独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the length of the diameter of the circle x2+y2+2x+2y-11=0.</span>
+          <span class="mt">2023 · 大山脚日新独立中学 · 试卷一 · 选择题 · 5 ↗</span>
+        </a><a class="qrow" href="../papers/2023-jitsin-pre.html#qp2yi7-7" data-school="大山脚日新独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Answer all parts; each part is independent.</span>
+          <span class="mt">2023 · 大山脚日新独立中学 · 试卷二 · 乙组（七选四，共 40%） · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2023-tsunjin-I.html#qp2yi7-9" data-school="吉隆坡循人中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(a) The line L1:3x-4y+6=0 is given. (i) Prove that L1 is tangent to the circle x2+y2-2x-2y+1=0. (ii) Find the equations…</span>
+          <span class="mt">2023 · 吉隆坡循人中学 · 试卷二 · 乙组（七选四，共 40%） · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2023-chungkwo.html#qp2yi4-8" data-school="吉隆坡尊孔独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">A circle has equation x2+y2-4x-6y-12=0.</span>
+          <span class="mt">2023 · 吉隆坡尊孔独立中学 · 试卷二 · 乙组（七选四，每题十分） · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2023-peimin.html#q12" data-school="美里培民中学">
+          <span class="sid">16.2</span>
+          <span class="tx">A circle passes through (1,1) and (1,-1), and the line x=2 is a tangent to it. Find the equation of the circle.</span>
+          <span class="mt">2023 · 美里培民中学 · 试卷一 · 选择题 · 12 ↗</span>
+        </a><a class="qrow" href="../papers/2023-peimin.html#qp2jia-4" data-school="美里培民中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the equation of the circle passing through P(-1,4) and Q(3,2) whose centre lies on the y-axis.</span>
+          <span class="mt">2023 · 美里培民中学 · 试卷二 · 甲组（必答，五题全做） · 4 ↗</span>
+        </a><a class="qrow" href="../papers/2023-yukchoi.html#q14" data-school="霹雳育才独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">Find the equation of the circle with centre (-5,4) that is tangent to the x-axis.</span>
+          <span class="mt">2023 · 霹雳育才独立中学 · 试卷一 · 选择题 · 14 ↗</span>
+        </a><a class="qrow" href="../papers/2023-yukchoi.html#qp2yi4-10" data-school="霹雳育才独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(b)(i) figure 1 shows a circle through A(8,6), B and the origin O. Given AB=OB and AB OB, find the general equation of t…</span>
+          <span class="mt">2023 · 霹雳育才独立中学 · 试卷二 · 乙组（七选四，每题十分） · 10 ↗</span>
+        </a><a class="qrow" href="../papers/2023-yukchoi.html#qp2yi4-10" data-school="霹雳育才独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(b)(iii) find the coordinates of B.</span>
+          <span class="mt">2023 · 霹雳育才独立中学 · 试卷二 · 乙组（七选四，每题十分） · 10 ↗</span>
+        </a><a class="qrow" href="../papers/2023-keat-hwa.html#qp2yi4-8" data-school="亚罗士打吉华独立中学">
+          <span class="sid">16.2</span>
+          <span class="tx">(a) The equation of a circle is x2+y2+4x+6y+9=0. Find its centre and radius.</span>
+          <span class="mt">2023 · 亚罗士打吉华独立中学 · 试卷二 · 乙组（七选四，每题十分） · 8 ↗</span>
+        </a><h2 class="chsec"><b>16.4</b><span data-zh="16.4 圆与直线的位置关系" data-en="16.4 Position of a Line relative to a Circle">16.4 圆与直线的位置关系</span></h2>
+      <a class="qrow" href="../papers/2026-tsunjin-I.html#q7" data-school="吉隆坡循人中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the greatest distance from the point Q(-7,4) to a point on the circle x2+y2-10x+2y-10=0.</span>
+          <span class="mt">2026 · 吉隆坡循人中学 · 试卷一 · 选择题 · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2026-tsunjin-I.html#qp2-22" data-school="吉隆坡循人中学">
+          <span class="sid">16.4</span>
+          <span class="tx">An equilateral triangle ABC has side a, with A on the y-axis and B (- a2,0 ), C ( a2,0 ). P is a point inside ABC. Find…</span>
+          <span class="mt">2026 · 吉隆坡循人中学 · 试卷二 · 作答题 · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2026-tsunjin-I.html#qp2-23" data-school="吉隆坡循人中学">
+          <span class="sid">16.4</span>
+          <span class="tx">A circle of radius 5 passes through the point (3,1) and is tangent to the line x-2y-1=0. Find the equation of the circle…</span>
+          <span class="mt">2026 · 吉隆坡循人中学 · 试卷二 · 作答题 · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2026-chungkwo-I.html#q11" data-school="吉隆坡尊孔独立中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the length of the tangent from the point (1,2) to the circle 2x2+2y2-4x+8y+2=0.</span>
+          <span class="mt">2026 · 吉隆坡尊孔独立中学 · 试卷一 · 选择题 · 11 ↗</span>
+        </a><a class="qrow" href="../papers/2026-payfong.html#q16" data-school="马六甲培风中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the length of tangent from the point P(1,2) to the circle 3x2+3y2-6x+9y-1=0.</span>
+          <span class="mt">2026 · 马六甲培风中学 · 试卷一 · 选择题 · 16 ↗</span>
+        </a><a class="qrow" href="../papers/2025-chung-hwa-klang.html#q8" data-school="巴生中华独立中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the shortest distance from the point Q(0,1) to the circle x2+y2-6x-10y-2=0.</span>
+          <span class="mt">2025 · 巴生中华独立中学 · 试卷一 · 选择题 · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2025-chung-hwa-klang.html#q9" data-school="巴生中华独立中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the length of the tangent from P(8,3) to the circle x2+y2-8=0.</span>
+          <span class="mt">2025 · 巴生中华独立中学 · 试卷一 · 选择题 · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2025-chung-hwa-klang.html#qp2jia-5" data-school="巴生中华独立中学">
+          <span class="sid">16.4</span>
+          <span class="tx">If the line 5x-12y+k=0 is tangent to the circle x2+y2-6x-4y-3=0, find the value of k.</span>
+          <span class="mt">2025 · 巴生中华独立中学 · 试卷二 · 甲组（必答，五题全做） · 5 ↗</span>
+        </a><a class="qrow" href="../papers/2025-kuen-cheng-I-pre.html#q16" data-school="吉隆坡坤成中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the longest distance from the point (7,-4) to the circle x2+y2-6x+14y+49=0.</span>
+          <span class="mt">2025 · 吉隆坡坤成中学 · 试卷一 · 选择题 · 16 ↗</span>
+        </a><a class="qrow" href="../papers/2025-chung-hwa-pre.html#q14" data-school="吉隆坡中华独立中学">
+          <span class="sid">16.4</span>
+          <span class="tx">An aeroplane flies due west from P(58 S,32 E) to Q(58 S,48 W). Find the distance flown.</span>
+          <span class="mt">2025 · 吉隆坡中华独立中学 · 试卷一 · 选择题 · 14 ↗</span>
+        </a><a class="qrow" href="../papers/2024-jitsin.html#q14" data-school="大山脚日新独立中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the least distance from (8,-2) to the circle x2+y2-4x+2y-6=0.</span>
+          <span class="mt">2024 · 大山脚日新独立中学 · 试卷一 · 选择题 · 14 ↗</span>
+        </a><a class="qrow" href="../papers/2024-jitsin.html#qp2yi4-8" data-school="大山脚日新独立中学">
+          <span class="sid">16.4</span>
+          <span class="tx">(a) The greatest distance from A(a,-2) to the circle x2+y2+2x-4y-4=0 is 6 units. Find the possible values of a.</span>
+          <span class="mt">2024 · 大山脚日新独立中学 · 试卷二 · 乙组（七选四，每题十分） · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2024-kuen-cheng-pre.html#q10" data-school="吉隆坡坤成中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the perpendicular distance from the centre of the circle x2+y2-4x+6y-12=0 and the line 3x+4y=4.</span>
+          <span class="mt">2024 · 吉隆坡坤成中学 · 试卷一 · 选择题 · 10 ↗</span>
+        </a><a class="qrow" href="../papers/2024-tsunjin-I-pre.html#qp2yi4-9" data-school="吉隆坡循人中学">
+          <span class="sid">16.4</span>
+          <span class="tx">(a) If the circle 2y=x2+y2-8 meets the line 3x+y=6 at P and Q, find the length of PQ.</span>
+          <span class="mt">2024 · 吉隆坡循人中学 · 试卷二 · 乙组（七选四，每题十分） · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2024-chungkwo.html#q14" data-school="吉隆坡尊孔独立中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the length of the tangent from (1,2) to the circle x2+y2-6x+12y+17=0.</span>
+          <span class="mt">2024 · 吉隆坡尊孔独立中学 · 试卷一 · 选择题 · 14 ↗</span>
+        </a><a class="qrow" href="../papers/2024-peiyuan.html#qp2yi4-9" data-school="金宝培元独中">
+          <span class="sid">16.4</span>
+          <span class="tx">A circle has equation x2-2x+(y-3)2=4 and a point P(5,4) is given.</span>
+          <span class="mt">2024 · 金宝培元独中 · 试卷二 · 乙组（七选四，每题十分） · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2023-jitsin-pre.html#qp2jia-1" data-school="大山脚日新独立中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the tangent length from the point P(-4,5) to the circle 3x2+3y2-12x+18y-18=0.</span>
+          <span class="mt">2023 · 大山脚日新独立中学 · 试卷二 · 甲组（必答，五题全做） · 1 ↗</span>
+        </a><a class="qrow" href="../papers/2023-peimin.html#q10" data-school="美里培民中学">
+          <span class="sid">16.4</span>
+          <span class="tx">Find the greatest distance from the point (4,2) to the circle x2+y2-2x+4y-4=0.</span>
+          <span class="mt">2023 · 美里培民中学 · 试卷一 · 选择题 · 10 ↗</span>
+        </a><h2 class="chsec"><b>16.5</b><span data-zh="16.5 两圆的位置关系" data-en="16.5 Relative Positions of Two Circles">16.5 两圆的位置关系</span></h2>
+      <a class="qrow" href="../papers/2026-tsunjin-II.html#qp2-24" data-school="吉隆坡循人中学">
+          <span class="sid">16.5</span>
+          <span class="tx">(b) Take P as centre and draw a circle of radius 2. When this circle is externally tangent to the circle (x-5)2+y2=1, fi…</span>
+          <span class="mt">2026 · 吉隆坡循人中学 · 试卷二 · 作答题 · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2026-tsunjin-II.html#qp2-24" data-school="吉隆坡循人中学">
+          <span class="sid">16.5</span>
+          <span class="tx">(c) Under the condition in (b), with t [0,2 ), how many different positions can P take? Explain.</span>
+          <span class="mt">2026 · 吉隆坡循人中学 · 试卷二 · 作答题 · 9 ↗</span>
+        </a><a class="qrow" href="../papers/2025-jitsin-II.html#q5" data-school="大山脚日新独立中学">
+          <span class="sid">16.5</span>
+          <span class="tx">Given the circle (5-p)x2+(p-3)y2-3px+py-p=0 cuts orthogonally the other circle x2+y2+2gx+2fy+c=0. Find the relation of g…</span>
+          <span class="mt">2025 · 大山脚日新独立中学 · 试卷一 · 选择题 · 11 ↗</span>
+        </a><a class="qrow" href="../papers/2024-pinhua-II.html#q11" data-school="巴生滨华中学">
+          <span class="sid">16.5</span>
+          <span class="tx">The circles x2+y2+kx-6y+5=0 and x2+y2+2x+y-1=0 are orthogonal. Find k.</span>
+          <span class="mt">2024 · 巴生滨华中学 · 试卷一 · 选择题 · 11 ↗</span>
+        </a><a class="qrow" href="../papers/2024-hinhua-II.html#qp2c-8" data-school="巴生兴华中学">
+          <span class="sid">16.5</span>
+          <span class="tx">(b) A circle passes through (1,-2), has its centre on x-2y+5=0 and is orthogonal to x2+y2-6x+2y-5=0. Find its equation.</span>
+          <span class="mt">2024 · 巴生兴华中学 · 试卷二 · 丙组 解析几何（选 1–2 题） · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2024-hinhua-II-pre.html#qp2c-25" data-school="巴生兴华中学">
+          <span class="sid">16.5</span>
+          <span class="tx">(b)(i) Circle C1 has parametric equations x=2+3 , y=-4+3 ; circle C2 has polar equation r(r-4 )+3=0. Convert both to Car…</span>
+          <span class="mt">2024 · 巴生兴华中学 · 试卷二 · 丙组 解析几何（选 1–2 题） · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2024-hinhua-II-pre.html#qp2c-25" data-school="巴生兴华中学">
+          <span class="sid">16.5</span>
+          <span class="tx">(b)(ii) Determine the positional relationship of C1 and C2.</span>
+          <span class="mt">2024 · 巴生兴华中学 · 试卷二 · 丙组 解析几何（选 1–2 题） · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2024-pei-chun-II.html#qp2c-8" data-school="笨珍培群独立中学">
+          <span class="sid">16.5</span>
+          <span class="tx">(b) The circle x2+y2-6x+8y-56=0 is externally tangent to x2+y2-2ax+16y+48+a2=0. Find a.</span>
+          <span class="mt">2024 · 笨珍培群独立中学 · 试卷二 · 丙组 解析几何（选 1–2 题） · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2024-peihua-I.html#qp2yi4-7" data-school="利丰港培华独立中学">
+          <span class="sid">16.5</span>
+          <span class="tx">(c) Two coins of radii 12 cm and 8 cm rest together on the straight line CD as shown. Find the shaded area, correct to 2…</span>
+          <span class="mt">2024 · 利丰港培华独立中学 · 试卷二 · 乙组（七选四，每题十分） · 7 ↗</span>
+        </a><a class="qrow" href="../papers/2024-peihua-II.html#qp2c-8" data-school="利丰港培华独立中学">
+          <span class="sid">16.5</span>
+          <span class="tx">(b) The circles C1:x2+y2-2ax+10y+a=0 and C2:x2+y2-2x-4=0 are orthogonal. (iii) Find a; (iv) C1 and C2 meet at A and B; f…</span>
+          <span class="mt">2024 · 利丰港培华独立中学 · 试卷二 · 丙组 解析几何（选 1–2 题） · 8 ↗</span>
+        </a><a class="qrow" href="../papers/2024-peihua-II.html#qp2d-11" data-school="利丰港培华独立中学">
+          <span class="sid">16.5</span>
+          <span class="tx">Answer all parts; each part is independent.</span>
+          <span class="mt">2024 · 利丰港培华独立中学 · 试卷二 · 丁组 微积分（选 1–2 题） · 11 ↗</span>
+        </a><h2 class="chsec"><b>—</b><span data-zh="未标小节" data-en="Section not set">未标小节</span></h2>
+      <a class="qrow" href="../papers/2024-pinhua-I.html#q13" data-school="巴生滨华中学">
+          <span class="sid"></span>
+          <span class="tx">For the circle x2+y2-4(x-y)=1, the point P(5,2) lies the circle, and the greatest distance from P to the circle is .</span>
+          <span class="mt">2024 · 巴生滨华中学 · 试卷一 · 选择题 · 13 ↗</span>
+        </a><a class="qrow" href="../papers/2024-pinhua-I.html#qp2jia-3" data-school="巴生滨华中学">
+          <span class="sid"></span>
+          <span class="tx">（题面见原卷）</span>
+          <span class="mt">2024 · 巴生滨华中学 · 试卷二 · 甲组（必答，五题全做） · 3 ↗</span>
+        </a><a class="qrow" href="../papers/2024-tsunjin-I-pre.html#q13" data-school="吉隆坡循人中学">
+          <span class="sid"></span>
+          <span class="tx">The line through (5,3) that divides the circle x2+y2-4x+6y=11 into two equal parts is</span>
+          <span class="mt">2024 · 吉隆坡循人中学 · 试卷一 · 选择题 · 13 ↗</span>
+        </a><a class="qrow" href="../papers/2024-peihua-I.html#qp2jia-4" data-school="利丰港培华独立中学">
+          <span class="sid"></span>
+          <span class="tx">Find the centre and radius of the circle 5x2+5y2-32x-24y+75=0, and the length of the tangent from (-5,20) to the circle.</span>
+          <span class="mt">2024 · 利丰港培华独立中学 · 试卷二 · 甲组（必答，五题全做） · 4 ↗</span>
+        </a><a class="qrow" href="../papers/2024-peihua-II.html#q11" data-school="利丰港培华独立中学">
+          <span class="sid"></span>
+          <span class="tx">A circle with centre (9,7) is externally tangent to the circle x2+y2+2x-4y=15. Find its radius.</span>
+          <span class="mt">2024 · 利丰港培华独立中学 · 试卷一 · 选择题 · 11 ↗</span>
+        </a><a class="qrow" href="../papers/2023-pinhua.html#q12" data-school="巴生滨华中学">
+          <span class="sid"></span>
+          <span class="tx">A circle passes through (1,1) and (1,-1), and the line x=2 is a tangent to the circle. Find the equation of the circle.</span>
+          <span class="mt">2023 · 巴生滨华中学 · 试卷一 · 选择题 · 12 ↗</span>
+        </a><a class="qrow" href="../papers/2023-pinhua-pre.html#q11" data-school="巴生滨华中学">
+          <span class="sid"></span>
+          <span class="tx">Find the greatest distance from the point A(7,5) to the circle x2+y2-6x-4y+9=0.</span>
+          <span class="mt">2023 · 巴生滨华中学 · 试卷一 · 选择题 · 11 ↗</span>
+        </a></div>
+</div></main>
+<footer><div class="wrap">uecmath · CH 16</div></footer>
+<script>
+document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
+</script>
+<script>
+const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));
+document.querySelectorAll("[data-zh][data-en]").forEach(el=>{el.textContent=el.dataset.zh?el.dataset[l]:el.dataset[l];});};
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);localStorage.setItem("uecmath-lang",b.dataset.setLang);}));
+const ql=new URLSearchParams(location.search).get("lang");const saved=localStorage.getItem("uecmath-lang");setLang(ql||saved||"en");
+</script>
+</body></html>

@@ -94,6 +94,8 @@ for f in sorted(glob.glob("data/questions-*.json")):
                     p["ch"] = ch0
                     if sec0:
                         p["sec"] = sec0
+                    else:
+                        p.pop("sec", None)
                 changed = True
                 rows.append((slug, qkey(q), q.get("topic") or "", canon0, ch0, sec0 or ""))
                 continue
@@ -126,6 +128,8 @@ for f in sorted(glob.glob("data/questions-*.json")):
                     p["ch"] = g[1]
                     if g[2]:
                         p["sec"] = g[2]
+                    else:
+                        p.pop("sec", None)
                 changed = True
                 rows.append((slug, qkey(q), q.get("topic") or "", ", ".join(g[0] for g in got), got[0][1], got[0][2] or ""))
             else:
@@ -137,6 +141,8 @@ for f in sorted(glob.glob("data/questions-*.json")):
                     p["ch"] = g[1]
                     if g[2]:
                         p["sec"] = g[2]
+                    else:
+                        p.pop("sec", None)
                 changed = True
                 mixed.append((slug, qkey(q), " / ".join("%s→%s" % ((p.get("topic") or "?")[:24], g[1]) for p, g in zip(parts, got))))
                 rows.append((slug, qkey(q), q.get("topic") or "", "mixed", "", ""))

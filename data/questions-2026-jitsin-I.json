@@ -1315,8 +1315,7 @@
      "en": "The survival rate of a type of seed is 80%. Find the probability that at least 2 of 10 seeds survive (4 decimal places).",
      "zh": "已知某种植物种子的生存率为 80%，求 10 粒种子中至少有 2 粒种子能生存的概率。（答案准确至四位小数）",
      "topic": "binomial-prob",
-     "ch": 20,
-     "sec": "20.4"
+     "ch": 20
     }
    ],
    "hint": "(a) 价比 $=\\dfrac{\\text{当年价}}{\\text{基期价}}\\times100$，三个未知数各用一个式子就能反推；加权指数 $=\\dfrac{\\sum IW}{\\sum W}$。(b) 千位只能是 $4,5,6$，但要分「千位是偶数」和「千位是奇数」两种情况，个位的可选数字个数不同。(c) 「至少 2 粒」用反面：$1-P(0)-P(1)$，比逐项加十次快。",
