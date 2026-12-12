@@ -174,13 +174,6 @@
     document.querySelectorAll(".tpq").forEach((a) => a.classList.toggle("on", a.dataset.i === String(Number(el.dataset.i))));
   }
 
-  document.getElementById("tpside").addEventListener("click", (ev) => {
-    const a = ev.target.closest('a[href^="#"]');
-    if (!a) return;
-    ev.preventDefault();
-    jump(a.getAttribute("href").slice(1));
-  });
-
   const refreshCount = () => {
     const done = DATA.filter(isDone).length;
     const cnt = document.querySelector(".tpcnt");
