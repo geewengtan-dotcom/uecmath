@@ -297,19 +297,20 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 .nq{font-family:var(--mono);font-size:11px;color:var(--accent);background:none;border:1px solid var(--border);border-radius:3px;padding:1px 6px;cursor:pointer;line-height:1.5}
 .nq:hover{border-color:var(--fg);background:var(--sheet)}
 .nmark{position:fixed;background:rgba(255,214,0,.30);border-top:2px solid #f0a800;pointer-events:none;z-index:95;display:none}
-.nlb{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;overflow:hidden;background:rgba(18,18,16,.95);display:none;z-index:90;flex-direction:column;align-items:center;justify-content:center;padding:18px;box-sizing:border-box;touch-action:none}
+.nlb{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;overflow:hidden;background:#000;display:none;z-index:90;align-items:center;justify-content:center;padding:0;box-sizing:border-box;touch-action:none}
 .nlb.on{display:flex}
-.nlb img{max-width:calc(100vw - 40px);max-height:82vh;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.5);transform-origin:0 0;will-change:transform;touch-action:none}
-.nlb .nbar{margin-top:12px;display:flex;gap:16px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
-.nlb button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
-.nlb button:hover{border-color:#eee}
-.ncr{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;overflow:hidden;background:rgba(18,18,16,.9);display:none;z-index:92;flex-direction:column;align-items:center;justify-content:center;padding:18px;box-sizing:border-box;touch-action:none}
+.nlb img{max-width:100%;max-height:100%;background:#fff;display:block;transform-origin:0 0;will-change:transform;touch-action:none;user-select:none;-webkit-user-drag:none}
+.nlb .nbar{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:12px;align-items:center;color:#ddd;font-family:var(--mono);font-size:12px;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:5px 10px 5px 14px;opacity:.45;transition:opacity .18s;white-space:nowrap}
+.nlb:hover .nbar,.nlb:active .nbar{opacity:1}
+.nlb button{background:none;border:0;color:#e8e6e0;border-radius:999px;padding:3px 9px;cursor:pointer;font-family:var(--mono);font-size:12px}
+.nlb button:hover{background:rgba(255,255,255,.16)}
+.ncr{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;overflow:hidden;background:#000;display:none;z-index:92;align-items:center;justify-content:center;padding:0;box-sizing:border-box;touch-action:none}
 .ncr.on{display:flex}
-.ncr .crbox{background:#fff;border-radius:3px;box-shadow:0 8px 40px rgba(0,0,0,.5);overflow:hidden;max-width:100%}
+.ncr .crbox{background:#fff;overflow:hidden;max-width:100%;max-height:100%}
 .ncr .crimg{background-repeat:no-repeat;background-color:#fff;width:min(860px,calc(100vw - 40px));transform-origin:0 0;will-change:transform;touch-action:none}
-.ncr .crbar{margin-top:12px;display:flex;gap:14px;align-items:center;color:#cfcdc6;font-family:var(--mono);font-size:12px}
-.ncr button{background:none;border:1px solid #5a5852;color:#eee;border-radius:3px;padding:4px 11px;cursor:pointer;font-family:var(--mono);font-size:12px}
-.ncr button:hover{border-color:#eee}
+.ncr .crbar{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:12px;align-items:center;color:#ddd;font-family:var(--mono);font-size:12px;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:5px 10px 5px 14px;max-width:92vw}
+.ncr button{background:none;border:0;color:#e8e6e0;border-radius:999px;padding:3px 9px;cursor:pointer;font-family:var(--mono);font-size:12px}
+.ncr button:hover{background:rgba(255,255,255,.16)}
 @media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
@@ -559,7 +560,7 @@ body{background-image:none}
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
 </script>
-<script src="../assets/notes.js?v=5" defer></script>
+<script src="../assets/notes.js?v=6" defer></script>
 <script>
 const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));
