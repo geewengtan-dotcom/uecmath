@@ -22,11 +22,11 @@
     },
     {
      "zh": "$-2$ 或 $4$",
-     "en": "$-2$ 或 $4$"
+     "en": "$-2$ or $4$"
     },
     {
      "zh": "$-4$ 或 $2$",
-     "en": "$-4$ 或 $2$"
+     "en": "$-4$ or $2$"
     }
    ],
    "answer": 3,
@@ -1382,19 +1382,19 @@
    "zh": "某射击运动员在一次练习中，进行了 50 次单发射击。没击中目标的次数为 15 次。以这次练习中的数据为该运动员每次射击击中目标的概率为 $p$，且每次射击属独立事件。",
    "en": "An athlete made 50 single shots in a practice session, missing the target 15 times. Take the proportion of hits in this session as the probability $p$ that the athlete hits the target in any single shot, and assume the shots are independent.",
    "hint": "(a) 圆桌排列先固定一人；把「甲乙相邻」当一块，用总数减去「丙丁也相邻」的情形。(b) 由频率估概率 $p=\\dfrac{35}{50}$，至少 $2$ 次用 $1-P(0)-P(1)$。",
-   "hintEn": "(a) In a circular arrangement fix one person; treat the (甲乙) pair as one block and subtract the cases where (丙丁) are also adjacent. (b) Estimate $p=\\dfrac{35}{50}$ from the data, then use $1-P(0)-P(1)$ for at least two hits.",
+   "hintEn": "(a) In a circular arrangement fix one person; treat the (A, B) pair as one block and subtract the cases where (C, D) are also adjacent. (b) Estimate $p=\\dfrac{35}{50}$ from the data, then use $1-P(0)-P(1)$ for at least two hits.",
    "solution": [
     {
      "label": "(a) 甲乙相邻",
-     "labelEn": "(a) 甲乙 together",
+     "labelEn": "(a) A and B together",
      "text": "把甲乙捆成一块，与其余 $6$ 人共 $7$ 个单位围圆桌：$(7-1)!\\times2=1440$。",
-     "textEn": "Treat 甲乙 as one unit, giving $7$ units around the table: $(7-1)!\\times2=1440$."
+     "textEn": "Treat A and B as one unit, giving $7$ units around the table: $(7-1)!\\times2=1440$."
     },
     {
      "label": "(a) 减去丙丁相邻",
-     "labelEn": "(a) Subtract 丙丁 adjacent",
+     "labelEn": "(a) Subtract C and D adjacent",
      "text": "此时再把丙丁捆成一块，共 $6$ 个单位：$(6-1)!\\times2\\times2=480$。",
-     "textEn": "If 丙丁 are also adjacent, there are $6$ units: $(6-1)!\\times2\\times2=480$."
+     "textEn": "If C and D are also adjacent, there are $6$ units: $(6-1)!\\times2\\times2=480$."
     },
     {
      "label": "(a) 结论",

@@ -1504,11 +1504,26 @@
      "en": "The table gives the prices and weights of three foods X, Y, Z in 2014 (base year) and 2024. Find $a$, $b$ and $c$.",
      "table": {
       "head": [
-       "食品 / Food",
-       "2014 年 (RM)",
-       "2024 年 (RM)",
-       "价比 / Index",
-       "权数 / $w$"
+       {
+        "zh": "食品",
+        "en": "Food"
+       },
+       {
+        "zh": "2014 年 (RM)",
+        "en": "2014 (RM)"
+       },
+       {
+        "zh": "2024 年 (RM)",
+        "en": "2024 (RM)"
+       },
+       {
+        "zh": "价比",
+        "en": "Index"
+       },
+       {
+        "zh": "权数",
+        "en": "$w$"
+       }
       ],
       "rows": [
        [
@@ -1548,7 +1563,10 @@
      "en": "The table shows the marks of $120$ students. Find the mean mark.",
      "table": {
       "head": [
-       "分数 / Mark",
+       {
+        "zh": "分数",
+        "en": "Mark"
+       },
        "30–39",
        "40–49",
        "50–59",
@@ -1559,7 +1577,10 @@
       ],
       "rows": [
        [
-        "人数 / Frequency",
+        {
+         "zh": "人数",
+         "en": "Frequency"
+        },
         "5",
         "12",
         "25",

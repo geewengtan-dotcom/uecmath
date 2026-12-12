@@ -41,10 +41,10 @@
    "zh": "若一元二次方程式 $16x^{2}+ax+1=0$ 的一个实根是另一实根的立方，则 $a$ 的可能值为",
    "en": "If one real root of the quadratic equation $16x^{2}+ax+1=0$ is the cube of the other real root, the possible values of $a$ are",
    "options": [
-    "$-10$ 或 $10$",
-    "$-6$ 或 $-10$",
-    "$8$ 或 $-8$",
-    "$-6$ 或 $10$"
+    "$-10$@@$10$",
+    "$-6$@@$-10$",
+    "$8$@@$-8$",
+    "$-6$@@$10$"
    ],
    "answer": 0,
    "hint": "设两根为 $r$ 与 $r^{3}$，用两根之积 $r^{4}=\\dfrac{1}{16}$ 求 $r$。",
@@ -97,9 +97,9 @@
    "zh": "解不等式 $\\dfrac{1}{2-x}\\le\\dfrac{1}{x-3}$。",
    "en": "Solve the inequality $\\dfrac{1}{2-x}\\le\\dfrac{1}{x-3}$.",
    "options": [
-    "$x\\le\\dfrac52$ 或 $x>3$",
+    "$x\\le\\dfrac52$@@$x>3$",
     "$\\dfrac12<x<\\dfrac52$",
-    "$2<x\\le\\dfrac52$ 或 $x>3$",
+    "$2<x\\le\\dfrac52$@@$x>3$",
     "$2<x<\\dfrac52$"
    ],
    "answer": 2,
@@ -214,7 +214,7 @@
    "options": [
     "$120^{\\circ}$",
     "$75^{\\circ}$",
-    "$30^{\\circ}$ 或 $150^{\\circ}$",
+    "$30^{\\circ}$@@$150^{\\circ}$",
     "$30^{\\circ}$"
    ],
    "answer": 3,

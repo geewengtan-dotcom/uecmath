@@ -455,19 +455,19 @@
    "options": [
     {
      "zh": "高二生的人数比高三生的人数少 $20\\%$",
-     "en": "高二生的人数比高三生的人数少 $20\\%$"
+     "en": "The number of Senior 2 students is $20\\%$ less than that of Senior 3"
     },
     {
      "zh": "高二生的人数是高三人数的 $120\\%$",
-     "en": "高二生的人数是高三人数的 $120\\%$"
+     "en": "The number of Senior 2 students is $120\\%$ of that of Senior 3"
     },
     {
      "zh": "高三生的人数比高二生的人数少 $20\\%$",
-     "en": "高三生的人数比高二生的人数少 $20\\%$"
+     "en": "The number of Senior 3 students is $20\\%$ less than that of Senior 2"
     },
     {
      "zh": "高三生的人数是高二人数的 $120\\%$",
-     "en": "高三生的人数是高二人数的 $120\\%$"
+     "en": "The number of Senior 3 students is $120\\%$ of that of Senior 2"
     }
    ],
    "answer": 2,
@@ -704,7 +704,7 @@
     },
     {
      "zh": "不存在",
-     "en": "不存在"
+     "en": "does not exist"
     }
    ],
    "answer": 1,
@@ -1213,7 +1213,10 @@
    ],
    "table": {
     "head": [
-     "血型",
+     {
+      "zh": "血型",
+      "en": "Blood group"
+     },
      "A",
      "B",
      "AB",
@@ -1221,9 +1224,12 @@
     ],
     "rows": [
      [
-      "基因组",
-      "$I^{A}I^{A}$ 或 $I^{A}I^{O}$",
-      "$I^{B}I^{B}$ 或 $I^{B}I^{O}$",
+      {
+       "zh": "基因组",
+       "en": "Genotype"
+      },
+      "$I^{A}I^{A}$@@$I^{A}I^{O}$",
+      "$I^{B}I^{B}$@@$I^{B}I^{O}$",
       "$I^{A}I^{B}$",
       "$I^{O}I^{O}$"
      ]

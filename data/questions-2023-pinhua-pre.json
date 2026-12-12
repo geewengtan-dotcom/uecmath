@@ -71,8 +71,8 @@
    "options": [
     "$-3\\le x\\le1$",
     "$1\\le x\\le3$",
-    "$x\\le-3$ 或 $x\\ge1$",
-    "$x\\le1$ 或 $x\\ge3$"
+    "$x\\le-3$@@$x\\ge1$",
+    "$x\\le1$@@$x\\ge3$"
    ],
    "answer": 2,
    "hint": "两边都有因子 $(x+3)$，须按 $x+3$ 的正负分类讨论。",
@@ -417,10 +417,10 @@
    "zh": "若 $\\sin x:\\sin\\dfrac{x}{2}=6:5$，求 $\\sin x$ 的值。",
    "en": "If $\\sin x:\\sin\\dfrac{x}{2}=6:5$, find the value of $\\sin x$.",
    "options": [
-    "$\\dfrac35$ 或 $-\\dfrac12$",
-    "$\\dfrac45$ 或 $-\\dfrac13$",
-    "$\\dfrac{12}{25}$ 或 $-\\dfrac25$",
-    "$\\dfrac{24}{25}$ 或 $-\\dfrac45$"
+    "$\\dfrac35$@@$-\\dfrac12$",
+    "$\\dfrac45$@@$-\\dfrac13$",
+    "$\\dfrac{12}{25}$@@$-\\dfrac25$",
+    "$\\dfrac{24}{25}$@@$-\\dfrac45$"
    ],
    "answer": 3,
    "hint": "$\\sin x=2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}$，先求 $\\cos\\dfrac{x}{2}$。",

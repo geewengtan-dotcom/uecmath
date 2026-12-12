@@ -14,19 +14,19 @@
    "options": [
     {
      "zh": "$f(x)$ 是奇函数",
-     "en": "$f(x)$ 是奇函数"
+     "en": "$f(x)$ is odd"
     },
     {
      "zh": "$f(x)$ 是偶函数",
-     "en": "$f(x)$ 是偶函数"
+     "en": "$f(x)$ is even"
     },
     {
      "zh": "$f(x)$ 既是奇函数也是偶函数",
-     "en": "$f(x)$ 既是奇函数也是偶函数"
+     "en": "$f(x)$ is both odd and even"
     },
     {
      "zh": "$f(x)$ 不是奇函数也不是偶函数",
-     "en": "$f(x)$ 不是奇函数也不是偶函数"
+     "en": "$f(x)$ is neither odd nor even"
     }
    ],
    "answer": 1,
@@ -67,11 +67,11 @@
     },
     {
      "zh": "$x<-3$ 或 $x>1$",
-     "en": "$x<-3$ 或 $x>1$"
+     "en": "$x<-3$ or $x>1$"
     },
     {
      "zh": "$x>-3$ 且 $x\neq1$",
-     "en": "$x>-3$ 且 $x\neq1$"
+     "en": "$x>-3$ and $x\neq1$"
     }
    ],
    "answer": 2,
@@ -365,7 +365,7 @@
     },
     {
      "zh": "无法确定",
-     "en": "无法确定"
+     "en": "cannot be determined"
     }
    ],
    "answer": 1,
@@ -788,19 +788,19 @@
    "options": [
     {
      "zh": "$f(-2)$ 为极小值",
-     "en": "$f(-2)$ 为极小值"
+     "en": "$f(-2)$ is a minimum"
     },
     {
      "zh": "$f(0)$ 为极大值",
-     "en": "$f(0)$ 为极大值"
+     "en": "$f(0)$ is a maximum"
     },
     {
      "zh": "$f(3)$ 为极大值",
-     "en": "$f(3)$ 为极大值"
+     "en": "$f(3)$ is a maximum"
     },
     {
      "zh": "$f(4)$ 为极大值",
-     "en": "$f(4)$ 为极大值"
+     "en": "$f(4)$ is a maximum"
     }
    ],
    "answer": 2,
@@ -1917,7 +1917,7 @@
      "label": "(c) 计算",
      "labelEn": "(c) Evaluate",
      "text": "$=\\pi\\left[-2e^{-2x}-4e^{-x}\\right]_{-2}^{0}=\\pi\\left[-6-\\left(-2e^{4}-4e^{2}\\right)\\right]=\\pi\\left(2e^{4}+4e^{2}-6\\right)\\approx417.05$。",
-     "textEn": "$=\\pi\\left(2e^{4}+4e^{2}-6\\right)\\approx417.05$（立方单位 / cubic units）。"
+     "textEn": "$=\\pi\\left(2e^{4}+4e^{2}-6\\right)\\approx417.05$(cubic units)."
     }
    ],
    "status": "checked",

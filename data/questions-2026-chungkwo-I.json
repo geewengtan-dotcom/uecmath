@@ -1,1251 +1,1256 @@
 {
-  "paper": "2026-chungkwo-I",
-  "section": "吉隆坡尊孔独立中学 2026 毕业考 高级数学 I",
-  "note": "试卷一 15 题选择题（30%）+ 试卷二 12 题作答题（70%），第 1–5 题各 4%、第 6–10 题各 6%、第 11–12 题各 10%。",
-  "questions": [
+ "paper": "2026-chungkwo-I",
+ "section": "吉隆坡尊孔独立中学 2026 毕业考 高级数学 I",
+ "note": "试卷一 15 题选择题（30%）+ 试卷二 12 题作答题（70%），第 1–5 题各 4%、第 6–10 题各 6%、第 11–12 题各 10%。",
+ "questions": [
+  {
+   "no": 1,
+   "page": 1,
+   "topic": "quadratic-roots",
+   "topicZh": "二次方程的根",
+   "topicEn": "Roots of a quadratic",
+   "en": "If the roots of $ax^{2}-bx-c=0$ are $2$ and $3$, find the roots of $ax^{2}+bx+c=0$.",
+   "zh": "若方程式 $ax^{2}-bx-c=0$ 的两个根为 $2$ 及 $3$，求 $ax^{2}+bx+c=0$ 的两个根。",
+   "options": [
+    "$1,\\ 6$",
+    "$-6,\\ 1$",
+    "$-1,\\ 6$",
+    "$-1,\\ -6$"
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "先把 $ax^{2}-bx-c=0$ 的和、积分别写出来，再回头看第二个方程式：它的 $x$ 项符号反了、常数项符号也反了，恰好等于把每个根乘 $-1$ 再……动手算比猜快。",
+   "hintEn": "Write down the sum and product for the first equation, then note what happens to both when the signs of the $x$ term and the constant are reversed.",
+   "solution": [
     {
-      "no": 1,
-      "page": 1,
-      "topic": "quadratic-roots",
-      "topicZh": "二次方程的根",
-      "topicEn": "Roots of a quadratic",
-      "en": "If the roots of $ax^{2}-bx-c=0$ are $2$ and $3$, find the roots of $ax^{2}+bx+c=0$.",
-      "zh": "若方程式 $ax^{2}-bx-c=0$ 的两个根为 $2$ 及 $3$，求 $ax^{2}+bx+c=0$ 的两个根。",
-      "options": [
-        "$1,\\ 6$",
-        "$-6,\\ 1$",
-        "$-1,\\ 6$",
-        "$-1,\\ -6$"
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "先把 $ax^{2}-bx-c=0$ 的和、积分别写出来，再回头看第二个方程式：它的 $x$ 项符号反了、常数项符号也反了，恰好等于把每个根乘 $-1$ 再……动手算比猜快。",
-      "hintEn": "Write down the sum and product for the first equation, then note what happens to both when the signs of the $x$ term and the constant are reversed.",
-      "solution": [
-        {
-          "label": "和与积",
-          "labelEn": "Sum and product",
-          "text": "$\\dfrac{b}{a}=5$，$-\\dfrac{c}{a}=6$，故 $\\dfrac{c}{a}=-6$。",
-          "textEn": "$\\frac{b}{a}=5$, $-\\frac{c}{a}=6$."
-        },
-        {
-          "label": "新方程",
-          "labelEn": "New equation",
-          "text": "$ax^{2}+bx+c=0$ 的和 $=-\\dfrac{b}{a}=-5$，积 $=\\dfrac{c}{a}=-6$。",
-          "textEn": "Sum $=-5$, product $=-6$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "两根为 $-6$ 及 $1$，即 $\\boxed{\\text{B}}$。",
-          "textEn": "$-6$ and $1$: $\\boxed{\\text{B}}$."
-        }
-      ]
+     "label": "和与积",
+     "labelEn": "Sum and product",
+     "text": "$\\dfrac{b}{a}=5$，$-\\dfrac{c}{a}=6$，故 $\\dfrac{c}{a}=-6$。",
+     "textEn": "$\\frac{b}{a}=5$, $-\\frac{c}{a}=6$."
     },
     {
-      "no": 2,
-      "page": 1,
-      "topic": "surds",
-      "topicZh": "根式",
-      "topicEn": "Surds",
-      "en": "If $\\sqrt{a+2\\sqrt{24}}=2+\\sqrt{6}$, find the value of $a$.",
-      "zh": "若 $\\sqrt{a+2\\sqrt{24}}=2+\\sqrt{6}$，求 $a$ 的值。",
-      "options": [
-        "$8$",
-        "$10$",
-        "$12$",
-        "$14$"
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "把右边平方。根号里的 $2\\sqrt{24}$ 形状提示你：平方后应出现一个 $\\sqrt{24}$ 的倍数，两边的「有理部分」和「根号部分」分别对照即可。",
-      "hintEn": "Square the right-hand side and compare the rational part and the surd part separately.",
-      "solution": [
-        {
-          "label": "平方",
-          "labelEn": "Square",
-          "text": "$(2+\\sqrt6)^{2}=4+4\\sqrt6+6=10+4\\sqrt6$。",
-          "textEn": "$=10+4\\sqrt6$."
-        },
-        {
-          "label": "对照",
-          "labelEn": "Compare",
-          "text": "$4\\sqrt6=2\\sqrt{24}$，故 $a=10$。",
-          "textEn": "$4\\sqrt6=2\\sqrt{24}$, so $a=10$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{10}$（B）。",
-          "textEn": "$\\boxed{10}$ (B)."
-        }
-      ]
+     "label": "新方程",
+     "labelEn": "New equation",
+     "text": "$ax^{2}+bx+c=0$ 的和 $=-\\dfrac{b}{a}=-5$，积 $=\\dfrac{c}{a}=-6$。",
+     "textEn": "Sum $=-5$, product $=-6$."
     },
     {
-      "no": 3,
-      "page": 1,
-      "topic": "composite-functions",
-      "topicZh": "复合函数",
-      "topicEn": "Composite functions",
-      "en": "The functions $f$ and $g$ are defined by $f:x\\mapsto 2-\\sqrt{2}\\sin x$, $0\\le x\\le 2\\pi$, and $g:x\\mapsto \\dfrac{x}{2}$, $0\\le x\\le 2\\pi$. Solve the equation $fg(x)=1$.",
-      "zh": "若函数 $f$ 及 $g$ 的定义如下：$f:x\\mapsto 2-\\sqrt{2}\\sin x$，$0\\le x\\le 2\\pi$；$g:x\\mapsto \\dfrac{x}{2}$，$0\\le x\\le 2\\pi$。解方程式 $fg(x)=1$。",
-      "options": [
-        "$\\dfrac{\\pi}{6}$",
-        "$\\dfrac{\\pi}{4}$",
-        "$\\dfrac{\\pi}{3}$",
-        "$\\dfrac{\\pi}{2}$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "$fg(x)$ 是 $f(g(x))=f\\left(\\dfrac{x}{2}\\right)$，不是相乘。把 $\\dfrac{x}{2}$ 塞进 $\\sin$ 里面，解出 $\\dfrac{x}{2}$ 的两个可能值，再乘 2 回 $x$，最后检查是否都在 $0\\le x\\le 2\\pi$ 内。",
-      "hintEn": "$fg(x)$ means $f(g(x))=f\\left(\\frac{x}{2}\\right)$. Solve for $\\frac{x}{2}$ first, then double it and check the range.",
-      "solution": [
-        {
-          "label": "代入",
-          "labelEn": "Substitute",
-          "text": "$2-\\sqrt2\\sin\\dfrac{x}{2}=1\\Rightarrow \\sin\\dfrac{x}{2}=\\dfrac{1}{\\sqrt2}$。",
-          "textEn": "$\\sin\\frac{x}{2}=\\frac{1}{\\sqrt2}$."
-        },
-        {
-          "label": "解",
-          "labelEn": "Solve",
-          "text": "$\\dfrac{x}{2}=45^{\\circ}$ 或 $135^{\\circ}$，即 $x=90^{\\circ}$ 或 $270^{\\circ}$。",
-          "textEn": "$\\frac{x}{2}=45^\\circ$ or $135^\\circ$, so $x=90^\\circ$ or $270^\\circ$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "选项中只有 $\\dfrac{\\pi}{2}$，即 $\\boxed{\\text{D}}$。",
-          "textEn": "Only $\\frac{\\pi}{2}$ is offered: $\\boxed{\\text{D}}$."
-        }
-      ],
-      "issue": "方程在 $0\\le x\\le 2\\pi$ 内其实有两个解：$x=\\dfrac{\\pi}{2}$ 及 $x=\\dfrac{3\\pi}{2}$，而选项只列出前者。按选项作答取 $\\dfrac{\\pi}{2}$，原卷疑漏了一个选项。",
-      "issueEn": "There are two solutions in $0\\le x\\le 2\\pi$: $x=\\frac{\\pi}{2}$ and $x=\\frac{3\\pi}{2}$, but only the first is offered. Answering by the options gives $\\frac{\\pi}{2}$; the paper seems to be missing an option."
-    },
-    {
-      "no": 4,
-      "page": 1,
-      "topic": "binomial-expansion",
-      "topicZh": "二项式展开",
-      "topicEn": "Binomial expansion",
-      "en": "Find the constant term in the expansion of $\\left(4x+\\dfrac{10}{x^{2}}\\right)^{3}$.",
-      "zh": "求 $\\left(4x+\\dfrac{10}{x^{2}}\\right)^{3}$ 的展开式中的常数项。",
-      "options": [
-        "$64$",
-        "$480$",
-        "$1000$",
-        "$1200$"
-      ],
-      "answer": 1,
-      "status": "checked",
-      "hint": "通项是 $C_{r}^{3}(4x)^{3-r}\\left(\\dfrac{10}{x^{2}}\\right)^{r}$。写出 $x$ 的指数 $3-r-2r$，令它等于 0 定出 $r$，再把系数乘起来。",
-      "hintEn": "Write the general term, set the exponent of $x$, namely $3-r-2r$, to zero, then multiply the coefficients.",
-      "solution": [
-        {
-          "label": "通项",
-          "labelEn": "General term",
-          "text": "$x$ 的指数 $=3-3r=0\\Rightarrow r=1$。",
-          "textEn": "$3-3r=0$, so $r=1$."
-        },
-        {
-          "label": "系数",
-          "labelEn": "Coefficient",
-          "text": "$C_{1}^{3}\\cdot 4^{2}\\cdot 10=3\\cdot16\\cdot10=480$。",
-          "textEn": "$=480$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{480}$（B）。",
-          "textEn": "$\\boxed{480}$ (B)."
-        }
-      ]
-    },
-    {
-      "no": 5,
-      "page": 2,
-      "topic": "rational-inequalities",
-      "topicZh": "分式不等式",
-      "topicEn": "Rational inequalities",
-      "en": "If the solution of $\\dfrac{(x-a)(x-b)}{x+1}\\ge 0$ is $(-1,2]\\cup[3,\\infty)$, where $a<b$, find the value of $a-b$.",
-      "zh": "若不等式 $\\dfrac{(x-a)(x-b)}{x+1}\\ge 0$ 的解为 $(-1,2]\\cup[3,\\infty)$，其中 $a<b$，求 $a-b$ 的值。",
-      "options": [
-        "$-1$",
-        "$1$",
-        "$2$",
-        "$4$"
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "解集的三个「边界」$-1$、$2$、$3$ 就是分母零点与 $a$、$b$。分母那端永远取开，所以 $x=-1$ 对应分母；剩下的两个数按大小配对给 $a$、$b$。",
-      "hintEn": "The three endpoints $-1,2,3$ are the zero of the denominator and $a,b$; the open end belongs to the denominator, and $a<b$ fixes the rest.",
-      "solution": [
-        {
-          "label": "配对",
-          "labelEn": "Match",
-          "text": "分母零点 $x=-1$，故 $a=2$、$b=3$。",
-          "textEn": "The only zero of the denominator is $x=-1$, which is excluded, so the boundary points that appear closed in the solution come from the numerator: $a=2$ and $b=3$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$a-b=\\boxed{-1}$（A）。",
-          "textEn": "Thus $a-b=2-3=\\boxed{-1}$ (A)."
-        }
-      ]
-    },
-    {
-      "no": 6,
-      "page": 2,
-      "topic": "locus",
-      "topicZh": "轨迹",
-      "topicEn": "Locus",
-      "en": "A moving point $P$ is twice as far from the point $(2,-3)$ as it is from the $x$-axis. Find the equation of the locus of $P$.",
-      "zh": "已知一动点 $P$ 到 $x$ 轴的距离等于它到点 $(2,-3)$ 的距离的两倍，求 $P$ 的轨迹方程式。",
-      "options": [
-        "$3x^{2}+4y^{2}-16x+24y+52=0$",
-        "$2x^{2}+y^{2}-8x+12y+26=0$",
-        "$4x^{2}+3y^{2}-16x+24y+52=0$",
-        "$x^{2}+2y^{2}-8x+12y+26=0$"
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "到 $x$ 轴的距离是 $|y|$，不是 $y$；两边平方后 $y^{2}$ 与 $4y^{2}$ 相减，$x^{2}$ 的系数会比 $y^{2}$ 大——哪个选项符合这一点，可以先筛掉一半。",
-      "hintEn": "The distance to the $x$-axis is $|y|$. After squaring, the coefficient of $x^{2}$ must exceed that of $y^{2}$.",
-      "solution": [
-        {
-          "label": "列式",
-          "labelEn": "Set up",
-          "text": "$|y|=2\\sqrt{(x-2)^{2}+(y+3)^{2}}$。",
-          "textEn": "The distance from $P(x,y)$ to the $y$-axis is $|x|$, and its distance to the point $(1,2)$ is $\\sqrt{(x-1)^{2}+(y-2)^{2}}$, so $|x|=2\\sqrt{(x-1)^{2}+(y-2)^{2}}$."
-        },
-        {
-          "label": "平方",
-          "labelEn": "Square",
-          "text": "$y^{2}=4(x^{2}-4x+4)+4(y^{2}+6y+9)$。",
-          "textEn": "Squaring: $x^{2}=4\\left(x^{2}-2x+1+y^{2}-4y+4\\right)$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "移项得 $\\boxed{4x^{2}+3y^{2}-16x+24y+52=0}$（C）。",
-          "textEn": "Collecting terms gives $\\boxed{3x^{2}+4y^{2}-8x-16y+20=0}$ (C)."
-        }
-      ]
-    },
-    {
-      "no": 7,
-      "page": 2,
-      "topic": "trig-signs",
-      "topicZh": "三角函数的符号",
-      "topicEn": "Signs of trigonometric ratios",
-      "en": "Given that $\\cos\\theta\\cot\\theta>0$, in which quadrants can $\\theta$ lie?",
-      "zh": "已知 $\\cos\\theta\\cot\\theta>0$，那么角 $\\theta$ 在哪一个象限？",
-      "options": [
-        "Q1 & Q2",
-        "Q2 & Q3",
-        "Q3 & Q4",
-        "Q1 & Q4"
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "把 $\\cot\\theta$ 写成 $\\dfrac{\\cos\\theta}{\\sin\\theta}$，乘积变成 $\\dfrac{\\cos^{2}\\theta}{\\sin\\theta}$：分子恒正，所以符号只由 $\\sin\\theta$ 决定。",
-      "hintEn": "Write $\\cot\\theta=\\frac{\\cos\\theta}{\\sin\\theta}$; the product becomes $\\frac{\\cos^{2}\\theta}{\\sin\\theta}$, so only $\\sin\\theta$ decides the sign.",
-      "solution": [
-        {
-          "label": "化简",
-          "labelEn": "Simplify",
-          "text": "$\\cos\\theta\\cot\\theta=\\dfrac{\\cos^{2}\\theta}{\\sin\\theta}>0$。",
-          "textEn": "$=\\frac{\\cos^{2}\\theta}{\\sin\\theta}>0$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\sin\\theta>0$，即第一、二象限，$\\boxed{\\text{A}}$。",
-          "textEn": "$\\sin\\theta>0$: quadrants I and II, $\\boxed{\\text{A}}$."
-        }
-      ]
-    },
-    {
-      "no": 8,
-      "page": 2,
-      "topic": "transition-probability",
-      "topicZh": "状态转移概率",
-      "topicEn": "Transition probabilities",
-      "en": "In a city the weather is either sunny or rainy. If a day is sunny, the next day is sunny with probability $0.7$; if a day is rainy, the next day is rainy with probability $0.8$. If 1 September is sunny with probability $0.4$, find the probability that 3 September is sunny.",
-      "zh": "某城市每天的天气要么是晴天，要么是雨天。若某天是晴天，则下一天也是晴天的概率为 $0.7$；若某天是雨天，则下一天也是雨天的概率为 $0.8$。若 9 月 1 日是晴天的概率为 $0.4$，求 9 月 3 日是晴天的概率。",
-      "options": [
-        "$0.12$",
-        "$0.28$",
-        "$0.40$",
-        "$0.55$"
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "只问第 3 天，不必画整棵树：先算 9 月 2 日晴、雨各多少，再用「晴→晴」$0.7$ 与「雨→晴」$0.2$ 各乘一次相加。注意「雨→雨是 0.8」意味着「雨→晴是 0.2」。",
-      "hintEn": "First get the sunny/rainy split on 2 September, then weight $0.7$ and $0.2$ respectively.",
-      "solution": [
-        {
-          "label": "9 月 2 日",
-          "labelEn": "2 September",
-          "text": "$P(\\text{晴})=0.4(0.7)+0.6(0.2)=0.40$，$P(\\text{雨})=0.60$。",
-          "textEn": "$P(\\text{sun})=0.28+0.12=0.40$."
-        },
-        {
-          "label": "9 月 3 日",
-          "labelEn": "3 September",
-          "text": "$P=0.40(0.7)+0.60(0.2)=0.28+0.12=0.40$。",
-          "textEn": "$=0.28+0.12=0.40$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{0.40}$（C）。",
-          "textEn": "$\\boxed{0.40}$ (C)."
-        }
-      ]
-    },
-    {
-      "no": 9,
-      "page": 2,
-      "topic": "circumradius",
-      "topicZh": "外接圆半径",
-      "topicEn": "Circumradius",
-      "en": "The sides of a triangle are $4$ cm, $5$ cm and $6$ cm. Find the radius of its circumscribed circle, in cm.",
-      "zh": "三角形的三边为 $4$ cm、$5$ cm 及 $6$ cm，求其外接圆的半径（cm）。",
-      "options": [
-        "$3.02$",
-        "$5$",
-        "$6.05$",
-        "$7.5$"
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "两条路：$R=\\dfrac{abc}{4\\Delta}$，或先用余弦定理求一个角再用 $\\dfrac{a}{\\sin A}=2R$。无论哪条，都要先有面积——海伦公式的半周长 $s=7.5$。",
-      "hintEn": "Use $R=\\frac{abc}{4\\Delta}$; the area comes from Heron's formula with $s=7.5$.",
-      "solution": [
-        {
-          "label": "面积",
-          "labelEn": "Area",
-          "text": "$s=7.5$，$\\Delta=\\sqrt{7.5\\cdot3.5\\cdot2.5\\cdot1.5}=\\sqrt{98.4375}\\approx9.92$。",
-          "textEn": "$\\Delta\\approx9.92$."
-        },
-        {
-          "label": "半径",
-          "labelEn": "Radius",
-          "text": "$R=\\dfrac{4\\cdot5\\cdot6}{4(9.92)}\\approx3.02$。",
-          "textEn": "$R=\\frac{120}{39.68}\\approx3.02$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{3.02}$（A）。",
-          "textEn": "$\\boxed{3.02}$ (A)."
-        }
-      ]
-    },
-    {
-      "no": 10,
-      "page": 3,
-      "topic": "cuboid-angles",
-      "topicZh": "长方体中的角",
-      "topicEn": "Angles in a cuboid",
-      "en": "Figure 1 shows a cuboid with $AB=10$ cm, $\\angle CBG=45^{\\circ}$ and $\\angle CAG=30^{\\circ}$. Find the volume of the cuboid, in cm$^{3}$.",
-      "zh": "图 1 所示一长方体，$AB=10$ cm，$\\angle CBG=45^{\\circ}$ 及 $\\angle CAG=30^{\\circ}$。求此长方体的体积（cm$^{3}$）。",
-      "options": [
-        "$50$",
-        "$100$",
-        "$250$",
-        "$500$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "两个角各藏一个直角三角形：$\\angle CBG$ 在 $\\triangle BCG$（$C$ 处直角），$\\angle CAG$ 在 $\\triangle ACG$（$C$ 处直角）。先由 $45^{\\circ}$ 得到 $CG=BC$，再把 $AC$ 用 $10$ 与 $BC$ 表示，代进 $30^{\\circ}$ 解出 $BC$。",
-      "hintEn": "One angle lives in right triangle $BCG$, the other in right triangle $ACG$. The $45^{\\circ}$ gives $CG=BC$; then use $AC$ in the $30^{\\circ}$ triangle.",
-      "solution": [
-        {
-          "label": "高与宽",
-          "labelEn": "Height and width",
-          "text": "$\\tan45^{\\circ}=\\dfrac{CG}{BC}\\Rightarrow CG=BC=h$。",
-          "textEn": "$CG=BC=h$."
-        },
-        {
-          "label": "对角线",
-          "labelEn": "Diagonal",
-          "text": "$\\tan30^{\\circ}=\\dfrac{CG}{AC}\\Rightarrow AC=h\\sqrt3$，而 $AC^{2}=10^{2}+h^{2}$。",
-          "textEn": "$AC=h\\sqrt3$ and $AC^{2}=100+h^{2}$."
-        },
-        {
-          "label": "解",
-          "labelEn": "Solve",
-          "text": "$100+h^{2}=3h^{2}\\Rightarrow h^{2}=50$，体积 $=10\\cdot h\\cdot h=500$。",
-          "textEn": "$h^{2}=50$, volume $=500$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{500}$（D）。",
-          "textEn": "$\\boxed{500}$ (D)."
-        }
-      ],
-      "figure": {
-        "src": "fig-q10-1.svg",
-        "alt": "长方体 ABCDEFGH，A 在左下前、B 在右下前，AB 标 10cm，虚线 AG、AC、BG，A 处标 30°、B 处标 45°",
-        "caption": "题图 1：长方体的底 $ABCD$，$AB=10$ cm，$\\angle CBG=45^{\\circ}$、$\\angle CAG=30^{\\circ}$。"
-      }
-    },
-    {
-      "no": 11,
-      "page": 3,
-      "topic": "tangent-length",
-      "topicZh": "切距",
-      "topicEn": "Length of a tangent",
-      "en": "Find the length of the tangent from the point $(1,2)$ to the circle $2x^{2}+2y^{2}-4x+8y+2=0$.",
-      "zh": "求点 $(1,2)$ 至圆 $2x^{2}+2y^{2}-4x+8y+2=0$ 的切距。",
-      "options": [
-        "$2\\sqrt3$",
-        "$2\\sqrt6$",
-        "$12$",
-        "$24$"
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "先把整条方程除以 2 才看得到圆心与半径。切距 $=\\sqrt{d^{2}-r^{2}}$，其中 $d$ 是点到圆心——别把「$d^{2}-r^{2}$」当成答案，记得还要开方。",
-      "hintEn": "Divide by 2 first to read off the centre and radius; the tangent length is $\\sqrt{d^{2}-r^{2}}$.",
-      "solution": [
-        {
-          "label": "化圆",
-          "labelEn": "Circle",
-          "text": "$x^{2}+y^{2}-2x+4y+1=0$，圆心 $(1,-2)$，$r^{2}=4$，$r=2$。",
-          "textEn": "Centre $(1,-2)$, $r=2$."
-        },
-        {
-          "label": "切距",
-          "labelEn": "Tangent",
-          "text": "$d^{2}=(1-1)^{2}+(2+2)^{2}=16$，切距 $=\\sqrt{16-4}=2\\sqrt3$。",
-          "textEn": "$\\sqrt{16-4}=2\\sqrt3$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{2\\sqrt3}$（A）。",
-          "textEn": "$\\boxed{2\\sqrt3}$ (A)."
-        }
-      ]
-    },
-    {
-      "no": 12,
-      "page": 3,
-      "topic": "external-division",
-      "topicZh": "外分点",
-      "topicEn": "External division",
-      "en": "Given three points $A(1,h)$, $B(k,5)$ and $C(13,9)$. If $C$ divides $AB$ externally in the ratio $4:1$, find the value of $k-h$.",
-      "zh": "已知三点 $A(1,h)$、$B(k,5)$ 及 $C(13,9)$。若 $C$ 点外分 $AB$ 成 $4:1$，求 $k-h$ 的值。",
-      "options": [
-        "$-17$",
-        "$-3$",
-        "$3$",
-        "$17$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "外分点公式的分母是「相差」：$C=\\dfrac{4B-1A}{3}$（分点在 $B$ 外侧，所以远端系数取正、近端取负）。两个坐标各列一条方程，分别得 $k$ 与 $h$。",
-      "hintEn": "For external division $C=\\frac{4B-1A}{4-1}$; use each coordinate to get $k$ and $h$.",
-      "solution": [
-        {
-          "label": "$k$",
-          "labelEn": "$k$",
-          "text": "$\\dfrac{4k-1}{3}=13\\Rightarrow 4k=40\\Rightarrow k=10$。",
-          "textEn": "$k=10$."
-        },
-        {
-          "label": "$h$",
-          "labelEn": "$h$",
-          "text": "$\\dfrac{20-h}{3}=9\\Rightarrow h=-7$。",
-          "textEn": "$h=-7$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$k-h=\\boxed{17}$（D）。",
-          "textEn": "$k-h=17$ (D)."
-        }
-      ]
-    },
-    {
-      "no": 13,
-      "page": 3,
-      "topic": "distance-point-line",
-      "topicZh": "点到直线距离",
-      "topicEn": "Distance from a point to a line",
-      "en": "If the distance from the point $(m,-3)$ to the line $5x-12y+6=0$ is $4$, find one possible value of $m$.",
-      "zh": "若由点 $(m,-3)$ 至直线 $5x-12y+6=0$ 的距离是 $4$，求 $m$ 的其中一个值。",
-      "options": [
-        "$-\\dfrac{42}{5}$",
-        "$-4$",
-        "$2$",
-        "$8$"
-      ],
-      "answer": 2,
-      "status": "checked",
-      "hint": "公式 $\\dfrac{|5m+42|}{13}=4$ 去掉绝对值会得到两条方程，因此 $m$ 有两个值；题目只要「其中一个」，看哪个落在选项里即可。",
-      "hintEn": "Removing the modulus gives two equations, so two values of $m$; only one is listed.",
-      "solution": [
-        {
-          "label": "列式",
-          "labelEn": "Set up",
-          "text": "$\\dfrac{|5m-12(-3)+6|}{\\sqrt{5^{2}+12^{2}}}=\\dfrac{|5m+42|}{13}=4$。",
-          "textEn": "$\\frac{|5m+42|}{13}=4$."
-        },
-        {
-          "label": "解",
-          "labelEn": "Solve",
-          "text": "$5m+42=\\pm52\\Rightarrow m=2$ 或 $-\\dfrac{94}{5}$。",
-          "textEn": "$m=2$ or $-\\frac{94}{5}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "选项中只有 $\\boxed{2}$（C）。",
-          "textEn": "Only $\\boxed{2}$ (C) is offered."
-        }
-      ]
-    },
-    {
-      "no": 14,
-      "page": 4,
-      "topic": "limits",
-      "topicZh": "极限",
-      "topicEn": "Limits",
-      "en": "Given that $\\lim\\limits_{x\\to 0}\\dfrac{6x-5x^{2}}{px+4x^{2}}=2$, find the value of $p$.",
-      "zh": "已知 $\\lim\\limits_{x\\to 0}\\dfrac{6x-5x^{2}}{px+4x^{2}}=2$，求 $p$ 的值。",
-      "options": [
-        "$-\\dfrac{7}{2}$",
-        "$\\dfrac{1}{2}$",
-        "$2$",
-        "$3$"
-      ],
-      "answer": 3,
-      "status": "checked",
-      "hint": "分子分母同除 $x$，把 $0/0$ 消掉，剩下 $\\dfrac{6-5x}{p+4x}$；代 $x=0$ 得 $\\dfrac{6}{p}$。若先代 $x=0$ 会是 $0/0$，所以 $p\\ne0$ 也已隐含。",
-      "hintEn": "Divide numerator and denominator by $x$; the limit becomes $\\frac{6}{p}$.",
-      "solution": [
-        {
-          "label": "约分",
-          "labelEn": "Simplify",
-          "text": "$\\lim\\dfrac{6-5x}{p+4x}=\\dfrac{6}{p}$。",
-          "textEn": "$=\\frac{6}{p}$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\dfrac{6}{p}=2\\Rightarrow p=\\boxed{3}$（D）。",
-          "textEn": "$p=3$ (D)."
-        }
-      ]
-    },
-    {
-      "no": 15,
-      "page": 4,
-      "topic": "definite-integral-area",
-      "topicZh": "定积分与面积",
-      "topicEn": "Definite integrals and area",
-      "en": "Which of the following correctly calculates the shaded area?",
-      "zh": "下列哪一个选项中阴影面积的计算法是正确的？",
-      "options": [
-        "$A_{x}=\\dfrac{1}{2}c(a+b)-\\displaystyle\\int_{0}^{c}f(x)\\,dx$",
-        "$A_{x}=\\dfrac{1}{2}ad-\\displaystyle\\int_{b}^{c}f(x)\\,dx$",
-        "$A_{x}=\\dfrac{1}{2}ac-\\displaystyle\\int_{0}^{b}f(x)\\,dx$",
-        "$A_{x}=ab-\\displaystyle\\int_{0}^{c}f(x)\\,dx$"
-      ],
-      "answer": 0,
-      "status": "checked",
-      "hint": "阴影的「上边界」是那条直线，「下边界」是曲线，所以面积 $=$ 直线下的面积 $-$ 曲线下的面积。直线下那部分是梯形：上底 $b$、下底 $a$、宽 $c$。",
-      "hintEn": "Area = (area under the straight line) − (area under the curve); the line part is a trapezium with parallel sides $a$ and $b$, width $c$.",
-      "solution": [
-        {
-          "label": "上边界",
-          "labelEn": "Upper boundary",
-          "text": "直线由 $(0,a)$ 到 $(c,b)$，其下面积为梯形 $\\dfrac{1}{2}c(a+b)$。",
-          "textEn": "The straight line runs from $(0,a)$ to $(c,b)$, so the area under it is the trapezium $\\dfrac12c(a+b)$."
-        },
-        {
-          "label": "扣除",
-          "labelEn": "Subtract",
-          "text": "减去曲线下的面积 $\\displaystyle\\int_{0}^{c}f(x)\\,dx$。",
-          "textEn": "The shaded area is that trapezium minus the area under the curve, $\\displaystyle\\int_{0}^{c}f(x)\\,dx$."
-        },
-        {
-          "label": "答案",
-          "labelEn": "Answer",
-          "text": "$\\boxed{\\text{A}}$。B、C、D 的梯形或矩形与图中阴影的边界不符。",
-          "textEn": "So the correct expression is $\\boxed{\\text{A}}$. In B, C and D the trapezium or rectangle does not match the boundary of the shaded region in the figure."
-        }
-      ],
-      "figure": {
-        "src": "fig-q15-1.webp",
-        "alt": "四个小图，分别显示直线与曲线围成的阴影区域，并标出 a、b、c 等截距",
-        "caption": "原卷图：四个选项各自的阴影区域。A 图中直线过 $(0,a)$ 与 $x=c$ 处的 $b$，阴影夹在直线与 $y=f(x)$ 之间。"
-      }
-    },
-    {
-      "no": 1,
-      "label": "1",
-      "page": 5,
-      "section": "p2",
-      "marks": "4%",
-      "topic": "log-equation",
-      "topicZh": "对数方程",
-      "topicEn": "Logarithmic equations",
-      "en": "Solve the logarithmic equation $\\log_{2}(x+1)-4\\log_{(x+1)}2=3$.",
-      "zh": "解对数方程式 $\\log_{2}(x+1)-4\\log_{(x+1)}2=3$。",
-      "status": "checked",
-      "hint": "两个对数互为倒数（换底），所以整条方程只含一个量 $u=\\log_{2}(x+1)$，会变成二次式。解出 $u$ 之后要回代，并且检查真数为正、底数不为 1。",
-      "hintEn": "The two logarithms are reciprocals, so set $u=\\log_2(x+1)$ and solve a quadratic; then check the domain.",
-      "solution": [
-        {
-          "label": "换元",
-          "labelEn": "Substitute",
-          "text": "令 $u=\\log_{2}(x+1)$，则 $\\log_{(x+1)}2=\\dfrac{1}{u}$，方程成为 $u-\\dfrac{4}{u}=3$。",
-          "textEn": "$u-\\frac4u=3$."
-        },
-        {
-          "label": "二次式",
-          "labelEn": "Quadratic",
-          "text": "$u^{2}-3u-4=0\\Rightarrow (u-4)(u+1)=0\\Rightarrow u=4$ 或 $-1$。",
-          "textEn": "$u=4$ or $-1$."
-        },
-        {
-          "label": "回代",
-          "labelEn": "Back-substitute",
-          "text": "$u=4$：$x+1=16$，$x=15$；$u=-1$：$x+1=\\dfrac{1}{2}$，$x=-\\dfrac{1}{2}$。",
-          "textEn": "$x=15$ or $x=-\\frac12$."
-        },
-        {
-          "label": "检验",
-          "labelEn": "Check",
-          "text": "两值都使 $x+1>0$ 且 $x+1\\ne1$，故 $\\boxed{x=15,\\ x=-\\dfrac{1}{2}}$。",
-          "textEn": "Both are valid: $\\boxed{x=15,\\ -\\frac12}$."
-        }
-      ]
-    },
-    {
-      "no": 2,
-      "label": "2",
-      "page": 5,
-      "section": "p2",
-      "marks": "4%",
-      "topic": "sine-rule-proof",
-      "topicZh": "正弦定理与面积",
-      "topicEn": "Sine rule and area",
-      "en": "Figure 1 shows $\\triangle ABC$ with $AB=\\sqrt{3}$, $\\angle BAC=60^{\\circ}$ and $\\angle ABC=75^{\\circ}$. Given that the area of $\\triangle ABC$ is $\\dfrac{3+\\sqrt{3}}{4}$, prove that $\\sin75^{\\circ}=\\dfrac{\\sqrt{6}+\\sqrt{2}}{6}$.",
-      "zh": "图 1 显示 $\\triangle ABC$，且 $AB=\\sqrt{3}$，$\\angle BAC=60^{\\circ}$ 及 $\\angle ABC=75^{\\circ}$。若 $\\triangle ABC$ 的面积为 $\\dfrac{3+\\sqrt{3}}{4}$，证明 $\\sin75^{\\circ}=\\dfrac{\\sqrt{6}+\\sqrt{2}}{6}$。",
-      "status": "checked",
-      "figure": {
-        "src": "fig-p2q2-1.svg",
-        "alt": "三角形 ABC，A 在顶端，角 A 标 60°，角 B 标 75°，边 AB 标根号 3",
-        "caption": "题图 1：$\\triangle ABC$，$AB=\\sqrt3$，$\\angle BAC=60^{\\circ}$，$\\angle ABC=75^{\\circ}$。"
-      },
-      "hint": "面积公式 $=\\dfrac12\\cdot AB\\cdot AC\\cdot\\sin60^{\\circ}$ 里只有 $AC$ 未知，而 $AC$ 可由正弦定理用 $AB$ 与两个角表示。把 $AC$ 换成含 $\\sin75^{\\circ}$ 的式子，整条方程就只剩 $\\sin75^{\\circ}$。",
-      "hintEn": "Only $AC$ is unknown in the area formula; get $AC$ from the sine rule in terms of $\\sin75^\\circ$, then solve.",
-      "solution": [
-        {
-          "label": "第三角",
-          "labelEn": "Third angle",
-          "text": "$\\angle ACB=180^{\\circ}-60^{\\circ}-75^{\\circ}=45^{\\circ}$。",
-          "textEn": "The third angle is $\\angle ACB=180^{\\circ}-60^{\\circ}-75^{\\circ}=45^{\\circ}$."
-        },
-        {
-          "label": "正弦定理",
-          "labelEn": "Sine rule",
-          "text": "$\\dfrac{AC}{\\sin75^{\\circ}}=\\dfrac{AB}{\\sin45^{\\circ}}=\\dfrac{\\sqrt3}{\\frac{\\sqrt2}{2}}=\\sqrt6$，故 $AC=\\sqrt6\\sin75^{\\circ}$。",
-          "textEn": "By the sine rule, $\\dfrac{AC}{\\sin75^{\\circ}}=\\dfrac{AB}{\\sin45^{\\circ}}=\\dfrac{\\sqrt3}{\\frac{\\sqrt2}{2}}=\\sqrt6$, so $AC=\\sqrt6\\sin75^{\\circ}$."
-        },
-        {
-          "label": "面积",
-          "labelEn": "Area",
-          "text": "$\\dfrac12(\\sqrt3)(\\sqrt6\\sin75^{\\circ})\\sin60^{\\circ}=\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}$。",
-          "textEn": "The area is $\\dfrac12(\\sqrt3)\\left(\\sqrt6\\sin75^{\\circ}\\right)\\sin60^{\\circ}=\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}$, using the two sides $AB$, $AC$ and the included angle $60^{\\circ}$."
-        },
-        {
-          "label": "解",
-          "labelEn": "Solve",
-          "text": "$\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{4}\\Rightarrow \\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{3\\sqrt6}=\\dfrac{\\sqrt6+\\sqrt2}{6}$。",
-          "textEn": "Setting this equal to the given area: $\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{4}$, so $\\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{3\\sqrt6}=\\dfrac{3\\sqrt6+\\sqrt{18}}{18}=\\dfrac{\\sqrt6+\\sqrt2}{6}$."
-        }
-      ]
-    },
-    {
-      "no": 3,
-      "label": "3",
-      "page": 5,
-      "section": "p2",
-      "marks": "4%",
-      "topic": "collinear-perpendicular",
-      "topicZh": "共线与垂直",
-      "topicEn": "Collinearity and perpendicularity",
-      "en": "The coordinates of four points are $A(a,2a+1)$, $B(2a,4a+3)$, $C(3a,6a+5)$ and $D(4a,m)$.",
-      "zh": "已知四点的坐标为 $A(a,2a+1)$、$B(2a,4a+3)$、$C(3a,6a+5)$ 及 $D(4a,m)$。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "2%",
-          "en": "If $A$, $B$, $C$, $D$ are collinear, express $m$ in terms of $a$.",
-          "zh": "若 $A$、$B$、$C$、$D$ 四点共线，求以 $a$ 表示 $m$ 的关系式。"
-        },
-        {
-          "label": "(b)",
-          "marks": "2%",
-          "en": "If $AB$ is perpendicular to $CD$, express $m$ in terms of $a$.",
-          "zh": "若 $AB$ 与 $CD$ 互相垂直，求以 $a$ 表示 $m$ 的关系式。"
-        }
-      ],
-      "hint": "先算 $\\overrightarrow{AB}$ 与 $\\overrightarrow{BC}$：它们成比例，说明 $A$、$B$、$C$ 永远共线，于是「四点共线」只要 $\\overrightarrow{CD}$ 与它们平行。垂直那问用点积为零。",
-      "hintEn": "$\\overrightarrow{AB}$ and $\\overrightarrow{BC}$ are parallel already, so (a) only needs $\\overrightarrow{CD}$ parallel to them; (b) uses a zero dot product.",
-      "solution": [
-        {
-          "label": "(a) 方向",
-          "labelEn": "(a) Direction",
-          "text": "$\\overrightarrow{AB}=(a,2a+2)$，$\\overrightarrow{CD}=(a,m-6a-5)$。",
-          "textEn": "$\\overrightarrow{AB}=(a,2a+2)$, $\\overrightarrow{CD}=(a,m-6a-5)$."
-        },
-        {
-          "label": "(a) 平行",
-          "labelEn": "(a) Parallel",
-          "text": "$m-6a-5=2a+2\\Rightarrow \\boxed{m=8a+7}$。",
-          "textEn": "$\\boxed{m=8a+7}$."
-        },
-        {
-          "label": "(b) 垂直",
-          "labelEn": "(b) Perpendicular",
-          "text": "$a^{2}+(2a+2)(m-6a-5)=0\\Rightarrow \\boxed{m=6a+5-\\dfrac{a^{2}}{2a+2}}$（$a\\ne-1$）。",
-          "textEn": "$\\boxed{m=6a+5-\\frac{a^{2}}{2(a+1)}}$, $a\\ne-1$."
-        }
-      ]
-    },
-    {
-      "no": 4,
-      "label": "4",
-      "page": 5,
-      "section": "p2",
-      "marks": "4%",
-      "topic": "permutations",
-      "topicZh": "排列",
-      "topicEn": "Permutations",
-      "en": "Lingling's family has 7 members, namely Lingling, her sister, her three brothers and her parents, standing in a queue outside a restaurant. Find the number of ways of arranging them in each case below.",
-      "zh": "琳琳一家共有 7 口人，包括琳琳、她的 1 个姐姐、3 个弟弟以及父母，正在餐厅外排成一队。在下列的情况下，求琳琳与家人排队的排列方式有多少种：",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "2%",
-          "en": "Her parents stand at the two ends of the queue.",
-          "zh": "父母各站在队列的最前面和最后面。"
-        },
-        {
-          "label": "(b)",
-          "marks": "2%",
-          "en": "The person standing exactly between her parents is one of her brothers.",
-          "zh": "恰好夹在父母中间的那个人是其中一位弟弟。"
-        }
-      ],
-      "hint": "(a) 父母各自占两端：父母内部 $2!$，其余 5 人随便排 $5!$，直接相乘。(b) 中间那个人是弟弟：先把「父—弟—母」捆成一块，块内父母可换位、弟弟有 3 个可选，再与其余 4 人一起当成 5 个单位排。",
-      "hintEn": "(a) $2!\\times5!$. (b) Glue parent–brother–parent into one block: $2\\times3$ internal ways, then $5!$ for the five units.",
-      "solution": [
-        {
-          "label": "(a)",
-          "labelEn": "(a)",
-          "text": "$2!\\cdot5!=2\\cdot120=\\boxed{240}$。",
-          "textEn": "The parents occupy the two ends in $2!$ ways and the other five people fill the middle in $5!$ ways: $2!\\cdot5!=2\\cdot120=\\boxed{240}$."
-        },
-        {
-          "label": "(b) 块内",
-          "labelEn": "(b) Inside the block",
-          "text": "父母左右互换 $2$ 种，中间那位弟弟有 $3$ 个选法，共 $6$ 种。",
-          "textEn": "Take the parents together with the brother between them as one block: the parents can swap ($2$ ways) and any of the $3$ brothers can stand in the middle, giving $2\\times3=6$ arrangements inside the block."
-        },
-        {
-          "label": "(b) 排",
-          "labelEn": "(b) Arrange",
-          "text": "块与其余 4 人共 5 个单位：$5!=120$，故 $6\\cdot120=\\boxed{720}$。",
-          "textEn": "The block plus the remaining $4$ people makes $5$ units, arranged in $5!=120$ ways, so the total is $6\\times120=\\boxed{720}$."
-        }
-      ]
-    },
-    {
-      "no": 5,
-      "label": "5",
-      "page": 5,
-      "section": "p2",
-      "marks": "4%",
-      "topic": "partial-fractions",
-      "topicZh": "部分分式",
-      "topicEn": "Partial fractions",
-      "en": "Given that $f(x)=\\dfrac{1}{(x-3)(x-4)}=\\dfrac{A}{x-3}+\\dfrac{B}{x-4}$.",
-      "zh": "已知 $f(x)=\\dfrac{1}{(x-3)(x-4)}=\\dfrac{A}{x-3}+\\dfrac{B}{x-4}$。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "1.5%",
-          "en": "Find the values of the constants $A$ and $B$.",
-          "zh": "求常数 $A$ 及 $B$ 的值。"
-        },
-        {
-          "label": "(b)",
-          "marks": "2.5%",
-          "en": "Hence evaluate $\\displaystyle\\int_{5}^{7}f(x)\\,dx$.",
-          "zh": "据此，求 $\\displaystyle\\int_{5}^{7}f(x)\\,dx$。"
-        }
-      ],
-      "hint": "求 $A$ 最快的办法是「盖住法」：两边乘 $(x-3)$ 后令 $x=3$，右边只剩 $A$，同理 $x=4$ 得 $B$。积分时分母是一次式，各自得 $\\ln$。",
-      "hintEn": "Cover-up: multiply by $(x-3)$ and put $x=3$; similarly $x=4$. Then integrate term by term to get logs.",
-      "solution": [
-        {
-          "label": "(a)",
-          "labelEn": "(a)",
-          "text": "乘 $(x-3)$ 令 $x=3$：$A=\\dfrac{1}{3-4}=-1$；令 $x=4$：$B=\\dfrac{1}{4-3}=1$，故 $\\boxed{A=-1,\\ B=1}$。",
-          "textEn": "Multiply through by $(x-3)$ and put $x=3$: $A=\\dfrac{1}{3-4}=-1$. Put $x=4$: $B=\\dfrac{1}{4-3}=1$. Hence $\\boxed{A=-1,\\ B=1}$."
-        },
-        {
-          "label": "(b) 积分",
-          "labelEn": "(b) Integration",
-          "text": "$\\displaystyle\\int_{5}^{7}\\left(\\dfrac{1}{x-4}-\\dfrac{1}{x-3}\\right)dx=\\left[\\ln\\dfrac{x-4}{x-3}\\right]_{5}^{7}$。",
-          "textEn": "Now $\\displaystyle\\int_{5}^{7}\\left(\\dfrac{1}{x-4}-\\dfrac{1}{x-3}\\right)dx=\\left[\\ln\\dfrac{x-4}{x-3}\\right]_{5}^{7}$."
-        },
-        {
-          "label": "(b) 值",
-          "labelEn": "(b) Value",
-          "text": "$=\\ln\\dfrac31-\\ln\\dfrac21=\\boxed{\\ln\\dfrac32}$（$\\approx0.405$）。",
-          "textEn": "$=\\ln\\dfrac31-\\ln\\dfrac21=\\boxed{\\ln\\dfrac32}\\ (\\approx0.405)$."
-        }
-      ]
-    },
-    {
-      "no": 6,
-      "label": "6",
-      "page": 6,
-      "section": "p2",
-      "marks": "6%",
-      "topic": "vectors",
-      "topicZh": "向量",
-      "topicEn": "Vectors",
-      "en": "Given the vectors $\\underline{a}=\\dbinom{2}{-3}$, $\\underline{b}=\\dbinom{0}{4}$, $\\underline{c}=\\dbinom{8}{5}$ and $\\underline{d}=\\dbinom{2}{k}$.",
-      "zh": "已知向量 $\\underline{a}=\\dbinom{2}{-3}$、$\\underline{b}=\\dbinom{0}{4}$、$\\underline{c}=\\dbinom{8}{5}$ 及 $\\underline{d}=\\dbinom{2}{k}$。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "4%",
-          "en": "If $m\\underline{a}+n\\underline{b}$ is a unit vector parallel to $\\underline{c}$, find $m$ and $n$.",
-          "zh": "若 $m\\underline{a}+n\\underline{b}$ 是 $\\underline{c}$ 平行的单位向量，求 $m$ 与 $n$ 的值。"
-        },
-        {
-          "label": "(b)",
-          "marks": "2%",
-          "en": "If $\\underline{a}$ and $\\underline{d}$ are perpendicular, find $k$.",
-          "zh": "若 $\\underline{a}$ 与 $\\underline{d}$ 互相垂直，求 $k$ 的值。"
-        }
-      ],
-      "hint": "(a) 单位向量是 $\\dfrac{\\underline{c}}{|\\underline{c}|}$，其中 $|\\underline{c}|=\\sqrt{89}$；把 $m\\underline{a}+n\\underline{b}$ 的两个分量分别等于它，就有两条方程。(b) 垂直即点积为零，一条方程就够。",
-      "hintEn": "(a) The unit vector is $\\underline{c}/|\\underline{c}|$ with $|\\underline{c}|=\\sqrt{89}$; equate components. (b) Perpendicular means zero dot product.",
-      "solution": [
-        {
-          "label": "(a) 单位向量",
-          "labelEn": "(a) Unit vector",
-          "text": "$|\\underline c|=\\sqrt{64+25}=\\sqrt{89}$，单位向量 $=\\left(\\dfrac{8}{\\sqrt{89}},\\dfrac{5}{\\sqrt{89}}\\right)$。",
-          "textEn": "A unit vector parallel to $\\underline c$ is $\\dfrac{1}{|\\underline c|}\\underline c$ with $|\\underline c|=\\sqrt{8^{2}+5^{2}}=\\sqrt{89}$, i.e. $\\left(\\dfrac{8}{\\sqrt{89}},\\dfrac{5}{\\sqrt{89}}\\right)$."
-        },
-        {
-          "label": "(a) 比较",
-          "labelEn": "(a) Compare",
-          "text": "$2m=\\dfrac{8}{\\sqrt{89}}\\Rightarrow m=\\dfrac{4}{\\sqrt{89}}$；$-3m+4n=\\dfrac{5}{\\sqrt{89}}\\Rightarrow n=\\dfrac{17}{4\\sqrt{89}}$。",
-          "textEn": "Compare with $m\\underline a+n\\underline b=\\dbinom{2m}{-3m+4n}$: from the first component $2m=\\dfrac{8}{\\sqrt{89}}$, so $m=\\dfrac{4}{\\sqrt{89}}$; then $-3m+4n=\\dfrac{5}{\\sqrt{89}}$ gives $n=\\dfrac{17}{4\\sqrt{89}}$."
-        },
-        {
-          "label": "(b)",
-          "labelEn": "(b)",
-          "text": "$\\underline a\\cdot\\underline d=4-3k=0\\Rightarrow k=\\boxed{\\dfrac43}$。",
-          "textEn": "Perpendicular means $\\underline a\\cdot\\underline d=2(2)+(-3)k=4-3k=0$, so $k=\\boxed{\\dfrac43}$."
-        }
-      ]
-    },
-    {
-      "no": 7,
-      "label": "7",
-      "page": 6,
-      "section": "p2",
-      "marks": "6%",
-      "topic": "inverse-functions",
-      "topicZh": "反函数与实根",
-      "topicEn": "Inverse functions and real roots",
-      "en": "Given that $f(x)=3x+2$ and $g(x)=4x-12$.",
-      "zh": "已知 $f(x)=3x+2$ 及 $g(x)=4x-12$。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "4%",
-          "en": "Solve the equation $g^{-1}(x)=f^{-1}g(x)$.",
-          "zh": "解方程式 $g^{-1}(x)=f^{-1}g(x)$。"
-        },
-        {
-          "label": "(b)",
-          "marks": "2%",
-          "en": "If the quadratic equation $kx^{2}+(2k-1)x+k+3=0$ has real roots, where $k$ is real, find the range of values of $k$.",
-          "zh": "若一元二次方程式 $kx^{2}+(2k-1)x+k+3=0$ 有实根，且 $k$ 为实数，求 $k$ 的取值范围。"
-        }
-      ],
-      "hint": "(a) $f^{-1}(g(x))$ 是「先 $g$ 再反解」，顺序别弄反：把 $g(x)$ 当 $f$ 的输出代进 $f^{-1}$。两条式子相等，通分后解一次方程即可。(b) 「有实根」用 $\\Delta\\ge0$，另外首项含 $k$，$k=0$ 时方程变成一次式，要说明怎么处理。",
-      "hintEn": "(a) $f^{-1}(g(x))$: feed $g(x)$ into $f^{-1}$. (b) $\\Delta\\ge0$, and treat $k=0$ separately.",
-      "solution": [
-        {
-          "label": "(a)",
-          "labelEn": "(a)",
-          "text": "$g^{-1}(x)=\\dfrac{x+12}{4}$，$f^{-1}(g(x))=\\dfrac{4x-14}{3}$。",
-          "textEn": "$g^{-1}(x)=\\frac{x+12}{4}$."
-        },
-        {
-          "label": "(a) 解",
-          "labelEn": "(a) Solve",
-          "text": "$\\dfrac{x+12}{4}=\\dfrac{4x-14}{3}\\Rightarrow 3x+36=16x-56\\Rightarrow x=\\boxed{\\dfrac{92}{13}}$（$\\approx7.08$）。",
-          "textEn": "$x=\\boxed{\\frac{92}{13}}$."
-        },
-        {
-          "label": "(b) 判别式",
-          "labelEn": "(b) Discriminant",
-          "text": "$\\Delta=(2k-1)^{2}-4k(k+3)=-16k+1\\ge0\\Rightarrow k\\le\\dfrac{1}{16}$。",
-          "textEn": "$-16k+1\\ge0$."
-        },
-        {
-          "label": "(b) 端点",
-          "labelEn": "(b) End point",
-          "text": "$k=0$ 时方程退化为 $-x+3=0$，仍有实根，故 $\\boxed{k\\le\\dfrac{1}{16}}$（若规定必须是「二次」方程，则再剔去 $k=0$）。",
-          "textEn": "$\\boxed{k\\le\\frac1{16}}$, excluding $k=0$ if a genuine quadratic is required."
-        }
-      ]
-    },
-    {
-      "no": 8,
-      "label": "8",
-      "page": 6,
-      "section": "p2",
-      "marks": "6%",
-      "topic": "tangent-circle",
-      "topicZh": "圆的切线",
-      "topicEn": "Tangent to a circle",
-      "en": "Figure 2 shows a circle with centre $O$ and radius $6$ cm. The line $AB$ touches the circle at $B$; the point $C$ lies on the circle, and $AOC$ is a straight line. Give your answers correct to $0.1$.",
-      "zh": "图 2 显示一个以点 $O$ 为中心、半径为 $6$ cm 的圆。直线 $AB$ 与圆相切于点 $B$，点 $C$ 是圆上一点，且 $AOC$ 是一条直线。（答案准确至 $0.1$）",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "3%",
-          "en": "The perimeter of the shaded region.",
-          "zh": "阴影部分的周长。"
-        },
-        {
-          "label": "(b)",
-          "marks": "3%",
-          "en": "The area of the shaded region.",
-          "zh": "阴影部分的面积。"
-        }
-      ],
-      "figure": {
-        "src": "fig-p2q8-1.svg",
-        "alt": "圆 O 半径 6 cm，AB 于 B 相切且 AB=8 cm，AOC 为过圆心的直线，C 在圆上；阴影为 AC 下方的整个半圆，加上 A 端由 AB、弧 BD 围成的圆外小楔",
-        "caption": "题图 2：圆 $O$ 半径 $6$ cm，$AB$ 切于 $B$，$AB=8$ cm，$AOC$ 为直线。"
-      },
-      "hint": "$OB\\perp AB$ 给 $AO=10$、$AC=16$。阴影 ＝ 以 $AC$ 为直径的**整个半圆** ＋ $AB$、$AD$ 与弧 $BD$ 围成的**圆外小楔**（$D$ 为近侧交点），两块不重叠；别把三角形和整圆相加再减半圆，那会把重叠部分算两次。弧长用 $\\angle BOC=180^{\\circ}-\\angle AOB$。",
-      "hintEn": "$OB\\perp AB$ gives $AO=10$ and $AC=16$. The shaded region is the whole semicircle on diameter $AC$ plus the small piece outside the circle bounded by $AB$, $AD$ and arc $BD$ ($D$ = nearer intersection); the two do not overlap — do not add the triangle to the whole circle and then subtract a semicircle, that counts the overlap twice. For the arc use $\\angle BOC=180^{\\circ}-\\angle AOB$.",
-      "solution": [
-        {
-          "label": "(a) 求角",
-          "labelEn": "(a) Angle",
-          "text": "$OB\\perp AB$（半径垂直于切线），故 $AO=\\sqrt{8^{2}+6^{2}}=10$，$AC=AO+6=16$；$\\angle AOB=\\cos^{-1}\\dfrac{6}{10}=53.13^{\\circ}$，$AOC$ 是一直线，故 $\\angle BOC=180^{\\circ}-53.13^{\\circ}=126.87^{\\circ}=2.2143$ rad。",
-          "textEn": "$OB\\perp AB$ (radius perpendicular to tangent), so $\\triangle AOB$ is right-angled: $AO=\\sqrt{8^{2}+6^{2}}=10$ and $AC=AO+6=16$. Then $\\angle AOB=\\cos^{-1}\\dfrac{6}{10}=53.13^{\\circ}$; since $AOC$ is a straight line, $\\angle BOC=180^{\\circ}-53.13^{\\circ}=126.87^{\\circ}=2.2143$ rad."
-        },
-        {
-          "label": "(a) 周长",
-          "labelEn": "(a) Perimeter",
-          "text": "弧 $BC=6\\times2.2143=13.29$。阴影边界为 $AB$、弧 $BC$ 与 $CA$（$CA$ 过圆心，长 $16$），周长 $=8+13.29+16=\\boxed{37.3\\ \\text{cm}}$。",
-          "textEn": "Arc $BC=6\\times2.2143=13.29$ cm. The boundary of the shaded region is $AB$, arc $BC$ and $CA$ (which passes through $O$, so $CA=16$). Perimeter $=8+13.29+16=\\boxed{37.3\\ \\text{cm}}$."
-        },
-        {
-          "label": "(b) 半圆",
-          "labelEn": "(b) Semicircle",
-          "text": "阴影的下半部正是以 $AC$ 为直径的整个半圆（$AC$ 过圆心）：$\\dfrac12\\pi(6)^{2}=18\\pi=56.55$。",
-          "textEn": "The lower part of the shaded region is the whole semicircle with diameter $AC$ (since $AC$ passes through the centre): $\\dfrac12\\pi(6)^{2}=18\\pi=56.55$ cm$^{2}$."
-        },
-        {
-          "label": "(b) 圆外小楔",
-          "labelEn": "(b) Small piece outside",
-          "text": "设 $D$ 为 $AC$ 与圆的近侧交点，$AD=AO-6=4$。$AB$、$AD$ 与弧 $BD$ 围出圆外小楔：$\\triangle AOB-\\text{扇形 }BOD=\\dfrac12(8)(6)-\\dfrac12(6^{2})(0.9273)=24-16.69=7.31$。它与半圆不重叠。",
-          "textEn": "Let $D$ be the nearer intersection of $AC$ with the circle, so $AD=AO-6=4$. $AB$, $AD$ and arc $BD$ enclose the small piece outside the circle: $\\triangle AOB-\\text{sector }BOD=\\dfrac12(8)(6)-\\dfrac12(6^{2})(0.9273)=24-16.69=7.31$ cm$^{2}$. This piece does not overlap the semicircle."
-        },
-        {
-          "label": "(b) 面积",
-          "labelEn": "(b) Area",
-          "text": "$56.55+7.31=\\boxed{63.9\\ \\text{cm}^{2}}$。",
-          "textEn": "$56.55+7.31=\\boxed{63.9\\ \\text{cm}^{2}}$."
-        }
-      ]
-    },
-    {
-      "no": 9,
-      "label": "9",
-      "page": 6,
-      "section": "p2",
-      "marks": "6%",
-      "topic": "binomial-probability",
-      "topicZh": "二项分布与期望值",
-      "topicEn": "Binomial probability and expectation",
-      "en": "In an \"AI versus human\" painting test there are 6 works, each created by AI or by a human with probability 50% each.",
-      "zh": "在「AI 与人类画作鉴真测试」中共有 6 幅作品，每幅为 AI 或人类创作的概率各为 50%。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)(i)",
-          "marks": "1.5%",
-          "en": "The probability of guessing wrongly at least 1 work.",
-          "zh": "至少猜错 1 幅的概率。"
-        },
-        {
-          "label": "(a)(ii)",
-          "marks": "1.5%",
-          "en": "The probability of guessing exactly 3 works correctly.",
-          "zh": "恰好猜对 3 幅的概率。"
-        },
-        {
-          "label": "(b)",
-          "marks": "3%",
-          "en": "A milk-tea shop makes 250 cups a day at a cost of RM 3.50 each, selling at RM 12.00; unsold cups are thrown away. Records show 57% of the cups are sold on average. Find the expected daily profit.",
-          "zh": "某奶茶店每日制作 250 杯，每杯成本 RM 3.50，售价 RM 12.00，当天卖不出即报废。根据记录，平均每日可售出 57%。求每日获利的期望值。"
-        }
-      ],
-      "hint": "(a) 猜对与否各半，$X\\sim B(6,\\tfrac12)$：「至少猜错 1 幅」用补事件 $1-P(\\text{全对})$；「恰好对 3 幅」用 $C_{3}^{6}(\\tfrac12)^{6}$。(b) 每杯先算「卖出赚多少、卖不掉亏多少」，再乘上各自概率，最后乘 250 杯——不要用 250 乘单杯售价。",
-      "hintEn": "(a) $X\\sim B(6,\\frac12)$; use the complement and $C_3^6(\\frac12)^6$. (b) Per cup: gain 8.50 when sold, lose 3.50 when not, then multiply by 250.",
-      "solution": [
-        {
-          "label": "(a)(i)",
-          "labelEn": "(a)(i)",
-          "text": "$1-\\left(\\dfrac12\\right)^{6}=1-\\dfrac{1}{64}=\\boxed{\\dfrac{63}{64}}\\approx0.984$。",
-          "textEn": "Guessing at least one wrong is the complement of guessing all six right: $1-\\left(\\dfrac12\\right)^{6}=1-\\dfrac{1}{64}=\\boxed{\\dfrac{63}{64}}\\approx0.984$."
-        },
-        {
-          "label": "(a)(ii)",
-          "labelEn": "(a)(ii)",
-          "text": "$C_{3}^{6}\\left(\\dfrac12\\right)^{6}=\\dfrac{20}{64}=\\boxed{\\dfrac{5}{16}}=0.3125$。",
-          "textEn": "Exactly three correct out of six: $C_{3}^{6}\\left(\\dfrac12\\right)^{3}\\left(\\dfrac12\\right)^{3}=\\dfrac{20}{64}=\\boxed{\\dfrac{5}{16}}=0.3125$."
-        },
-        {
-          "label": "(b) 单杯",
-          "labelEn": "(b) Per cup",
-          "text": "售出赚 $12.00-3.50=8.50$，卖不掉亏 $3.50$；期望 $=0.57(8.50)-0.43(3.50)=4.845-1.505=3.34$。",
-          "textEn": "Per cup the shop gains $12.00-3.50=8.50$ if sold and loses $3.50$ if not, so the expected gain is $0.57(8.50)-0.43(3.50)=4.845-1.505=3.34$."
-        },
-        {
-          "label": "(b) 总额",
-          "labelEn": "(b) Total",
-          "text": "$250(3.34)=\\boxed{\\text{RM }835}$（也可写 $250(0.57)(12)-250(3.50)=835$）。",
-          "textEn": "Over $250$ cups: $250(3.34)=\\boxed{\\text{RM }835}$ — equivalently $250(0.57)(12)-250(3.50)=835$, charging the cost on all cups produced."
-        }
-      ]
-    },
-    {
-      "no": 10,
-      "label": "10",
-      "page": 6,
-      "section": "p2",
-      "marks": "6%",
-      "topic": "trig-equation",
-      "topicZh": "三角方程与分配",
-      "topicEn": "Trigonometric equations and distribution",
-      "en": "This question has two independent parts.",
-      "zh": "本题分两部分，各自独立。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "4%",
-          "en": "Solve $\\sin^{2}\\theta+2\\cos^{2}\\theta=4\\sin\\theta+3$, where $0^{\\circ}\\le\\theta\\le360^{\\circ}$ (answers correct to $0.1^{\\circ}$).",
-          "zh": "解 $\\sin^{2}\\theta+2\\cos^{2}\\theta=4\\sin\\theta+3$，其中 $0^{\\circ}\\le\\theta\\le360^{\\circ}$（答案准确至 $0.1^{\\circ}$）。"
-        },
-        {
-          "label": "(b)",
-          "marks": "2%",
-          "en": "A food festival prepared 9 different dishes and invited three bloggers, Nana, Xiaomei and Jiawei. In how many ways can one blogger taste 2 dishes, one taste 3 and one taste 4?",
-          "zh": "某美食节准备了 9 道完全不同的限定招牌菜，并邀请娜娜、小美、嘉伟三位博主前来品鉴。问其中一位博主品鉴 2 道、一位品鉴 3 道、另一位品鉴 4 道，有多少种不同的分配方案？"
-        }
-      ],
-      "hint": "(a) 把 $\\cos^{2}\\theta$ 换成 $1-\\sin^{2}\\theta$，整条方程只剩 $\\sin\\theta$，是二次式；记得舍去绝对值大于 1 的那个根，再用参考角在两个象限找 $\\theta$。(b) 三个人各拿不同的数量，先把 9 道菜按 2、3、4 分堆，再把人分配到这三种数量上。",
-      "hintEn": "(a) Replace $\\cos^2\\theta$ by $1-\\sin^2\\theta$; discard the root with $|\\sin\\theta|>1$. (b) Split into groups of 2, 3, 4, then assign the three people.",
-      "solution": [
-        {
-          "label": "(a) 化简",
-          "labelEn": "(a) Simplify",
-          "text": "$\\sin^{2}\\theta+2-2\\sin^{2}\\theta=4\\sin\\theta+3\\Rightarrow \\sin^{2}\\theta+4\\sin\\theta+1=0$。",
-          "textEn": "Replace $\\cos^{2}\\theta$ by $1-\\sin^{2}\\theta$: $\\sin^{2}\\theta+2-2\\sin^{2}\\theta=4\\sin\\theta+3$, so $\\sin^{2}\\theta+4\\sin\\theta+1=0$."
-        },
-        {
-          "label": "(a) 解",
-          "labelEn": "(a) Solve",
-          "text": "$\\sin\\theta=-2\\pm\\sqrt3$，舍 $-2-\\sqrt3$，得 $\\sin\\theta=-0.2679$，参考角 $15.5^{\\circ}$。",
-          "textEn": "Solving the quadratic: $\\sin\\theta=-2\\pm\\sqrt3$; $-2-\\sqrt3$ is outside $[-1,1]$, leaving $\\sin\\theta=-0.2679$ with reference angle $15.5^{\\circ}$."
-        },
-        {
-          "label": "(a) 答案",
-          "labelEn": "(a) Answer",
-          "text": "$\\theta=180^{\\circ}+15.5^{\\circ}$ 或 $360^{\\circ}-15.5^{\\circ}$，即 $\\boxed{195.5^{\\circ},\\ 344.5^{\\circ}}$。",
-          "textEn": "Sine is negative in the third and fourth quadrants, so $\\theta=180^{\\circ}+15.5^{\\circ}$ or $360^{\\circ}-15.5^{\\circ}$, i.e. $\\boxed{195.5^{\\circ},\\ 344.5^{\\circ}}$."
-        },
-        {
-          "label": "(b) 分堆",
-          "labelEn": "(b) Split",
-          "text": "$C_{2}^{9}\\,C_{3}^{7}\\,C_{4}^{4}=36\\cdot35=1260$。",
-          "textEn": "Split the $9$ dishes into groups of $2$, $3$ and $4$: $C_{2}^{9}\\,C_{3}^{7}\\,C_{4}^{4}=36\\times35=1260$."
-        },
-        {
-          "label": "(b) 分配",
-          "labelEn": "(b) Assign",
-          "text": "三种数量分给三个人 $3!=6$ 种，故 $1260\\cdot6=\\boxed{7560}$。",
-          "textEn": "Assign the three group sizes to Nana, Xiaomei and Jiawei in $3!=6$ ways, giving $1260\\times6=\\boxed{7560}$."
-        }
-      ]
-    },
-    {
-      "no": 11,
-      "label": "11",
-      "page": 7,
-      "section": "p2",
-      "marks": "10%",
-      "topic": "rate-and-integration",
-      "topicZh": "变化率与积分",
-      "topicEn": "Rates of change and integration",
-      "en": "Given that $y=4x^{5}$.",
-      "zh": "已知 $y=4x^{5}$。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "3%",
-          "en": "If $x$ increases by $0.1\\%$, by about what percentage does $y$ increase?",
-          "zh": "若 $x$ 增加了 $0.1\\%$，求 $y$ 大约增加了百分之几。"
-        },
-        {
-          "label": "(b)(i)",
-          "marks": "2%",
-          "en": "Given $\\dfrac{d}{dx}\\left(\\dfrac{1}{x^{2}+3}\\right)=\\dfrac{hx}{(x^{2}+3)^{2}}$, find $h$.",
-          "zh": "已知 $\\dfrac{d}{dx}\\left(\\dfrac{1}{x^{2}+3}\\right)=\\dfrac{hx}{(x^{2}+3)^{2}}$，求 $h$ 的值。"
-        },
-        {
-          "label": "(b)(ii)",
-          "marks": "2%",
-          "en": "Hence evaluate $\\displaystyle\\int\\dfrac{5x}{(2x^{2}+6)^{2}}\\,dx$.",
-          "zh": "据此，求 $\\displaystyle\\int\\dfrac{5x}{(2x^{2}+6)^{2}}\\,dx$。"
-        },
-        {
-          "label": "(c)",
-          "marks": "3%",
-          "en": "Given $\\displaystyle\\int_{3}^{5}g(x)\\,dx=3$ and $\\displaystyle\\int_{5}^{9}g(x)\\,dx=9$, find $\\displaystyle\\int_{1}^{3}g(3x)\\,dx$.",
-          "zh": "已知 $\\displaystyle\\int_{3}^{5}g(x)\\,dx=3$ 及 $\\displaystyle\\int_{5}^{9}g(x)\\,dx=9$，求 $\\displaystyle\\int_{1}^{3}g(3x)\\,dx$。"
-        }
-      ],
-      "hint": "(a) 百分比变化用微分近似：$\\dfrac{dy}{y}=5\\dfrac{dx}{x}$，所以 $y$ 的百分比变化是 $x$ 的 5 倍。(b)(i) 把 $\\dfrac{1}{x^{2}+3}$ 写成 $(x^{2}+3)^{-1}$ 求导，与题给形式对照即得 $h$。(ii) 分子 $5x$ 与 $(x^{2}+3)$ 的导数 $2x$ 只差常数倍，凑微分即可。(c) 先由两段积分拼出 $\\displaystyle\\int_{3}^{9}g$，换元 $u=3x$ 时 $dx=\\dfrac{du}{3}$，别漏这个 $\\dfrac13$。",
-      "hintEn": "(a) $\\frac{dy}{y}=5\\frac{dx}{x}$. (b)(i) Differentiate $(x^{2}+3)^{-1}$ and compare. (c) Combine the two integrals, then substitute $u=3x$ with $dx=\\frac{du}{3}$.",
-      "solution": [
-        {
-          "label": "(a)",
-          "labelEn": "(a)",
-          "text": "$\\dfrac{dy}{y}=5\\dfrac{dx}{x}=5(0.1\\%)=\\boxed{0.5\\%}$。",
-          "textEn": "Taking logs and differentiating, $\\dfrac{dy}{y}=5\\dfrac{dx}{x}$, so a $0.1\\%$ increase in $x$ gives $5(0.1\\%)=\\boxed{0.5\\%}$ in $y$."
-        },
-        {
-          "label": "(b)(i)",
-          "labelEn": "(b)(i)",
-          "text": "$\\dfrac{d}{dx}(x^{2}+3)^{-1}=\\dfrac{-2x}{(x^{2}+3)^{2}}$，故 $\\boxed{h=-2}$。",
-          "textEn": "$\\dfrac{d}{dx}(x^{2}+3)^{-1}=\\dfrac{-2x}{(x^{2}+3)^{2}}$, so comparing with $\\dfrac{hx}{(x^{2}+3)^{2}}$ gives $\\boxed{h=-2}$."
-        },
-        {
-          "label": "(b)(ii)",
-          "labelEn": "(b)(ii)",
-          "text": "$\\displaystyle\\int\\dfrac{5x}{(2x^{2}+6)^{2}}dx=\\dfrac{5}{4}\\int\\dfrac{x}{(x^{2}+3)^{2}}dx=\\boxed{-\\dfrac{5}{8(x^{2}+3)}+C}$。",
-          "textEn": "Write $2x^{2}+6=2(x^{2}+3)$, so $\\displaystyle\\int\\dfrac{5x}{(2x^{2}+6)^{2}}dx=\\dfrac54\\int\\dfrac{x}{(x^{2}+3)^{2}}dx$; with $u=x^{2}+3$ this is $\\dfrac54\\left(-\\dfrac{1}{2u}\\right)=\\boxed{-\\dfrac{5}{8(x^{2}+3)}+C}$."
-        },
-        {
-          "label": "(c)",
-          "labelEn": "(c)",
-          "text": "$\\displaystyle\\int_{3}^{9}g=3+9=12$；$\\displaystyle\\int_{1}^{3}g(3x)dx=\\dfrac13\\int_{3}^{9}g(u)\\,du=\\boxed{4}$。",
-          "textEn": "$\\displaystyle\\int_{3}^{9}g=3+9=12$. Substituting $u=3x$: $\\displaystyle\\int_{1}^{3}g(3x)\\,dx=\\dfrac13\\int_{3}^{9}g(u)\\,du=\\dfrac13(12)=\\boxed{4}$."
-        }
-      ]
-    },
-    {
-      "no": 12,
-      "label": "12",
-      "page": 7,
-      "section": "p2",
-      "marks": "10%",
-      "topic": "continuity-implicit-volume",
-      "topicZh": "连续、隐函数与旋转体",
-      "topicEn": "Continuity, implicit differentiation and solids of revolution",
-      "en": "A function $f$ is defined by $f(x)=6x^{2}+k$ for $x<2$ and $f(x)=3+kx^{3}$ for $x\\ge2$.",
-      "zh": "一函数 $f$ 定义成 $f(x)=6x^{2}+k$（$x<2$）、$f(x)=3+kx^{3}$（$x\\ge2$）。",
-      "status": "checked",
-      "parts": [
-        {
-          "label": "(a)",
-          "marks": "3%",
-          "en": "If $\\lim\\limits_{x\\to2}f(x)$ exists, find $k$.",
-          "zh": "若 $\\lim\\limits_{x\\to2}f(x)$ 存在，求 $k$ 的值。"
-        },
-        {
-          "label": "(b)",
-          "marks": "3%",
-          "en": "Find $\\dfrac{dy}{dx}$ for the curve $5x-2y=xy^{2}$.",
-          "zh": "求曲线 $5x-2y=xy^{2}$ 的 $\\dfrac{dy}{dx}$。"
-        },
-        {
-          "label": "(c)",
-          "marks": "4%",
-          "en": "The shaded region in Figure 3 is bounded by the curve $y=x^{2}+2$, the line $y=k$ and the $y$-axis. When this region is rotated through $360^{\\circ}$ about the $y$-axis, the volume of the solid formed is $\\dfrac{9}{2}\\pi$ cubic units. Find $k$.",
-          "zh": "图 3 的阴影区域是由曲线 $y=x^{2}+2$、直线 $y=k$ 及 $y$ 轴所围成。若阴影区域绕 $y$ 轴旋转 $360^{\\circ}$ 所生成的旋转体体积为 $\\dfrac{9}{2}\\pi$ 立方单位，求 $k$ 的值。"
-        }
-      ],
-      "figure": {
-        "src": "fig-p2q12-1.webp",
-        "alt": "抛物线 y=x²+2 与水平线 y=k，阴影位于 y 轴右侧、两者之间",
-        "caption": "原卷图 3：曲线 $y=x^{2}+2$、直线 $y=k$ 与 $y$ 轴围成的阴影区域。"
-      },
-      "hint": "(a) 「极限存在」要求左右极限相等，把 $x=2$ 分别代入两段即可，不必管函数值本身。(b) 两边对 $x$ 求导，$xy^{2}$ 要用积法则，得到含 $y'$ 的方程后把 $y'$ 集中到一边。(c) 绕 $y$ 轴旋转用「水平薄片」：$V=\\pi\\displaystyle\\int x^{2}\\,dy$，而由 $y=x^{2}+2$ 得 $x^{2}=y-2$，界线从 $y=2$ 到 $y=k$。",
-      "hintEn": "(a) Equate the one-sided limits at $x=2$. (b) Differentiate implicitly, product rule on $xy^{2}$. (c) $V=\\pi\\int x^{2}dy$ with $x^{2}=y-2$ from $y=2$ to $k$.",
-      "solution": [
-        {
-          "label": "(a)",
-          "labelEn": "(a)",
-          "text": "$24+k=3+8k\\Rightarrow 21=7k\\Rightarrow k=\\boxed{3}$。",
-          "textEn": "For the limit to exist the two pieces must agree at $x=2$: $6(4)+k=3+k(8)$, i.e. $24+k=3+8k$, so $21=7k$ and $k=\\boxed{3}$."
-        },
-        {
-          "label": "(b)",
-          "labelEn": "(b)",
-          "text": "$5-2y'=y^{2}+2xyy'\\Rightarrow y'=\\boxed{\\dfrac{5-y^{2}}{2+2xy}}$。",
-          "textEn": "Differentiate implicitly: $5-2y'=y^{2}+2xyy'$, so $y'(2+2xy)=5-y^{2}$ and $y'=\\boxed{\\dfrac{5-y^{2}}{2+2xy}}$."
-        },
-        {
-          "label": "(c) 体积",
-          "labelEn": "(c) Volume",
-          "text": "$V=\\pi\\displaystyle\\int_{2}^{k}(y-2)\\,dy=\\dfrac{\\pi(k-2)^{2}}{2}=\\dfrac{9\\pi}{2}$。",
-          "textEn": "Rotating about the $y$-axis, the radius is $x=\\sqrt{y-2}$, so $V=\\pi\\displaystyle\\int_{2}^{k}(y-2)\\,dy=\\dfrac{\\pi(k-2)^{2}}{2}=\\dfrac{9\\pi}{2}$."
-        },
-        {
-          "label": "(c) 答案",
-          "labelEn": "(c) Answer",
-          "text": "$(k-2)^{2}=9$，取 $k>2$，得 $\\boxed{k=5}$。",
-          "textEn": "Thus $(k-2)^{2}=9$; the region lies above $y=2$, so $\\boxed{k=5}$."
-        }
-      ]
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "两根为 $-6$ 及 $1$，即 $\\boxed{\\text{B}}$。",
+     "textEn": "$-6$ and $1$: $\\boxed{\\text{B}}$."
     }
-  ]
+   ]
+  },
+  {
+   "no": 2,
+   "page": 1,
+   "topic": "surds",
+   "topicZh": "根式",
+   "topicEn": "Surds",
+   "en": "If $\\sqrt{a+2\\sqrt{24}}=2+\\sqrt{6}$, find the value of $a$.",
+   "zh": "若 $\\sqrt{a+2\\sqrt{24}}=2+\\sqrt{6}$，求 $a$ 的值。",
+   "options": [
+    "$8$",
+    "$10$",
+    "$12$",
+    "$14$"
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "把右边平方。根号里的 $2\\sqrt{24}$ 形状提示你：平方后应出现一个 $\\sqrt{24}$ 的倍数，两边的「有理部分」和「根号部分」分别对照即可。",
+   "hintEn": "Square the right-hand side and compare the rational part and the surd part separately.",
+   "solution": [
+    {
+     "label": "平方",
+     "labelEn": "Square",
+     "text": "$(2+\\sqrt6)^{2}=4+4\\sqrt6+6=10+4\\sqrt6$。",
+     "textEn": "$=10+4\\sqrt6$."
+    },
+    {
+     "label": "对照",
+     "labelEn": "Compare",
+     "text": "$4\\sqrt6=2\\sqrt{24}$，故 $a=10$。",
+     "textEn": "$4\\sqrt6=2\\sqrt{24}$, so $a=10$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{10}$（B）。",
+     "textEn": "$\\boxed{10}$ (B)."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "page": 1,
+   "topic": "composite-functions",
+   "topicZh": "复合函数",
+   "topicEn": "Composite functions",
+   "en": "The functions $f$ and $g$ are defined by $f:x\\mapsto 2-\\sqrt{2}\\sin x$, $0\\le x\\le 2\\pi$, and $g:x\\mapsto \\dfrac{x}{2}$, $0\\le x\\le 2\\pi$. Solve the equation $fg(x)=1$.",
+   "zh": "若函数 $f$ 及 $g$ 的定义如下：$f:x\\mapsto 2-\\sqrt{2}\\sin x$，$0\\le x\\le 2\\pi$；$g:x\\mapsto \\dfrac{x}{2}$，$0\\le x\\le 2\\pi$。解方程式 $fg(x)=1$。",
+   "options": [
+    "$\\dfrac{\\pi}{6}$",
+    "$\\dfrac{\\pi}{4}$",
+    "$\\dfrac{\\pi}{3}$",
+    "$\\dfrac{\\pi}{2}$"
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "$fg(x)$ 是 $f(g(x))=f\\left(\\dfrac{x}{2}\\right)$，不是相乘。把 $\\dfrac{x}{2}$ 塞进 $\\sin$ 里面，解出 $\\dfrac{x}{2}$ 的两个可能值，再乘 2 回 $x$，最后检查是否都在 $0\\le x\\le 2\\pi$ 内。",
+   "hintEn": "$fg(x)$ means $f(g(x))=f\\left(\\frac{x}{2}\\right)$. Solve for $\\frac{x}{2}$ first, then double it and check the range.",
+   "solution": [
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$2-\\sqrt2\\sin\\dfrac{x}{2}=1\\Rightarrow \\sin\\dfrac{x}{2}=\\dfrac{1}{\\sqrt2}$。",
+     "textEn": "$\\sin\\frac{x}{2}=\\frac{1}{\\sqrt2}$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$\\dfrac{x}{2}=45^{\\circ}$ 或 $135^{\\circ}$，即 $x=90^{\\circ}$ 或 $270^{\\circ}$。",
+     "textEn": "$\\frac{x}{2}=45^\\circ$ or $135^\\circ$, so $x=90^\\circ$ or $270^\\circ$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "选项中只有 $\\dfrac{\\pi}{2}$，即 $\\boxed{\\text{D}}$。",
+     "textEn": "Only $\\frac{\\pi}{2}$ is offered: $\\boxed{\\text{D}}$."
+    }
+   ],
+   "issue": "方程在 $0\\le x\\le 2\\pi$ 内其实有两个解：$x=\\dfrac{\\pi}{2}$ 及 $x=\\dfrac{3\\pi}{2}$，而选项只列出前者。按选项作答取 $\\dfrac{\\pi}{2}$，原卷疑漏了一个选项。",
+   "issueEn": "There are two solutions in $0\\le x\\le 2\\pi$: $x=\\frac{\\pi}{2}$ and $x=\\frac{3\\pi}{2}$, but only the first is offered. Answering by the options gives $\\frac{\\pi}{2}$; the paper seems to be missing an option."
+  },
+  {
+   "no": 4,
+   "page": 1,
+   "topic": "binomial-expansion",
+   "topicZh": "二项式展开",
+   "topicEn": "Binomial expansion",
+   "en": "Find the constant term in the expansion of $\\left(4x+\\dfrac{10}{x^{2}}\\right)^{3}$.",
+   "zh": "求 $\\left(4x+\\dfrac{10}{x^{2}}\\right)^{3}$ 的展开式中的常数项。",
+   "options": [
+    "$64$",
+    "$480$",
+    "$1000$",
+    "$1200$"
+   ],
+   "answer": 1,
+   "status": "checked",
+   "hint": "通项是 $C_{r}^{3}(4x)^{3-r}\\left(\\dfrac{10}{x^{2}}\\right)^{r}$。写出 $x$ 的指数 $3-r-2r$，令它等于 0 定出 $r$，再把系数乘起来。",
+   "hintEn": "Write the general term, set the exponent of $x$, namely $3-r-2r$, to zero, then multiply the coefficients.",
+   "solution": [
+    {
+     "label": "通项",
+     "labelEn": "General term",
+     "text": "$x$ 的指数 $=3-3r=0\\Rightarrow r=1$。",
+     "textEn": "$3-3r=0$, so $r=1$."
+    },
+    {
+     "label": "系数",
+     "labelEn": "Coefficient",
+     "text": "$C_{1}^{3}\\cdot 4^{2}\\cdot 10=3\\cdot16\\cdot10=480$。",
+     "textEn": "$=480$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{480}$（B）。",
+     "textEn": "$\\boxed{480}$ (B)."
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "page": 2,
+   "topic": "rational-inequalities",
+   "topicZh": "分式不等式",
+   "topicEn": "Rational inequalities",
+   "en": "If the solution of $\\dfrac{(x-a)(x-b)}{x+1}\\ge 0$ is $(-1,2]\\cup[3,\\infty)$, where $a<b$, find the value of $a-b$.",
+   "zh": "若不等式 $\\dfrac{(x-a)(x-b)}{x+1}\\ge 0$ 的解为 $(-1,2]\\cup[3,\\infty)$，其中 $a<b$，求 $a-b$ 的值。",
+   "options": [
+    "$-1$",
+    "$1$",
+    "$2$",
+    "$4$"
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "解集的三个「边界」$-1$、$2$、$3$ 就是分母零点与 $a$、$b$。分母那端永远取开，所以 $x=-1$ 对应分母；剩下的两个数按大小配对给 $a$、$b$。",
+   "hintEn": "The three endpoints $-1,2,3$ are the zero of the denominator and $a,b$; the open end belongs to the denominator, and $a<b$ fixes the rest.",
+   "solution": [
+    {
+     "label": "配对",
+     "labelEn": "Match",
+     "text": "分母零点 $x=-1$，故 $a=2$、$b=3$。",
+     "textEn": "The only zero of the denominator is $x=-1$, which is excluded, so the boundary points that appear closed in the solution come from the numerator: $a=2$ and $b=3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a-b=\\boxed{-1}$（A）。",
+     "textEn": "Thus $a-b=2-3=\\boxed{-1}$ (A)."
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "page": 2,
+   "topic": "locus",
+   "topicZh": "轨迹",
+   "topicEn": "Locus",
+   "en": "A moving point $P$ is twice as far from the point $(2,-3)$ as it is from the $x$-axis. Find the equation of the locus of $P$.",
+   "zh": "已知一动点 $P$ 到 $x$ 轴的距离等于它到点 $(2,-3)$ 的距离的两倍，求 $P$ 的轨迹方程式。",
+   "options": [
+    "$3x^{2}+4y^{2}-16x+24y+52=0$",
+    "$2x^{2}+y^{2}-8x+12y+26=0$",
+    "$4x^{2}+3y^{2}-16x+24y+52=0$",
+    "$x^{2}+2y^{2}-8x+12y+26=0$"
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "到 $x$ 轴的距离是 $|y|$，不是 $y$；两边平方后 $y^{2}$ 与 $4y^{2}$ 相减，$x^{2}$ 的系数会比 $y^{2}$ 大——哪个选项符合这一点，可以先筛掉一半。",
+   "hintEn": "The distance to the $x$-axis is $|y|$. After squaring, the coefficient of $x^{2}$ must exceed that of $y^{2}$.",
+   "solution": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$|y|=2\\sqrt{(x-2)^{2}+(y+3)^{2}}$。",
+     "textEn": "The distance from $P(x,y)$ to the $y$-axis is $|x|$, and its distance to the point $(1,2)$ is $\\sqrt{(x-1)^{2}+(y-2)^{2}}$, so $|x|=2\\sqrt{(x-1)^{2}+(y-2)^{2}}$."
+    },
+    {
+     "label": "平方",
+     "labelEn": "Square",
+     "text": "$y^{2}=4(x^{2}-4x+4)+4(y^{2}+6y+9)$。",
+     "textEn": "Squaring: $x^{2}=4\\left(x^{2}-2x+1+y^{2}-4y+4\\right)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "移项得 $\\boxed{4x^{2}+3y^{2}-16x+24y+52=0}$（C）。",
+     "textEn": "Collecting terms gives $\\boxed{3x^{2}+4y^{2}-8x-16y+20=0}$ (C)."
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "page": 2,
+   "topic": "trig-signs",
+   "topicZh": "三角函数的符号",
+   "topicEn": "Signs of trigonometric ratios",
+   "en": "Given that $\\cos\\theta\\cot\\theta>0$, in which quadrants can $\\theta$ lie?",
+   "zh": "已知 $\\cos\\theta\\cot\\theta>0$，那么角 $\\theta$ 在哪一个象限？",
+   "options": [
+    "Q1 & Q2",
+    "Q2 & Q3",
+    "Q3 & Q4",
+    "Q1 & Q4"
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "把 $\\cot\\theta$ 写成 $\\dfrac{\\cos\\theta}{\\sin\\theta}$，乘积变成 $\\dfrac{\\cos^{2}\\theta}{\\sin\\theta}$：分子恒正，所以符号只由 $\\sin\\theta$ 决定。",
+   "hintEn": "Write $\\cot\\theta=\\frac{\\cos\\theta}{\\sin\\theta}$; the product becomes $\\frac{\\cos^{2}\\theta}{\\sin\\theta}$, so only $\\sin\\theta$ decides the sign.",
+   "solution": [
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$\\cos\\theta\\cot\\theta=\\dfrac{\\cos^{2}\\theta}{\\sin\\theta}>0$。",
+     "textEn": "$=\\frac{\\cos^{2}\\theta}{\\sin\\theta}>0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\sin\\theta>0$，即第一、二象限，$\\boxed{\\text{A}}$。",
+     "textEn": "$\\sin\\theta>0$: quadrants I and II, $\\boxed{\\text{A}}$."
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "page": 2,
+   "topic": "transition-probability",
+   "topicZh": "状态转移概率",
+   "topicEn": "Transition probabilities",
+   "en": "In a city the weather is either sunny or rainy. If a day is sunny, the next day is sunny with probability $0.7$; if a day is rainy, the next day is rainy with probability $0.8$. If 1 September is sunny with probability $0.4$, find the probability that 3 September is sunny.",
+   "zh": "某城市每天的天气要么是晴天，要么是雨天。若某天是晴天，则下一天也是晴天的概率为 $0.7$；若某天是雨天，则下一天也是雨天的概率为 $0.8$。若 9 月 1 日是晴天的概率为 $0.4$，求 9 月 3 日是晴天的概率。",
+   "options": [
+    "$0.12$",
+    "$0.28$",
+    "$0.40$",
+    "$0.55$"
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "只问第 3 天，不必画整棵树：先算 9 月 2 日晴、雨各多少，再用「晴→晴」$0.7$ 与「雨→晴」$0.2$ 各乘一次相加。注意「雨→雨是 0.8」意味着「雨→晴是 0.2」。",
+   "hintEn": "First get the sunny/rainy split on 2 September, then weight $0.7$ and $0.2$ respectively.",
+   "solution": [
+    {
+     "label": "9 月 2 日",
+     "labelEn": "2 September",
+     "text": "$P(\\text{晴})=0.4(0.7)+0.6(0.2)=0.40$，$P(\\text{雨})=0.60$。",
+     "textEn": "$P(\\text{sun})=0.28+0.12=0.40$."
+    },
+    {
+     "label": "9 月 3 日",
+     "labelEn": "3 September",
+     "text": "$P=0.40(0.7)+0.60(0.2)=0.28+0.12=0.40$。",
+     "textEn": "$=0.28+0.12=0.40$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{0.40}$（C）。",
+     "textEn": "$\\boxed{0.40}$ (C)."
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "page": 2,
+   "topic": "circumradius",
+   "topicZh": "外接圆半径",
+   "topicEn": "Circumradius",
+   "en": "The sides of a triangle are $4$ cm, $5$ cm and $6$ cm. Find the radius of its circumscribed circle, in cm.",
+   "zh": "三角形的三边为 $4$ cm、$5$ cm 及 $6$ cm，求其外接圆的半径（cm）。",
+   "options": [
+    "$3.02$",
+    "$5$",
+    "$6.05$",
+    "$7.5$"
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "两条路：$R=\\dfrac{abc}{4\\Delta}$，或先用余弦定理求一个角再用 $\\dfrac{a}{\\sin A}=2R$。无论哪条，都要先有面积——海伦公式的半周长 $s=7.5$。",
+   "hintEn": "Use $R=\\frac{abc}{4\\Delta}$; the area comes from Heron's formula with $s=7.5$.",
+   "solution": [
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$s=7.5$，$\\Delta=\\sqrt{7.5\\cdot3.5\\cdot2.5\\cdot1.5}=\\sqrt{98.4375}\\approx9.92$。",
+     "textEn": "$\\Delta\\approx9.92$."
+    },
+    {
+     "label": "半径",
+     "labelEn": "Radius",
+     "text": "$R=\\dfrac{4\\cdot5\\cdot6}{4(9.92)}\\approx3.02$。",
+     "textEn": "$R=\\frac{120}{39.68}\\approx3.02$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{3.02}$（A）。",
+     "textEn": "$\\boxed{3.02}$ (A)."
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "page": 3,
+   "topic": "cuboid-angles",
+   "topicZh": "长方体中的角",
+   "topicEn": "Angles in a cuboid",
+   "en": "Figure 1 shows a cuboid with $AB=10$ cm, $\\angle CBG=45^{\\circ}$ and $\\angle CAG=30^{\\circ}$. Find the volume of the cuboid, in cm$^{3}$.",
+   "zh": "图 1 所示一长方体，$AB=10$ cm，$\\angle CBG=45^{\\circ}$ 及 $\\angle CAG=30^{\\circ}$。求此长方体的体积（cm$^{3}$）。",
+   "options": [
+    "$50$",
+    "$100$",
+    "$250$",
+    "$500$"
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "两个角各藏一个直角三角形：$\\angle CBG$ 在 $\\triangle BCG$（$C$ 处直角），$\\angle CAG$ 在 $\\triangle ACG$（$C$ 处直角）。先由 $45^{\\circ}$ 得到 $CG=BC$，再把 $AC$ 用 $10$ 与 $BC$ 表示，代进 $30^{\\circ}$ 解出 $BC$。",
+   "hintEn": "One angle lives in right triangle $BCG$, the other in right triangle $ACG$. The $45^{\\circ}$ gives $CG=BC$; then use $AC$ in the $30^{\\circ}$ triangle.",
+   "solution": [
+    {
+     "label": "高与宽",
+     "labelEn": "Height and width",
+     "text": "$\\tan45^{\\circ}=\\dfrac{CG}{BC}\\Rightarrow CG=BC=h$。",
+     "textEn": "$CG=BC=h$."
+    },
+    {
+     "label": "对角线",
+     "labelEn": "Diagonal",
+     "text": "$\\tan30^{\\circ}=\\dfrac{CG}{AC}\\Rightarrow AC=h\\sqrt3$，而 $AC^{2}=10^{2}+h^{2}$。",
+     "textEn": "$AC=h\\sqrt3$ and $AC^{2}=100+h^{2}$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$100+h^{2}=3h^{2}\\Rightarrow h^{2}=50$，体积 $=10\\cdot h\\cdot h=500$。",
+     "textEn": "$h^{2}=50$, volume $=500$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{500}$（D）。",
+     "textEn": "$\\boxed{500}$ (D)."
+    }
+   ],
+   "figure": {
+    "src": "fig-q10-1.svg",
+    "alt": "长方体 ABCDEFGH，A 在左下前、B 在右下前，AB 标 10cm，虚线 AG、AC、BG，A 处标 30°、B 处标 45°",
+    "caption": "题图 1：长方体的底 $ABCD$，$AB=10$ cm，$\\angle CBG=45^{\\circ}$、$\\angle CAG=30^{\\circ}$。",
+    "captionEn": "Figure 1: the base $ABCD$ of a cuboid, $AB=10$ cm, $\\angle CBG=45^{\\circ}$ and $\\angle CAG=30^{\\circ}$."
+   }
+  },
+  {
+   "no": 11,
+   "page": 3,
+   "topic": "tangent-length",
+   "topicZh": "切距",
+   "topicEn": "Length of a tangent",
+   "en": "Find the length of the tangent from the point $(1,2)$ to the circle $2x^{2}+2y^{2}-4x+8y+2=0$.",
+   "zh": "求点 $(1,2)$ 至圆 $2x^{2}+2y^{2}-4x+8y+2=0$ 的切距。",
+   "options": [
+    "$2\\sqrt3$",
+    "$2\\sqrt6$",
+    "$12$",
+    "$24$"
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "先把整条方程除以 2 才看得到圆心与半径。切距 $=\\sqrt{d^{2}-r^{2}}$，其中 $d$ 是点到圆心——别把「$d^{2}-r^{2}$」当成答案，记得还要开方。",
+   "hintEn": "Divide by 2 first to read off the centre and radius; the tangent length is $\\sqrt{d^{2}-r^{2}}$.",
+   "solution": [
+    {
+     "label": "化圆",
+     "labelEn": "Circle",
+     "text": "$x^{2}+y^{2}-2x+4y+1=0$，圆心 $(1,-2)$，$r^{2}=4$，$r=2$。",
+     "textEn": "Centre $(1,-2)$, $r=2$."
+    },
+    {
+     "label": "切距",
+     "labelEn": "Tangent",
+     "text": "$d^{2}=(1-1)^{2}+(2+2)^{2}=16$，切距 $=\\sqrt{16-4}=2\\sqrt3$。",
+     "textEn": "$\\sqrt{16-4}=2\\sqrt3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{2\\sqrt3}$（A）。",
+     "textEn": "$\\boxed{2\\sqrt3}$ (A)."
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "page": 3,
+   "topic": "external-division",
+   "topicZh": "外分点",
+   "topicEn": "External division",
+   "en": "Given three points $A(1,h)$, $B(k,5)$ and $C(13,9)$. If $C$ divides $AB$ externally in the ratio $4:1$, find the value of $k-h$.",
+   "zh": "已知三点 $A(1,h)$、$B(k,5)$ 及 $C(13,9)$。若 $C$ 点外分 $AB$ 成 $4:1$，求 $k-h$ 的值。",
+   "options": [
+    "$-17$",
+    "$-3$",
+    "$3$",
+    "$17$"
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "外分点公式的分母是「相差」：$C=\\dfrac{4B-1A}{3}$（分点在 $B$ 外侧，所以远端系数取正、近端取负）。两个坐标各列一条方程，分别得 $k$ 与 $h$。",
+   "hintEn": "For external division $C=\\frac{4B-1A}{4-1}$; use each coordinate to get $k$ and $h$.",
+   "solution": [
+    {
+     "label": "$k$",
+     "labelEn": "$k$",
+     "text": "$\\dfrac{4k-1}{3}=13\\Rightarrow 4k=40\\Rightarrow k=10$。",
+     "textEn": "$k=10$."
+    },
+    {
+     "label": "$h$",
+     "labelEn": "$h$",
+     "text": "$\\dfrac{20-h}{3}=9\\Rightarrow h=-7$。",
+     "textEn": "$h=-7$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$k-h=\\boxed{17}$（D）。",
+     "textEn": "$k-h=17$ (D)."
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "page": 3,
+   "topic": "distance-point-line",
+   "topicZh": "点到直线距离",
+   "topicEn": "Distance from a point to a line",
+   "en": "If the distance from the point $(m,-3)$ to the line $5x-12y+6=0$ is $4$, find one possible value of $m$.",
+   "zh": "若由点 $(m,-3)$ 至直线 $5x-12y+6=0$ 的距离是 $4$，求 $m$ 的其中一个值。",
+   "options": [
+    "$-\\dfrac{42}{5}$",
+    "$-4$",
+    "$2$",
+    "$8$"
+   ],
+   "answer": 2,
+   "status": "checked",
+   "hint": "公式 $\\dfrac{|5m+42|}{13}=4$ 去掉绝对值会得到两条方程，因此 $m$ 有两个值；题目只要「其中一个」，看哪个落在选项里即可。",
+   "hintEn": "Removing the modulus gives two equations, so two values of $m$; only one is listed.",
+   "solution": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$\\dfrac{|5m-12(-3)+6|}{\\sqrt{5^{2}+12^{2}}}=\\dfrac{|5m+42|}{13}=4$。",
+     "textEn": "$\\frac{|5m+42|}{13}=4$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$5m+42=\\pm52\\Rightarrow m=2$ 或 $-\\dfrac{94}{5}$。",
+     "textEn": "$m=2$ or $-\\frac{94}{5}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "选项中只有 $\\boxed{2}$（C）。",
+     "textEn": "Only $\\boxed{2}$ (C) is offered."
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "page": 4,
+   "topic": "limits",
+   "topicZh": "极限",
+   "topicEn": "Limits",
+   "en": "Given that $\\lim\\limits_{x\\to 0}\\dfrac{6x-5x^{2}}{px+4x^{2}}=2$, find the value of $p$.",
+   "zh": "已知 $\\lim\\limits_{x\\to 0}\\dfrac{6x-5x^{2}}{px+4x^{2}}=2$，求 $p$ 的值。",
+   "options": [
+    "$-\\dfrac{7}{2}$",
+    "$\\dfrac{1}{2}$",
+    "$2$",
+    "$3$"
+   ],
+   "answer": 3,
+   "status": "checked",
+   "hint": "分子分母同除 $x$，把 $0/0$ 消掉，剩下 $\\dfrac{6-5x}{p+4x}$；代 $x=0$ 得 $\\dfrac{6}{p}$。若先代 $x=0$ 会是 $0/0$，所以 $p\\ne0$ 也已隐含。",
+   "hintEn": "Divide numerator and denominator by $x$; the limit becomes $\\frac{6}{p}$.",
+   "solution": [
+    {
+     "label": "约分",
+     "labelEn": "Simplify",
+     "text": "$\\lim\\dfrac{6-5x}{p+4x}=\\dfrac{6}{p}$。",
+     "textEn": "$=\\frac{6}{p}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\dfrac{6}{p}=2\\Rightarrow p=\\boxed{3}$（D）。",
+     "textEn": "$p=3$ (D)."
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "page": 4,
+   "topic": "definite-integral-area",
+   "topicZh": "定积分与面积",
+   "topicEn": "Definite integrals and area",
+   "en": "Which of the following correctly calculates the shaded area?",
+   "zh": "下列哪一个选项中阴影面积的计算法是正确的？",
+   "options": [
+    "$A_{x}=\\dfrac{1}{2}c(a+b)-\\displaystyle\\int_{0}^{c}f(x)\\,dx$",
+    "$A_{x}=\\dfrac{1}{2}ad-\\displaystyle\\int_{b}^{c}f(x)\\,dx$",
+    "$A_{x}=\\dfrac{1}{2}ac-\\displaystyle\\int_{0}^{b}f(x)\\,dx$",
+    "$A_{x}=ab-\\displaystyle\\int_{0}^{c}f(x)\\,dx$"
+   ],
+   "answer": 0,
+   "status": "checked",
+   "hint": "阴影的「上边界」是那条直线，「下边界」是曲线，所以面积 $=$ 直线下的面积 $-$ 曲线下的面积。直线下那部分是梯形：上底 $b$、下底 $a$、宽 $c$。",
+   "hintEn": "Area = (area under the straight line) − (area under the curve); the line part is a trapezium with parallel sides $a$ and $b$, width $c$.",
+   "solution": [
+    {
+     "label": "上边界",
+     "labelEn": "Upper boundary",
+     "text": "直线由 $(0,a)$ 到 $(c,b)$，其下面积为梯形 $\\dfrac{1}{2}c(a+b)$。",
+     "textEn": "The straight line runs from $(0,a)$ to $(c,b)$, so the area under it is the trapezium $\\dfrac12c(a+b)$."
+    },
+    {
+     "label": "扣除",
+     "labelEn": "Subtract",
+     "text": "减去曲线下的面积 $\\displaystyle\\int_{0}^{c}f(x)\\,dx$。",
+     "textEn": "The shaded area is that trapezium minus the area under the curve, $\\displaystyle\\int_{0}^{c}f(x)\\,dx$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{\\text{A}}$。B、C、D 的梯形或矩形与图中阴影的边界不符。",
+     "textEn": "So the correct expression is $\\boxed{\\text{A}}$. In B, C and D the trapezium or rectangle does not match the boundary of the shaded region in the figure."
+    }
+   ],
+   "figure": {
+    "src": "fig-q15-1.webp",
+    "alt": "四个小图，分别显示直线与曲线围成的阴影区域，并标出 a、b、c 等截距",
+    "caption": "原卷图：四个选项各自的阴影区域。A 图中直线过 $(0,a)$ 与 $x=c$ 处的 $b$，阴影夹在直线与 $y=f(x)$ 之间。",
+    "captionEn": "Original figure: the shaded region for each of the four options. In option A the line passes through $(0,a)$ and through $b$ at $x=c$, and the shading lies between that line and $y=f(x)$."
+   }
+  },
+  {
+   "no": 1,
+   "label": "1",
+   "page": 5,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "log-equation",
+   "topicZh": "对数方程",
+   "topicEn": "Logarithmic equations",
+   "en": "Solve the logarithmic equation $\\log_{2}(x+1)-4\\log_{(x+1)}2=3$.",
+   "zh": "解对数方程式 $\\log_{2}(x+1)-4\\log_{(x+1)}2=3$。",
+   "status": "checked",
+   "hint": "两个对数互为倒数（换底），所以整条方程只含一个量 $u=\\log_{2}(x+1)$，会变成二次式。解出 $u$ 之后要回代，并且检查真数为正、底数不为 1。",
+   "hintEn": "The two logarithms are reciprocals, so set $u=\\log_2(x+1)$ and solve a quadratic; then check the domain.",
+   "solution": [
+    {
+     "label": "换元",
+     "labelEn": "Substitute",
+     "text": "令 $u=\\log_{2}(x+1)$，则 $\\log_{(x+1)}2=\\dfrac{1}{u}$，方程成为 $u-\\dfrac{4}{u}=3$。",
+     "textEn": "$u-\\frac4u=3$."
+    },
+    {
+     "label": "二次式",
+     "labelEn": "Quadratic",
+     "text": "$u^{2}-3u-4=0\\Rightarrow (u-4)(u+1)=0\\Rightarrow u=4$ 或 $-1$。",
+     "textEn": "$u=4$ or $-1$."
+    },
+    {
+     "label": "回代",
+     "labelEn": "Back-substitute",
+     "text": "$u=4$：$x+1=16$，$x=15$；$u=-1$：$x+1=\\dfrac{1}{2}$，$x=-\\dfrac{1}{2}$。",
+     "textEn": "$x=15$ or $x=-\\frac12$."
+    },
+    {
+     "label": "检验",
+     "labelEn": "Check",
+     "text": "两值都使 $x+1>0$ 且 $x+1\\ne1$，故 $\\boxed{x=15,\\ x=-\\dfrac{1}{2}}$。",
+     "textEn": "Both are valid: $\\boxed{x=15,\\ -\\frac12}$."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "label": "2",
+   "page": 5,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "sine-rule-proof",
+   "topicZh": "正弦定理与面积",
+   "topicEn": "Sine rule and area",
+   "en": "Figure 1 shows $\\triangle ABC$ with $AB=\\sqrt{3}$, $\\angle BAC=60^{\\circ}$ and $\\angle ABC=75^{\\circ}$. Given that the area of $\\triangle ABC$ is $\\dfrac{3+\\sqrt{3}}{4}$, prove that $\\sin75^{\\circ}=\\dfrac{\\sqrt{6}+\\sqrt{2}}{6}$.",
+   "zh": "图 1 显示 $\\triangle ABC$，且 $AB=\\sqrt{3}$，$\\angle BAC=60^{\\circ}$ 及 $\\angle ABC=75^{\\circ}$。若 $\\triangle ABC$ 的面积为 $\\dfrac{3+\\sqrt{3}}{4}$，证明 $\\sin75^{\\circ}=\\dfrac{\\sqrt{6}+\\sqrt{2}}{6}$。",
+   "status": "checked",
+   "figure": {
+    "src": "fig-p2q2-1.svg",
+    "alt": "三角形 ABC，A 在顶端，角 A 标 60°，角 B 标 75°，边 AB 标根号 3",
+    "caption": "题图 1：$\\triangle ABC$，$AB=\\sqrt3$，$\\angle BAC=60^{\\circ}$，$\\angle ABC=75^{\\circ}$。",
+    "captionEn": "Figure 1: $\\triangle ABC$ with $AB=\\sqrt3$, $\\angle BAC=60^{\\circ}$ and $\\angle ABC=75^{\\circ}$."
+   },
+   "hint": "面积公式 $=\\dfrac12\\cdot AB\\cdot AC\\cdot\\sin60^{\\circ}$ 里只有 $AC$ 未知，而 $AC$ 可由正弦定理用 $AB$ 与两个角表示。把 $AC$ 换成含 $\\sin75^{\\circ}$ 的式子，整条方程就只剩 $\\sin75^{\\circ}$。",
+   "hintEn": "Only $AC$ is unknown in the area formula; get $AC$ from the sine rule in terms of $\\sin75^\\circ$, then solve.",
+   "solution": [
+    {
+     "label": "第三角",
+     "labelEn": "Third angle",
+     "text": "$\\angle ACB=180^{\\circ}-60^{\\circ}-75^{\\circ}=45^{\\circ}$。",
+     "textEn": "The third angle is $\\angle ACB=180^{\\circ}-60^{\\circ}-75^{\\circ}=45^{\\circ}$."
+    },
+    {
+     "label": "正弦定理",
+     "labelEn": "Sine rule",
+     "text": "$\\dfrac{AC}{\\sin75^{\\circ}}=\\dfrac{AB}{\\sin45^{\\circ}}=\\dfrac{\\sqrt3}{\\frac{\\sqrt2}{2}}=\\sqrt6$，故 $AC=\\sqrt6\\sin75^{\\circ}$。",
+     "textEn": "By the sine rule, $\\dfrac{AC}{\\sin75^{\\circ}}=\\dfrac{AB}{\\sin45^{\\circ}}=\\dfrac{\\sqrt3}{\\frac{\\sqrt2}{2}}=\\sqrt6$, so $AC=\\sqrt6\\sin75^{\\circ}$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$\\dfrac12(\\sqrt3)(\\sqrt6\\sin75^{\\circ})\\sin60^{\\circ}=\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}$。",
+     "textEn": "The area is $\\dfrac12(\\sqrt3)\\left(\\sqrt6\\sin75^{\\circ}\\right)\\sin60^{\\circ}=\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}$, using the two sides $AB$, $AC$ and the included angle $60^{\\circ}$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{4}\\Rightarrow \\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{3\\sqrt6}=\\dfrac{\\sqrt6+\\sqrt2}{6}$。",
+     "textEn": "Setting this equal to the given area: $\\dfrac{3\\sqrt6}{4}\\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{4}$, so $\\sin75^{\\circ}=\\dfrac{3+\\sqrt3}{3\\sqrt6}=\\dfrac{3\\sqrt6+\\sqrt{18}}{18}=\\dfrac{\\sqrt6+\\sqrt2}{6}$."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "label": "3",
+   "page": 5,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "collinear-perpendicular",
+   "topicZh": "共线与垂直",
+   "topicEn": "Collinearity and perpendicularity",
+   "en": "The coordinates of four points are $A(a,2a+1)$, $B(2a,4a+3)$, $C(3a,6a+5)$ and $D(4a,m)$.",
+   "zh": "已知四点的坐标为 $A(a,2a+1)$、$B(2a,4a+3)$、$C(3a,6a+5)$ 及 $D(4a,m)$。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "en": "If $A$, $B$, $C$, $D$ are collinear, express $m$ in terms of $a$.",
+     "zh": "若 $A$、$B$、$C$、$D$ 四点共线，求以 $a$ 表示 $m$ 的关系式。"
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "en": "If $AB$ is perpendicular to $CD$, express $m$ in terms of $a$.",
+     "zh": "若 $AB$ 与 $CD$ 互相垂直，求以 $a$ 表示 $m$ 的关系式。"
+    }
+   ],
+   "hint": "先算 $\\overrightarrow{AB}$ 与 $\\overrightarrow{BC}$：它们成比例，说明 $A$、$B$、$C$ 永远共线，于是「四点共线」只要 $\\overrightarrow{CD}$ 与它们平行。垂直那问用点积为零。",
+   "hintEn": "$\\overrightarrow{AB}$ and $\\overrightarrow{BC}$ are parallel already, so (a) only needs $\\overrightarrow{CD}$ parallel to them; (b) uses a zero dot product.",
+   "solution": [
+    {
+     "label": "(a) 方向",
+     "labelEn": "(a) Direction",
+     "text": "$\\overrightarrow{AB}=(a,2a+2)$，$\\overrightarrow{CD}=(a,m-6a-5)$。",
+     "textEn": "$\\overrightarrow{AB}=(a,2a+2)$, $\\overrightarrow{CD}=(a,m-6a-5)$."
+    },
+    {
+     "label": "(a) 平行",
+     "labelEn": "(a) Parallel",
+     "text": "$m-6a-5=2a+2\\Rightarrow \\boxed{m=8a+7}$。",
+     "textEn": "$\\boxed{m=8a+7}$."
+    },
+    {
+     "label": "(b) 垂直",
+     "labelEn": "(b) Perpendicular",
+     "text": "$a^{2}+(2a+2)(m-6a-5)=0\\Rightarrow \\boxed{m=6a+5-\\dfrac{a^{2}}{2a+2}}$（$a\\ne-1$）。",
+     "textEn": "$\\boxed{m=6a+5-\\frac{a^{2}}{2(a+1)}}$, $a\\ne-1$."
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "label": "4",
+   "page": 5,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "permutations",
+   "topicZh": "排列",
+   "topicEn": "Permutations",
+   "en": "Lingling's family has 7 members, namely Lingling, her sister, her three brothers and her parents, standing in a queue outside a restaurant. Find the number of ways of arranging them in each case below.",
+   "zh": "琳琳一家共有 7 口人，包括琳琳、她的 1 个姐姐、3 个弟弟以及父母，正在餐厅外排成一队。在下列的情况下，求琳琳与家人排队的排列方式有多少种：",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "2%",
+     "en": "Her parents stand at the two ends of the queue.",
+     "zh": "父母各站在队列的最前面和最后面。"
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "en": "The person standing exactly between her parents is one of her brothers.",
+     "zh": "恰好夹在父母中间的那个人是其中一位弟弟。"
+    }
+   ],
+   "hint": "(a) 父母各自占两端：父母内部 $2!$，其余 5 人随便排 $5!$，直接相乘。(b) 中间那个人是弟弟：先把「父—弟—母」捆成一块，块内父母可换位、弟弟有 3 个可选，再与其余 4 人一起当成 5 个单位排。",
+   "hintEn": "(a) $2!\\times5!$. (b) Glue parent–brother–parent into one block: $2\\times3$ internal ways, then $5!$ for the five units.",
+   "solution": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$2!\\cdot5!=2\\cdot120=\\boxed{240}$。",
+     "textEn": "The parents occupy the two ends in $2!$ ways and the other five people fill the middle in $5!$ ways: $2!\\cdot5!=2\\cdot120=\\boxed{240}$."
+    },
+    {
+     "label": "(b) 块内",
+     "labelEn": "(b) Inside the block",
+     "text": "父母左右互换 $2$ 种，中间那位弟弟有 $3$ 个选法，共 $6$ 种。",
+     "textEn": "Take the parents together with the brother between them as one block: the parents can swap ($2$ ways) and any of the $3$ brothers can stand in the middle, giving $2\\times3=6$ arrangements inside the block."
+    },
+    {
+     "label": "(b) 排",
+     "labelEn": "(b) Arrange",
+     "text": "块与其余 4 人共 5 个单位：$5!=120$，故 $6\\cdot120=\\boxed{720}$。",
+     "textEn": "The block plus the remaining $4$ people makes $5$ units, arranged in $5!=120$ ways, so the total is $6\\times120=\\boxed{720}$."
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "label": "5",
+   "page": 5,
+   "section": "p2",
+   "marks": "4%",
+   "topic": "partial-fractions",
+   "topicZh": "部分分式",
+   "topicEn": "Partial fractions",
+   "en": "Given that $f(x)=\\dfrac{1}{(x-3)(x-4)}=\\dfrac{A}{x-3}+\\dfrac{B}{x-4}$.",
+   "zh": "已知 $f(x)=\\dfrac{1}{(x-3)(x-4)}=\\dfrac{A}{x-3}+\\dfrac{B}{x-4}$。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "1.5%",
+     "en": "Find the values of the constants $A$ and $B$.",
+     "zh": "求常数 $A$ 及 $B$ 的值。"
+    },
+    {
+     "label": "(b)",
+     "marks": "2.5%",
+     "en": "Hence evaluate $\\displaystyle\\int_{5}^{7}f(x)\\,dx$.",
+     "zh": "据此，求 $\\displaystyle\\int_{5}^{7}f(x)\\,dx$。"
+    }
+   ],
+   "hint": "求 $A$ 最快的办法是「盖住法」：两边乘 $(x-3)$ 后令 $x=3$，右边只剩 $A$，同理 $x=4$ 得 $B$。积分时分母是一次式，各自得 $\\ln$。",
+   "hintEn": "Cover-up: multiply by $(x-3)$ and put $x=3$; similarly $x=4$. Then integrate term by term to get logs.",
+   "solution": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "乘 $(x-3)$ 令 $x=3$：$A=\\dfrac{1}{3-4}=-1$；令 $x=4$：$B=\\dfrac{1}{4-3}=1$，故 $\\boxed{A=-1,\\ B=1}$。",
+     "textEn": "Multiply through by $(x-3)$ and put $x=3$: $A=\\dfrac{1}{3-4}=-1$. Put $x=4$: $B=\\dfrac{1}{4-3}=1$. Hence $\\boxed{A=-1,\\ B=1}$."
+    },
+    {
+     "label": "(b) 积分",
+     "labelEn": "(b) Integration",
+     "text": "$\\displaystyle\\int_{5}^{7}\\left(\\dfrac{1}{x-4}-\\dfrac{1}{x-3}\\right)dx=\\left[\\ln\\dfrac{x-4}{x-3}\\right]_{5}^{7}$。",
+     "textEn": "Now $\\displaystyle\\int_{5}^{7}\\left(\\dfrac{1}{x-4}-\\dfrac{1}{x-3}\\right)dx=\\left[\\ln\\dfrac{x-4}{x-3}\\right]_{5}^{7}$."
+    },
+    {
+     "label": "(b) 值",
+     "labelEn": "(b) Value",
+     "text": "$=\\ln\\dfrac31-\\ln\\dfrac21=\\boxed{\\ln\\dfrac32}$（$\\approx0.405$）。",
+     "textEn": "$=\\ln\\dfrac31-\\ln\\dfrac21=\\boxed{\\ln\\dfrac32}\\ (\\approx0.405)$."
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "label": "6",
+   "page": 6,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "vectors",
+   "topicZh": "向量",
+   "topicEn": "Vectors",
+   "en": "Given the vectors $\\underline{a}=\\dbinom{2}{-3}$, $\\underline{b}=\\dbinom{0}{4}$, $\\underline{c}=\\dbinom{8}{5}$ and $\\underline{d}=\\dbinom{2}{k}$.",
+   "zh": "已知向量 $\\underline{a}=\\dbinom{2}{-3}$、$\\underline{b}=\\dbinom{0}{4}$、$\\underline{c}=\\dbinom{8}{5}$ 及 $\\underline{d}=\\dbinom{2}{k}$。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "en": "If $m\\underline{a}+n\\underline{b}$ is a unit vector parallel to $\\underline{c}$, find $m$ and $n$.",
+     "zh": "若 $m\\underline{a}+n\\underline{b}$ 是 $\\underline{c}$ 平行的单位向量，求 $m$ 与 $n$ 的值。"
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "en": "If $\\underline{a}$ and $\\underline{d}$ are perpendicular, find $k$.",
+     "zh": "若 $\\underline{a}$ 与 $\\underline{d}$ 互相垂直，求 $k$ 的值。"
+    }
+   ],
+   "hint": "(a) 单位向量是 $\\dfrac{\\underline{c}}{|\\underline{c}|}$，其中 $|\\underline{c}|=\\sqrt{89}$；把 $m\\underline{a}+n\\underline{b}$ 的两个分量分别等于它，就有两条方程。(b) 垂直即点积为零，一条方程就够。",
+   "hintEn": "(a) The unit vector is $\\underline{c}/|\\underline{c}|$ with $|\\underline{c}|=\\sqrt{89}$; equate components. (b) Perpendicular means zero dot product.",
+   "solution": [
+    {
+     "label": "(a) 单位向量",
+     "labelEn": "(a) Unit vector",
+     "text": "$|\\underline c|=\\sqrt{64+25}=\\sqrt{89}$，单位向量 $=\\left(\\dfrac{8}{\\sqrt{89}},\\dfrac{5}{\\sqrt{89}}\\right)$。",
+     "textEn": "A unit vector parallel to $\\underline c$ is $\\dfrac{1}{|\\underline c|}\\underline c$ with $|\\underline c|=\\sqrt{8^{2}+5^{2}}=\\sqrt{89}$, i.e. $\\left(\\dfrac{8}{\\sqrt{89}},\\dfrac{5}{\\sqrt{89}}\\right)$."
+    },
+    {
+     "label": "(a) 比较",
+     "labelEn": "(a) Compare",
+     "text": "$2m=\\dfrac{8}{\\sqrt{89}}\\Rightarrow m=\\dfrac{4}{\\sqrt{89}}$；$-3m+4n=\\dfrac{5}{\\sqrt{89}}\\Rightarrow n=\\dfrac{17}{4\\sqrt{89}}$。",
+     "textEn": "Compare with $m\\underline a+n\\underline b=\\dbinom{2m}{-3m+4n}$: from the first component $2m=\\dfrac{8}{\\sqrt{89}}$, so $m=\\dfrac{4}{\\sqrt{89}}$; then $-3m+4n=\\dfrac{5}{\\sqrt{89}}$ gives $n=\\dfrac{17}{4\\sqrt{89}}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\underline a\\cdot\\underline d=4-3k=0\\Rightarrow k=\\boxed{\\dfrac43}$。",
+     "textEn": "Perpendicular means $\\underline a\\cdot\\underline d=2(2)+(-3)k=4-3k=0$, so $k=\\boxed{\\dfrac43}$."
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "label": "7",
+   "page": 6,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "inverse-functions",
+   "topicZh": "反函数与实根",
+   "topicEn": "Inverse functions and real roots",
+   "en": "Given that $f(x)=3x+2$ and $g(x)=4x-12$.",
+   "zh": "已知 $f(x)=3x+2$ 及 $g(x)=4x-12$。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "en": "Solve the equation $g^{-1}(x)=f^{-1}g(x)$.",
+     "zh": "解方程式 $g^{-1}(x)=f^{-1}g(x)$。"
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "en": "If the quadratic equation $kx^{2}+(2k-1)x+k+3=0$ has real roots, where $k$ is real, find the range of values of $k$.",
+     "zh": "若一元二次方程式 $kx^{2}+(2k-1)x+k+3=0$ 有实根，且 $k$ 为实数，求 $k$ 的取值范围。"
+    }
+   ],
+   "hint": "(a) $f^{-1}(g(x))$ 是「先 $g$ 再反解」，顺序别弄反：把 $g(x)$ 当 $f$ 的输出代进 $f^{-1}$。两条式子相等，通分后解一次方程即可。(b) 「有实根」用 $\\Delta\\ge0$，另外首项含 $k$，$k=0$ 时方程变成一次式，要说明怎么处理。",
+   "hintEn": "(a) $f^{-1}(g(x))$: feed $g(x)$ into $f^{-1}$. (b) $\\Delta\\ge0$, and treat $k=0$ separately.",
+   "solution": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$g^{-1}(x)=\\dfrac{x+12}{4}$，$f^{-1}(g(x))=\\dfrac{4x-14}{3}$。",
+     "textEn": "$g^{-1}(x)=\\frac{x+12}{4}$."
+    },
+    {
+     "label": "(a) 解",
+     "labelEn": "(a) Solve",
+     "text": "$\\dfrac{x+12}{4}=\\dfrac{4x-14}{3}\\Rightarrow 3x+36=16x-56\\Rightarrow x=\\boxed{\\dfrac{92}{13}}$（$\\approx7.08$）。",
+     "textEn": "$x=\\boxed{\\frac{92}{13}}$."
+    },
+    {
+     "label": "(b) 判别式",
+     "labelEn": "(b) Discriminant",
+     "text": "$\\Delta=(2k-1)^{2}-4k(k+3)=-16k+1\\ge0\\Rightarrow k\\le\\dfrac{1}{16}$。",
+     "textEn": "$-16k+1\\ge0$."
+    },
+    {
+     "label": "(b) 端点",
+     "labelEn": "(b) End point",
+     "text": "$k=0$ 时方程退化为 $-x+3=0$，仍有实根，故 $\\boxed{k\\le\\dfrac{1}{16}}$（若规定必须是「二次」方程，则再剔去 $k=0$）。",
+     "textEn": "$\\boxed{k\\le\\frac1{16}}$, excluding $k=0$ if a genuine quadratic is required."
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "label": "8",
+   "page": 6,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "tangent-circle",
+   "topicZh": "圆的切线",
+   "topicEn": "Tangent to a circle",
+   "en": "Figure 2 shows a circle with centre $O$ and radius $6$ cm. The line $AB$ touches the circle at $B$; the point $C$ lies on the circle, and $AOC$ is a straight line. Give your answers correct to $0.1$.",
+   "zh": "图 2 显示一个以点 $O$ 为中心、半径为 $6$ cm 的圆。直线 $AB$ 与圆相切于点 $B$，点 $C$ 是圆上一点，且 $AOC$ 是一条直线。（答案准确至 $0.1$）",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "3%",
+     "en": "The perimeter of the shaded region.",
+     "zh": "阴影部分的周长。"
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "en": "The area of the shaded region.",
+     "zh": "阴影部分的面积。"
+    }
+   ],
+   "figure": {
+    "src": "fig-p2q8-1.svg",
+    "alt": "圆 O 半径 6 cm，AB 于 B 相切且 AB=8 cm，AOC 为过圆心的直线，C 在圆上；阴影为 AC 下方的整个半圆，加上 A 端由 AB、弧 BD 围成的圆外小楔",
+    "caption": "题图 2：圆 $O$ 半径 $6$ cm，$AB$ 切于 $B$，$AB=8$ cm，$AOC$ 为直线。",
+    "captionEn": "Figure 2: the circle $O$ has radius $6$ cm; $AB$ touches it at $B$, $AB=8$ cm, and $AOC$ is a straight line."
+   },
+   "hint": "$OB\\perp AB$ 给 $AO=10$、$AC=16$。阴影 ＝ 以 $AC$ 为直径的**整个半圆** ＋ $AB$、$AD$ 与弧 $BD$ 围成的**圆外小楔**（$D$ 为近侧交点），两块不重叠；别把三角形和整圆相加再减半圆，那会把重叠部分算两次。弧长用 $\\angle BOC=180^{\\circ}-\\angle AOB$。",
+   "hintEn": "$OB\\perp AB$ gives $AO=10$ and $AC=16$. The shaded region is the whole semicircle on diameter $AC$ plus the small piece outside the circle bounded by $AB$, $AD$ and arc $BD$ ($D$ = nearer intersection); the two do not overlap — do not add the triangle to the whole circle and then subtract a semicircle, that counts the overlap twice. For the arc use $\\angle BOC=180^{\\circ}-\\angle AOB$.",
+   "solution": [
+    {
+     "label": "(a) 求角",
+     "labelEn": "(a) Angle",
+     "text": "$OB\\perp AB$（半径垂直于切线），故 $AO=\\sqrt{8^{2}+6^{2}}=10$，$AC=AO+6=16$；$\\angle AOB=\\cos^{-1}\\dfrac{6}{10}=53.13^{\\circ}$，$AOC$ 是一直线，故 $\\angle BOC=180^{\\circ}-53.13^{\\circ}=126.87^{\\circ}=2.2143$ rad。",
+     "textEn": "$OB\\perp AB$ (radius perpendicular to tangent), so $\\triangle AOB$ is right-angled: $AO=\\sqrt{8^{2}+6^{2}}=10$ and $AC=AO+6=16$. Then $\\angle AOB=\\cos^{-1}\\dfrac{6}{10}=53.13^{\\circ}$; since $AOC$ is a straight line, $\\angle BOC=180^{\\circ}-53.13^{\\circ}=126.87^{\\circ}=2.2143$ rad."
+    },
+    {
+     "label": "(a) 周长",
+     "labelEn": "(a) Perimeter",
+     "text": "弧 $BC=6\\times2.2143=13.29$。阴影边界为 $AB$、弧 $BC$ 与 $CA$（$CA$ 过圆心，长 $16$），周长 $=8+13.29+16=\\boxed{37.3\\ \\text{cm}}$。",
+     "textEn": "Arc $BC=6\\times2.2143=13.29$ cm. The boundary of the shaded region is $AB$, arc $BC$ and $CA$ (which passes through $O$, so $CA=16$). Perimeter $=8+13.29+16=\\boxed{37.3\\ \\text{cm}}$."
+    },
+    {
+     "label": "(b) 半圆",
+     "labelEn": "(b) Semicircle",
+     "text": "阴影的下半部正是以 $AC$ 为直径的整个半圆（$AC$ 过圆心）：$\\dfrac12\\pi(6)^{2}=18\\pi=56.55$。",
+     "textEn": "The lower part of the shaded region is the whole semicircle with diameter $AC$ (since $AC$ passes through the centre): $\\dfrac12\\pi(6)^{2}=18\\pi=56.55$ cm$^{2}$."
+    },
+    {
+     "label": "(b) 圆外小楔",
+     "labelEn": "(b) Small piece outside",
+     "text": "设 $D$ 为 $AC$ 与圆的近侧交点，$AD=AO-6=4$。$AB$、$AD$ 与弧 $BD$ 围出圆外小楔：$\\triangle AOB-\\text{扇形 }BOD=\\dfrac12(8)(6)-\\dfrac12(6^{2})(0.9273)=24-16.69=7.31$。它与半圆不重叠。",
+     "textEn": "Let $D$ be the nearer intersection of $AC$ with the circle, so $AD=AO-6=4$. $AB$, $AD$ and arc $BD$ enclose the small piece outside the circle: $\\triangle AOB-\\text{sector }BOD=\\dfrac12(8)(6)-\\dfrac12(6^{2})(0.9273)=24-16.69=7.31$ cm$^{2}$. This piece does not overlap the semicircle."
+    },
+    {
+     "label": "(b) 面积",
+     "labelEn": "(b) Area",
+     "text": "$56.55+7.31=\\boxed{63.9\\ \\text{cm}^{2}}$。",
+     "textEn": "$56.55+7.31=\\boxed{63.9\\ \\text{cm}^{2}}$."
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "label": "9",
+   "page": 6,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "binomial-probability",
+   "topicZh": "二项分布与期望值",
+   "topicEn": "Binomial probability and expectation",
+   "en": "In an \"AI versus human\" painting test there are 6 works, each created by AI or by a human with probability 50% each.",
+   "zh": "在「AI 与人类画作鉴真测试」中共有 6 幅作品，每幅为 AI 或人类创作的概率各为 50%。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)(i)",
+     "marks": "1.5%",
+     "en": "The probability of guessing wrongly at least 1 work.",
+     "zh": "至少猜错 1 幅的概率。"
+    },
+    {
+     "label": "(a)(ii)",
+     "marks": "1.5%",
+     "en": "The probability of guessing exactly 3 works correctly.",
+     "zh": "恰好猜对 3 幅的概率。"
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "en": "A milk-tea shop makes 250 cups a day at a cost of RM 3.50 each, selling at RM 12.00; unsold cups are thrown away. Records show 57% of the cups are sold on average. Find the expected daily profit.",
+     "zh": "某奶茶店每日制作 250 杯，每杯成本 RM 3.50，售价 RM 12.00，当天卖不出即报废。根据记录，平均每日可售出 57%。求每日获利的期望值。"
+    }
+   ],
+   "hint": "(a) 猜对与否各半，$X\\sim B(6,\\tfrac12)$：「至少猜错 1 幅」用补事件 $1-P(\\text{全对})$；「恰好对 3 幅」用 $C_{3}^{6}(\\tfrac12)^{6}$。(b) 每杯先算「卖出赚多少、卖不掉亏多少」，再乘上各自概率，最后乘 250 杯——不要用 250 乘单杯售价。",
+   "hintEn": "(a) $X\\sim B(6,\\frac12)$; use the complement and $C_3^6(\\frac12)^6$. (b) Per cup: gain 8.50 when sold, lose 3.50 when not, then multiply by 250.",
+   "solution": [
+    {
+     "label": "(a)(i)",
+     "labelEn": "(a)(i)",
+     "text": "$1-\\left(\\dfrac12\\right)^{6}=1-\\dfrac{1}{64}=\\boxed{\\dfrac{63}{64}}\\approx0.984$。",
+     "textEn": "Guessing at least one wrong is the complement of guessing all six right: $1-\\left(\\dfrac12\\right)^{6}=1-\\dfrac{1}{64}=\\boxed{\\dfrac{63}{64}}\\approx0.984$."
+    },
+    {
+     "label": "(a)(ii)",
+     "labelEn": "(a)(ii)",
+     "text": "$C_{3}^{6}\\left(\\dfrac12\\right)^{6}=\\dfrac{20}{64}=\\boxed{\\dfrac{5}{16}}=0.3125$。",
+     "textEn": "Exactly three correct out of six: $C_{3}^{6}\\left(\\dfrac12\\right)^{3}\\left(\\dfrac12\\right)^{3}=\\dfrac{20}{64}=\\boxed{\\dfrac{5}{16}}=0.3125$."
+    },
+    {
+     "label": "(b) 单杯",
+     "labelEn": "(b) Per cup",
+     "text": "售出赚 $12.00-3.50=8.50$，卖不掉亏 $3.50$；期望 $=0.57(8.50)-0.43(3.50)=4.845-1.505=3.34$。",
+     "textEn": "Per cup the shop gains $12.00-3.50=8.50$ if sold and loses $3.50$ if not, so the expected gain is $0.57(8.50)-0.43(3.50)=4.845-1.505=3.34$."
+    },
+    {
+     "label": "(b) 总额",
+     "labelEn": "(b) Total",
+     "text": "$250(3.34)=\\boxed{\\text{RM }835}$（也可写 $250(0.57)(12)-250(3.50)=835$）。",
+     "textEn": "Over $250$ cups: $250(3.34)=\\boxed{\\text{RM }835}$ — equivalently $250(0.57)(12)-250(3.50)=835$, charging the cost on all cups produced."
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "label": "10",
+   "page": 6,
+   "section": "p2",
+   "marks": "6%",
+   "topic": "trig-equation",
+   "topicZh": "三角方程与分配",
+   "topicEn": "Trigonometric equations and distribution",
+   "en": "This question has two independent parts.",
+   "zh": "本题分两部分，各自独立。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "4%",
+     "en": "Solve $\\sin^{2}\\theta+2\\cos^{2}\\theta=4\\sin\\theta+3$, where $0^{\\circ}\\le\\theta\\le360^{\\circ}$ (answers correct to $0.1^{\\circ}$).",
+     "zh": "解 $\\sin^{2}\\theta+2\\cos^{2}\\theta=4\\sin\\theta+3$，其中 $0^{\\circ}\\le\\theta\\le360^{\\circ}$（答案准确至 $0.1^{\\circ}$）。"
+    },
+    {
+     "label": "(b)",
+     "marks": "2%",
+     "en": "A food festival prepared 9 different dishes and invited three bloggers, Nana, Xiaomei and Jiawei. In how many ways can one blogger taste 2 dishes, one taste 3 and one taste 4?",
+     "zh": "某美食节准备了 9 道完全不同的限定招牌菜，并邀请娜娜、小美、嘉伟三位博主前来品鉴。问其中一位博主品鉴 2 道、一位品鉴 3 道、另一位品鉴 4 道，有多少种不同的分配方案？"
+    }
+   ],
+   "hint": "(a) 把 $\\cos^{2}\\theta$ 换成 $1-\\sin^{2}\\theta$，整条方程只剩 $\\sin\\theta$，是二次式；记得舍去绝对值大于 1 的那个根，再用参考角在两个象限找 $\\theta$。(b) 三个人各拿不同的数量，先把 9 道菜按 2、3、4 分堆，再把人分配到这三种数量上。",
+   "hintEn": "(a) Replace $\\cos^2\\theta$ by $1-\\sin^2\\theta$; discard the root with $|\\sin\\theta|>1$. (b) Split into groups of 2, 3, 4, then assign the three people.",
+   "solution": [
+    {
+     "label": "(a) 化简",
+     "labelEn": "(a) Simplify",
+     "text": "$\\sin^{2}\\theta+2-2\\sin^{2}\\theta=4\\sin\\theta+3\\Rightarrow \\sin^{2}\\theta+4\\sin\\theta+1=0$。",
+     "textEn": "Replace $\\cos^{2}\\theta$ by $1-\\sin^{2}\\theta$: $\\sin^{2}\\theta+2-2\\sin^{2}\\theta=4\\sin\\theta+3$, so $\\sin^{2}\\theta+4\\sin\\theta+1=0$."
+    },
+    {
+     "label": "(a) 解",
+     "labelEn": "(a) Solve",
+     "text": "$\\sin\\theta=-2\\pm\\sqrt3$，舍 $-2-\\sqrt3$，得 $\\sin\\theta=-0.2679$，参考角 $15.5^{\\circ}$。",
+     "textEn": "Solving the quadratic: $\\sin\\theta=-2\\pm\\sqrt3$; $-2-\\sqrt3$ is outside $[-1,1]$, leaving $\\sin\\theta=-0.2679$ with reference angle $15.5^{\\circ}$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "$\\theta=180^{\\circ}+15.5^{\\circ}$ 或 $360^{\\circ}-15.5^{\\circ}$，即 $\\boxed{195.5^{\\circ},\\ 344.5^{\\circ}}$。",
+     "textEn": "Sine is negative in the third and fourth quadrants, so $\\theta=180^{\\circ}+15.5^{\\circ}$ or $360^{\\circ}-15.5^{\\circ}$, i.e. $\\boxed{195.5^{\\circ},\\ 344.5^{\\circ}}$."
+    },
+    {
+     "label": "(b) 分堆",
+     "labelEn": "(b) Split",
+     "text": "$C_{2}^{9}\\,C_{3}^{7}\\,C_{4}^{4}=36\\cdot35=1260$。",
+     "textEn": "Split the $9$ dishes into groups of $2$, $3$ and $4$: $C_{2}^{9}\\,C_{3}^{7}\\,C_{4}^{4}=36\\times35=1260$."
+    },
+    {
+     "label": "(b) 分配",
+     "labelEn": "(b) Assign",
+     "text": "三种数量分给三个人 $3!=6$ 种，故 $1260\\cdot6=\\boxed{7560}$。",
+     "textEn": "Assign the three group sizes to Nana, Xiaomei and Jiawei in $3!=6$ ways, giving $1260\\times6=\\boxed{7560}$."
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "label": "11",
+   "page": 7,
+   "section": "p2",
+   "marks": "10%",
+   "topic": "rate-and-integration",
+   "topicZh": "变化率与积分",
+   "topicEn": "Rates of change and integration",
+   "en": "Given that $y=4x^{5}$.",
+   "zh": "已知 $y=4x^{5}$。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "3%",
+     "en": "If $x$ increases by $0.1\\%$, by about what percentage does $y$ increase?",
+     "zh": "若 $x$ 增加了 $0.1\\%$，求 $y$ 大约增加了百分之几。"
+    },
+    {
+     "label": "(b)(i)",
+     "marks": "2%",
+     "en": "Given $\\dfrac{d}{dx}\\left(\\dfrac{1}{x^{2}+3}\\right)=\\dfrac{hx}{(x^{2}+3)^{2}}$, find $h$.",
+     "zh": "已知 $\\dfrac{d}{dx}\\left(\\dfrac{1}{x^{2}+3}\\right)=\\dfrac{hx}{(x^{2}+3)^{2}}$，求 $h$ 的值。"
+    },
+    {
+     "label": "(b)(ii)",
+     "marks": "2%",
+     "en": "Hence evaluate $\\displaystyle\\int\\dfrac{5x}{(2x^{2}+6)^{2}}\\,dx$.",
+     "zh": "据此，求 $\\displaystyle\\int\\dfrac{5x}{(2x^{2}+6)^{2}}\\,dx$。"
+    },
+    {
+     "label": "(c)",
+     "marks": "3%",
+     "en": "Given $\\displaystyle\\int_{3}^{5}g(x)\\,dx=3$ and $\\displaystyle\\int_{5}^{9}g(x)\\,dx=9$, find $\\displaystyle\\int_{1}^{3}g(3x)\\,dx$.",
+     "zh": "已知 $\\displaystyle\\int_{3}^{5}g(x)\\,dx=3$ 及 $\\displaystyle\\int_{5}^{9}g(x)\\,dx=9$，求 $\\displaystyle\\int_{1}^{3}g(3x)\\,dx$。"
+    }
+   ],
+   "hint": "(a) 百分比变化用微分近似：$\\dfrac{dy}{y}=5\\dfrac{dx}{x}$，所以 $y$ 的百分比变化是 $x$ 的 5 倍。(b)(i) 把 $\\dfrac{1}{x^{2}+3}$ 写成 $(x^{2}+3)^{-1}$ 求导，与题给形式对照即得 $h$。(ii) 分子 $5x$ 与 $(x^{2}+3)$ 的导数 $2x$ 只差常数倍，凑微分即可。(c) 先由两段积分拼出 $\\displaystyle\\int_{3}^{9}g$，换元 $u=3x$ 时 $dx=\\dfrac{du}{3}$，别漏这个 $\\dfrac13$。",
+   "hintEn": "(a) $\\frac{dy}{y}=5\\frac{dx}{x}$. (b)(i) Differentiate $(x^{2}+3)^{-1}$ and compare. (c) Combine the two integrals, then substitute $u=3x$ with $dx=\\frac{du}{3}$.",
+   "solution": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\dfrac{dy}{y}=5\\dfrac{dx}{x}=5(0.1\\%)=\\boxed{0.5\\%}$。",
+     "textEn": "Taking logs and differentiating, $\\dfrac{dy}{y}=5\\dfrac{dx}{x}$, so a $0.1\\%$ increase in $x$ gives $5(0.1\\%)=\\boxed{0.5\\%}$ in $y$."
+    },
+    {
+     "label": "(b)(i)",
+     "labelEn": "(b)(i)",
+     "text": "$\\dfrac{d}{dx}(x^{2}+3)^{-1}=\\dfrac{-2x}{(x^{2}+3)^{2}}$，故 $\\boxed{h=-2}$。",
+     "textEn": "$\\dfrac{d}{dx}(x^{2}+3)^{-1}=\\dfrac{-2x}{(x^{2}+3)^{2}}$, so comparing with $\\dfrac{hx}{(x^{2}+3)^{2}}$ gives $\\boxed{h=-2}$."
+    },
+    {
+     "label": "(b)(ii)",
+     "labelEn": "(b)(ii)",
+     "text": "$\\displaystyle\\int\\dfrac{5x}{(2x^{2}+6)^{2}}dx=\\dfrac{5}{4}\\int\\dfrac{x}{(x^{2}+3)^{2}}dx=\\boxed{-\\dfrac{5}{8(x^{2}+3)}+C}$。",
+     "textEn": "Write $2x^{2}+6=2(x^{2}+3)$, so $\\displaystyle\\int\\dfrac{5x}{(2x^{2}+6)^{2}}dx=\\dfrac54\\int\\dfrac{x}{(x^{2}+3)^{2}}dx$; with $u=x^{2}+3$ this is $\\dfrac54\\left(-\\dfrac{1}{2u}\\right)=\\boxed{-\\dfrac{5}{8(x^{2}+3)}+C}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\displaystyle\\int_{3}^{9}g=3+9=12$；$\\displaystyle\\int_{1}^{3}g(3x)dx=\\dfrac13\\int_{3}^{9}g(u)\\,du=\\boxed{4}$。",
+     "textEn": "$\\displaystyle\\int_{3}^{9}g=3+9=12$. Substituting $u=3x$: $\\displaystyle\\int_{1}^{3}g(3x)\\,dx=\\dfrac13\\int_{3}^{9}g(u)\\,du=\\dfrac13(12)=\\boxed{4}$."
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "label": "12",
+   "page": 7,
+   "section": "p2",
+   "marks": "10%",
+   "topic": "continuity-implicit-volume",
+   "topicZh": "连续、隐函数与旋转体",
+   "topicEn": "Continuity, implicit differentiation and solids of revolution",
+   "en": "A function $f$ is defined by $f(x)=6x^{2}+k$ for $x<2$ and $f(x)=3+kx^{3}$ for $x\\ge2$.",
+   "zh": "一函数 $f$ 定义成 $f(x)=6x^{2}+k$（$x<2$）、$f(x)=3+kx^{3}$（$x\\ge2$）。",
+   "status": "checked",
+   "parts": [
+    {
+     "label": "(a)",
+     "marks": "3%",
+     "en": "If $\\lim\\limits_{x\\to2}f(x)$ exists, find $k$.",
+     "zh": "若 $\\lim\\limits_{x\\to2}f(x)$ 存在，求 $k$ 的值。"
+    },
+    {
+     "label": "(b)",
+     "marks": "3%",
+     "en": "Find $\\dfrac{dy}{dx}$ for the curve $5x-2y=xy^{2}$.",
+     "zh": "求曲线 $5x-2y=xy^{2}$ 的 $\\dfrac{dy}{dx}$。"
+    },
+    {
+     "label": "(c)",
+     "marks": "4%",
+     "en": "The shaded region in Figure 3 is bounded by the curve $y=x^{2}+2$, the line $y=k$ and the $y$-axis. When this region is rotated through $360^{\\circ}$ about the $y$-axis, the volume of the solid formed is $\\dfrac{9}{2}\\pi$ cubic units. Find $k$.",
+     "zh": "图 3 的阴影区域是由曲线 $y=x^{2}+2$、直线 $y=k$ 及 $y$ 轴所围成。若阴影区域绕 $y$ 轴旋转 $360^{\\circ}$ 所生成的旋转体体积为 $\\dfrac{9}{2}\\pi$ 立方单位，求 $k$ 的值。"
+    }
+   ],
+   "figure": {
+    "src": "fig-p2q12-1.webp",
+    "alt": "抛物线 y=x²+2 与水平线 y=k，阴影位于 y 轴右侧、两者之间",
+    "caption": "原卷图 3：曲线 $y=x^{2}+2$、直线 $y=k$ 与 $y$ 轴围成的阴影区域。",
+    "captionEn": "Original Figure 3: the shaded region bounded by $y=x^{2}+2$, the line $y=k$ and the $y$-axis."
+   },
+   "hint": "(a) 「极限存在」要求左右极限相等，把 $x=2$ 分别代入两段即可，不必管函数值本身。(b) 两边对 $x$ 求导，$xy^{2}$ 要用积法则，得到含 $y'$ 的方程后把 $y'$ 集中到一边。(c) 绕 $y$ 轴旋转用「水平薄片」：$V=\\pi\\displaystyle\\int x^{2}\\,dy$，而由 $y=x^{2}+2$ 得 $x^{2}=y-2$，界线从 $y=2$ 到 $y=k$。",
+   "hintEn": "(a) Equate the one-sided limits at $x=2$. (b) Differentiate implicitly, product rule on $xy^{2}$. (c) $V=\\pi\\int x^{2}dy$ with $x^{2}=y-2$ from $y=2$ to $k$.",
+   "solution": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$24+k=3+8k\\Rightarrow 21=7k\\Rightarrow k=\\boxed{3}$。",
+     "textEn": "For the limit to exist the two pieces must agree at $x=2$: $6(4)+k=3+k(8)$, i.e. $24+k=3+8k$, so $21=7k$ and $k=\\boxed{3}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$5-2y'=y^{2}+2xyy'\\Rightarrow y'=\\boxed{\\dfrac{5-y^{2}}{2+2xy}}$。",
+     "textEn": "Differentiate implicitly: $5-2y'=y^{2}+2xyy'$, so $y'(2+2xy)=5-y^{2}$ and $y'=\\boxed{\\dfrac{5-y^{2}}{2+2xy}}$."
+    },
+    {
+     "label": "(c) 体积",
+     "labelEn": "(c) Volume",
+     "text": "$V=\\pi\\displaystyle\\int_{2}^{k}(y-2)\\,dy=\\dfrac{\\pi(k-2)^{2}}{2}=\\dfrac{9\\pi}{2}$。",
+     "textEn": "Rotating about the $y$-axis, the radius is $x=\\sqrt{y-2}$, so $V=\\pi\\displaystyle\\int_{2}^{k}(y-2)\\,dy=\\dfrac{\\pi(k-2)^{2}}{2}=\\dfrac{9\\pi}{2}$."
+    },
+    {
+     "label": "(c) 答案",
+     "labelEn": "(c) Answer",
+     "text": "$(k-2)^{2}=9$，取 $k>2$，得 $\\boxed{k=5}$。",
+     "textEn": "Thus $(k-2)^{2}=9$; the region lies above $y=2$, so $\\boxed{k=5}$."
+    }
+   ]
+  }
+ ]
 }

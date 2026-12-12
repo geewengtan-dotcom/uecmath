@@ -459,10 +459,22 @@
    "zh": "一飞机沿 $35^{\\circ}\\mathrm{N}$ 的纬线从 $K(35^{\\circ}\\mathrm{N},47^{\\circ}\\mathrm{W})$ 向东飞行至 $L(35^{\\circ}\\mathrm{N},33^{\\circ}\\mathrm{E})$。求其飞行距离。",
    "en": "An aeroplane flies due east along the parallel $35^{\\circ}\\mathrm{N}$ from $K(35^{\\circ}\\mathrm{N},47^{\\circ}\\mathrm{W})$ to $L(35^{\\circ}\\mathrm{N},33^{\\circ}\\mathrm{E})$. Find the distance flown.",
    "options": [
-    "$688$ 海里",
-    "$2400$ 海里",
-    "$2753$ 海里",
-    "$3932$ 海里"
+    {
+     "zh": "$688$ 海里",
+     "en": "$688$ nautical miles"
+    },
+    {
+     "zh": "$2400$ 海里",
+     "en": "$2400$ nautical miles"
+    },
+    {
+     "zh": "$2753$ 海里",
+     "en": "$2753$ nautical miles"
+    },
+    {
+     "zh": "$3932$ 海里",
+     "en": "$3932$ nautical miles"
+    }
    ],
    "answer": 3,
    "status": "checked",

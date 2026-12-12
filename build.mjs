@@ -224,7 +224,7 @@ const header = (sub, pre = "", subEn = "") => `<div class="topbar"><div class="w
   <a class="brand" href="${pre}index.html"><i>μ</i>uecmath<small${subEn ? ` data-zh="${esc(sub)}" data-en="${esc(subEn)}"` : ""}>${esc(sub)}</small></a>
   <div style="display:flex;align-items:center;gap:18px">
     <nav class="nav"><a href="${pre}index.html" data-zh="题库" data-en="Papers">题库</a><a href="${pre}about.html" data-zh="说明" data-en="About">说明</a></nav>
-    <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">中文</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
+    <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
   </div>
 </div></div>`;
 
@@ -332,7 +332,7 @@ const qcard = (q, p) => {
         </li>`).join("");
   /* 表格单元格可给 {zh,en}，随语言切换；给字符串时照旧 */
   const biCell = (c) => (c && typeof c === "object")
-    ? `<span data-zh="${esc(c.zh)}" data-en="${esc(c.en)}">${renderText(c.zh)}</span>`
+    ? `<span data-lang="zh">${renderText(c.zh)}</span><span data-lang="en">${renderText(c.en || c.zh)}</span>`
     : renderText(c);
   const tableHtml = (t) => `
           <table class="ftab">
@@ -445,7 +445,7 @@ ${header(p.school, "../", p.schoolEn || p.school)}
     <div class="phead">
       <span class="kicker">${p.year} · <span data-zh="${levelLabel(p)} · ${esc(p.paper)}" data-en="${levelLabelEn(p)} · ${esc(paperEn(p))}">${levelLabel(p)} · ${esc(p.paper)}</span></span>
       <h1 data-zh="${esc(p.school)}" data-en="${esc(p.schoolEn || p.school)}">${esc(p.school)}</h1>
-      <div class="m">${p.pages} <span data-zh="页" data-en="pages">页</span> · <span data-zh="${p.isAnswer ? "含答案" : "试题"}" data-en="${p.isAnswer ? "with answers" : "question paper"}">${p.isAnswer ? "含答案" : "试题"}</span> · <span data-zh="文件" data-en="File">文件</span> ${esc(prettyFile(p.file))}</div>
+      <div class="m">${p.pages} <span data-zh="页" data-en="pages">页</span> · <span data-zh="${p.isAnswer ? "含答案" : "试题"}" data-en="${p.isAnswer ? "with answers" : "question paper"}">${p.isAnswer ? "含答案" : "试题"}</span> · <span data-zh="文件" data-en="File">文件</span> <span data-zh="${esc(prettyFile(p.file))}" data-en="${esc(`${p.year} ${p.schoolEn || p.school} ${paperEn(p)} (scan).pdf`)}">${esc(prettyFile(p.file))}</span></div>
     </div>
     ${qd ? `<div class="note"><b data-zh="已录入 ${qd.questions.length} 题" data-en="${qd.questions.length} questions catalogued">已录入 ${qd.questions.length} 题</b>
       <span data-zh="· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认。原卷有学生笔迹，仅作参考。" data-en="· Each question has a collapsible hint; some have an alternative method. Answers computed during re-typesetting; those marked “needs review” are unconfirmed.">· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认。原卷有学生笔迹，仅作参考。</span></div>

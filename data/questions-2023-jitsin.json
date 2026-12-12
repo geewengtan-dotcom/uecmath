@@ -80,7 +80,8 @@
      "textEn": "With the printed constant $8$ the equation is $x^{2}+4=0$, which is not among the options. If the constant is $32$ (hand-corrected on the paper), then $\\alpha\\beta=2$ and the sum is $-3$, giving $x^{2}+3x+4=0$, i.e. $\\boxed{\\text{A}}$."
     }
    ],
-   "issue": "原卷印 $x^{2}-4x+8=0$，但按此式推出的新方程式 $x^{2}+4=0$ 不在四个选项中；卷面上有人把常数项手改为 $32$，此时答案为 A。此处照原卷呈现，答案按设计意图取 A。"
+   "issue": "原卷印 $x^{2}-4x+8=0$，但按此式推出的新方程式 $x^{2}+4=0$ 不在四个选项中；卷面上有人把常数项手改为 $32$，此时答案为 A。此处照原卷呈现，答案按设计意图取 A。",
+   "issueEn": "The paper prints $x^{2}-4x+8=0$, but the equation it leads to, $x^{2}+4=0$, is not among the options; someone has hand-corrected the constant term to $32$, which gives A. The question is shown as printed and the answer follows the intended design, A."
   },
   {
    "no": 3,
@@ -241,8 +242,8 @@
    "zh": "解不等式 $\\dfrac{5}{x^{2}-2x-3}>\\dfrac{x}{x^{2}-2x-3}$。",
    "en": "Solve the inequality $\\dfrac{5}{x^{2}-2x-3}>\\dfrac{x}{x^{2}-2x-3}$.",
    "options": [
-    "$-1<x<3$ 或 $x>5$",
-    "$x<-1$ 或 $3<x<5$",
+    "$-1<x<3$@@$x>5$",
+    "$x<-1$@@$3<x<5$",
     "$-1<x<5$",
     "$x<5$"
    ],
@@ -348,7 +349,8 @@
      "textEn": "$\\log_{10}\\left(10y^{2}\\right)=1+2\\lg y=1+\\dfrac{2pq}{p+q}=\\dfrac{p+q+2pq}{p+q}$, i.e. $\\boxed{\\text{A}}$."
     }
    ],
-   "issue": "原卷把底数与系数挤在一起，排作「log 10y²」；按四个选项反推，所求为 $\\log_{10}\\left(10y^{2}\\right)$。"
+   "issue": "原卷把底数与系数挤在一起，排作「log 10y²」；按四个选项反推，所求为 $\\log_{10}\\left(10y^{2}\\right)$。",
+   "issueEn": "The base and the coefficient are run together as “log 10y²”; reading the options backwards, the expression asked for is $\\log_{10}\\left(10y^{2}\\right)$."
   },
   {
    "no": 10,
@@ -388,7 +390,8 @@
      "textEn": "The data do not determine $a$; the script marks $4$ (i.e. $a=1$, $A(1,3)$), so the intended answer is $\\boxed{\\text{D}}$."
     }
    ],
-   "issue": "按原卷坐标，$A(2a-1,2a+1)$ 恒在直线 $y=x+2$ 上，任何 $a$ 都满足三点共线，条件不足以定出 $a$；卷面答案 4 对应 $a=1$。此处照原卷呈现。"
+   "issue": "按原卷坐标，$A(2a-1,2a+1)$ 恒在直线 $y=x+2$ 上，任何 $a$ 都满足三点共线，条件不足以定出 $a$；卷面答案 4 对应 $a=1$。此处照原卷呈现。",
+   "issueEn": "With the printed coordinates, $A(2a-1,2a+1)$ always lies on $y=x+2$, so the three points are collinear for every $a$ and the data cannot determine $a$; the printed answer 4 corresponds to $a=1$. Shown as printed."
   },
   {
    "no": 11,
@@ -737,7 +740,8 @@
    "figure": {
     "src": "fig-q19.svg",
     "alt": "图 1：y=2x² 与 y=2x 所围的阴影区域",
-    "caption": "题图：抛物线 $y=2x^{2}$ 与直线 $y=2x$ 交于 $O(0,0)$ 与 $(1,2)$，阴影为两者所围区域。"
+    "caption": "题图：抛物线 $y=2x^{2}$ 与直线 $y=2x$ 交于 $O(0,0)$ 与 $(1,2)$，阴影为两者所围区域。",
+    "captionEn": "Figure: the parabola $y=2x^{2}$ and the line $y=2x$ meet at $O(0,0)$ and $(1,2)$; the shaded region is the area enclosed by them."
    }
   },
   {
@@ -953,7 +957,8 @@
      "textEn": "$y-3=\\dfrac7{25}(x-2)$, i.e. $\\boxed{7x-25y+61=0}$."
     }
    ],
-   "issue": "点 $(2,3)$ 并不在曲线 $x^{2}+xy-y^{3}=1$ 上（代入得 $-17\\ne1$）。按原卷以该点为切点照算，斜率仍由该点的偏导给出。"
+   "issue": "点 $(2,3)$ 并不在曲线 $x^{2}+xy-y^{3}=1$ 上（代入得 $-17\\ne1$）。按原卷以该点为切点照算，斜率仍由该点的偏导给出。",
+   "issueEn": "The point $(2,3)$ is not on the curve $x^{2}+xy-y^{3}=1$ (substituting gives $-17\\ne1$). Following the paper, the slope is still taken from the partial derivatives at that point."
   },
   {
    "no": 26,
@@ -1171,7 +1176,8 @@
    "figure": {
     "src": "fig-q9.svg",
     "alt": "图 1：四边形 ABCD，BD 垂直平分 AC 于 M",
-    "caption": "题图：四边形 $ABCD$，$A(6,1)$、$C(1,3)$，$BD$ 为 $AC$ 的中垂线，$M$ 为 $AC$ 中点，$B$ 落在 $x$ 轴上。"
+    "caption": "题图：四边形 $ABCD$，$A(6,1)$、$C(1,3)$，$BD$ 为 $AC$ 的中垂线，$M$ 为 $AC$ 中点，$B$ 落在 $x$ 轴上。",
+    "captionEn": "Figure: the quadrilateral $ABCD$ with $A(6,1)$ and $C(1,3)$; $BD$ is the perpendicular bisector of $AC$, $M$ is the midpoint of $AC$, and $B$ lies on the $x$-axis."
    }
   },
   {
@@ -1231,9 +1237,11 @@
    "figure": {
     "src": "fig-q10.svg",
     "alt": "图 2：y²=x 与 y=x 所围的阴影区域",
-    "caption": "题图：曲线 $y^{2}=x$（即 $x=y^{2}$）与直线 $y=x$ 交于 $O(0,0)$ 与 $(1,1)$，阴影为两者所围区域。"
+    "caption": "题图：曲线 $y^{2}=x$（即 $x=y^{2}$）与直线 $y=x$ 交于 $O(0,0)$ 与 $(1,1)$，阴影为两者所围区域。",
+    "captionEn": "Figure: the curve $y^{2}=x$ (that is, $x=y^{2}$) and the line $y=x$ meet at $O(0,0)$ and $(1,1)$; the shaded region is enclosed by them."
    },
-   "issue": "卷面上曲线印作 $y^{2}=x$，有人手写改为 $y^{2}=4x$。此处照原卷以 $y^{2}=x$ 计算（若改为 $4x$，则面积为 $\\dfrac83$、体积为 $\\dfrac{64\\pi}{15}$）。"
+   "issue": "卷面上曲线印作 $y^{2}=x$，有人手写改为 $y^{2}=4x$。此处照原卷以 $y^{2}=x$ 计算（若改为 $4x$，则面积为 $\\dfrac83$、体积为 $\\dfrac{64\\pi}{15}$）。",
+   "issueEn": "The curve is printed as $y^{2}=x$ and someone has hand-written $y^{2}=4x$. It is worked as printed with $y^{2}=x$ (with $4x$ the area would be $\\dfrac83$ and the volume $\\dfrac{64\\pi}{15}$)."
   },
   {
    "no": 31,
@@ -1375,7 +1383,8 @@
    "figure": {
     "src": "fig-q12.svg",
     "alt": "图 3：圆锥形容器，半顶角 45°，水深 h，水面半径 r",
-    "caption": "题图：倒置的圆锥形容器，半顶角 $45^{\\circ}$，水深 $h$，水面半径 $r$。"
+    "caption": "题图：倒置的圆锥形容器，半顶角 $45^{\\circ}$，水深 $h$，水面半径 $r$。",
+    "captionEn": "Figure: an inverted conical vessel with semi-vertical angle $45^{\\circ}$, water depth $h$ and surface radius $r$."
    }
   }
  ]
