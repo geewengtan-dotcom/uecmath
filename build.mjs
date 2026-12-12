@@ -112,6 +112,36 @@ a{color:inherit;text-decoration:none}
 .hero h1{font-family:var(--serif);font-weight:400;font-size:42px;color:var(--ink);margin:14px 0 10px;letter-spacing:-1px;line-height:1.06}
 .hero h1 .mk{background:var(--hi);padding:0 .1em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .hero p{margin:0;color:var(--body);max-width:44em;font-size:15px}
+::selection{background:var(--hi);color:var(--ink)}
+.modes{display:grid;gap:12px;margin:26px 0 10px}
+.mode{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:20px 22px;background:var(--card);border:1px solid var(--border);border-radius:4px;box-shadow:3px 3px 0 var(--border);text-decoration:none;color:var(--ink);transition:transform .12s,box-shadow .12s}
+.mode:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.mode.primary{background:var(--ink);color:var(--bg);box-shadow:4px 4px 0 var(--hi)}
+.mode.primary:hover{box-shadow:6px 6px 0 var(--hi)}
+.mkick{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--hi);color:var(--ink);padding:1px 6px;margin-bottom:8px}
+.mode h2{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.2;margin:0 0 5px;color:inherit}
+.mode p{margin:0;font-size:13.5px;line-height:1.6;color:var(--body)}
+.mode.primary p{color:#c9c6bd}
+.mode .arrow{font-family:var(--mono);font-size:20px;opacity:.8}
+.mode.off{opacity:.55}
+.recentbar{margin:14px 0 0;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:13.5px;color:var(--muted)}
+.recentbar a{color:var(--accent)}
+.modehead{margin:46px 0 16px}
+.modehead .mh{font-family:var(--serif);font-weight:400;font-size:26px;margin:8px 0 0;color:var(--ink)}
+.tpdone{width:30px;height:24px;padding:0;display:inline-grid;place-items:center;font-family:var(--mono);font-size:12px;line-height:1;cursor:pointer;background:none}
+.tpdone::after{content:"✓"}
+.tpdone{margin-left:0;opacity:.35;border-style:dashed}
+.tpdone.on{opacity:1;border-style:solid}
+.homelayout{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:34px;align-items:start;margin-top:24px}
+.homehead{margin-bottom:12px}
+.homerecent{position:sticky;top:20px}
+.rcard{border:1px solid var(--border);background:var(--card);border-radius:4px;padding:18px 18px 20px;box-shadow:3px 3px 0 var(--border)}
+.rcard h3{font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.3;margin:10px 0 4px;color:var(--ink)}
+.rcard .rsub{font-size:12.5px;color:var(--muted);margin:0 0 12px}
+.rcard .rgo{font-family:var(--mono);font-size:12px;color:var(--accent);text-decoration:none}
+.rcard .rgo:hover{text-decoration:underline}
+.rcard .rdots{border-top:1px dashed var(--border-strong);margin:12px 0}
+@media(max-width:820px){.homelayout{grid-template-columns:1fr}.homerecent{position:static}}
 .stats{display:flex;gap:0;margin-top:26px;flex-wrap:wrap;border-top:1px dashed var(--line-strong);padding-top:16px}
 .stat{padding:0 26px 0 0;margin-right:26px;border-right:1px solid var(--line)}
 .stat:last-child{border-right:0;margin-right:0;padding-right:0}
@@ -318,18 +348,69 @@ ${FONTLINK}
 <body data-lang="en">
 ${header("题库", "", "Papers")}
 <main>
-  <div class="wrap hero">
-    <span class="kicker" data-zh="UEC 高级数学 · 独中历年试卷" data-en="UEC Advanced Maths · Past papers">UEC 高级数学 · 独中历年试卷</span>
-    <h1><span data-lang="zh">历年试卷，按<span class="mk">学校、年份、章节</span>索引</span><span data-lang="en"><span class="mk">Every</span> past paper,<br>one question at a time.</span></h1>
-    <p data-zh="收集马来西亚华文独中高级数学的毕业考与预考试卷，逐题重排成可搜索、可统计的文本。题目原文为英文，附中文初译。"
-       data-en="UEC Advanced Maths final and trial papers, re-typeset question by question — stems in the original English, with a Chinese draft translation.">收集马来西亚华文独中高级数学的毕业考与预考试卷，逐题重排成可搜索、可统计的文本。题目原文为英文，附中文初译。</p>
-    <div class="stats">
-      <div class="stat"><b>${papers.length}</b><span data-zh="份试卷" data-en="papers">份试卷</span></div>
-      <div class="stat"><b>${papers.reduce((s, p) => s + p.pages, 0)}</b><span data-zh="页扫描" data-en="pages">页扫描</span></div>
-      <div class="stat"><b>${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)}</b><span data-zh="题已录入" data-en="questions">题已录入</span></div>
-      <div class="stat"><b>${new Set(papers.map((p) => p.school)).size}</b><span data-zh="所学校" data-en="schools">所学校</span></div>
+  <div class="wrap hero" style="padding-bottom:2px">
+    <span class="kicker" data-zh="UEC 高级数学 · 复习站" data-en="UEC Advanced Maths · Study">UEC 高级数学 · 复习站</span>
+    <h1><span data-lang="zh">先按<span class="mk">主题</span>刷题，<br>再整卷计时。</span><span data-lang="en">Drill a <span class="mk">topic</span>,<br>then a whole paper.</span></h1>
+    <p data-zh="题库按课本章节重排：同一考点跨年份、跨学校排在同一页，一页到底做完；历年整卷作为第二阶段，可逐题核对。"
+       data-en="Questions regrouped by textbook chapter: one topic across every year and school, all on a single page. Whole past papers stay as the second stage.">题库按课本章节重排：同一考点跨年份、跨学校排在同一页，一页到底做完；历年整卷作为第二阶段，可逐题核对。</p>
+  </div>
+
+  <div class="wrap homelayout">
+    <div class="homemodes">
+      <div class="homehead"><span class="kicker" data-zh="选择模式" data-en="Choose a mode">选择模式</span></div>
+
+      <a class="mode primary" href="chapters/index.html">
+        <div class="mbody">
+          <span class="mkick">Topical</span>
+          <h2 data-zh="按章节刷题" data-en="Practice by topic">按章节刷题</h2>
+          <p data-zh="${CHAPTERS.length} 章 · ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} 题，同一考点跨卷排在一起，配作答框、提示与参考解。"
+             data-en="${CHAPTERS.length} chapters · ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} questions, one topic across every paper, with answer box, hints and worked answers.">${CHAPTERS.length} 章 · ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} 题，同一考点跨卷排在一起，配作答框、提示与参考解。</p>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="mode" href="#papers">
+        <div class="mbody">
+          <span class="mkick">Past papers</span>
+          <h2 data-zh="整卷模考" data-en="Past papers">整卷模考</h2>
+          <p data-zh="${papers.length} 份历年毕业考与预考，从第一题做到最后一题。"
+             data-en="${papers.length} final and trial papers, start to finish.">${papers.length} 份历年毕业考与预考，从第一题做到最后一题。</p>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <div class="mode off">
+        <div class="mbody">
+          <span class="mkick" data-zh="筹备中" data-en="Coming">筹备中</span>
+          <h2 data-zh="收藏与错题" data-en="Saved &amp; wrong ones">收藏与错题</h2>
+          <p data-zh="做错的、想再看的题攒成一册，随时重刷。" data-en="The ones you got wrong or want again, in one place.">做错的、想再看的题攒成一册，随时重刷。</p>
+        </div>
+        <span class="arrow">·</span>
+      </div>
     </div>
 
+    <aside class="homerecent">
+      <div class="rcard">
+        <span class="kicker">Recent</span>
+        <div id="recent">
+          <h3 data-zh="还没开始刷" data-en="Nothing yet">还没开始刷</h3>
+          <p class="rsub" data-zh="从任意一章进去，回来这里就能接着做。" data-en="Open any chapter and it will show up here.">从任意一章进去，回来这里就能接着做。</p>
+          <a class="rgo" href="chapters/index.html" data-zh="去挑一章 →" data-en="Pick a chapter →">去挑一章 →</a>
+        </div>
+        <div class="rdots"></div>
+        <div class="rstat">
+          <div class="stat"><b>${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)}</b><span data-zh="题已录入" data-en="questions">题已录入</span></div>
+          <div class="stat"><b>${new Set(papers.map((p) => p.school)).size}</b><span data-zh="所学校" data-en="schools">所学校</span></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap" id="papers">
+    <div class="modehead">
+      <span class="kicker" data-zh="历年试卷" data-en="Past papers">历年试卷</span>
+      <h2 class="mh" data-zh="整卷，从第一题做到最后一题" data-en="A whole paper, start to finish">整卷，从第一题做到最后一题</h2>
+    </div>
     <div class="filters">
       <div class="grp"><span class="lbl" data-zh="年份" data-en="Year">年份</span>
         <button class="fbtn" data-filter="year" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
@@ -364,6 +445,17 @@ document.querySelectorAll(".fbtn").forEach(btn=>{
     });
   });
 });
+</script>
+<script>
+try{
+  const r=JSON.parse(localStorage.getItem("uec-last")||"null");
+  if(r&&r.id){
+    const box=document.getElementById("recent");
+    box.innerHTML='<h3><span data-lang="zh">第 '+r.no+' 章 · '+r.zh+'</span><span data-lang="en">Ch '+r.no+' · '+r.en+'</span></h3>'
+      +'<p class="rsub"><span data-lang="zh">'+(r.left||0)+' 题未标记做完</span><span data-lang="en">'+(r.left||0)+' left</span></p>'
+      +'<a class="rgo" href="chapters/practice-'+r.id+'.html"><span data-lang="zh">接着做 →</span><span data-lang="en">Resume →</span></a>';
+  }
+}catch(e){}
 </script>
 ${LANGJS}
 </body></html>`;

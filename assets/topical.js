@@ -106,7 +106,7 @@
         <div class="tpqmeta">
           <a class="badge" href="../papers/${q.s}.html#${q.a}" data-zh="原卷 p.${q.pg}" data-en="page ${q.pg}">原卷 p.${q.pg}</a>
           <span class="badge" data-zh="${esc(q.tz)}" data-en="${esc(q.te)}">${esc(q.tz)}</span>
-          <button type="button" class="badge tpdone${done ? " on" : ""}" data-act="done" data-zh="${done ? "已做" : "标记已做"}" data-en="${done ? "Done" : "Mark done"}">${done ? "已做" : "标记已做"}</button>
+          <button type="button" class="badge tpdone${done ? " on" : ""}" data-act="done" title="标记已做 / Mark done" aria-label="标记已做 / Mark done" aria-pressed="${done}"></button>
         </div>
       </div>
       <div class="tpcard">
@@ -164,13 +164,9 @@
         const on = isDone(q);
         LS.set(doneKey(q), on ? "" : "1");
         btn.classList.toggle("on", !on);
-        btn.textContent = !on ? "已做" : "标记已做";
+        btn.setAttribute("aria-pressed", String(!on));
         document.querySelectorAll(`.tpq[data-i="${card.dataset.i}"]`).forEach((el) => el.classList.toggle("done", !on));
-        const t = (btn.dataset.lang === "en") ? (!on ? "Done" : "Mark done") : (!on ? "已做" : "标记已做");
-        btn.textContent = t;
-        const done = DATA.filter(isDone).length;
-        const cnt = document.querySelector(".tpcnt");
-        if (cnt) cnt.textContent = `${DATA.length} 题 · 已做 ${done}`;
+        refreshCount();
       } else if (btn.dataset.act === "hint") {
         showMore(`<details class="fold hint" open><summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint">提示 · 卡住了再看</span></summary><div class="fold-body">${bi(q.hint, q.hintEn)}</div></details>`);
         btn.disabled = true;
@@ -204,6 +200,21 @@
     jump(a.getAttribute("href").slice(1));
   });
 
+  const refreshCount = () => {
+    const done = DATA.filter(isDone).length;
+    const cnt = document.querySelector(".tpcnt");
+    const left = DATA.length - done;
+    if (cnt) {
+      cnt.dataset.zh = `${DATA.length} 题 · 已做 ${done}`;
+      cnt.dataset.en = `${DATA.length} questions · ${done} done`;
+      cnt.textContent = document.body.dataset.lang === "en" ? cnt.dataset.en : cnt.dataset.zh;
+    }
+    try {
+      LS.set("uec-last", JSON.stringify({ id: CUR.id, no: CUR.no, zh: CUR.zh, en: CUR.en, left }));
+    } catch {}
+  };
+
   renderSide();
   renderMain();
+  refreshCount();
 })();
