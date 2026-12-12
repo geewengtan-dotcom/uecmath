@@ -843,6 +843,8 @@ const CH_CSS = `
 .notefile{margin:0 0 26px}
 .nfhd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 9px;padding-bottom:5px;border-bottom:1px solid var(--border);font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
 .nfhd b{color:var(--fg);font-weight:500}
+.nfhd .nft{color:var(--ink-2,#4a463f);flex:1;font-family:var(--serif);font-size:13px}
+.nfhd .nfc{margin-left:auto}
 .notegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
 .nthumb{padding:0;border:1px solid var(--border);background:var(--card);border-radius:3px;overflow:hidden;cursor:zoom-in;line-height:0;display:block;width:100%}
 .nthumb img{width:100%;height:auto;display:block}
@@ -922,7 +924,7 @@ const chapterHtml = (c) => {
       <span style="font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);margin-left:auto">${nsrc.length} <span data-zh="份" data-en="sets">份</span> · ${nTotal} <span data-zh="页" data-en="pages">页</span></span></h2>
     <div class="note" data-zh="上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。" data-en="Scans of handwritten class work: the questions are in English, the explanations and jottings in Chinese. Tap a thumbnail to enlarge; arrow keys page through, Esc closes.">上课手写的演算影印，题目是英文版，解释与批注用华文。点缩图看大图，左右键翻页，Esc 关闭。</div>
     ${nsrc.map((f) => `<div class="notefile">
-      <div class="nfhd"><b>${esc(f.date)}</b><span>${f.pages.length} <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="nfhd"><b>${esc(f.date)}</b>${f.topicZh ? `<span class="nft" data-zh="${esc(f.topicZh)}" data-en="${esc(f.topicEn || "")}">${esc(f.topicZh)}</span>` : ""}<span class="nfc">${f.pages.length} <span data-zh="页" data-en="pages">页</span></span></div>
       <div class="notegrid">${f.pages.map((pg, i) => `<button class="nthumb" data-full="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" data-cap="${esc(f.date)} · ${i + 1}/${f.pages.length}"><img loading="lazy" src="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" alt="${esc(f.date)} p${i + 1}"></button>`).join("")}</div>
     </div>`).join("")}
   </section>` : "";
