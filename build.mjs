@@ -947,6 +947,11 @@ const TP_CSS = `
 .tpqcard+.tpqcard{margin-top:18px}
 .tpqsrc{display:block;font-family:var(--mono);font-size:11px;font-style:normal;color:var(--faint);margin-top:5px}
 .tpo.ans{border-color:var(--ink);background:var(--hi)}
+.tpkeyrow{display:flex;justify-content:flex-end;margin:10px 0 0}
+.tplink{background:none;border:0;border-bottom:1px dashed var(--accent-line);padding:1px 0;font-size:12px;color:var(--accent);cursor:pointer;font-family:inherit}
+.tplink:hover{border-bottom-color:var(--accent)}
+.tpqcard .fold{margin-top:12px}
+.tpqcard .fold+.fold{margin-top:8px}
 #tpmore details{margin-top:10px}
 @media(max-width:860px){
   .tpwrap{grid-template-columns:1fr;gap:0}
