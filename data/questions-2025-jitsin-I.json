@@ -451,7 +451,7 @@
    "topicZh": "外接圆面积",
    "topicEn": "Area of the circumcircle",
    "zh": "在 $\\triangle ABC$ 中，$\\angle A=65^{\\circ}$，$\\angle B=55^{\\circ}$，$c=10\\text{ cm}$。求 $\\triangle ABC$ 外接圆的面积。",
-   "en": "In $\\triangle ABC$, $\\angle A=65^{\\circ}$, $\\angle B=55^{\\circ}$ and $c=10\\text{ cm}$. Find the area of the circumscribed circle of $\\triangle ABC$.",
+   "en": "In $\\triangle ABC$, $\\angle A=65^{\\circ}$, $\\angle B=55^{\\circ}$ and $c=10\\text{ cm}$. Find the area of the circumcircle of $\\triangle ABC$.",
    "options": [
     "$\\dfrac{20\\sqrt{3}}{3}\\pi$",
     "$\\dfrac{400}{3}\\pi$",
@@ -498,7 +498,7 @@
    "topicZh": "三角函数的图像",
    "topicEn": "Graph of a trigonometric function",
    "zh": "下列哪一个函数对应图 1 的图像？",
-   "en": "Which one of the following is the function shown in Fig. 1?",
+   "en": "Which one of the following is the function shown in Figure 1?",
    "options": [
     "$y=\\sin x$",
     "$y=\\cos x$",
@@ -513,7 +513,7 @@
     "src": "fig-q12.svg",
     "alt": "在 −π 到 π 之间、过原点、在 x=−π/2 取最大值 1、在 x=π/2 取最小值 −1 的正弦型曲线",
     "caption": "图 1：曲线在 $x=-\\pi$ 与 $x=\\pi$ 处为 $0$，在 $x=-\\dfrac{\\pi}{2}$ 取到 $1$，在 $x=\\dfrac{\\pi}{2}$ 取到 $-1$。",
-    "captionEn": "Fig. 1: the curve is $0$ at $x=-\\pi$ and $x=\\pi$, reaches $1$ at $x=-\\dfrac{\\pi}{2}$ and $-1$ at $x=\\dfrac{\\pi}{2}$."
+    "captionEn": "Figure 1: the curve is $0$ at $x=-\\pi$ and $x=\\pi$, reaches $1$ at $x=-\\dfrac{\\pi}{2}$ and $-1$ at $x=\\dfrac{\\pi}{2}$."
    },
    "solution": [
     {
@@ -1453,7 +1453,7 @@
      "label": "(b)",
      "marks": "3%",
      "zh": "等比数列的第二项为 $96$、第三项为 $72$，求该无穷等比数列的和。",
-     "en": "In a geometric sequence the second term is 96 and the third term is 72. Find the sum of the infinite geometric sequence."
+     "en": "In a geometric progression the second term is 96 and the third term is 72. Find the sum of the infinite geometric progression."
     }
    ],
    "hint": "(a) 先算行列式与各余子式（记得转置）；方程组写成 $AX=(4,0,-2)^{T}$，故 $X=A^{-1}(4,0,-2)^{T}$。(b) 先由相邻两项求公比 $r$，再回求首项，最后用 $S_{\\infty}=\\dfrac{a}{1-r}$。",

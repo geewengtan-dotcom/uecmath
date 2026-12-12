@@ -217,7 +217,7 @@
    "topicZh": "等比数列",
    "topicEn": "Geometric sequences",
    "zh": "已知一等比数列中，$a_{1}+a_{3}=10$，$a_{4}+a_{6}=\\dfrac54$，求其通项公式。",
-   "en": "In a geometric sequence, $a_{1}+a_{3}=10$ and $a_{4}+a_{6}=\\dfrac54$. Find the general term.",
+   "en": "In a geometric progression, $a_{1}+a_{3}=10$ and $a_{4}+a_{6}=\\dfrac54$. Find the general term.",
    "options": [
     "$2^{1-n}$",
     "$2^{2-n}$",
@@ -720,11 +720,11 @@
    ],
    "answer": 2,
    "hint": "先求 $AB$ 的斜率，再看各点与 $A$ 连线的斜率是否相同。",
-   "hintEn": "Find the slope of $AB$ and compare the slope from $A$ to each option.",
+   "hintEn": "Find the gradient of $AB$ and compare the gradient from $A$ to each option.",
    "solution": [
     {
      "label": "$AB$ 的斜率",
-     "labelEn": "Slope of $AB$",
+     "labelEn": "Gradient of $AB$",
      "text": "$m=\\dfrac{-6-4}{-5-5}=1$，故直线为 $y=x-1$。",
      "textEn": "$m=\\dfrac{-6-4}{-5-5}=1$, so the line is $y=x-1$."
     },
@@ -751,7 +751,7 @@
    "topicZh": "拐点",
    "topicEn": "Point of inflection",
    "zh": "求曲线 $f(x)=2x^{3}-3x^{2}-12x+8$ 的拐点坐标。",
-   "en": "Find the point of inflection of $f(x)=2x^{3}-3x^{2}-12x+8$.",
+   "en": "Find the point of inflexion of $f(x)=2x^{3}-3x^{2}-12x+8$.",
    "options": [
     "$\\left(\\dfrac12,\\dfrac32\\right)$",
     "$\\left(-\\dfrac12,13\\right)$",
@@ -760,7 +760,7 @@
    ],
    "answer": 0,
    "hint": "拐点处 $f''(x)=0$ 且二阶导数变号。",
-   "hintEn": "At a point of inflection $f''(x)=0$ and $f''$ changes sign.",
+   "hintEn": "At a point of inflexion $f''(x)=0$ and $f''$ changes sign.",
    "solution": [
     {
      "label": "二阶导",
@@ -1084,7 +1084,7 @@
    "zh": "求曲线 $x^{2}y-xy^{2}=2$ 在点 $(1,1)$ 处的法线方程式。",
    "en": "Find the equation of the normal to the curve $x^{2}y-xy^{2}=2$ at the point $(1,1)$.",
    "hint": "隐函数求导，先得切线的斜率，法线斜率取其负倒数。",
-   "hintEn": "Differentiate implicitly to get the tangent slope; the normal slope is its negative reciprocal.",
+   "hintEn": "Differentiate implicitly to get the tangent gradient; the normal gradient is its negative reciprocal.",
    "solution": [
     {
      "label": "隐函数求导",
@@ -1102,7 +1102,7 @@
      "label": "法线",
      "labelEn": "Normal",
      "text": "法线斜率 $-1$：$y-1=-(x-1)$，即 $x+y-2=0$。",
-     "textEn": "The normal has slope $-1$: $y-1=-(x-1)$, i.e. $x+y-2=0$."
+     "textEn": "The normal has gradient $-1$: $y-1=-(x-1)$, i.e. $x+y-2=0$."
     }
    ],
    "status": "checked"
@@ -1632,7 +1632,7 @@
    "zh": "",
    "en": "",
    "hint": "(a) 连续积分两次，用 $P(1,2)$ 处斜率 $2$ 与过点条件定常数。(b) 阴影部分绕 $y$ 轴转 $180^{\\circ}$，体积为整圈的一半。",
-   "hintEn": "(a) Integrate twice and use the slope $2$ at $P(1,2)$ and the point itself to fix the constants. (b) A $180^{\\circ}$ rotation about the $y$-axis gives half of the full volume.",
+   "hintEn": "(a) Integrate twice and use the gradient $2$ at $P(1,2)$ and the point itself to fix the constants. (b) A $180^{\\circ}$ rotation about the $y$-axis gives half of the full volume.",
    "solution": [
     {
      "label": "(a)(i)",

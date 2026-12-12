@@ -263,7 +263,7 @@
    "answer": 0,
    "status": "checked",
    "hint": "$7,14,\\dots,196$ 是等差数列，先求项数。",
-   "hintEn": "$7,14,\\dots,196$ forms an arithmetic sequence — find the number of terms first.",
+   "hintEn": "$7,14,\\dots,196$ forms an arithmetic progression — find the number of terms first.",
    "solution": [
     {
      "label": "项数",
@@ -1445,7 +1445,7 @@
      "label": "(a)(i) 求 $S$",
      "labelEn": "(a)(i) Find $S$",
      "text": "$\\overrightarrow{PQ}=(4,2)$，$\\overrightarrow{QR}=(-2,4)$，$|PQ|=|QR|=2\\sqrt{5}$ 且点积 $=-8+8=0$，故 $PQRS$ 为正方形。$S=P+R-Q=(1+3-5,\\ 2+8-4)=(-1,6)$。",
-     "textEn": "$\\overrightarrow{PQ}=(4,2)$ and $\\overrightarrow{QR}=(-2,4)$, with $|PQ|=|QR|=2\\sqrt{5}$ and dot product $-8+8=0$, so $PQRS$ is a square. $S=P+R-Q=(1+3-5,\\ 2+8-4)=(-1,6)$."
+     "textEn": "$\\overrightarrow{PQ}=(4,2)$ and $\\overrightarrow{QR}=(-2,4)$, with $|PQ|=|QR|=2\\sqrt{5}$ and scalar product $-8+8=0$, so $PQRS$ is a square. $S=P+R-Q=(1+3-5,\\ 2+8-4)=(-1,6)$."
     },
     {
      "label": "(a)(ii) 面积",
@@ -1656,7 +1656,7 @@
    "topicZh": "微分与旋转体体积",
    "topicEn": "Differentiation and volume of revolution",
    "zh": "已知函数 $y=\\dfrac{2x}{3x^{2}+7}$。图 1 中的阴影区域由曲线 $x^{2}=4y$ 与直线 $y=x$ 围成。(a)、(b) 两小题各自独立。",
-   "en": "Given the function $y=\\dfrac{2x}{3x^{2}+7}$. In Fig. 1 the shaded region is bounded by the curve $x^{2}=4y$ and the line $y=x$. Parts (a) and (b) are independent.",
+   "en": "Given the function $y=\\dfrac{2x}{3x^{2}+7}$. In Figure 1 the shaded region is bounded by the curve $x^{2}=4y$ and the line $y=x$. Parts (a) and (b) are independent.",
    "hint": "(a)(i) 用商的法则。(ii) 观察 $\\dfrac{7-3x^{2}}{(3x^{2}+7)^{2}}$ 正是 $\\dfrac{1}{2}y'$，所以积分就是 $\\dfrac{1}{2}\\left[y\\right]_{0}^{1}$，不必再找原函数。(b) 联立求交点；绕 $x$ 轴旋转用 $\\pi\\int\\left(y_{\\text{上}}^{2}-y_{\\text{下}}^{2}\\right)dx$，直线 $y=x$ 在上。",
    "hintEn": "(a)(i) Use the quotient rule. (ii) Note that $\\dfrac{7-3x^{2}}{(3x^{2}+7)^{2}}$ is exactly $\\dfrac{1}{2}y'$, so the integral is $\\dfrac{1}{2}\\left[y\\right]_{0}^{1}$ — no new antiderivative is needed. (b) Solve simultaneously for the intersection; for rotation about the $x$-axis use $\\pi\\int\\left(y_{\\text{upper}}^{2}-y_{\\text{lower}}^{2}\\right)dx$, with the line $y=x$ on top.",
    "solution": [

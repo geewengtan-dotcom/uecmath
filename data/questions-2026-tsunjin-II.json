@@ -236,7 +236,7 @@
    "answer": 1,
    "status": "checked",
    "hint": "$\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$ 说明可以在 $C$ 建正交坐标系：取 $CB=1$，则 $CA=CF=2$，把 $B,F,A,E$ 全部写成坐标，剩下只是点积除以两个模。",
-   "hintEn": "$\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$ means the three edges at $C$ are mutually perpendicular, so put orthogonal axes at $C$. Take $CB=1$, then $CA=CF=2$; write down $B,F,A,E$ and finish with a dot product.",
+   "hintEn": "$\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$ means the three edges at $C$ are mutually perpendicular, so put orthogonal axes at $C$. Take $CB=1$, then $CA=CF=2$; write down $B,F,A,E$ and finish with a scalar product.",
    "solution": [
     {
      "label": "建立坐标系",
@@ -258,7 +258,7 @@
     },
     {
      "label": "点积与模",
-     "labelEn": "Dot product and lengths",
+     "labelEn": "Scalar product and lengths",
      "text": "$\\overrightarrow{BF}\\cdot\\overrightarrow{AE}=0-1+4=3$；$|\\overrightarrow{BF}|=\\sqrt5$，$|\\overrightarrow{AE}|=\\sqrt{4+1+4}=3$。",
      "textEn": "$\\overrightarrow{BF}\\cdot\\overrightarrow{AE}=0-1+4=3$, $|\\overrightarrow{BF}|=\\sqrt5$ and $|\\overrightarrow{AE}|=\\sqrt{4+1+4}=3$."
     },
@@ -680,7 +680,7 @@
      "label": "看变号",
      "labelEn": "Check sign changes",
      "text": "$x=2$、$x=6$ 两侧 $f''$ 变号；$x=0$ 两侧 $f''$ 都是正的（凹向上），不是拐点。",
-     "textEn": "$f''$ changes sign at $x=2$ and $x=6$. Around $x=0$ it stays positive on both sides (concave up), so there is no inflexion there."
+     "textEn": "$f''$ changes sign at $x=2$ and $x=6$. Around $x=0$ it stays positive on both sides (concave upwards), so there is no inflexion there."
     },
     {
      "label": "答案",
@@ -693,7 +693,7 @@
     "title": "用凹凸性一句话排除 0",
     "titleEn": "kill x = 0 with convexity",
     "body": "$x^4$ 在 $0$ 附近是「碗形」，乘上恒正的 $e^{-x}$ 后依然处处凹向上，$x=0$ 只是 $f''$ 的一个零点（曲线在这里极平），不是拐点。选项里含 $0$ 的 A、B、D 全部排除。",
-    "bodyEn": "Near $0$ the factor $x^4$ is a bowl and $e^{-x}$ is positive, so the curve stays concave up; $x=0$ is merely a zero of $f''$ where the curve is extremely flat, not an inflexion. Every option containing $0$ is therefore wrong."
+    "bodyEn": "Near $0$ the factor $x^4$ is a bowl and $e^{-x}$ is positive, so the curve stays concave upwards; $x=0$ is merely a zero of $f''$ where the curve is extremely flat, not an inflexion. Every option containing $0$ is therefore wrong."
    }
   },
   {
@@ -741,7 +741,7 @@
     },
     {
      "label": "看斜率",
-     "labelEn": "Read the slope",
+     "labelEn": "Read the gradient",
      "text": "$S'=\\sin t$ 在 $t=0,\\pi$ 处为 $0$，在 $t=\\dfrac\\pi2$ 处最大：先平缓、中间最陡、末尾再平缓，A 的振荡形态不符。",
      "textEn": "$S'=\\sin t$ vanishes at $0$ and $\\pi$ and peaks at $\\dfrac\\pi2$: slowly, then fastest, then slowly again. Graph A undulates and does not match."
     },
@@ -760,7 +760,7 @@
    },
    "alt": {
     "title": "不看公式，只看「先平后陡再平」",
-    "titleEn": "read the slope, not the formula",
+    "titleEn": "read the gradient, not the formula",
     "body": "$t$ 刚离开 $0$ 时 $\\sin x$ 几乎为 $0$，面积几乎不长（切线水平）；到 $t=\\frac\\pi2$ 时高度最大、面积长得最快；接近 $\\pi$ 又慢下来。四张图里只有 C 是「水平—最陡—水平」的 S 形，B、D 一开始就往下掉，A 还跑到负的。",
     "bodyEn": "Just after $0$ the height $\\sin x$ is nearly zero, so the area hardly grows; the growth is fastest at $t=\\frac\\pi2$; near $\\pi$ it slows down again. Only C shows that flat–steep–flat S-shape, while B and D fall from the start and A even goes negative."
    }
@@ -1468,7 +1468,7 @@
     "title": "面积法交叉验算法向量",
     "titleEn": "cross-check the normal",
     "body": "算完 $(1,-2,1)$ 后随手验证：$P,Q,R$ 都应满足 $x-2y+z=0$——$0$、$2-2=0$、$0-2+2=0$ 全部成立。这一步能抓住符号写反的错误，比重新算一次叉积快。",
-    "bodyEn": "Check that all three given points satisfy $x-2y+z=0$: $0$, $2-2=0$ and $0-2+2=0$. This one-line test catches a sign error faster than recomputing the cross product."
+    "bodyEn": "Check that all three given points satisfy $x-2y+z=0$: $0$, $2-2=0$ and $0-2+2=0$. This one-line test catches a sign error faster than recomputing the vector product."
    },
    "hint": "(a) 功是力与位移的点积：$W=\\vec F\\cdot\\overrightarrow{AB}$。(b) 平面的法向量取 $\\overrightarrow{PQ}\\times\\overrightarrow{PR}$，再用点 $P$ 写点法式。(c) $\\overrightarrow{AB}$ 与法向量平行才垂直，比较分量比例即可。(d) 把 $AB$ 的参数式代入平面方程解参数。",
    "hintEn": "(a) Work is $\\vec F\\cdot\\overrightarrow{AB}$. (b) Take $\\overrightarrow{PQ}\\times\\overrightarrow{PR}$ as the normal, then use the point $P$. (c) $AB\\perp\\pi$ only if $\\overrightarrow{AB}$ is parallel to the normal — compare the ratios of components. (d) Substitute the parametric form of $AB$ into the plane equation.",

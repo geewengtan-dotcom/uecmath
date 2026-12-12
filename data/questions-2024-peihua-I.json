@@ -562,7 +562,7 @@
    "topicZh": "切线的斜率",
    "topicEn": "Slope of a tangent",
    "zh": "已知曲线 $y=(4x-5)^{4}$ 在点 $A$ 处的斜率为 $4$，则点 $A$ 的坐标为（　）。",
-   "en": "The curve $y=(4x-5)^{4}$ has a tangent of slope $4$ at the point $A$. The coordinates of $A$ are ( ).",
+   "en": "The curve $y=(4x-5)^{4}$ has a tangent of gradient $4$ at the point $A$. The coordinates of $A$ are ( ).",
    "options": [
     {
      "zh": "$(1,1)$",
@@ -584,7 +584,7 @@
    "answer": 1,
    "status": "checked",
    "hint": "求 $y'$，再逐一代入各选项检查斜率与点的坐标是否同时符合。",
-   "hintEn": "Differentiate and test each option to see which point and slope fit together.",
+   "hintEn": "Differentiate and test each option to see which point and gradient fit together.",
    "solution": [
     {
      "label": "求导",
@@ -1002,7 +1002,7 @@
    "zh": "求曲线 $x^{2}-xy+y^{2}=13$ 上点 $(-1,3)$ 的切线方程式。",
    "en": "Find the equation of the tangent to the curve $x^{2}-xy+y^{2}=13$ at the point $(-1,3)$.",
    "hint": "两边对 $x$ 求导（$xy$ 用积法则），代入点的坐标求斜率，再用点斜式。",
-   "hintEn": "Differentiate both sides with respect to $x$ (use the product rule on $xy$), substitute the point to get the slope, then use the point-slope form.",
+   "hintEn": "Differentiate both sides with respect to $x$ (use the product rule on $xy$), substitute the point to get the gradient, then use the point-slope form.",
    "solution": [
     {
      "label": "求导",

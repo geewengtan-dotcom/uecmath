@@ -593,14 +593,14 @@
       "topic": "cross-product",
       "topicZh": "外积",
       "topicEn": "Cross product",
-      "en": "Given the vectors $\\underline{u}=(1,2,0)$ and $\\underline{v}=(0,1,a)$, compute their cross product, and find $a$ when its magnitude is $\\sqrt5$.",
+      "en": "Given the vectors $\\underline{u}=(1,2,0)$ and $\\underline{v}=(0,1,a)$, compute their vector product, and find $a$ when its magnitude is $\\sqrt5$.",
       "zh": "已知向量 $\\underline{u}=(1,2,0)$、$\\underline{v}=(0,1,a)$，计算它们的外积，并求当其大小为 $\\sqrt5$ 时 $a$ 的值。",
       "hint": "外积按行列式展开：第一分量配 $\\underline{i}$。算完大小平方，别忘了 $a$ 有正负两个解。",
       "hintEn": "Expand the determinant form; after squaring the magnitude remember $a$ has two signs.",
       "solution": [
         {
           "label": "外积",
-          "labelEn": "Cross product",
+          "labelEn": "Vector product",
           "text": "$\\underline{u}\\times\\underline{v}=(2a,\\,-a,\\,1)$。",
           "textEn": "$\\underline{u}\\times\\underline{v}=(2a,-a,1)$."
         },

@@ -470,7 +470,7 @@
       "answer": 3,
       "status": "checked",
       "hint": "把 $a=2$ 单独看（此时是竖直线 $x=\\dfrac15$，只过第一、四象限，合格）。$a\\ne2$ 时写成斜截式，直线不进第二象限 $\\Leftrightarrow$ 斜率非负且 $y$ 截距 $\\le0$。别漏掉 $a=2$ 这个端点。",
-      "hintEn": "Check $a=2$ separately (vertical line $x=\\dfrac15$, so it works). Otherwise the line misses the second quadrant exactly when slope $\\ge0$ and $y$-intercept $\\le0$.",
+      "hintEn": "Check $a=2$ separately (vertical line $x=\\dfrac15$, so it works). Otherwise the line misses the second quadrant exactly when gradient $\\ge0$ and $y$-intercept $\\le0$.",
       "solution": [
         {
           "label": "单看 $a=2$",
@@ -480,7 +480,7 @@
         },
         {
           "label": "斜截式",
-          "labelEn": "Slope form",
+          "labelEn": "Gradient form",
           "text": "$a\\ne2$ 时斜率 $\\dfrac{3a-1}{a-2}\\ge0$ 且截距 $-\\dfrac{1}{a-2}\\le0$，后者给 $a>2$（此时斜率条件自动满足）。",
           "textEn": "Intercept $\\le0$ gives $a>2$."
         },

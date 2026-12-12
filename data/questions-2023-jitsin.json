@@ -375,7 +375,7 @@
      "label": "求 BC",
      "labelEn": "Line BC",
      "text": "$B(5,7)$、$C(-3,-1)$ 的斜率为 $\\dfrac{7+1}{5+3}=1$，故 $BC:\\ y=x+2$。",
-     "textEn": "The slope of $BC$ is $\\dfrac{7+1}{5+3}=1$, so $BC:\\ y=x+2$."
+     "textEn": "The gradient of $BC$ is $\\dfrac{7+1}{5+3}=1$, so $BC:\\ y=x+2$."
     },
     {
      "label": "代入 A",
@@ -638,7 +638,7 @@
    "answer": 0,
    "status": "checked",
    "hint": "先求点：$x=1$ 时 $y=e^{3}+3$；再求斜率 $y'=3e^{3x}+3$，在 $x=1$ 得 $3e^{3}+3$；最后用点斜式整理。",
-   "hintEn": "The point is $\\left(1,e^{3}+3\\right)$; the slope is $y'=3e^{3x}+3$, equal to $3e^{3}+3$ at $x=1$; then simplify the point-slope form.",
+   "hintEn": "The point is $\\left(1,e^{3}+3\\right)$; the gradient is $y'=3e^{3x}+3$, equal to $3e^{3}+3$ at $x=1$; then simplify the point-slope form.",
    "solution": [
     {
      "label": "点",
@@ -648,7 +648,7 @@
     },
     {
      "label": "斜率",
-     "labelEn": "Slope",
+     "labelEn": "Gradient",
      "text": "$y'=3e^{3x}+3$，$m=3e^{3}+3=3\\left(e^{3}+1\\right)$。",
      "textEn": "$y'=3e^{3x}+3$, so $m=3\\left(e^{3}+1\\right)$."
     },
@@ -946,7 +946,7 @@
     },
     {
      "label": "斜率",
-     "labelEn": "Slope",
+     "labelEn": "Gradient",
      "text": "$y'\\big|_{(2,3)}=\\dfrac{4+3}{27-2}=\\dfrac{7}{25}$。",
      "textEn": "$y'=\\dfrac{7}{25}$ at $(2,3)$."
     },
@@ -958,7 +958,7 @@
     }
    ],
    "issue": "点 $(2,3)$ 并不在曲线 $x^{2}+xy-y^{3}=1$ 上（代入得 $-17\\ne1$）。按原卷以该点为切点照算，斜率仍由该点的偏导给出。",
-   "issueEn": "The point $(2,3)$ is not on the curve $x^{2}+xy-y^{3}=1$ (substituting gives $-17\\ne1$). Following the paper, the slope is still taken from the partial derivatives at that point."
+   "issueEn": "The point $(2,3)$ is not on the curve $x^{2}+xy-y^{3}=1$ (substituting gives $-17\\ne1$). Following the paper, the gradient is still taken from the partial derivatives at that point."
   },
   {
    "no": 26,
@@ -1132,13 +1132,13 @@
    "zh": "试回答下列各小题，各小题各自独立。",
    "en": "Answer the following parts; each part is independent.",
    "hint": "(a) 中垂线的斜率是 $AC$ 斜率的负倒数，且过 $AC$ 的中点 $M$；$B$ 落在 $x$ 轴上（见图 1），代入 $x$ 轴即得 $B$；再用 $2BD=7BM$ 求 $D$。(b) 圆心在 $y=0$ 上（弦 $y$ 轴方向的垂直平分线），设圆心 $(h,0)$，用相切条件与过点条件等式。",
-   "hintEn": "(a) The perpendicular bisector has slope $-1/m_{AC}$ and passes through the midpoint $M$; $B$ lies on the $x$-axis (see Figure 1); then use $2BD=7BM$ for $D$. (b) Put the centre at $(h,0)$ and equate the radius to the distance to the line $x=2$.",
+   "hintEn": "(a) The perpendicular bisector has gradient $-1/m_{AC}$ and passes through the midpoint $M$; $B$ lies on the $x$-axis (see Figure 1); then use $2BD=7BM$ for $D$. (b) Put the centre at $(h,0)$ and equate the radius to the distance to the line $x=2$.",
    "solution": [
     {
      "label": "(a)(i)",
      "labelEn": "(a)(i)",
      "text": "$M\\left(\\dfrac72,2\\right)$，$k_{AC}=\\dfrac{3-1}{1-6}=-\\dfrac25$，故 $BD$ 斜率 $\\dfrac52$：$y-2=\\dfrac52\\left(x-\\dfrac72\\right)$，即 $\\boxed{10x-4y-27=0}$。",
-     "textEn": "$M\\left(\\dfrac72,2\\right)$, $k_{AC}=-\\dfrac25$, so $BD$ has slope $\\dfrac52$ and the line is $\\boxed{10x-4y-27=0}$."
+     "textEn": "$M\\left(\\dfrac72,2\\right)$, $k_{AC}=-\\dfrac25$, so $BD$ has gradient $\\dfrac52$ and the line is $\\boxed{10x-4y-27=0}$."
     },
     {
      "label": "(a)(ii)",

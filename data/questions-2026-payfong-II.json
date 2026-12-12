@@ -530,7 +530,7 @@
       "marks": "2%",
       "topicZh": "抛物线与圆的切线弦",
       "topicEn": "Chord of a parabola cut by two tangents to a circle",
-      "en": "As shown in Fig. (1), three points $A(2,2)$, $B$ and $C$ lying on the parabola $y^{2}=2px$. If lines $AB$ and $AC$ are two tangent lines to the circle $(x-2)^{2}+y^{2}=1$, find the equation of the line $BC$.",
+      "en": "As shown in Figure 1, three points $A(2,2)$, $B$ and $C$ lying on the parabola $y^{2}=2px$. If lines $AB$ and $AC$ are two tangent lines to the circle $(x-2)^{2}+y^{2}=1$, find the equation of the line $BC$.",
       "zh": "如图 (1)，三点 $A(2,2)$、$B$、$C$ 都在抛物线 $y^{2}=2px$ 上。若直线 $AB$ 与 $AC$ 都是圆 $(x-2)^{2}+y^{2}=1$ 的切线，求直线 $BC$ 的方程式。",
       "options": [
         {
@@ -975,7 +975,7 @@
           "label": "(ii) 条件概率",
           "labelEn": "(ii) Conditional probability",
           "text": "$P(\\text{标准}\\mid\\text{良好})=\\dfrac{P(\\text{标准且良好})}{P(\\text{良好})}=\\dfrac{0.95\\times0.98}{1-0.022}=\\dfrac{0.931}{0.978}$。",
-          "textEn": "$P(\\text{standard}\\mid\\text{well packed})=\\frac{P(\\text{standard and well packed})}{P(\\text{well packed})}=\\frac{0.95\\times0.98}{1-0.022}=\\frac{0.931}{0.978}$。"
+          "textEn": "$P(\\text{standard}\\mid\\text{well packed})=\\frac{P(\\text{standard and well packed})}{P(\\text{well packed})}=\\frac{0.95\\times0.98}{1-0.022}=\\frac{0.931}{0.978}$."
         },
         {
           "label": "答案",
@@ -995,7 +995,7 @@
       "topic": "angle-between-planes",
       "topicZh": "两平面的夹角",
       "topicEn": "Angle between two planes",
-      "en": "Fig. 1 shows a right pyramid with a rectangular base $ABCD$, where $CD=8\\ \\mathrm{cm}$, $BC=9.5\\ \\mathrm{cm}$ and the height of the pyramid is $10\\ \\mathrm{cm}$. Find the angle between the planes $VBC$ and $VCD$.",
+      "en": "Figure 1 shows a right pyramid with a rectangular base $ABCD$, where $CD=8\\ \\mathrm{cm}$, $BC=9.5\\ \\mathrm{cm}$ and the height of the pyramid is $10\\ \\mathrm{cm}$. Find the angle between the planes $VBC$ and $VCD$.",
       "zh": "图 1 为一个正四棱锥（底面为矩形 $ABCD$ 的直棱锥），$CD=8\\ \\mathrm{cm}$、$BC=9.5\\ \\mathrm{cm}$，锥高 $10\\ \\mathrm{cm}$。求平面 $VBC$ 与平面 $VCD$ 的夹角。",
       "figure": {
         "src": "fig-p2q5-1.svg",
@@ -1365,13 +1365,13 @@
         {
           "label": "(a)",
           "marks": "5%",
-          "en": "As shown in Fig. (2), prove that the area of the ellipse $\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1$ is $\\pi ab$ square units.",
+          "en": "As shown in Figure 2, prove that the area of the ellipse $\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1$ is $\\pi ab$ square units.",
           "zh": "如图 (2)，证明椭圆 $\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1$ 的面积为 $\\pi ab$ 平方单位。"
         },
         {
           "label": "(b)",
           "marks": "5%",
-          "en": "Show that the equation $2x^{4}=5+x$ has a root between $x=1$ and $x=2$. Use the Newton-Raphson method to obtain the root, taking $1.4$ as the first approximation (answer correct to three decimal places).",
+          "en": "Show that the equation $2x^{4}=5+x$ has a root between $x=1$ and $x=2$. Use the Newton's method method to obtain the root, taking $1.4$ as the first approximation (answer correct to three decimal places).",
           "zh": "证明方程 $2x^{4}=5+x$ 在 $x=1$ 与 $x=2$ 之间有一根。以 $1.4$ 为首次近似值，用牛顿－拉夫森法求此根（答案准确到三位小数）。"
         }
       ],

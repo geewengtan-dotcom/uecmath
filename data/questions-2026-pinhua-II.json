@@ -45,7 +45,7 @@
     "title": "把距离看成到定点的距离",
     "titleEn": "read it as a distance to a fixed point",
     "body": "直线族恒过 $Q(-1,0)$，所以 $P(0,-1)$ 到动直线的距离永远不超过 $|PQ|=\\sqrt2$；取 $PQ\\perp$ 该直线（斜率 $1$）即能达到，一步出答案。",
-    "bodyEn": "The family passes through $Q(-1,0)$, so the distance from $P(0,-1)$ never exceeds $|PQ|=\\sqrt2$, and equality holds when the line is perpendicular to $PQ$ (slope $1$)."
+    "bodyEn": "The family passes through $Q(-1,0)$, so the distance from $P(0,-1)$ never exceeds $|PQ|=\\sqrt2$, and equality holds when the line is perpendicular to $PQ$ (gradient $1$)."
    }
   },
   {
@@ -200,11 +200,11 @@
    "answer": 3,
    "status": "checked",
    "hint": "切线给出两条信息：斜率等于 $x=1$ 处的导数值，切点在直线上。两条分别管 $a$ 和 $b$。",
-   "hintEn": "The tangent gives two facts: the slope equals $y'(1)$, and the point lies on the line. They fix $a$ and $b$ separately.",
+   "hintEn": "The tangent gives two facts: the gradient equals $y'(1)$, and the point lies on the line. They fix $a$ and $b$ separately.",
    "solution": [
     {
      "label": "斜率",
-     "labelEn": "Slope",
+     "labelEn": "Gradient",
      "text": "$y'=ae^{x}+\\dfrac1x$，$y'(1)=ae+1=2\\Rightarrow a=e^{-1}$。",
      "textEn": "$y'(1)=ae+1=2\\Rightarrow a=e^{-1}$."
     },
@@ -223,9 +223,9 @@
    ],
    "alt": {
     "title": "先算切点再算斜率",
-    "titleEn": "point first, slope second",
+    "titleEn": "point first, gradient second",
     "body": "切点纵坐标 $ae$ 必须等于 $2(1)+b$，而 $\\ln1=0$ 让曲线过 $(1,ae)$ 变得很干净——先由斜率定 $a$，$b$ 自动落下。",
-    "bodyEn": "Since $\\ln 1=0$ the point is exactly $(1,ae)$; the slope fixes $a=e^{-1}$ and then $b=-1$ follows."
+    "bodyEn": "Since $\\ln 1=0$ the point is exactly $(1,ae)$; the gradient fixes $a=e^{-1}$ and then $b=-1$ follows."
    }
   },
   {
@@ -345,7 +345,7 @@
     },
     {
      "label": "点积",
-     "labelEn": "Dot product",
+     "labelEn": "Scalar product",
      "text": "$\\vec a\\cdot\\vec c=2$。",
      "textEn": "$\\vec a\\cdot\\vec c=2$."
     },
@@ -911,7 +911,7 @@
     },
     {
      "label": "点积",
-     "labelEn": "Dot product",
+     "labelEn": "Scalar product",
      "text": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=6-4+8=10$。",
      "textEn": "$=6-4+8=10$."
     },

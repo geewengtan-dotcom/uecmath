@@ -217,7 +217,7 @@
    "topicZh": "等差数列",
    "topicEn": "Arithmetic sequences",
    "zh": "在一个等差数列中，首 12 项的和为 180，其中首 12 项中的偶数项的和为 84，求第 8 项的值。",
-   "en": "In an arithmetic sequence the sum of the first 12 terms is 180 and the sum of the even-placed terms among them is 84. Find the 8th term.",
+   "en": "In an arithmetic progression the sum of the first 12 terms is 180 and the sum of the even-placed terms among them is 84. Find the 8th term.",
    "options": [
     "$10$",
     "$12$",
@@ -1081,7 +1081,7 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "已知一等比数列的第 4 项为 100，第 4 项与第 5 项的和为 80。求此数列的首项及首 6 项之和。",
-     "en": "In a geometric sequence the 4th term is 100 and the sum of the 4th and 5th terms is 80. Find the first term and the sum of the first 6 terms."
+     "en": "In a geometric progression the 4th term is 100 and the sum of the 4th and 5th terms is 80. Find the first term and the sum of the first 6 terms."
     },
     {
      "label": "(b)(i)",
@@ -1450,7 +1450,7 @@
    "zh": "",
    "en": "",
    "hint": "(a) 隐函数求导得切线斜率，法线取其负倒数；(b) 交点 $x=3$，用壳层或圆盘法。",
-   "hintEn": "(a) Differentiate implicitly for the tangent slope, then take the negative reciprocal; (b) the curves meet at $x=3$; use the disc method.",
+   "hintEn": "(a) Differentiate implicitly for the tangent gradient, then take the negative reciprocal; (b) the curves meet at $x=3$; use the disc method.",
    "solution": [
     {
      "label": "(a) 求导",
@@ -1460,9 +1460,9 @@
     },
     {
      "label": "(a) 求斜率",
-     "labelEn": "(a) Slope",
+     "labelEn": "(a) Gradient",
      "text": "以 $(1,-2)$ 代入（原卷所给点不在曲线上，按题目给定值运算）：$12-8y'=0\\Rightarrow y'=\\dfrac32$，故法线斜率 $-\\dfrac23$。",
-     "textEn": "Substituting the given values: $12-8y'=0$, so $y'=\\dfrac32$ and the normal has slope $-\\dfrac23$."
+     "textEn": "Substituting the given values: $12-8y'=0$, so $y'=\\dfrac32$ and the normal has gradient $-\\dfrac23$."
     },
     {
      "label": "(a) 答案",
@@ -1505,7 +1505,7 @@
     "captionEn": "Figure for 12(b)"
    },
    "issue": "原卷点 $(1,-2)$ 不在曲线 $(xy)^{2}+2x^{2}+y^{2}=7$ 上（代入得 $10\\neq7$）；此处按原卷给定的点计算斜率，法线为 $2x+3y+4=0$。",
-   "issueEn": "The point $(1,-2)$ does not lie on $(xy)^{2}+2x^{2}+y^{2}=7$ (substitution gives $10\\neq7$); the slope is computed from the given point, giving the normal $2x+3y+4=0$."
+   "issueEn": "The point $(1,-2)$ does not lie on $(xy)^{2}+2x^{2}+y^{2}=7$ (substitution gives $10\\neq7$); the gradient is computed from the given point, giving the normal $2x+3y+4=0$."
   }
  ]
 }

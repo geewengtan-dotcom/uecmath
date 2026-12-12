@@ -392,7 +392,7 @@
    "zh": "(a) 考虑级数 $\\displaystyle\\sum_{k=1}^{n}\\dfrac{k^{2}}{(2k-1)(2k+1)}=\\dfrac{n(n+1)}{2(2n+1)}$，$n\\in\\mathbb{N}$。\n(b) 已知两个前提 $\\sim q$ 与 $p\\to q$。\n(c) 平面向量 $\\underline a$ 与 $\\underline b$ 的夹角为 $60^{\\circ}$，$|\\underline b|=4$，且 $(\\underline a+2\\underline b)\\cdot(\\underline a-3\\underline b)=-72$。",
    "en": "(a) Consider the series $\\displaystyle\\sum_{k=1}^{n}\\dfrac{k^{2}}{(2k-1)(2k+1)}=\\dfrac{n(n+1)}{2(2n+1)}$ for $n\\in\\mathbb{N}$.\n(b) Two premises are given: $\\sim q$ and $p\\to q$.\n(c) The vectors $\\underline a$ and $\\underline b$ in a plane make an angle of $60^{\\circ}$, $|\\underline b|=4$ and $(\\underline a+2\\underline b)\\cdot(\\underline a-3\\underline b)=-72$.",
    "hint": "(a) 奠基 $n=1$，假设 $n=x$ 成立后加上第 $x+1$ 项再通分；(b) 列真值表，若整个蕴含式恒真则为重言式，推理有效（否定后件）；(c) 展开点积，用 $\\underline a\\cdot\\underline b=|\\underline a|\\cdot4\\cos60^{\\circ}$ 化成 $|\\underline a|$ 的二次方程。",
-   "hintEn": "(a) Establish $n=1$, assume the case $n=x$, add the $(x+1)$-th term and simplify. (b) Build a truth table; if the whole implication is always true (a tautology) the argument is valid (denying the consequent). (c) Expand the dot product and use $\\underline a\\cdot\\underline b=4|\\underline a|\\cos60^{\\circ}$ to get a quadratic in $|\\underline a|$.",
+   "hintEn": "(a) Establish $n=1$, assume the case $n=x$, add the $(x+1)$-th term and simplify. (b) Build a truth table; if the whole implication is always true (a tautology) the argument is valid (denying the consequent). (c) Expand the scalar product and use $\\underline a\\cdot\\underline b=4|\\underline a|\\cos60^{\\circ}$ to get a quadratic in $|\\underline a|$.",
    "parts": [
     {
      "label": "(a)",

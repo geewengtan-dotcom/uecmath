@@ -466,7 +466,7 @@
           "label": "化简并求反函数",
           "labelEn": "Simplify and invert",
           "text": "$f(x)=Ae^{k(x-a)}$，令 $y=Ae^{k(x-a)}$ 得 $x=a+\\dfrac{1}{k}\\ln\\dfrac{y}{A}$，即 $f^{-1}(y)=a+\\dfrac{1}{k}\\ln\\dfrac{y}{A}$。",
-          "textEn": "$f(x)=Ae^{k(x-a)}$; from $y=Ae^{k(x-a)}$ we get $x=a+\\frac{1}{k}\\ln\\frac{y}{A}$, i.e. $f^{-1}(y)=a+\\frac{1}{k}\\ln\\frac{y}{A}$。"
+          "textEn": "$f(x)=Ae^{k(x-a)}$; from $y=Ae^{k(x-a)}$ we get $x=a+\\frac{1}{k}\\ln\\frac{y}{A}$, i.e. $f^{-1}(y)=a+\\frac{1}{k}\\ln\\frac{y}{A}$."
         },
         {
           "label": "求导",
@@ -566,7 +566,7 @@
       "answer": 1,
       "status": "checked",
       "hint": "拐点要求 $y''$ 变号，只有「奇次重根」才变号；偶次重根（$2$、$10$ 处）两侧同号，不算。",
-      "hintEn": "An inflection point needs $y''$ to change sign, which happens only at zeros of odd multiplicity; at the even-order zeros ($2$ and $10$) the sign is the same on both sides.",
+      "hintEn": "An point of inflexion needs $y''$ to change sign, which happens only at zeros of odd multiplicity; at the even-order zeros ($2$ and $10$) the sign is the same on both sides.",
       "solution": [
         {
           "label": "看零点重数",
@@ -1009,7 +1009,7 @@
         }
       ],
       "hint": "(a) 两个垂直条件各写成一个含 $|\\underline a|^{2}$、$|\\underline b|^{2}$、$\\underline a\\cdot\\underline b$ 的等式，联立消去 $\\underline a\\cdot\\underline b$ 得长度比，再代回求夹角。(b) 先化简 $f(x)=1+e^{-x}$，反解出 $x$。(c) 写出两个通项系数（$3^{n-2}$、$3^{n-3}$ 会约掉一个 $3$），列出比值方程。",
-      "hintEn": "(a) Each perpendicularity gives an equation in $|\\underline a|^{2}$, $|\\underline b|^{2}$ and $\\underline a\\cdot\\underline b$; eliminate the dot product to get the ratio of lengths, then substitute back for the angle. (b) Simplify $f(x)=1+e^{-x}$ and solve for $x$. (c) Write the two general-term coefficients (the powers $3^{n-2}$ and $3^{n-3}$ leave one factor $3$) and set up the ratio.",
+      "hintEn": "(a) Each perpendicularity gives an equation in $|\\underline a|^{2}$, $|\\underline b|^{2}$ and $\\underline a\\cdot\\underline b$; eliminate the scalar product to get the ratio of lengths, then substitute back for the angle. (b) Simplify $f(x)=1+e^{-x}$ and solve for $x$. (c) Write the two general-term coefficients (the powers $3^{n-2}$ and $3^{n-3}$ leave one factor $3$) and set up the ratio.",
       "solution": [
         {
           "label": "(a) 两个方程",
@@ -1142,7 +1142,7 @@
         {
           "label": "(b)",
           "marks": "5%",
-          "en": "Use De Moivre's Theorem, $(\\cos\\theta+i\\sin\\theta)^{n}=\\cos n\\theta+i\\sin n\\theta$, show that $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$. Hence, use binomial theorem to expand $\\left(z+\\dfrac{1}{z}\\right)^{5}$ and show that $\\cos^{5}\\theta=\\dfrac{1}{16}\\left(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta\\right)$.",
+          "en": "Use De Moivre's theorem, $(\\cos\\theta+i\\sin\\theta)^{n}=\\cos n\\theta+i\\sin n\\theta$, show that $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$. Hence, use binomial theorem to expand $\\left(z+\\dfrac{1}{z}\\right)^{5}$ and show that $\\cos^{5}\\theta=\\dfrac{1}{16}\\left(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta\\right)$.",
           "zh": "用棣莫弗定理 $(\\cos\\theta+i\\sin\\theta)^{n}=\\cos n\\theta+i\\sin n\\theta$ 证明 $z^{n}+\\dfrac{1}{z^{n}}=2\\cos n\\theta$。由此利用二项式定理展开 $\\left(z+\\dfrac{1}{z}\\right)^{5}$，证明 $\\cos^{5}\\theta=\\dfrac{1}{16}\\left(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta\\right)$。"
         }
       ],
@@ -1309,7 +1309,7 @@
         }
       ],
       "hint": "(a) 轴逆时针转 $\\theta$ 时坐标变换是 $x'=x\\cos\\theta+y\\sin\\theta$、$y'=-x\\sin\\theta+y\\cos\\theta$，两式联立（$x'=0$ 定 $\\theta$ 的可能值，$y'=2$ 定取舍）。(b) 渐近线 $y=\\pm\\frac34x$ 说明实轴沿 $y$，$\\frac{a}{b}=\\frac34$；准线 $y=\\frac{a^{2}}{c}=\\frac95$ 与 $c^{2}=a^{2}+b^{2}$ 联立解出 $a$。(c) 先求法线斜率（椭圆 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$ 的法线斜率是 $\\frac{a^{2}y_0}{b^{2}x_0}$），再求 $Q$，最后用中点坐标反解 $\\sin\\theta$、$\\cos\\theta$ 消参。",
-      "hintEn": "(a) For axes rotated anticlockwise through $\\theta$, $x'=x\\cos\\theta+y\\sin\\theta$ and $y'=-x\\sin\\theta+y\\cos\\theta$; use $x'=0$ for the candidate values and $y'=2$ to choose. (b) The asymptotes $y=\\pm\\frac34x$ put the transverse axis along $y$ with $\\frac{a}{b}=\\frac34$; combine the directrix $y=\\frac{a^{2}}{c}=\\frac95$ with $c^{2}=a^{2}+b^{2}$ to find $a$. (c) The normal slope at $(x_0,y_0)$ is $\\frac{a^{2}y_0}{b^{2}x_0}$; find $Q$, then express $\\sin\\theta$, $\\cos\\theta$ in terms of the midpoint and eliminate.",
+      "hintEn": "(a) For axes rotated anticlockwise through $\\theta$, $x'=x\\cos\\theta+y\\sin\\theta$ and $y'=-x\\sin\\theta+y\\cos\\theta$; use $x'=0$ for the candidate values and $y'=2$ to choose. (b) The asymptotes $y=\\pm\\frac34x$ put the transverse axis along $y$ with $\\frac{a}{b}=\\frac34$; combine the directrix $y=\\frac{a^{2}}{c}=\\frac95$ with $c^{2}=a^{2}+b^{2}$ to find $a$. (c) The normal gradient at $(x_0,y_0)$ is $\\frac{a^{2}y_0}{b^{2}x_0}$; find $Q$, then express $\\sin\\theta$, $\\cos\\theta$ in terms of the midpoint and eliminate.",
       "solution": [
         {
           "label": "(a) 变换式",
@@ -1345,7 +1345,7 @@
           "label": "(c) 法线",
           "labelEn": "(c) The normal",
           "text": "椭圆 $\\dfrac{x^{2}}{1}+\\dfrac{y^{2}}{4}=1$，在 $P(\\sin\\theta,2\\cos\\theta)$ 处法线斜率 $=\\dfrac{1\\cdot 2\\cos\\theta}{4\\sin\\theta}=\\dfrac{\\cot\\theta}{2}$。",
-          "textEn": "For the ellipse $\\frac{x^{2}}{1}+\\frac{y^{2}}{4}=1$, the normal at $P(\\sin\\theta,2\\cos\\theta)$ has slope $\\frac{1\\cdot2\\cos\\theta}{4\\sin\\theta}=\\frac{\\cot\\theta}{2}$."
+          "textEn": "For the ellipse $\\frac{x^{2}}{1}+\\frac{y^{2}}{4}=1$, the normal at $P(\\sin\\theta,2\\cos\\theta)$ has gradient $\\frac{1\\cdot2\\cos\\theta}{4\\sin\\theta}=\\frac{\\cot\\theta}{2}$."
         },
         {
           "label": "(c) 求 $Q$",
@@ -1514,7 +1514,7 @@
         {
           "label": "(a)",
           "marks": "5%",
-          "en": "Given that the equation of the curve is $y=\\dfrac{x}{(\\ln x)^{2}}$, where $x>0$. (i) Find $\\dfrac{dy}{dx}$ and $\\dfrac{d^{2}y}{dx^{2}}$. (ii) Find the stationary point and determine the nature of the point. (iii) Find the inflection point.",
+          "en": "Given that the equation of the curve is $y=\\dfrac{x}{(\\ln x)^{2}}$, where $x>0$. (i) Find $\\dfrac{dy}{dx}$ and $\\dfrac{d^{2}y}{dx^{2}}$. (ii) Find the stationary point and determine the nature of the point. (iii) Find the point of inflexion.",
           "zh": "已知曲线 $y=\\dfrac{x}{(\\ln x)^{2}}$（$x>0$）。(i) 求 $\\dfrac{dy}{dx}$ 与 $\\dfrac{d^{2}y}{dx^{2}}$；(ii) 求驻点并判定其性质；(iii) 求拐点。"
         },
         {
@@ -1549,7 +1549,7 @@
           "label": "(a)(iii) 拐点",
           "labelEn": "(a)(iii) Inflection",
           "text": "$y''=0\\Rightarrow\\ln x=3\\Rightarrow x=e^{3}$，$y=\\dfrac{e^{3}}{9}$；$y''$ 在 $x=e^{3}$ 两侧变号，故拐点为 $\\left(e^{3},\\dfrac{e^{3}}{9}\\right)$。",
-          "textEn": "$y''=0$ gives $\\ln x=3$, so $x=e^{3}$ and $y=\\frac{e^{3}}{9}$; $y''$ changes sign there, so the inflection point is $\\left(e^{3},\\frac{e^{3}}{9}\\right)$."
+          "textEn": "$y''=0$ gives $\\ln x=3$, so $x=e^{3}$ and $y=\\frac{e^{3}}{9}$; $y''$ changes sign there, so the point of inflexion is $\\left(e^{3},\\frac{e^{3}}{9}\\right)$."
         },
         {
           "label": "(b) 标准形",

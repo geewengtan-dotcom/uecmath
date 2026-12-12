@@ -298,13 +298,13 @@
    "answer": 1,
    "status": "checked",
    "hint": "$1$ 海里 $=1'$，把 $2700$ 海里换成度数，再看 $A$ 是南纬、$B$ 在正北。",
-   "hintEn": "$1$ nautical mile $=1'$; convert $2700$ nm to degrees, and note that $A$ is in the south while $B$ is due north of it.",
+   "hintEn": "$1$ nautical mile $=1'$; convert $2700$ nautical mile to degrees, and note that $A$ is in the south while $B$ is due north of it.",
    "solution": [
     {
      "label": "换成度数",
      "labelEn": "Convert to degrees",
      "text": "沿经线 $1$ 海里对应 $1$ 分，$2700$ 海里 $=2700'=\\dfrac{2700}{60}^\\circ=45^\\circ$，即 $A$、$B$ 的纬度相差 $45^\\circ$。",
-     "textEn": "Along a meridian $1$ nm corresponds to $1'$, so $2700$ nm $=2700'=\\dfrac{2700}{60}^\\circ=45^\\circ$: the latitudes differ by $45^\\circ$."
+     "textEn": "Along a meridian $1$ nautical mile corresponds to $1'$, so $2700$ nautical mile $=2700'=\\dfrac{2700}{60}^\\circ=45^\\circ$: the latitudes differ by $45^\\circ$."
     },
     {
      "label": "定方向",
@@ -1589,13 +1589,13 @@
      "label": "(b) 总开销",
      "labelEn": "(b) Total",
      "text": "$2019$ 年每月总开销 $=500+125+3500=4125$（RM）。",
-     "textEn": "Monthly total in $2019$ $=500+125+3500=4125$ RM."
+     "textEn": "Monthly total in $2019$ $=500+125+3500=4125$ $"
     },
     {
      "label": "答案汇总",
      "labelEn": "Summary",
      "text": "(a)(i) $1.2$ 个；(ii) $186$ 种；(b) $x=125$、$y=2800$，总额 $4125$ RM。",
-     "textEn": "(a)(i) $1.2$; (ii) $186$ ways; (b) $x=125$, $y=2800$, total $4125$ RM."
+     "textEn": "(a)(i) $1.2$; (ii) $186$ ways; (b) $x=125$, $y=2800$, total $4125$ $"
     }
    ],
    "parts": [
@@ -1675,7 +1675,7 @@
    "zh": "解下列各小题。",
    "status": "checked",
    "hint": "(a) 商法则求导后令分子为 $0$。(b) 令 $u=\\sin x$ 换元。(c) 隐函数求导算出切线斜率，若斜率为「无穷」则切线竖直、法线水平。",
-   "hintEn": "(a) Use the quotient rule and set the numerator to $0$. (b) Substitute $u=\\sin x$. (c) Differentiate implicitly for the tangent slope; if it is infinite the tangent is vertical and the normal horizontal.",
+   "hintEn": "(a) Use the quotient rule and set the numerator to $0$. (b) Substitute $u=\\sin x$. (c) Differentiate implicitly for the tangent gradient; if it is infinite the tangent is vertical and the normal horizontal.",
    "solution": [
     {
      "label": "(a) 求导",
@@ -1711,7 +1711,7 @@
      "label": "(c) 判切线",
      "labelEn": "(c) Identify the tangent",
      "text": "分母为 $0$、分子不为 $0$，切线斜率不存在 $\\Rightarrow$ 切线是竖直线 $x=2$。",
-     "textEn": "The denominator vanishes while the numerator does not, so the tangent slope is undefined: the tangent is the vertical line $x=2$."
+     "textEn": "The denominator vanishes while the numerator does not, so the tangent gradient is undefined: the tangent is the vertical line $x=2$."
     },
     {
      "label": "(c) 法线",
@@ -1748,7 +1748,7 @@
    ],
    "alt": {
     "title": "法线不一定有斜率",
-    "titleEn": "a normal need not have a slope",
+    "titleEn": "a normal need not have a gradient",
     "body": "(c) 一看到 $y'$ 的分母是 $0$，就该想到「切线竖直」这种情形，此时法线是水平的 $y=1$。若硬套 $y-1=-\\dfrac{1}{m}(x-2)$ 会算不下去 —— 这也是本题特意设计的地方。",
     "bodyEn": "In (c), the moment the denominator of $y'$ is $0$ you should think 'vertical tangent', whose normal is the horizontal line $y=1$. Blindly using $y-1=-\\dfrac{1}{m}(x-2)$ leads nowhere — that is exactly what this part is testing."
    }

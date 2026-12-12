@@ -470,11 +470,11 @@
       "answer": 3,
       "status": "checked",
       "hint": "垂直 $\\Leftrightarrow$ 内积为零。展开内积时用到 $\\underline{a}\\cdot\\underline{b}=0$、$\\underline{a}\\cdot\\underline{a}=4$、$\\underline{b}\\cdot\\underline{b}=1$。",
-      "hintEn": "Perpendicular means zero dot product. In the expansion use $\\underline{a}\\cdot\\underline{b}=0$, $\\underline{a}\\cdot\\underline{a}=4$ and $\\underline{b}\\cdot\\underline{b}=1$.",
+      "hintEn": "Perpendicular means zero scalar product. In the expansion use $\\underline{a}\\cdot\\underline{b}=0$, $\\underline{a}\\cdot\\underline{a}=4$ and $\\underline{b}\\cdot\\underline{b}=1$.",
       "solution": [
         {
           "label": "展开内积",
-          "labelEn": "Expand the dot product",
+          "labelEn": "Expand the scalar product",
           "text": "$\\left[\\underline{a}+(k-4)\\underline{b}\\right]\\cdot\\left[\\underline{a}+k\\underline{b}\\right]=|\\underline{a}|^{2}+(2k-4)\\underline{a}\\cdot\\underline{b}+k(k-4)|\\underline{b}|^{2}$。",
           "textEn": "$\\left[\\underline{a}+(k-4)\\underline{b}\\right]\\cdot\\left[\\underline{a}+k\\underline{b}\\right]=|\\underline{a}|^{2}+(2k-4)\\underline{a}\\cdot\\underline{b}+k(k-4)|\\underline{b}|^{2}$."
         },
@@ -1089,7 +1089,7 @@
         },
         {
           "label": "(a)(i) 叉积求面积",
-          "labelEn": "(a)(i) Area by cross product",
+          "labelEn": "(a)(i) Area by vector product",
           "text": "$\\overrightarrow{AC}=(2,3,0)$，$\\overrightarrow{AH}=(0,3,1)$，$\\overrightarrow{AC}\\times\\overrightarrow{AH}=(3\\cdot1-0\\cdot3,\\ 0\\cdot0-2\\cdot1,\\ 2\\cdot3-3\\cdot0)=(3,-2,6)$，模为 $\\sqrt{9+4+36}=7$。故面积 $=\\dfrac12\\times7=\\dfrac72=3.5$。",
           "textEn": "$\\overrightarrow{AC}=(2,3,0)$, $\\overrightarrow{AH}=(0,3,1)$, so $\\overrightarrow{AC}\\times\\overrightarrow{AH}=(3\\cdot1-0\\cdot3,\\ 0\\cdot0-2\\cdot1,\\ 2\\cdot3-3\\cdot0)=(3,-2,6)$ with length $\\sqrt{9+4+36}=7$. Hence the area is $\\frac12\\times7=\\frac72=3.5$."
         },
@@ -1097,7 +1097,7 @@
           "label": "(a)(i) 验算",
           "labelEn": "(a)(i) Check",
           "text": "三边 $AC=\\sqrt{13}$、$AH=\\sqrt{10}$、$CH=\\sqrt{2^{2}+0+1}=\\sqrt5$，由海伦公式亦得 $3.5$，与叉积一致。",
-          "textEn": "The sides are $AC=\\sqrt{13}$, $AH=\\sqrt{10}$ and $CH=\\sqrt{2^{2}+0+1}=\\sqrt5$; Heron's formula also gives $3.5$, agreeing with the cross product."
+          "textEn": "The sides are $AC=\\sqrt{13}$, $AH=\\sqrt{10}$ and $CH=\\sqrt{2^{2}+0+1}=\\sqrt5$; Heron's formula also gives $3.5$, agreeing with the vector product."
         },
         {
           "label": "(a)(ii) 法向量",

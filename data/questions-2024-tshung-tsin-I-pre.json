@@ -491,7 +491,7 @@
    "topicZh": "等比数列",
    "topicEn": "Geometric sequences",
    "zh": "已知一等比数列的第 3 项与第 6 项分别为 $\\dfrac13$ 与 $-\\dfrac{1}{24}$，求首 $n$ 项之和 $S_{n}$。",
-   "en": "Given that the 3rd and 6th terms of a geometric sequence are $\\dfrac13$ and $-\\dfrac{1}{24}$, find the sum of the first $n$ terms, $S_{n}$.",
+   "en": "Given that the 3rd and 6th terms of a geometric progression are $\\dfrac13$ and $-\\dfrac{1}{24}$, find the sum of the first $n$ terms, $S_{n}$.",
    "options": [
     "$\\dfrac83\\left[1-\\left(-\\dfrac12\\right)^{n}\\right]$",
     "$\\dfrac89\\left[1-\\left(-\\dfrac12\\right)^{n}\\right]$",
@@ -626,7 +626,7 @@
      "label": "换算经度差",
      "labelEn": "Convert",
      "text": "纬圈上 1 分经度长 $=\\cos60^{\\circ}=0.5$ 海里，故 1800 海里 $=3600'=60^{\\circ}$。",
-     "textEn": "One minute of longitude $=0.5$ nm, so 1800 nm $=3600'=60^{\\circ}$."
+     "textEn": "One minute of longitude $=0.5$ nautical mile, so 1800 nautical mile $=3600'=60^{\\circ}$."
     },
     {
      "label": "定经度",
@@ -1087,7 +1087,7 @@
      "label": "(b)",
      "marks": "6%",
      "zh": "已知 $a_{1},a_{2},a_{3},\\dots$ 为等比数列，其中第 5 项与第 3 项之差为 15，第 4 项与第 2 项之差为 $-60$。求 $a_{1}+a_{2}+a_{3}+\\dots+a_{19}$。",
-     "en": "Given that $a_{1},a_{2},a_{3},\\dots$ is a geometric sequence in which the difference between the 5th and 3rd terms is 15 and the difference between the 4th and 2nd terms is $-60$, find $a_{1}+a_{2}+a_{3}+\\dots+a_{19}$."
+     "en": "Given that $a_{1},a_{2},a_{3},\\dots$ is a geometric progression in which the difference between the 5th and 3rd terms is 15 and the difference between the 4th and 2nd terms is $-60$, find $a_{1}+a_{2}+a_{3}+\\dots+a_{19}$."
     }
    ]
   },
@@ -1103,13 +1103,13 @@
    "zh": "",
    "en": "",
    "hint": "(a)(i) 先求 $BC$ 的斜率，再求过 $A$ 且与 $BC$ 垂直的直线，与 $BC$ 联立；(ii) 用行列式公式求三角形面积；(b) 设切线为 $y=mx$，令联立后的判别式为 0。",
-   "hintEn": "(a)(i) Get the slope of $BC$, then the perpendicular through $A$; (ii) use the determinant formula for area; (b) put $y=mx$ and set the discriminant to zero.",
+   "hintEn": "(a)(i) Get the gradient of $BC$, then the perpendicular through $A$; (ii) use the determinant formula for area; (b) put $y=mx$ and set the discriminant to zero.",
    "solution": [
     {
      "label": "(a)(i)",
      "labelEn": "(a)(i)",
      "text": "$m_{BC}=\\dfrac{4-1}{2-3}=-3$，$AD$ 的斜率为 $\\dfrac13$：$x-3y+7=0$；$BC$：$3x+y=10$。",
-     "textEn": "$m_{BC}=-3$, so $AD$ has slope $\\dfrac13$: $x-3y+7=0$; and $BC$: $3x+y=10$."
+     "textEn": "$m_{BC}=-3$, so $AD$ has gradient $\\dfrac13$: $x-3y+7=0$; and $BC$: $3x+y=10$."
     },
     {
      "label": "(a)(i) 答案",

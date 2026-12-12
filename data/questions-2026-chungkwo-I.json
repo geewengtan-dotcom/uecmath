@@ -311,7 +311,7 @@
    "topic": "circumradius",
    "topicZh": "外接圆半径",
    "topicEn": "Circumradius",
-   "en": "The sides of a triangle are $4$ cm, $5$ cm and $6$ cm. Find the radius of its circumscribed circle, in cm.",
+   "en": "The sides of a triangle are $4$ cm, $5$ cm and $6$ cm. Find the radius of its circumcircle, in cm.",
    "zh": "三角形的三边为 $4$ cm、$5$ cm 及 $6$ cm，求其外接圆的半径（cm）。",
    "options": [
     "$3.02$",
@@ -705,7 +705,7 @@
     }
    ],
    "hint": "先算 $\\overrightarrow{AB}$ 与 $\\overrightarrow{BC}$：它们成比例，说明 $A$、$B$、$C$ 永远共线，于是「四点共线」只要 $\\overrightarrow{CD}$ 与它们平行。垂直那问用点积为零。",
-   "hintEn": "$\\overrightarrow{AB}$ and $\\overrightarrow{BC}$ are parallel already, so (a) only needs $\\overrightarrow{CD}$ parallel to them; (b) uses a zero dot product.",
+   "hintEn": "$\\overrightarrow{AB}$ and $\\overrightarrow{BC}$ are parallel already, so (a) only needs $\\overrightarrow{CD}$ parallel to them; (b) uses a zero scalar product.",
    "solution": [
     {
      "label": "(a) 方向",
@@ -852,7 +852,7 @@
     }
    ],
    "hint": "(a) 单位向量是 $\\dfrac{\\underline{c}}{|\\underline{c}|}$，其中 $|\\underline{c}|=\\sqrt{89}$；把 $m\\underline{a}+n\\underline{b}$ 的两个分量分别等于它，就有两条方程。(b) 垂直即点积为零，一条方程就够。",
-   "hintEn": "(a) The unit vector is $\\underline{c}/|\\underline{c}|$ with $|\\underline{c}|=\\sqrt{89}$; equate components. (b) Perpendicular means zero dot product.",
+   "hintEn": "(a) The unit vector is $\\underline{c}/|\\underline{c}|$ with $|\\underline{c}|=\\sqrt{89}$; equate components. (b) Perpendicular means zero scalar product.",
    "solution": [
     {
      "label": "(a) 单位向量",

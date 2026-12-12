@@ -294,7 +294,7 @@
    "solution": [
     {
      "label": "叉积",
-     "labelEn": "Cross product",
+     "labelEn": "Vector product",
      "text": "$\\underline d=(2,-1,3)\\times(1,2,-1)=(-5,5,5)$。",
      "textEn": "$\\underline d=(-5,5,5)$."
     },
@@ -335,7 +335,7 @@
     "captionEn": "Original Figure (1)"
    },
    "hint": "建系最省事：以 $A$ 为原点，$AB$、$AD$、$AE$ 分别沿三轴。求出来的是 $AM$ 与平面法向量的夹角余弦，题问的是与平面的夹角，两个角互余。",
-   "hintEn": "Set up coordinates at $A$ along $AB$, $AD$, $AE$. What the dot product gives is the angle with the normal, so the angle with the plane is its complement.",
+   "hintEn": "Set up coordinates at $A$ along $AB$, $AD$, $AE$. What the scalar product gives is the angle with the normal, so the angle with the plane is its complement.",
    "solution": [
     {
      "label": "建系",
@@ -940,7 +940,7 @@
      "label": "(ii)",
      "labelEn": "(ii)",
      "text": "$\\overrightarrow{AD}=(4,-1,-6)$，$\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=0+1+24=25$，$|\\overrightarrow{AD}|=\\sqrt{53}$。标量投影 $\\dfrac{25}{\\sqrt{53}}\\approx3.43$；向量投影 $\\dfrac{25}{53}(4,-1,-6)=\\left(\\dfrac{100}{53},-\\dfrac{25}{53},-\\dfrac{150}{53}\\right)$。",
-     "textEn": "$\\overrightarrow{AD}=(4,-1,-6)$, dot product $25$, $|\\overrightarrow{AD}|=\\sqrt{53}$. Scalar projection $\\dfrac{25}{\\sqrt{53}}$; vector projection $\\dfrac{25}{53}(4,-1,-6)$."
+     "textEn": "$\\overrightarrow{AD}=(4,-1,-6)$, scalar product $25$, $|\\overrightarrow{AD}|=\\sqrt{53}$. Scalar projection $\\dfrac{25}{\\sqrt{53}}$; vector projection $\\dfrac{25}{53}(4,-1,-6)$."
     }
    ]
   },
@@ -1014,7 +1014,7 @@
     }
    ],
    "hint": "(a) 取 $f(x)=\\sqrt x$，$x=36$，$dx=0.2$；凸性看 $f''(x)=-\\dfrac{1}{4}x^{-3/2}<0$，凹向下 ⇒ 切线在曲线上方 ⇒ 高估。(b) 先用 $\\sin 2\\theta=2\\sin\\theta\\cos\\theta$ 把被积函数降次。",
-   "hintEn": "(a) Take $f(x)=\\sqrt x$ at $x=36$ with $dx=0.2$; since $f''<0$ the curve is concave down, so the tangent lies above it — an over-estimate. (b) Collapse the product with $\\sin2\\theta=2\\sin\\theta\\cos\\theta$.",
+   "hintEn": "(a) Take $f(x)=\\sqrt x$ at $x=36$ with $dx=0.2$; since $f''<0$ the curve is concave downwards, so the tangent lies above it — an over-estimate. (b) Collapse the product with $\\sin2\\theta=2\\sin\\theta\\cos\\theta$.",
    "solution": [
     {
      "label": "(a)",

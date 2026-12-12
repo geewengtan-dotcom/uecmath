@@ -641,13 +641,13 @@
    "solution": [
     {
      "label": "斜率 $AC$",
-     "labelEn": "Slope $AC$",
+     "labelEn": "Gradient $AC$",
      "text": "$m_{AC}=\\dfrac{1-7}{1+8}=-\\dfrac23$。",
      "textEn": "$m_{AC}=-\\dfrac23$."
     },
     {
      "label": "$BC$ 相等",
-     "labelEn": "Slope $BC$",
+     "labelEn": "Gradient $BC$",
      "text": "$\\dfrac{p}{-p-1}=-\\dfrac23\\Rightarrow-3p=-2p-2$。",
      "textEn": "$p=2$."
     },
@@ -942,7 +942,7 @@
    "en": "Find the equation of the normal to the curve $x^{2}-xy+y^{2}=7$ at the point $(-2,-3)$.",
    "zh": "试求曲线 $x^{2}-xy+y^{2}=7$ 在点 $(-2,-3)$ 处的法线方程式。",
    "hint": "两边对 $x$ 隐函数求导时，$-xy$ 要用乘积法则；解出 $\\dfrac{dy}{dx}$ 后代点得切线斜率，法线斜率取负倒数。",
-   "hintEn": "Differentiate implicitly — the $-xy$ term needs the product rule. The normal slope is the negative reciprocal of the tangent slope.",
+   "hintEn": "Differentiate implicitly — the $-xy$ term needs the product rule. The normal gradient is the negative reciprocal of the tangent gradient.",
    "solution": [
     {
      "label": "求导",
@@ -954,7 +954,7 @@
      "label": "法线",
      "labelEn": "Normal",
      "text": "法线斜率 $4$：$y+3=4(x+2)$，即 $y=4x+5$。",
-     "textEn": "Normal slope $4$: $y+3=4(x+2)$, i.e. $y=4x+5$."
+     "textEn": "Normal gradient $4$: $y+3=4(x+2)$, i.e. $y=4x+5$."
     }
    ]
   },
@@ -1101,7 +1101,7 @@
     }
    ],
    "hint": "(a)(i) 用 $\\cos\\theta=\\dfrac{\\vec u\\cdot\\vec v}{|\\vec u||\\vec v|}$，注意 $|\\overrightarrow{OQ}|=2\\sqrt5$。(ii) 先算出这个向量，再点乘 $\\overrightarrow{PQ}$ 令其为 $0$。(b) 圆心在 $x$ 轴就设 $(h,0)$，两点到圆心等距列一个方程。",
-   "hintEn": "(a)(i) Use the dot-product formula. (ii) Form the vector, then set its dot product with $\\overrightarrow{PQ}$ to zero. (b) Put the centre at $(h,0)$ and equate the two distances.",
+   "hintEn": "(a)(i) Use the dot-product formula. (ii) Form the vector, then set its scalar product with $\\overrightarrow{PQ}$ to zero. (b) Put the centre at $(h,0)$ and equate the two distances.",
    "solution": [
     {
      "label": "(a)(i)",

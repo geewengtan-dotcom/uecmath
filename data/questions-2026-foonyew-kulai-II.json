@@ -1206,7 +1206,7 @@
         }
       ],
       "hint": "(a) 分部积分做两次：$u=x^2$ 逐步降到常数，每次 $dv$ 都取 $\\cos 2x\\,dx$。(b) 把分母展开成 $x^2-5x+4$，用 $y=u^{-1}$ 的链式法则；二阶导整理后分子只剩 $6(x^2-5x+7)$，判别式小于 0，可见曲线没有拐点。描图先定 $x=1$、$x=4$ 两条竖直渐近线与 $y=0$ 的水平渐近线。",
-      "hintEn": "(a) Integrate by parts twice, letting $u=x^2$ drop to a constant while $dv=\\cos 2x\\,dx$ each time. (b) Expand the denominator to $x^2-5x+4$ and use the chain rule on $y=u^{-1}$; the second derivative simplifies to a numerator $6(x^2-5x+7)$ whose discriminant is negative, so there is no point of inflection. For the sketch, locate the vertical asymptotes $x=1$, $x=4$ and the horizontal one $y=0$ first.",
+      "hintEn": "(a) Integrate by parts twice, letting $u=x^2$ drop to a constant while $dv=\\cos 2x\\,dx$ each time. (b) Expand the denominator to $x^2-5x+4$ and use the chain rule on $y=u^{-1}$; the second derivative simplifies to a numerator $6(x^2-5x+7)$ whose discriminant is negative, so there is no point of inflexion. For the sketch, locate the vertical asymptotes $x=1$, $x=4$ and the horizontal one $y=0$ first.",
       "solution": [
         {
           "label": "(a) 第一次分部",
@@ -1254,7 +1254,7 @@
           "label": "(b)(iv) 描图",
           "labelEn": "(b)(iv) Sketch",
           "text": "先标截距 $\\left(0,\\dfrac14\\right)$ 与另一点 $\\left(5,\\dfrac14\\right)$。三段走势：$x<1$ 时 $y>0$，由 $y\\to0^+$（$x\\to-\\infty$）升到 $+\\infty$（$x\\to1^-$）；$1<x<4$ 时 $y<0$，两端分别趋向 $-\\infty$，中间在 $\\left(\\dfrac52,-\\dfrac49\\right)$ 处取最大（最接近 $x$ 轴）；$x>4$ 时 $y>0$，由 $+\\infty$（$x\\to4^+$）递减到 $0^+$。因此曲线由三支组成，无拐点。",
-          "textEn": "Mark the intercept $\\left(0,\\frac14\\right)$ and the point $\\left(5,\\frac14\\right)$. Three branches: for $x<1$, $y>0$ rising from $0^+$ (as $x\\to-\\infty$) to $+\\infty$ (as $x\\to1^-$); for $1<x<4$, $y<0$ with both ends tending to $-\\infty$ and the highest point $\\left(\\frac52,-\\frac49\\right)$ in the middle; for $x>4$, $y>0$ falling from $+\\infty$ (as $x\\to4^+$) towards $0^+$. The curve therefore has three branches and no point of inflection."
+          "textEn": "Mark the intercept $\\left(0,\\frac14\\right)$ and the point $\\left(5,\\frac14\\right)$. Three branches: for $x<1$, $y>0$ rising from $0^+$ (as $x\\to-\\infty$) to $+\\infty$ (as $x\\to1^-$); for $1<x<4$, $y<0$ with both ends tending to $-\\infty$ and the highest point $\\left(\\frac52,-\\frac49\\right)$ in the middle; for $x>4$, $y>0$ falling from $+\\infty$ (as $x\\to4^+$) towards $0^+$. The curve therefore has three branches and no point of inflexion."
         }
       ]
     }

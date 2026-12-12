@@ -958,13 +958,13 @@
    "en": "The coordinates of $P$ and $Q$ are $(0,k)$ and $(h,0)$ respectively. If the perpendicular bisector of $PQ$ is $x-2y+4=0$, find the possible value(s) of $h$.",
    "zh": "$P$，$Q$ 两点的坐标分别为 $(0,k)$ 及 $(h,0)$。若线段 $PQ$ 的垂直平分线为 $x-2y+4=0$。求 $h$ 的可能值。",
    "hint": "垂直平分线给两个条件：①它过 $PQ$ 中点 $\\left(\\dfrac h2,\\dfrac k2\\right)$；②它的斜率与 $PQ$ 的斜率 $\\left(-\\dfrac kh\\right)$ 互为负倒数。两条方程联立解 $h$、$k$。",
-   "hintEn": "A perpendicular bisector gives two conditions: it passes through the midpoint $\\left(\\dfrac h2,\\dfrac k2\\right)$, and its slope is the negative reciprocal of the slope $-\\dfrac kh$ of $PQ$. Solve the two equations for $h$ and $k$.",
+   "hintEn": "A perpendicular bisector gives two conditions: it passes through the midpoint $\\left(\\dfrac h2,\\dfrac k2\\right)$, and its gradient is the negative reciprocal of the gradient $-\\dfrac kh$ of $PQ$. Solve the two equations for $h$ and $k$.",
    "solution": [
     {
      "label": "斜率条件",
-     "labelEn": "Slope condition",
+     "labelEn": "Gradient condition",
      "text": "$PQ$ 的斜率 $=-\\dfrac kh$，垂直平分线斜率 $=\\dfrac12$，故 $\\left(-\\dfrac kh\\right)\\left(\\dfrac12\\right)=-1\\Rightarrow k=2h$。",
-     "textEn": "The slope of $PQ$ is $-\\dfrac kh$ and the bisector has slope $\\dfrac12$, so $\\left(-\\dfrac kh\\right)\\left(\\dfrac12\\right)=-1$, giving $k=2h$."
+     "textEn": "The gradient of $PQ$ is $-\\dfrac kh$ and the bisector has gradient $\\dfrac12$, so $\\left(-\\dfrac kh\\right)\\left(\\dfrac12\\right)=-1$, giving $k=2h$."
     },
     {
      "label": "中点条件",
@@ -1358,7 +1358,7 @@
      "label": "(a) $M$",
      "labelEn": "(a) $M$",
      "text": "$M$ 是 $AC$ 中点：$\\left(\\dfrac{6+1}{2},\\dfrac{1+3}{2}\\right)=\\left(\\dfrac72,2\\right)$。$AC$ 斜率 $=\\dfrac{3-1}{1-6}=-\\dfrac25$，故 $BD$ 斜率 $=\\dfrac52$。",
-     "textEn": "$M$ is the midpoint of $AC$: $\\left(\\dfrac{6+1}{2},\\dfrac{1+3}{2}\\right)=\\left(\\dfrac72,2\\right)$. The slope of $AC$ is $\\dfrac{3-1}{1-6}=-\\dfrac25$, so the slope of $BD$ is $\\dfrac52$."
+     "textEn": "$M$ is the midpoint of $AC$: $\\left(\\dfrac{6+1}{2},\\dfrac{1+3}{2}\\right)=\\left(\\dfrac72,2\\right)$. The gradient of $AC$ is $\\dfrac{3-1}{1-6}=-\\dfrac25$, so the gradient of $BD$ is $\\dfrac52$."
     },
     {
      "label": "(a) 方程",

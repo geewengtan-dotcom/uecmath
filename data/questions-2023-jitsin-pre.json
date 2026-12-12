@@ -603,7 +603,7 @@
    "answer": 3,
    "status": "checked",
    "hint": "先求切点纵坐标，再求 $y'=-2x+5$ 得切线斜率 $7$，法线斜率是 $-\\dfrac17$。",
-   "hintEn": "Find the point's $y$-value, then $y'=-2x+5$ gives tangent slope $7$, so the normal has slope $-\\dfrac17$.",
+   "hintEn": "Find the point's $y$-value, then $y'=-2x+5$ gives tangent gradient $7$, so the normal has gradient $-\\dfrac17$.",
    "solution": [
     {
      "label": "切点",
@@ -613,9 +613,9 @@
     },
     {
      "label": "斜率",
-     "labelEn": "Slope",
+     "labelEn": "Gradient",
      "text": "$y'=-2x+5$，$y'(-1)=7$，法线斜率 $-\\dfrac17$。",
-     "textEn": "$y'(-1)=7$, so the normal slope is $-\\dfrac17$."
+     "textEn": "$y'(-1)=7$, so the normal gradient is $-\\dfrac17$."
     },
     {
      "label": "答案",
@@ -1060,7 +1060,7 @@
    "zh": "试回答下列各题，各小题各自独立。",
    "en": "Answer the following parts; each part is independent.",
    "hint": "(a) 先求 $f'(x)$ 并因式分解定增减区间；拐点用 $f''(x)=0$ 再加检验 $f''$ 变号。(b) 点 $(1,7)$ 在曲线上、且该处斜率为 $2$，联立两式解 $a,b$。",
-   "hintEn": "(a) Factor $f'(x)$ to get the intervals; the point of inflexion comes from $f''(x)=0$. (b) The point $(1,7)$ lies on the curve and the slope there is $2$ — solve the two equations for $a$ and $b$.",
+   "hintEn": "(a) Factor $f'(x)$ to get the intervals; the point of inflexion comes from $f''(x)=0$. (b) The point $(1,7)$ lies on the curve and the gradient there is $2$ — solve the two equations for $a$ and $b$.",
    "solution": [
     {
      "label": "(a)(i)",
@@ -1098,7 +1098,7 @@
      "label": "(b)",
      "marks": "5%",
      "zh": "已知曲线 $y=\\dfrac{a}{x}+bx^{2}$ 在点 $(1,7)$ 的斜率为 $2$，求 $a$ 与 $b$ 的值。",
-     "en": "The curve $y=\\dfrac ax+bx^{2}$ has slope $2$ at the point $(1,7)$. Find $a$ and $b$."
+     "en": "The curve $y=\\dfrac ax+bx^{2}$ has gradient $2$ at the point $(1,7)$. Find $a$ and $b$."
     }
    ]
   },

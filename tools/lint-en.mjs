@@ -9,6 +9,7 @@ const SCHOOLS = JSON.parse(fs.readFileSync(path.join(ROOT, "data/schools.json"),
 const PAPERS = JSON.parse(fs.readFileSync(path.join(ROOT, "data/papers.json"), "utf8"));
 
 const CJK = /[\u3400-\u9fff\u3000-\u303f\uff00-\uffef]/;
+const escapeReLint = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const CJK_LETTER = /[\u3400-\u9fff]/;
 const FULLWIDTH_PUNCT = /[\u3000-\u303f\uff00-\uffef]/;
 
@@ -32,6 +33,34 @@ const engText = (o) => {
   if (typeof o === "string") return o;
   if (o && typeof o === "object") return o.en || "";
   return "";
+};
+
+// 本卷 A 类里各单位的写法，决定 C 类允许哪个
+let CUR_UNITS = [];
+const unitChoiceFor = (questions) => {
+  const aText = [];
+  for (const q of questions) {
+    if (q.en) aText.push(q.en);
+    (q.options || []).forEach((o) => typeof o === "string" && aText.push(o));
+    (q.parts || []).forEach((pt) => pt.en && aText.push(pt.en));
+  }
+  const blob = aText.join(" \n ");
+  const out = [];
+  for (const u of GLOSS.units.watch) {
+    const score = (v) => {
+      const re = new RegExp("(?<![A-Za-z])" + v.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![A-Za-z])", "g");
+      return (blob.match(re) || []).length;
+    };
+    let best = null;
+    for (const v of u.variants) {
+      const n = score(v);
+      if (n > 0 && (!best || n > best.n)) best = { v, n };
+    }
+    const cScore = score(u.canonical);
+    if (best && cScore >= best.n) out.push({ canonical: u.canonical, variants: u.variants });
+    else if (best) out.push({ canonical: best.v, variants: u.variants });
+  }
+  return out;
 };
 
 function checkText(slug, qno, field, raw, { isHint = false, isLabel = false, checkEnd = false } = {}) {
@@ -58,23 +87,30 @@ function checkText(slug, qno, field, raw, { isHint = false, isLabel = false, che
     if (new RegExp("\\b" + b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i").test(plain))
       push(slug, qno, field, "R4-figure", "med", `写成 “${b}”，应为 Figure 1`, plain);
   }
-  for (const u of GLOSS.units.watch) {
+  // R4 单位：只看本卷 A 类（题干/选项/子题）定下的写法，C 类偏离才算
+  for (const u of CUR_UNITS) {
     for (const v of u.variants) {
+      if (v === u.canonical) continue;
       const re = new RegExp("(?<![A-Za-z])" + v.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-      if (re.test(plain)) push(slug, qno, field, "R4-unit", "med", `${v} 与 ${u.canonical} 混用（需先定口径）`, plain);
+      if (re.test(plain)) push(slug, qno, field, "R4-unit", "med", `本卷原卷写 ${u.canonical}，此处写 ${v}`, plain);
     }
   }
   // R5 结尾标点（解答步骤标签是名词短语，不要求句号）
   if (checkEnd && !isLabel) {
     const t = raw.trim();
-    const okEnd = /[.?!)：:。]$/.test(t) || /\$$/.test(t) || /”$|"$/.test(t);
+    const okEnd = /[.?!)：:。]$/.test(t) || /\$$/.test(t) || /”$|"$/.test(t) || /[①②③④⑤⑥⑦⑧⑨✓]$/.test(t);
     if (!okEnd) push(slug, qno, field, "R5-ending", "low", isHint ? "提示结尾缺句号" : "结尾缺标点", t);
   }
-  // R6 术语变体
+  // R6 术语变体（固定搭配里的词不算，如 point-slope form）
+  const PROTECT = ["point-slope", "slope-intercept", "slope field", "slope fields"];
+  let plainForTerm = plain;
+  PROTECT.forEach((w) => {
+    plainForTerm = plainForTerm.replace(new RegExp(escapeReLint(w), "gi"), "§");
+  });
   for (const term of GLOSS.terms) {
     for (const bad of term.avoid) {
-      const re = new RegExp("\\b" + bad.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i");
-      if (re.test(plain)) push(slug, qno, field, "R6-term", "med", `${bad} → ${term.en}（${term.zh}）`, plain);
+      const re = new RegExp("\\b" + escapeReLint(bad) + "\\b", term.caseSensitive ? "" : "i");
+      if (re.test(plainForTerm)) push(slug, qno, field, "R6-term", "med", `${bad} → ${term.en}（${term.zh}）`, plain);
     }
   }
 }
@@ -96,6 +132,7 @@ const files = fs
 for (const f of files) {
   const data = JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8"));
   const slug = data.paper?.slug || f.replace(/^questions-|\.json$/g, "");
+  CUR_UNITS = unitChoiceFor(data.questions || []);
   for (const q of data.questions || []) {
     const id = q.label || `Q${q.no}`;
     checkText(slug, id, "stem.en", q.en);

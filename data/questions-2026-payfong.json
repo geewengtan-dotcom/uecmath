@@ -915,7 +915,7 @@
    "topic": "solid-geometry",
    "topicZh": "立体几何",
    "topicEn": "Solid geometry",
-   "en": "In Fig. 1, $VABCD$ is a right pyramid. $O$ is the centre of the square $ABCD$ with side-length of $4$, and all four slant faces are equilateral triangles.",
+   "en": "In Figure 1, $VABCD$ is a right pyramid. $O$ is the centre of the square $ABCD$ with side-length of $4$, and all four slant faces are equilateral triangles.",
    "zh": "如图 1，$VABCD$ 是正四棱锥。$O$ 是正方形 $ABCD$ 的中心，边长为 $4$，四个侧面都是等边三角形。",
    "status": "checked",
    "parts": [
@@ -956,7 +956,7 @@
    "figure": {
     "src": "fig-q2-1.svg",
     "alt": "正四棱锥 VABCD，底面正方形，O 为中心",
-    "caption": "题图 Fig. 1 · 原卷 p.4",
+    "caption": "图 1 · 原卷 p.4",
     "captionEn": "Figure 1 · original p.4"
    },
    "hintEn": "Every slant face is an equilateral triangle of side $4$, so the slant edge $VA=4$. Start from half the base diagonal; for (b) look for a segment perpendicular to the common line $AB$ of the two planes and draw it."
@@ -1538,7 +1538,7 @@
     {
      "label": "(b)",
      "marks": "5%",
-     "en": "The shaded region in Fig. 3 is bounded by the curve $y^{2}=2x$ and the line $x-y=4$. Find the volume of the solid generated when the region rotates about the $y$-axis through $360^{\\circ}$.",
+     "en": "The shaded region in Figure 3 is bounded by the curve $y^{2}=2x$ and the line $x-y=4$. Find the volume of the solid generated when the region rotates about the $y$-axis through $360^{\\circ}$.",
      "zh": "图 3 中阴影区域由曲线 $y^{2}=2x$ 与直线 $x-y=4$ 围成。求该区域绕 $y$ 轴旋转 $360^{\\circ}$ 所生成的立体体积。"
     }
    ],
@@ -1578,7 +1578,7 @@
    "figure": {
     "src": "fig-q12-3.svg",
     "alt": "阴影区域由 y²=2x 与 x−y=4 围成",
-    "caption": "题图 Fig. 3 · 原卷 p.5",
+    "caption": "图 3 · 原卷 p.5",
     "captionEn": "Figure 3 · original p.5"
    },
    "hintEn": "(a) The question is set up for you: the derivative of the given function already contains $\\dfrac{\\ln x+1}{(x\\ln x)^{2}}$, so the integral is $-\\dfrac12$ times the difference of the function at the two limits. (b) For rotation about the $y$-axis, write both curves as $x=f(y)$, integrate along $y$, and use $\\pi$ times the difference of squares 'right minus left'."

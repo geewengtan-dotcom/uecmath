@@ -32,7 +32,7 @@
    "answer": 1,
    "status": "checked",
    "hint": "这是等差数列：首项 $a=1$，公差 $d=2$，通项 $T_n=a+(n-1)d$。把 $81$ 代进去解 $n$。",
-   "hintEn": "It is an arithmetic sequence with first term $a=1$ and common difference $d=2$, so $T_n=a+(n-1)d$. Put $81$ in and solve for $n$.",
+   "hintEn": "It is an arithmetic progression with first term $a=1$ and common difference $d=2$, so $T_n=a+(n-1)d$. Put $81$ in and solve for $n$.",
    "solution": [
     {
      "label": "通项",
@@ -643,7 +643,7 @@
    "topicZh": "隐函数求导",
    "topicEn": "Implicit differentiation",
    "zh": "求曲线 $x^{2}-5xy+6y^{3}=0$ 在点 $(2,1)$ 的切线斜率。",
-   "en": "Find the slope of the tangent to the curve $x^{2}-5xy+6y^{3}=0$ at the point $(2,1)$.",
+   "en": "Find the gradient of the tangent to the curve $x^{2}-5xy+6y^{3}=0$ at the point $(2,1)$.",
    "options": [
     {
      "zh": "$-\\dfrac12$",
@@ -1186,7 +1186,7 @@
    "solution": [
     {
      "label": "(I) 斜率",
-     "labelEn": "(I) Slope",
+     "labelEn": "(I) Gradient",
      "text": "$m_{AC}=\\dfrac{-4-(-8)}{1-0}=4$，故直线为 $y=4x-8$。",
      "textEn": "$m_{AC}=\\dfrac{-4-(-8)}{1-0}=4$, so the line is $y=4x-8$."
     },
@@ -1691,7 +1691,7 @@
    "zh": "本题有 (a)、(b)、(c) 三个小题，彼此独立。",
    "en": "Parts (a), (b) and (c) are independent.",
    "hint": "(a) 隐函数求导后代入点；(b) 先展开再求导，$f'=0$ 找极值、$f''=0$ 找拐点；(c) 球面积 $A=4\\pi r^{2}$，对 $t$ 求导。",
-   "hintEn": "(a) Differentiate implicitly and substitute the point; (b) expand first, then use $f'=0$ for extrema and $f''=0$ for the inflection point; (c) $A=4\\pi r^{2}$, differentiate with respect to $t$.",
+   "hintEn": "(a) Differentiate implicitly and substitute the point; (b) expand first, then use $f'=0$ for extrema and $f''=0$ for the point of inflexion; (c) $A=4\\pi r^{2}$, differentiate with respect to $t$.",
    "solution": [
     {
      "label": "(a) 求导",
@@ -1721,7 +1721,7 @@
      "label": "(b) 凸向与拐点",
      "labelEn": "(b) Concavity and inflection",
      "text": "$x<4$ 时 $f''<0$（向下凹），$x>4$ 时 $f''>0$（向上凹）；拐点 $x=4$，$f(4)=64$，即 $(4,64)$。",
-     "textEn": "For $x<4$, $f''<0$ (concave down); for $x>4$, $f''>0$ (concave up); the inflection point is $(4,64)$ since $f(4)=64$."
+     "textEn": "For $x<4$, $f''<0$ (concave downwards); for $x>4$, $f''>0$ (concave upwards); the point of inflexion is $(4,64)$ since $f(4)=64$."
     },
     {
      "label": "(c) 变率",
@@ -1742,7 +1742,7 @@
      "label": "(b)",
      "marks": "3%",
      "zh": "试求函数 $f(x)=x(12-2x)^{2}$ 的极值、凸向区间及拐点坐标。",
-     "en": "For $f(x)=x(12-2x)^{2}$, find the extrema, the intervals of concavity and the coordinates of the inflection point."
+     "en": "For $f(x)=x(12-2x)^{2}$, find the extrema, the intervals of concavity and the coordinates of the point of inflexion."
     },
     {
      "label": "(c)",

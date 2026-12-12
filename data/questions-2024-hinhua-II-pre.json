@@ -234,7 +234,7 @@
    "topic": "geometric-sum-ap",
    "topicZh": "等比数列求和与等差条件",
    "topicEn": "Geometric sums forming an AP",
-   "en": "$S_{n}$ is the sum of the first $n$ terms of a geometric sequence, and $S_{3},S_{9},S_{6}$ form an arithmetic sequence. Find the common ratio.",
+   "en": "$S_{n}$ is the sum of the first $n$ terms of a geometric progression, and $S_{3},S_{9},S_{6}$ form an arithmetic progression. Find the common ratio.",
    "zh": "已知 $S_{n}$ 是等比数列的前 $n$ 项之和，且 $S_{3},S_{9},S_{6}$ 为等差数列，求等比数列的公比。",
    "options": [
     "$-\\dfrac12$",
@@ -697,7 +697,7 @@
      "label": "C、D",
      "labelEn": "C and D",
      "text": "C 在 $x=-2$ 不可导（尖点），其余处导数为 $\\pm1$；D 的 $f'(x)=3x^{2}+5\\ne0$。",
-     "textEn": "C has a corner at $x=-2$ and slope $\\pm1$ elsewhere; D has $f'(x)=3x^{2}+5\\ne0$."
+     "textEn": "C has a corner at $x=-2$ and gradient $\\pm1$ elsewhere; D has $f'(x)=3x^{2}+5\\ne0$."
     },
     {
      "label": "答案",
@@ -1067,7 +1067,7 @@
     {
      "label": "(c)",
      "marks": "4%",
-     "en": "The interior angles of a convex $n$-gon form an arithmetic sequence whose smallest angle is $120^{\\circ}$ and common difference $5^{\\circ}$. Find $n$.",
+     "en": "The interior angles of a convex $n$-gon form an arithmetic progression whose smallest angle is $120^{\\circ}$ and common difference $5^{\\circ}$. Find $n$.",
      "zh": "一凸 $n$ 边形的内角成等差数列，其中最小内角为 $120^{\\circ}$，公差为 $5^{\\circ}$，求 $n$ 的值。"
     }
    ],
@@ -1287,7 +1287,7 @@
     }
    ],
    "hint": "(a) 等边三角形边长 $4$ 即 $2c=4$，另两边也是 $4$，所以 $a=2b$ 之类的关系要靠 $|AF_{1}|=4$ 与 $c=2$ 联立：$a^{2}=b^{2}+c^{2}$。(b)(i) 渐近线 $y=\\pm\\frac x2$ 说明方程形如 $x^{2}-4y^{2}=k$，代点定 $k$。(ii) 切线平行 $2x+y=5$ 即斜率 $-2$，设 $y=-2x+c$ 代入，用判别式为零定 $c$。",
-   "hintEn": "(a) The equilateral triangle has side $4$, so $2c=4$; combine $|AF_1|=4$ with $a^{2}=b^{2}+c^{2}$. (b)(i) Asymptotes $y=\\pm\\frac x2$ mean the curve is $x^{2}-4y^{2}=k$; fix $k$ with the given point. (ii) The tangent has slope $-2$; put $y=-2x+c$ into the hyperbola and set the discriminant to zero.",
+   "hintEn": "(a) The equilateral triangle has side $4$, so $2c=4$; combine $|AF_1|=4$ with $a^{2}=b^{2}+c^{2}$. (b)(i) Asymptotes $y=\\pm\\frac x2$ mean the curve is $x^{2}-4y^{2}=k$; fix $k$ with the given point. (ii) The tangent has gradient $-2$; put $y=-2x+c$ into the hyperbola and set the discriminant to zero.",
    "solution": [
     {
      "label": "(a) 定 c",

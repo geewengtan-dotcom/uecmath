@@ -163,7 +163,7 @@
    "topicZh": "棱锥的坡度",
    "topicEn": "Slope of a pyramid face",
    "zh": "胡夫金字塔是底面为正方形的棱锥体，其高为 $146.59$ 米，底面边长为 $230.37$ 米，求其坡度（侧面与底面的夹角）。",
-   "en": "The Great Pyramid of Khufu is a pyramid with a square base, height $146.59$ m and base side $230.37$ m. Find the slope of its faces (the angle between a lateral face and the base).",
+   "en": "The Great Pyramid of Khufu is a pyramid with a square base, height $146.59$ m and base side $230.37$ m. Find the gradient of its faces (the angle between a lateral face and the base).",
    "options": [
     {
      "zh": "$41^{\\circ}59^{\\prime}$",
@@ -185,7 +185,7 @@
    "answer": 3,
    "status": "checked",
    "hint": "坡度角的正切等于「高 ÷ 底边之半」，因为斜高在底面的投影是底边中点到中心的那一段。",
-   "hintEn": "The tangent of the slope equals height divided by half the base side, since the projection of the slant height is the segment from an edge midpoint to the centre.",
+   "hintEn": "The tangent of the gradient equals height divided by half the base side, since the projection of the slant height is the segment from an edge midpoint to the centre.",
    "solution": [
     {
      "label": "取直角三角形",
@@ -230,11 +230,11 @@
    "answer": 3,
    "status": "checked",
    "hint": "$\\cos A=\\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AB}||\\overrightarrow{AC}|}$，注意点积为负说明是钝角。",
-   "hintEn": "Use $\\cos A=\\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AB}||\\overrightarrow{AC}|}$; a negative dot product means an obtuse angle.",
+   "hintEn": "Use $\\cos A=\\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AB}||\\overrightarrow{AC}|}$; a negative scalar product means an obtuse angle.",
    "solution": [
     {
      "label": "点积与模",
-     "labelEn": "Dot product and lengths",
+     "labelEn": "Scalar product and lengths",
      "text": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=4(-6)+(-3)(-1)=-21$，$|\\overrightarrow{AB}|=5$，$|\\overrightarrow{AC}|=\\sqrt{37}$。",
      "textEn": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=4(-6)+(-3)(-1)=-21$, $|\\overrightarrow{AB}|=5$, $|\\overrightarrow{AC}|=\\sqrt{37}$."
     },
@@ -524,13 +524,13 @@
    "answer": 3,
    "status": "checked",
    "hint": "渐近线的斜率给出 $\\dfrac{b}{a}$，再用 $e=\\sqrt{1+\\dfrac{b^{2}}{a^{2}}}$。",
-   "hintEn": "The slope of the asymptotes gives $\\dfrac{b}{a}$; then use $e=\\sqrt{1+\\dfrac{b^{2}}{a^{2}}}$.",
+   "hintEn": "The gradient of the asymptotes gives $\\dfrac{b}{a}$; then use $e=\\sqrt{1+\\dfrac{b^{2}}{a^{2}}}$.",
    "solution": [
     {
      "label": "斜率",
-     "labelEn": "Slope",
+     "labelEn": "Gradient",
      "text": "渐近线 $4x-3y+c_{1}=0$ 的斜率为 $\\dfrac{4}{3}$，即 $\\dfrac{b}{a}=\\dfrac{4}{3}$。",
-     "textEn": "The asymptote $4x-3y+c_{1}=0$ has slope $\\dfrac{4}{3}$, so $\\dfrac{b}{a}=\\dfrac{4}{3}$."
+     "textEn": "The asymptote $4x-3y+c_{1}=0$ has gradient $\\dfrac{4}{3}$, so $\\dfrac{b}{a}=\\dfrac{4}{3}$."
     },
     {
      "label": "离心率",
@@ -614,11 +614,11 @@
    "answer": 2,
    "status": "checked",
    "hint": "用 $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$ 求斜率，再代点斜式。",
-   "hintEn": "Use $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$ for the slope, then the point-slope form.",
+   "hintEn": "Use $\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$ for the gradient, then the point-slope form.",
    "solution": [
     {
      "label": "点与斜率",
-     "labelEn": "Point and slope",
+     "labelEn": "Point and gradient",
      "text": "$\\theta=\\dfrac{\\pi}{4}$ 时 $x=\\dfrac{1}{2}$，$y=3(1)-2=1$。$\\dfrac{dy}{d\\theta}=3\\sec^{2}\\theta$，$\\dfrac{dx}{d\\theta}=-2\\sin\\theta\\cos\\theta$，故 $\\dfrac{dy}{dx}=\\dfrac{3\\sec^{2}\\theta}{-2\\sin\\theta\\cos\\theta}\\Big|_{\\theta=\\pi/4}=\\dfrac{6}{-1}=-6$。",
      "textEn": "At $\\theta=\\dfrac{\\pi}{4}$, $x=\\dfrac{1}{2}$ and $y=1$. $\\dfrac{dy}{d\\theta}=3\\sec^{2}\\theta$, $\\dfrac{dx}{d\\theta}=-2\\sin\\theta\\cos\\theta$, so $\\dfrac{dy}{dx}=\\dfrac{6}{-1}=-6$."
     },
@@ -1489,9 +1489,9 @@
     },
     {
      "label": "(b) 切点与斜率",
-     "labelEn": "(b) Point and slope",
+     "labelEn": "(b) Point and gradient",
      "text": "$xy=4$ 上切点设为 $\\left(2t,\\dfrac{2}{t}\\right)$，$\\dfrac{dy}{dx}=-\\dfrac{4}{x^{2}}=-\\dfrac{1}{t^{2}}$，故法线斜率为 $t^{2}$。",
-     "textEn": "Write the tangent point as $\\left(2t,\\dfrac{2}{t}\\right)$; $\\dfrac{dy}{dx}=-\\dfrac{4}{x^{2}}=-\\dfrac{1}{t^{2}}$, so the normal has slope $t^{2}$."
+     "textEn": "Write the tangent point as $\\left(2t,\\dfrac{2}{t}\\right)$; $\\dfrac{dy}{dx}=-\\dfrac{4}{x^{2}}=-\\dfrac{1}{t^{2}}$, so the normal has gradient $t^{2}$."
     },
     {
      "label": "(b) 法线",
@@ -1503,7 +1503,7 @@
      "label": "(b) 结论",
      "labelEn": "(b) Conclusion",
      "text": "两种情形斜率都是 $1$，法线方程为 $y-4=1\\cdot(x-4)$，即 $y=x$。",
-     "textEn": "Both give slope $1$, so the normal is $y-4=1\\cdot(x-4)$, i.e. $y=x$."
+     "textEn": "Both give gradient $1$, so the normal is $y-4=1\\cdot(x-4)$, i.e. $y=x$."
     }
    ],
    "status": "checked",
@@ -1790,7 +1790,7 @@
    "zh": "(a)、(b) 两小题相互独立。",
    "en": "Parts (a) and (b) are independent.",
    "hint": "(a) 用商的法则求 $y'$、$y''$，令 $y''=0$ 找拐点，再比较分子分母次数找渐近线。(b) 绕 $y=-2$ 旋转用垫圈法：外半径 $\\sin\\dfrac{x}{2}+2$，内半径 $2$。",
-   "hintEn": "(a) Use the quotient rule for $y'$ and $y''$, solve $y''=0$ for the inflection point and compare degrees for the asymptotes. (b) Washers about $y=-2$: outer radius $\\sin\\dfrac{x}{2}+2$, inner radius $2$.",
+   "hintEn": "(a) Use the quotient rule for $y'$ and $y''$, solve $y''=0$ for the point of inflexion and compare degrees for the asymptotes. (b) Washers about $y=-2$: outer radius $\\sin\\dfrac{x}{2}+2$, inner radius $2$.",
    "solution": [
     {
      "label": "(a) 一阶导",
@@ -1808,7 +1808,7 @@
      "label": "(a) 结论",
      "labelEn": "(a) Conclusion",
      "text": "$y''$ 在 $x=-2$ 两侧变号，故拐点为 $\\left(-2,-\\dfrac{1}{9}\\right)$；$x=4$ 为垂直渐近线，$x\\to\\pm\\infty$ 时 $y\\to0$，故 $y=0$ 为水平渐近线。",
-     "textEn": "$y''$ changes sign at $x=-2$, so the inflection point is $\\left(-2,-\\dfrac{1}{9}\\right)$; $x=4$ is a vertical asymptote and $y\\to0$ as $x\\to\\pm\\infty$, so $y=0$ is horizontal."
+     "textEn": "$y''$ changes sign at $x=-2$, so the point of inflexion is $\\left(-2,-\\dfrac{1}{9}\\right)$; $x=4$ is a vertical asymptote and $y\\to0$ as $x\\to\\pm\\infty$, so $y=0$ is horizontal."
     },
     {
      "label": "(b) 垫圈",
@@ -1835,7 +1835,7 @@
      "label": "(a)",
      "marks": "5%",
      "zh": "求曲线 $y=\\dfrac{x-2}{(x-4)^{2}}$ 的拐点和渐近线。",
-     "en": "Find the point of inflection and the asymptotes of $y=\\dfrac{x-2}{(x-4)^{2}}$."
+     "en": "Find the point of inflexion and the asymptotes of $y=\\dfrac{x-2}{(x-4)^{2}}$."
     },
     {
      "label": "(b)",

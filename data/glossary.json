@@ -69,7 +69,7 @@
     { "zh": "模", "en": "modulus", "avoid": [] },
     { "zh": "辐角", "en": "argument", "avoid": [] },
     { "zh": "极式", "en": "polar form", "avoid": [] },
-    { "zh": "棣美弗定理", "en": "de Moivre's theorem", "avoid": ["De Moivre", "de Moivres"] },
+    { "zh": "棣美弗定理", "en": "de Moivre's theorem", "avoid": ["De Moivre's Theorem", "de Moivres theorem"], "caseSensitive": true },
     { "zh": "单位根", "en": "roots of unity", "avoid": [] },
     { "zh": "纯量积", "en": "scalar product", "avoid": ["dot product"] },
     { "zh": "向量积", "en": "vector product", "avoid": ["cross product"] },

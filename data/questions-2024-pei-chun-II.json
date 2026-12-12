@@ -330,7 +330,7 @@
     },
     {
      "label": "点积",
-     "labelEn": "Dot product",
+     "labelEn": "Scalar product",
      "text": "$84=25+49+2\\mathbf{u}\\cdot\\mathbf{v}\\Rightarrow\\mathbf{u}\\cdot\\mathbf{v}=5$。",
      "textEn": "$84=25+49+2\\mathbf{u}\\cdot\\mathbf{v}\\Rightarrow\\mathbf{u}\\cdot\\mathbf{v}=5$."
     },
@@ -997,7 +997,7 @@
     },
     {
      "label": "(a)(i) 叉积",
-     "labelEn": "(a)(i) Cross product",
+     "labelEn": "(a)(i) Vector product",
      "text": "$\\overrightarrow{AH}\\times\\overrightarrow{AC}=(-6,8,-12)$，$|\\cdot|=\\sqrt{36+64+144}=2\\sqrt{61}$。",
      "textEn": "$\\overrightarrow{AH}\\times\\overrightarrow{AC}=(-6,8,-12)$, whose length is $2\\sqrt{61}$."
     },
@@ -1546,7 +1546,7 @@
      "label": "(b) 法线",
      "labelEn": "(b) Normal",
      "text": "$x^{2}=4y$ 上点 $(2t,t^{2})$ 处切线斜率 $t$，法线为 $y-t^{2}=-\\dfrac{1}{t}(x-2t)$，即 $x+ty=t^{3}+2t$。",
-     "textEn": "At $(2t,t^{2})$ the tangent has slope $t$, so the normal is $x+ty=t^{3}+2t$."
+     "textEn": "At $(2t,t^{2})$ the tangent has gradient $t$, so the normal is $x+ty=t^{3}+2t$."
     },
     {
      "label": "(b) 过 $P$",

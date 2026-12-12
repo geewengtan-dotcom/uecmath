@@ -319,7 +319,7 @@
    "topicZh": "等比数列求和",
    "topicEn": "Sums of geometric sequences",
    "zh": "已知一个等比数列的前三项为 $a$，$2a$，$4a$（$a\\ne0$），求该数列的第 11 项起直至第 20 项的总和。",
-   "en": "The first three terms of a geometric sequence are $a$, $2a$, $4a$ ($a\\ne0$). Find the sum from the 11th term to the 20th term.",
+   "en": "The first three terms of a geometric progression are $a$, $2a$, $4a$ ($a\\ne0$). Find the sum from the 11th term to the 20th term.",
    "options": [
     "$2^{9}(2^{9}-1)a$",
     "$2^{10}(2^{9}-1)a$",
@@ -408,7 +408,7 @@
    ],
    "answer": 0,
    "hint": "经北极的航线长 $=(90^{\\circ}-70^{\\circ})+(90^{\\circ}-30^{\\circ})$ 度，每度 60 海里。",
-   "hintEn": "Length $=(20^{\\circ}+60^{\\circ})\\times60$ nm.",
+   "hintEn": "Length $=(20^{\\circ}+60^{\\circ})\\times60$ nautical mile.",
    "solution": [
     {
      "label": "求纬度差",
@@ -488,7 +488,7 @@
      "label": "过两点",
      "labelEn": "Through two points",
      "text": "斜率 $\\dfrac{3-(-3)}{5-2}=2$，$y-3=2(x-5)$。",
-     "textEn": "Slope $2$, so $y-3=2(x-5)$."
+     "textEn": "Gradient $2$, so $y-3=2(x-5)$."
     },
     {
      "label": "答案",
@@ -803,7 +803,7 @@
      "label": "求夹角",
      "labelEn": "Find the angle",
      "text": "点积 $=100+0-100=0$，故两向量垂直。",
-     "textEn": "The dot product is $100-100=0$, so the vectors are perpendicular."
+     "textEn": "The scalar product is $100-100=0$, so the vectors are perpendicular."
     },
     {
      "label": "答案",
@@ -1142,7 +1142,7 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "已知一等差数列的首 $n$ 项之和 $S_{n}=24n-2n^{2}$，求该数列的第一个负值项。",
-     "en": "An arithmetic sequence has $S_{n}=24n-2n^{2}$. Find its first negative term."
+     "en": "An arithmetic progression has $S_{n}=24n-2n^{2}$. Find its first negative term."
     },
     {
      "label": "(b)",
