@@ -142,6 +142,13 @@ a{color:inherit;text-decoration:none}
 .howto b{font-family:var(--mono);font-weight:400;color:var(--accent);margin-right:4px}
 .howto span{display:inline-flex;align-items:center;gap:2px}
 .howto span+span::before{content:"·";margin:0 10px 0 0;color:var(--line-strong)}
+.badge.flag{color:var(--warn);background:var(--warn-soft,#fbf1e6);border-color:var(--warn-line,#e6cfb4)}
+.fold.issue{margin-top:6px}
+.fold.issue .fico{color:var(--warn);background:var(--warn-soft,#fbf1e6);border-color:var(--warn-line,#e6cfb4)}
+.fold.issue .ftitle{color:var(--warn)}
+.fold.issue .fold-body{color:var(--body);font-size:13.5px}
+.issue{font-size:13.5px;line-height:1.7;color:var(--body);border-left:2px solid var(--warn-line,#e6cfb4);padding:2px 0 2px 10px;margin:8px 0 0}
+.qflag{font-family:var(--mono);font-size:10.5px;color:var(--warn);border:1px solid var(--warn-line,#e6cfb4);border-radius:999px;padding:1px 6px;margin-left:6px;white-space:nowrap}
 .paperfold{border:1px solid var(--line);border-radius:10px;background:var(--surface);margin:40px 0 0;overflow:hidden}
 .paperfold>summary{list-style:none;cursor:pointer;padding:18px 20px;margin:0;position:relative}
 .paperfold>summary::-webkit-details-marker{display:none}
@@ -447,7 +454,7 @@ const FONTLINK = `<link rel="preconnect" href="https://fonts.googleapis.com"><li
 
 const indexHtml = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>uecmath · UEC 高级数学按章节复习</title>
+<title>uecmath · UEC Advanced Maths by topic</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
 <body data-lang="en">
@@ -586,7 +593,9 @@ const qcard = (q, p) => {
               ${s.label ? biSpan("slabel", s.label, s.labelEn || "") : ""}
               <div class="stext">${biText(s.text, s.textEn)}</div>
             </div>`).join("");
-  const badge = q.status === "checked"
+  const badge = q.issue
+    ? `<span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>`
+    : q.status === "checked"
     ? `<span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>`
     : `<span class="badge wait" data-zh="待核对" data-en="Needs review">待核对</span>`;
   return `
@@ -604,7 +613,10 @@ const qcard = (q, p) => {
         <div class="qbody">
           ${q.en ? `<p class="stem" data-lang="en">${renderText(q.en)}</p>
           <p class="stem" data-lang="zh">${renderText(q.zh || q.en)}</p>` : ""}
-          ${q.issue ? `<p class="issue">${biText(q.issue, q.issueEn)}</p>` : ""}
+          ${q.issue ? `<details class="fold issue">
+            <summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span><span class="fchev"></span></summary>
+            <div class="fold-body">${biText(q.issue, q.issueEn)}</div>
+          </details>` : ""}
           ${table}${parts}
           ${q.options ? `<ol class="opts">${opts}</ol>` : ""}
           ${q.figure ? `<details class="fold fig">
@@ -686,7 +698,7 @@ ${header(p.school, "../", p.schoolEn || p.school)}
       </div>
     </div>
     ${qd ? `<div class="note"><b data-zh="已录入 ${qd.questions.length} 题" data-en="${qd.questions.length} questions catalogued">已录入 ${qd.questions.length} 题</b>
-      <span data-zh="· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认。原卷有学生笔迹，仅作参考。" data-en="· Each question has a collapsible hint; some have an alternative method. Answers computed during re-typesetting; those marked “needs review” are unconfirmed.">· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认。原卷有学生笔迹，仅作参考。</span></div>
+      <span data-zh="· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认；带「原卷存疑」标记的，卷面本身有问题，点开下面的「录入说明」看原文与本站的改法。原卷有学生笔迹，仅作参考。" data-en="· Each question has a collapsible hint; some have an alternative method. Answers computed during re-typesetting; those marked “needs review” are unconfirmed. Questions tagged “scan unclear” have a defect in the printed paper itself; open the editor’s note to see the original wording and what was changed.">· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认。原卷有学生笔迹，仅作参考。</span></div>
       ${withSections(qd.questions, p)}`
     : `<div class="note" data-zh="这份卷还没录入题目，下面是扫描页，可直接点开看。" data-en="This paper has not been catalogued; the scans are below.">这份卷还没录入题目，下面是扫描页，可直接点开看。</div>`}
     <h2 style="font-family:var(--serif);font-size:18px;color:var(--ink);margin:26px 0 4px" data-zh="扫描页" data-en="Scanned pages">扫描页</h2>
@@ -849,7 +861,7 @@ const chapterHtml = (c) => {
         const prev = clip(e.text || "（题面见原卷）");
         return `<a class="qrow" href="../papers/${e.p.slug}.html#${e.anchor}" data-school="${esc(e.p.school)}">
           <span class="sid">${esc(e.sec || "")}</span>
-          <span class="tx">${esc(prev)}${hasNote ? ' <span class="note">· 笔记</span>' : ""}</span>
+          <span class="tx">${esc(prev)}${e.q.issue ? '<span class="qflag" data-zh="原卷存疑" data-en="scan unclear">原卷存疑</span>' : ""}${hasNote ? ' <span class="note">· 笔记</span>' : ""}</span>
           <span class="mt">${esc(e.meta)} ↗</span>
         </a>`;
       }).join("")}`;

@@ -88,6 +88,7 @@
           <em class="tpqsrc">${esc(q.y)} · ${esc(q.sc)}${q.lv ? " " + esc(q.lv) : ""} · ${esc(q.pp || "")}</em>
         </div>
         <div class="tpqmeta">
+          ${q.iss ? '<span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>' : ""}
           <a class="badge" href="../papers/${q.s}.html#${q.a}" data-zh="原卷 p.${q.pg}" data-en="page ${q.pg}">原卷 p.${q.pg}</a>
           <span class="badge" data-zh="${esc(q.tz)}" data-en="${esc(q.te)}">${esc(q.tz)}</span>
           <button type="button" class="badge tpdone${done ? " on" : ""}" data-act="done" title="标记已做 / Mark done" aria-label="标记已做 / Mark done" aria-pressed="${done}"></button>
@@ -95,7 +96,7 @@
       </div>
       <div class="tpcard">
         <p class="tpstem"><span data-lang="zh">${tex(q.zh || q.en)}</span><span data-lang="en">${tex(q.en)}</span></p>
-        ${q.iss ? `<p class="issue">${bi(q.iss, q.issEn)}</p>` : ""}
+        ${q.iss ? `<details class="fold issue" data-k="issue"><summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span></summary><div class="fold-body">${bi(q.iss, q.issEn)}</div></details>` : ""}
         ${tableHtml(q.tbl)}
         ${partHtml(q)}
         ${q.op.length ? `<ol class="opts tpopts">${optHtml(q)}</ol>` : ""}
