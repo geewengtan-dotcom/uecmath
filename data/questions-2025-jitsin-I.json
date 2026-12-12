@@ -136,9 +136,18 @@
    "en": "Solve the inequality $\\dfrac{x+5}{(x-1)^{2}}>2$.",
    "options": [
     "$-3<x<-\\dfrac{1}{2}$",
-    "$-\\dfrac{1}{2}\\le x<1$，$1<x\\le3$",
-    "$-\\dfrac{1}{2}<x<1$，$1<x<3$",
-    "$-\\dfrac{1}{2}<x<1$，$x>3$"
+    {
+     "zh": "$-\\dfrac{1}{2}\\le x<1$，$1<x\\le3$",
+     "en": "$-\\dfrac{1}{2}\\le x<1$, $1<x\\le3$"
+    },
+    {
+     "zh": "$-\\dfrac{1}{2}<x<1$，$1<x<3$",
+     "en": "$-\\dfrac{1}{2}<x<1$, $1<x<3$"
+    },
+    {
+     "zh": "$-\\dfrac{1}{2}<x<1$，$x>3$",
+     "en": "$-\\dfrac{1}{2}<x<1$, $x>3$"
+    }
    ],
    "answer": 2,
    "status": "checked",
@@ -181,8 +190,14 @@
    "en": "If $2x^{2}-2kx+k+4$ is a perfect square expression, find the value of $k$.",
    "options": [
     "$0$",
-    "$-2$，$4$",
-    "$-2$，$2$",
+    {
+     "zh": "$-2$，$4$",
+     "en": "$-2$, $4$"
+    },
+    {
+     "zh": "$-2$，$2$",
+     "en": "$-2$, $2$"
+    },
     "$4$"
    ],
    "answer": 1,
@@ -259,9 +274,15 @@
    "en": "Given $\\underline{a}=-3\\underline{i}-4\\underline{j}$ and $\\underline{b}=k\\underline{i}+2\\underline{j}$. If $\\left|3\\underline{a}+\\underline{b}\\right|=\\sqrt{136}$, find the value of $k$.",
    "options": [
     "$15$",
-    "$3$，$15$",
+    {
+     "zh": "$3$，$15$",
+     "en": "$3$, $15$"
+    },
     "$-3$",
-    "$-3$，$-15$"
+    {
+     "zh": "$-3$，$-15$",
+     "en": "$-3$, $-15$"
+    }
    ],
    "answer": 1,
    "status": "checked",
@@ -336,10 +357,22 @@
    "zh": "已知 $\\begin{vmatrix}1&2&x\\\\ x-1&x&-1\\\\ 0&1&2x\\end{vmatrix}=-3$，求 $x$ 的值。",
    "en": "Given $\\begin{vmatrix}1&2&x\\\\ x-1&x&-1\\\\ 0&1&2x\\end{vmatrix}=-3$, find the value of $x$.",
    "options": [
-    "$2$，$-2$",
-    "$0$，$3$",
-    "$4$，$-1$",
-    "$-1$，$3$"
+    {
+     "zh": "$2$，$-2$",
+     "en": "$2$, $-2$"
+    },
+    {
+     "zh": "$0$，$3$",
+     "en": "$0$, $3$"
+    },
+    {
+     "zh": "$4$，$-1$",
+     "en": "$4$, $-1$"
+    },
+    {
+     "zh": "$-1$，$3$",
+     "en": "$-1$, $3$"
+    }
    ],
    "answer": 2,
    "status": "checked",
