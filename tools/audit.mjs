@@ -17,6 +17,31 @@ const ROMAN = new Set(["I", "II", "III", "IV", "V", "A", "B", "C", "D", "O", "P"
 const words = (s) => (textOnly(s).match(/[A-Za-z]{2,}/g) || []).filter((w) => !ROMAN.has(w));
 
 const rows = [];
+
+// 页面不解析 Markdown：文本里出现 ** 会原样露出星号
+const findMarkdown = (q) => {
+  const hits = [];
+  const walk = (node, path) => {
+    if (typeof node === "string") {
+      if (node.includes("**")) hits.push(path);
+    } else if (Array.isArray(node)) node.forEach((v, i) => walk(v, `${path}[${i}]`));
+    else if (node && typeof node === "object") for (const k of Object.keys(node)) walk(node[k], path ? `${path}.${k}` : k);
+  };
+  walk(q, "");
+  return hits;
+};
+
+// 切语言用 data-zh/data-en 承载纯文本：构建后的页面里若属性值还带 $...$，
+// 说明该处没走 biSpan 分流，切到英文会把 LaTeX 源码当文本显示。这里直接扫生成的 HTML。
+const scanAttrMath = () => {
+  const out = [];
+  for (const f of fs.readdirSync("papers").filter((x) => x.endsWith(".html"))) {
+    const s = fs.readFileSync("papers/" + f, "utf8");
+    const m = s.match(/data-(?:zh|en)="[^"]*\$[^"]*"/g) || [];
+    if (m.length) out.push({ slug: f, n: m.length, sample: m[0].slice(0, 90) });
+  }
+  return out;
+};
 for (const f of files) {
   const d = JSON.parse(fs.readFileSync("data/" + f, "utf8"));
   for (const q of d.questions) {
@@ -36,13 +61,18 @@ for (const f of files) {
     const ratio = zhLen ? enLen / zhLen : 1;
     const oneLiner = sol.length > 0 && sol.filter((s) => strip(s.textEn).length < 0.5 * strip(s.text).length && strip(s.text).length > 40).length;
 
-    rows.push({ slug: d.paper, no: q.no, label: q.label || "", optTexts, stemMissing, ratio: +ratio.toFixed(2), oneLiner });
+    rows.push({
+      slug: d.paper, no: q.no, label: q.label || "", optTexts, stemMissing, ratio: +ratio.toFixed(2), oneLiner,
+      md: findMarkdown(q),
+    });
   }
 }
 
 const opt = rows.filter((r) => r.optTexts.length);
 const stem = rows.filter((r) => r.stemMissing);
 const thin = rows.filter((r) => r.solution !== null && (r.ratio < 0.6 || r.oneLiner > 0));
+const md = rows.filter((r) => r.md.length);
+const attr = scanAttrMath();
 
 console.log("== A. 选项仍是纯字符串（华文模式不变）total", opt.length);
 for (const r of opt) console.log(`  ${r.slug} Q${r.no}  ${r.optTexts.join(" | ")}`);
@@ -52,4 +82,8 @@ console.log("\n== C. 英文解答明显短于华文 total", thin.length);
 const bySlug = {};
 for (const r of thin) (bySlug[r.slug] = bySlug[r.slug] || []).push(`Q${r.no}(${r.ratio})`);
 for (const [s, v] of Object.entries(bySlug)) console.log(`  ${s}: ${v.length} 题  ${v.join(" ")}`);
-fs.writeFileSync("_peek/audit.json", JSON.stringify({ opt, stem, thin }, null, 1));
+console.log("\n== D. 文本里残留 Markdown 粗体标记（** 会原样显示）total", md.length);
+for (const r of md) console.log(`  ${r.slug} Q${r.no}  ${r.md.join(" ")}`);
+console.log("\n== E. 页面 data-zh/data-en 属性值里仍含 $...$（切语言会露出 LaTeX）total", attr.length);
+for (const r of attr) console.log(`  ${r.slug}  ${r.n} 处  ${r.sample}`);
+fs.writeFileSync("_peek/audit.json", JSON.stringify({ opt, stem, thin, md, attr }, null, 1));

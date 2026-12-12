@@ -429,8 +429,8 @@
    "status": "review",
    "hint": "先用内角和求 $\\angle C$，再由正弦定理 $c=2R\\sin C$ 求外接圆半径 $R$，最后算 $\\pi R^{2}$。",
    "hintEn": "Find $\\angle C$ from the angle sum, get the circumradius $R$ from $c=2R\\sin C$, then compute $\\pi R^{2}$.",
-   "issue": "按原卷数据 $c=10\\text{ cm}$、$\\angle C=60^{\\circ}$ 算得外接圆面积 $\\dfrac{100\\pi}{3}\\approx104.7$，四个选项都不符（A 是周长 $\\dfrac{20\\sqrt3}{3}\\pi$，D 是答案的两倍）。原卷疑有误，保留原样，不作改动。",
-   "issueEn": "With $c=10\\text{ cm}$ and $\\angle C=60^{\\circ}$ the circumcircle has area $\\dfrac{100\\pi}{3}\\approx104.7$, which matches none of the options (A is the circumference $\\dfrac{20\\sqrt3}{3}\\pi$ and D is twice the area). Likely a misprint; kept as printed.",
+   "issue": "按原卷数据 $c=10\\text{ cm}$、$\\angle C=60^{\\circ}$ 算得外接圆面积 $\\dfrac{100\\pi}{3}\\approx104.7$，四个选项都不符（A 是周长 $\\dfrac{20\\sqrt3}{3}\\pi$，D 是答案的两倍）。已核对扫描页 p.3，原卷确实印 $c=10\\text{ cm}$，故非录入笔误；保留原样、不标答案，供师生核对。",
+   "issueEn": "With $c=10\\text{ cm}$ and $\\angle C=60^{\\circ}$ the circumcircle has area $\\dfrac{100\\pi}{3}\\approx104.7$, which matches none of the options (A is the circumference $\\dfrac{20\\sqrt3}{3}\\pi$ and D is twice the area). The scan on p.3 does print $c=10\\text{ cm}$, so this is not a transcription slip; the item is kept as printed with no key.",
    "solution": [
     {
      "label": "求角 C",
@@ -1100,14 +1100,14 @@
     {
      "label": "(b) 捆绑",
      "labelEn": "(b) One block",
-     "text": "元音整体作一块，与 $4$ 个辅音共 $5$ 件：$5!\\times\\dfrac{5!}{2!}\\times\\dfrac{4!}{2!}=86400$。",
-     "textEn": "Treat the vowels as one block: $5!\\times\\dfrac{5!}{2!}\\times\\dfrac{4!}{2!}=86400$."
+     "text": "元音整体作一块，与 $4$ 个辅音 L, V, M, M 共 $5$ 件，其中 M 重复：$\\dfrac{5!}{2!}=60$；元音块内部 $\\dfrac{5!}{2!}=60$。故共 $60\\times60=3600$ 种。",
+     "textEn": "Treat the vowels as one block: together with L, V, M, M there are 5 items with M repeated, giving $\\dfrac{5!}{2!}=60$; inside the block the vowels give $\\dfrac{5!}{2!}=60$. Hence $60\\times60=3600$ arrangements."
     },
     {
      "label": "(b) 答案",
      "labelEn": "(b) Answer",
-     "text": "$P=\\dfrac{86400}{90720}=\\dfrac{20}{21}$。",
-     "textEn": "$P=\\dfrac{86400}{90720}=\\dfrac{20}{21}$."
+     "text": "$P=\\dfrac{3600}{90720}=\\dfrac{5}{126}$。（原先误把辅音排了两遍，得 $20/21$。）",
+     "textEn": "$P=\\dfrac{3600}{90720}=\\dfrac{5}{126}$. (The earlier working counted the consonants twice.)"
     }
    ]
   },

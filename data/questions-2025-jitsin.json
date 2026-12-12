@@ -644,7 +644,7 @@
      "en": "$8909.55$ nautical miles"
     }
    ],
-   "answer": 3,
+   "answer": 2,
    "status": "checked",
    "hint": "同一纬线上正东航行，距离 $=60^{\\circ}\\times\\cos(\\text{纬度})\\times\\Delta\\lambda$，经度差要跨过 $180^{\\circ}$。",
    "hintEn": "Sailing due east along a parallel: distance $=60^{\\circ}\\times\\cos(\\text{latitude})\\times\\Delta\\lambda$, and the longitude change must cross $180^{\\circ}$.",
@@ -652,14 +652,14 @@
     {
      "label": "经度差",
      "labelEn": "Longitude difference",
-     "text": "由 $100^{\\circ}E$ 向东到 $110^{\\circ}W$：$\\Delta\\lambda=100^{\\circ}+110^{\\circ}=210^{\\circ}$（正东方向）。",
-     "textEn": "From $100^{\\circ}E$ eastwards to $110^{\\circ}W$: $\\Delta\\lambda=100^{\\circ}+110^{\\circ}=210^{\\circ}$ (eastward)."
+     "text": "由 $100^{\\circ}E$ 向东先到 $180^{\\circ}$，走了 $80^{\\circ}$；再从 $180^{\\circ}$ 到 $110^{\\circ}W$，走了 $70^{\\circ}$。故经度差 $\\Delta\\lambda=80^{\\circ}+70^{\\circ}=150^{\\circ}$（不是 $210^{\\circ}$）。",
+     "textEn": "Sailing due east from $100^{\\circ}E$, the ship reaches $180^{\\circ}$ after $80^{\\circ}$, then $110^{\\circ}W$ after a further $70^{\\circ}$. So $\\Delta\\lambda=80^{\\circ}+70^{\\circ}=150^{\\circ}$ (not $210^{\\circ}$)."
     },
     {
      "label": "距离",
      "labelEn": "Distance",
-     "text": "$d=60\\times\\cos45^{\\circ}\\times210=60\\times\\dfrac{\\sqrt{2}}{2}\\times210\\approx8909.55$ 海里，选 D。",
-     "textEn": "$d=60\\times\\cos45^{\\circ}\\times210=60\\times\\dfrac{\\sqrt{2}}{2}\\times210\\approx8909.55$ nautical miles, option D."
+     "text": "$d=60\\times\\cos45^{\\circ}\\times150=60\\times\\dfrac{\\sqrt{2}}{2}\\times150\\approx6363.96$ 海里，选 C。",
+     "textEn": "$d=60\\times\\cos45^{\\circ}\\times150=60\\times\\dfrac{\\sqrt{2}}{2}\\times150\\approx6363.96$ nautical miles, so C."
     }
    ]
   },
@@ -1060,14 +1060,14 @@
    "topicEn": "Section formula",
    "zh": "已知点 $A$ 在直线 $y=-x+4$ 上，$B$ 的坐标为 $(1,3)$。若点 $M(5,q)$ 在线段 $AB$ 的延长线上使得 $MA:MB=4:3$。",
    "en": "The point $A$ lies on the line $y=-x+4$ and $B$ is $(1,3)$. The point $M(5,q)$ lies on the extension of $AB$ beyond $B$ such that $MA:MB=4:3$.",
-   "hint": "$M$ 在 $B$ 的外侧，所以 $B$ 以 $1:3$ 内分 $AM$，可得 $M=\\dfrac{3A+1B}{?}$ 的变形：$M=4B-3A$。先由 $M$ 的 $x$ 坐标求 $A$，再用 $A$ 在直线上求 $q$。",
-   "hintEn": "$M$ lies beyond $B$, so $B$ divides $AM$ internally in the ratio $1:3$; equivalently $M=4B-3A$. Use the $x$-coordinate of $M$ to find $A$, then use the fact that $A$ is on the line to get $q$.",
+   "hint": "$M$ 在 $B$ 的外侧，故 $B$ 以 $1:3$ 内分 $AM$：$B=\\dfrac{3A+1\\cdot M}{4}$，反解得 $M=4B-3A$。先由 $M$ 的横坐标求 $A$，再由 $A$ 在直线上定出纵坐标。",
+   "hintEn": "$M$ lies beyond $B$, so $B$ divides $AM$ internally in $1:3$: $B=\\dfrac{3A+1\\cdot M}{4}$, hence $M=4B-3A$. Use the $x$-coordinate of $M$ to find $A$, then place $A$ on the line.",
    "solution": [
     {
      "label": "分点关系",
      "labelEn": "Section relation",
-     "text": "$MA:MB=4:3$ 且 $M$ 在 $B$ 外侧 $\\Rightarrow AB:BM=1:3$，故 $B$ 以 $1:3$ 内分 $AM$，$M=\\dfrac{3A+1B}{4}$ 的反解为 $M=4B-3A$。",
-     "textEn": "$MA:MB=4:3$ with $M$ beyond $B$ gives $AB:BM=1:3$, so $B$ divides $AM$ internally in $1:3$; inverting, $M=4B-3A$."
+     "text": "$MA:MB=4:3$ 且 $M$ 在 $B$ 的外侧 $\\Rightarrow AB:BM=1:3$，故 $B=\\dfrac{3A+M}{1+3}$，反解得 $M=4B-3A$。",
+     "textEn": "$MA:MB=4:3$ with $M$ beyond $B$ gives $AB:BM=1:3$, so $B=\\dfrac{3A+M}{4}$ and hence $M=4B-3A$."
     },
     {
      "label": "(a) 求 $A$",
@@ -1237,8 +1237,8 @@
     {
      "label": "(b) 求和",
      "labelEn": "(b) Sum",
-     "text": "$\\sum\\limits_{5}^{100}=\\left(2\\sum\\limits_{1}^{100}k^{2}+\\sum\\limits_{1}^{100}k-6\\times100\\right)-\\left(2\\sum\\limits_{1}^{4}k^{2}+\\sum\\limits_{1}^{4}k-6\\times4\\right)$$=(2\\times338350+5050-600)-(2\\times30+10-24)=681100-46=681104$。",
-     "textEn": "$\\sum\\limits_{5}^{100}=\\left(2\\sum\\limits_{1}^{100}k^{2}+\\sum\\limits_{1}^{100}k-6\\times100\\right)-\\left(2\\sum\\limits_{1}^{4}k^{2}+\\sum\\limits_{1}^{4}k-6\\times4\\right)$$=(2\\times338350+5050-600)-(2\\times30+10-24)=681100-46=681104$."
+     "text": "$\\sum\\limits_{5}^{100}=\\left(2\\sum\\limits_{1}^{100}k^{2}+\\sum\\limits_{1}^{100}k-6\\times100\\right)-\\left(2\\sum\\limits_{1}^{4}k^{2}+\\sum\\limits_{1}^{4}k-6\\times4\\right)=(2\\times338350+5050-600)-(2\\times30+10-24)=681150-46=681104$。",
+     "textEn": "$\\sum\\limits_{5}^{100}=\\left(2\\sum\\limits_{1}^{100}k^{2}+\\sum\\limits_{1}^{100}k-6\\times100\\right)-\\left(2\\sum\\limits_{1}^{4}k^{2}+\\sum\\limits_{1}^{4}k-6\\times4\\right)=(2\\times338350+5050-600)-(2\\times30+10-24)=681150-46=681104$."
     }
    ],
    "status": "checked",
@@ -1436,8 +1436,8 @@
    "topic": "vectors-collinear",
    "topicZh": "向量与共线",
    "topicEn": "Vectors and collinearity",
-   "zh": "(a)、(b) 两小题各自独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "zh": "已知正方形 $PQRS$ 的三个顶点 $P(1,2)$、$Q(5,4)$ 及 $R(3,8)$。(a)、(b) 两小题各自独立。",
+   "en": "The three vertices $P(1,2)$, $Q(5,4)$ and $R(3,8)$ of a square $PQRS$ are given. Parts (a) and (b) are independent.",
    "hint": "(a) 正方形中 $\\overrightarrow{PS}=\\overrightarrow{QR}$，即 $S=P+R-Q$；面积用 $|PQ|^{2}$（或 $|QR|^{2}$），先验证两边垂直且等长。(b) 先由 $A$、$D$ 定出直线方程，$C$ 在此线上求 $q$，再由 $B$ 的 $y$ 坐标 $-q$ 求 $p$。",
    "hintEn": "(a) In a square $\\overrightarrow{PS}=\\overrightarrow{QR}$, so $S=P+R-Q$; the area is $|PQ|^{2}$ (or $|QR|^{2}$) — first check the sides are equal and perpendicular. (b) Find the line through $A$ and $D$, use it with $C$ to get $q$, then use the $y$-coordinate $-q$ of $B$ to get $p$.",
    "solution": [
@@ -1503,8 +1503,8 @@
    "topic": "permutation-statistics",
    "topicZh": "排列与标准差",
    "topicEn": "Permutations and standard deviation",
-   "zh": "(a)、(b) 两小题各自独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "zh": "取英文字 $\\text{BALLOON}$ 的全部字母加以排列，试求其不同排列之数目。(a)、(b) 两小题各自独立。",
+   "en": "Consider all the arrangements of the letters in the word $\\text{BALLOON}$. Parts (a) and (b) are independent.",
    "hint": "(a) BALLOON 共 7 个字母，$L$ 与 $O$ 各重复 2 次。(ii) 用「总数 − 两个 $L$ 相邻」，把 $LL$ 捆成一个单位。(b) 由平均数得 $x+y$，由方差得 $x^{2}+y^{2}$，再用 $(x+y)^{2}-(x^{2}+y^{2})=2xy$。",
    "hintEn": "(a) BALLOON has 7 letters with $L$ and $O$ each repeated twice. For (ii) use (total − two $L$s adjacent), treating $LL$ as one unit. (b) Get $x+y$ from the mean and $x^{2}+y^{2}$ from the variance, then use $(x+y)^{2}-(x^{2}+y^{2})=2xy$.",
    "solution": [
@@ -1655,8 +1655,8 @@
    "topic": "differentiation-integration",
    "topicZh": "微分与旋转体体积",
    "topicEn": "Differentiation and volume of revolution",
-   "zh": "(a)、(b) 两小题各自独立。",
-   "en": "Parts (a) and (b) are independent.",
+   "zh": "已知函数 $y=\\dfrac{2x}{3x^{2}+7}$。图 1 中的阴影区域由曲线 $x^{2}=4y$ 与直线 $y=x$ 围成。(a)、(b) 两小题各自独立。",
+   "en": "Given the function $y=\\dfrac{2x}{3x^{2}+7}$. In Fig. 1 the shaded region is bounded by the curve $x^{2}=4y$ and the line $y=x$. Parts (a) and (b) are independent.",
    "hint": "(a)(i) 用商的法则。(ii) 观察 $\\dfrac{7-3x^{2}}{(3x^{2}+7)^{2}}$ 正是 $\\dfrac{1}{2}y'$，所以积分就是 $\\dfrac{1}{2}\\left[y\\right]_{0}^{1}$，不必再找原函数。(b) 联立求交点；绕 $x$ 轴旋转用 $\\pi\\int\\left(y_{\\text{上}}^{2}-y_{\\text{下}}^{2}\\right)dx$，直线 $y=x$ 在上。",
    "hintEn": "(a)(i) Use the quotient rule. (ii) Note that $\\dfrac{7-3x^{2}}{(3x^{2}+7)^{2}}$ is exactly $\\dfrac{1}{2}y'$, so the integral is $\\dfrac{1}{2}\\left[y\\right]_{0}^{1}$ — no new antiderivative is needed. (b) Solve simultaneously for the intersection; for rotation about the $x$-axis use $\\pi\\int\\left(y_{\\text{upper}}^{2}-y_{\\text{lower}}^{2}\\right)dx$, with the line $y=x$ on top.",
    "solution": [

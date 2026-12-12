@@ -1197,7 +1197,7 @@
    "alt": {
     "title": "用真值检查近似值的方向",
     "titleEn": "check the direction of the error",
-    "body": "$\\ln x$ 在 $[1,2]$ 上凹向下，梯形法把曲线下方补成直线，一定**低估**：真值 $0.3863$，近似值 $0.3837$ 略小，方向对。若算出比真值大，说明函数值或系数抄错了。",
+    "body": "$\\ln x$ 在 $[1,2]$ 上凹向下，梯形法把曲线下方补成直线，一定低估：真值 $0.3863$，近似值 $0.3837$ 略小，方向对。若算出比真值大，说明函数值或系数抄错了。",
     "bodyEn": "$\\ln x$ is concave on $[1,2]$, so joining the sampled points by straight lines sits below the curve and the estimate must be too small: $0.3837<0.3863$ is the right direction, and a value above the true one would signal a copying error."
    },
    "hint": "(a) $\\int\\ln x\\,dx=x\\ln x-x+C$，代上下限得 $2\\ln2-1$。(b) $h=0.25$，取 $x=1,1.25,1.5,1.75,2$ 五个函数值，套 $\\dfrac h2\\left[y_0+y_4+2(y_1+y_2+y_3)\\right]$，结果略小于真值（$\\ln x$ 是凹函数，梯形法低估）。",

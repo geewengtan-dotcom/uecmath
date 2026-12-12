@@ -317,9 +317,9 @@
    "hint": "不要直接两边乘 $x(x+3)$——你不知道它是正是负。先移到一边通分成单个分式，再用数轴标根、判断各区间的符号。",
    "alt": {
     "title": "只看四个端点，不画符号表",
-    "body": "四个选项的差别只在端点的开闭，所以根本不用解完不等式。$x=-3$、$x=0$ 是分母零点，必须开区间——B、D 里 $-3$ 写成了闭区间，直接淘汰，只剩 A、C；再看 $x=\\dfrac{9}{2}$：代进去左边 $\\dfrac{5}{7.5}=\\dfrac{2}{3}$，右边 $\\dfrac{3}{4.5}=\\dfrac{2}{3}$，两边相等，所以能用闭区间，C 淘汰，答案是 A。整个过程 30 秒，比通分画符号表快得多。",
+    "body": "四个选项的差别只在端点的开闭，所以根本不用解完不等式。$x=-3$、$x=0$ 是分母零点，必须排除——C、D 把 $-3$ 写成了闭区间，直接淘汰，只剩 A、B；再代 $x=\\dfrac{9}{2}$：左边 $\\dfrac{5}{7.5}=\\dfrac{2}{3}$，右边 $\\dfrac{3}{4.5}=\\dfrac{2}{3}$，两边相等，所以右端点必须取闭区间，A 淘汰，答案是 B。",
     "titleEn": "Check the four endpoints, skip the sign chart",
-    "bodyEn": "The four options differ only in whether endpoints are open or closed, so the inequality never has to be solved. $x=-3$ and $x=0$ are zeros of the denominator and must be excluded — B and D write $-3$ as closed, so they are out, leaving A and C. Now try $x=\\dfrac92$: the left side is $\\dfrac{5}{7.5}=\\dfrac23$ and the right side $\\dfrac{3}{4.5}=\\dfrac23$, equal on both sides, so this endpoint is allowed — C is out and the answer is A. Thirty seconds, against a full common-denominator sign chart."
+    "bodyEn": "The four options differ only in whether the endpoints are open or closed. $x=-3$ and $x=0$ are zeros of the denominator and must be excluded — C and D write $-3$ as closed, so they are out, leaving A and B. Now try $x=\\dfrac92$: both sides equal $\\dfrac23$, so this endpoint must be included; A is out and the answer is B."
    },
    "solution": [
     {
@@ -1047,22 +1047,28 @@
    "hint": "两组数据都是分组数据，不能直接指着某一组说「就是它」。众数用最高频那一组的组内插值公式；中位数先累计到第 20 个数据落在哪一组。",
    "solution": [
     {
-     "label": "(a)",
-     "text": "最高频组为 $60-69$（频数 $12$），组前频数 $8$、组后频数 $7$。众数 $=60+\\dfrac{12-8}{(12-8)+(12-7)}\\times10=60+\\dfrac{4}{9}\\times10=64.44$。",
-     "textEn": "The modal class is $60-69$ (frequency $12$), with frequency $8$ in the class before it and $7$ in the class after. Mode $=60+\\dfrac{12-8}{(12-8)+(12-7)}\\times10=60+\\dfrac49\\times10=64.44$.",
-     "labelEn": "(a)"
+     "label": "组界",
+     "labelEn": "Class boundaries",
+     "text": "组别以整数成绩列出（$30-39$ 等），组界为 $29.5-39.5$ 一类，故众数所在组的下组界是 $59.5$ 而不是 $60$。",
+     "textEn": "The classes are given for integer scores ($30-39$ etc.), so the class boundaries are of the form $29.5-39.5$; the lower boundary of the modal class is $59.5$, not $60$."
     },
     {
-     "label": "(b)",
-     "text": "累计频数 $2,7,15,27$，第 $20$ 个落在 $60-69$ 组。中位数 $=60+\\dfrac{20-15}{12}\\times10=64.17$。",
-     "textEn": "Cumulative frequencies are $2,7,15,27$, so the $20$th student lies in the class $60-69$. Median $=60+\\dfrac{20-15}{12}\\times10=64.17$.",
-     "labelEn": "(b)"
+     "label": "(a) 众数",
+     "labelEn": "(a) Mode",
+     "text": "最高频组 $60-69$（频数 $12$），前组 $8$、后组 $7$：$M_o=59.5+\\dfrac{12-8}{(12-8)+(12-7)}\\times10=59.5+\\dfrac{40}{9}\\approx63.94$。",
+     "textEn": "Modal class $60-69$ (frequency $12$), with $8$ before and $7$ after: $M_o=59.5+\\dfrac{12-8}{(12-8)+(12-7)}\\times10=59.5+\\dfrac{40}{9}\\approx63.94$."
+    },
+    {
+     "label": "(b) 中位数",
+     "labelEn": "(b) Median",
+     "text": "累计频数 $2,7,15,27$，第 $20$ 个数落在 $60-69$ 组：$M_e=59.5+\\dfrac{20-15}{12}\\times10=59.5+\\dfrac{50}{12}\\approx63.67$。",
+     "textEn": "Cumulative frequencies $2,7,15,27$ place the 20th value in $60-69$: $M_e=59.5+\\dfrac{20-15}{12}\\times10=59.5+\\dfrac{50}{12}\\approx63.67$."
     },
     {
      "label": "答案",
-     "text": "众数 $64.44$；中位数 $64.17$",
-     "textEn": "Mode $64.44$; median $64.17$.",
-     "labelEn": "Answer"
+     "labelEn": "Answer",
+     "text": "众数 $\\approx63.94$；中位数 $\\approx63.67$。（若照组下限 $60$ 起算会得 $64.44$ 与 $64.17$，与组界口径不符。）",
+     "textEn": "Mode $\\approx63.94$; median $\\approx63.67$. (Starting from the lower class limit $60$ would give $64.44$ and $64.17$, which is inconsistent with class boundaries.)"
     }
    ],
    "hintEn": "Both answers come from grouped data, so you cannot simply point at a class. For the mode use the interpolation formula inside the modal class; for the median find first the class containing the $20$th value."
