@@ -87,6 +87,11 @@ def rebuild(ch):
     import PIL.Image as I
     files = src_map().get(str(ch), [])
     outdir = os.path.join(ROOT, "notes", f"ch{int(ch):02d}")
+    old = {}
+    p = os.path.join(ROOT, "data", "notes.json")
+    if os.path.exists(p):
+        for r in json.load(io.open(p, encoding="utf-8")).get(str(int(ch)), []):
+            old[r["file"]] = r
     index, blanks = [], []
     for f in files:
         key = key_of(f)
@@ -98,7 +103,11 @@ def rebuild(ch):
                 blanks.append(name)
             else:
                 keep.append(name)
-        index.append({"file": f, "date": key, "pages": keep})
+        rec = {"file": f, "date": key, "pages": keep}
+        for k, v in old.get(f, {}).items():  # 保留 topicZh/topicEn/blocks 等附加字段
+            if k not in rec:
+                rec[k] = v
+        index.append(rec)
     write_index(ch, index, blanks)
     print(f"Ch{ch}: 保留 {sum(len(f['pages']) for f in index)} 页，删空白 {len(blanks)} 页")
 

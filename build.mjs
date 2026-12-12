@@ -776,6 +776,9 @@ const clip = (s, n = 120) => (s.length > n ? s.slice(0, n).replace(/[ ,;:.]$/, "
 /* ---------- 手写笔记（data/notes.json，页图在 notes/chNN/） ---------- */
 const NOTES = existsSync(join(ROOT, "data", "notes.json")) ? read("data/notes.json") : {};
 const notePageCount = (no) => (NOTES[no] || []).reduce((s, f) => s + f.pages.length, 0);
+/* 综合复习：三份跨章综合卷，页图在 notes/mix/ */
+const MIXED = existsSync(join(ROOT, "data", "notes-mixed.json")) ? read("data/notes-mixed.json") : [];
+const mixPages = MIXED.reduce((s, f) => s + f.pages.length, 0);
 
 /* ---------- 难度分档：band（高数一/高数二/高级数学）+ level 1-5 ---------- */
 const DIFF = read("data/difficulty.json");
@@ -831,6 +834,12 @@ const CH_CSS = `
 .chcard .en{font-size:12.5px;color:var(--muted,#7b766c)}
 .chcard .cnt{margin-top:10px;font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c)}
 .chlist{margin:18px 0 60px}
+.mixcard{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:baseline;background:var(--sheet);border:1px solid var(--border-strong);border-radius:4px;padding:14px 16px;margin:20px 0 6px;color:inherit;text-decoration:none}
+.mixcard:hover{border-color:var(--fg)}
+.mixcard .no{font-family:var(--mono);font-size:11.5px;color:var(--accent);letter-spacing:.06em}
+.mixcard h3{font-family:var(--serif);font-size:17px;margin:0 0 3px}
+.mixcard .en{font-size:12.5px;color:var(--muted,#7b766c)}
+.mixcard .cnt{font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);text-align:right;white-space:nowrap}
 .chsec{margin:30px 0 8px;font-family:var(--serif);font-size:16px;padding-bottom:6px;border-bottom:1px solid var(--border);display:flex;gap:10px;align-items:baseline}
 .chsec b{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:500}
 .qrow{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:baseline;padding:11px 4px;border-bottom:1px solid var(--border);text-decoration:none;color:inherit}
@@ -877,6 +886,14 @@ ${chHead("章节", "Chapters", "../")}
     <h1><span data-lang="zh">从这里，按<span class="mk">章节</span>刷题</span><span data-lang="en">Study <span class="mk">chapter</span> by chapter</span></h1>
     <p data-zh="按课本 35 章的目录归题，点进去是一份题单：只列题干与出处，解答在原卷页。跨章的题会按门槛章拆到各子题上。" data-en="All questions filed under the 35 textbook chapters. Each chapter page is a plain list of stems with their source; solutions stay on the paper pages. Multi-topic parts are split by the chapter you must have studied first.">按课本 35 章的目录归题，点进去是一份题单：只列题干与出处，解答在原卷页。跨章的题会按门槛章拆到各子题上。</p>
   </div>
+  ${MIXED.length ? `<a class="mixcard" href="mixed.html">
+    <span class="no">MIX</span>
+    <div>
+      <h3 data-zh="综合复习" data-en="Mixed revision">综合复习</h3>
+      <div class="en" data-zh="跨章综合卷的课堂笔记：不归单章，整卷按章节混编" data-en="Class notes from cross-chapter papers: mixed topics, filed outside the single-chapter list">跨章综合卷的课堂笔记：不归单章，整卷按章节混编</div>
+    </div>
+    <span class="cnt">${MIXED.length} <span data-zh="份" data-en="sets">份</span> · ${mixPages} <span data-zh="页" data-en="pages">页</span> →</span>
+  </a>` : ""}
   <div class="chgrid">
     ${CHAPTERS.map((c) => `<a class="chcard" href="${c.id}.html">
       <span class="no">CH ${String(c.no).padStart(2, "0")}</span>
@@ -887,6 +904,35 @@ ${chHead("章节", "Chapters", "../")}
   </div>
 </div></main>
 <footer><div class="wrap" data-zh="章节号取自独中高数课本目录，题目的归章以「做这题之前必须先学到哪一章」为准。" data-en="Chapter numbers follow the UEC textbook contents; a question is filed under the earliest chapter you must have studied to attempt it.">章节号取自独中高数课本目录，题目的归章以「做这题之前必须先学到哪一章」为准。</div></footer>
+${LANGJS}
+</body></html>`;
+
+/* 综合复习页：三份跨章综合卷的笔记，独立成页（页图 notes/mix/） */
+const mixedHtml = () => `<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mixed revision · uecmath</title>
+${FONTLINK}
+<style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
+<body data-lang="en">
+${chHead("综合复习", "Mixed revision", "../")}
+<main><div class="wrap">
+  <div class="crumbs"><a href="index.html" data-zh="章节" data-en="Chapters">章节</a> / <span data-zh="综合复习" data-en="Mixed revision">综合复习</span></div>
+  <div class="phead">
+    <span class="kicker">MIX · ${MIXED.length} <span data-zh="份" data-en="sets">份</span> · ${mixPages} <span data-zh="页" data-en="pages">页</span></span>
+    <h1 data-zh="综合复习" data-en="Mixed revision">综合复习</h1>
+    <div class="m" data-zh="Cross-chapter papers, notebook scans" data-en="跨章综合卷 · 课堂笔记">Cross-chapter papers, notebook scans</div>
+    <p style="max-width:62ch;font-size:14.5px;line-height:1.9;color:var(--ink-2,#4a463f)" data-zh="这几份是跨越多个章节的综合卷，单章题单收不住，所以单独放在这里。题目仍是英文，解释与批注用华文；点缩图看大图，左右键翻页，Esc 关闭。" data-en="These papers cut across several chapters, so they do not belong to any single chapter list and sit here instead. Questions are in English, the explanations and jottings in Chinese. Tap a thumbnail to enlarge; arrow keys page through, Esc closes.">这几份是跨越多个章节的综合卷，单章题单收不住，所以单独放在这里。题目仍是英文，解释与批注用华文；点缩图看大图，左右键翻页，Esc 关闭。</p>
+  </div>
+  <section class="notesec" id="notes">
+    ${MIXED.map((f) => `<div class="notefile">
+      <div class="nfhd"><b>${esc(f.date)}</b>${f.topicZh ? `<span class="nft" data-zh="${esc(f.topicZh)}" data-en="${esc(f.topicEn || "")}">${esc(f.topicZh)}</span>` : ""}<span class="nfc">${f.pages.length} <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="notegrid">${f.pages.map((pg, i) => `<button class="nthumb" data-full="../notes/mix/${pg}" data-cap="${esc(f.date)} · ${i + 1}/${f.pages.length}"><img loading="lazy" src="../notes/mix/${pg}" alt="${esc(f.date)} p${i + 1}"></button>`).join("")}</div>
+    </div>`).join("")}
+  </section>
+</div></main>
+<footer><div class="wrap" data-zh="综合卷按整卷归档，不拆进单章题单；章内题目仍以章节页为准。" data-en="Mixed papers are kept whole, not split into chapter lists; chapter pages remain the place for single-chapter questions.">综合卷按整卷归档，不拆进单章题单；章内题目仍以章节页为准。</div></footer>
+<div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nclose">Esc</button></div></div>
+<script src="../assets/notes.js" defer></script>
 ${LANGJS}
 </body></html>`;
 
@@ -1108,6 +1154,7 @@ mkdirSync(join(ROOT, "chapters"), { recursive: true });
 writeFileSync(join(ROOT, "index.html"), indexHtml, "utf8");
 writeFileSync(join(ROOT, "about.html"), aboutHtml, "utf8");
 writeFileSync(join(ROOT, "chapters", "index.html"), chaptersIndexHtml(), "utf8");
+if (MIXED.length) writeFileSync(join(ROOT, "chapters", "mixed.html"), mixedHtml(), "utf8");
 for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `${c.id}.html`), chapterHtml(c), "utf8");
 for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `practice-${c.id}.html`), practiceHtml(c), "utf8");
 for (const p of papers) writeFileSync(join(ROOT, "papers", `${p.slug}.html`), paperHtml(p), "utf8");
