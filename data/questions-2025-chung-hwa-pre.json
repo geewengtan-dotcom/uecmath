@@ -202,7 +202,7 @@
     "bodyEn": "Let $a_3=t$ with common difference $d$; then $a_6=t+3d$, $a_1=t-2d$, $a_2=t-d$. The conditions become $t+3d=2t$ (so $t=3d$) and $(t-2d)+(t-d)=15$. Substituting gives $3d=15$, hence $d=5$, $t=15$ and $a=5$ — no simultaneous equations needed."
    },
    "ch": 13,
-   "sec": "13.2"
+   "sec": "13.1"
   },
   {
    "no": 4,
@@ -744,7 +744,7 @@
     "bodyEn": "$E=\\sum(2x)\\cdot\\frac{x}{10}=\\frac{2}{10}\\sum_{x=1}^{4}x^2=\\frac{2}{10}\\times30=6$. When both the probability and the score are proportional to the label, use the sum of squares and skip the term-by-term expansion."
    },
    "ch": 26,
-   "sec": "26.5"
+   "sec": "26.3"
   },
   {
    "no": 12,
@@ -1762,19 +1762,27 @@
      "label": "(a)(i)",
      "marks": "2%",
      "en": "If $\\alpha\\ne\\beta$, find the range of values of $p$.",
-     "zh": "若 $\\alpha\\ne\\beta$，求 $p$ 的取值范围。"
+     "zh": "若 $\\alpha\\ne\\beta$，求 $p$ 的取值范围。",
+     "topic": "quadratic-discriminant",
+     "ch": 2,
+     "sec": "2.1"
     },
     {
      "label": "(a)(ii)",
      "marks": "4%",
      "en": "If $\\dfrac{\\alpha}{2}$ and $\\dfrac{\\beta}{2}$ are the two roots of another equation $2x^2+qx-6=0$, find $p$ and $q$.",
-     "zh": "若 $\\dfrac{\\alpha}{2}$ 和 $\\dfrac{\\beta}{2}$ 是另一个方程式 $2x^2+qx-6=0$ 的两个根，且 $q$ 为常数，求 $p$ 与 $q$ 的值。"
+     "zh": "若 $\\dfrac{\\alpha}{2}$ 和 $\\dfrac{\\beta}{2}$ 是另一个方程式 $2x^2+qx-6=0$ 的两个根，且 $q$ 为常数，求 $p$ 与 $q$ 的值。",
+     "topic": "vieta",
+     "ch": 2,
+     "sec": "2.2"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "Given the system $\\begin{cases}\\log_2 18-\\log_2(2m-11n)=1\\\\ 9^m=3(27)^n\\end{cases}$, find $m$ and $n$.",
-     "zh": "已知方程组 $\\begin{cases}\\log_2 18-\\log_2(2m-11n)=1\\\\ 9^m=3(27)^n\\end{cases}$，求 $m$ 与 $n$ 的值。"
+     "zh": "已知方程组 $\\begin{cases}\\log_2 18-\\log_2(2m-11n)=1\\\\ 9^m=3(27)^n\\end{cases}$，求 $m$ 与 $n$ 的值。",
+     "topic": "logarithm",
+     "ch": 12
     }
    ],
    "alt": {
@@ -1847,19 +1855,28 @@
      "label": "(a)",
      "marks": "3%",
      "en": "Find the equation of the segment $AC$.",
-     "zh": "求线段 $AC$ 的方程式。"
+     "zh": "求线段 $AC$ 的方程式。",
+     "topic": "line-relations",
+     "ch": 1,
+     "sec": "1.6"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Find the value of $a$. Hence find the coordinates of the point $D$ such that $BD=\\dfrac12BC$.",
-     "zh": "求 $a$ 的值。据此，求满足 $BD=\\dfrac12BC$ 的点 $D$ 坐标。"
+     "zh": "求 $a$ 的值。据此，求满足 $BD=\\dfrac12BC$ 的点 $D$ 坐标。",
+     "topic": "coordinates",
+     "ch": 1,
+     "sec": "1.1"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "en": "If $BC$ is a diameter of the circumcircle of $\\triangle ABC$, find the equation of the circumcircle.",
-     "zh": "若 $BC$ 为 $\\triangle ABC$ 的外接圆的直径，求 $\\triangle ABC$ 的外接圆方程式。"
+     "zh": "若 $BC$ 为 $\\triangle ABC$ 的外接圆的直径，求 $\\triangle ABC$ 的外接圆方程式。",
+     "topic": "circle",
+     "ch": 16,
+     "sec": "16.2"
     }
    ],
    "figure": {
@@ -2032,25 +2049,37 @@
      "label": "(a)",
      "marks": "3%",
      "en": "The capacity of the bottles of yoghurt produced by a manufacturer is normally distributed with mean $300$ ml and standard deviation $2$ ml. Bottles containing less than $294$ ml are treated as rejects. Out of $9000$ bottles, estimate how many are rejects.",
-     "zh": "已知一酸奶生产商所生产的瓶罐酸奶容量呈常态分配，平均容量为 $300$ ml，标准差为 $2$ ml。若罐中容量少于 $294$ ml 的酸奶将被当作不合格，则在 $9000$ 罐酸奶中估计有多少罐不合格。"
+     "zh": "已知一酸奶生产商所生产的瓶罐酸奶容量呈常态分配，平均容量为 $300$ ml，标准差为 $2$ ml。若罐中容量少于 $294$ ml 的酸奶将被当作不合格，则在 $9000$ 罐酸奶中估计有多少罐不合格。",
+     "topic": "normal-distribution",
+     "ch": 26,
+     "sec": "26.7"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Figure 2 shows four letter cards and four digit cards. In one level of an escape-room game, four of these eight cards are drawn at random to form a code. If the first character of the code must be the letter B and the last character must be an odd digit, find the probability that this condition is satisfied.",
-     "zh": "图 2 所示为四张英文字母卡和四张数字卡。在密室逃脱游戏的其中一关卡中，需从这 $8$ 张卡片中随机选取 $4$ 张组成解码序列。若解码序列首位必须为字母 B 且末位必须为奇数数字，求满足该条件的概率。"
+     "zh": "图 2 所示为四张英文字母卡和四张数字卡。在密室逃脱游戏的其中一关卡中，需从这 $8$ 张卡片中随机选取 $4$ 张组成解码序列。若解码序列首位必须为字母 B 且末位必须为奇数数字，求满足该条件的概率。",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(c)(i)",
      "marks": "2%",
      "en": "Find all possible values of $n$.",
-     "zh": "求所有 $n$ 的可能数值。"
+     "zh": "求所有 $n$ 的可能数值。",
+     "topic": "central-tendency",
+     "ch": 25,
+     "sec": "25.2"
     },
     {
      "label": "(c)(ii)",
      "marks": "2%",
      "en": "Hence, using the largest value of $n$ from (c)(i), find the standard deviation of the data in Table 1.",
-     "zh": "据此，以 (c)(i) 所求结果的最大值，求表 1 数据的标准差。"
+     "zh": "据此，以 (c)(i) 所求结果的最大值，求表 1 数据的标准差。",
+     "topic": "central-tendency",
+     "ch": 25,
+     "sec": "25.2"
     }
    ],
    "figure": {
@@ -2256,19 +2285,27 @@
      "label": "(a)",
      "marks": "3%",
      "en": "Evaluate $\\displaystyle\\lim_{x\\to\\infty}\\frac{3x^2+5x-2}{x^3-8}$.",
-     "zh": "计算 $\\displaystyle\\lim_{x\\to\\infty}\\frac{3x^2+5x-2}{x^3-8}$。"
+     "zh": "计算 $\\displaystyle\\lim_{x\\to\\infty}\\frac{3x^2+5x-2}{x^3-8}$。",
+     "topic": "limit",
+     "ch": 21,
+     "sec": "21.1"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "Given $f(x)=x^3e^{-x}$, find the interval on which $f$ is increasing.",
-     "zh": "已知函数 $f(x)=x^3e^{-x}$，求 $f$ 为增函数的区间。"
+     "zh": "已知函数 $f(x)=x^3e^{-x}$，求 $f$ 为增函数的区间。",
+     "topic": "curve-sketching",
+     "ch": 28
     },
     {
      "label": "(c)",
      "marks": "3%",
      "en": "The shaded region in Figure 3 is bounded by the curve $y=\\dfrac{1}{2-x}$, the line $x=1$, the $x$-axis and the $y$-axis. Find the volume of the solid formed when this region is rotated through $360^\\circ$ about the $x$-axis. (Give the answer in terms of $\\pi$.)",
-     "zh": "图 3 所示的阴影部分是由曲线 $y=\\dfrac{1}{2-x}$、直线 $x=1$、$x$ 轴和 $y$ 轴所围成的区域。求阴影部分绕 $x$ 轴旋转 $360^\\circ$ 所得的旋转体体积。（答案以 $\\pi$ 表示）"
+     "zh": "图 3 所示的阴影部分是由曲线 $y=\\dfrac{1}{2-x}$、直线 $x=1$、$x$ 轴和 $y$ 轴所围成的区域。求阴影部分绕 $x$ 轴旋转 $360^\\circ$ 所得的旋转体体积。（答案以 $\\pi$ 表示）",
+     "topic": "solid-of-revolution",
+     "ch": 24,
+     "sec": "24.4"
     }
    ],
    "figure": {

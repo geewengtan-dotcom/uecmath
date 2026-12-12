@@ -255,7 +255,9 @@
           "text": "$\\dfrac{x}{a}+\\dfrac{y}{b}=1$ 化简为 $\\boxed{9x-20y+96=0}$（D）。",
           "textEn": "From $\\dfrac xa+\\dfrac yb=1$ this simplifies to $\\boxed{9x-20y+96=0}$ (D)."
         }
-      ]
+      ],
+      "ch": 1,
+      "sec": "1.5"
     },
     {
       "no": 7,
@@ -1018,14 +1020,16 @@
           "marks": "3%",
           "en": "Find the indefinite integral $\\displaystyle\\int\\frac{2x^{4}+x^{2}+2x}{x^{3}+1}\\,dx$.",
           "zh": "求不定积分 $\\displaystyle\\int\\frac{2x^{4}+x^{2}+2x}{x^{3}+1}\\,dx$。",
-          "ch": 23
+          "ch": 23,
+          "topic": "indefinite-integral"
         },
         {
           "label": "(b)",
           "marks": "7%",
           "en": "A cuboid frame is made from $14.8$ m of steel rod. If one side of its base is $0.5$ m longer than the other, find the height that gives the largest volume, and the maximum volume.",
           "zh": "用总长为 $14.8$ m 的钢条制作一个长方体容器的支架，如果所制作容器的底面的一边比另一边长 $0.5$ m。那么，高为多少时容器的容积最大？并求出它的最大容积。",
-          "ch": 23
+          "ch": 28,
+          "topic": "curve-sketching"
         }
       ],
       "hint": "(a) 它是假分式，先做长除：$\\dfrac{2x^{4}+x^{2}+2x}{x^{3}+1}=2x+\\dfrac{x^{2}}{x^{3}+1}$，第二项正好是 $\\dfrac13\\ln|x^{3}+1|$ 的导数。(b) 长方体 $12$ 条棱：$4(a+b+h)=14.8$，设底边 $a$、$a+0.5$，得 $h=3.2-2a$，再对 $V=a(a+0.5)(3.2-2a)$ 求导。",
@@ -1055,8 +1059,7 @@
           "text": "$a=1$，$h=1.2$ m；此时 $V=1\\times1.5\\times1.2=1.8$ m$^{3}$（二阶导 $-4.4-12<0$，确为最大值）。",
           "textEn": "$h=1.2$ m and $V_{\\max}=1.8$ m$^{3}$ (second derivative negative, so it is a maximum)."
         }
-      ],
-      "ch": 23
+      ]
     },
     {
       "no": 27,

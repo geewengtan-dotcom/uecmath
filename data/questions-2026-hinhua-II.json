@@ -746,13 +746,19 @@
      "label": "(a)",
      "marks": "2%",
      "en": "9 different picture books and 4 identical notebooks are distributed to 3 students so that each student receives 3 picture books and at least 1 notebook. How many ways are there?",
-     "zh": "将 9 本不同的绘本与 4 本相同的笔记本分给 3 名学生，规定每名学生拿到 3 本绘本，以及至少拿到 1 本笔记本。问共有多少种不同的分配方法？"
+     "zh": "将 9 本不同的绘本与 4 本相同的笔记本分给 3 名学生，规定每名学生拿到 3 本绘本，以及至少拿到 1 本笔记本。问共有多少种不同的分配方法？",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "en": "The mass $X$ of a factory's parts is normally distributed with standard deviation $2$ g. If 84.13% of the parts have mass below 52 g, find the mean mass (g).",
-     "zh": "某工厂生产的零件质量 $X$ 呈正态分布，其标准差为 $2\\text{ g}$。若已知 84.13% 的零件质量小于 $52\\text{ g}$，求该零件的平均质量（g）。"
+     "zh": "某工厂生产的零件质量 $X$ 呈正态分布，其标准差为 $2\\text{ g}$。若已知 84.13% 的零件质量小于 $52\\text{ g}$，求该零件的平均质量（g）。",
+     "topic": "normal-distribution",
+     "ch": 26,
+     "sec": "26.7"
     }
    ],
    "hint": "(a) 绘本和笔记本分开算：绘本先按人分堆，笔记本是「相同物品、每人至少 1 个」的整数解个数。(b) $0.8413$ 对应的 $z$ 值是多少？记住 $\\Phi(1)=0.8413$。",
@@ -851,13 +857,19 @@
      "label": "(a)",
      "marks": "2%",
      "en": "Compute $C^{2}$, and express the simplified answer in terms of $C$.",
-     "zh": "计算 $C^{2}$，化简后答案以 $C$ 表示。"
+     "zh": "计算 $C^{2}$，化简后答案以 $C$ 表示。",
+     "topic": "matrix",
+     "ch": 15,
+     "sec": "15.1"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "Use mathematical induction to prove that $C^{n}=2^{n-1}C$ for all positive integers $n$.",
-     "zh": "运用数学归纳法证明对所有正整数 $n$，$C^{n}=2^{n-1}C$。"
+     "zh": "运用数学归纳法证明对所有正整数 $n$，$C^{n}=2^{n-1}C$。",
+     "topic": "induction",
+     "ch": 31,
+     "sec": "31.1"
     }
    ],
    "hint": "关键恒等式：$1+\\omega^{3}=2$、$\\omega+\\omega=2\\omega$，以及 $\\omega^{3}=1$、$\\omega^{4}=\\omega$。归纳那一步用 $C^{k+1}=C^{k}\\cdot C$，再把 $C^{2}=2C$ 代进去。",
@@ -900,13 +912,19 @@
      "label": "(a)",
      "marks": "3%",
      "en": "From $A$, a building $B$ lies on a bearing of $30^{\\circ}$ and a building $C$ on a bearing of $15^{\\circ}$. After walking $300$ m north to $D$, $B$ is due east of $D$ and $C$ lies on a bearing of $150^{\\circ}$ from $D$. Find the distance $AC$ in metres (2 decimal places).",
-     "zh": "某人在点 $A$ 处见建筑物 $B$ 在其方位角 $30^{\\circ}$，另有一建筑物 $C$ 在其方位角 $15^{\\circ}$。某人向北前进 $300\\text{ m}$ 至点 $D$，发现建筑物 $B$ 在其东边，而建筑物 $C$ 在其方位角 $150^{\\circ}$。求点 $A$ 与建筑物 $C$ 的距离（m）。（答案保留小数二位）"
+     "zh": "某人在点 $A$ 处见建筑物 $B$ 在其方位角 $30^{\\circ}$，另有一建筑物 $C$ 在其方位角 $15^{\\circ}$。某人向北前进 $300\\text{ m}$ 至点 $D$，发现建筑物 $B$ 在其东边，而建筑物 $C$ 在其方位角 $150^{\\circ}$。求点 $A$ 与建筑物 $C$ 的距离（m）。（答案保留小数二位）",
+     "topic": "bearing",
+     "ch": 10,
+     "sec": "10.4"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Solve the equation $\\cos 5x=\\sin 3x$.",
-     "zh": "解方程式 $\\cos 5x=\\sin 3x$。"
+     "zh": "解方程式 $\\cos 5x=\\sin 3x$。",
+     "topic": "trig-equation",
+     "ch": 11,
+     "sec": "11.4"
     }
    ],
    "hint": "(a) 画图，把方位角换成与正北的夹角；$B$ 在 $D$ 的正东，说明 $B$ 的 $y$ 坐标就是 $300$。(b) 化成同名函数：$\\cos 5x=\\sin(90^{\\circ}-5x)=\\sin3x$，两族解 $\\alpha=\\beta$ 与 $\\alpha=180^{\\circ}-\\beta$。",
@@ -1039,14 +1057,17 @@
      "marks": "4%",
      "en": "Use differentials to approximate $\\sqrt{36.2}$, and decide from the concavity of the graph whether the approximation is an over- or under-estimate. (Give the answer as a fraction.)",
      "zh": "利用微分近似值法计算 $\\sqrt{36.2}$ 的近似值，并根据函数图像的凸性判断该近似值是高估还是低估。（答案以分数表示）",
-     "ch": 23
+     "ch": 22,
+     "topic": "differentiation",
+     "sec": "22.2"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "en": "Find $\\displaystyle\\int\\sin^{2}3x\\cos^{2}3x\\,dx$.",
      "zh": "求 $\\displaystyle\\int\\sin^{2}3x\\cos^{2}3x\\,dx$。",
-     "ch": 23
+     "ch": 23,
+     "topic": "indefinite-integral"
     }
    ],
    "hint": "(a) 取 $f(x)=\\sqrt x$，$x=36$，$dx=0.2$；凸性看 $f''(x)=-\\dfrac{1}{4}x^{-3/2}<0$，凹向下 ⇒ 切线在曲线上方 ⇒ 高估。(b) 先用 $\\sin 2\\theta=2\\sin\\theta\\cos\\theta$ 把被积函数降次。",
@@ -1064,8 +1085,7 @@
      "text": "$\\sin^{2}3x\\cos^{2}3x=\\dfrac{1}{4}\\sin^{2}6x=\\dfrac{1}{8}(1-\\cos12x)$，积分得 $\\dfrac{x}{8}-\\dfrac{\\sin12x}{96}+C$。",
      "textEn": "$\\sin^{2}3x\\cos^{2}3x=\\dfrac{1}{4}\\sin^{2}6x=\\dfrac{1}{8}(1-\\cos 12x)$, so the integral is $\\dfrac{x}{8}-\\dfrac{\\sin 12x}{96}+C$."
     }
-   ],
-   "ch": 23
+   ]
   },
   {
    "no": 26,
@@ -1084,13 +1104,18 @@
      "label": "(a)",
      "marks": "5%",
      "en": "Given $\\underline{a}=\\begin{pmatrix}x-1\\\\6\\end{pmatrix}$, $\\underline{b}=\\begin{pmatrix}3\\\\y\\end{pmatrix}$. If $\\underline{a}\\perp\\underline{b}$, find the minimum value of $4^{x}+16^{y}$.",
-     "zh": "已知向量 $\\underline{a}=\\begin{pmatrix}x-1\\\\6\\end{pmatrix}$，$\\underline{b}=\\begin{pmatrix}3\\\\y\\end{pmatrix}$，若 $\\underline{a}\\perp\\underline{b}$，求 $4^{x}+16^{y}$ 的最小值。"
+     "zh": "已知向量 $\\underline{a}=\\begin{pmatrix}x-1\\\\6\\end{pmatrix}$，$\\underline{b}=\\begin{pmatrix}3\\\\y\\end{pmatrix}$，若 $\\underline{a}\\perp\\underline{b}$，求 $4^{x}+16^{y}$ 的最小值。",
+     "topic": "vectors",
+     "ch": 17
     },
     {
      "label": "(b)",
      "marks": "5%",
      "en": "The polynomial $f(x)$ leaves remainder $5-3x$ when divided by $(x-2)^{2}$. Find (i) the remainder when $f(x)$ is divided by $x-2$; (ii) the remainder when $f(x)+3x$ is divided by $x-2$; (iii) $f'(2)$.",
-     "zh": "已知多项式 $f(x)$ 被 $(x-2)^{2}$ 除时的余式为 $5-3x$。(i) 求 $f(x)$ 被 $(x-2)$ 除时的余式；(ii) 求 $f(x)+3x$ 被 $(x-2)$ 除时的余式；(iii) 求 $f'(2)$ 的值。"
+     "zh": "已知多项式 $f(x)$ 被 $(x-2)^{2}$ 除时的余式为 $5-3x$。(i) 求 $f(x)$ 被 $(x-2)$ 除时的余式；(ii) 求 $f(x)+3x$ 被 $(x-2)$ 除时的余式；(iii) 求 $f'(2)$ 的值。",
+     "topic": "factor-theorem",
+     "ch": 3,
+     "sec": "3.3"
     }
    ],
    "hint": "(a) 垂直给出 $3(x-1)+6y=0$，即 $x=1-2y$；把 $4^{x}+16^{y}$ 写成 $4^{x}+4^{2y}$，再用 $AM\\ge GM$。(b) 余式定理：除 $x-2$ 的余式就是 $f(2)$；而 $f(x)=(x-2)^{2}Q(x)+5-3x$，求导后令 $x=2$。",
@@ -1139,19 +1164,28 @@
      "label": "(a)(i)",
      "marks": "3%",
      "en": "In $\\triangle ABC$, $a,b,c$ are the three sides and $A=\\dfrac{\\pi}{4}$, $b\\sin\\left(\\dfrac{\\pi}{4}+C\\right)-c\\sin\\left(\\dfrac{\\pi}{4}+B\\right)=a$. Prove that $B-C=\\dfrac{\\pi}{2}$;",
-     "zh": "在 $\\triangle ABC$ 中，$a,b,c$ 为其三边长。已知 $A=\\dfrac{\\pi}{4}$，$b\\sin\\left(\\dfrac{\\pi}{4}+C\\right)-c\\sin\\left(\\dfrac{\\pi}{4}+B\\right)=a$，(i) 证 $B-C=\\dfrac{\\pi}{2}$；"
+     "zh": "在 $\\triangle ABC$ 中，$a,b,c$ 为其三边长。已知 $A=\\dfrac{\\pi}{4}$，$b\\sin\\left(\\dfrac{\\pi}{4}+C\\right)-c\\sin\\left(\\dfrac{\\pi}{4}+B\\right)=a$，(i) 证 $B-C=\\dfrac{\\pi}{2}$；",
+     "topic": "sine-formula-area",
+     "ch": 10,
+     "sec": "10.3"
     },
     {
      "label": "(a)(ii)",
      "marks": "1%",
      "en": "if $a=\\sqrt2$, find the side $b$ (2 decimal places).",
-     "zh": "(ii) 若 $a=\\sqrt2$，求边长 $b$。（答案保留至小数二位）"
+     "zh": "(ii) 若 $a=\\sqrt2$，求边长 $b$。（答案保留至小数二位）",
+     "topic": "sine-formula-area",
+     "ch": 10,
+     "sec": "10.3"
     },
     {
      "label": "(b)",
      "marks": "6%",
      "en": "The hyperbola $\\dfrac{x^{2}}{4}-\\dfrac{y^{2}}{12}=1$ has foci $F_{1}$ and $F_{2}$. A point $P$ on the right branch satisfies $\\angle F_{1}PF_{2}=60^{\\circ}$. Find the area of $\\triangle F_{1}PF_{2}$.",
-     "zh": "已知双曲线方程 $\\dfrac{x^{2}}{4}-\\dfrac{y^{2}}{12}=1$，其焦点分别为 $F_{1}$ 和 $F_{2}$。双曲线的右支上有一点 $P$ 满足 $\\angle F_{1}PF_{2}=60^{\\circ}$。求 $\\triangle F_{1}PF_{2}$ 的面积。"
+     "zh": "已知双曲线方程 $\\dfrac{x^{2}}{4}-\\dfrac{y^{2}}{12}=1$，其焦点分别为 $F_{1}$ 和 $F_{2}$。双曲线的右支上有一点 $P$ 满足 $\\angle F_{1}PF_{2}=60^{\\circ}$。求 $\\triangle F_{1}PF_{2}$ 的面积。",
+     "topic": "hyperbola",
+     "ch": 33,
+     "sec": "33.5"
     }
    ],
    "hint": "(a) 先用正弦定理把 $a,b,c$ 换成 $\\sin A,\\sin B,\\sin C$，展开 $\\sin\\left(\\dfrac{\\pi}{4}+\\theta\\right)$ 后大部分项会互相抵消，只剩 $\\sin(B-C)$。(b) 双曲线用定义：$|PF_{1}|-|PF_{2}|=2a=4$；再在 $\\triangle F_{1}PF_{2}$ 上用余弦定理，焦距 $2c=8$。",

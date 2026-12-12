@@ -259,7 +259,7 @@
     }
    ],
    "ch": 26,
-   "sec": "26.5"
+   "sec": "26.3"
   },
   {
    "no": 7,
@@ -386,7 +386,8 @@
      "text": "$2\\le2\\Rightarrow f(2)=3$，即 $\\boxed{3}$（D）。",
      "textEn": "Finally $2\\leq2$, so $f(2)=2+1=3$: the value is $\\boxed{3}$ (D)."
     }
-   ]
+   ],
+   "ch": 5
   },
   {
    "no": 10,
@@ -860,13 +861,18 @@
      "label": "(a)",
      "marks": "3%",
      "en": "A box contains 4 red, 5 yellow and 8 blue balls. Two balls are drawn at random. Find the probability that the two balls are of different colours.",
-     "zh": "一个盒内有 4 粒红球、5 粒黄球及 8 粒蓝球。若从中随机拿出两粒球，求这两粒球不同颜色的概率。"
+     "zh": "一个盒内有 4 粒红球、5 粒黄球及 8 粒蓝球。若从中随机拿出两粒球，求这两粒球不同颜色的概率。",
+     "topic": "probability",
+     "ch": 26
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "A random variable $X$ is normally distributed with $P(X>120)=0.1151$ and $P(X>95)=0.9032$. Find the mean $\\mu$ and standard deviation $\\sigma$ of $X$.",
-     "zh": "已知随机变量 $X$ 服从正态分布，且 $P(X>120)=0.1151$，$P(X>95)=0.9032$。求 $X$ 的平均数 $\\mu$ 与标准差 $\\sigma$。"
+     "zh": "已知随机变量 $X$ 服从正态分布，且 $P(X>120)=0.1151$，$P(X>95)=0.9032$。求 $X$ 的平均数 $\\mu$ 与标准差 $\\sigma$。",
+     "topic": "normal-distribution",
+     "ch": 26,
+     "sec": "26.7"
     }
    ],
    "hint": "(a) 反着算更快：先算「同色」的概率，再用 $1$ 减。(b) 两个概率都要先转成 $z$ 值；$P(X>95)>0.5$，说明 $95$ 在平均数右边，它的 $z$ 是负数。",
@@ -891,7 +897,8 @@
      "textEn": "Subtracting: $25=2.5\\sigma\\Rightarrow\\sigma=10$ and $\\mu=108$."
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "ch": 26
   },
   {
    "no": 22,
@@ -909,13 +916,18 @@
      "label": "(a)",
      "marks": "3%",
      "en": "Solve the inequality $(x^{2}-4)^{2}(x^{2}+3x)>0$.",
-     "zh": "解不等式 $(x^{2}-4)^{2}(x^{2}+3x)>0$。"
+     "zh": "解不等式 $(x^{2}-4)^{2}(x^{2}+3x)>0$。",
+     "topic": "quadratic-inequality",
+     "ch": 6,
+     "sec": "6.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Write down the first three terms of the expansion of $(x-2)^{10}$ in ascending powers of $x$.",
-     "zh": "按 $x$ 的升幂次序，写出 $(x-2)^{10}$ 展开式中的首三项。"
+     "zh": "按 $x$ 的升幂次序，写出 $(x-2)^{10}$ 展开式中的首三项。",
+     "topic": "binomial",
+     "ch": 20
     }
    ],
    "hint": "(a) 平方项永远非负，只可能等于 $0$，所以它不决定符号——真正决定正负的是 $x^{2}+3x$，但要把它等于零的点挖掉。(b) 升幂是 $x$ 的次数从小到大，也就是从常数项开始，$(-2)$ 的指数要从 $10$ 往下减。",

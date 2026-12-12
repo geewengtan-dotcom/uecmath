@@ -1001,13 +1001,19 @@
      "label": "(a)",
      "marks": "3%",
      "en": "The perimeter of the shaded region.",
-     "zh": "阴影部分的周长。"
+     "zh": "阴影部分的周长。",
+     "topic": "sector-segment",
+     "ch": 8,
+     "sec": "8.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "The area of the shaded region.",
-     "zh": "阴影部分的面积。"
+     "zh": "阴影部分的面积。",
+     "topic": "sector-segment",
+     "ch": 8,
+     "sec": "8.2"
     }
    ],
    "figure": {
@@ -1049,7 +1055,9 @@
      "text": "$56.55+7.31=\\boxed{63.9\\ \\text{cm}^{2}}$。",
      "textEn": "$56.55+7.31=\\boxed{63.9\\ \\text{cm}^{2}}$."
     }
-   ]
+   ],
+   "ch": 8,
+   "sec": "8.2"
   },
   {
    "no": 9,
@@ -1068,19 +1076,28 @@
      "label": "(a)(i)",
      "marks": "1.5%",
      "en": "The probability of guessing wrongly at least 1 work.",
-     "zh": "至少猜错 1 幅的概率。"
+     "zh": "至少猜错 1 幅的概率。",
+     "topic": "binomial-prob",
+     "ch": 20,
+     "sec": "20.4"
     },
     {
      "label": "(a)(ii)",
      "marks": "1.5%",
      "en": "The probability of guessing exactly 3 works correctly.",
-     "zh": "恰好猜对 3 幅的概率。"
+     "zh": "恰好猜对 3 幅的概率。",
+     "topic": "binomial-prob",
+     "ch": 20,
+     "sec": "20.4"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "A milk-tea shop makes 250 cups a day at a cost of RM 3.50 each, selling at RM 12.00; unsold cups are thrown away. Records show 57% of the cups are sold on average. Find the expected daily profit.",
-     "zh": "某奶茶店每日制作 250 杯，每杯成本 RM 3.50，售价 RM 12.00，当天卖不出即报废。根据记录，平均每日可售出 57%。求每日获利的期望值。"
+     "zh": "某奶茶店每日制作 250 杯，每杯成本 RM 3.50，售价 RM 12.00，当天卖不出即报废。根据记录，平均每日可售出 57%。求每日获利的期望值。",
+     "topic": "expectation",
+     "ch": 26,
+     "sec": "26.3"
     }
    ],
    "hint": "(a) 猜对与否各半，$X\\sim B(6,\\tfrac12)$：「至少猜错 1 幅」用补事件 $1-P(\\text{全对})$；「恰好对 3 幅」用 $C_{3}^{6}(\\tfrac12)^{6}$。(b) 每杯先算「卖出赚多少、卖不掉亏多少」，再乘上各自概率，最后乘 250 杯——不要用 250 乘单杯售价。",
@@ -1268,19 +1285,28 @@
      "label": "(a)",
      "marks": "3%",
      "en": "If $\\lim\\limits_{x\\to2}f(x)$ exists, find $k$.",
-     "zh": "若 $\\lim\\limits_{x\\to2}f(x)$ 存在，求 $k$ 的值。"
+     "zh": "若 $\\lim\\limits_{x\\to2}f(x)$ 存在，求 $k$ 的值。",
+     "topic": "limit",
+     "ch": 21,
+     "sec": "21.1"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Find $\\dfrac{dy}{dx}$ for the curve $5x-2y=xy^{2}$.",
-     "zh": "求曲线 $5x-2y=xy^{2}$ 的 $\\dfrac{dy}{dx}$。"
+     "zh": "求曲线 $5x-2y=xy^{2}$ 的 $\\dfrac{dy}{dx}$。",
+     "topic": "differentiation",
+     "ch": 22,
+     "sec": "22.2"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "en": "The shaded region in Figure 3 is bounded by the curve $y=x^{2}+2$, the line $y=k$ and the $y$-axis. When this region is rotated through $360^{\\circ}$ about the $y$-axis, the volume of the solid formed is $\\dfrac{9}{2}\\pi$ cubic units. Find $k$.",
-     "zh": "图 3 的阴影区域是由曲线 $y=x^{2}+2$、直线 $y=k$ 及 $y$ 轴所围成。若阴影区域绕 $y$ 轴旋转 $360^{\\circ}$ 所生成的旋转体体积为 $\\dfrac{9}{2}\\pi$ 立方单位，求 $k$ 的值。"
+     "zh": "图 3 的阴影区域是由曲线 $y=x^{2}+2$、直线 $y=k$ 及 $y$ 轴所围成。若阴影区域绕 $y$ 轴旋转 $360^{\\circ}$ 所生成的旋转体体积为 $\\dfrac{9}{2}\\pi$ 立方单位，求 $k$ 的值。",
+     "topic": "solid-of-revolution",
+     "ch": 24,
+     "sec": "24.4"
     }
    ],
    "figure": {

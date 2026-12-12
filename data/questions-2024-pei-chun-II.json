@@ -245,7 +245,8 @@
      "textEn": "The sum is $\\approx0.9500$, option C."
     }
    ],
-   "ch": 20
+   "ch": 20,
+   "sec": "20.4"
   },
   {
    "no": 6,
@@ -606,7 +607,9 @@
      "text": "交点只有 $1$ 个，选 B。",
      "textEn": "There is exactly one intersection, option B."
     }
-   ]
+   ],
+   "ch": 1,
+   "sec": "1.5"
   },
   {
    "no": 13,
@@ -1963,24 +1966,29 @@
      "marks": "3%",
      "zh": "计算 $\\lim\\limits_{x\\to\\frac{\\pi}{2}}\\dfrac{\\tan4x}{\\tan2x}$。",
      "en": "Evaluate $\\lim\\limits_{x\\to\\frac{\\pi}{2}}\\dfrac{\\tan4x}{\\tan2x}$.",
-     "ch": 21
+     "ch": 21,
+     "topic": "limit",
+     "sec": "21.1"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "利用辛普森法取 $n=3$，计算 $\\displaystyle\\int_{0}^{3}\\left(1+e^{x}\\right)dx$。（答案准确至 $0.01$）",
      "en": "Use Simpson's rule with $n=3$ to evaluate $\\displaystyle\\int_{0}^{3}\\left(1+e^{x}\\right)dx$ (to 2 decimal places).",
-     "ch": 21
+     "ch": 31,
+     "topic": "numerical-methods",
+     "sec": "31.4"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "证明方程式 $e^{x}\\cos2x-1=0$ 在 $x=0.4$ 与 $x=0.45$ 之间有一实根。取 $x=0.45$ 为第一近似值，利用牛顿法求第三近似根。（答案准确至 $0.001$）",
      "en": "Prove that $e^{x}\\cos2x-1=0$ has a root between $x=0.4$ and $x=0.45$. Taking $x=0.45$ as the first approximation, use Newton's method to find the third approximation (to 3 decimal places).",
-     "ch": 21
+     "ch": 31,
+     "topic": "numerical-methods",
+     "sec": "31.4"
     }
-   ],
-   "ch": 21
+   ]
   },
   {
    "no": 12,

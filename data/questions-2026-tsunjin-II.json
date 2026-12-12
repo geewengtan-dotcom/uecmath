@@ -913,13 +913,19 @@
      "label": "(a)",
      "marks": "",
      "en": "Prove the identity $\\sin^4\\theta+\\cos^4\\theta=\\dfrac34+\\dfrac14\\cos4\\theta$.",
-     "zh": "证明恒等式 $\\sin^4\\theta+\\cos^4\\theta=\\dfrac34+\\dfrac14\\cos4\\theta$。"
+     "zh": "证明恒等式 $\\sin^4\\theta+\\cos^4\\theta=\\dfrac34+\\dfrac14\\cos4\\theta$。",
+     "topic": "trig-identities",
+     "ch": 11,
+     "sec": "11.1"
     },
     {
      "label": "(b)",
      "marks": "",
      "en": "Hence, or otherwise, find the general solution of $\\sin^4\\theta+\\cos^4\\theta=\\dfrac78$.",
-     "zh": "据此，或其他方法，求 $\\sin^4\\theta+\\cos^4\\theta=\\dfrac78$ 的一般解。"
+     "zh": "据此，或其他方法，求 $\\sin^4\\theta+\\cos^4\\theta=\\dfrac78$ 的一般解。",
+     "topic": "trig-equation",
+     "ch": 11,
+     "sec": "11.4"
     }
    ],
    "alt": {
@@ -955,7 +961,8 @@
      "text": "$4\\theta=2k\\pi\\pm\\dfrac\\pi3$，除以 $4$：$\\theta=\\dfrac{k\\pi}{2}\\pm\\dfrac{\\pi}{12}$，$k\\in\\mathbb Z$。",
      "textEn": "$4\\theta=2k\\pi\\pm\\dfrac\\pi3$, so $\\theta=\\dfrac{k\\pi}{2}\\pm\\dfrac{\\pi}{12}$ with $k\\in\\mathbb Z$."
     }
-   ]
+   ],
+   "ch": 11
   },
   {
    "no": 18,
@@ -1139,19 +1146,25 @@
      "label": "(a)",
      "marks": "2%",
      "en": "Find the value of $a$.",
-     "zh": "求 $a$ 的值。"
+     "zh": "求 $a$ 的值。",
+     "topic": "curve-sketching",
+     "ch": 28
     },
     {
      "label": "(b)",
      "marks": "2%",
      "en": "Determine the intervals on which $f(x)$ is increasing and those on which it is decreasing.",
-     "zh": "判断函数 $f(x)$ 在哪个区间内递增或递减。"
+     "zh": "判断函数 $f(x)$ 在哪个区间内递增或递减。",
+     "topic": "curve-sketching",
+     "ch": 28
     },
     {
      "label": "(c)",
      "marks": "2%",
      "en": "Find the local maximum and the local minimum of $f(x)$.",
-     "zh": "求 $f(x)$ 的极大值与极小值。"
+     "zh": "求 $f(x)$ 的极大值与极小值。",
+     "topic": "curve-sketching",
+     "ch": 28
     }
    ],
    "alt": {
@@ -1199,7 +1212,8 @@
      "text": "$x=3$ 处由减转增：$f(3)=32\\ln2+9-30=32\\ln2-21\\approx1.181$。",
      "textEn": "At $x=3$ it turns from decreasing to increasing: $f(3)=32\\ln2+9-30=32\\ln2-21\\approx1.181$."
     }
-   ]
+   ],
+   "ch": 28
   },
   {
    "no": 22,
@@ -1219,8 +1233,9 @@
      "marks": "3%",
      "en": "Evaluate $\\displaystyle\\int_1^2 f(x)\\,dx$.",
      "zh": "求 $\\displaystyle\\int_1^2 f(x)\\,dx$。",
-     "ch": 31,
-     "sec": "31.4"
+     "ch": 24,
+     "sec": "24.2",
+     "topic": "definite-integral"
     },
     {
      "label": "(b)",
@@ -1228,7 +1243,8 @@
      "en": "Using the trapezoidal rule with $n=4$, find an approximate value of $\\displaystyle\\int_1^2 f(x)\\,dx$ (correct to four decimal places).",
      "zh": "利用梯形法，取 $n=4$，求 $\\displaystyle\\int_1^2 f(x)\\,dx$ 的近似值（答案准确至四位小数）。",
      "ch": 31,
-     "sec": "31.4"
+     "sec": "31.4",
+     "topic": "numerical-methods"
     }
    ],
    "alt": {
@@ -1276,9 +1292,7 @@
      "text": "$\\dfrac{0.25}{2}\\left[0.6931+2(1.1882)\\right]=0.125\\times3.0695\\approx\\boxed{0.3837}$。",
      "textEn": "$\\dfrac{0.25}{2}\\left[0.6931+2(1.1882)\\right]=0.125\\times3.0695\\approx\\boxed{0.3837}$."
     }
-   ],
-   "ch": 31,
-   "sec": "31.4"
+   ]
   },
   {
    "no": 23,
@@ -1358,19 +1372,28 @@
      "label": "(a)",
      "marks": "2%",
      "en": "Find the Cartesian equation of $C_1$ and state what kind of curve it is.",
-     "zh": "求曲线 $C_1$ 的卡氏方程，并说明它是什么图形。"
+     "zh": "求曲线 $C_1$ 的卡氏方程，并说明它是什么图形。",
+     "topic": "ellipse",
+     "ch": 33,
+     "sec": "33.4"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Take $P$ as centre and draw a circle of radius 2. When this circle is externally tangent to the circle $(x-5)^2+y^2=1$, find the value of $\\cos t$.",
-     "zh": "以 $P$ 为圆心，作一半径为 $2$ 的圆。当此圆与另一圆 $(x-5)^2+y^2=1$ 外切时，求 $\\cos t$ 的值。"
+     "zh": "以 $P$ 为圆心，作一半径为 $2$ 的圆。当此圆与另一圆 $(x-5)^2+y^2=1$ 外切时，求 $\\cos t$ 的值。",
+     "topic": "two-circles",
+     "ch": 16,
+     "sec": "16.5"
     },
     {
      "label": "(c)",
      "marks": "1%",
      "en": "Under the condition in (b), with $t\\in[0,2\\pi)$, how many different positions can $P$ take? Explain.",
-     "zh": "在 (b) 题的条件下，当 $t\\in[0,2\\pi)$ 时，满足条件的点 $P$ 共有多少个不同的位置？说明理由。"
+     "zh": "在 (b) 题的条件下，当 $t\\in[0,2\\pi)$ 时，满足条件的点 $P$ 共有多少个不同的位置？说明理由。",
+     "topic": "two-circles",
+     "ch": 16,
+     "sec": "16.5"
     }
    ],
    "alt": {
@@ -1581,19 +1604,28 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Let $C$ be the hyperbola consisting of all possible positions of the bird. Find the equation of $C$.",
-     "zh": "设候鸟所有可能的位置构成双曲线 $C$。求此双曲线 $C$ 的方程。"
+     "zh": "设候鸟所有可能的位置构成双曲线 $C$。求此双曲线 $C$ 的方程。",
+     "topic": "hyperbola",
+     "ch": 33,
+     "sec": "33.5"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "After leaving $P(5,7)$ the bird flies along a straight line $l$, which is the tangent to $C$ at $P$. Find the equation of $l$.",
-     "zh": "候鸟离开 $P(5,7)$ 后，沿直线 $l$ 飞行。已知直线 $l$ 是双曲线 $C$ 在 $P$ 点的切线，求直线 $l$ 的方程。"
+     "zh": "候鸟离开 $P(5,7)$ 后，沿直线 $l$ 飞行。已知直线 $l$ 是双曲线 $C$ 在 $P$ 点的切线，求直线 $l$ 的方程。",
+     "topic": "hyperbola",
+     "ch": 33,
+     "sec": "33.5"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "en": "The line $l$ meets the $x$-axis and $y$-axis at $A$ and $B$ respectively, and the team plans to use the triangular region $OAB$ as a temporary ecological buffer zone. (i) Find the coordinates of $A$ and $B$. (ii) Find the area of the buffer zone.",
-     "zh": "直线 $l$ 分别与 $x$ 轴及 $y$ 轴相交于 $A$ 和 $B$。科研团队计划将三角形 $OAB$ 所围成的区域划为临时生态缓冲区。(i) 求点 $A$ 和 $B$ 的坐标。(ii) 求生态缓冲区的面积。"
+     "zh": "直线 $l$ 分别与 $x$ 轴及 $y$ 轴相交于 $A$ 和 $B$。科研团队计划将三角形 $OAB$ 所围成的区域划为临时生态缓冲区。(i) 求点 $A$ 和 $B$ 的坐标。(ii) 求生态缓冲区的面积。",
+     "topic": "hyperbola",
+     "ch": 33,
+     "sec": "33.5"
     }
    ],
    "alt": {
@@ -1641,7 +1673,9 @@
      "text": "$S_{\\triangle OAB}=\\dfrac12\\cdot\\dfrac32\\cdot3=\\dfrac94=2.25$ km$^2$。",
      "textEn": "$S_{\\triangle OAB}=\\dfrac12\\cdot\\dfrac32\\cdot3=\\dfrac94=2.25$ km$^2$."
     }
-   ]
+   ],
+   "ch": 33,
+   "sec": "33.5"
   }
  ]
 }

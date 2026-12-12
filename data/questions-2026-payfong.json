@@ -1375,25 +1375,37 @@
      "label": "(a)(i)",
      "marks": "2%",
      "en": "The mass of a mango is normally distributed with mean $800\\text{ g}$ and standard deviation $80\\text{ g}$. Find the probability that a mango chosen at random will have a mass of at least $680\\text{ g}$.",
-     "zh": "芒果重量服从正态分布，均值 $800\\text{ g}$，标准差 $80\\text{ g}$。求随机取一颗芒果重量至少 $680\\text{ g}$ 的概率。"
+     "zh": "芒果重量服从正态分布，均值 $800\\text{ g}$，标准差 $80\\text{ g}$。求随机取一颗芒果重量至少 $680\\text{ g}$ 的概率。",
+     "topic": "normal-distribution",
+     "ch": 26,
+     "sec": "26.7"
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "en": "In a basket containing $150$ mangoes, how many are expected to have a mass of at least $680\\text{ g}$?",
-     "zh": "一篮有 $150$ 颗芒果，预期有多少颗重量至少 $680\\text{ g}$？"
+     "zh": "一篮有 $150$ 颗芒果，预期有多少颗重量至少 $680\\text{ g}$？",
+     "topic": "normal-distribution",
+     "ch": 26,
+     "sec": "26.7"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "In a lucky draw, there are $50$ cash prizes: one of RM1000, $8$ of RM200, $20$ of RM50, and the rest of RM5. A person draws a prize once; find the expected value of the prize.",
-     "zh": "抽奖共 $50$ 个现金奖：$1$ 个 RM1000、$8$ 个 RM200、$20$ 个 RM50，其余为 RM5。某人抽一次，求所得奖金的期望值。"
+     "zh": "抽奖共 $50$ 个现金奖：$1$ 个 RM1000、$8$ 个 RM200、$20$ 个 RM50，其余为 RM5。某人抽一次，求所得奖金的期望值。",
+     "topic": "expectation",
+     "ch": 26,
+     "sec": "26.3"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "en": "$6$ men and $5$ women sit around a circular table. How many different ways of seating are there if any two women cannot sit next to each other?",
-     "zh": "$6$ 名男子与 $5$ 名女子围圆桌而坐。若任意两名女子都不能相邻，共有多少种坐法？"
+     "zh": "$6$ 名男子与 $5$ 名女子围圆桌而坐。若任意两名女子都不能相邻，共有多少种坐法？",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     }
    ],
    "hint": "(a) 先标准化 $\\dfrac{680-800}{80}=-1.5$。(b) 先算出 RM5 的个数，别忘了 $1+8+20=29$。(c) 圆桌排法先固定男子（$(6-1)!$），女子插空，注意是「6 个空挑 5 个」。",

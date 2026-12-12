@@ -101,7 +101,9 @@
           "text": "最小值为 $4$（在 $a=b=\\dfrac{1}{2}$ 时取到），选 B。",
           "textEn": "The minimum is $4$, attained at $a=b=\\frac{1}{2}$, i.e. option B."
         }
-      ]
+      ],
+      "ch": 13,
+      "sec": "13.2"
     },
     {
       "no": 3,
@@ -1143,13 +1145,18 @@
           "label": "(a)",
           "marks": "4%",
           "en": "Expand $(1-2x)^{\\frac{1}{2}}$ in ascending powers of $x$, up to the term in $x^{2}$. Hence, by substituting $x=\\dfrac{1}{9}$, find an approximation for $\\sqrt{7}$ to three decimal places.",
-          "zh": "将 $(1-2x)^{\\frac{1}{2}}$ 按 $x$ 的升幂展开，至 $x^{2}$ 项。据此取 $x=\\dfrac{1}{9}$，求 $\\sqrt{7}$ 的近似值（准确到三位小数）。"
+          "zh": "将 $(1-2x)^{\\frac{1}{2}}$ 按 $x$ 的升幂展开，至 $x^{2}$ 项。据此取 $x=\\dfrac{1}{9}$，求 $\\sqrt{7}$ 的近似值（准确到三位小数）。",
+          "topic": "binomial",
+          "ch": 20
         },
         {
           "label": "(b)",
           "marks": "2%",
           "en": "$5$ boys and $3$ girls are seated around a circular table. In how many ways can they be seated if no girls are seated next to each other?",
-          "zh": "$5$ 名男生与 $3$ 名女生围圆桌而坐。若没有两名女生相邻，共有多少种坐法？"
+          "zh": "$5$ 名男生与 $3$ 名女生围圆桌而坐。若没有两名女生相邻，共有多少种坐法？",
+          "topic": "permutation",
+          "ch": 19,
+          "sec": "19.2"
         }
       ],
       "hint": "(a) 用二项级数 $(1+u)^{\\frac12}=1+\\dfrac{u}{2}-\\dfrac{u^{2}}{8}+\\cdots$，把 $u=-2x$ 代进去；$x=\\dfrac19$ 时 $1-2x=\\dfrac79$，正好可以开根成 $\\dfrac{\\sqrt7}{3}$，这就是要乘 3 的原因。(b) 先排男生（环形只算相对次序），再在 5 个空隙里选 3 个放女生并排列。",
@@ -1419,15 +1426,17 @@
           "en": "As shown in Figure 2, prove that the area of the ellipse $\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1$ is $\\pi ab$ square units.",
           "zh": "如图 (2)，证明椭圆 $\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1$ 的面积为 $\\pi ab$ 平方单位。",
           "ch": 33,
-          "sec": "33.4"
+          "sec": "33.4",
+          "topic": "ellipse"
         },
         {
           "label": "(b)",
           "marks": "5%",
           "en": "Show that the equation $2x^{4}=5+x$ has a root between $x=1$ and $x=2$. Use the Newton's method method to obtain the root, taking $1.4$ as the first approximation (answer correct to three decimal places).",
           "zh": "证明方程 $2x^{4}=5+x$ 在 $x=1$ 与 $x=2$ 之间有一根。以 $1.4$ 为首次近似值，用牛顿－拉夫森法求此根（答案准确到三位小数）。",
-          "ch": 33,
-          "sec": "33.4"
+          "ch": 31,
+          "sec": "31.4",
+          "topic": "numerical-methods"
         }
       ],
       "figure": {
@@ -1481,9 +1490,7 @@
           "text": "(a) 已证 $A=\\pi ab$；(b) 根为 $\\boxed{x\\approx1.334}$。",
           "textEn": "(a) $A=\\pi ab$ proved; (b) the root is $\\boxed{x\\approx1.334}$."
         }
-      ],
-      "ch": 33,
-      "sec": "33.4"
+      ]
     },
     {
       "no": 27,

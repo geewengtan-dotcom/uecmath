@@ -1044,13 +1044,18 @@
      "label": "(a)",
      "marks": "2%",
      "en": "How many different arrangements are there if the $10$ beads are placed in a row?",
-     "zh": "将 $10$ 颗珠子排成一排，有几种不同的排列？"
+     "zh": "将 $10$ 颗珠子排成一排，有几种不同的排列？",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "en": "A bead is drawn at random, its colour noted, then replaced; a second bead is then drawn. Find the probability that the two beads are of the same colour.",
-     "zh": "任意从盒子中抽取一颗珠子，观察颜色后放回。随后，再任意抽取一颗珠子。求两颗珠子为同样颜色的概率。"
+     "zh": "任意从盒子中抽取一颗珠子，观察颜色后放回。随后，再任意抽取一颗珠子。求两颗珠子为同样颜色的概率。",
+     "topic": "probability",
+     "ch": 26
     }
    ],
    "hint": "(a) 同色的珠子彼此不可分辨，所以用「重排」公式 $\\dfrac{n!}{n_1!n_2!n_3!}$，不是 $10!$。(b) 有放回 → 两次独立，按颜色分三种情况各自相乘再相加。",
@@ -1646,13 +1651,18 @@
      "label": "(a)",
      "marks": "6%",
      "en": "The shaded region in Figure 6 is bounded by the curves $y=e^{2x}$ and $y=3e^{x}-2$. Find (i) the $x$-coordinate of the intersection point $P$; (ii) the volume of the solid generated when the shaded region is rotated through $360^{\\circ}$ about the $x$-axis.",
-     "zh": "图 6 中的阴影区域是由曲线 $y=e^{2x}$ 及 $y=3e^{x}-2$ 所围成。求 (i) 交点 $P$ 的 $x$ 坐标；(ii) 阴影区域绕 $x$ 轴旋转 $360^{\\circ}$ 所生成的旋转体体积。"
+     "zh": "图 6 中的阴影区域是由曲线 $y=e^{2x}$ 及 $y=3e^{x}-2$ 所围成。求 (i) 交点 $P$ 的 $x$ 坐标；(ii) 阴影区域绕 $x$ 轴旋转 $360^{\\circ}$ 所生成的旋转体体积。",
+     "topic": "area-between-curves",
+     "ch": 24,
+     "sec": "24.3"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "Given $f(x)=\\ln(2x)$, $x>0$. (i) Use the derivative to determine the concavity of the graph of $f$. (ii) By observing the pattern, write down the $100$th derivative $f^{(100)}(x)$ of $f$.",
-     "zh": "已知 $f(x)=\\ln(2x)$，$x>0$。(i) 应用导数判断 $f$ 图像的凸向。(ii) 观察规律，写出 $f$ 的第 $100$ 阶导数 $f^{(100)}(x)$。"
+     "zh": "已知 $f(x)=\\ln(2x)$，$x>0$。(i) 应用导数判断 $f$ 图像的凸向。(ii) 观察规律，写出 $f$ 的第 $100$ 阶导数 $f^{(100)}(x)$。",
+     "topic": "concavity",
+     "ch": 28
     }
    ],
    "figure": {

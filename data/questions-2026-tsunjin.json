@@ -1495,19 +1495,28 @@
      "label": "(a)",
      "marks": "5%",
      "zh": "$8$ 人围坐一圆桌开会，其中甲、乙两人必须相邻；丙、丁两人不能相邻。求共有多少种不同的坐法？",
-     "en": "Eight people sit around a circular table. A and B must sit next to each other, while C and D must not. How many different seating arrangements are there?"
+     "en": "Eight people sit around a circular table. A and B must sit next to each other, while C and D must not. How many different seating arrangements are there?",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(b)(i)",
      "marks": "1%",
      "zh": "求 $p$ 的值。",
-     "en": "Find the value of $p$."
+     "en": "Find the value of $p$.",
+     "topic": "binomial-prob",
+     "ch": 20,
+     "sec": "20.4"
     },
     {
      "label": "(b)(ii)",
      "marks": "4%",
      "zh": "若该运动员在接下来的练习中进行 $4$ 次独立射击，求该运动员至少击中目标 $2$ 次的概率。",
-     "en": "If the athlete makes $4$ independent shots in the next practice, find the probability of hitting the target at least twice."
+     "en": "If the athlete makes $4$ independent shots in the next practice, find the probability of hitting the target at least twice.",
+     "topic": "binomial-prob",
+     "ch": 20,
+     "sec": "20.4"
     }
    ]
   },
@@ -1793,19 +1802,26 @@
      "label": "(a)(i)",
      "marks": "3%",
      "zh": "函数 $f(x)$ 的增减区间。",
-     "en": "The intervals on which $f(x)$ increases and decreases."
+     "en": "The intervals on which $f(x)$ increases and decreases.",
+     "topic": "curve-sketching",
+     "ch": 28
     },
     {
      "label": "(a)(ii)",
      "marks": "2%",
      "zh": "函数 $f(x)$ 的凸向区间。",
-     "en": "The concavity intervals of $f(x)$."
+     "en": "The concavity intervals of $f(x)$.",
+     "topic": "concavity",
+     "ch": 28
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "求由该曲线、$x$ 轴以及直线 $y=-x+3$ 和 $x=4$ 所围成的区域，绕 $x$ 轴旋转一周所生成的旋转体体积。",
-     "en": "Find the volume of the solid generated when the region bounded by the curve, the $x$-axis, the line $y=-x+3$ and $x=4$ is rotated through one complete revolution about the $x$-axis."
+     "en": "Find the volume of the solid generated when the region bounded by the curve, the $x$-axis, the line $y=-x+3$ and $x=4$ is rotated through one complete revolution about the $x$-axis.",
+     "topic": "solid-of-revolution",
+     "ch": 24,
+     "sec": "24.4"
     }
    ],
    "figure": {

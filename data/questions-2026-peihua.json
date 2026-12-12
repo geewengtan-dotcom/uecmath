@@ -341,7 +341,8 @@
     "body": "算出 $A^{2}=-A$ 后，方程变成 $(p-1)A=-qI$。不必讲「$A$ 不是 $kI$」这类道理，直接比两个位置的元素：比右上角，左边是 $2(p-1)$，右边是 $0$，得 $p=1$；再比左上角，左边 $-3(p-1)=0$，右边 $-q$，得 $q=0$。两个元素、两行字就完事。",
     "bodyEn": "With $A^{2}=-A$ the equation is $(p-1)A=-qI$. Compare the top-right entries: $2(p-1)=0$, so $p=1$; then the top-left: $-3(p-1)=-q$, so $q=0$."
    },
-   "ch": 15
+   "ch": 15,
+   "sec": "15.1"
   },
   {
    "no": 9,
@@ -539,7 +540,7 @@
     "bodyEn": "$175=S_{5}$ and $116=S_{4}$ are the halfway results — deliberately planted as B and C."
    },
    "ch": 13,
-   "sec": "13.2"
+   "sec": "13.1"
   },
   {
    "no": 14,
@@ -1117,19 +1118,27 @@
      "label": "(a)",
      "marks": "4%",
      "en": "Solve the system $\\begin{cases}x^{2}<9\\\\ 8-x^{2}<x+6\\end{cases}$.",
-     "zh": "解不等式组 $\\begin{cases}x^{2}<9\\\\ 8-x^{2}<x+6\\end{cases}$。"
+     "zh": "解不等式组 $\\begin{cases}x^{2}<9\\\\ 8-x^{2}<x+6\\end{cases}$。",
+     "topic": "quadratic-inequality",
+     "ch": 6,
+     "sec": "6.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "Solve $\\begin{cases}6x+y=11\\\\ 17x+3y=31\\end{cases}$ by the inverse matrix method.",
-     "zh": "以逆矩阵法解 $\\begin{cases}6x+y=11\\\\ 17x+3y=31\\end{cases}$。"
+     "zh": "以逆矩阵法解 $\\begin{cases}6x+y=11\\\\ 17x+3y=31\\end{cases}$。",
+     "topic": "matrix-inverse",
+     "ch": 15,
+     "sec": "15.3"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "en": "Express $\\dfrac{\\sqrt6}{\\sqrt{7-\\sqrt{48}}}$ in surd form.",
-     "zh": "以根式表示 $\\dfrac{\\sqrt6}{\\sqrt{7-\\sqrt{48}}}$。"
+     "zh": "以根式表示 $\\dfrac{\\sqrt6}{\\sqrt{7-\\sqrt{48}}}$。",
+     "topic": "surds",
+     "ch": 4
     }
    ],
    "hint": "(a) 两式各自解再取交集，答案应分成两段。(b) 系数矩阵行列式 $=18-17=1$，逆矩阵很好写；记得写出 $A^{-1}$ 再乘常数向量。(c) 关键在 $7-\\sqrt{48}=7-4\\sqrt3=(2-\\sqrt3)^{2}$——先把它凑成完全平方，根号就能拆掉。",
@@ -1314,25 +1323,37 @@
      "label": "(a)",
      "marks": "2%",
      "en": "5 boys and 4 girls sit round a round table. If no two girls sit next to each other, how many different arrangements are there?",
-     "zh": "5 男 4 女围圆而坐，若任何两女不能相邻，问有多少种不同的坐法？"
+     "zh": "5 男 4 女围圆而坐，若任何两女不能相邻，问有多少种不同的坐法？",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "en": "A lucky draw has 100 cash prizes: one of RM1000, five of RM100, twenty of RM10, and the rest RM1. A person draws once. Find the expected value of his prize.",
-     "zh": "在一次幸运抽奖中有 100 个现金奖，其中一个是 RM1000，5 个是 RM100，20 个是 RM10，其余的是 RM1。某人抽奖一次，求他所得奖金的期望值。"
+     "zh": "在一次幸运抽奖中有 100 个现金奖，其中一个是 RM1000，5 个是 RM100，20 个是 RM10，其余的是 RM1。某人抽奖一次，求他所得奖金的期望值。",
+     "topic": "expectation",
+     "ch": 26,
+     "sec": "26.3"
     },
     {
      "label": "(c)(i)",
      "marks": "2%",
      "en": "Table 1 gives the marks of 50 students (marks: number of students) — 55-59: 2, 60-64: 3, 65-69: 15, 70-74: 10, 75-79: 7, 80-84: 9, 85-89: 4. Find the mean.",
-     "zh": "表一为某班 50 名学生的数学分数频数分配表（分数：人数）——55-59：2、60-64：3、65-69：15、70-74：10、75-79：7、80-84：9、85-89：4。求平均数。"
+     "zh": "表一为某班 50 名学生的数学分数频数分配表（分数：人数）——55-59：2、60-64：3、65-69：15、70-74：10、75-79：7、80-84：9、85-89：4。求平均数。",
+     "topic": "central-tendency",
+     "ch": 25,
+     "sec": "25.2"
     },
     {
      "label": "(c)(ii)",
      "marks": "3%",
      "en": "Calculate the standard deviation.",
-     "zh": "计算标准差。"
+     "zh": "计算标准差。",
+     "topic": "central-tendency",
+     "ch": 25,
+     "sec": "25.2"
     }
    ],
    "hint": "(a) 先让 5 个男生围成圆：$(5-1)!=24$，他们之间留下 5 个空位；4 个女生从 5 个空位中各占一个，并且女生自己也有顺序——所以是排列不是组合。(b) 其余 RM1 的有 $100-1-5-20=74$ 个，全部奖品等可能被抽到。(c) 组中值 $57,62,67,72,77,82,87$，标准差用 $\\sqrt{\\frac{\\sum fx^{2}}{n}-\\bar x^{2}}$。",
@@ -1381,13 +1402,19 @@
      "label": "(a)",
      "marks": "4%",
      "en": "If the curve $y=3x^{2}-6x+2$ has gradient $6$ at the point $P(a,b)$, find the equation of the normal at $P$.",
-     "zh": "若曲线 $y=3x^{2}-6x+2$ 在点 $P(a,b)$ 的斜率为 $6$，求过 $P(a,b)$ 的法线方程式。"
+     "zh": "若曲线 $y=3x^{2}-6x+2$ 在点 $P(a,b)$ 的斜率为 $6$，求过 $P(a,b)$ 的法线方程式。",
+     "topic": "differentiation",
+     "ch": 22,
+     "sec": "22.2"
     },
     {
      "label": "(b)",
      "marks": "6%",
      "en": "If $y=x\\sqrt{4+2x^{2}}$, prove that $\\dfrac{dy}{dx}=\\dfrac{4(1+x^{2})}{\\sqrt{4+2x^{2}}}$, and hence evaluate $\\displaystyle\\int_{0}^{4}\\dfrac{1+x^{2}}{\\sqrt{4+2x^{2}}}\\,dx$.",
-     "zh": "若 $y=x\\sqrt{4+2x^{2}}$，试证明 $\\dfrac{dy}{dx}=\\dfrac{4(1+x^{2})}{\\sqrt{4+2x^{2}}}$，据此求 $\\displaystyle\\int_{0}^{4}\\dfrac{1+x^{2}}{\\sqrt{4+2x^{2}}}\\,dx$ 的值。"
+     "zh": "若 $y=x\\sqrt{4+2x^{2}}$，试证明 $\\dfrac{dy}{dx}=\\dfrac{4(1+x^{2})}{\\sqrt{4+2x^{2}}}$，据此求 $\\displaystyle\\int_{0}^{4}\\dfrac{1+x^{2}}{\\sqrt{4+2x^{2}}}\\,dx$ 的值。",
+     "topic": "differentiation",
+     "ch": 22,
+     "sec": "22.2"
     }
    ],
    "hint": "(a) 先令 $y'=6$ 解出 $x$（得 $a$），回代求 $b$；法线斜率是 $-\\frac16$。(b) 用乘积法则：$\\sqrt{4+2x^{2}}+x\\cdot\\dfrac{2x}{\\sqrt{4+2x^{2}}}$，通分后分子恰好是 $4+4x^{2}$。积分不必硬算——把它看作 $\\frac14\\int y'\\,dx=\\frac14[y]_{0}^{4}$。",
@@ -1411,7 +1438,9 @@
      "text": "由证明得 $\\dfrac{1+x^{2}}{\\sqrt{4+2x^{2}}}=\\dfrac14 y'$，故原式 $=\\dfrac14\\left[x\\sqrt{4+2x^{2}}\\right]_{0}^{4}=\\dfrac14\\left(4\\sqrt{36}-0\\right)=\\boxed{6}$。",
      "textEn": "The proof shows $\\dfrac{1+x^{2}}{\\sqrt{4+2x^{2}}}=\\dfrac14y'$, so the integral is $\\dfrac14\\left[x\\sqrt{4+2x^{2}}\\right]_{0}^{4}=\\dfrac14\\left(4\\sqrt{36}-0\\right)=\\boxed{6}$."
     }
-   ]
+   ],
+   "ch": 22,
+   "sec": "22.2"
   },
   {
    "no": 17,

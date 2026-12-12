@@ -683,7 +683,9 @@
      "text": "恰有两个交点的是 $x+y^{2}=0$（即抛物线 $y^{2}=-x$），选 D。",
      "textEn": "The curve with exactly two intersections is $x+y^{2}=0$, the parabola $y^{2}=-x$; option D."
     }
-   ]
+   ],
+   "ch": 1,
+   "sec": "1.5"
   },
   {
    "no": 14,
@@ -1613,24 +1615,28 @@
      "marks": "3%",
      "zh": "求曲线 $xy=1$ 在坐标轴按逆时针方向旋转 $45^{\\circ}$ 后的新方程式。",
      "en": "Find the new equation of the curve $xy=1$ after the axes are rotated $45^{\\circ}$ anticlockwise.",
-     "ch": 33
+     "ch": 32,
+     "topic": "rotational-axes",
+     "sec": "32.2"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "求双曲线的方程式，它的焦点是 $(1,2)$，准线是 $3x-4y+1=0$ 及离心率是 $\\dfrac52$。",
      "en": "Find the equation of the conic whose focus is $(1,2)$, directrix is $3x-4y+1=0$ and eccentricity is $\\dfrac52$.",
-     "ch": 33
+     "ch": 33,
+     "topic": "conic-definition"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "若抛物线 $y^{2}=4x$ 在点 $P\\left(t^{2},2t\\right)$ 的法线与抛物线交于另一点 $Q$，证明 $PQ^{2}=\\dfrac{16\\left(t^{2}+1\\right)^{3}}{t^{4}}$。",
      "en": "The normal to the parabola $y^{2}=4x$ at $P\\left(t^{2},2t\\right)$ meets the parabola again at $Q$. Prove that $PQ^{2}=\\dfrac{16\\left(t^{2}+1\\right)^{3}}{t^{4}}$.",
-     "ch": 33
+     "ch": 33,
+     "topic": "parabola",
+     "sec": "33.3"
     }
-   ],
-   "ch": 33
+   ]
   },
   {
    "no": 9,

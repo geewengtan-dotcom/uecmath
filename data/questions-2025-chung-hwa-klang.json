@@ -159,7 +159,7 @@
     }
    ],
    "ch": 13,
-   "sec": "13.2"
+   "sec": "13.1"
   },
   {
    "no": 4,
@@ -610,7 +610,7 @@
     }
    ],
    "ch": 26,
-   "sec": "26.5"
+   "sec": "26.3"
   },
   {
    "no": 13,
@@ -1368,19 +1368,28 @@
      "label": "(a)",
      "marks": "4%",
      "zh": "三个整数成一等比数列，它们的和是 $56$，积是 $4096$，求这三个数。",
-     "en": "Three integers form a geometric progression with sum $56$ and product $4096$. Find the three numbers."
+     "en": "Three integers form a geometric progression with sum $56$ and product $4096$. Find the three numbers.",
+     "topic": "geometric-sequence",
+     "ch": 13,
+     "sec": "13.2"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "已知两个矩阵 $A=\\begin{pmatrix}2&-1\\\\5&-4\\end{pmatrix}$ 及 $B=\\begin{pmatrix}-14&13\\\\-11&10\\end{pmatrix}$。若 $XA=B$，求矩阵 $X$。",
-     "en": "Given $A=\\begin{pmatrix}2&-1\\\\5&-4\\end{pmatrix}$ and $B=\\begin{pmatrix}-14&13\\\\-11&10\\end{pmatrix}$, if $XA=B$, find the matrix $X$."
+     "en": "Given $A=\\begin{pmatrix}2&-1\\\\5&-4\\end{pmatrix}$ and $B=\\begin{pmatrix}-14&13\\\\-11&10\\end{pmatrix}$, if $XA=B$, find the matrix $X$.",
+     "topic": "matrix",
+     "ch": 15,
+     "sec": "15.1"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "解不等式组 $\\begin{cases}\\dfrac{2}{|x+1|}-7\\ge5\\\\[2mm]2x^{3}-3x^{2}-18x-8<0\\end{cases}$。",
-     "en": "Solve the system of inequalities $\\begin{cases}\\dfrac{2}{|x+1|}-7\\ge5\\\\[2mm]2x^{3}-3x^{2}-18x-8<0\\end{cases}$."
+     "en": "Solve the system of inequalities $\\begin{cases}\\dfrac{2}{|x+1|}-7\\ge5\\\\[2mm]2x^{3}-3x^{2}-18x-8<0\\end{cases}$.",
+     "topic": "rational-inequality",
+     "ch": 6,
+     "sec": "6.3"
     }
    ]
   },
@@ -1441,13 +1450,19 @@
      "label": "(a)",
      "marks": "5%",
      "zh": "利用克兰姆法则解联立方程组：$\\begin{cases}x+3y+2z=-4\\\\2x+y+4z=-3\\\\3x+4y+z=-2\\end{cases}$。",
-     "en": "Use Cramer's rule to solve $\\begin{cases}x+3y+2z=-4\\\\2x+y+4z=-3\\\\3x+4y+z=-2\\end{cases}$."
+     "en": "Use Cramer's rule to solve $\\begin{cases}x+3y+2z=-4\\\\2x+y+4z=-3\\\\3x+4y+z=-2\\end{cases}$.",
+     "topic": "system-equations",
+     "ch": 15,
+     "sec": "15.4"
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "一圆过点 $P(6,-4)$ 及 $B(1,7)$，且圆心在直线 $2x-3y=6$ 上，求圆的方程式。",
-     "en": "A circle passes through $P(6,-4)$ and $B(1,7)$ with its centre on the line $2x-3y=6$. Find its equation."
+     "en": "A circle passes through $P(6,-4)$ and $B(1,7)$ with its centre on the line $2x-3y=6$. Find its equation.",
+     "topic": "circle",
+     "ch": 16,
+     "sec": "16.2"
     }
    ]
   },
@@ -1581,19 +1596,27 @@
      "label": "(a)",
      "marks": "5%",
      "zh": "下表所示为三种榴莲品种，分别为猫山王、D24 与红虾在 2024 年及 2025 年的价比及权数资料。(i) 以 2024 年为基期，求 P、Q、R；(ii) 求这三种品种的榴莲在 2025 年的物价指数。（答案准确至 2 位小数）",
-     "en": "The table gives the price relatives and weights of three durian varieties (Musang King, D24 and Red Prawn) for 2024 and 2025. (i) Taking 2024 as the base year, find P, Q and R; (ii) find the price index of these three varieties in 2025. (Correct to 2 decimal places.)"
+     "en": "The table gives the price relatives and weights of three durian varieties (Musang King, D24 and Red Prawn) for 2024 and 2025. (i) Taking 2024 as the base year, find P, Q and R; (ii) find the price index of these three varieties in 2025. (Correct to 2 decimal places.)",
+     "topic": "index-numbers",
+     "ch": 25,
+     "sec": "25.4"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "将六个不同颜色的杯子及四罐不同口味的果汁排成环形，其中罐装饮料不能相邻，问有多少种不同的排法？",
-     "en": "Six differently coloured cups and four cans of different fruit juices are arranged in a circle so that no two cans are adjacent. How many different arrangements are there?"
+     "en": "Six differently coloured cups and four cans of different fruit juices are arranged in a circle so that no two cans are adjacent. How many different arrangements are there?",
+     "topic": "permutation",
+     "ch": 19,
+     "sec": "19.2"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "某人在开车上班的路途中需经过四个交通灯。已知每个交通灯的红灯、黄灯及绿灯的亮灯时间分别是 $90$ 秒、$5$ 秒及 $25$ 秒。求下列各事件的概率：(i) 在每个交通灯都遇到红灯；(ii) 只有前两个交通灯遇红灯。",
-     "en": "On the way to work a driver passes four traffic lights, each showing red for $90$ s, yellow for $5$ s and green for $25$ s. Find the probability that (i) all four lights are red; (ii) only the first two lights are red."
+     "en": "On the way to work a driver passes four traffic lights, each showing red for $90$ s, yellow for $5$ s and green for $25$ s. Find the probability that (i) all four lights are red; (ii) only the first two lights are red.",
+     "topic": "probability",
+     "ch": 26
     }
    ]
   },
@@ -1743,31 +1766,35 @@
      "marks": "3%",
      "zh": "应用代换法，设 $u=x+1$，求定积分 $\\displaystyle\\int_{0}^{8}\\dfrac{3x-2}{\\sqrt{x+1}}dx$。",
      "en": "Using the substitution $u=x+1$, evaluate $\\displaystyle\\int_{0}^{8}\\dfrac{3x-2}{\\sqrt{x+1}}dx$.",
-     "ch": 22
+     "ch": 23,
+     "topic": "integration-by-substitution",
+     "sec": "23.3"
     },
     {
      "label": "(b)(i)",
      "marks": "1%",
      "zh": "已知 $\\dfrac{dy}{dx}=ax-8$，且在此曲线 $y=f(x)$ 上一点 $(4,7)$ 的切线斜率是 $8$。求 $a$ 的值。",
      "en": "Given $\\dfrac{dy}{dx}=ax-8$ and that the tangent to the curve $y=f(x)$ at $(4,7)$ has gradient $8$, find $a$.",
-     "ch": 22
+     "ch": 23,
+     "topic": "indefinite-integral"
     },
     {
      "label": "(b)(ii)",
      "marks": "3%",
      "zh": "据此，求曲线的方程式。",
      "en": "Hence find the equation of the curve.",
-     "ch": 22
+     "ch": 23,
+     "topic": "indefinite-integral"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "若 $2x^{2}+y^{2}=6x$，求 $x^{2}+y^{2}+2x$ 的最大值。",
      "en": "If $2x^{2}+y^{2}=6x$, find the maximum value of $x^{2}+y^{2}+2x$.",
-     "ch": 22
+     "ch": 28,
+     "topic": "curve-sketching"
     }
-   ],
-   "ch": 22
+   ]
   },
   {
    "no": 12,
@@ -1833,21 +1860,27 @@
      "marks": "4%",
      "zh": "已知 $y=x\\sqrt{3x+1}$，证明 $\\dfrac{dy}{dx}=\\dfrac{9x+2}{2\\sqrt{3x+1}}$。据此，求定积分 $\\displaystyle\\int_{1}^{5}\\dfrac{27x+6}{\\sqrt{3x+1}}dx$ 的值。",
      "en": "Given $y=x\\sqrt{3x+1}$, prove that $\\dfrac{dy}{dx}=\\dfrac{9x+2}{2\\sqrt{3x+1}}$ and hence evaluate $\\displaystyle\\int_{1}^{5}\\dfrac{27x+6}{\\sqrt{3x+1}}dx$.",
-     "ch": 22
+     "ch": 22,
+     "topic": "differentiation",
+     "sec": "22.2"
     },
     {
      "label": "(b)",
      "marks": "2%",
      "zh": "求曲线 $x^{2}-xy-y^{2}=1$ 在点 $(2,-3)$ 的法线斜率。",
      "en": "Find the gradient of the normal to the curve $x^{2}-xy-y^{2}=1$ at the point $(2,-3)$.",
-     "ch": 22
+     "ch": 22,
+     "topic": "differentiation",
+     "sec": "22.2"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "图 2 中的阴影部分是由曲线 $y=4-x^{2}$ 与直线 $2x+y=4$ 所围成。求阴影部分的区域绕 $x$ 轴旋转 $360^{\\circ}$ 所形成的旋转体体积。（答案以 $\\pi$ 表示）",
      "en": "The shaded region in Figure 2 is bounded by the curve $y=4-x^{2}$ and the line $2x+y=4$. Find the volume of the solid formed when this region is rotated through $360^{\\circ}$ about the $x$-axis. (Give the answer in terms of $\\pi$.)",
-     "ch": 22
+     "ch": 24,
+     "topic": "area-between-curves",
+     "sec": "24.3"
     }
    ],
    "figure": {
@@ -1855,8 +1888,7 @@
     "alt": "y=4-x^2 与 2x+y=4 所围的阴影部分",
     "caption": "图 2：$y=4-x^{2}$ 与 $2x+y=4$ 所围的区域",
     "captionEn": "Figure 2: the region bounded by $y=4-x^{2}$ and $2x+y=4$"
-   },
-   "ch": 22
+   }
   }
  ]
 }

@@ -284,7 +284,9 @@
     "titleEn": "avoid the sum formula",
     "body": "$S_{9}-S_{3}=a_{4}+\\cdots+a_{9}=r^{3}S_{6}$，而 $S_{9}-S_{3}=S_{6}-S_{3}$ 由等差条件可得。于是 $r^{3}S_{6}=S_{6}-S_{3}$，两边同除 $S_{3}$ 立刻得到关于 $r^{3}$ 的一次方程。",
     "bodyEn": "$S_9-S_3=r^{3}S_6$ while the AP condition gives $S_9-S_3=S_6-S_3$, so $r^{3}S_6=S_6-S_3$, a linear equation in $r^{3}$ once you divide by $S_3$."
-   }
+   },
+   "ch": 13,
+   "sec": "13.2"
   },
   {
    "no": 7,
@@ -1602,8 +1604,9 @@
      "marks": "5%",
      "en": "Divide $[0,2]$ into six equal subintervals and use the trapezoidal rule to estimate the area bounded by $y=\\sqrt{4-x^{2}}$, the positive $x$-axis and the positive $y$-axis. (Correct to 3 decimal places.)",
      "zh": "将区间 $[0,2]$ 等分为六个小区间，用梯形法计算由曲线 $y=\\sqrt{4-x^{2}}$、正 $x$ 轴及正 $y$ 轴所围成的区域面积的近似值。（答案准确至 $0.001$）",
-     "ch": 24,
-     "sec": "24.3"
+     "ch": 31,
+     "sec": "31.4",
+     "topic": "numerical-methods"
     },
     {
      "label": "(b)",
@@ -1611,7 +1614,8 @@
      "en": "Find the area of the shaded region bounded by $r=\\sqrt3\\sin\\theta$ and $r=3\\cos\\theta$.",
      "zh": "如图 4，求曲线 $r=\\sqrt3\\sin\\theta$ 与 $r=3\\cos\\theta$ 所围成阴影部分的面积。",
      "ch": 24,
-     "sec": "24.3"
+     "sec": "24.3",
+     "topic": "area-between-curves"
     }
    ],
    "figure": {
@@ -1659,9 +1663,7 @@
      "text": "$=\\dfrac{5\\pi}{8}-\\dfrac{3\\sqrt3}{4}\\approx\\boxed{0.665}$。",
      "textEn": "Using $\\sin^{2}\\theta=\\dfrac{1-\\cos2\\theta}{2}$ and $\\cos^{2}\\theta=\\dfrac{1+\\cos2\\theta}{2}$ gives $A=\\dfrac{5\\pi}{8}-\\dfrac{3\\sqrt3}{4}\\approx\\boxed{0.665}$."
     }
-   ],
-   "ch": 24,
-   "sec": "24.3"
+   ]
   },
   {
    "no": 30,

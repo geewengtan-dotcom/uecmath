@@ -46,7 +46,9 @@
     "titleEn": "read it as a distance to a fixed point",
     "body": "直线族恒过 $Q(-1,0)$，所以 $P(0,-1)$ 到动直线的距离永远不超过 $|PQ|=\\sqrt2$；取 $PQ\\perp$ 该直线（斜率 $1$）即能达到，一步出答案。",
     "bodyEn": "The family passes through $Q(-1,0)$, so the distance from $P(0,-1)$ never exceeds $|PQ|=\\sqrt2$, and equality holds when the line is perpendicular to $PQ$ (gradient $1$)."
-   }
+   },
+   "ch": 1,
+   "sec": "1.7"
   },
   {
    "no": 2,
@@ -1308,19 +1310,28 @@
      "label": "(a)",
      "marks": "3%",
      "en": "Using the sum of an infinite geometric series, express in terms of $\\theta$ the total arc length $S$ swept by the ride from the start of deceleration until it stops completely.",
-     "zh": "利用无穷等比级数的公式，以 $\\theta$ 表示海盗船从开始减速到完全静止，所经过的总摆荡弧长 $S$。"
+     "zh": "利用无穷等比级数的公式，以 $\\theta$ 表示海盗船从开始减速到完全静止，所经过的总摆荡弧长 $S$。",
+     "topic": "geometric-sequence",
+     "ch": 13,
+     "sec": "13.2"
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "To keep guests from severe dizziness, safety rules require the total arc length $S$ during deceleration not to exceed $60$ m. Using this condition, solve the inequality that the damping angle $\\theta$ must satisfy (answer in radians).",
-     "zh": "为了确保游客不会因为摇晃过久而感到严重晕眩，游乐园的安全规范严格要求：海盗船减速期间的总摆荡弧长 $S$ 不能超过 $60$ 公尺。试利用此条件，解出阻尼角 $\\theta$ 必须满足的不等式范围（以弧度表示）。"
+     "zh": "为了确保游客不会因为摇晃过久而感到严重晕眩，游乐园的安全规范严格要求：海盗船减速期间的总摆荡弧长 $S$ 不能超过 $60$ 公尺。试利用此条件，解出阻尼角 $\\theta$ 必须满足的不等式范围（以弧度表示）。",
+     "topic": "radian-measure",
+     "ch": 8,
+     "sec": "8.1"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "en": "To extend the machine's life the engineers first set the damper so that $\\sin\\theta=\\dfrac45$. Use trigonometric identities to find $\\cos\\theta$ and the resulting total arc length $S$. Does this setting satisfy the safety rule in (b)?",
-     "zh": "假设工程师为了延长机件寿命，初步将阻尼器参数调整为 $\\sin\\theta=\\dfrac45$。试利用三角函数的恒等关系求出 $\\cos\\theta$ 之值，并计算此时的总摆荡弧长 $S$ 为多少公尺？这项设定是否符合 (b) 的安全规范？"
+     "zh": "假设工程师为了延长机件寿命，初步将阻尼器参数调整为 $\\sin\\theta=\\dfrac45$。试利用三角函数的恒等关系求出 $\\cos\\theta$ 之值，并计算此时的总摆荡弧长 $S$ 为多少公尺？这项设定是否符合 (b) 的安全规范？",
+     "topic": "trig-equation",
+     "ch": 11,
+     "sec": "11.4"
     }
    ],
    "figure": {

@@ -255,7 +255,7 @@
    ],
    "status": "checked",
    "ch": 13,
-   "sec": "13.2"
+   "sec": "13.1"
   },
   {
    "no": 7,
@@ -534,7 +534,9 @@
     "alt": "半圆 OACB 与以 B 为圆心的弧 CD",
     "caption": "题 12 图",
     "captionEn": "Figure for Q12"
-   }
+   },
+   "ch": 8,
+   "sec": "8.2"
   },
   {
    "no": 13,
@@ -1191,13 +1193,18 @@
      "label": "(a)",
      "marks": "5%",
      "zh": "解方程式 $3^{2+x}+2\\left(3^{1-x}\\right)-21=0$。",
-     "en": "Solve $3^{2+x}+2\\left(3^{1-x}\\right)-21=0$."
+     "en": "Solve $3^{2+x}+2\\left(3^{1-x}\\right)-21=0$.",
+     "topic": "indices",
+     "ch": 12
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "已知一多项式 $f(x)$ 除以 $x+1$ 得余数 6，除以 $x-3$ 得余数 10。求 $f(x)$ 除以 $(x+1)(x-3)$ 所得的余式。",
-     "en": "A polynomial $f(x)$ leaves remainder 6 on division by $x+1$ and remainder 10 on division by $x-3$. Find the remainder when $f(x)$ is divided by $(x+1)(x-3)$."
+     "en": "A polynomial $f(x)$ leaves remainder 6 on division by $x+1$ and remainder 10 on division by $x-3$. Find the remainder when $f(x)$ is divided by $(x+1)(x-3)$.",
+     "topic": "factor-theorem",
+     "ch": 3,
+     "sec": "3.3"
     }
    ]
   },
@@ -1497,13 +1504,18 @@
      "label": "(a)",
      "marks": "5%",
      "zh": "若函数 $f(x)=8x+\\dfrac{1}{2x^{2}}$ 在 $x=k$ 处有一极值点，求 $k$ 的值并判断该极值点是极大值点还是极小值点。",
-     "en": "If $f(x)=8x+\\dfrac{1}{2x^{2}}$ has a stationary point at $x=k$, find $k$ and determine whether it is a maximum or a minimum."
+     "en": "If $f(x)=8x+\\dfrac{1}{2x^{2}}$ has a stationary point at $x=k$, find $k$ and determine whether it is a maximum or a minimum.",
+     "topic": "curve-sketching",
+     "ch": 28
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "已知函数 $y=\\dfrac{2x^{2}}{3x-1}$，求 $\\dfrac{dy}{dx}$。据此，求 $\\displaystyle\\int_{-1}^{1}\\dfrac{x(3x-2)}{5(3x-1)^{2}}\\,dx$。",
-     "en": "Given $y=\\dfrac{2x^{2}}{3x-1}$, find $\\dfrac{dy}{dx}$, and hence evaluate $\\displaystyle\\int_{-1}^{1}\\dfrac{x(3x-2)}{5(3x-1)^{2}}\\,dx$."
+     "en": "Given $y=\\dfrac{2x^{2}}{3x-1}$, find $\\dfrac{dy}{dx}$, and hence evaluate $\\displaystyle\\int_{-1}^{1}\\dfrac{x(3x-2)}{5(3x-1)^{2}}\\,dx$.",
+     "topic": "differentiation",
+     "ch": 22,
+     "sec": "22.2"
     }
    ],
    "issue": "$y$ 在 $x=\\frac13$ 处有竖直渐近线，区间 $[-1,1]$ 跨越该点，严格而言此广义积分发散；本卷按原卷意图取反导数代值，得 $\\frac{3}{20}$。",
@@ -1562,15 +1574,17 @@
      "zh": "求曲线 $(xy)^{2}+2x^{2}+y^{2}=7$ 在点 $(1,-2)$ 的法线方程。",
      "en": "Find the equation of the normal to $(xy)^{2}+2x^{2}+y^{2}=7$ at $(1,-2)$.",
      "ch": 22,
-     "sec": "22.5"
+     "sec": "22.2",
+     "topic": "differentiation"
     },
     {
      "label": "(b)",
      "marks": "5%",
      "zh": "右图中的阴影区域由曲线 $y^{2}=3x$ 与曲线 $y=\\dfrac13x^{2}$ 所围成。求此区域绕 $x$ 轴旋转一周所形成的旋转体体积。",
      "en": "The shaded region is bounded by $y^{2}=3x$ and $y=\\dfrac13x^{2}$. Find the volume formed when it is rotated through one revolution about the $x$-axis.",
-     "ch": 22,
-     "sec": "22.5"
+     "ch": 24,
+     "sec": "24.4",
+     "topic": "solid-of-revolution"
     }
    ],
    "figure": {
@@ -1580,9 +1594,7 @@
     "captionEn": "Figure for 12(b)"
    },
    "issue": "原卷点 $(1,-2)$ 不在曲线 $(xy)^{2}+2x^{2}+y^{2}=7$ 上（代入得 $10\\neq7$）；此处按原卷给定的点计算斜率，法线为 $2x+3y+4=0$。",
-   "issueEn": "The point $(1,-2)$ does not lie on $(xy)^{2}+2x^{2}+y^{2}=7$ (substitution gives $10\\neq7$); the gradient is computed from the given point, giving the normal $2x+3y+4=0$.",
-   "ch": 22,
-   "sec": "22.5"
+   "issueEn": "The point $(1,-2)$ does not lie on $(xy)^{2}+2x^{2}+y^{2}=7$ (substitution gives $10\\neq7$); the gradient is computed from the given point, giving the normal $2x+3y+4=0$."
   }
  ]
 }

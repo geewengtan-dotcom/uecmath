@@ -614,7 +614,7 @@
     }
    ],
    "ch": 13,
-   "sec": "13.2"
+   "sec": "13.1"
   },
   {
    "no": 12,
@@ -1578,19 +1578,26 @@
      "label": "(a)(i)",
      "marks": "3%",
      "en": "Find the probability that the three fruits are of three different kinds.",
-     "zh": "求抽得三种不同水果的概率。"
+     "zh": "求抽得三种不同水果的概率。",
+     "topic": "probability",
+     "ch": 26
     },
     {
      "label": "(a)(ii)",
      "marks": "3%",
      "en": "Find the probability that at least one apple is drawn.",
-     "zh": "求至少抽得一个苹果的概率。"
+     "zh": "求至少抽得一个苹果的概率。",
+     "topic": "probability",
+     "ch": 26
     },
     {
      "label": "(b)",
      "marks": "4%",
      "en": "Solve the equation $2\\cos x=-\\cos(270^{\\circ}+x)$ for $0^{\\circ}<x\\le 360^{\\circ}$.",
-     "zh": "解方程式 $2\\cos x=-\\cos(270^{\\circ}+x)$，$0^{\\circ}<x\\le 360^{\\circ}$。"
+     "zh": "解方程式 $2\\cos x=-\\cos(270^{\\circ}+x)$，$0^{\\circ}<x\\le 360^{\\circ}$。",
+     "topic": "trig-equation",
+     "ch": 11,
+     "sec": "11.4"
     }
    ],
    "hint": "(a) 总数 $8+5+7=20$，抽 3 个的分母是 $\\binom{20}{3}=1140$。(i) 三类各一个：$8\\times5\\times7$。(ii) 「至少一个」用反面：一个苹果都没有就是从 $5+7=12$ 个里抽 3 个。(b) 先化简 $\\cos(270^{\\circ}+x)=\\sin x$，整式变成 $2\\cos x=-\\sin x$，即 $\\tan x=-2$；正切为负落在第二、第四象限。",
@@ -1829,19 +1836,27 @@
      "label": "(a)",
      "marks": "4%",
      "en": "If $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$, find $\\displaystyle\\int_{0}^{2}f(x)\\,dx$.",
-     "zh": "若 $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$，求 $\\displaystyle\\int_{0}^{2}f(x)\\,dx$。"
+     "zh": "若 $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+2x-5}{x-1}\\right)=2f(x)$，求 $\\displaystyle\\int_{0}^{2}f(x)\\,dx$。",
+     "topic": "integration",
+     "ch": 23
     },
     {
      "label": "(b)(i)",
      "marks": "3%",
      "en": "Using differentiation, find the approximate increase in the volume of the sphere when the radius increases from 3 cm to 3.02 cm (leave the answer in terms of $\\pi$).",
-     "zh": "利用微分法，求半径从 3 cm 增加到 3.02 cm 时，球体体积的近似增量（答案保留 $\\pi$）。"
+     "zh": "利用微分法，求半径从 3 cm 增加到 3.02 cm 时，球体体积的近似增量（答案保留 $\\pi$）。",
+     "topic": "differentiation",
+     "ch": 22,
+     "sec": "22.2"
     },
     {
      "label": "(b)(ii)",
      "marks": "3%",
      "en": "The radius increases at $0.5$ cm/s. Find the rate of increase of the volume when the volume is $36\\pi$ cm$^{3}$ (leave the answer in terms of $\\pi$).",
-     "zh": "设球体的半径以 0.5 cm/s 的速率增加。求当体积为 $36\\pi$ cm$^{3}$ 时，球体体积增加的速率（答案保留 $\\pi$）。"
+     "zh": "设球体的半径以 0.5 cm/s 的速率增加。求当体积为 $36\\pi$ cm$^{3}$ 时，球体体积增加的速率（答案保留 $\\pi$）。",
+     "topic": "rate-of-change",
+     "ch": 22,
+     "sec": "22.4"
     }
    ],
    "hint": "(a) 先把 $2$ 移开：$\\int_0^2f=\\frac{1}{2}\\int_0^2 2f=\\frac{1}{2}\\left[F(2)-F(0)\\right]$，$F$ 就是括号里那个分式，直接代两端。(b) 近似增量用 $dV\\approx\\frac{dV}{dr}\\Delta r$；速率问题用 $\\frac{dV}{dt}=\\frac{dV}{dr}\\cdot\\frac{dr}{dt}$，先由 $V=36\\pi$ 反求 $r$。",

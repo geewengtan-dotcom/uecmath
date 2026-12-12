@@ -734,8 +734,9 @@
      "marks": "3%",
      "zh": "求 $\\displaystyle\\int x\\tan^{-1}x\\,dx$。",
      "en": "Find $\\displaystyle\\int x\\tan^{-1}x\\,dx$.",
-     "ch": 24,
-     "sec": "24.3"
+     "ch": 29,
+     "sec": "29.5",
+     "topic": "integration-by-parts"
     },
     {
      "label": "(b)",
@@ -743,15 +744,17 @@
      "zh": "求图 2 中阴影部分的面积。",
      "en": "Find the shaded area in Figure 2.",
      "ch": 24,
-     "sec": "24.3"
+     "sec": "24.3",
+     "topic": "area-between-curves"
     },
     {
      "label": "(c)",
      "marks": "3%",
      "zh": "证明 $\\displaystyle\\int_{0}^{a}\\sqrt{2ax-x^{2}}\\,dx=\\dfrac{\\pi}{4}a^{2}$。",
      "en": "Prove $\\displaystyle\\int_{0}^{a}\\sqrt{2ax-x^{2}}\\,dx=\\dfrac{\\pi}{4}a^{2}$.",
-     "ch": 24,
-     "sec": "24.3"
+     "ch": 23,
+     "sec": "23.3",
+     "topic": "integration-by-substitution"
     }
    ],
    "solution": [
@@ -804,9 +807,7 @@
      "textEn": "$=\\dfrac{a^{2}}{2}\\displaystyle\\int_{-\\pi/2}^{0}(1+\\cos2\\theta)d\\theta=\\dfrac{a^{2}}{2}\\left[\\theta+\\dfrac{\\sin2\\theta}{2}\\right]_{-\\pi/2}^{0}=\\dfrac{\\pi}{4}a^{2}$."
     }
    ],
-   "status": "checked",
-   "ch": 24,
-   "sec": "24.3"
+   "status": "checked"
   },
   {
    "no": 10,
@@ -1049,23 +1050,26 @@
      "zh": "求 $t=\\dfrac{\\pi}{2}$ 秒时的速度。",
      "en": "Find the speed at $t=\\dfrac{\\pi}{2}$ s.",
      "ch": 24,
-     "sec": "24.5"
+     "sec": "24.5",
+     "topic": "rectilinear-motion"
     },
     {
      "label": "(b)",
      "marks": "3%",
      "zh": "用牛顿法求 $[2,3]$ 上的根（准确至 0.0001）。",
      "en": "Use Newton's method for the root in $[2,3]$ (to 0.0001).",
-     "ch": 24,
-     "sec": "24.5"
+     "ch": 31,
+     "sec": "31.4",
+     "topic": "numerical-methods"
     },
     {
      "label": "(c)",
      "marks": "4%",
      "zh": "证明 $v=Re^{-kt}-\\dfrac{\\rho}{k}(1-e^{-kt})$。",
      "en": "Prove $v=Re^{-kt}-\\dfrac{\\rho}{k}(1-e^{-kt})$.",
-     "ch": 24,
-     "sec": "24.5"
+     "ch": 30,
+     "sec": "30.2",
+     "topic": "separable-ode"
     }
    ],
    "solution": [
@@ -1118,9 +1122,7 @@
      "textEn": "$v=-\\dfrac{\\rho}{k}+\\left(R+\\dfrac{\\rho}{k}\\right)e^{-kt}=Re^{-kt}-\\dfrac{\\rho}{k}\\left(1-e^{-kt}\\right)$."
     }
    ],
-   "status": "checked",
-   "ch": 24,
-   "sec": "24.5"
+   "status": "checked"
   }
  ]
 }

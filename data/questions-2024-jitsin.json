@@ -1341,8 +1341,8 @@
      "zh": "若方程式 $x^{2}-2(3k+1)x+7(2k+3)=0$ 有两个等根，求 $k$ 的值。",
      "en": "If $x^{2}-2(3k+1)x+7(2k+3)=0$ has two equal roots, find $k$.",
      "topic": "discriminant",
-     "ch": 2,
-     "sec": "2.1"
+     "ch": 6,
+     "sec": "6.1"
     },
     {
      "label": "(b)",
@@ -1350,8 +1350,8 @@
      "zh": "若 $(1,1+p)$、$(3,1+2p)$ 及 $(2p,2p+2)$ 三点共线，求 $p$ 的可能值。",
      "en": "If $(1,1+p)$, $(3,1+2p)$ and $(2p,2p+2)$ are collinear, find the possible values of $p$.",
      "topic": "collinear",
-     "ch": 1,
-     "sec": "1.1"
+     "ch": 6,
+     "sec": "6.1"
     },
     {
      "label": "(c)",
@@ -1359,10 +1359,12 @@
      "zh": "解对数方程式 $\\log_{2}x+1-6\\log_{x}2=0$。",
      "en": "Solve $\\log_{2}x+1-6\\log_{x}2=0$.",
      "topic": "log-equation",
-     "ch": 12,
-     "sec": "12.3"
+     "ch": 6,
+     "sec": "6.1"
     }
-   ]
+   ],
+   "ch": 6,
+   "sec": "6.1"
   },
   {
    "no": 8,
@@ -1733,7 +1735,8 @@
      "zh": "求曲线 $y=4x^{3}-27x+7$ 与 $x$ 轴的交点处的法线方程式。",
      "en": "Find the equations of the normals to $y=4x^{3}-27x+7$ at its points of intersection with the $x$-axis.",
      "ch": 22,
-     "sec": "22.5"
+     "sec": "22.2",
+     "topic": "differentiation"
     },
     {
      "label": "(b)",
@@ -1741,11 +1744,12 @@
      "zh": "证明 $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}-2}{x+1}\\right)=\\dfrac{x^{2}+2x+2}{(x+1)^{2}}$。据此求 $\\displaystyle\\int_{2}^{4}\\dfrac{3\\left(x^{2}+2x+2\\right)}{2(x+1)^{2}}dx$。",
      "en": "Prove that $\\dfrac{d}{dx}\\left(\\dfrac{x^{2}-2}{x+1}\\right)=\\dfrac{x^{2}+2x+2}{(x+1)^{2}}$. Hence evaluate $\\displaystyle\\int_{2}^{4}\\dfrac{3\\left(x^{2}+2x+2\\right)}{2(x+1)^{2}}dx$.",
      "ch": 22,
-     "sec": "22.5"
+     "sec": "22.2",
+     "topic": "differentiation"
     }
    ],
    "ch": 22,
-   "sec": "22.5"
+   "sec": "22.2"
   },
   {
    "no": 12,
