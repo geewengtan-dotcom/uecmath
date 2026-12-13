@@ -1006,6 +1006,38 @@ ${chHead("章节", "Chapters", "../")}
 ${LANGJS}
 </body></html>`;
 
+/* 归属表里 to:"mix" 的题片：整份跨章卷不拆进单章，改挂综合复习页 */
+const MIXQ = NOTES_BELONG.filter((b) => String(b.to) === "mix");
+const mixCropHtml = () => {
+  if (!MIXQ.length) return "";
+  const byDate = new Map();
+  for (const b of MIXQ) {
+    if (!byDate.has(b.date)) byDate.set(b.date, []);
+    byDate.get(b.date).push(b);
+  }
+  return [...byDate.entries()]
+    .sort((a, b) => String(b[0]).localeCompare(String(a[0])))
+    .map(([date, arr]) => {
+      const pages = new Set(arr.map((x) => x.page)).size;
+      const cards = arr
+        .slice()
+        .sort((a, b) => a.page - b.page || String(a.no).localeCompare(String(b.no), undefined, { numeric: true }))
+        .map((it) => {
+          const src = `../notes/q/ch${String(it.ch).padStart(2, "0")}`;
+          return `<details class="nqcard">
+        <summary><div class="nqbox"><img loading="lazy" src="${src}/${it.file}" alt="${esc(date)} p${it.page} ${esc(it.no)}"></div>
+        <div class="nqcap"><b>${esc(String(it.no).replace(/_/g, " "))}</b><span>${esc(date)} · p${it.page}</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+      </details>`;
+        })
+        .join("");
+      return `<div class="notefile">
+      <div class="nfhd"><b>${esc(date)}</b><span class="nft" data-zh="跨章选择题综合卷" data-en="Cross-chapter MCQ paper">跨章选择题综合卷</span><span class="nfc">${arr.length} <span data-zh="题" data-en="questions">题</span> · ${pages} <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="nqgrid">${cards}</div>
+    </div>`;
+    })
+    .join("");
+};
+
 /* 综合复习页：三份跨章综合卷的笔记，独立成页（页图 notes/mix/） */
 const mixedHtml = () => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
@@ -1017,7 +1049,7 @@ ${chHead("综合复习", "Mixed revision", "../")}
 <main><div class="wrap">
   <div class="crumbs"><a href="index.html" data-zh="章节" data-en="Chapters">章节</a> / <span data-zh="综合复习" data-en="Mixed revision">综合复习</span></div>
   <div class="phead">
-    <span class="kicker">MIX · ${MIXED.length} <span data-zh="份" data-en="sets">份</span> · ${mixPages} <span data-zh="页" data-en="pages">页</span></span>
+    <span class="kicker">MIX · ${MIXED.length} <span data-zh="份" data-en="sets">份</span> · ${mixPages} <span data-zh="页" data-en="pages">页</span>${MIXQ.length ? ` · ${MIXQ.length} <span data-zh="题片" data-en="crops">题片</span>` : ""}</span>
     <h1 data-zh="综合复习" data-en="Mixed revision">综合复习</h1>
     <div class="m" data-zh="Cross-chapter papers, notebook scans" data-en="跨章综合卷 · 课堂笔记">Cross-chapter papers, notebook scans</div>
     <p style="max-width:62ch;font-size:14.5px;line-height:1.9;color:var(--ink-2,#4a463f)" data-zh="这几份是跨越多个章节的综合卷，单章题单收不住，所以单独放在这里。题目仍是英文，解释与批注用华文；点缩图看大图，左右键翻页，Esc 关闭。" data-en="These papers cut across several chapters, so they do not belong to any single chapter list and sit here instead. Questions are in English, the explanations and jottings in Chinese. Tap a thumbnail to enlarge; arrow keys page through, Esc closes.">这几份是跨越多个章节的综合卷，单章题单收不住，所以单独放在这里。题目仍是英文，解释与批注用华文；点缩图看大图，左右键翻页，Esc 关闭。</p>
@@ -1028,6 +1060,7 @@ ${chHead("综合复习", "Mixed revision", "../")}
       ${mixIndexHtml(f)}
       <div class="notegrid">${f.pages.map((pg, i) => `<button class="nthumb" data-full="../notes/mix/${pg}" data-cap="${esc(f.date)} · ${i + 1}/${f.pages.length}"><img loading="lazy" src="../notes/mix/${pg}" alt="${esc(f.date)} p${i + 1}"></button>`).join("")}</div>
     </div>`).join("")}
+    ${mixCropHtml()}
   </section>
 </div></main>
 <footer><div class="wrap" data-zh="综合卷按整卷归档，不拆进单章题单；章内题目仍以章节页为准。" data-en="Mixed papers are kept whole, not split into chapter lists; chapter pages remain the place for single-chapter questions.">综合卷按整卷归档，不拆进单章题单；章内题目仍以章节页为准。</div></footer>

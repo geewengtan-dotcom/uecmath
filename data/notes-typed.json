@@ -3010,6 +3010,390 @@
  ],
  "26": [
   {
+   "no": "1",
+   "date": "2026-07-08",
+   "page": 4,
+   "file": "2026-07-08-p04-1.webp",
+   "nq": "notes/q/ch26/2026-07-08-p04-1.webp",
+   "topicZh": "一次抽取·并事件",
+   "topicEn": "One draw, union of events",
+   "zh": "盒子里有 $10$ 个相同的小球，分别标有数字 $1$ 至 $10$。随机抽取一个小球，求以下事件的概率：(a) 小球的号码是奇数；(b) 小球的号码是 $3$ 的倍数；(c) 小球的号码是奇数或是 $3$ 的倍数。",
+   "en": "A box contains $10$ identical balls numbered $1$ to $10$. A ball is drawn at random. Find the probability that (a) the number on the ball is odd; (b) the number on the ball is a multiple of $3$; (c) the number on the ball is odd or a multiple of $3$.",
+   "hint": "样本空间只有 $10$ 个等可能结果。第 (c) 小题是「或」，要减去同时满足两个条件的交集（$3$ 和 $9$），不然会重复算一次。",
+   "hintEn": "The sample space has just ten equally likely outcomes. Part (c) is an \"or\", so subtract the overlap counted twice — the numbers $3$ and $9$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "奇数 $1,3,5,7,9$ 共 $5$ 个：$P=\\dfrac{5}{10}=\\dfrac{1}{2}$。",
+     "textEn": "Odd numbers $1,3,5,7,9$ — five of them: $P=\\dfrac{5}{10}=\\dfrac{1}{2}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$3$ 的倍数 $3,6,9$ 共 $3$ 个：$P=\\dfrac{3}{10}$。",
+     "textEn": "Multiples of $3$ are $3,6,9$ — three of them: $P=\\dfrac{3}{10}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "容斥：$\\dfrac{5}{10}+\\dfrac{3}{10}-\\dfrac{2}{10}=\\boxed{\\dfrac{3}{5}}$，交集是 $3$ 与 $9$。",
+     "textEn": "Inclusion–exclusion: $\\dfrac{5}{10}+\\dfrac{3}{10}-\\dfrac{2}{10}=\\boxed{\\dfrac{3}{5}}$, the overlap being $3$ and $9$."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2026-07-08",
+   "page": 4,
+   "file": "2026-07-08-p04-2.webp",
+   "nq": "notes/q/ch26/2026-07-08-p04-2.webp",
+   "topicZh": "补事件",
+   "topicEn": "Complement",
+   "zh": "一盒中有 $4$ 个红球、$6$ 个白球和 $8$ 个蓝球。从中随机抽取一个球，求以下事件的概率：(a) 抽得的是白球；(b) 抽得的不是白球；(c) 抽得的是白球或蓝球。",
+   "en": "A box contains $4$ red balls, $6$ white balls and $8$ blue balls. A ball is drawn at random. Find the probability that (a) the ball drawn is white; (b) the ball drawn is not white; (c) the ball drawn is white or blue.",
+   "hint": "先把总数数清：$4+6+8=18$。(b) 用补事件最快，$1-P(\\text{白})$。",
+   "hintEn": "Count the total first: $4+6+8=18$. Part (b) is quickest as a complement, $1-P(\\text{white})$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$P=\\dfrac{6}{18}=\\dfrac{1}{3}$。",
+     "textEn": "$P=\\dfrac{6}{18}=\\dfrac{1}{3}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$1-\\dfrac{6}{18}=\\dfrac{12}{18}=\\dfrac{2}{3}$，也可直接 $\\dfrac{4+8}{18}$。",
+     "textEn": "$1-\\dfrac{6}{18}=\\dfrac{12}{18}=\\dfrac{2}{3}$, or directly $\\dfrac{4+8}{18}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\dfrac{6+8}{18}=\\dfrac{14}{18}=\\boxed{\\dfrac{7}{9}}$。",
+     "textEn": "$\\dfrac{6+8}{18}=\\dfrac{14}{18}=\\boxed{\\dfrac{7}{9}}$."
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "date": "2026-07-08",
+   "page": 4,
+   "file": "2026-07-08-p04-3.webp",
+   "nq": "notes/q/ch26/2026-07-08-p04-3.webp",
+   "topicZh": "双骰·样本空间",
+   "topicEn": "Two dice sample space",
+   "zh": "同时投掷两粒骰子，求下列各事件的概率：(a) 掷得的点数之和等于 $7$；(b) 掷得的点数之和大于 $7$；(c) 掷得的点数之积为奇数。",
+   "en": "Throw two dice simultaneously. Find the probability that (a) the sum of the points is equal to $7$; (b) the sum of the points is greater than $7$; (c) the product of the points is odd.",
+   "hint": "两粒骰子共 $6\\times6=36$ 个等可能结果，画 $6\\times6$ 表最稳。(c) 积为奇数 $\n\\Leftrightarrow$ 两粒都是奇数。",
+   "hintEn": "Two dice give $6\\times6=36$ equally likely outcomes; a $6\\times6$ table is safest. For (c), an odd product needs both dice odd.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$ 共 $6$ 个：$P=\\dfrac{6}{36}=\\dfrac{1}{6}$。",
+     "textEn": "$(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$ — six outcomes: $P=\\dfrac{6}{36}=\\dfrac{1}{6}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "和为 $8,9,10,11,12$ 依次有 $5,4,3,2,1$ 个，共 $15$ 个：$P=\\dfrac{15}{36}=\\dfrac{5}{12}$。",
+     "textEn": "Sums $8,9,10,11,12$ give $5,4,3,2,1$ outcomes — $15$ in all: $P=\\dfrac{15}{36}=\\dfrac{5}{12}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "两粒都是奇数，$3\\times3=9$ 个：$P=\\dfrac{9}{36}=\\dfrac{1}{4}$。",
+     "textEn": "Both dice odd, $3\\times3=9$ outcomes: $P=\\dfrac{9}{36}=\\dfrac{1}{4}$."
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "date": "2026-07-08",
+   "page": 5,
+   "file": "2026-07-08-p05-4.webp",
+   "nq": "notes/q/ch26/2026-07-08-p05-4.webp",
+   "topicZh": "三骰·有序结果",
+   "topicEn": "Three dice, ordered outcomes",
+   "zh": "投掷三粒公平的骰子一次，求下列各事件的概率：(a) 三粒骰子的点数全部相同；(b) 三粒骰子的点数之和为 $10$；(c) 恰好有两粒骰子的点数相同（即一对，另一粒不同）。",
+   "en": "Throw three fair dice simultaneously. Find the probability that (a) all three dice show the same number; (b) the sum of the three dice is $10$; (c) exactly two dice show the same number (a pair, the third different).",
+   "hint": "三粒骰子有 $216$ 个有序结果，同一组数不同排列要算不同。(c) 先选重复的点数、再选另一粒的点数、最后选那一粒的位置：$6\\times5\\times3$。",
+   "hintEn": "Three dice give $216$ ordered outcomes, so different orders of the same values count separately. For (c): pick the repeated value, the odd value, then the position of the odd die — $6\\times5\\times3$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$(1,1,1)$ 到 $(6,6,6)$ 共 $6$ 个：$P=\\dfrac{6}{216}=\\dfrac{1}{36}$。",
+     "textEn": "$(1,1,1)$ through $(6,6,6)$ — six outcomes: $P=\\dfrac{6}{216}=\\dfrac{1}{36}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "和为 $10$ 的有序结果共 $27$ 个（含 $1,3,6$ 或 $1,4,5$ 或 $2,2,6$ 等各组排列），$P=\\dfrac{27}{216}=\\dfrac{1}{8}$。",
+     "textEn": "There are $27$ ordered triples summing to $10$ (patterns $1,3,6$, $1,4,5$, $2,2,6$ and their permutations), so $P=\\dfrac{27}{216}=\\dfrac{1}{8}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$6\\times5\\times3=90$ 个：$P=\\dfrac{90}{216}=\\boxed{\\dfrac{5}{12}}$。",
+     "textEn": "$6\\times5\\times3=90$ outcomes: $P=\\dfrac{90}{216}=\\boxed{\\dfrac{5}{12}}$."
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2026-07-08",
+   "page": 5,
+   "file": "2026-07-08-p05-5.webp",
+   "nq": "notes/q/ch26/2026-07-08-p05-5.webp",
+   "topicZh": "三骰·穷举点数",
+   "topicEn": "Three dice by enumeration",
+   "zh": "投掷三粒公平的骰子一次，求下列各事件的概率：(a) 点数之和至少为 $16$；(b) 点数之和恰好为 $15$；(c) 点数之和为 $3$ 的倍数。",
+   "en": "Throw three fair dice simultaneously. Find the probability that (a) the sum of the three dice is at least $16$; (b) the sum of the three dice is exactly $15$; (c) the sum of the three dice is a multiple of $3$.",
+   "hint": "把和为 $3$ 到 $18$ 的结果数一排写出来（$1,3,6,10,15,21,25,27,27,25,21,15,10,6,3,1$），后面几小题全部查表即可。",
+   "hintEn": "Write out the counts for sums $3$ to $18$: $1,3,6,10,15,21,25,27,27,25,21,15,10,6,3,1$. Every part is then a table lookup.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "和 $16,17,18$ 分别有 $6,3,1$ 个，共 $10$ 个：$P=\\dfrac{10}{216}=\\dfrac{5}{108}$。",
+     "textEn": "Sums $16,17,18$ give $6,3,1$ outcomes — $10$ in all: $P=\\dfrac{10}{216}=\\dfrac{5}{108}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "和为 $15$ 也有 $10$ 个：$P=\\dfrac{10}{216}=\\dfrac{5}{108}$。",
+     "textEn": "Sum $15$ also has $10$ outcomes: $P=\\dfrac{10}{216}=\\dfrac{5}{108}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "和 $3,6,9,12,15,18$ 的结果数为 $1+10+25+25+10+1=72$：$P=\\dfrac{72}{216}=\\boxed{\\dfrac{1}{3}}$。",
+     "textEn": "Sums $3,6,9,12,15,18$ give $1+10+25+25+10+1=72$: $P=\\dfrac{72}{216}=\\boxed{\\dfrac{1}{3}}$."
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "date": "2026-07-08",
+   "page": 5,
+   "file": "2026-07-08-p05-6.webp",
+   "nq": "notes/q/ch26/2026-07-08-p05-6.webp",
+   "topicZh": "排列·相邻",
+   "topicEn": "Arrangements with adjacency",
+   "zh": "在 $6$ 张卡片上分别写上 $A$、$A$、$B$、$B$、$C$、$D$，并将它们任意排成一行。求下列各事件的概率：(a) 事件 $E_1=$「所有 $A$ 相邻」；(b) 事件 $E_2=$「两个 $B$ 相邻」；(c) 事件 $E_3=$「字母 $C$ 和 $D$ 相邻」。",
+   "en": "On $6$ cards are written $A$, $A$, $B$, $B$, $C$, $D$. They are arranged randomly in a row. Find the probability of each event: (a) $E_1$ = \"All $A$'s are adjacent\"; (b) $E_2$ = \"The two $B$'s are adjacent\"; (c) $E_3$ = \"The letters $C$ and $D$ are adjacent\".",
+   "hint": "总排列数 $\\dfrac{6!}{2!\\,2!}=180$。相邻类问题把相邻的两个绑成一个整体再看排列；$C$、$D$ 两个不同字母绑一起还要乘 $2!$。",
+   "hintEn": "Total arrangements $\\dfrac{6!}{2!\\,2!}=180$. For adjacency, glue the pair into one block and arrange; since $C$ and $D$ differ, multiply by $2!$.",
+   "sol": [
+    {
+     "label": "总数",
+     "labelEn": "Total",
+     "text": "$\\dfrac{6!}{2!\\,2!}=180$。",
+     "textEn": "$\\dfrac{6!}{2!\\,2!}=180$."
+    },
+    {
+     "label": "(a)(b)",
+     "labelEn": "(a)(b)",
+     "text": "把两个 $A$ 绑成一块：$\\dfrac{5!}{2!}=60$，故 (a) $\\dfrac{60}{180}=\\dfrac{1}{3}$；(b) 同理 $\\dfrac{1}{3}$。",
+     "textEn": "Glue the two $A$'s: $\\dfrac{5!}{2!}=60$, so (a) $\\dfrac{60}{180}=\\dfrac{1}{3}$; (b) likewise $\\dfrac{1}{3}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$C,D$ 绑成一块且内部可换：$\\dfrac{5!}{2!\\,2!}\\times2!=60$，$P=\\dfrac{60}{180}=\\dfrac{1}{3}$。",
+     "textEn": "Glue $C,D$ with internal swap: $\\dfrac{5!}{2!\\,2!}\\times2!=60$, so $P=\\dfrac{60}{180}=\\dfrac{1}{3}$."
+    }
+   ]
+  },
+  {
+   "no": "7",
+   "date": "2026-07-08",
+   "page": 6,
+   "file": "2026-07-08-p06-7.webp",
+   "nq": "notes/q/ch26/2026-07-08-p06-7.webp",
+   "topicZh": "选代表·至少一位",
+   "topicEn": "Choosing representatives",
+   "zh": "从 $8$ 位男生及 $6$ 位女生中任意选出 $5$ 位代表。求下列各事件的概率：(a) $5$ 位代表都是男生；(b) $5$ 位代表中恰好有 $3$ 位男生和 $2$ 位女生；(c) $5$ 位代表中至少有一位女生。",
+   "en": "From $8$ boys and $6$ girls, $5$ representatives are chosen at random. Find the probability that (a) all $5$ representatives are boys; (b) there are exactly $3$ boys and $2$ girls among the $5$ representatives; (c) there is at least one girl among the $5$ representatives.",
+   "hint": "分母是 $\\dbinom{14}{5}=2002$。(c) 用补事件「全都是男生」最快。",
+   "hintEn": "The denominator is $\\dbinom{14}{5}=2002$. Part (c) is fastest as the complement \"all boys\".",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\dfrac{\\dbinom{8}{5}}{\\dbinom{14}{5}}=\\dfrac{56}{2002}=\\dfrac{4}{143}$。",
+     "textEn": "$\\dfrac{\\dbinom{8}{5}}{\\dbinom{14}{5}}=\\dfrac{56}{2002}=\\dfrac{4}{143}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\dfrac{\\dbinom{8}{3}\\dbinom{6}{2}}{2002}=\\dfrac{56\\times15}{2002}=\\dfrac{840}{2002}=\\dfrac{60}{143}$。",
+     "textEn": "$\\dfrac{\\dbinom{8}{3}\\dbinom{6}{2}}{2002}=\\dfrac{56\\times15}{2002}=\\dfrac{840}{2002}=\\dfrac{60}{143}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$1-\\dfrac{56}{2002}=\\dfrac{1946}{2002}=\\boxed{\\dfrac{139}{143}}$。",
+     "textEn": "$1-\\dfrac{56}{2002}=\\dfrac{1946}{2002}=\\boxed{\\dfrac{139}{143}}$."
+    }
+   ]
+  },
+  {
+   "no": "8",
+   "date": "2026-07-08",
+   "page": 6,
+   "file": "2026-07-08-p06-8.webp",
+   "nq": "notes/q/ch26/2026-07-08-p06-8.webp",
+   "topicZh": "扑克牌组合",
+   "topicEn": "Card combinations",
+   "zh": "从一副 $52$ 张的扑克牌中任意抽取 $4$ 张。求下列各事件的概率：(a) 所抽得的 $4$ 张都是「A」；(b) 所抽得的 $4$ 张同花（同一花色）；(c) 所抽得的 $4$ 张中有两张是红色、两张是黑色。",
+   "en": "From a standard deck of $52$ cards, $4$ cards are drawn at random. Find the probability that (a) all $4$ cards are Aces; (b) all $4$ cards are of the same suit; (c) there are exactly $2$ red cards and $2$ black cards.",
+   "hint": "分母 $\\dbinom{52}{4}=270725$。(b) 先选花色再在该花色 $13$ 张里抽 $4$ 张；(c) 红黑各 $26$ 张。",
+   "hintEn": "Denominator $\\dbinom{52}{4}=270725$. In (b) choose the suit, then four of its $13$ cards; in (c) there are $26$ red and $26$ black.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\dfrac{\\dbinom{4}{4}}{270725}=\\dfrac{1}{270725}$。",
+     "textEn": "$\\dfrac{\\dbinom{4}{4}}{270725}=\\dfrac{1}{270725}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\dfrac{\\dbinom{13}{4}\\times4}{270725}=\\dfrac{2860}{270725}=\\dfrac{44}{4165}$。",
+     "textEn": "$\\dfrac{\\dbinom{13}{4}\\times4}{270725}=\\dfrac{2860}{270725}=\\dfrac{44}{4165}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\dfrac{\\dbinom{26}{2}\\dbinom{26}{2}}{270725}=\\dfrac{325\\times325}{270725}=\\boxed{\\dfrac{325}{833}}$。",
+     "textEn": "$\\dfrac{\\dbinom{26}{2}\\dbinom{26}{2}}{270725}=\\dfrac{325\\times325}{270725}=\\boxed{\\dfrac{325}{833}}$."
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "date": "2026-07-08",
+   "page": 6,
+   "file": "2026-07-08-p06-9.webp",
+   "nq": "notes/q/ch26/2026-07-08-p06-9.webp",
+   "topicZh": "三色球·至少一个",
+   "topicEn": "Three colours, at least one",
+   "zh": "一个盒子中有 $5$ 个红球、$4$ 个蓝球和 $3$ 个绿球。从中随机抽取 $3$ 个球。求下列事件的概率：(a) 抽得的 $3$ 个球颜色各不相同；(b) 抽得的 $3$ 个球都是红球；(c) 抽得的 $3$ 个球中至少有一个蓝球。",
+   "en": "A box contains $5$ red balls, $4$ blue balls and $3$ green balls. $3$ balls are drawn at random. Find the probability that (a) the $3$ balls are all of different colours; (b) all $3$ balls are red; (c) at least one ball is blue.",
+   "hint": "共 $12$ 个球，分母 $\\dbinom{12}{3}=220$。(a) 三色各取一个相乘；(c) 用补事件「一个蓝球也没有」，这时只从 $8$ 个非蓝球里取。",
+   "hintEn": "There are $12$ balls, denominator $\\dbinom{12}{3}=220$. For (a) take one of each colour and multiply; for (c) use the complement \"no blue at all\", drawing only from the $8$ non-blue balls.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\dfrac{5\\times4\\times3}{220}=\\dfrac{60}{220}=\\dfrac{3}{11}$。",
+     "textEn": "$\\dfrac{5\\times4\\times3}{220}=\\dfrac{60}{220}=\\dfrac{3}{11}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\dfrac{\\dbinom{5}{3}}{220}=\\dfrac{10}{220}=\\dfrac{1}{22}$。",
+     "textEn": "$\\dfrac{\\dbinom{5}{3}}{220}=\\dfrac{10}{220}=\\dfrac{1}{22}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$1-\\dfrac{\\dbinom{8}{3}}{220}=1-\\dfrac{56}{220}=\\dfrac{164}{220}=\\boxed{\\dfrac{41}{55}}$。",
+     "textEn": "$1-\\dfrac{\\dbinom{8}{3}}{220}=1-\\dfrac{56}{220}=\\dfrac{164}{220}=\\boxed{\\dfrac{41}{55}}$."
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "date": "2026-07-15",
+   "page": 1,
+   "file": "2026-07-15-p01-10.webp",
+   "nq": "notes/q/ch26/2026-07-15-p01-10.webp",
+   "topicZh": "卡片·指定一张",
+   "topicEn": "Cards with one fixed value",
+   "zh": "在 $12$ 张一样的卡片上分别写上 $1,2,3,\\dots,12$。将它们放在一个盒子中，从中任意抽取 $3$ 张，求抽得 $1$ 张是 $6$、$1$ 张小于 $6$、$1$ 张大于 $6$ 的概率。",
+   "en": "In $12$ identical cards numbered $1$ to $12$, $3$ cards are drawn at random. Find the probability that one card is $6$, one is less than $6$, and one is greater than $6$.",
+   "hint": "小于 $6$ 的是 $1$–$5$ 共 $5$ 张，大于 $6$ 的是 $7$–$12$ 共 $6$ 张，$6$ 只有 $1$ 张。三部分各取一张相乘，分母 $\\dbinom{12}{3}$。",
+   "hintEn": "Below $6$: $1$–$5$, five cards. Above $6$: $7$–$12$, six cards. The value $6$ is a single card. Multiply the three choices, over $\\dbinom{12}{3}$.",
+   "sol": [
+    {
+     "label": "分子",
+     "labelEn": "Numerator",
+     "text": "$1\\times5\\times6=30$。",
+     "textEn": "$1\\times5\\times6=30$."
+    },
+    {
+     "label": "分母",
+     "labelEn": "Denominator",
+     "text": "$\\dbinom{12}{3}=220$。",
+     "textEn": "$\\dbinom{12}{3}=220$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=\\dfrac{30}{220}=\\boxed{\\dfrac{3}{22}}\\approx0.136$。",
+     "textEn": "$P=\\dfrac{30}{220}=\\boxed{\\dfrac{3}{22}}\\approx0.136$."
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "date": "2026-07-15",
+   "page": 1,
+   "file": "2026-07-15-p01-12.webp",
+   "nq": "notes/q/ch26/2026-07-15-p01-12.webp",
+   "topicZh": "并事件·减法去重",
+   "topicEn": "Union with inclusion–exclusion",
+   "zh": "从一副 $52$ 张的扑克牌中任意抽取一张，求抽得「黑桃」或「数字为 $3$ 的倍数」的概率。",
+   "en": "From a standard deck of $52$ playing cards, one card is drawn at random. Find the probability that the card is a \"spade\" or has a number that is a multiple of $3$.",
+   "hint": "黑桃 $13$ 张；数字为 $3$ 的倍数在四种花色里各有 $3,6,9$ 三张，共 $12$ 张。两者有交集（黑桃 $3,6,9$），要减掉，不然被算两次。",
+   "hintEn": "There are $13$ spades; multiples of $3$ are $3,6,9$ in each of the four suits, $12$ cards. They overlap (the $3\\spadesuit,6\\spadesuit,9\\spadesuit$), so subtract the double count.",
+   "sol": [
+    {
+     "label": "容斥",
+     "labelEn": "Inclusion–exclusion",
+     "text": "$13+12-3=22$。",
+     "textEn": "$13+12-3=22$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=\\dfrac{22}{52}=\\boxed{\\dfrac{11}{26}}\\approx0.423$。",
+     "textEn": "$P=\\dfrac{22}{52}=\\boxed{\\dfrac{11}{26}}\\approx0.423$."
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "date": "2026-07-15",
+   "page": 1,
+   "file": "2026-07-15-p01-13.webp",
+   "nq": "notes/q/ch26/2026-07-15-p01-13.webp",
+   "topicZh": "互斥事件相加",
+   "topicEn": "Mutually exclusive events",
+   "zh": "从一副 $52$ 张的扑克牌中任意抽取一张，求抽得「人头牌」或「数字为偶数」的概率。",
+   "en": "From a standard deck of $52$ playing cards, one card is drawn at random. Find the probability that the card is a \"face card\" or has a number that is even.",
+   "hint": "人头牌 J、Q、K 共 $12$ 张；偶数牌 $2,4,6,8,10$ 每种花色 $5$ 张共 $20$ 张。人头牌上没有数字，所以两组没有交集，不用减。",
+   "hintEn": "Face cards J, Q, K are $12$; even cards $2,4,6,8,10$ give $20$. Face cards carry no number, so the two sets are disjoint — nothing to subtract.",
+   "sol": [
+    {
+     "label": "相加",
+     "labelEn": "Add",
+     "text": "$12+20=32$，无重复。",
+     "textEn": "$12+20=32$, no overlap."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=\\dfrac{32}{52}=\\boxed{\\dfrac{8}{13}}\\approx0.615$。",
+     "textEn": "$P=\\dfrac{32}{52}=\\boxed{\\dfrac{8}{13}}\\approx0.615$."
+    }
+   ]
+  },
+  {
    "no": "11",
    "date": "2026-07-15",
    "page": 1,
@@ -3039,6 +3423,1285 @@
      "labelEn": "Answer",
      "text": "$P=\\dfrac{60}{1365}=\\boxed{\\dfrac{4}{91}}\\approx0.0440$。老师原稿停在这一步没写完，但式子已经对了。",
      "textEn": "$P=\\dfrac{60}{1365}=\\boxed{\\dfrac{4}{91}}\\approx0.0440$. The teacher's notes stop at the set-up, which is already correct."
+    }
+   ]
+  },
+  {
+   "no": "14",
+   "date": "2026-07-15",
+   "page": 2,
+   "file": "2026-07-15-p02-14.webp",
+   "nq": "notes/q/ch26/2026-07-15-p02-14.webp",
+   "topicZh": "反求球数·至少一粒",
+   "topicEn": "Unknown count, at least one",
+   "zh": "一盒中有 $50$ 粒相同大小的球，其中 $m$ 粒是红球，$10$ 粒是绿球，$15$ 粒是蓝球，其余的是黑球。从盒中任意抽取 $3$ 粒，抽得一粒红球、一粒绿球、一粒蓝球的概率是 $\\dfrac{45}{1960}$。求 (a) $m$ 的值；(b) 抽得至少一粒红球的概率。",
+   "en": "A box contains $50$ identical balls, of which $m$ are red, $10$ are green, $15$ are blue, and the rest are black. Three balls are drawn at random. The probability of drawing one red, one green and one blue ball is $\\dfrac{45}{1960}$. Find (a) the value of $m$; (b) the probability of drawing at least one red ball.",
+   "hint": "(a) 三色各取一粒：$\\dfrac{m\\times10\\times15}{\\binom{50}{3}}=\\dfrac{45}{1960}$，先算 $\\binom{50}{3}=19600$ 再解 $m$。(b) 至少一粒红用补事件「一粒红都没有」，黑球数 $=50-10-15-m$。",
+   "hintEn": "For (a), one of each colour: $\\dfrac{m\\times10\\times15}{\\binom{50}{3}}=\\dfrac{45}{1960}$ with $\\binom{50}{3}=19600$, then solve for $m$. For (b) use \"no red at all\", the black count being $50-10-15-m$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\dfrac{150m}{19600}=\\dfrac{45}{1960}\\Rightarrow150m=450\\Rightarrow\\boxed{m=3}$。",
+     "textEn": "$\\dfrac{150m}{19600}=\\dfrac{45}{1960}\\Rightarrow150m=450\\Rightarrow\\boxed{m=3}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "黑球 $50-3-10-15=22$，非红共 $47$ 粒：$1-\\dfrac{\\binom{47}{3}}{\\binom{50}{3}}=1-\\dfrac{16215}{19600}=\\dfrac{3385}{19600}=\\boxed{\\dfrac{677}{3920}}\\approx0.173$。",
+     "textEn": "Black balls: $50-3-10-15=22$, so $47$ non-red: $1-\\dfrac{\\binom{47}{3}}{\\binom{50}{3}}=1-\\dfrac{16215}{19600}=\\dfrac{3385}{19600}=\\boxed{\\dfrac{677}{3920}}\\approx0.173$."
+    }
+   ]
+  },
+  {
+   "no": "15",
+   "date": "2026-07-15",
+   "page": 2,
+   "file": "2026-07-15-p02-15.webp",
+   "nq": "notes/q/ch26/2026-07-15-p02-15.webp",
+   "topicZh": "四人分牌·补事件",
+   "topicEn": "Dealing four hands",
+   "zh": "将一副 $52$ 张扑克牌随机平分给甲、乙、丙、丁四人（每人 $13$ 张）。求甲没有同时获得「黑桃 K」与「红心 K」的概率。",
+   "en": "A standard deck of $52$ playing cards is randomly divided equally among four players A, B, C, D (each gets $13$ cards). Find the probability that A does not get both the King of Spades and the King of Hearts at the same time.",
+   "hint": "直接用补事件：先算「两张 K 都在甲手上」。甲有 $13$ 个位置，第一张落甲家 $\\dfrac{13}{52}$，第二张还剩 $12$ 个位置落在甲家 $\\dfrac{12}{51}$。",
+   "hintEn": "Take the complement: both kings in A's hand. A holds $13$ of the $52$ slots, so the first king lands there with $\\dfrac{13}{52}$ and the second with $\\dfrac{12}{51}$.",
+   "sol": [
+    {
+     "label": "补事件",
+     "labelEn": "Complement",
+     "text": "$P(\\text{两张都在甲})=\\dfrac{13}{52}\\times\\dfrac{12}{51}=\\dfrac{1}{4}\\times\\dfrac{4}{17}=\\dfrac{1}{17}$。",
+     "textEn": "$P(\\text{both with A})=\\dfrac{13}{52}\\times\\dfrac{12}{51}=\\dfrac{1}{4}\\times\\dfrac{4}{17}=\\dfrac{1}{17}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=1-\\dfrac{1}{17}=\\boxed{\\dfrac{16}{17}}\\approx0.941$。",
+     "textEn": "$P=1-\\dfrac{1}{17}=\\boxed{\\dfrac{16}{17}}\\approx0.941$."
+    }
+   ]
+  },
+  {
+   "no": "16",
+   "date": "2026-07-15",
+   "page": 2,
+   "file": "2026-07-15-p02-16.webp",
+   "nq": "notes/q/ch26/2026-07-15-p02-16.webp",
+   "topicZh": "两阶段抽取",
+   "topicEn": "Two-stage drawing",
+   "zh": "一盒中有 $8$ 个红球和 $6$ 个白球。从中不放回地随机抽取 $3$ 个球，然后在剩余球中再随机抽取 $2$ 个球。求第一次抽取中至少抽到 $2$ 个红球且第二次抽取中至少抽到 $1$ 个白球的概率。",
+   "en": "A box contains $8$ red balls and $6$ white balls. Three balls are drawn at random without replacement, and then two more balls are drawn at random from the remaining balls. Find the probability that at least $2$ red balls are drawn in the first draw and at least $1$ white ball is drawn in the second draw.",
+   "hint": "第一阶段只有两种合格情形：(2 红 1 白) 或 (3 红)。算完第一阶段的概率，再按剩余球数（$11$ 个）算第二阶段的对立事件「两个都是红球」。",
+   "hintEn": "Stage one has only two qualifying patterns: (2 red, 1 white) or (3 red). Get those probabilities, then use the complement \"both red\" for stage two with $11$ balls left.",
+   "sol": [
+    {
+     "label": "第一阶段",
+     "labelEn": "Stage one",
+     "text": "$\\dbinom{14}{3}=364$；$P(2R1W)=\\dfrac{\\binom{8}{2}\\binom{6}{1}}{364}=\\dfrac{168}{364}=\\dfrac{6}{13}$，$P(3R)=\\dfrac{\\binom{8}{3}}{364}=\\dfrac{56}{364}=\\dfrac{2}{13}$。",
+     "textEn": "$\\dbinom{14}{3}=364$; $P(2R1W)=\\dfrac{\\binom{8}{2}\\binom{6}{1}}{364}=\\dfrac{168}{364}=\\dfrac{6}{13}$, $P(3R)=\\dfrac{\\binom{8}{3}}{364}=\\dfrac{56}{364}=\\dfrac{2}{13}$."
+    },
+    {
+     "label": "第二阶段",
+     "labelEn": "Stage two",
+     "text": "剩 $11$ 球：若 $2R1W$ 则剩 $6R5W$，$P(\\ge1W)=1-\\dfrac{\\binom{6}{2}}{\\binom{11}{2}}=\\dfrac{8}{11}$；若 $3R$ 则剩 $5R6W$，$P(\\ge1W)=1-\\dfrac{\\binom{5}{2}}{\\binom{11}{2}}=\\dfrac{9}{11}$。",
+     "textEn": "$11$ balls remain: after $2R1W$ there are $6R5W$ and $P(\\ge1W)=1-\\dfrac{\\binom{6}{2}}{\\binom{11}{2}}=\\dfrac{8}{11}$; after $3R$ there are $5R6W$ and $P(\\ge1W)=1-\\dfrac{\\binom{5}{2}}{\\binom{11}{2}}=\\dfrac{9}{11}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\dfrac{6}{13}\\times\\dfrac{8}{11}+\\dfrac{2}{13}\\times\\dfrac{9}{11}=\\dfrac{48+18}{143}=\\boxed{\\dfrac{6}{13}}\\approx0.462$。",
+     "textEn": "$\\dfrac{6}{13}\\times\\dfrac{8}{11}+\\dfrac{2}{13}\\times\\dfrac{9}{11}=\\dfrac{48+18}{143}=\\boxed{\\dfrac{6}{13}}\\approx0.462$."
+    }
+   ]
+  },
+  {
+   "no": "17",
+   "date": "2026-07-15",
+   "page": 3,
+   "file": "2026-07-15-p03-17.webp",
+   "nq": "notes/q/ch26/2026-07-15-p03-17.webp",
+   "topicZh": "独立事件·至少一人",
+   "topicEn": "Independent events, at least one",
+   "zh": "甲、乙、丙、丁四人独立尝试完成某项任务。他们成功的概率分别为 $0.5$、$0.6$、$0.7$、$0.8$。求至少有一人成功的概率。",
+   "en": "Four persons A, B, C, D attempt to complete a task independently. Their probabilities of success are $0.5$, $0.6$, $0.7$ and $0.8$ respectively. Find the probability that at least one of them succeeds.",
+   "hint": "「至少一人」一律用补事件：全部失败的概率相乘，再用 $1$ 减。别去一条条加「恰一人、恰两人……」，太繁。",
+   "hintEn": "For \"at least one\" use the complement: multiply the all-fail probabilities and subtract from $1$. Adding \"exactly one, exactly two…\" is far too slow.",
+   "sol": [
+    {
+     "label": "全部失败",
+     "labelEn": "All fail",
+     "text": "$(1-0.5)(1-0.6)(1-0.7)(1-0.8)=0.5\\times0.4\\times0.3\\times0.2=0.012$。",
+     "textEn": "$(1-0.5)(1-0.6)(1-0.7)(1-0.8)=0.5\\times0.4\\times0.3\\times0.2=0.012$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=1-0.012=\\boxed{0.988}$。",
+     "textEn": "$P=1-0.012=\\boxed{0.988}$."
+    }
+   ]
+  },
+  {
+   "no": "18",
+   "date": "2026-07-15",
+   "page": 3,
+   "file": "2026-07-15-p03-18.webp",
+   "nq": "notes/q/ch26/2026-07-15-p03-18.webp",
+   "topicZh": "条件概率·不放回",
+   "topicEn": "Conditional probability without replacement",
+   "zh": "一个袋子里有 $3$ 个红球和 $2$ 个白球。从中随机抽取两个球，不放回。已知第一个球是红球，求第二个球也是红球的概率。",
+   "en": "A bag contains $3$ red balls and $2$ white balls. Two balls are drawn at random without replacement. Given that the first ball is red, find the probability that the second ball is also red.",
+   "hint": "条件概率定义 $P(B\\mid A)=\\dfrac{P(A\\cap B)}{P(A)}$。已知第一个是红球后，袋里只剩 $4$ 球、其中 $2$ 红，直接数也得到 $\\dfrac{2}{4}$。",
+   "hintEn": "By definition $P(B\\mid A)=\\dfrac{P(A\\cap B)}{P(A)}$. Once the first ball is known red, $4$ balls remain with $2$ red, so counting gives $\\dfrac{2}{4}$ directly.",
+   "sol": [
+    {
+     "label": "定义式",
+     "labelEn": "By definition",
+     "text": "$P(A\\cap B)=\\dfrac{\\binom{3}{2}}{\\binom{5}{2}}=\\dfrac{3}{10}$，$P(A)=\\dfrac{3}{5}$。",
+     "textEn": "$P(A\\cap B)=\\dfrac{\\binom{3}{2}}{\\binom{5}{2}}=\\dfrac{3}{10}$, $P(A)=\\dfrac{3}{5}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P(B\\mid A)=\\dfrac{3/10}{3/5}=\\boxed{\\dfrac{1}{2}}$，与直接数 $\\dfrac{2}{4}$ 一致。",
+     "textEn": "$P(B\\mid A)=\\dfrac{3/10}{3/5}=\\boxed{\\dfrac{1}{2}}$, matching the direct count $\\dfrac{2}{4}$."
+    }
+   ]
+  },
+  {
+   "no": "19",
+   "date": "2026-07-15",
+   "page": 4,
+   "file": "2026-07-15-p04-19.webp",
+   "nq": "notes/q/ch26/2026-07-15-p04-19.webp",
+   "topicZh": "条件概率·骰子",
+   "topicEn": "Conditional probability with dice",
+   "zh": "投掷两枚均匀的骰子。已知至少有一枚骰子显示 $6$ 点，求两枚骰子点数之和为 $10$ 的概率。",
+   "en": "Two fair dice are rolled. Given that at least one die shows a $6$, find the probability that the sum of the dice is $10$.",
+   "hint": "「至少一枚是 $6$」共 $11$ 个结果（不要算成 $12$，$(6,6)$ 只算一次）。在这个缩小后的样本空间里数和为 $10$ 的：$(6,4)$ 与 $(4,6)$。",
+   "hintEn": "\"At least one $6$\" gives $11$ outcomes — not $12$, since $(6,6)$ counts once. Inside that reduced space count sums equal to $10$: $(6,4)$ and $(4,6)$.",
+   "sol": [
+    {
+     "label": "分母",
+     "labelEn": "Denominator",
+     "text": "$P(A)=\\dfrac{11}{36}$。",
+     "textEn": "$P(A)=\\dfrac{11}{36}$."
+    },
+    {
+     "label": "交集",
+     "labelEn": "Intersection",
+     "text": "$(6,4),(4,6)$：$P(A\\cap B)=\\dfrac{2}{36}$。",
+     "textEn": "$(6,4),(4,6)$: $P(A\\cap B)=\\dfrac{2}{36}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P(B\\mid A)=\\dfrac{2/36}{11/36}=\\boxed{\\dfrac{2}{11}}\\approx0.182$。",
+     "textEn": "$P(B\\mid A)=\\dfrac{2/36}{11/36}=\\boxed{\\dfrac{2}{11}}\\approx0.182$."
+    }
+   ]
+  },
+  {
+   "no": "20",
+   "date": "2026-07-15",
+   "page": 4,
+   "file": "2026-07-15-p04-20.webp",
+   "nq": "notes/q/ch26/2026-07-15-p04-20.webp",
+   "topicZh": "条件概率·百分比",
+   "topicEn": "Conditional probability with percentages",
+   "zh": "某学校中，$60\\%$ 的学生喜欢数学，$40\\%$ 的学生喜欢英语，$30\\%$ 的学生两门都喜欢。随机选择一名学生，已知他喜欢数学，求他也喜欢英语的概率。",
+   "en": "In a school, $60\\%$ of students like mathematics, $40\\%$ like English, and $30\\%$ like both. A student is chosen at random. Given that he likes mathematics, find the probability that he also likes English.",
+   "hint": "分母换成「已知条件」那一块：已知喜欢数学，所以分母是 $60\\%$，不是 $100\\%$；分子是两门都喜欢的 $30\\%$。",
+   "hintEn": "Replace the denominator by the given condition: mathematics lovers, $60\\%$ — not $100\\%$. The numerator is the $30\\%$ who like both.",
+   "sol": [
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P(B\\mid A)=\\dfrac{30\\%}{60\\%}=\\boxed{\\dfrac{1}{2}}$。",
+     "textEn": "$P(B\\mid A)=\\dfrac{30\\%}{60\\%}=\\boxed{\\dfrac{1}{2}}$."
+    }
+   ]
+  },
+  {
+   "no": "21",
+   "date": "2026-07-15",
+   "page": 4,
+   "file": "2026-07-15-p04-21.webp",
+   "nq": "notes/q/ch26/2026-07-15-p04-21.webp",
+   "topicZh": "全概率·反求本科",
+   "topicEn": "Total probability, reverse question",
+   "zh": "某大学的学生分为本科生和研究生，其中本科生占 $70\\%$。已知 $80\\%$ 的本科生参与社团活动，而 $60\\%$ 的研究生参与社团活动。随机选择一名学生，如果他参与社团活动，求他是本科生的概率。",
+   "en": "At a university, students are divided into undergraduates and postgraduates, with undergraduates accounting for $70\\%$. It is known that $80\\%$ of undergraduates participate in club activities, while $60\\%$ of postgraduates participate. A student is chosen at random. Given that he participates in club activities, find the probability that he is an undergraduate.",
+   "hint": "画树状图：本科 $0.7\\to$ 社团 $0.8$；研究生 $0.3\\to$ 社团 $0.6$。分母是「参与社团」的总概率 $0.7\\times0.8+0.3\\times0.6$，分子只要本科那一条路。",
+   "hintEn": "Draw the tree: undergraduate $0.7\\to$ club $0.8$; postgraduate $0.3\\to$ club $0.6$. The denominator is total club participation $0.7\\times0.8+0.3\\times0.6$; the numerator is the undergraduate branch only.",
+   "sol": [
+    {
+     "label": "分母",
+     "labelEn": "Denominator",
+     "text": "$0.7\\times0.8+0.3\\times0.6=0.56+0.18=0.74$。",
+     "textEn": "$0.7\\times0.8+0.3\\times0.6=0.56+0.18=0.74$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=\\dfrac{0.56}{0.74}=\\boxed{\\dfrac{28}{37}}\\approx0.757$。",
+     "textEn": "$P=\\dfrac{0.56}{0.74}=\\boxed{\\dfrac{28}{37}}\\approx0.757$."
+    }
+   ]
+  },
+  {
+   "no": "22",
+   "date": "2026-07-15",
+   "page": 5,
+   "file": "2026-07-15-p05-22.webp",
+   "nq": "notes/q/ch26/2026-07-15-p05-22.webp",
+   "topicZh": "全概率·反求技术部",
+   "topicEn": "Total probability, reverse question",
+   "zh": "某公司员工分为技术部门和非技术部门，技术部门员工占 $30\\%$。已知技术部门员工中 $90\\%$ 拥有编程技能，非技术部门员工中 $20\\%$ 拥有编程技能。随机选择一名员工，如果他拥有编程技能，求他来自技术部门的概率。",
+   "en": "A company's employees are divided into technical and non-technical departments, with the technical department accounting for $30\\%$. It is known that $90\\%$ of technical department employees have programming skills, while $20\\%$ of non-technical employees have programming skills. An employee is chosen at random. Given that he has programming skills, find the probability that he is from the technical department.",
+   "hint": "和上一题同一套做法，只是数字不同：分母 $0.3\\times0.9+0.7\\times0.2$，分子 $0.3\\times0.9$。",
+   "hintEn": "Same method as the previous question with different numbers: denominator $0.3\\times0.9+0.7\\times0.2$, numerator $0.3\\times0.9$.",
+   "sol": [
+    {
+     "label": "分母",
+     "labelEn": "Denominator",
+     "text": "$0.27+0.14=0.41$。",
+     "textEn": "$0.27+0.14=0.41$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=\\dfrac{0.27}{0.41}=\\boxed{\\dfrac{27}{41}}\\approx0.659$。",
+     "textEn": "$P=\\dfrac{0.27}{0.41}=\\boxed{\\dfrac{27}{41}}\\approx0.659$."
+    }
+   ]
+  },
+  {
+   "no": "23",
+   "date": "2026-07-15",
+   "page": 5,
+   "file": "2026-07-15-p05-23.webp",
+   "nq": "notes/q/ch26/2026-07-15-p05-23.webp",
+   "topicZh": "全概率·色盲",
+   "topicEn": "Total probability, colour blindness",
+   "zh": "在一个城市中，人口按性别分为男性和女性，男性占 $48\\%$。已知男性中有 $10\\%$ 是色盲，女性中有 $0.5\\%$ 是色盲。随机选择一个人，如果他是色盲，求他是男性的概率。",
+   "en": "In a city, the population is divided by gender into male and female, with males accounting for $48\\%$. It is known that $10\\%$ of males are colour blind, while $0.5\\%$ of females are colour blind. A person is chosen at random. Given that he is colour blind, find the probability that he is male.",
+   "hint": "$0.5\\%$ 写成 $0.005$ 再算，别漏了这三位小数。分母两条路相加：男色盲 $0.48\\times0.10$，女色盲 $0.52\\times0.005$。",
+   "hintEn": "Write $0.5\\%$ as $0.005$ and keep track of the decimals. The denominator adds both branches: male colour blind $0.48\\times0.10$ and female $0.52\\times0.005$.",
+   "sol": [
+    {
+     "label": "分母",
+     "labelEn": "Denominator",
+     "text": "$0.048+0.0026=0.0506$。",
+     "textEn": "$0.048+0.0026=0.0506$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=\\dfrac{0.048}{0.0506}=\\dfrac{480}{506}=\\boxed{\\dfrac{240}{253}}\\approx0.949$。",
+     "textEn": "$P=\\dfrac{0.048}{0.0506}=\\dfrac{480}{506}=\\boxed{\\dfrac{240}{253}}\\approx0.949$."
+    }
+   ]
+  },
+  {
+   "no": "24",
+   "date": "2026-07-15",
+   "page": 5,
+   "file": "2026-07-15-p05-24.webp",
+   "nq": "notes/q/ch26/2026-07-15-p05-24.webp",
+   "topicZh": "依序抽奖·对称性",
+   "topicEn": "Drawing in order, symmetry",
+   "zh": "老师准备了 $5$ 份奖品让班上 $40$ 位学生按学号顺序抽签。求下列各事件的概率：(a) $1$ 号学生抽到奖品；(b) $2$ 号学生抽到奖品；(c) $3$ 号学生抽到奖品；(d) $40$ 号学生抽到奖品。",
+   "en": "The teacher prepared $5$ prizes for $40$ students to draw lots in order of student number. Find the probability of each event: (a) Student number $1$ draws a prize; (b) Student number $2$ draws a prize; (c) Student number $3$ draws a prize; (d) Student number $40$ draws a prize.",
+   "hint": "抽签先后不影响公平性：每个学号拿到奖品的概率都是 $\\dfrac{5}{40}=\\dfrac{1}{8}$。(c) 可以用三条分支验算，$\\dfrac{5}{40}\\times\\dfrac{4}{39}\\times\\dfrac{3}{38}+\\dfrac{5}{40}\\times\\dfrac{35}{39}\\times\\dfrac{4}{38}+\\dfrac{35}{40}\\times\\dfrac{5}{39}\\times\\dfrac{4}{38}=\\dfrac{1}{8}$。",
+   "hintEn": "Order does not break fairness: every student number has probability $\\dfrac{5}{40}=\\dfrac{1}{8}$. Part (c) can be checked with three branches, $\\dfrac{5}{40}\\times\\dfrac{4}{39}\\times\\dfrac{3}{38}+\\dfrac{5}{40}\\times\\dfrac{35}{39}\\times\\dfrac{4}{38}+\\dfrac{35}{40}\\times\\dfrac{5}{39}\\times\\dfrac{4}{38}=\\dfrac{1}{8}$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$P=\\dfrac{5}{40}=\\dfrac{1}{8}$。",
+     "textEn": "$P=\\dfrac{5}{40}=\\dfrac{1}{8}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\dfrac{1}{8}\\times\\dfrac{4}{39}+\\dfrac{35}{40}\\times\\dfrac{5}{39}=\\dfrac{5}{40}=\\dfrac{1}{8}$，与 (a) 相同。",
+     "textEn": "$\\dfrac{1}{8}\\times\\dfrac{4}{39}+\\dfrac{35}{40}\\times\\dfrac{5}{39}=\\dfrac{5}{40}=\\dfrac{1}{8}$, same as (a)."
+    },
+    {
+     "label": "(c)(d)",
+     "labelEn": "(c)(d)",
+     "text": "同理由对称性，$P=\\boxed{\\dfrac{1}{8}}$，第 $40$ 位也是 $\\dfrac{1}{8}$。",
+     "textEn": "By the same symmetry, $P=\\boxed{\\dfrac{1}{8}}$, and the $40$th student also has $\\dfrac{1}{8}$."
+    }
+   ]
+  },
+  {
+   "no": "25",
+   "date": "2026-07-15",
+   "page": 6,
+   "file": "2026-07-15-p06-25.webp",
+   "nq": "notes/q/ch26/2026-07-15-p06-25.webp",
+   "topicZh": "期望值·彩票净收益",
+   "topicEn": "Expected value of net gain",
+   "zh": "某彩票共 $1000$ 张，其中特等奖 $1$ 张，奖金 RM$500$；一等奖 $5$ 张，奖金 RM$100$；二等奖 $20$ 张，奖金 RM$50$；三等奖 $100$ 张，奖金 RM$10$。若每张彩票售价为 RM$2$，求购买一张彩票的净收益期望值。",
+   "en": "There are $1000$ lottery tickets in total. Among them, there is $1$ grand prize of RM$500$, $5$ first prizes of RM$100$, $20$ second prizes of RM$50$, and $100$ third prizes of RM$10$. Each ticket costs RM$2$. Find the expected net gain from buying one ticket.",
+   "hint": "「净收益」= 奖金 $-$ 成本，所以每一档都要先减 $2$。没中奖的 $1000-1-5-20-100=874$ 张要算 $-2$，漏掉这一项答案会大很多。",
+   "hintEn": "\"Net gain\" means prize minus cost, so subtract $2$ from every prize. The $874$ losing tickets contribute $-2$; leaving that term out inflates the answer badly.",
+   "sol": [
+    {
+     "label": "没中奖张数",
+     "labelEn": "Losing tickets",
+     "text": "$1000-1-5-20-100=874$。",
+     "textEn": "$1000-1-5-20-100=874$."
+    },
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$E=498\\cdot\\dfrac{1}{1000}+98\\cdot\\dfrac{5}{1000}+48\\cdot\\dfrac{20}{1000}+8\\cdot\\dfrac{100}{1000}-2\\cdot\\dfrac{874}{1000}$。",
+     "textEn": "$E=498\\cdot\\dfrac{1}{1000}+98\\cdot\\dfrac{5}{1000}+48\\cdot\\dfrac{20}{1000}+8\\cdot\\dfrac{100}{1000}-2\\cdot\\dfrac{874}{1000}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$E=\\dfrac{498+490+960+800-1748}{1000}=\\boxed{\\text{RM}1.00}$。",
+     "textEn": "$E=\\dfrac{498+490+960+800-1748}{1000}=\\boxed{\\text{RM}1.00}$."
+    }
+   ]
+  },
+  {
+   "no": "26",
+   "date": "2026-07-15",
+   "page": 6,
+   "file": "2026-07-15-p06-26.webp",
+   "nq": "notes/q/ch26/2026-07-15-p06-26.webp",
+   "topicZh": "期望值·彩票恰好公平",
+   "topicEn": "Expected value of a fair lottery",
+   "zh": "在 $50$ 张彩票中，有 $1$ 张奖金为 RM$100$，$2$ 张奖金为 RM$50$，$5$ 张奖金为 RM$10$。小明用 RM$5$ 购买一张彩票，求他所获得奖金的期望值。",
+   "en": "Among $50$ lottery tickets, there is $1$ ticket with a prize of RM$100$, $2$ tickets with a prize of RM$50$, and $5$ tickets with a prize of RM$10$. Xiao Ming buys one ticket for RM$5$. Find the expected value of the prize he will receive.",
+   "hint": "同样把成本 $5$ 扣进每一档，没中的 $42$ 张是 $-5$。这题特意设计成期望净收益恰好 $0$。",
+   "hintEn": "Subtract the $5$ cost in every branch; the $42$ losing tickets give $-5$. The numbers are chosen so the expected net gain is exactly $0$.",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$E=95\\cdot\\dfrac{1}{50}+45\\cdot\\dfrac{2}{50}+5\\cdot\\dfrac{5}{50}-5\\cdot\\dfrac{42}{50}$。",
+     "textEn": "$E=95\\cdot\\dfrac{1}{50}+45\\cdot\\dfrac{2}{50}+5\\cdot\\dfrac{5}{50}-5\\cdot\\dfrac{42}{50}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$E=\\dfrac{95+90+25-210}{50}=\\boxed{0}$，即平均不赚不赔。",
+     "textEn": "$E=\\dfrac{95+90+25-210}{50}=\\boxed{0}$, a fair game on average."
+    }
+   ]
+  },
+  {
+   "no": "27",
+   "date": "2026-07-15",
+   "page": 6,
+   "file": "2026-07-15-p06-27.webp",
+   "nq": "notes/q/ch26/2026-07-15-p06-27.webp",
+   "topicZh": "期望值·三色抽奖",
+   "topicEn": "Expected value of a colour draw",
+   "zh": "一个抽奖盒中有红、黄、蓝三种颜色的球。抽奖规则：从盒中随机抽取一球，若为红球，得奖金 RM$30$；若为黄球，得奖金 RM$20$；若为蓝球，得奖金 RM$10$。已知盒中红球占总数 $10\\%$，黄球占 $30\\%$，蓝球占 $60\\%$。每次抽奖需支付 RM$15$。求：(a) 抽奖一次所得奖金的期望值；(b) 抽奖一次净收益的期望值；(c) 若连续抽奖两次（每次抽后放回），求至少有一次抽到红球的概率。",
+   "en": "A lottery box contains red, yellow and blue balls. The rule: draw one ball at random. If it is red the prize is RM$30$; if yellow, RM$20$; if blue, RM$10$. It is known that red balls account for $10\\%$ of the total, yellow balls $30\\%$ and blue balls $60\\%$. Each draw costs RM$15$. Find (a) the expected value of the prize from one draw; (b) the expected net gain from one draw; (c) if drawing twice independently (with replacement), the probability of drawing at least one red ball.",
+   "hint": "(a) 只算奖金不加成本；(b) 再把每档减 $15$；(c) 两次独立，用补事件「两次都不是红球」，$1-0.9^2$。",
+   "hintEn": "For (a) average the prize only; for (b) subtract $15$ from each branch; for (c) the draws are independent, so take the complement \"neither is red\", $1-0.9^2$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$0.1(30)+0.3(20)+0.6(10)=3+6+6=\\text{RM}15$。",
+     "textEn": "$0.1(30)+0.3(20)+0.6(10)=3+6+6=\\text{RM}15$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$0.1(30-15)+0.3(20-15)+0.6(10-15)=1.5+1.5-3=\\boxed{0}$。",
+     "textEn": "$0.1(30-15)+0.3(20-15)+0.6(10-15)=1.5+1.5-3=\\boxed{0}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$1-0.9\\times0.9=\\boxed{0.19}$。",
+     "textEn": "$1-0.9\\times0.9=\\boxed{0.19}$."
+    }
+   ]
+  },
+  {
+   "no": "28",
+   "date": "2026-07-15",
+   "page": 7,
+   "file": "2026-07-15-p07-28.webp",
+   "nq": "notes/q/ch26/2026-07-15-p07-28.webp",
+   "topicZh": "期望值与标准差·奖金",
+   "topicEn": "Expectation and standard deviation",
+   "zh": "袋中有 $4$ 个红球和 $6$ 个蓝球。从中随机取出两个球。如果两个都是红球，获得奖金 $5$ 元；如果恰好一个是红球，获得奖金 $1$ 元；否则没有奖金。求获得奖金的期望值与标准差。",
+   "en": "A bag contains $4$ red balls and $6$ blue balls. Two balls are drawn at random. If both are red, the prize is $5$ yuan; if exactly one is red, the prize is $1$ yuan; otherwise, there is no prize. Find the expected value and standard deviation of the prize.",
+   "hint": "先列分布：$P(X=5)=\\dfrac{\\binom{4}{2}}{\\binom{10}{2}}=\\dfrac{6}{45}$，$P(X=1)=\\dfrac{4\\times6}{45}=\\dfrac{24}{45}$，$P(X=0)=\\dfrac{\\binom{6}{2}}{45}=\\dfrac{15}{45}$。标准差用 $\\sigma=\\sqrt{E(X^2)-[E(X)]^2}$，别用 $\\sqrt{E(X^2)}$。",
+   "hintEn": "Write the distribution first: $P(X=5)=\\dfrac{6}{45}$, $P(X=1)=\\dfrac{24}{45}$, $P(X=0)=\\dfrac{15}{45}$. For the standard deviation use $\\sigma=\\sqrt{E(X^2)-[E(X)]^2}$, not $\\sqrt{E(X^2)}$.",
+   "sol": [
+    {
+     "label": "期望值",
+     "labelEn": "Expectation",
+     "text": "$E(X)=5\\cdot\\dfrac{6}{45}+1\\cdot\\dfrac{24}{45}=\\dfrac{54}{45}=\\boxed{1.2}$。",
+     "textEn": "$E(X)=5\\cdot\\dfrac{6}{45}+1\\cdot\\dfrac{24}{45}=\\dfrac{54}{45}=\\boxed{1.2}$."
+    },
+    {
+     "label": "$E(X^2)$",
+     "labelEn": "$E(X^2)$",
+     "text": "$E(X^2)=25\\cdot\\dfrac{6}{45}+1\\cdot\\dfrac{24}{45}=\\dfrac{174}{45}=\\dfrac{58}{15}$。",
+     "textEn": "$E(X^2)=25\\cdot\\dfrac{6}{45}+1\\cdot\\dfrac{24}{45}=\\dfrac{174}{45}=\\dfrac{58}{15}$."
+    },
+    {
+     "label": "标准差",
+     "labelEn": "Standard deviation",
+     "text": "$\\sigma=\\sqrt{\\dfrac{58}{15}-1.44}=\\sqrt{\\dfrac{182}{75}}\\approx\\boxed{1.56}$。",
+     "textEn": "$\\sigma=\\sqrt{\\dfrac{58}{15}-1.44}=\\sqrt{\\dfrac{182}{75}}\\approx\\boxed{1.56}$."
+    }
+   ]
+  },
+  {
+   "no": "29",
+   "date": "2026-07-15",
+   "page": 7,
+   "file": "2026-07-15-p07-29.webp",
+   "nq": "notes/q/ch26/2026-07-15-p07-29.webp",
+   "topicZh": "期望值与标准差·灯泡",
+   "topicEn": "Expectation and standard deviation, bulbs",
+   "zh": "一个盒子有 $12$ 个灯泡，其中 $4$ 个是坏的。随机抽取 $4$ 个灯泡。求坏灯泡数量的期望值与标准差。",
+   "en": "A box contains $12$ light bulbs, $4$ of which are defective. $4$ bulbs are selected at random. Find the expected value and standard deviation of the number of defective bulbs.",
+   "hint": "这是超几何：$E=np=\\dfrac{4}{12}\\times4=\\dfrac{4}{3}$。标准差要用 $E(X^2)-[E(X)]^2$，$E(X^2)$ 要把 $0^2,1^2,2^2,3^2,4^2$ 各乘对应概率再加。",
+   "hintEn": "This is hypergeometric: $E=np=\\dfrac{4}{12}\\times4=\\dfrac{4}{3}$. For the standard deviation use $E(X^2)-[E(X)]^2$, weighting $0^2,1^2,2^2,3^2,4^2$ by their probabilities.",
+   "sol": [
+    {
+     "label": "期望值",
+     "labelEn": "Expectation",
+     "text": "$E(X)=np=4\\times\\dfrac{4}{12}=\\boxed{\\dfrac{4}{3}}$。",
+     "textEn": "$E(X)=np=4\\times\\dfrac{4}{12}=\\boxed{\\dfrac{4}{3}}$."
+    },
+    {
+     "label": "$E(X^2)$",
+     "labelEn": "$E(X^2)$",
+     "text": "$E(X^2)=\\dfrac{1^2\\binom{4}{1}\\binom{8}{3}+2^2\\binom{4}{2}\\binom{8}{2}+3^2\\binom{4}{3}\\binom{8}{1}+4^2\\binom{4}{4}}{\\binom{12}{4}}=\\dfrac{80}{33}$。",
+     "textEn": "$E(X^2)=\\dfrac{1^2\\binom{4}{1}\\binom{8}{3}+2^2\\binom{4}{2}\\binom{8}{2}+3^2\\binom{4}{3}\\binom{8}{1}+4^2\\binom{4}{4}}{\\binom{12}{4}}=\\dfrac{80}{33}$."
+    },
+    {
+     "label": "标准差",
+     "labelEn": "Standard deviation",
+     "text": "$\\sigma=\\sqrt{\\dfrac{80}{33}-\\left(\\dfrac{4}{3}\\right)^2}=\\sqrt{\\dfrac{64}{99}}\\approx\\boxed{0.804}$。",
+     "textEn": "$\\sigma=\\sqrt{\\dfrac{80}{33}-\\left(\\dfrac{4}{3}\\right)^2}=\\sqrt{\\dfrac{64}{99}}\\approx\\boxed{0.804}$."
+    }
+   ]
+  },
+  {
+   "no": "30",
+   "date": "2026-07-22",
+   "page": 1,
+   "file": "2026-07-22-p01-30.webp",
+   "nq": "notes/q/ch26/2026-07-22-p01-30.webp",
+   "topicZh": "二项分布·恰好与至少",
+   "topicEn": "Binomial: exactly and at least",
+   "zh": "某大学有 $20$ 名学生选修统计学，每位学生能通过期末考试的概率是 $0.8$。求这些学生中：(a) 恰好有 $15$ 位通过考试的概率；(b) 至少有 $16$ 位通过考试的概率。",
+   "en": "A university has $20$ students taking a statistics course. The probability that each student passes the final exam is $0.8$. Find the probability that among these students: (a) exactly $15$ pass the exam; (b) at least $16$ pass the exam.",
+   "hint": "设通过人数 $X\\sim B(20,0.8)$，用 $P(X=k)=\\dbinom{20}{k}(0.8)^k(0.2)^{20-k}$。(b)「至少 $16$」要把 $16,17,18,19,20$ 五项加起来，漏一项就错。",
+   "hintEn": "Let the number passing be $X\\sim B(20,0.8)$ with $P(X=k)=\\dbinom{20}{k}(0.8)^k(0.2)^{20-k}$. In (b) \"at least $16$\" means adding the five terms $16$ to $20$; missing one spoils it.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$P(X=15)=\\dbinom{20}{15}(0.8)^{15}(0.2)^{5}\\approx\\boxed{0.1746}$。",
+     "textEn": "$P(X=15)=\\dbinom{20}{15}(0.8)^{15}(0.2)^{5}\\approx\\boxed{0.1746}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$P(X\\ge16)=\\dbinom{20}{16}(0.8)^{16}(0.2)^4+\\dbinom{20}{17}(0.8)^{17}(0.2)^3+\\dbinom{20}{18}(0.8)^{18}(0.2)^2+\\dbinom{20}{19}(0.8)^{19}(0.2)+\\dbinom{20}{20}(0.8)^{20}$。",
+     "textEn": "$P(X\\ge16)=\\dbinom{20}{16}(0.8)^{16}(0.2)^4+\\dbinom{20}{17}(0.8)^{17}(0.2)^3+\\dbinom{20}{18}(0.8)^{18}(0.2)^2+\\dbinom{20}{19}(0.8)^{19}(0.2)+\\dbinom{20}{20}(0.8)^{20}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$=0.2182+0.2054+0.1369+0.0576+0.0115\\approx\\boxed{0.6296}$。",
+     "textEn": "$=0.2182+0.2054+0.1369+0.0576+0.0115\\approx\\boxed{0.6296}$."
+    }
+   ]
+  },
+  {
+   "no": "31",
+   "date": "2026-07-22",
+   "page": 1,
+   "file": "2026-07-22-p01-31.webp",
+   "nq": "notes/q/ch26/2026-07-22-p01-31.webp",
+   "topicZh": "二项分布的期望与标准差",
+   "topicEn": "Mean and SD of a binomial",
+   "zh": "抛掷一枚均匀的硬币 $80$ 次，求掷得正面朝上次数的期望值与标准差。",
+   "en": "Toss a fair coin $80$ times. Find the expected value and standard deviation of the number of heads obtained.",
+   "hint": "正面次数 $X\\sim B(80,\\tfrac12)$，直接用 $\\mu=np$、$\\sigma=\\sqrt{np(1-p)}$，不要一个一个地算概率再求和。",
+   "hintEn": "The number of heads is $X\\sim B(80,\\tfrac12)$; use $\\mu=np$ and $\\sigma=\\sqrt{np(1-p)}$ straight away rather than summing individual probabilities.",
+   "sol": [
+    {
+     "label": "期望值",
+     "labelEn": "Mean",
+     "text": "$\\mu=np=80\\times\\dfrac{1}{2}=\\boxed{40}$。",
+     "textEn": "$\\mu=np=80\\times\\dfrac{1}{2}=\\boxed{40}$."
+    },
+    {
+     "label": "标准差",
+     "labelEn": "Standard deviation",
+     "text": "$\\sigma=\\sqrt{80\\times\\dfrac{1}{2}\\times\\dfrac{1}{2}}=\\sqrt{20}\\approx\\boxed{4.47}$。",
+     "textEn": "$\\sigma=\\sqrt{80\\times\\dfrac{1}{2}\\times\\dfrac{1}{2}}=\\sqrt{20}\\approx\\boxed{4.47}$."
+    }
+   ]
+  },
+  {
+   "no": "32",
+   "date": "2026-07-22",
+   "page": 1,
+   "file": "2026-07-22-p01-32.webp",
+   "nq": "notes/q/ch26/2026-07-22-p01-32.webp",
+   "topicZh": "二项分布·次品",
+   "topicEn": "Binomial: defectives",
+   "zh": "某公司生产的灯泡有 $3\\%$ 是次品。从生产线随机抽取 $100$ 个灯泡，求：(a) 次品数的期望值与标准差；(b) 恰好有 $4$ 个次品的概率；(c) 次品数超过 $5$ 个的概率。",
+   "en": "A company produces light bulbs, and $3\\%$ are defective. Randomly select $100$ bulbs from the production line. Find: (a) the expected value and standard deviation of the number of defective bulbs; (b) the probability that exactly $4$ bulbs are defective; (c) the probability that more than $5$ bulbs are defective.",
+   "hint": "(c)「超过 $5$ 个」是 $1-P(X\\le5)$，也就是用 $1$ 减掉 $0,1,2,3,4,5$ 六项；不要只减到 $4$，那是「至少 $5$ 个」。",
+   "hintEn": "For (c), \"more than $5$\" is $1-P(X\\le5)$ — subtract the six terms $0$ through $5$. Stopping at $4$ would answer \"at least $5$\".",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\mu=100\\times0.03=3$；$\\sigma=\\sqrt{100\\times0.03\\times0.97}\\approx\\boxed{1.71}$。",
+     "textEn": "$\\mu=100\\times0.03=3$; $\\sigma=\\sqrt{100\\times0.03\\times0.97}\\approx\\boxed{1.71}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$P(X=4)=\\dbinom{100}{4}(0.03)^4(0.97)^{96}\\approx\\boxed{0.1706}$。",
+     "textEn": "$P(X=4)=\\dbinom{100}{4}(0.03)^4(0.97)^{96}\\approx\\boxed{0.1706}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$P(X>5)=1-\\displaystyle\\sum_{k=0}^{5}\\dbinom{100}{k}(0.03)^k(0.97)^{100-k}\\approx\\boxed{0.0808}$。",
+     "textEn": "$P(X>5)=1-\\displaystyle\\sum_{k=0}^{5}\\dbinom{100}{k}(0.03)^k(0.97)^{100-k}\\approx\\boxed{0.0808}$."
+    }
+   ]
+  },
+  {
+   "no": "33",
+   "date": "2026-07-22",
+   "page": 2,
+   "file": "2026-07-22-p02-33.webp",
+   "nq": "notes/q/ch26/2026-07-22-p02-33.webp",
+   "topicZh": "几何分布·总次数",
+   "topicEn": "Geometric: total count",
+   "zh": "一个袋中有 $5$ 个红球和 $15$ 个蓝球。进行如下实验：从袋中随机取球，不放回，直到抽到红球为止，记录抽取次数 $X$。重复此实验 $100$ 次（每次实验后重置袋中球数），求 $100$ 次实验中 $X$ 的总次数的期望值与标准差。",
+   "en": "A bag contains $5$ red balls and $15$ blue balls. An experiment consists of drawing balls without replacement until a red ball is drawn. Let $X$ be the number of draws. Repeat this experiment $100$ times (resetting the bag after each experiment). Find the expected value and standard deviation of the total number of draws over the $100$ experiments.",
+   "hint": "每次抽到红球的概率恒为 $p=\\dfrac{5}{20}=\\dfrac{1}{4}$，$X$ 是几何分布：$E(X)=\\dfrac{1}{p}=4$，$\\operatorname{Var}(X)=\\dfrac{1-p}{p^2}=12$。$100$ 次独立相加，期望与方差都各自乘 $100$。",
+   "hintEn": "Each draw is red with probability $p=\\dfrac{5}{20}=\\dfrac{1}{4}$, so $X$ is geometric: $E(X)=\\dfrac{1}{p}=4$ and $\\operatorname{Var}(X)=\\dfrac{1-p}{p^2}=12$. For $100$ independent repetitions both mean and variance scale by $100$.",
+   "sol": [
+    {
+     "label": "单次",
+     "labelEn": "One experiment",
+     "text": "$E(X)=\\dfrac{1}{1/4}=4$，$\\sigma_X=\\dfrac{\\sqrt{1-1/4}}{1/4}=\\dfrac{\\sqrt{3}/2}{1/4}=2\\sqrt{3}\\approx3.464$。",
+     "textEn": "$E(X)=\\dfrac{1}{1/4}=4$, $\\sigma_X=\\dfrac{\\sqrt{1-1/4}}{1/4}=\\dfrac{\\sqrt{3}/2}{1/4}=2\\sqrt{3}\\approx3.464$."
+    },
+    {
+     "label": "总次数",
+     "labelEn": "Total",
+     "text": "$E(\\text{总})=100\\times4=\\boxed{400}$，$\\sigma(\\text{总})=10\\times3.464\\approx\\boxed{34.64}$。",
+     "textEn": "$E(\\text{total})=100\\times4=\\boxed{400}$, $\\sigma(\\text{total})=10\\times3.464\\approx\\boxed{34.64}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "老师原稿只写了 $E(x)=np=100\\times\\dfrac{5}{20}=25$，那是把「抽取次数」当成「红球个数」了：$25$ 其实是 $100$ 次实验里红球的总期望个数，不是总抽取次数。卡片按题意用几何分布，答案 $400$。",
+     "textEn": "The scan only writes $E(x)=np=100\\times\\dfrac{5}{20}=25$, which treats the number of draws as if it were the number of red balls; $25$ is the expected count of red balls, not draws. This card follows the question with a geometric model, giving $400$."
+    }
+   ]
+  },
+  {
+   "no": "34",
+   "date": "2026-07-22",
+   "page": 2,
+   "file": "2026-07-22-p02-34.webp",
+   "nq": "notes/q/ch26/2026-07-22-p02-34.webp",
+   "topicZh": "标准正态·查表",
+   "topicEn": "Standard normal, table look-up",
+   "zh": "若随机变量 $Z$ 服从标准正态分布，求下列各事件的概率：(a) $Z>1.28$；(b) $Z<-0.84$；(c) $Z\\ge-1.96$；(d) $0.5<Z<2.0$。",
+   "en": "If the random variable $Z$ follows the standard normal distribution, find the probability of each event: (a) $Z>1.28$; (b) $Z<-0.84$; (c) $Z\\ge-1.96$; (d) $0.5<Z<2.0$.",
+   "hint": "表给的是右尾 $P(Z\\ge a)$。左尾用对称性 $P(Z<-a)=P(Z>a)$；负的右尾用 $P(Z\\ge-a)=1-P(Z\\ge a)$；夹在两数之间就大尾减小尾。",
+   "hintEn": "The table gives the right tail $P(Z\\ge a)$. Use symmetry $P(Z<-a)=P(Z>a)$ for left tails, $P(Z\\ge-a)=1-P(Z\\ge a)$ for negative right tails, and subtract the larger tail from the smaller for an interval.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$P(Z>1.28)=\\boxed{0.1003}$。",
+     "textEn": "$P(Z>1.28)=\\boxed{0.1003}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "对称：$P(Z<-0.84)=P(Z>0.84)=\\boxed{0.2005}$。",
+     "textEn": "By symmetry, $P(Z<-0.84)=P(Z>0.84)=\\boxed{0.2005}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$P(Z\\ge-1.96)=1-P(Z\\ge1.96)=1-0.0250=\\boxed{0.9750}$。",
+     "textEn": "$P(Z\\ge-1.96)=1-P(Z\\ge1.96)=1-0.0250=\\boxed{0.9750}$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$P(Z>0.5)-P(Z\\ge2.0)=0.3085-0.0228=\\boxed{0.2857}$。",
+     "textEn": "$P(Z>0.5)-P(Z\\ge2.0)=0.3085-0.0228=\\boxed{0.2857}$."
+    }
+   ]
+  },
+  {
+   "no": "34 (2)",
+   "date": "2026-07-22",
+   "page": 2,
+   "file": "2026-07-22-p02-34_2.webp",
+   "nq": "notes/q/ch26/2026-07-22-p02-34_2.webp",
+   "topicZh": "标准正态·进阶九问",
+   "topicEn": "Standard normal, extended set",
+   "zh": "若随机变量 $Z$ 服从标准正态分布，求下列各事件的概率：(a) $Z>1.28$；(b) $Z<-0.84$；(c) $Z\\ge-1.96$；(d) $0.5<Z<2.0$；(e) $-1.8\\le Z\\le-0.5$；(f) $Z<1.96$；(g) $-0.5\\le Z<1.5$；(h) $|Z|<1.5$；(i) $|Z|>2$。",
+   "en": "If the random variable $Z$ follows the standard normal distribution, find the probability of each event: (a) $Z>1.28$; (b) $Z<-0.84$; (c) $Z\\ge-1.96$; (d) $0.5<Z<2.0$; (e) $-1.8\\le Z\\le-0.5$; (f) $Z<1.96$; (g) $-0.5\\le Z<1.5$; (h) $|Z|<1.5$; (i) $|Z|>2$.",
+   "hint": "含绝对值的两条要分清楚：$|Z|<a$ 是「中间」，$1-2P(Z\\ge a)$；$|Z|>a$ 是「两边」，$2P(Z\\ge a)$。中间段的概率一律 $1$ 减去左右两尾。",
+   "hintEn": "The absolute-value parts split two ways: $|Z|<a$ is the middle, $1-2P(Z\\ge a)$; $|Z|>a$ is both tails, $2P(Z\\ge a)$. Every middle interval is $1$ minus the two tails.",
+   "sol": [
+    {
+     "label": "(a)–(d)",
+     "labelEn": "(a)–(d)",
+     "text": "与前一题相同：$0.1003$、$0.2005$、$0.9750$、$0.2857$。",
+     "textEn": "Same as the previous card: $0.1003$, $0.2005$, $0.9750$, $0.2857$."
+    },
+    {
+     "label": "(e)(f)",
+     "labelEn": "(e)(f)",
+     "text": "(e) 对称到右边：$P(0.5\\le Z\\le1.8)=0.3085-0.0359=0.2726$；(f) $1-P(Z\\ge1.96)=1-0.0250=0.9750$。",
+     "textEn": "(e) Reflect to the right: $P(0.5\\le Z\\le1.8)=0.3085-0.0359=0.2726$; (f) $1-P(Z\\ge1.96)=1-0.0250=0.9750$."
+    },
+    {
+     "label": "(g)(h)",
+     "labelEn": "(g)(h)",
+     "text": "(g) $1-0.3085-0.0668=0.6247$；(h) $1-2\\times0.0668=0.8664$。",
+     "textEn": "(g) $1-0.3085-0.0668=0.6247$; (h) $1-2\\times0.0668=0.8664$."
+    },
+    {
+     "label": "(i)",
+     "labelEn": "(i)",
+     "text": "$2P(Z\\ge2)=2\\times0.0228=\\boxed{0.0456}$。",
+     "textEn": "$2P(Z\\ge2)=2\\times0.0228=\\boxed{0.0456}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把题号「$34$」印了两次，第二份比第一份多出 (e)–(i)。两张都留着，这张是完整版。",
+     "textEn": "The page prints question number $34$ twice; the second copy adds parts (e)–(i). Both cards are kept, and this one is the fuller set."
+    }
+   ]
+  },
+  {
+   "no": "35",
+   "date": "2026-07-22",
+   "page": 3,
+   "file": "2026-07-22-p03-35.webp",
+   "files": [
+    "2026-07-22-p04-35.webp",
+    "2026-07-22-p04-35_2.webp"
+   ],
+   "nq": "notes/q/ch26/2026-07-22-p03-35.webp",
+   "topicZh": "标准正态·反求 a",
+   "topicEn": "Standard normal, solving for a",
+   "zh": "已知随机变量 $Z$ 服从标准正态分布，求下列各式中 $a$ 的值：(a) $P(Z<a)=0.90$；(b) $P(Z>a)=0.21$；(c) $P(0.5<Z<a)=0.20$；(d) $P(a<Z<1.5)=0.30$；(e) $P(|Z|>a)=0.35$；(f) $P(-1<Z<a)=0.70$；(g) $P(a<Z<2)=0.15$；(h) $P(|Z|<a)=0.79$。",
+   "en": "Given that the random variable $Z$ follows the standard normal distribution, find the value of $a$ in each of the following: (a) $P(Z<a)=0.90$; (b) $P(Z>a)=0.21$; (c) $P(0.5<Z<a)=0.20$; (d) $P(a<Z<1.5)=0.30$; (e) $P(|Z|>a)=0.35$; (f) $P(-1<Z<a)=0.70$; (g) $P(a<Z<2)=0.15$; (h) $P(|Z|<a)=0.79$.",
+   "hint": "反查表要先算出「右尾」是多少：$P(Z<a)=0.90\\Rightarrow P(Z\\ge a)=0.10$；区间题一律拆成两个右尾相减；含绝对值 $|Z|>a$ 时两边各占一半，$P(Z\\ge a)=0.35\\div2$。",
+   "hintEn": "Reverse look-ups need the right tail first: $P(Z<a)=0.90\\Rightarrow P(Z\\ge a)=0.10$. Every interval becomes a difference of two right tails; for $|Z|>a$ the $0.35$ splits equally, so $P(Z\\ge a)=0.35\\div2$.",
+   "sol": [
+    {
+     "label": "(a)(b)",
+     "labelEn": "(a)(b)",
+     "text": "(a) $P(Z\\ge a)=0.10\\Rightarrow a=\\boxed{1.28}$；(b) 右尾直接是 $0.21\\Rightarrow a=\\boxed{0.81}$。",
+     "textEn": "(a) $P(Z\\ge a)=0.10\\Rightarrow a=\\boxed{1.28}$; (b) the right tail is already $0.21$, so $a=\\boxed{0.81}$."
+    },
+    {
+     "label": "(c)(d)",
+     "labelEn": "(c)(d)",
+     "text": "(c) $P(Z\\ge a)=0.3085-0.20=0.1085\\Rightarrow a=\\boxed{1.235}$；(d) $P(Z\\ge a)=0.0668+0.30=0.3668\\Rightarrow a=\\boxed{0.34}$。",
+     "textEn": "(c) $P(Z\\ge a)=0.3085-0.20=0.1085\\Rightarrow a=\\boxed{1.235}$; (d) $P(Z\\ge a)=0.0668+0.30=0.3668\\Rightarrow a=\\boxed{0.34}$."
+    },
+    {
+     "label": "(e)(f)",
+     "labelEn": "(e)(f)",
+     "text": "(e) $P(Z\\ge a)=0.175\\Rightarrow a=\\boxed{0.935}$；(f) $P(Z\\ge a)=1-0.1587-0.70=0.1413\\Rightarrow a=\\boxed{1.075}$。",
+     "textEn": "(e) $P(Z\\ge a)=0.175\\Rightarrow a=\\boxed{0.935}$; (f) $P(Z\\ge a)=1-0.1587-0.70=0.1413\\Rightarrow a=\\boxed{1.075}$."
+    },
+    {
+     "label": "(g)(h)",
+     "labelEn": "(g)(h)",
+     "text": "(g) $P(Z\\ge a)=0.0228+0.15=0.1728\\Rightarrow a=\\boxed{0.945}$；(h) $1-2P(Z\\ge a)=0.79\\Rightarrow P(Z\\ge a)=0.105\\Rightarrow a=\\boxed{1.25}$。",
+     "textEn": "(g) $P(Z\\ge a)=0.0228+0.15=0.1728\\Rightarrow a=\\boxed{0.945}$; (h) $1-2P(Z\\ge a)=0.79\\Rightarrow P(Z\\ge a)=0.105\\Rightarrow a=\\boxed{1.25}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "同一道题连续印在 p.3 与 p.4，只有少数子题换了；这里并成一张卡，三个原稿都在上面的折叠里。",
+     "textEn": "The same question is printed across p.3 and p.4 with only a few parts redone; the three scans are merged into this one card."
+    }
+   ]
+  },
+  {
+   "no": "36",
+   "date": "2026-07-22",
+   "page": 5,
+   "file": "2026-07-22-p05-36.webp",
+   "nq": "notes/q/ch26/2026-07-22-p05-36.webp",
+   "topicZh": "常态分布·电池寿命",
+   "topicEn": "Normal distribution: battery life",
+   "zh": "一工厂生产电池，其寿命服从正态分布，平均寿命为 $100$ 小时，标准差为 $10$ 小时。(a) 任选一个电池，求其寿命少于 $85$ 小时的概率。(b) 任选一个电池，求其寿命介于 $90$ 小时与 $110$ 小时之间的概率。(c) 该工厂在某月生产了 $5000$ 个电池，预计有多少个电池的寿命超过 $120$ 小时？(d) 某人购买了 $8$ 个电池，求恰好有 $3$ 个电池寿命少于 $95$ 小时的概率。",
+   "en": "A factory produces batteries whose lifespans follow a normal distribution with a mean of $100$ hours and a standard deviation of $10$ hours. (a) Find the probability that a randomly selected battery has a lifespan less than $85$ hours. (b) Find the probability that a randomly selected battery has a lifespan between $90$ hours and $110$ hours. (c) If the factory produces $5000$ batteries in a month, how many batteries are expected to have a lifespan exceeding $120$ hours? (d) If someone buys $8$ batteries, find the probability that exactly $3$ batteries have a lifespan less than $95$ hours.",
+   "hint": "一律先标准化 $Z=\\dfrac{X-100}{10}$。(d) 先用正态算出单个「少于 $95$ 小时」的概率 $0.3085$，再当二项分布 $B(8,0.3085)$ 求恰好 $3$ 个。",
+   "hintEn": "Standardise first, $Z=\\dfrac{X-100}{10}$. In (d) get the single-battery probability $0.3085$ from the normal curve, then treat the count as $B(8,0.3085)$ and take exactly three.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$Z=\\dfrac{85-100}{10}=-1.5$，$P(Z<-1.5)=P(Z>1.5)=\\boxed{0.0668}$。",
+     "textEn": "$Z=\\dfrac{85-100}{10}=-1.5$, $P(Z<-1.5)=P(Z>1.5)=\\boxed{0.0668}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$P(-1<Z<1)=1-2P(Z\\ge1)=1-2(0.1587)=\\boxed{0.6826}$。",
+     "textEn": "$P(-1<Z<1)=1-2P(Z\\ge1)=1-2(0.1587)=\\boxed{0.6826}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$P(Z>2)=0.0228$，$5000\\times0.0228=\\boxed{114}$ 个。",
+     "textEn": "$P(Z>2)=0.0228$, so $5000\\times0.0228=\\boxed{114}$ batteries."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "单个：$P\\left(Z<\\dfrac{95-100}{10}\\right)=P(Z<-0.5)=0.3085$；$P=\\dbinom{8}{3}(0.3085)^3(1-0.3085)^5\\approx\\boxed{0.2600}$。",
+     "textEn": "One battery: $P\\left(Z<\\dfrac{95-100}{10}\\right)=P(Z<-0.5)=0.3085$; hence $P=\\dbinom{8}{3}(0.3085)^3(1-0.3085)^5\\approx\\boxed{0.2600}$."
+    }
+   ]
+  },
+  {
+   "no": "37",
+   "date": "2026-07-22",
+   "page": 6,
+   "file": "2026-07-22-p06-37.webp",
+   "nq": "notes/q/ch26/2026-07-22-p06-37.webp",
+   "topicZh": "常态分布·两个通用百分比",
+   "topicEn": "Normal curve: the two standard percentages",
+   "zh": "已知 $X\\sim N(\\mu,\\sigma^2)$，求 (a) 介于 $\\mu-\\sigma$ 与 $\\mu+\\sigma$ 之间的数据所占百分比；(b) 介于 $\\mu-3\\sigma$ 与 $\\mu+3\\sigma$ 之间的数据所占百分比。",
+   "en": "If $X\\sim N(\\mu,\\sigma^2)$, find (a) the percentage between $\\mu-\\sigma$ and $\\mu+\\sigma$; (b) the percentage between $\\mu-3\\sigma$ and $\\mu+3\\sigma$.",
+   "hint": "标准化后就是 $P(-1<Z<1)$ 与 $P(-3<Z<3)$，答案 $0.6826$ 与 $0.9974$ 要背下来，以后凡是「一个/三个标准差」都直接引用。",
+   "hintEn": "After standardising these are $P(-1<Z<1)$ and $P(-3<Z<3)$; memorise $0.6826$ and $0.9974$, since every \"one or three standard deviations\" question reuses them.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$P(-1<Z<1)=1-2(0.1587)=\\boxed{0.6826}=68.26\\%$。",
+     "textEn": "$P(-1<Z<1)=1-2(0.1587)=\\boxed{0.6826}=68.26\\%$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$P(-3<Z<3)=1-2(0.0013)=\\boxed{0.9974}=99.74\\%$。",
+     "textEn": "$P(-3<Z<3)=1-2(0.0013)=\\boxed{0.9974}=99.74\\%$."
+    }
+   ]
+  },
+  {
+   "no": "1",
+   "date": "2026-07-22",
+   "page": 7,
+   "file": "2026-07-22-p07-1.webp",
+   "nq": "notes/q/ch26/2026-07-22-p07-1.webp",
+   "topicZh": "二项分布·五个骰子",
+   "topicEn": "Binomial: five dice",
+   "zh": "同时掷 $5$ 粒骰子，问至少有三「$6$」的概率是多少？",
+   "en": "Roll $5$ dice. What is the probability of getting at least three $6$'s?",
+   "hint": "设出现 $6$ 的骰子数为 $X\\sim B\\left(5,\\dfrac{1}{6}\\right)$，至少三个就把 $k=3,4,5$ 三项加完，注意分母是 $6^5=7776$。",
+   "hintEn": "Let the number of sixes be $X\\sim B\\left(5,\\dfrac{1}{6}\\right)$; for at least three add the terms $k=3,4,5$, with denominator $6^5=7776$.",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$P=\\dbinom{5}{3}\\left(\\dfrac{1}{6}\\right)^3\\left(\\dfrac{5}{6}\\right)^2+\\dbinom{5}{4}\\left(\\dfrac{1}{6}\\right)^4\\left(\\dfrac{5}{6}\\right)+\\dbinom{5}{5}\\left(\\dfrac{1}{6}\\right)^5$。",
+     "textEn": "$P=\\dbinom{5}{3}\\left(\\dfrac{1}{6}\\right)^3\\left(\\dfrac{5}{6}\\right)^2+\\dbinom{5}{4}\\left(\\dfrac{1}{6}\\right)^4\\left(\\dfrac{5}{6}\\right)+\\dbinom{5}{5}\\left(\\dfrac{1}{6}\\right)^5$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$=\\dfrac{250+25+1}{7776}=\\dfrac{276}{7776}=\\boxed{\\dfrac{23}{648}}\\approx0.0355$。",
+     "textEn": "$=\\dfrac{250+25+1}{7776}=\\dfrac{276}{7776}=\\boxed{\\dfrac{23}{648}}\\approx0.0355$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原卷英文写成 \"at least three ones\"，中文是「三『6』」，两处不一致；照原卷呈现，解法按中文题意（算 $6$ 点）。",
+     "textEn": "The English line says \"at least three ones\" while the Chinese says three sixes; the wording is kept as printed and the working follows the Chinese (counting sixes)."
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "date": "2026-07-22",
+   "page": 7,
+   "file": "2026-07-22-p07-3.webp",
+   "nq": "notes/q/ch26/2026-07-22-p07-3.webp",
+   "topicZh": "独立事件·至少一人命中",
+   "topicEn": "At least one hit",
+   "zh": "三个射手 A、B、C 各击中目标的概率分别是 $\\dfrac{1}{3}$、$\\dfrac{2}{3}$ 及 $\\dfrac{3}{5}$。现在三人同时向一目标发射，求至少有一人击中目标的概率。",
+   "en": "Three shooters A, B and C have probabilities $\\dfrac{1}{3}$, $\\dfrac{2}{3}$ and $\\dfrac{3}{5}$ of hitting a target respectively. If they all shoot at the target simultaneously, find the probability that at least one hits the target.",
+   "hint": "又是「至少一人」，用补事件：三人全不中 $=\\dfrac{2}{3}\\times\\dfrac{1}{3}\\times\\dfrac{2}{5}$，再用 $1$ 减。别去加「恰一人命中」「恰两人命中」。",
+   "hintEn": "Again \"at least one\": use the complement, all three miss $=\\dfrac{2}{3}\\times\\dfrac{1}{3}\\times\\dfrac{2}{5}$, then subtract from $1$. Do not add the \"exactly one\" and \"exactly two\" cases.",
+   "sol": [
+    {
+     "label": "全不中",
+     "labelEn": "All miss",
+     "text": "$\\dfrac{2}{3}\\times\\dfrac{1}{3}\\times\\dfrac{2}{5}=\\dfrac{4}{45}$。",
+     "textEn": "$\\dfrac{2}{3}\\times\\dfrac{1}{3}\\times\\dfrac{2}{5}=\\dfrac{4}{45}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=1-\\dfrac{4}{45}=\\boxed{\\dfrac{41}{45}}\\approx0.911$。",
+     "textEn": "$P=1-\\dfrac{4}{45}=\\boxed{\\dfrac{41}{45}}\\approx0.911$."
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "date": "2026-07-22",
+   "page": 7,
+   "file": "2026-07-22-p07-4.webp",
+   "nq": "notes/q/ch26/2026-07-22-p07-4.webp",
+   "topicZh": "三位数字·相同与不同",
+   "topicEn": "Three digits, same or different",
+   "zh": "有三位同学，每位同学任写一个由 $1$ 至 $9$ 的数字。求下列的概率：(i) 三个数字都不同；(ii) 至少有两个数字一样。",
+   "en": "Three students each write a digit from $1$ to $9$. Find the probability that (i) all three digits are different; (ii) at least two digits are the same.",
+   "hint": "总数 $9\\times9\\times9=729$（每人可重复）。(i) 依次取不同：$9\\times8\\times7$；(ii) 正好是 (i) 的补事件，不用另算。",
+   "hintEn": "There are $9\\times9\\times9=729$ outcomes since repeats are allowed. For (i) take them different in turn, $9\\times8\\times7$; (ii) is simply the complement of (i).",
+   "sol": [
+    {
+     "label": "(i)",
+     "labelEn": "(i)",
+     "text": "$P=\\dfrac{9\\times8\\times7}{9\\times9\\times9}=\\dfrac{504}{729}=\\boxed{\\dfrac{56}{81}}\\approx0.691$。",
+     "textEn": "$P=\\dfrac{9\\times8\\times7}{9\\times9\\times9}=\\dfrac{504}{729}=\\boxed{\\dfrac{56}{81}}\\approx0.691$."
+    },
+    {
+     "label": "(ii)",
+     "labelEn": "(ii)",
+     "text": "$1-\\dfrac{56}{81}=\\boxed{\\dfrac{25}{81}}\\approx0.309$。",
+     "textEn": "$1-\\dfrac{56}{81}=\\boxed{\\dfrac{25}{81}}\\approx0.309$."
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "date": "2026-07-29",
+   "page": 1,
+   "file": "2026-07-29-p01-6.webp",
+   "nq": "notes/q/ch26/2026-07-29-p01-6.webp",
+   "topicZh": "座位·空位相邻",
+   "topicEn": "Seats with consecutive empty places",
+   "zh": "将 $10$ 个座位排成一排以让 $6$ 个人随意就座。求 $6$ 个人就座后，剩余的 $4$ 个空位是相连的概率。",
+   "en": "$10$ seats are arranged in a row for $6$ people to sit randomly. Find the probability that after the $6$ people are seated, the remaining $4$ empty seats are consecutive.",
+   "hint": "只看「哪 $4$ 个座位是空的」即可，人与空位都不用排顺序：空位组合共 $\\dbinom{10}{4}=210$。$4$ 个连在一起的空位只能从第 $1$ 位起排到第 $7$ 位起，共 $7$ 种。",
+   "hintEn": "Only the set of empty seats matters; neither people nor empty seats are ordered, so there are $\\dbinom{10}{4}=210$ choices. A run of four consecutive empty seats can start at positions $1$ through $7$ — seven ways.",
+   "sol": [
+    {
+     "label": "总数",
+     "labelEn": "Total",
+     "text": "$\\dbinom{10}{4}=210$。",
+     "textEn": "$\\dbinom{10}{4}=210$."
+    },
+    {
+     "label": "有利",
+     "labelEn": "Favourable",
+     "text": "空位连成一排：起点 $1,2,\\dots,7$ 共 $7$ 种。",
+     "textEn": "The empty seats form one run: starting positions $1$ to $7$, seven ways."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=\\dfrac{7}{210}=\\boxed{\\dfrac{1}{30}}\\approx0.0333$。",
+     "textEn": "$P=\\dfrac{7}{210}=\\boxed{\\dfrac{1}{30}}\\approx0.0333$."
+    }
+   ]
+  },
+  {
+   "no": "7",
+   "date": "2026-07-29",
+   "page": 1,
+   "file": "2026-07-29-p01-7.webp",
+   "nq": "notes/q/ch26/2026-07-29-p01-7.webp",
+   "topicZh": "反求黄球数",
+   "topicEn": "Solving for the number of yellow balls",
+   "zh": "一袋中有 $10$ 粒红球及 $n$ 粒黄球。已知从袋中任意取出两球，至少有 $1$ 粒是黄球的概率是 $\\dfrac{46}{91}$，求 $n$ 的值。",
+   "en": "A bag contains $10$ red balls and $n$ yellow balls. Given that the probability of drawing at least one yellow ball when two balls are drawn randomly is $\\dfrac{46}{91}$, find the value of $n$.",
+   "hint": "用补事件：「至少一粒黄」的对立是「两粒都红」，概率 $\\dfrac{\\binom{10}{2}}{\\binom{10+n}{2}}$。设它等于 $1-\\dfrac{46}{91}=\\dfrac{45}{91}$，解出 $\\dbinom{10+n}{2}=91$。",
+   "hintEn": "Take the complement: \"at least one yellow\" fails only when both are red, with probability $\\dfrac{\\binom{10}{2}}{\\binom{10+n}{2}}$. Set it to $1-\\dfrac{46}{91}=\\dfrac{45}{91}$ and solve $\\dbinom{10+n}{2}=91$.",
+   "sol": [
+    {
+     "label": "补事件",
+     "labelEn": "Complement",
+     "text": "$\\dfrac{45}{\\binom{10+n}{2}}=\\dfrac{45}{91}\\Rightarrow\\dbinom{10+n}{2}=91$。",
+     "textEn": "$\\dfrac{45}{\\binom{10+n}{2}}=\\dfrac{45}{91}\\Rightarrow\\dbinom{10+n}{2}=91$."
+    },
+    {
+     "label": "解方程",
+     "labelEn": "Solve",
+     "text": "$\\dfrac{(10+n)(9+n)}{2}=91\\Rightarrow n^2+19n-92=0\\Rightarrow n=4$ 或 $n=-23$。",
+     "textEn": "$\\dfrac{(10+n)(9+n)}{2}=91\\Rightarrow n^2+19n-92=0\\Rightarrow n=4$ or $n=-23$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "球数不能为负，$\\boxed{n=4}$。",
+     "textEn": "A count cannot be negative, so $\\boxed{n=4}$."
+    }
+   ]
+  },
+  {
+   "no": "8",
+   "date": "2026-07-29",
+   "page": 1,
+   "file": "2026-07-29-p01-8.webp",
+   "nq": "notes/q/ch26/2026-07-29-p01-8.webp",
+   "topicZh": "期望值·现金奖",
+   "topicEn": "Expected value of a cash draw",
+   "zh": "在一次幸运抽奖中有 $100$ 个现金奖，其中一个是 RM$1000$，$5$ 个是 RM$100$，$20$ 个是 RM$10$，其余的是 RM$1$。某人抽奖一次，求他所得奖金的期望值。",
+   "en": "In a lucky draw, there are $100$ cash prizes: one is RM$1000$, five are RM$100$, twenty are RM$10$, and the rest are RM$1$. If a person draws one prize, find the expected value of the prize money.",
+   "hint": "四档的个数要数对：$1$、$5$、$20$，剩下的 $100-1-5-20=74$ 个是 RM$1$。期望值就是每档金额乘该档概率再相加。",
+   "hintEn": "Count the four tiers correctly: $1$, $5$, $20$, and the remaining $100-1-5-20=74$ paying RM$1$. The expectation is each amount times its probability, summed.",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$E=1000\\cdot\\dfrac{1}{100}+100\\cdot\\dfrac{5}{100}+10\\cdot\\dfrac{20}{100}+1\\cdot\\dfrac{74}{100}$。",
+     "textEn": "$E=1000\\cdot\\dfrac{1}{100}+100\\cdot\\dfrac{5}{100}+10\\cdot\\dfrac{20}{100}+1\\cdot\\dfrac{74}{100}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$E=10+5+2+0.74=\\boxed{\\text{RM}17.74}$。",
+     "textEn": "$E=10+5+2+0.74=\\boxed{\\text{RM}17.74}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "老师原稿这一行写成 $100\\times\\dfrac{10}{100}$、$1\\times\\dfrac{89}{100}$，与题目给的「$5$ 个 RM100、其余 $74$ 个」，个数对不上，照题目数字算得 RM$17.74$。",
+     "textEn": "The scan's line uses $100\\times\\dfrac{10}{100}$ and $1\\times\\dfrac{89}{100}$, which do not match the stated five RM$100$ prizes and seventy-four RM$1$ prizes; following the question gives RM$17.74$."
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "date": "2026-07-29",
+   "page": 1,
+   "file": "2026-07-29-p01-9.webp",
+   "nq": "notes/q/ch26/2026-07-29-p01-9.webp",
+   "topicZh": "二项分布·向日葵种子",
+   "topicEn": "Binomial: sunflower seeds",
+   "zh": "当播种某种 $10$ 粒向日葵种子时，只有 $75\\%$ 的种子能开花。求 (i) 其平均数及标准差，准确至小数一位；(ii) 恰有 $5$ 粒种子能开花的概率，准确至小数四位；(iii) 至少有 $3$ 粒种子能开花的概率，准确至小数四位。",
+   "en": "When sowing $10$ sunflower seeds of a certain type, only $75\\%$ of the seeds flower. Find (i) the mean and standard deviation, accurate to one decimal place; (ii) the probability that exactly $5$ seeds flower, accurate to four decimal places; (iii) the probability that at least $3$ seeds flower, accurate to four decimal places.",
+   "hint": "开花粒数 $X\\sim B(10,0.75)$。(ii) 直接代公式；(iii)「至少 $3$」用 $1-P(X\\le2)$，只减三项，比加八项快。",
+   "hintEn": "The number flowering is $X\\sim B(10,0.75)$. Part (ii) is the formula directly; in (iii) use $1-P(X\\le2)$, subtracting three terms rather than adding eight.",
+   "sol": [
+    {
+     "label": "(i)",
+     "labelEn": "(i)",
+     "text": "$\\mu=10\\times0.75=7.5$；$\\sigma=\\sqrt{10\\times0.75\\times0.25}=\\sqrt{1.875}\\approx\\boxed{1.4}$。",
+     "textEn": "$\\mu=10\\times0.75=7.5$; $\\sigma=\\sqrt{10\\times0.75\\times0.25}=\\sqrt{1.875}\\approx\\boxed{1.4}$."
+    },
+    {
+     "label": "(ii)",
+     "labelEn": "(ii)",
+     "text": "$\\dbinom{10}{5}(0.75)^5(0.25)^5=252\\times0.2373\\times0.0009766\\approx\\boxed{0.0584}$。",
+     "textEn": "$\\dbinom{10}{5}(0.75)^5(0.25)^5=252\\times0.2373\\times0.0009766\\approx\\boxed{0.0584}$."
+    },
+    {
+     "label": "(iii)",
+     "labelEn": "(iii)",
+     "text": "$1-[P(0)+P(1)+P(2)]=1-[0.0000+0.0000+0.0004]\\approx\\boxed{0.9996}$。",
+     "textEn": "$1-[P(0)+P(1)+P(2)]=1-[0.0000+0.0000+0.0004]\\approx\\boxed{0.9996}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (ii) 写 $0.0058$，比正确值小了十倍（$252\\times0.2373\\times0.0009766$ 应为 $0.0584$），这里按计算值。",
+     "textEn": "The scan writes $0.0058$ for (ii), a factor of ten low ($252\\times0.2373\\times0.0009766$ is $0.0584$); the computed value is used here."
+    }
+   ]
+  },
+  {
+   "no": "14",
+   "date": "2026-07-29",
+   "page": 2,
+   "file": "2026-07-29-p02-14.webp",
+   "nq": "notes/q/ch26/2026-07-29-p02-14.webp",
+   "topicZh": "偏币·至少一次正面",
+   "topicEn": "Biased coin, at least one head",
+   "zh": "已知从一枚不均称的硬币掷得「正面」的概率是 $\\dfrac{1}{3}$。若连续掷此硬币 $5$ 次，求掷得至少一次「正面」的概率。",
+   "en": "Given that the probability of getting a head when tossing a biased coin is $\\dfrac{1}{3}$, if the coin is tossed $5$ times, find the probability of getting at least one head.",
+   "hint": "补事件「五次都反面」，每次反面 $\\dfrac{2}{3}$，五次相乘后 $1$ 减。",
+   "hintEn": "Complement is \"five tails in a row\", each with probability $\\dfrac{2}{3}$; multiply and subtract from $1$.",
+   "sol": [
+    {
+     "label": "补事件",
+     "labelEn": "Complement",
+     "text": "$P(\\text{全反面})=\\left(\\dfrac{2}{3}\\right)^5=\\dfrac{32}{243}$。",
+     "textEn": "$P(\\text{all tails})=\\left(\\dfrac{2}{3}\\right)^5=\\dfrac{32}{243}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=1-\\dfrac{32}{243}=\\boxed{\\dfrac{211}{243}}\\approx0.868$。",
+     "textEn": "$P=1-\\dfrac{32}{243}=\\boxed{\\dfrac{211}{243}}\\approx0.868$."
+    }
+   ]
+  },
+  {
+   "no": "16",
+   "date": "2026-07-29",
+   "page": 2,
+   "file": "2026-07-29-p02-16.webp",
+   "nq": "notes/q/ch26/2026-07-29-p02-16.webp",
+   "topicZh": "六种预测·全中",
+   "topicEn": "Six predictions, all correct",
+   "zh": "某人对 $5$ 场足球赛的战果，作出 $6$ 种不同的预测，问猜中这 $5$ 场战果的概率是多少？",
+   "en": "A person makes $6$ different predictions for the outcomes of $5$ football matches. What is the probability of guessing all $5$ outcomes correctly?",
+   "hint": "每场有三种结果（赢、平、输），$5$ 场共 $3^5=243$ 种组合，且等可能。他填了 $6$ 份不同预测，等于猜中 $6$ 个组合中的真实那一个。",
+   "hintEn": "Each match has three outcomes, so $5$ matches give $3^5=243$ equally likely combinations. Six different predictions means covering six of them, one of which is the true one.",
+   "sol": [
+    {
+     "label": "样本空间",
+     "labelEn": "Sample space",
+     "text": "$3\\times3\\times3\\times3\\times3=243$。",
+     "textEn": "$3\\times3\\times3\\times3\\times3=243$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=\\dfrac{6}{243}=\\boxed{\\dfrac{2}{81}}\\approx0.0247$。",
+     "textEn": "$P=\\dfrac{6}{243}=\\boxed{\\dfrac{2}{81}}\\approx0.0247$."
+    }
+   ]
+  },
+  {
+   "no": "19",
+   "date": "2026-07-29",
+   "page": 2,
+   "file": "2026-07-29-p02-19.webp",
+   "nq": "notes/q/ch26/2026-07-29-p02-19.webp",
+   "topicZh": "移球后抽取",
+   "topicEn": "Transfer then draw",
+   "zh": "一袋装有 $4$ 粒黄色的球和 $3$ 粒白色的球，另一袋装有 $3$ 粒黄色的球和 $5$ 粒白色的球，所有的球大小均一样。某人从第一袋中取出一球放入第二袋中，再从第二袋中取出一球，试问从第二袋中取出白球的机会是多少？",
+   "en": "One bag contains $4$ yellow balls and $3$ white balls, another bag contains $3$ yellow balls and $5$ white balls, all balls are identical in size. A person takes a ball from the first bag and puts it into the second bag, then draws a ball from the second bag. What is the chance of drawing a white ball from the second bag?",
+   "hint": "按放进第二袋的那一球分两种情形：放白（$\\dfrac{3}{7}$，袋中变 $3$ 黄 $6$ 白）或放黄（$\\dfrac{4}{7}$，变 $4$ 黄 $5$ 白）。两种情形各自乘上「从中抽到白」的条件概率再相加，分母都是 $9$。",
+   "hintEn": "Split by which ball moves: a white one, $\\dfrac{3}{7}$, leaving $3$ yellow and $6$ white; or a yellow one, $\\dfrac{4}{7}$, leaving $4$ yellow and $5$ white. Multiply each by its conditional chance of white and add, both over $9$.",
+   "sol": [
+    {
+     "label": "全概率",
+     "labelEn": "Total probability",
+     "text": "$P=\\dfrac{3}{7}\\times\\dfrac{6}{9}+\\dfrac{4}{7}\\times\\dfrac{5}{9}=\\dfrac{18}{63}+\\dfrac{20}{63}$。",
+     "textEn": "$P=\\dfrac{3}{7}\\times\\dfrac{6}{9}+\\dfrac{4}{7}\\times\\dfrac{5}{9}=\\dfrac{18}{63}+\\dfrac{20}{63}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$=\\dfrac{38}{63}\\approx\\boxed{0.603}$。",
+     "textEn": "$=\\dfrac{38}{63}\\approx\\boxed{0.603}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿最末写 $\\dfrac{19}{41}$，但两条分支 $\\dfrac{3}{7}\\times\\dfrac{6}{9}$ 与 $\\dfrac{4}{7}\\times\\dfrac{5}{9}$ 相加是 $\\dfrac{38}{63}$，$\\dfrac{19}{41}$ 应是笔误。",
+     "textEn": "The scan's last line gives $\\dfrac{19}{41}$, yet $\\dfrac{3}{7}\\times\\dfrac{6}{9}+\\dfrac{4}{7}\\times\\dfrac{5}{9}=\\dfrac{38}{63}$; the $\\dfrac{19}{41}$ looks like a slip."
+    }
+   ]
+  },
+  {
+   "no": "20",
+   "date": "2026-07-29",
+   "page": 3,
+   "file": "2026-07-29-p03-20.webp",
+   "nq": "notes/q/ch26/2026-07-29-p03-20.webp",
+   "topicZh": "逐个检验·第二粒坏",
+   "topicEn": "Testing one by one",
+   "zh": "有六粒电灯泡，其中四粒是好的，另两粒是坏的。这六粒电灯泡被逐个加以检验直至两粒坏的电灯泡被寻出为止。求下列诸概率：(i) 第二粒坏的电灯泡是在第二次检验时找到；(ii) 第二粒坏的电灯泡是在第三次检验时找到。",
+   "en": "There are six light bulbs, four good and two defective. The bulbs are tested one by one until both defective bulbs are found. Find the following probabilities: (i) the second defective bulb is found on the second test; (ii) the second defective bulb is found on the third test.",
+   "hint": "按顺序抽、不放回。(i) 就是前两次都抽到坏球；(ii) 前三次里「好坏坏」或「坏好坏」，两串都要算，且中间那步的剩余球数要跟着变。",
+   "hintEn": "Draw in order without replacement. For (i) the first two are both defective; for (ii) the first three are \"good, bad, bad\" or \"bad, good, bad\", each with the remaining counts shrinking as you go.",
+   "sol": [
+    {
+     "label": "(i)",
+     "labelEn": "(i)",
+     "text": "$\\dfrac{2}{6}\\times\\dfrac{1}{5}=\\boxed{\\dfrac{1}{15}}$。",
+     "textEn": "$\\dfrac{2}{6}\\times\\dfrac{1}{5}=\\boxed{\\dfrac{1}{15}}$."
+    },
+    {
+     "label": "(ii)",
+     "labelEn": "(ii)",
+     "text": "$\\dfrac{4}{6}\\times\\dfrac{2}{5}\\times\\dfrac{1}{4}+\\dfrac{2}{6}\\times\\dfrac{4}{5}\\times\\dfrac{1}{4}=\\dfrac{8}{120}+\\dfrac{8}{120}=\\boxed{\\dfrac{2}{15}}$。",
+     "textEn": "$\\dfrac{4}{6}\\times\\dfrac{2}{5}\\times\\dfrac{1}{4}+\\dfrac{2}{6}\\times\\dfrac{4}{5}\\times\\dfrac{1}{4}=\\dfrac{8}{120}+\\dfrac{8}{120}=\\boxed{\\dfrac{2}{15}}$."
+    }
+   ]
+  },
+  {
+   "no": "22",
+   "date": "2026-07-29",
+   "page": 3,
+   "file": "2026-07-29-p03-22.webp",
+   "nq": "notes/q/ch26/2026-07-29-p03-22.webp",
+   "topicZh": "两人同说白球",
+   "topicEn": "Both report a white ball",
+   "zh": "A 及 B 两人说实话的概率分别是 $\\dfrac{7}{10}$ 及 $\\dfrac{9}{10}$。今第三者 C 从装有 $3$ 粒白球及 $7$ 粒黑球的袋中抽取一球。查看了 C 所抽取的球后，问 A 及 B 两人同说是白球的概率是多少？",
+   "en": "The probabilities that A and B tell the truth are $\\dfrac{7}{10}$ and $\\dfrac{9}{10}$ respectively. A third person C draws a ball from a bag containing $3$ white balls and $7$ black balls. After observing the ball drawn by C, what is the probability that both A and B say it is a white ball?",
+   "hint": "分两条路：球真的是白，两人都说真话；球其实是黑，两人都说谎（说谎概率是 $1-\\dfrac{7}{10}$ 与 $1-\\dfrac{9}{10}$，不是 $\\dfrac{7}{10}$）。",
+   "hintEn": "Two routes: the ball is white and both tell the truth, or the ball is black and both lie — with lie probabilities $1-\\dfrac{7}{10}$ and $1-\\dfrac{9}{10}$, not the truth values.",
+   "sol": [
+    {
+     "label": "白且都说真",
+     "labelEn": "White, both truthful",
+     "text": "$\\dfrac{3}{10}\\times\\dfrac{7}{10}\\times\\dfrac{9}{10}=0.189$。",
+     "textEn": "$\\dfrac{3}{10}\\times\\dfrac{7}{10}\\times\\dfrac{9}{10}=0.189$."
+    },
+    {
+     "label": "黑且都说谎",
+     "labelEn": "Black, both lie",
+     "text": "$\\dfrac{7}{10}\\times\\dfrac{3}{10}\\times\\dfrac{1}{10}=0.021$。",
+     "textEn": "$\\dfrac{7}{10}\\times\\dfrac{3}{10}\\times\\dfrac{1}{10}=0.021$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=0.189+0.021=\\boxed{0.21}=\\dfrac{21}{100}$。",
+     "textEn": "$P=0.189+0.021=\\boxed{0.21}=\\dfrac{21}{100}$."
+    }
+   ]
+  },
+  {
+   "no": "23",
+   "date": "2026-07-29",
+   "page": 3,
+   "file": "2026-07-29-p03-23.webp",
+   "nq": "notes/q/ch26/2026-07-29-p03-23.webp",
+   "topicZh": "生日分布·求最小 n",
+   "topicEn": "Birthday months, least n",
+   "zh": "假设在一个庞大的人口中，每个人的生日分配到一整年中，使得任意抽取一个人，其生日落在某月的概率为 $\\dfrac{1}{12}$。如果 (i) 任意抽取 $6$ 人，求最多有一个人的生日落在正月的概率，准确至小数四位；(ii) 任意抽取 $n$ 人，若至少有一个人的生日落在九月的概率超过 $0.9$，求 $n$ 的最小值。",
+   "en": "Assume that in a large population, birthdays are distributed throughout the year such that for any person, the probability of being born in a given month is $\\dfrac{1}{12}$. If (i) $6$ people are randomly selected, find the probability that at most one person is born in January, accurate to four decimal places; (ii) $n$ people are randomly selected, and the probability that at least one person is born in September exceeds $0.9$, find the minimum value of $n$.",
+   "hint": "(i)「最多一个」= 零个 + 恰一个，两项相加。(ii)「至少一个」用 $1-\\left(\\dfrac{11}{12}\\right)^n>0.9$，两边取对数解 $n$，最后要向上取整。",
+   "hintEn": "For (i) \"at most one\" means none plus exactly one. For (ii) write $1-\\left(\\dfrac{11}{12}\\right)^n>0.9$, take logarithms, and round the bound upwards.",
+   "sol": [
+    {
+     "label": "(i)",
+     "labelEn": "(i)",
+     "text": "$\\left(\\dfrac{11}{12}\\right)^6+\\dbinom{6}{1}\\left(\\dfrac{1}{12}\\right)\\left(\\dfrac{11}{12}\\right)^5=0.5930+0.3235\\approx\\boxed{0.9165}$。",
+     "textEn": "$\\left(\\dfrac{11}{12}\\right)^6+\\dbinom{6}{1}\\left(\\dfrac{1}{12}\\right)\\left(\\dfrac{11}{12}\\right)^5=0.5930+0.3235\\approx\\boxed{0.9165}$."
+    },
+    {
+     "label": "(ii) 列式",
+     "labelEn": "(ii) Set up",
+     "text": "$1-\\left(\\dfrac{11}{12}\\right)^n>0.9\\Rightarrow\\left(\\dfrac{11}{12}\\right)^n<0.1$。",
+     "textEn": "$1-\\left(\\dfrac{11}{12}\\right)^n>0.9\\Rightarrow\\left(\\dfrac{11}{12}\\right)^n<0.1$."
+    },
+    {
+     "label": "(ii) 解",
+     "labelEn": "(ii) Solve",
+     "text": "$n>\\dfrac{\\log0.1}{\\log\\frac{11}{12}}=\\dfrac{-1}{-0.0398}\\approx26.46$，故 $\\boxed{n=27}$。",
+     "textEn": "$n>\\dfrac{\\log0.1}{\\log\\frac{11}{12}}=\\dfrac{-1}{-0.0398}\\approx26.46$, so $\\boxed{n=27}$."
+    }
+   ]
+  },
+  {
+   "no": "25",
+   "date": "2026-07-29",
+   "page": 4,
+   "file": "2026-07-29-p04-25.webp",
+   "nq": "notes/q/ch26/2026-07-29-p04-25.webp",
+   "topicZh": "对称性·拼区间",
+   "topicEn": "Symmetry to build an interval",
+   "zh": "已知 $Z\\sim N(0,1)$，$P(Z>0.3)=0.3821$，$P(Z>1.6)=0.0548$，求 $P(-0.3\\le Z\\le1.6)$。",
+   "en": "Given $Z\\sim N(0,1)$, $P(Z>0.3)=0.3821$, $P(Z>1.6)=0.0548$, find $P(-0.3\\le Z\\le1.6)$.",
+   "hint": "区间外的两块：左边 $P(Z<-0.3)$ 用对称等于 $P(Z>0.3)$，右边 $P(Z>1.6)$ 直接给。用 $1$ 减掉这两块就是区间内。",
+   "hintEn": "Two pieces lie outside: the left tail $P(Z<-0.3)=P(Z>0.3)$ by symmetry, and the right tail $P(Z>1.6)$ given. Subtract both from $1$.",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$P=1-P(Z<-0.3)-P(Z>1.6)=1-P(Z>0.3)-P(Z>1.6)$。",
+     "textEn": "$P=1-P(Z<-0.3)-P(Z>1.6)=1-P(Z>0.3)-P(Z>1.6)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$=1-0.3821-0.0548=\\boxed{0.5631}$。",
+     "textEn": "$=1-0.3821-0.0548=\\boxed{0.5631}$."
+    }
+   ]
+  },
+  {
+   "no": "26",
+   "date": "2026-07-29",
+   "page": 4,
+   "file": "2026-07-29-p04-26.webp",
+   "nq": "notes/q/ch26/2026-07-29-p04-26.webp",
+   "topicZh": "不查表·对称区间",
+   "topicEn": "No table needed, symmetric interval",
+   "zh": "已知随机变量 $X$ 呈常态分布，其平均值为 $100$，标准差未知。根据统计资料显示，$P(X>125)=0.1587$。不需查表，求 $P(75<X<125)$。",
+   "en": "Given that random variable $X$ follows a normal distribution with mean $100$ and unknown standard deviation. Statistics show that $P(X>125)=0.1587$. Without using tables, find $P(75<X<125)$.",
+   "hint": "$75$ 与 $125$ 关于均值 $100$ 对称，所以两边尾巴一样大，都是 $0.1587$，中间用 $1-2\\times0.1587$。（顺带可看出 $125$ 距均值正好一个标准差。）",
+   "hintEn": "$75$ and $125$ are symmetric about the mean $100$, so both tails equal $0.1587$ and the middle is $1-2\\times0.1587$. (It also shows $125$ sits one standard deviation above the mean.)",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$P=1-2P(X>125)=1-2(0.1587)$。",
+     "textEn": "$P=1-2P(X>125)=1-2(0.1587)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$=\\boxed{0.6826}$。",
+     "textEn": "$=\\boxed{0.6826}$."
+    }
+   ]
+  },
+  {
+   "no": "27",
+   "date": "2026-07-29",
+   "page": 4,
+   "file": "2026-07-29-p04-27.webp",
+   "nq": "notes/q/ch26/2026-07-29-p04-27.webp",
+   "topicZh": "对称性·负号",
+   "topicEn": "Symmetry with a negative",
+   "zh": "已知 $Z$ 呈标准常态分配且 $P(Z>a)=0.7$，求 $P(Z>-a)$。",
+   "en": "Given that $Z$ follows the standard normal distribution and $P(Z>a)=0.7$, find $P(Z>-a)$.",
+   "hint": "$P(Z>-a)=P(Z<a)$（把图左右翻一下），而 $P(Z<a)=1-P(Z>a)$。",
+   "hintEn": "$P(Z>-a)=P(Z<a)$ by reflecting the picture, and $P(Z<a)=1-P(Z>a)$.",
+   "sol": [
+    {
+     "label": "翻转",
+     "labelEn": "Reflect",
+     "text": "$P(Z>-a)=P(Z<a)$。",
+     "textEn": "$P(Z>-a)=P(Z<a)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$=1-0.7=\\boxed{0.3}$。",
+     "textEn": "$=1-0.7=\\boxed{0.3}$."
     }
    ]
   }
