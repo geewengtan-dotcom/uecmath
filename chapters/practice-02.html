@@ -312,6 +312,21 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 .ncr button{background:none;border:0;color:#e8e6e0;border-radius:999px;padding:3px 9px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .ncr button:hover{background:rgba(255,255,255,.16)}
 @media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
+.nqsec{margin:34px 0 20px}
+.nqgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.nqcard{border:1px solid var(--border);border-radius:4px;background:var(--card);overflow:hidden}
+.nqcard>summary{list-style:none;cursor:pointer;display:block}
+.nqcard>summary::-webkit-details-marker{display:none}
+.nqbox{max-height:168px;overflow:hidden;position:relative;background:#fff}
+.nqbox::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff)}
+.nqbox img{display:block;width:100%}
+.nqcard[open] .nqbox{max-height:none}
+.nqcard[open] .nqbox::after{display:none}
+.nqcap{display:flex;align-items:baseline;gap:8px;padding:8px 11px;border-top:1px solid var(--border);font-family:var(--mono);font-size:11px;color:var(--muted,#7b766c)}
+.nqcap b{color:var(--accent);font-size:12px}
+.nqcap i{margin-left:auto;font-style:normal;color:var(--accent)}
+.nqcard[open] .nqcap i::after{content:"▴"}
+.nqcap i::after{content:"▾"}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
 @media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
@@ -489,6 +504,304 @@ body{background-image:none}
         <a class="tpback" href="02.html#notes" data-zh="这一章的笔记 · 28 页 →" data-en="Notes for this chapter · 28 pages →">这一章的笔记 · 28 页 →</a>
         <div class="tpnbs"><a href="02.html#notes"><img loading="lazy" src="../notes/ch02/2025-07-30-p01.webp" alt=""></a><a href="02.html#notes"><img loading="lazy" src="../notes/ch02/2025-07-30-p02.webp" alt=""></a><a href="02.html#notes"><img loading="lazy" src="../notes/ch02/2025-07-30-p03.webp" alt=""></a></div>
       </div>
+      <section class="nqsec" id="nq">
+    <h2 class="chsec"><b>NOTES</b><span data-zh="笔记题" data-en="From the notes">笔记题</span>
+      <span style="font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);margin-left:auto">97 <span data-zh="道" data-en="items">道</span></span></h2>
+    <div class="note" data-zh="老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。" data-en="Questions your teacher worked through in class. Typeset ones come first: open Teacher's scan for the handwriting. The rest are still the original crops.">老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。</div>
+    
+    <div class="nqgrid"><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p06-17.webp" alt="2025-07-30 p6 17"></div>
+      <div class="nqcap"><b>17</b><span>2025-07-30 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p06-2.webp" alt="2025-07-30 p6 2"></div>
+      <div class="nqcap"><b>2</b><span>2025-07-30 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p06-3.webp" alt="2025-07-30 p6 3"></div>
+      <div class="nqcap"><b>3</b><span>2025-07-30 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p05-21.webp" alt="2025-07-30 p5 21"></div>
+      <div class="nqcap"><b>21</b><span>2025-07-30 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p05-22.webp" alt="2025-07-30 p5 22"></div>
+      <div class="nqcap"><b>22</b><span>2025-07-30 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p05-23.webp" alt="2025-07-30 p5 23"></div>
+      <div class="nqcap"><b>23</b><span>2025-07-30 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p05-24.webp" alt="2025-07-30 p5 24"></div>
+      <div class="nqcap"><b>24</b><span>2025-07-30 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p05-25.webp" alt="2025-07-30 p5 25"></div>
+      <div class="nqcap"><b>25</b><span>2025-07-30 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p04-14.webp" alt="2025-07-30 p4 14"></div>
+      <div class="nqcap"><b>14</b><span>2025-07-30 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p04-15.webp" alt="2025-07-30 p4 15"></div>
+      <div class="nqcap"><b>15</b><span>2025-07-30 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p04-16.webp" alt="2025-07-30 p4 16"></div>
+      <div class="nqcap"><b>16</b><span>2025-07-30 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p04-19.webp" alt="2025-07-30 p4 19"></div>
+      <div class="nqcap"><b>19</b><span>2025-07-30 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p04-20.webp" alt="2025-07-30 p4 20"></div>
+      <div class="nqcap"><b>20</b><span>2025-07-30 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p03-10.webp" alt="2025-07-30 p3 10"></div>
+      <div class="nqcap"><b>10</b><span>2025-07-30 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p03-11.webp" alt="2025-07-30 p3 11"></div>
+      <div class="nqcap"><b>11</b><span>2025-07-30 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p03-12.webp" alt="2025-07-30 p3 12"></div>
+      <div class="nqcap"><b>12</b><span>2025-07-30 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p03-13.webp" alt="2025-07-30 p3 13"></div>
+      <div class="nqcap"><b>13</b><span>2025-07-30 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p03-9.webp" alt="2025-07-30 p3 9"></div>
+      <div class="nqcap"><b>9</b><span>2025-07-30 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p02-1.webp" alt="2025-07-30 p2 1"></div>
+      <div class="nqcap"><b>1</b><span>2025-07-30 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p02-5.webp" alt="2025-07-30 p2 5"></div>
+      <div class="nqcap"><b>5</b><span>2025-07-30 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p02-6.webp" alt="2025-07-30 p2 6"></div>
+      <div class="nqcap"><b>6</b><span>2025-07-30 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p02-7.webp" alt="2025-07-30 p2 7"></div>
+      <div class="nqcap"><b>7</b><span>2025-07-30 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p02-8.webp" alt="2025-07-30 p2 8"></div>
+      <div class="nqcap"><b>8</b><span>2025-07-30 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p02-9.webp" alt="2025-07-30 p2 9"></div>
+      <div class="nqcap"><b>9</b><span>2025-07-30 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p01-1.webp" alt="2025-07-30 p1 1"></div>
+      <div class="nqcap"><b>1</b><span>2025-07-30 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p01-2.webp" alt="2025-07-30 p1 2"></div>
+      <div class="nqcap"><b>2</b><span>2025-07-30 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p01-3.webp" alt="2025-07-30 p1 3"></div>
+      <div class="nqcap"><b>3</b><span>2025-07-30 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p01-4.webp" alt="2025-07-30 p1 4"></div>
+      <div class="nqcap"><b>4</b><span>2025-07-30 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p01-5.webp" alt="2025-07-30 p1 5"></div>
+      <div class="nqcap"><b>5</b><span>2025-07-30 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-07-30-p01-6.webp" alt="2025-07-30 p1 6"></div>
+      <div class="nqcap"><b>6</b><span>2025-07-30 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p07-1_3.webp" alt="2025-02-26 p7 1_3"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p06-1_1.webp" alt="2025-02-26 p6 1_1"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p06-1_2.webp" alt="2025-02-26 p6 1_2"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p06-1_4.webp" alt="2025-02-26 p6 1_4"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p04-2.webp" alt="2025-02-26 p4 2"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-26 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p04-2_6.webp" alt="2025-02-26 p4 2_6"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-26 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p04-3.webp" alt="2025-02-26 p4 3"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-26 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p03-2_2.webp" alt="2025-02-26 p3 2_2"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-26 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p03-2_3.webp" alt="2025-02-26 p3 2_3"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-26 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p03-2_4.webp" alt="2025-02-26 p3 2_4"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-26 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p03-2_5.webp" alt="2025-02-26 p3 2_5"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-26 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p02-1.webp" alt="2025-02-26 p2 1"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p02-1_8.webp" alt="2025-02-26 p2 1_8"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p02-1_9.webp" alt="2025-02-26 p2 1_9"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p02-2_1.webp" alt="2025-02-26 p2 2_1"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-26 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p01-1_2.webp" alt="2025-02-26 p1 1_2"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p01-1_4.webp" alt="2025-02-26 p1 1_4"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p01-1_5.webp" alt="2025-02-26 p1 1_5"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-26-p01-1_7.webp" alt="2025-02-26 p1 1_7"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-26 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p06-1_9.webp" alt="2025-02-19 p6 1_9"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-19 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p06-2_1.webp" alt="2025-02-19 p6 2_1"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-19 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p06-2_2.webp" alt="2025-02-19 p6 2_2"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-19 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p06-2_4.webp" alt="2025-02-19 p6 2_4"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-19 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p05-1_5.webp" alt="2025-02-19 p5 1_5"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-19 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p05-1_7.webp" alt="2025-02-19 p5 1_7"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-19 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p05-1_8.webp" alt="2025-02-19 p5 1_8"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-19 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p04-1_1.webp" alt="2025-02-19 p4 1_1"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-19 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p04-1_2.webp" alt="2025-02-19 p4 1_2"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-19 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p04-1_3.webp" alt="2025-02-19 p4 1_3"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-19 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p04-1_4.webp" alt="2025-02-19 p4 1_4"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-19 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p03-3_7.webp" alt="2025-02-19 p3 3_7"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-19 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p03-3_8.webp" alt="2025-02-19 p3 3_8"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-19 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p03-3_9.webp" alt="2025-02-19 p3 3_9"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-19 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p03-4_1.webp" alt="2025-02-19 p3 4_1"></div>
+      <div class="nqcap"><b>4</b><span>2025-02-19 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p02-3_4.webp" alt="2025-02-19 p2 3_4"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-19 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p02-3_5.webp" alt="2025-02-19 p2 3_5"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-19 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p02-3_6.webp" alt="2025-02-19 p2 3_6"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-19 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p01-3_2.webp" alt="2025-02-19 p1 3_2"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-19 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p01-3_3.webp" alt="2025-02-19 p1 3_3"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-19 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-19-p01-5.webp" alt="2025-02-19 p1 5"></div>
+      <div class="nqcap"><b>5</b><span>2025-02-19 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p05-11.webp" alt="2025-02-12 p5 11"></div>
+      <div class="nqcap"><b>11</b><span>2025-02-12 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p05-3_1.webp" alt="2025-02-12 p5 3_1"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-12 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p05-8.webp" alt="2025-02-12 p5 8"></div>
+      <div class="nqcap"><b>8</b><span>2025-02-12 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p05-9.webp" alt="2025-02-12 p5 9"></div>
+      <div class="nqcap"><b>9</b><span>2025-02-12 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p04-2_6.webp" alt="2025-02-12 p4 2_6"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p04-2_7.webp" alt="2025-02-12 p4 2_7"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p04-2_9.webp" alt="2025-02-12 p4 2_9"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p03-2_5.webp" alt="2025-02-12 p3 2_5"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p03-2_5_2.webp" alt="2025-02-12 p3 2_5_2"></div>
+      <div class="nqcap"><b>2 5</b><span>2025-02-12 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p03-2_8.webp" alt="2025-02-12 p3 2_8"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p02-2_2.webp" alt="2025-02-12 p2 2_2"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p02-2_3.webp" alt="2025-02-12 p2 2_3"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p02-2_4.webp" alt="2025-02-12 p2 2_4"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p01-2_1.webp" alt="2025-02-12 p1 2_1"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-12-p01-2_6.webp" alt="2025-02-12 p1 2_6"></div>
+      <div class="nqcap"><b>2</b><span>2025-02-12 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p04-1_8.webp" alt="2025-02-05 p4 1_8"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-05 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p04-1_9.webp" alt="2025-02-05 p4 1_9"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-05 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p04-3.webp" alt="2025-02-05 p4 3"></div>
+      <div class="nqcap"><b>3</b><span>2025-02-05 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p04-5.webp" alt="2025-02-05 p4 5"></div>
+      <div class="nqcap"><b>5</b><span>2025-02-05 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p03-1_4.webp" alt="2025-02-05 p3 1_4"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-05 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p03-1_5.webp" alt="2025-02-05 p3 1_5"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-05 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p03-1_6.webp" alt="2025-02-05 p3 1_6"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-05 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p03-1_7.webp" alt="2025-02-05 p3 1_7"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-05 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p02-1_1.webp" alt="2025-02-05 p2 1_1"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-05 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p02-1_2.webp" alt="2025-02-05 p2 1_2"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-05 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p02-1_3.webp" alt="2025-02-05 p2 1_3"></div>
+      <div class="nqcap"><b>1</b><span>2025-02-05 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch02/2025-02-05-p02-6.webp" alt="2025-02-05 p2 6"></div>
+      <div class="nqcap"><b>6</b><span>2025-02-05 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details></div>
+  </section>
     </div>
   </div>
 </main>

@@ -312,6 +312,21 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 .ncr button{background:none;border:0;color:#e8e6e0;border-radius:999px;padding:3px 9px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .ncr button:hover{background:rgba(255,255,255,.16)}
 @media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
+.nqsec{margin:34px 0 20px}
+.nqgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.nqcard{border:1px solid var(--border);border-radius:4px;background:var(--card);overflow:hidden}
+.nqcard>summary{list-style:none;cursor:pointer;display:block}
+.nqcard>summary::-webkit-details-marker{display:none}
+.nqbox{max-height:168px;overflow:hidden;position:relative;background:#fff}
+.nqbox::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff)}
+.nqbox img{display:block;width:100%}
+.nqcard[open] .nqbox{max-height:none}
+.nqcard[open] .nqbox::after{display:none}
+.nqcap{display:flex;align-items:baseline;gap:8px;padding:8px 11px;border-top:1px solid var(--border);font-family:var(--mono);font-size:11px;color:var(--muted,#7b766c)}
+.nqcap b{color:var(--accent);font-size:12px}
+.nqcap i{margin-left:auto;font-style:normal;color:var(--accent)}
+.nqcard[open] .nqcap i::after{content:"▴"}
+.nqcap i::after{content:"▾"}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
 @media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
@@ -485,6 +500,7 @@ body{background-image:none}
         <h1><span data-lang="zh">坐标变换</span><span data-lang="en">Transformation of Coordinates</span></h1>
       </div>
       <div id="tpmain"></div>
+      
       
     </div>
   </div>

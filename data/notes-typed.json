@@ -1,0 +1,3046 @@
+{
+ "1": [
+  {
+   "no": "2.5",
+   "date": "2025-01-15",
+   "page": 1,
+   "file": "2025-01-15-p01-2_5.webp",
+   "nq": "notes/q/ch01/2025-01-15-p01-2_5.webp",
+   "topicZh": "平行直线 · 截距三角形",
+   "topicEn": "Parallel line and intercepts",
+   "zh": "已知一条直线过点 $(5,-3)$，且与 $3x-5y=5$ 平行，与 $x$ 轴、$y$ 轴分别交于 $A$、$B$。求 $\\triangle OAB$ 的面积。",
+   "en": "Given a straight line passes through $(5,-3)$ and is parallel to $3x-5y=5$. If the straight line meets the $x$-axis and the $y$-axis at $A$ and $B$ respectively, find the area of $\\triangle OAB$.",
+   "hint": "平行就是斜率相同：先从 $3x-5y=5$ 读出 $\\frac{3}{5}$，再用点斜式把所求直线写出来，最后令 $x=0$、$y=0$ 找两个截距。",
+   "hintEn": "Parallel means the same gradient: read $\\frac{3}{5}$ off $3x-5y=5$, write the point–gradient form, then set $x=0$ and $y=0$ for the two intercepts.",
+   "sol": [
+    {
+     "label": "斜率",
+     "labelEn": "Gradient",
+     "text": "$3x-5y=5\\Rightarrow y=\\dfrac{3}{5}x-1$，故 $m_1=m_2=\\dfrac{3}{5}$。",
+     "textEn": "$3x-5y=5\\Rightarrow y=\\dfrac{3}{5}x-1$, so the common gradient is $\\dfrac{3}{5}$."
+    },
+    {
+     "label": "方程",
+     "labelEn": "Equation",
+     "text": "$y+3=\\dfrac{3}{5}(x-5)\\Rightarrow y=\\dfrac{3}{5}x-6\\Rightarrow 3x-5y-30=0$。",
+     "textEn": "$y+3=\\dfrac{3}{5}(x-5)\\Rightarrow y=\\dfrac{3}{5}x-6$, i.e. $3x-5y-30=0$."
+    },
+    {
+     "label": "截距",
+     "labelEn": "Intercepts",
+     "text": "令 $x=0$ 得 $B(0,-6)$；令 $y=0$ 得 $x=10$，即 $A(10,0)$。",
+     "textEn": "Putting $x=0$ gives $B(0,-6)$; putting $y=0$ gives $x=10$, i.e. $A(10,0)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "面积 $=\\dfrac{1}{2}\\cdot OA\\cdot OB=\\dfrac{1}{2}\\times10\\times6=\\boxed{30}$ 平方单位。",
+     "textEn": "Area $=\\dfrac{1}{2}\\cdot OA\\cdot OB=\\dfrac{1}{2}\\times10\\times6=\\boxed{30}$ square units."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-01-15",
+   "page": 1,
+   "file": "2025-01-15-p01-2_6.webp",
+   "nq": "notes/q/ch01/2025-01-15-p01-2_6.webp",
+   "topicZh": "垂直条件求参数",
+   "topicEn": "Perpendicular lines, unknown $k$",
+   "zh": "已知直线 $3x+5y-10=0$ 与直线 $kx-(k-1)y-3=0$ 垂直，求 $k$ 的值。",
+   "en": "Given that $3x+5y-10=0$ is perpendicular to $kx-(k-1)y-3=0$, find the value of $k$.",
+   "hint": "垂直就是 $m_1m_2=-1$。两条都化成 $y=mx+c$ 取斜率，注意第二条的 $k\\neq1$。",
+   "hintEn": "Perpendicular means $m_1m_2=-1$. Put both into $y=mx+c$ and read the gradients; note $k\\neq1$ for the second line.",
+   "sol": [
+    {
+     "label": "斜率 ①",
+     "labelEn": "Gradient 1",
+     "text": "第一条：$5y=-3x+10\\Rightarrow y=-\\dfrac{3}{5}x+2$，$m_1=-\\dfrac{3}{5}$。",
+     "textEn": "First line: $5y=-3x+10\\Rightarrow y=-\\dfrac{3}{5}x+2$, so $m_1=-\\dfrac{3}{5}$."
+    },
+    {
+     "label": "斜率 ②",
+     "labelEn": "Gradient 2",
+     "text": "第二条：$(k-1)y=kx-3\\Rightarrow y=\\dfrac{k}{k-1}x-\\dfrac{3}{k-1}$，$m_2=\\dfrac{k}{k-1}$（$k\\neq1$）。",
+     "textEn": "Second line: $(k-1)y=kx-3\\Rightarrow y=\\dfrac{k}{k-1}x-\\dfrac{3}{k-1}$, so $m_2=\\dfrac{k}{k-1}$ with $k\\neq1$."
+    },
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$m_1m_2=-1$：$-\\dfrac{3}{5}\\cdot\\dfrac{k}{k-1}=-1\\Rightarrow -3k=-5(k-1)$。",
+     "textEn": "$m_1m_2=-1$: $-\\dfrac{3}{5}\\cdot\\dfrac{k}{k-1}=-1\\Rightarrow -3k=-5(k-1)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$-3k=-5k+5\\Rightarrow 2k=5\\Rightarrow \\boxed{k=\\dfrac{5}{2}}$。",
+     "textEn": "$-3k=-5k+5\\Rightarrow 2k=5\\Rightarrow \\boxed{k=\\dfrac{5}{2}}$."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-01-15",
+   "page": 1,
+   "file": "2025-01-15-p01-2_7.webp",
+   "files": [
+    "2025-01-15-p02-2_7.webp",
+    "2025-01-15-p01-2_7.webp"
+   ],
+   "nq": "notes/q/ch01/2025-01-15-p01-2_7.webp",
+   "topicZh": "平行 / 垂直求方程",
+   "topicEn": "Line through a point",
+   "zh": "求过点 $(3,4)$ 的直线方程：(a) 与 $2x+y-5=0$ 平行；(b) 与 $x-y-2=0$ 垂直。",
+   "en": "Find the equation of the straight line which passes through $(3,4)$ and is (a) parallel to $2x+y-5=0$; (b) perpendicular to $x-y-2=0$.",
+   "hint": "(a) 平行取同一斜率 $-2$；(b) 先读 $x-y-2=0$ 的斜率 $1$，垂直斜率取负倒数 $-1$。两小题都用点斜式，最后写回一般式。",
+   "hintEn": "(a) Keep the gradient $-2$. (b) Read $1$ off $x-y-2=0$, then take the negative reciprocal $-1$. Use the point–gradient form, then tidy into general form.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$2x+y-5=0\\Rightarrow y=-2x+5$，$m=-2$。$y-4=-2(x-3)\\Rightarrow y=-2x+10$，即 $\\boxed{2x+y-10=0}$。",
+     "textEn": "$2x+y-5=0\\Rightarrow y=-2x+5$, so $m=-2$. Then $y-4=-2(x-3)\\Rightarrow y=-2x+10$, i.e. $\\boxed{2x+y-10=0}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$x-y-2=0\\Rightarrow y=x-2$，$m_1=1$，故 $m_2=-1$。$y-4=-(x-3)\\Rightarrow y=-x+7$，即 $\\boxed{x+y-7=0}$。",
+     "textEn": "$x-y-2=0\\Rightarrow y=x-2$, so $m_1=1$ and $m_2=-1$. Then $y-4=-(x-3)\\Rightarrow y=-x+7$, i.e. $\\boxed{x+y-7=0}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿另用「设 $2x+y+C=0$、代点求 $C$」的写法做了一遍，结果相同（$C=-10$、$C=-7$），两种写法都对。",
+     "textEn": "The notes also solve it by writing $2x+y+C=0$ and substituting the point for $C$; the same $C=-10$ and $C=-7$ come out, so either method is fine."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-01-15",
+   "page": 2,
+   "file": "2025-01-15-p02-2_8.webp",
+   "nq": "notes/q/ch01/2025-01-15-p02-2_8.webp",
+   "topicZh": "四点构成正方形",
+   "topicEn": "Proving a square",
+   "zh": "证明 $A(4,3)$、$B(5,-2)$、$C(0,-3)$、$D(-1,2)$ 构成一个正方形。",
+   "en": "Prove that $A(4,3)$, $B(5,-2)$, $C(0,-3)$, $D(-1,2)$ is a square.",
+   "hint": "两条线一起用：四条边的斜率两两相等（对边平行）且邻边斜率乘积为 $-1$（直角）；再用两点距离说明一组邻边等长。",
+   "hintEn": "Use both tests: show the four gradients pair up (opposite sides parallel) and adjacent gradients multiply to $-1$ (right angles); then show one pair of adjacent sides is equal by the distance formula.",
+   "sol": [
+    {
+     "label": "斜率",
+     "labelEn": "Gradients",
+     "text": "$m_{AB}=\\dfrac{-2-3}{5-4}=-5$，$m_{BC}=\\dfrac{-3+2}{0-5}=\\dfrac{1}{5}$，$m_{CD}=\\dfrac{2+3}{-1-0}=-5$，$m_{DA}=\\dfrac{3-2}{4+1}=\\dfrac{1}{5}$。",
+     "textEn": "$m_{AB}=\\dfrac{-2-3}{5-4}=-5$, $m_{BC}=\\dfrac{-3+2}{0-5}=\\dfrac{1}{5}$, $m_{CD}=\\dfrac{2+3}{-1-0}=-5$, $m_{DA}=\\dfrac{3-2}{4+1}=\\dfrac{1}{5}$."
+    },
+    {
+     "label": "平行与垂直",
+     "labelEn": "Parallel and perpendicular",
+     "text": "$m_{AB}=m_{CD}$、$m_{BC}=m_{DA}$，对边平行，是平行四边形；又 $m_{AB}\\cdot m_{BC}=-5\\times\\dfrac{1}{5}=-1$，邻边垂直。",
+     "textEn": "$m_{AB}=m_{CD}$ and $m_{BC}=m_{DA}$, so opposite sides are parallel and the figure is a parallelogram; also $m_{AB}\\cdot m_{BC}=-5\\times\\dfrac{1}{5}=-1$, so adjacent sides are perpendicular."
+    },
+    {
+     "label": "边长",
+     "labelEn": "Side lengths",
+     "text": "$AB=\\sqrt{(5-4)^2+(-2-3)^2}=\\sqrt{26}$，$BC=\\sqrt{(0-5)^2+(-3+2)^2}=\\sqrt{26}$，故 $AB=BC$。",
+     "textEn": "$AB=\\sqrt{(5-4)^2+(-2-3)^2}=\\sqrt{26}$ and $BC=\\sqrt{(0-5)^2+(-3+2)^2}=\\sqrt{26}$, so $AB=BC$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "四边相等、四角皆为直角，故 $ABCD$ 是正方形。",
+     "textEn": "Four equal sides with four right angles, so $ABCD$ is a square."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-01-15",
+   "page": 2,
+   "file": "2025-01-15-p02-2_9.webp",
+   "nq": "notes/q/ch01/2025-01-15-p02-2_9.webp",
+   "topicZh": "交点落在已知直线上",
+   "topicEn": "Intersection on a given line",
+   "zh": "若 $kx+2y=10$ 与 $3x+y=-3$ 的交点落在直线 $x+y=1$ 上，求 $k$ 的值。",
+   "en": "If the intersection of $kx+2y=10$ and $3x+y=-3$ lies on the straight line $x+y=1$, find the value of $k$.",
+   "hint": "含 $k$ 的那条先别动：交点由另外两条定出来，联立求出交点坐标，再代回含 $k$ 的方程。",
+   "hintEn": "Leave the line with $k$ for last: the intersection is fixed by the other two lines, so solve them first, then substitute into the line containing $k$.",
+   "sol": [
+    {
+     "label": "求交点",
+     "labelEn": "Intersection",
+     "text": "联立 $3x+y=-3$ 与 $x+y=1$，两式相减：$2x=-4\\Rightarrow x=-2$，再得 $y=3$。交点 $(-2,3)$。",
+     "textEn": "Solve $3x+y=-3$ with $x+y=1$; subtracting gives $2x=-4$, so $x=-2$ and then $y=3$. The intersection is $(-2,3)$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "把 $(-2,3)$ 代入 $kx+2y=10$：$-2k+6=10\\Rightarrow -2k=4\\Rightarrow \\boxed{k=-2}$。",
+     "textEn": "Substituting $(-2,3)$ into $kx+2y=10$: $-2k+6=10\\Rightarrow -2k=4\\Rightarrow \\boxed{k=-2}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿旁边还示范了「求 $x-2y=4$ 与 $2x+y=3$ 交点」的同类写法：联立后直接读出 $x$、$y$，思路完全一样。",
+     "textEn": "The notes also work a look-alike beside it — the intersection of $x-2y=4$ and $2x+y=3$ — by solving the pair outright; the routine is the same."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-01-15",
+   "page": 2,
+   "file": "2025-01-15-p02-3_1.webp",
+   "nq": "notes/q/ch01/2025-01-15-p02-3_1.webp",
+   "topicZh": "交点求两参数",
+   "topicEn": "Two unknowns from an intersection",
+   "zh": "若 $2ax+(b+1)y=18$ 与 $ax+(b-1)y=16$ 的交点是 $(3,-2)$，求 $a$、$b$ 的值。",
+   "en": "If the intersection of $2ax+(b+1)y=18$ and $ax+(b-1)y=16$ is $(3,-2)$, find the values of $a$ and $b$.",
+   "hint": "交点同时满足两条方程：把 $x=3$、$y=-2$ 分别代进去，得到含 $a$、$b$ 的二元一次方程组，再相减消元。",
+   "hintEn": "The intersection satisfies both equations: substitute $x=3$, $y=-2$ into each to get two linear equations in $a$ and $b$, then eliminate by subtracting.",
+   "sol": [
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "第一条：$2a(3)+(b+1)(-2)=18\\Rightarrow 6a-2b-2=18\\Rightarrow 3a-b=10$ ①。<br>第二条：$a(3)+(b-1)(-2)=16\\Rightarrow 3a-2b+2=16\\Rightarrow 3a-2b=14$ ②。",
+     "textEn": "First: $2a(3)+(b+1)(-2)=18\\Rightarrow 6a-2b-2=18\\Rightarrow 3a-b=10$ (1).<br>Second: $a(3)+(b-1)(-2)=16\\Rightarrow 3a-2b+2=16\\Rightarrow 3a-2b=14$ (2)."
+    },
+    {
+     "label": "消元",
+     "labelEn": "Eliminate",
+     "text": "① $-$ ②：$b=-4$。",
+     "textEn": "(1) $-$ (2) gives $b=-4$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "代回 ①：$3a+4=10\\Rightarrow a=2$。故 $\\boxed{a=2,\\ b=-4}$。",
+     "textEn": "Back into (1): $3a+4=10\\Rightarrow a=2$. So $\\boxed{a=2,\\ b=-4}$."
+    }
+   ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-01-15",
+   "page": 3,
+   "file": "2025-01-15-p03-3_2.webp",
+   "nq": "notes/q/ch01/2025-01-15-p03-3_2.webp",
+   "topicZh": "平行 / 重合 / 相交的判别",
+   "topicEn": "Parallel, coincident or intersecting",
+   "zh": "已知直线 $x-(a-1)y=4$ 与 $(a-1)x-y=3$，求 $a$ 的值使得：(a) 两直线平行但不重合；(b) 两直线重合；(c) 两直线相交。",
+   "en": "Given $x-(a-1)y=4$ and $(a-1)x-y=3$, find the value of $a$ when (a) the two lines are parallel but not coincident; (b) the two lines are coincident; (c) the two lines intersect.",
+   "hint": "先把两条都化成 $y=mx+c$ 取斜率，平行就是两条斜率相等；再看常数项决定「不重合」还是「重合」，其余情况就是相交。",
+   "hintEn": "Put both into $y=mx+c$ and compare gradients: parallel means equal gradients; the constants then decide 'not coincident' versus 'coincident', and everything else intersects.",
+   "sol": [
+    {
+     "label": "斜率",
+     "labelEn": "Gradients",
+     "text": "第一条：$y=\\dfrac{1}{a-1}x-\\dfrac{4}{a-1}$，$m_1=\\dfrac{1}{a-1}$。第二条：$y=(a-1)x-3$，$m_2=a-1$。",
+     "textEn": "First: $y=\\dfrac{1}{a-1}x-\\dfrac{4}{a-1}$, so $m_1=\\dfrac{1}{a-1}$. Second: $y=(a-1)x-3$, so $m_2=a-1$."
+    },
+    {
+     "label": "(a) 平行",
+     "labelEn": "(a) Parallel",
+     "text": "$m_1=m_2$：$\\dfrac{1}{a-1}=a-1\\Rightarrow 1=(a-1)^2\\Rightarrow a^2-2a=0\\Rightarrow a=0$ 或 $a=2$。<br>$a=0$ 时两线为 $x+y=4$ 与 $x+y=-3$；$a=2$ 时为 $x-y=4$ 与 $x-y=3$，常数项都不同，所以都只是平行、不重合。",
+     "textEn": "$m_1=m_2$: $\\dfrac{1}{a-1}=a-1\\Rightarrow 1=(a-1)^2\\Rightarrow a^2-2a=0$, so $a=0$ or $a=2$.<br>At $a=0$ the lines are $x+y=4$ and $x+y=-3$; at $a=2$ they are $x-y=4$ and $x-y=3$. The constants differ, so both cases are parallel but not coincident."
+    },
+    {
+     "label": "(b) 重合",
+     "labelEn": "(b) Coincident",
+     "text": "重合要求斜率与常数项都相同，上面两个 $a$ 都对不上（$4\\neq-3$），故无解。",
+     "textEn": "Coincident needs both the gradient and the constant to match; neither $a$ works since $4\\neq-3$, so there is no such $a$."
+    },
+    {
+     "label": "(c) 相交",
+     "labelEn": "(c) Intersect",
+     "text": "斜率不等即相交：$\\boxed{a\\neq0\\ \\text{且}\\ a\\neq2}$（另需 $a\\neq1$ 使斜率有意义）。",
+     "textEn": "Different gradients means they meet: $\\boxed{a\\neq0\\ \\text{and}\\ a\\neq2}$, with $a\\neq1$ so the gradients exist."
+    }
+   ]
+  },
+  {
+   "no": "3.3",
+   "date": "2025-01-15",
+   "page": 3,
+   "file": "2025-01-15-p03-3_3.webp",
+   "nq": "notes/q/ch01/2025-01-15-p03-3_3.webp",
+   "topicZh": "三角形的高",
+   "topicEn": "Altitude of a triangle",
+   "zh": "已知 $A(4,2)$、$B(0,-6)$、$C(7,-1)$，求过点 $C$ 的高所在直线方程。",
+   "en": "Given $A(4,2)$, $B(0,-6)$, $C(7,-1)$, find the equation of the altitude that passes through $C$.",
+   "hint": "高垂直于对边 $AB$：先求 $m_{AB}$，取负倒数得到高的斜率，再用点 $C$ 写点斜式。",
+   "hintEn": "An altitude is perpendicular to the opposite side: find $m_{AB}$, take its negative reciprocal for the altitude, then use the point–gradient form through $C$.",
+   "sol": [
+    {
+     "label": "AB 的斜率",
+     "labelEn": "Gradient of AB",
+     "text": "$m_{AB}=\\dfrac{-6-2}{0-4}=2$。",
+     "textEn": "$m_{AB}=\\dfrac{-6-2}{0-4}=2$."
+    },
+    {
+     "label": "高的斜率",
+     "labelEn": "Gradient of the altitude",
+     "text": "$m_{CD}\\cdot m_{AB}=-1\\Rightarrow m_{CD}=-\\dfrac{1}{2}$。",
+     "textEn": "$m_{CD}\\cdot m_{AB}=-1\\Rightarrow m_{CD}=-\\dfrac{1}{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$y+1=-\\dfrac{1}{2}(x-7)\\Rightarrow y=-\\dfrac{1}{2}x+\\dfrac{5}{2}$，即 $\\boxed{x+2y-5=0}$。",
+     "textEn": "$y+1=-\\dfrac{1}{2}(x-7)\\Rightarrow y=-\\dfrac{1}{2}x+\\dfrac{5}{2}$, i.e. $\\boxed{x+2y-5=0}$."
+    },
+    {
+     "label": "旁注 · 中线",
+     "labelEn": "Aside · median",
+     "text": "原稿右边还写了一条同样的题改问「中线」：中点 $M\\left(\\frac{0+4}{2},\\frac{-6+2}{2}\\right)=(2,-2)$，$m_{CM}=\\frac{-1+2}{7-2}=\\frac15$，得 $y=\\frac15x-\\frac{12}{5}$。高用负倒数、中线用中点，别混。",
+     "textEn": "Beside it the notes redo the same triangle for the median: $M\\left(\\frac{0+4}{2},\\frac{-6+2}{2}\\right)=(2,-2)$ and $m_{CM}=\\frac{-1+2}{7-2}=\\frac15$, giving $y=\\frac15x-\\frac{12}{5}$. Altitude uses the negative reciprocal; median uses the midpoint."
+    }
+   ]
+  },
+  {
+   "no": "3.4",
+   "date": "2025-01-15",
+   "page": 3,
+   "file": "2025-01-15-p03-3_4.webp",
+   "nq": "notes/q/ch01/2025-01-15-p03-3_4.webp",
+   "topicZh": "垂线与垂足",
+   "topicEn": "Perpendicular and foot",
+   "zh": "求过点 $A(5,2)$ 且垂直于直线 $l:y=3x-5$ 的直线方程，并求垂足的坐标。",
+   "en": "Find the equation of the straight line that passes through $A(5,2)$ and is perpendicular to $l:y=3x-5$; then find the coordinates of the perpendicular foot.",
+   "hint": "先取 $3$ 的负倒数 $-\frac13$ 写方程，再把两条直线联立——交点就是垂足。",
+   "hintEn": "Take the negative reciprocal $-\frac13$ and write the line, then solve it together with $l$: the intersection is the foot.",
+   "sol": [
+    {
+     "label": "方程",
+     "labelEn": "Equation",
+     "text": "$m_1=3$，故 $m_2=-\\dfrac{1}{3}$。$y-2=-\\dfrac{1}{3}(x-5)\\Rightarrow 3y-6=-x+5\\Rightarrow \\boxed{x+3y-11=0}$。",
+     "textEn": "$m_1=3$, so $m_2=-\\dfrac{1}{3}$. Then $y-2=-\\dfrac{1}{3}(x-5)\\Rightarrow 3y-6=-x+5\\Rightarrow \\boxed{x+3y-11=0}$."
+    },
+    {
+     "label": "求垂足",
+     "labelEn": "Foot",
+     "text": "联立 $y=3x-5$ 与 $x+3y=11$：$x+3(3x-5)=11\\Rightarrow 10x-15=11\\Rightarrow x=\\dfrac{13}{5}$，代回得 $y=3\\cdot\\dfrac{13}{5}-5=\\dfrac{14}{5}$。",
+     "textEn": "Solve $y=3x-5$ with $x+3y=11$: $x+3(3x-5)=11\\Rightarrow 10x-15=11\\Rightarrow x=\\dfrac{13}{5}$, and back-substituting gives $y=3\\cdot\\dfrac{13}{5}-5=\\dfrac{14}{5}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "垂足为 $\\boxed{\\left(\\dfrac{13}{5},\\dfrac{14}{5}\\right)}$。",
+     "textEn": "The foot is $\\boxed{\\left(\\dfrac{13}{5},\\dfrac{14}{5}\\right)}$."
+    }
+   ]
+  },
+  {
+   "no": "3.5",
+   "date": "2025-01-15",
+   "page": 4,
+   "file": "2025-01-15-p04-3_5.webp",
+   "nq": "notes/q/ch01/2025-01-15-p04-3_5.webp",
+   "topicZh": "点到直线距离",
+   "topicEn": "Distance from a point to a line",
+   "zh": "求点 $(6,-4)$ 到直线 $3x+7y=12$ 的距离。",
+   "en": "Find the distance from the point $(6,-4)$ to the straight line $3x+7y=12$.",
+   "hint": "先用公式 $d=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$，注意先把方程移成 $3x+7y-12=0$ 再取 $c$。",
+   "hintEn": "Use $d=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$, but first shift the line to $3x+7y-12=0$ so that $c$ has the right sign.",
+   "sol": [
+    {
+     "label": "整理",
+     "labelEn": "Standard form",
+     "text": "$3x+7y-12=0$，$a=3$、$b=7$、$c=-12$。",
+     "textEn": "$3x+7y-12=0$, so $a=3$, $b=7$, $c=-12$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$d=\\dfrac{|3(6)+7(-4)-12|}{\\sqrt{3^2+7^2}}=\\dfrac{|18-28-12|}{\\sqrt{58}}=\\dfrac{22}{\\sqrt{58}}$。",
+     "textEn": "$d=\\dfrac{|3(6)+7(-4)-12|}{\\sqrt{3^2+7^2}}=\\dfrac{|18-28-12|}{\\sqrt{58}}=\\dfrac{22}{\\sqrt{58}}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "有理化：$\\dfrac{22}{\\sqrt{58}}\\times\\dfrac{\\sqrt{58}}{\\sqrt{58}}=\\dfrac{22\\sqrt{58}}{58}=\\boxed{\\dfrac{11\\sqrt{58}}{29}}$。",
+     "textEn": "Rationalise: $\\dfrac{22}{\\sqrt{58}}\\times\\dfrac{\\sqrt{58}}{\\sqrt{58}}=\\dfrac{22\\sqrt{58}}{58}=\\boxed{\\dfrac{11\\sqrt{58}}{29}}$."
+    }
+   ]
+  },
+  {
+   "no": "3.6",
+   "date": "2025-01-15",
+   "page": 4,
+   "file": "2025-01-15-p04-3_6.webp",
+   "nq": "notes/q/ch01/2025-01-15-p04-3_6.webp",
+   "topicZh": "已知距离反求坐标",
+   "topicEn": "Unknown coordinate from a distance",
+   "zh": "已知点 $P(4,m)$ 到直线 $x-4y=8$ 的距离是 $2$，求 $m$ 的值。",
+   "en": "Given that the distance from $P(4,m)$ to the line $x-4y=8$ is $2$, find the value of $m$.",
+   "hint": "写出来是一个带绝对值的方程，去绝对值会有正负两种情况，所以 $m$ 应该有两解。",
+   "hintEn": "The equation carries an absolute value, which splits into a plus case and a minus case, so expect two values of $m$.",
+   "sol": [
+    {
+     "label": "整理",
+     "labelEn": "Standard form",
+     "text": "$x-4y-8=0$，$a=1$、$b=-4$、$c=-8$。",
+     "textEn": "$x-4y-8=0$, so $a=1$, $b=-4$, $c=-8$."
+    },
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$2=\\dfrac{|4-4m-8|}{\\sqrt{1^2+(-4)^2}}=\\dfrac{|-4-4m|}{\\sqrt{17}}\\Rightarrow |-4-4m|=2\\sqrt{17}$。",
+     "textEn": "$2=\\dfrac{|4-4m-8|}{\\sqrt{1^2+(-4)^2}}=\\dfrac{|-4-4m|}{\\sqrt{17}}\\Rightarrow |-4-4m|=2\\sqrt{17}$."
+    },
+    {
+     "label": "两种情形",
+     "labelEn": "Two cases",
+     "text": "$-4-4m=2\\sqrt{17}\\Rightarrow m=-\\dfrac{\\sqrt{17}+2}{2}$；<br>$-4-4m=-2\\sqrt{17}\\Rightarrow m=\\dfrac{\\sqrt{17}-2}{2}$。",
+     "textEn": "$-4-4m=2\\sqrt{17}\\Rightarrow m=-\\dfrac{\\sqrt{17}+2}{2}$;<br>$-4-4m=-2\\sqrt{17}\\Rightarrow m=\\dfrac{\\sqrt{17}-2}{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{m=-\\dfrac{\\sqrt{17}+2}{2}\\ \\text{或}\\ m=\\dfrac{\\sqrt{17}-2}{2}}$。原稿旁边用 $|x-3|=4$ 举例演示了去绝对值的两种写法。",
+     "textEn": "$\\boxed{m=-\\dfrac{\\sqrt{17}+2}{2}\\ \\text{or}\\ m=\\dfrac{\\sqrt{17}-2}{2}}$. Beside it the notes demonstrate the two-case routine on the toy equation $|x-3|=4$."
+    }
+   ]
+  },
+  {
+   "no": "3.7",
+   "date": "2025-01-15",
+   "page": 4,
+   "file": "2025-01-15-p04-3_7.webp",
+   "nq": "notes/q/ch01/2025-01-15-p04-3_7.webp",
+   "topicZh": "两平行线距离",
+   "topicEn": "Distance between parallel lines",
+   "zh": "求平行直线 $3x+4y-10=0$ 与 $3x+4y+2=0$ 之间的距离。",
+   "en": "Find the distance between the parallel lines $3x+4y-10=0$ and $3x+4y+2=0$.",
+   "hint": "两条已经同 $a$、同 $b$，直接用 $d=\\frac{|c_2-c_1|}{\\sqrt{a^2+b^2}}$；若系数不同，先把它们统一再算。",
+   "hintEn": "The coefficients already match, so apply $d=\\frac{|c_2-c_1|}{\\sqrt{a^2+b^2}}$ straight away; if they did not match, scale one line first.",
+   "sol": [
+    {
+     "label": "取参数",
+     "labelEn": "Parameters",
+     "text": "$a=3$、$b=4$、$c_1=-10$、$c_2=2$。",
+     "textEn": "$a=3$, $b=4$, $c_1=-10$, $c_2=2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$d=\\dfrac{|-10-2|}{\\sqrt{3^2+4^2}}=\\dfrac{|-12|}{5}=\\boxed{\\dfrac{12}{5}}$。",
+     "textEn": "$d=\\dfrac{|-10-2|}{\\sqrt{3^2+4^2}}=\\dfrac{|-12|}{5}=\\boxed{\\dfrac{12}{5}}$."
+    }
+   ]
+  },
+  {
+   "no": "3.8",
+   "date": "2025-01-22",
+   "page": 1,
+   "file": "2025-01-22-p01-3_8.webp",
+   "nq": "notes/q/ch01/2025-01-22-p01-3_8.webp",
+   "topicZh": "两平行线距离（系数不同）",
+   "topicEn": "Parallel lines with different coefficients",
+   "zh": "求直线 $3x-2y-1=0$ 与 $6x-4y+2=0$ 之间的距离。",
+   "en": "Find the distance between $3x-2y-1=0$ and $6x-4y+2=0$.",
+   "hint": "两条的 $a$、$b$ 不成比例对不上，先把第一条整体乘 $2$ 化成 $6x-4y-2=0$，再用平行线距离公式。",
+   "hintEn": "The coefficients do not match yet: multiply the first line by $2$ to get $6x-4y-2=0$, then use the parallel-line distance formula.",
+   "sol": [
+    {
+     "label": "统一系数",
+     "labelEn": "Match coefficients",
+     "text": "$3x-2y-1=0\\Rightarrow 6x-4y-2=0$，于是 $a=6$、$b=-4$、$c_1=-2$、$c_2=2$。",
+     "textEn": "$3x-2y-1=0\\Rightarrow 6x-4y-2=0$, so $a=6$, $b=-4$, $c_1=-2$, $c_2=2$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$d=\\dfrac{|-2-2|}{\\sqrt{6^2+(-4)^2}}=\\dfrac{4}{\\sqrt{52}}=\\dfrac{4}{2\\sqrt{13}}=\\dfrac{2}{\\sqrt{13}}$。",
+     "textEn": "$d=\\dfrac{|-2-2|}{\\sqrt{6^2+(-4)^2}}=\\dfrac{4}{\\sqrt{52}}=\\dfrac{4}{2\\sqrt{13}}=\\dfrac{2}{\\sqrt{13}}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "有理化得 $\\boxed{\\dfrac{2\\sqrt{13}}{13}}$。",
+     "textEn": "Rationalising gives $\\boxed{\\dfrac{2\\sqrt{13}}{13}}$."
+    }
+   ]
+  },
+  {
+   "no": "3.9",
+   "date": "2025-01-22",
+   "page": 1,
+   "file": "2025-01-22-p01-3_9.webp",
+   "nq": "notes/q/ch01/2025-01-22-p01-3_9.webp",
+   "topicZh": "轴上取点 · 反求坐标",
+   "topicEn": "Point on an axis from a distance",
+   "zh": "若 $y$ 轴上的点 $P$ 到直线 $x-2y=1$ 的距离是 $\\sqrt{5}$，求 $P$ 的坐标。",
+   "en": "If the distance from the point $P$ (on the $y$-axis) to $x-2y=1$ is $\\sqrt{5}$, find the coordinates of $P$.",
+   "hint": "$y$ 轴上的点写成 $(0,b)$，代入距离公式后是 $\\frac{|-2b-1|}{\\sqrt5}=\\sqrt5$，去绝对值又得两个 $b$。",
+   "hintEn": "Write a point on the $y$-axis as $(0,b)$; the distance condition becomes $\\frac{|-2b-1|}{\\sqrt5}=\\sqrt5$, and removing the absolute value again gives two values.",
+   "sol": [
+    {
+     "label": "设点",
+     "labelEn": "Let the point",
+     "text": "设 $P(0,b)$，直线写成 $x-2y-1=0$，$a=1$、$b=-2$、$c=-1$。",
+     "textEn": "Let $P(0,b)$; write the line as $x-2y-1=0$ with $a=1$, $b=-2$, $c=-1$."
+    },
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$\\sqrt{5}=\\dfrac{|1(0)-2(b)-1|}{\\sqrt{1^2+(-2)^2}}=\\dfrac{|-2b-1|}{\\sqrt{5}}\\Rightarrow |-2b-1|=5$。",
+     "textEn": "$\\sqrt{5}=\\dfrac{|1(0)-2(b)-1|}{\\sqrt{1^2+(-2)^2}}=\\dfrac{|-2b-1|}{\\sqrt{5}}\\Rightarrow |-2b-1|=5$."
+    },
+    {
+     "label": "两种情形",
+     "labelEn": "Two cases",
+     "text": "$-2b-1=5\\Rightarrow b=-3$；$-2b-1=-5\\Rightarrow b=2$。",
+     "textEn": "$-2b-1=5\\Rightarrow b=-3$; $-2b-1=-5\\Rightarrow b=2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{P(0,-3)\\ \\text{或}\\ P(0,2)}$。",
+     "textEn": "$\\boxed{P(0,-3)\\ \\text{or}\\ P(0,2)}$."
+    }
+   ]
+  },
+  {
+   "no": "4.1",
+   "date": "2025-01-22",
+   "page": 1,
+   "file": "2025-01-22-p01-4_1.webp",
+   "nq": "notes/q/ch01/2025-01-22-p01-4_1.webp",
+   "topicZh": "线上一点到另一直线的距离",
+   "topicEn": "A point on a line at a given distance",
+   "zh": "已知 $P$ 在直线 $x+2y+5=0$ 上，且 $P$ 到直线 $5x-12y=55$ 的距离为 $4$，求 $P$ 的坐标。",
+   "en": "Given the distance from $P$ (on $x+2y+5=0$) to $5x-12y=55$ is $4$, find the coordinates of $P$.",
+   "hint": "用 $x=-2y-5$ 把 $P$ 写成一元，再套点线距公式；分母 $\\sqrt{25+144}=13$，绝对值方程给两个 $y$，各配一个 $x$。",
+   "hintEn": "Use $x=-2y-5$ so $P$ depends on one variable, then apply the point–line distance formula; the denominator is $\\sqrt{25+144}=13$ and the modulus gives two values of $y$, each with its own $x$.",
+   "sol": [
+    {
+     "label": "设点",
+     "labelEn": "Set up",
+     "text": "$x=-2y-5$，设 $P(-2y-5,\\,y)$；直线写成 $5x-12y-55=0$。",
+     "textEn": "$x=-2y-5$, so let $P(-2y-5,\\,y)$; the line is $5x-12y-55=0$."
+    },
+    {
+     "label": "套公式",
+     "labelEn": "Apply formula",
+     "text": "$4=\\dfrac{|5(-2y-5)-12y-55|}{13}=\\dfrac{|-22y-80|}{13}\\Rightarrow |-22y-80|=52$。",
+     "textEn": "$4=\\dfrac{|5(-2y-5)-12y-55|}{13}=\\dfrac{|-22y-80|}{13}$, so $|-22y-80|=52$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$-22y-80=52\\Rightarrow y=-6$；$-22y-80=-52\\Rightarrow y=-\\dfrac{14}{11}$。对应 $x=7$ 与 $x=-\\dfrac{27}{11}$。",
+     "textEn": "$-22y-80=52\\Rightarrow y=-6$; $-22y-80=-52\\Rightarrow y=-\\dfrac{14}{11}$, giving $x=7$ and $x=-\\dfrac{27}{11}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{P(7,-6)\\ \\text{或}\\ P\\left(-\\dfrac{27}{11},-\\dfrac{14}{11}\\right)}$。",
+     "textEn": "$\\boxed{P(7,-6)\\ \\text{or}\\ P\\left(-\\dfrac{27}{11},-\\dfrac{14}{11}\\right)}$."
+    }
+   ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-01-22",
+   "page": 2,
+   "file": "2025-01-22-p02-1_1.webp",
+   "nq": "notes/q/ch01/2025-01-22-p02-1_1.webp",
+   "topicZh": "外分点",
+   "topicEn": "External division",
+   "zh": "点 $P$ 外分 $A(-20,1)$、$B(2,11)$ 成比 $5:7$，求 $P$ 的坐标。",
+   "en": "Point $P$ divides $A(-20,1)$ and $B(2,11)$ externally in the ratio $5:7$. Find the coordinates of $P$.",
+   "hint": "外分且 $P$ 在 $A$ 那一侧，说明 $A$ 落在 $P$、$B$ 之间，于是 $A$ 是 $PB$ 的内分点，比为 $PA:AB=5:2$。用内分点公式反解 $P$。",
+   "hintEn": "Since $P$ is external on the $A$ side, $A$ actually sits between $P$ and $B$: $A$ divides $PB$ internally in $PA:AB=5:2$. Use the internal-division formula and solve for $P$.",
+   "sol": [
+    {
+     "label": "关系",
+     "labelEn": "Relation",
+     "text": "$PA:PB=5:7$ 且 $A$ 在 $P$、$B$ 之间，故 $PA:AB=5:2$，$A$ 是 $PB$ 的内分点。",
+     "textEn": "$PA:PB=5:7$ with $A$ between $P$ and $B$, so $PA:AB=5:2$ and $A$ divides $PB$ internally."
+    },
+    {
+     "label": "横坐标",
+     "labelEn": "x-coordinate",
+     "text": "$-20=\\dfrac{5(2)+2x}{5+2}\\Rightarrow -140=10+2x\\Rightarrow x=-75$。",
+     "textEn": "$-20=\\dfrac{5(2)+2x}{5+2}\\Rightarrow -140=10+2x\\Rightarrow x=-75$."
+    },
+    {
+     "label": "纵坐标",
+     "labelEn": "y-coordinate",
+     "text": "$1=\\dfrac{5(11)+2y}{5+2}\\Rightarrow 7=55+2y\\Rightarrow y=-24$。",
+     "textEn": "$1=\\dfrac{5(11)+2y}{5+2}\\Rightarrow 7=55+2y\\Rightarrow y=-24$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{P(-75,-24)}$。验算：$PA:PB=(55,25):(77,35)=5:7$。",
+     "textEn": "$\\boxed{P(-75,-24)}$. Check: $PA:PB=(55,25):(77,35)=5:7$."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-01-22",
+   "page": 2,
+   "file": "2025-01-22-p02-1_2.webp",
+   "nq": "notes/q/ch01/2025-01-22-p02-1_2.webp",
+   "topicZh": "内分点",
+   "topicEn": "Internal division",
+   "zh": "点 $C$ 内分 $A(-1,2)$、$B(-9,14)$ 成比 $1:3$，求 $C$ 的坐标。",
+   "en": "Point $C$ divides $A(-1,2)$ and $B(-9,14)$ internally in the ratio $1:3$. Find the coordinates of $C$.",
+   "hint": "内分 $1:3$ 就是离 $A$ 近、离 $B$ 远，公式里 $A$ 配 $3$、$B$ 配 $1$（交叉配）。",
+   "hintEn": "Internally in $1:3$ means closer to $A$: in the formula $A$ takes the $3$ and $B$ takes the $1$ — the weights cross over.",
+   "sol": [
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$C=\\left(\\dfrac{1\\cdot(-9)+3\\cdot(-1)}{1+3},\\ \\dfrac{1\\cdot14+3\\cdot2}{1+3}\\right)=\\left(\\dfrac{-12}{4},\\dfrac{20}{4}\\right)$。",
+     "textEn": "$C=\\left(\\dfrac{1\\cdot(-9)+3\\cdot(-1)}{1+3},\\ \\dfrac{1\\cdot14+3\\cdot2}{1+3}\\right)=\\left(\\dfrac{-12}{4},\\dfrac{20}{4}\\right)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{C(-3,5)}$。",
+     "textEn": "$\\boxed{C(-3,5)}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这一页原稿只留了题干（旁边写了「自己做」），演算没落在纸上，所以参考解是我补的。",
+     "textEn": "The scan keeps only the question here (with a note to try it oneself); no working was written down, so this solution is mine."
+    }
+   ]
+  },
+  {
+   "no": "4.2",
+   "date": "2025-01-22",
+   "page": 2,
+   "file": "2025-01-22-p02-4_2.webp",
+   "nq": "notes/q/ch01/2025-01-22-p02-4_2.webp",
+   "topicZh": "已知距离反求斜率",
+   "topicEn": "Gradient from a distance condition",
+   "zh": "点 $A(4,-6)$ 到一条过 $B(7,-2)$ 的直线的距离是 $5$，求这条直线的方程。",
+   "en": "Given the distance from the point $A(4,-6)$ to a straight line which passes through the point $B(7,-2)$ is $5$, find the equation of the straight line.",
+   "hint": "过 $B$ 的线设成 $y+2=m(x-7)$，把它整理成一般式后代距离公式，两边平方会得到 $m$ 的二次方程——这题刚好是完全平方，只有一解。",
+   "hintEn": "Write the line through $B$ as $y+2=m(x-7)$, tidy it into general form, substitute into the distance formula and square both sides: luckily the quadratic in $m$ is a perfect square with a single root.",
+   "sol": [
+    {
+     "label": "设线",
+     "labelEn": "Let the line",
+     "text": "$y+2=m(x-7)\\Rightarrow mx-y-7m-2=0$，$a=m$、$b=-1$、$c=-7m-2$。",
+     "textEn": "$y+2=m(x-7)\\Rightarrow mx-y-7m-2=0$, so $a=m$, $b=-1$, $c=-7m-2$."
+    },
+    {
+     "label": "代公式",
+     "labelEn": "Distance formula",
+     "text": "$5=\\dfrac{|4m+6-7m-2|}{\\sqrt{m^2+1}}=\\dfrac{|-3m+4|}{\\sqrt{m^2+1}}$，两边平方：$25=\\dfrac{9m^2-24m+16}{m^2+1}$。",
+     "textEn": "$5=\\dfrac{|4m+6-7m-2|}{\\sqrt{m^2+1}}=\\dfrac{|-3m+4|}{\\sqrt{m^2+1}}$; squaring gives $25=\\dfrac{9m^2-24m+16}{m^2+1}$."
+    },
+    {
+     "label": "解 m",
+     "labelEn": "Solve for $m$",
+     "text": "$25m^2+25=9m^2-24m+16\\Rightarrow 16m^2+24m+9=0\\Rightarrow (4m+3)^2=0\\Rightarrow m=-\\dfrac{3}{4}$。",
+     "textEn": "$25m^2+25=9m^2-24m+16\\Rightarrow 16m^2+24m+9=0\\Rightarrow (4m+3)^2=0\\Rightarrow m=-\\dfrac{3}{4}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$y+2=-\\dfrac{3}{4}(x-7)\\Rightarrow \\boxed{3x+4y-13=0}$（等价的写法原稿都列出了）。",
+     "textEn": "$y+2=-\\dfrac{3}{4}(x-7)\\Rightarrow \\boxed{3x+4y-13=0}$; the notes list the equivalent forms too."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-01-22",
+   "page": 3,
+   "file": "2025-01-22-p03-1_3.webp",
+   "nq": "notes/q/ch01/2025-01-22-p03-1_3.webp",
+   "topicZh": "截距与中点",
+   "topicEn": "Intercepts and midpoint",
+   "zh": "直线 $2x-3y+12=0$ 与两坐标轴分别交于 $B$、$C$，求 $BC$ 的中点坐标。",
+   "en": "The straight line $2x-3y+12=0$ intersects the coordinate axes at $B$ (on the $x$-axis) and $C$ (on the $y$-axis). Find the midpoint of $BC$.",
+   "hint": "求与 $x$ 轴交点令 $y=0$，与 $y$ 轴交点令 $x=0$，得到两点后用中点公式。",
+   "hintEn": "For the $x$-intercept put $y=0$; for the $y$-intercept put $x=0$. Then average the two points.",
+   "sol": [
+    {
+     "label": "B",
+     "labelEn": "B",
+     "text": "令 $y=0$：$2x+12=0\\Rightarrow x=-6$，$B(-6,0)$。",
+     "textEn": "Put $y=0$: $2x+12=0\\Rightarrow x=-6$, so $B(-6,0)$."
+    },
+    {
+     "label": "C",
+     "labelEn": "C",
+     "text": "令 $x=0$：$-3y+12=0\\Rightarrow y=4$，$C(0,4)$。",
+     "textEn": "Put $x=0$: $-3y+12=0\\Rightarrow y=4$, so $C(0,4)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "中点 $M\\left(\\dfrac{-6+0}{2},\\dfrac{0+4}{2}\\right)=\\boxed{(-3,2)}$。",
+     "textEn": "Midpoint $M\\left(\\dfrac{-6+0}{2},\\dfrac{0+4}{2}\\right)=\\boxed{(-3,2)}$."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-01-22",
+   "page": 3,
+   "file": "2025-01-22-p03-1_4.webp",
+   "nq": "notes/q/ch01/2025-01-22-p03-1_4.webp",
+   "topicZh": "外分点求未知坐标",
+   "topicEn": "External division with unknowns",
+   "zh": "点 $C(8,0)$ 外分 $A(2,h)$、$B(k,-1)$ 成比 $3:1$，求 $h+k$ 的值。",
+   "en": "Point $C(8,0)$ divides $A(2,h)$ and $B(k,-1)$ externally in the ratio $3:1$. Find the value of $h+k$.",
+   "hint": "画一下位置：$C$ 在 $B$ 那一侧，所以 $B$ 是 $AC$ 的内分点，比 $AB:BC=2:1$，按 $2:1$ 内分反解 $k$、$h$。",
+   "hintEn": "Sketch it: $C$ lies beyond $B$, so $B$ divides $AC$ internally in $AB:BC=2:1$. Use that internal 2:1 split to solve for $k$ and $h$.",
+   "sol": [
+    {
+     "label": "关系",
+     "labelEn": "Relation",
+     "text": "$AC:CB=3:1$，$B$ 在 $A$、$C$ 之间，故 $AB:BC=2:1$，$B$ 内分 $AC$。",
+     "textEn": "$AC:CB=3:1$ with $B$ between $A$ and $C$, so $AB:BC=2:1$ and $B$ divides $AC$ internally."
+    },
+    {
+     "label": "求 k",
+     "labelEn": "For $k$",
+     "text": "$k=\\dfrac{2(8)+1(2)}{2+1}=\\dfrac{18}{3}=6$。",
+     "textEn": "$k=\\dfrac{2(8)+1(2)}{2+1}=\\dfrac{18}{3}=6$."
+    },
+    {
+     "label": "求 h",
+     "labelEn": "For $h$",
+     "text": "$-1=\\dfrac{2(0)+1(h)}{2+1}\\Rightarrow -3=h$。",
+     "textEn": "$-1=\\dfrac{2(0)+1(h)}{2+1}\\Rightarrow -3=h$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$h+k=-3+6=\\boxed{3}$。",
+     "textEn": "$h+k=-3+6=\\boxed{3}$."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-01-22",
+   "page": 3,
+   "file": "2025-01-22-p03-1_5.webp",
+   "nq": "notes/q/ch01/2025-01-22-p03-1_5.webp",
+   "topicZh": "外分点 · 点在已知直线上",
+   "topicEn": "External division on a given line",
+   "zh": "点 $P(8,p)$ 外分点 $A$（$A$ 在直线 $x-y+2=0$ 上）与 $B(2,-3)$ 成比 $3:2$，求 $p$ 的值。",
+   "en": "Point $P(8,p)$ divides $A$ (where $A$ lies on the line $x-y+2=0$) and $B(2,-3)$ externally in the ratio $3:2$. Find the value of $p$.",
+   "hint": "$A$ 在直线上，就设 $A(x,x+2)$，只剩一个未知数；$B$ 是 $AP$ 的内分点（比 $2:1$），先由横坐标求出 $x$，再由纵坐标求 $p$。",
+   "hintEn": "Since $A$ lies on the line, write $A(x,x+2)$ so only $x$ is unknown. $B$ divides $AP$ internally in $2:1$: get $x$ from the $x$-coordinates, then $p$ from the $y$-coordinates.",
+   "sol": [
+    {
+     "label": "设点",
+     "labelEn": "Let A",
+     "text": "$x-y+2=0\\Rightarrow y=x+2$，设 $A(x,x+2)$。$P$ 在外侧，$B$ 内分 $AP$，$AB:BP=2:1$。",
+     "textEn": "$x-y+2=0\\Rightarrow y=x+2$, so let $A(x,x+2)$. With $P$ external, $B$ divides $AP$ internally in $AB:BP=2:1$."
+    },
+    {
+     "label": "求 x",
+     "labelEn": "For $x$",
+     "text": "$2=\\dfrac{1\\cdot8+2\\cdot x}{1+2}\\Rightarrow 6=8+2x\\Rightarrow x=-1$，即 $A(-1,1)$。",
+     "textEn": "$2=\\dfrac{1\\cdot8+2\\cdot x}{1+2}\\Rightarrow 6=8+2x\\Rightarrow x=-1$, so $A(-1,1)$."
+    },
+    {
+     "label": "求 p",
+     "labelEn": "For $p$",
+     "text": "$-3=\\dfrac{1\\cdot p+2\\cdot(1)}{1+2}\\Rightarrow -9=p+2\\Rightarrow p=-11$。",
+     "textEn": "$-3=\\dfrac{1\\cdot p+2\\cdot(1)}{1+2}\\Rightarrow -9=p+2\\Rightarrow p=-11$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{p=-11}$（此时 $P(8,-11)$）。",
+     "textEn": "$\\boxed{p=-11}$, giving $P(8,-11)$."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-01-22",
+   "page": 3,
+   "file": "2025-01-22-p03-1_6.webp",
+   "nq": "notes/q/ch01/2025-01-22-p03-1_6.webp",
+   "topicZh": "三边中点反求顶点",
+   "topicEn": "Vertices from side midpoints",
+   "zh": "已知 $L(-1,0)$、$M(3,7)$、$N(5,-2)$ 分别是 $\triangle ABC$ 的 $BC$、$CA$、$AB$ 的中点，求顶点 $A$、$B$、$C$ 的坐标。",
+   "en": "Given that $L(-1,0)$, $M(3,7)$ and $N(5,-2)$ are the midpoints of $BC$, $CA$ and $AB$ respectively, find the coordinates of $A$, $B$ and $C$.",
+   "hint": "每两个顶点相加等于中点两倍，得到三条方程；三式相加除以 2 就是 $x_A+x_B+x_C$，再逐条减回去。",
+   "hintEn": "Each pair of vertices sums to twice the midpoint, giving three equations; add them and halve to get $x_A+x_B+x_C$, then subtract one equation at a time.",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Equations",
+     "text": "$x_A+x_B=10$ ①，$x_B+x_C=-2$ ②，$x_A+x_C=6$ ③。",
+     "textEn": "$x_A+x_B=10$ (1), $x_B+x_C=-2$ (2), $x_A+x_C=6$ (3)."
+    },
+    {
+     "label": "求和",
+     "labelEn": "Sum",
+     "text": "①+②+③：$2(x_A+x_B+x_C)=14\\Rightarrow x_A+x_B+x_C=7$ ④。",
+     "textEn": "(1)+(2)+(3): $2(x_A+x_B+x_C)=14$, so $x_A+x_B+x_C=7$ (4)."
+    },
+    {
+     "label": "逐个求",
+     "labelEn": "Solve each",
+     "text": "④$-$①：$x_C=-3$；④$-$②：$x_A=9$；④$-$③：$x_B=1$。",
+     "textEn": "(4)$-$(1): $x_C=-3$; (4)$-$(2): $x_A=9$; (4)$-$(3): $x_B=1$."
+    },
+    {
+     "label": "纵坐标",
+     "labelEn": "y-coordinates",
+     "text": "同理 $y_A+y_B=-4$、$y_B+y_C=0$、$y_A+y_C=14$，相加得 $y_A+y_B+y_C=5$，于是 $y_A=10$、$y_B=-4$、$y_C=14$。",
+     "textEn": "Likewise $y_A+y_B=-4$, $y_B+y_C=0$, $y_A+y_C=14$; adding gives $y_A+y_B+y_C=5$, hence $y_A=10$, $y_B=-4$, $y_C=14$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{A(9,10),\\ B(1,-4),\\ C(-3,14)}$。",
+     "textEn": "$\\boxed{A(9,10),\\ B(1,-4),\\ C(-3,14)}$."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-01-22",
+   "page": 4,
+   "file": "2025-01-22-p04-1_7.webp",
+   "nq": "notes/q/ch01/2025-01-22-p04-1_7.webp",
+   "topicZh": "面积比转分点",
+   "topicEn": "Area ratio to a division point",
+   "zh": "已知 $A(3,5)$、$B(6,1)$、$C(-3,2)$ 是三角形的三个顶点，点 $D$ 在 $BC$ 上，且 $S_{\\triangle ABD}:S_{\\triangle ABC}=3:5$，求 $D$ 的坐标。",
+   "en": "Given $A(3,5)$, $B(6,1)$, $C(-3,2)$ are three vertices of a triangle, and the point $D$ lies on $BC$ with $S_{\\triangle ABD}:S_{\\triangle ABC}=3:5$, find the coordinates of $D$.",
+   "hint": "两个三角形同高（都是从 $A$ 落到 $BC$ 的高），面积比就是底边比：$S_{ABD}:S_{ABC}=BD:BC=3:5$，于是 $BD:DC=3:2$，用内分点公式。",
+   "hintEn": "Both triangles share the altitude from $A$ to $BC$, so the area ratio is the base ratio: $S_{ABD}:S_{ABC}=BD:BC=3:5$, hence $BD:DC=3:2$ and the internal division formula applies.",
+   "sol": [
+    {
+     "label": "转成线段比",
+     "labelEn": "Turn into a ratio",
+     "text": "$\\dfrac{1}{2}BD\\cdot h:\\dfrac{1}{2}BC\\cdot h=3:5\\Rightarrow BD:BC=3:5\\Rightarrow BD:DC=3:2$。",
+     "textEn": "$\\dfrac{1}{2}BD\\cdot h:\\dfrac{1}{2}BC\\cdot h=3:5\\Rightarrow BD:BC=3:5\\Rightarrow BD:DC=3:2$."
+    },
+    {
+     "label": "内分",
+     "labelEn": "Internal division",
+     "text": "$x=\\dfrac{3(-3)+2(6)}{3+2}=\\dfrac{3}{5}$，$y=\\dfrac{3(2)+2(1)}{3+2}=\\dfrac{8}{5}$。",
+     "textEn": "$x=\\dfrac{3(-3)+2(6)}{3+2}=\\dfrac{3}{5}$, $y=\\dfrac{3(2)+2(1)}{3+2}=\\dfrac{8}{5}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{D\\left(\\dfrac{3}{5},\\dfrac{8}{5}\\right)}$。",
+     "textEn": "$\\boxed{D\\left(\\dfrac{3}{5},\\dfrac{8}{5}\\right)}$."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-01-22",
+   "page": 4,
+   "file": "2025-01-22-p04-1_8.webp",
+   "nq": "notes/q/ch01/2025-01-22-p04-1_8.webp",
+   "topicZh": "梯形第三点 · 平行加长度",
+   "topicEn": "Trapezium vertex from parallel and length",
+   "zh": "梯形 $ABCD$ 的三个顶点为 $A(5,8)$、$B(-3,4)$、$C(-5,-6)$，且 $AB\\parallel CD$、$AB=4CD$。求 $D$ 的坐标。",
+   "en": "Given that three vertices of the trapezium $ABCD$ are $A(5,8)$, $B(-3,4)$, $C(-5,-6)$, and $AB\\parallel CD$ with $AB=4CD$, find the coordinates of $D$.",
+   "hint": "两个条件各出一条式子：平行给斜率相等（一条直线），长度给 $CD^2=\\frac{1}{16}AB^2$（一个二次式）。把直线式代进二次式会得到两解，两个都要检验位置。",
+   "hintEn": "Each condition gives one equation: parallel gives equal gradients (a linear relation), the length gives $CD^2=\\frac{1}{16}AB^2$ (a quadratic). Substituting the linear one into the quadratic yields two roots — check both positions.",
+   "sol": [
+    {
+     "label": "平行",
+     "labelEn": "Parallel",
+     "text": "$m_{AB}=\\dfrac{4-8}{-3-5}=\\dfrac{1}{2}$，设 $D(x,y)$，则 $\\dfrac{y+6}{x+5}=\\dfrac{1}{2}\\Rightarrow x=2y+7$ ①。",
+     "textEn": "$m_{AB}=\\dfrac{4-8}{-3-5}=\\dfrac{1}{2}$; with $D(x,y)$, $\\dfrac{y+6}{x+5}=\\dfrac{1}{2}$, so $x=2y+7$ (1)."
+    },
+    {
+     "label": "长度",
+     "labelEn": "Length",
+     "text": "$AB^2=8^2+4^2=80$，$AB=4CD\\Rightarrow 80=16[(x+5)^2+(y+6)^2]\\Rightarrow (x+5)^2+(y+6)^2=5$ ②。",
+     "textEn": "$AB^2=8^2+4^2=80$ and $AB=4CD$, so $80=16[(x+5)^2+(y+6)^2]$, i.e. $(x+5)^2+(y+6)^2=5$ (2)."
+    },
+    {
+     "label": "联立",
+     "labelEn": "Solve",
+     "text": "①代入②：$(2y+12)^2+(y+6)^2=5\\Rightarrow 5y^2+60y+175=0\\Rightarrow y^2+12y+35=0\\Rightarrow y=-5$ 或 $y=-7$，对应 $x=-3$ 或 $x=-7$。",
+     "textEn": "Put (1) into (2): $(2y+12)^2+(y+6)^2=5\\Rightarrow 5y^2+60y+175=0\\Rightarrow y^2+12y+35=0$, so $y=-5$ or $y=-7$, giving $x=-3$ or $x=-7$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{D(-3,-5)\\ \\text{或}\\ D(-7,-7)}$。两解都满足 $AB\\parallel CD$、$AB=4CD$，按题意取形似梯形的那个（$D(-3,-5)$）。",
+     "textEn": "$\\boxed{D(-3,-5)\\ \\text{or}\\ D(-7,-7)}$; both satisfy the two conditions, so take the one that closes a trapezium, $D(-3,-5)$."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-01-22",
+   "page": 4,
+   "file": "2025-01-22-p04-1_9.webp",
+   "nq": "notes/q/ch01/2025-01-22-p04-1_9.webp",
+   "topicZh": "四边形面积（鞋带公式）",
+   "topicEn": "Area of a quadrilateral",
+   "zh": "四边形 $ABCD$ 的顶点为 $A(-1,1)$、$B(3,-1)$、$C(5,2)$、$D(0,a)$，若面积为 $10.5$，求 $a$ 的值。",
+   "en": "The vertices of a quadrilateral $ABCD$ are $A(-1,1)$, $B(3,-1)$, $C(5,2)$ and $D(0,a)$. If the area of the quadrilateral is $10.5$, find the value of $a$.",
+   "hint": "按顶点顺序写两排做鞋带（下行右移一格再首尾相接），相减取绝对值再除以 $2$。绝对值会给出两个 $a$，再用图形位置筛掉不合理的那个。",
+   "hintEn": "Write the vertices in order twice (the second row shifted by one) and do the shoelace: subtract, take the modulus, halve. The modulus yields two values of $a$; reject the one that breaks the shape.",
+   "sol": [
+    {
+     "label": "鞋带",
+     "labelEn": "Shoelace",
+     "text": "面积 $=\\dfrac{1}{2}\\left|(-1)(-1)+3(2)+5a+0(1)-\\left[1(3)+(-1)(5)+2(0)+a(-1)\\right]\\right|=\\dfrac{1}{2}|6a+9|$。",
+     "textEn": "Area $=\\dfrac{1}{2}\\left|(-1)(-1)+3(2)+5a+0(1)-\\left[1(3)+(-1)(5)+2(0)+a(-1)\\right]\\right|=\\dfrac{1}{2}|6a+9|$."
+    },
+    {
+     "label": "解方程",
+     "labelEn": "Solve",
+     "text": "$\\dfrac{1}{2}|6a+9|=10.5\\Rightarrow |6a+9|=21\\Rightarrow 6a+9=21$ 或 $6a+9=-21$，得 $a=2$ 或 $a=-5$。",
+     "textEn": "$\\dfrac{1}{2}|6a+9|=10.5\\Rightarrow |6a+9|=21\\Rightarrow 6a+9=21$ or $6a+9=-21$, so $a=2$ or $a=-5$."
+    },
+    {
+     "label": "筛解",
+     "labelEn": "Choose",
+     "text": "$a=-5$ 时 $D(0,-5)$ 落得太低，四边形 $ABCD$ 的边会自交、不是题设的图形，原稿打叉舍去。",
+     "textEn": "With $a=-5$ the point $D(0,-5)$ sits too low and the sides of $ABCD$ cross, so it is not the quadrilateral described; the notes cross it out."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{a=2}$，即 $D(0,2)$。",
+     "textEn": "$\\boxed{a=2}$, i.e. $D(0,2)$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-01-22",
+   "page": 5,
+   "file": "2025-01-22-p05-2_1.webp",
+   "nq": "notes/q/ch01/2025-01-22-p05-2_1.webp",
+   "topicZh": "过点作垂线",
+   "topicEn": "Perpendicular through a point",
+   "zh": "求过点 $(-2,5)$ 且垂直于直线 $x-2y-7=0$ 的直线方程。",
+   "en": "Find the equation of the straight line that passes through $(-2,5)$ and is perpendicular to the line $x-2y-7=0$.",
+   "hint": "先把 $x-2y-7=0$ 化成斜截式读出 $m_1=\\frac12$，所求斜率取负倒数 $-2$，再用点斜式。",
+   "hintEn": "Put $x-2y-7=0$ into slope–intercept form to read $m_1=\\frac12$; the required gradient is the negative reciprocal $-2$, then use the point–gradient form.",
+   "sol": [
+    {
+     "label": "原斜率",
+     "labelEn": "Given gradient",
+     "text": "$x-2y-7=0\\Rightarrow y=\\dfrac{1}{2}x-\\dfrac{7}{2}$，$m_1=\\dfrac{1}{2}$。",
+     "textEn": "$x-2y-7=0\\Rightarrow y=\\dfrac{1}{2}x-\\dfrac{7}{2}$, so $m_1=\\dfrac{1}{2}$."
+    },
+    {
+     "label": "所求斜率",
+     "labelEn": "Required gradient",
+     "text": "$m_1m_2=-1\\Rightarrow \\dfrac{1}{2}m_2=-1\\Rightarrow m_2=-2$。",
+     "textEn": "$m_1m_2=-1\\Rightarrow \\dfrac{1}{2}m_2=-1\\Rightarrow m_2=-2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$y-5=-2(x+2)\\Rightarrow \\boxed{y=-2x+1}$（即 $2x+y-1=0$）。",
+     "textEn": "$y-5=-2(x+2)\\Rightarrow \\boxed{y=-2x+1}$, i.e. $2x+y-1=0$."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-01-22",
+   "page": 5,
+   "file": "2025-01-22-p05-2_2.webp",
+   "nq": "notes/q/ch01/2025-01-22-p05-2_2.webp",
+   "topicZh": "原点在段上 · 反求一端",
+   "topicEn": "Origin on a segment",
+   "zh": "原点 $O$ 在线段 $AB$ 上，且 $AO:OB=2:3$。若 $B(4,-1)$，求 $A$ 的坐标。",
+   "en": "Given that the origin $O$ lies on the line segment $AB$ and $AO:OB=2:3$, and the coordinates of $B$ are $(4,-1)$, find the coordinates of $A$.",
+   "hint": "$O$ 是 $AB$ 的内分点，比为 $2:3$，把 $O(0,0)$ 代进内分点公式，反解 $A$。",
+   "hintEn": "$O$ divides $AB$ internally in $2:3$; substitute $O(0,0)$ into the internal-division formula and solve for $A$.",
+   "sol": [
+    {
+     "label": "横坐标",
+     "labelEn": "x-coordinate",
+     "text": "$0=\\dfrac{2(4)+3x}{2+3}\\Rightarrow 8+3x=0\\Rightarrow x=-\\dfrac{8}{3}$。",
+     "textEn": "$0=\\dfrac{2(4)+3x}{2+3}\\Rightarrow 8+3x=0\\Rightarrow x=-\\dfrac{8}{3}$."
+    },
+    {
+     "label": "纵坐标",
+     "labelEn": "y-coordinate",
+     "text": "$0=\\dfrac{2(-1)+3y}{2+3}\\Rightarrow -2+3y=0\\Rightarrow y=\\dfrac{2}{3}$。",
+     "textEn": "$0=\\dfrac{2(-1)+3y}{2+3}\\Rightarrow -2+3y=0\\Rightarrow y=\\dfrac{2}{3}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{A\\left(-\\dfrac{8}{3},\\dfrac{2}{3}\\right)}$。",
+     "textEn": "$\\boxed{A\\left(-\\dfrac{8}{3},\\dfrac{2}{3}\\right)}$."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-02-01",
+   "page": 1,
+   "file": "2025-02-01-p01-2_3.webp",
+   "nq": "notes/q/ch01/2025-02-01-p01-2_3.webp",
+   "topicZh": "斜率 + 过点反求系数",
+   "topicEn": "Gradient and a point",
+   "zh": "已知直线 $ax+by=2$ 的斜率为 $-\\dfrac{1}{2}$，且经过点 $(-4,1)$，求 $a$ 的值。",
+   "en": "Given that the line $ax+by=2$ has gradient $-\\dfrac{1}{2}$ and passes through the point $(-4,1)$, find the value of $a$.",
+   "hint": "把 $ax+by=2$ 化成斜截式，斜率就是 $-\\dfrac{a}{b}$，与 $-\\dfrac12$ 对照得 $b=2a$；再把 $(-4,1)$ 代进原式，两条式子就够了。",
+   "hintEn": "Write $ax+by=2$ in slope–intercept form: the gradient is $-\\dfrac{a}{b}$, so $-\\dfrac{a}{b}=-\\dfrac{1}{2}$ gives $b=2a$. Then substitute $(-4,1)$ into the original equation.",
+   "sol": [
+    {
+     "label": "斜率条件",
+     "labelEn": "Gradient condition",
+     "text": "$by=-ax+2\\Rightarrow y=-\\dfrac{a}{b}x+\\dfrac{2}{b}$，故 $-\\dfrac{a}{b}=-\\dfrac{1}{2}\\Rightarrow b=2a$。",
+     "textEn": "$by=-ax+2\\Rightarrow y=-\\dfrac{a}{b}x+\\dfrac{2}{b}$, so $-\\dfrac{a}{b}=-\\dfrac{1}{2}$, i.e. $b=2a$."
+    },
+    {
+     "label": "过点条件",
+     "labelEn": "Point condition",
+     "text": "代入 $(-4,1)$：$-4a+b=2$。",
+     "textEn": "Substituting $(-4,1)$: $-4a+b=2$."
+    },
+    {
+     "label": "联立",
+     "labelEn": "Solve",
+     "text": "$-4a+2a=2\\Rightarrow -2a=2\\Rightarrow a=-1$，此时 $b=-2$。",
+     "textEn": "$-4a+2a=2\\Rightarrow -2a=2\\Rightarrow a=-1$, giving $b=-2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{a=-1}$（直线为 $-x-2y=2$，即 $x+2y+2=0$）。",
+     "textEn": "$\\boxed{a=-1}$, the line being $-x-2y=2$, i.e. $x+2y+2=0$."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-02-01",
+   "page": 1,
+   "file": "2025-02-01-p01-2_4.webp",
+   "nq": "notes/q/ch01/2025-02-01-p01-2_4.webp",
+   "topicZh": "垂足与三角形面积",
+   "topicEn": "Foot of a perpendicular and area",
+   "zh": "$\\triangle ABC$ 的顶点为 $A(-1,2)$、$B(3,1)$、$C(2,4)$，点 $D$ 在边 $BC$ 上，且 $AD\\perp BC$。(a) 求 $D$ 的坐标；(b) 求 $\\triangle ABC$ 的面积。",
+   "en": "Given the vertices of $\\triangle ABC$ are $A(-1,2)$, $B(3,1)$ and $C(2,4)$, and $D$ is a point on side $BC$ such that $AD$ is perpendicular to $BC$. (a) Find the coordinates of $D$. (b) Find the area of $\\triangle ABC$.",
+   "hint": "先求 $m_{BC}$，垂线斜率取负倒数得 $AD$，两直线联立就是垂足。面积可取 $\\frac12\\cdot BC\\cdot AD$，也可直接用鞋带公式。",
+   "hintEn": "Find $m_{BC}$, take the negative reciprocal for $AD$, and intersect the two lines to get the foot. For the area use $\\frac12\\cdot BC\\cdot AD$, or the shoelace formula directly.",
+   "sol": [
+    {
+     "label": "BC 与高",
+     "labelEn": "BC and the altitude",
+     "text": "$m_{BC}=\\dfrac{4-1}{2-3}=-3$，故 $BC:y=-3x+10$；$m_{AD}=\\dfrac{1}{3}$，$AD:y-2=\\dfrac13(x+1)$，即 $y=\\dfrac13x+\\dfrac73$。",
+     "textEn": "$m_{BC}=\\dfrac{4-1}{2-3}=-3$, so $BC:y=-3x+10$; $m_{AD}=\\dfrac{1}{3}$ and $AD:y-2=\\dfrac13(x+1)$, i.e. $y=\\dfrac13x+\\dfrac73$."
+    },
+    {
+     "label": "垂足",
+     "labelEn": "The foot",
+     "text": "$-3x+10=\\dfrac13x+\\dfrac73\\Rightarrow -9x+30=x+7\\Rightarrow x=\\dfrac{23}{10}$，$y=\\dfrac{31}{10}$。",
+     "textEn": "$-3x+10=\\dfrac13x+\\dfrac73\\Rightarrow -9x+30=x+7\\Rightarrow x=\\dfrac{23}{10}$, $y=\\dfrac{31}{10}$."
+    },
+    {
+     "label": "算面积",
+     "labelEn": "Area",
+     "text": "$BC=\\sqrt{1+9}=\\sqrt{10}$，$AD=\\dfrac{11\\sqrt{10}}{10}$，面积 $=\\dfrac12\\cdot\\sqrt{10}\\cdot\\dfrac{11\\sqrt{10}}{10}=\\dfrac{11}{2}$。（鞋带法同样得 $\\dfrac12|15-4|=\\dfrac{11}{2}$。）",
+     "textEn": "$BC=\\sqrt{1+9}=\\sqrt{10}$, $AD=\\dfrac{11\\sqrt{10}}{10}$, so area $=\\dfrac12\\cdot\\sqrt{10}\\cdot\\dfrac{11\\sqrt{10}}{10}=\\dfrac{11}{2}$; the shoelace gives $\\dfrac12|15-4|=\\dfrac{11}{2}$ as well."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{D\\left(\\dfrac{23}{10},\\dfrac{31}{10}\\right)}$，$\\boxed{\\text{面积}=\\dfrac{11}{2}}$。",
+     "textEn": "$\\boxed{D\\left(\\dfrac{23}{10},\\dfrac{31}{10}\\right)}$, $\\boxed{\\text{area}=\\dfrac{11}{2}}$."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-02-01",
+   "page": 1,
+   "file": "2025-02-01-p01-2_5.webp",
+   "nq": "notes/q/ch01/2025-02-01-p01-2_5.webp",
+   "topicZh": "平行线 + 平行四边形的第四点",
+   "topicEn": "Parallel line and the fourth vertex",
+   "zh": "已知 $A(1,0)$、$B(2,5)$、$C(3,3)$。(a) 求过 $A$ 且平行于 $BC$ 的直线方程。(b) 不计顶点顺序，求 (a) 中直线上所有使 $A$、$B$、$C$、$P$ 构成平行四边形的点 $P$。",
+   "en": "Given $A(1,0)$, $B(2,5)$, $C(3,3)$. (a) Find an equation of the line which is parallel to $BC$ and passes through $A$. (b) Ignoring the order of vertices, find all the point(s) on the line in (a) such that the points $A$, $B$, $C$ and $P$ form a parallelogram.",
+   "hint": "(a) 直接抄 $m_{BC}$。(b) $P$ 在这条线上就意味着 $AP\\parallel BC$，所以 $AP$ 只能当平行四边形的一对**对边**，于是 $AP=BC$；解 $AP^2=BC^2$ 得两点，两点都要报。",
+   "hintEn": "Part (a) copies $m_{BC}$. In (b), $P$ on this line already gives $AP\\parallel BC$, so $AP$ must be a pair of opposite sides and $AP=BC$; solve $AP^2=BC^2$ for two points and report both.",
+   "sol": [
+    {
+     "label": "(a) 平行线",
+     "labelEn": "(a) The parallel",
+     "text": "$m_{BC}=\\dfrac{3-5}{3-2}=-2$，故 $y-0=-2(x-1)$，即 $\\boxed{y=-2x+2}$。",
+     "textEn": "$m_{BC}=\\dfrac{3-5}{3-2}=-2$, so $y-0=-2(x-1)$, i.e. $\\boxed{y=-2x+2}$."
+    },
+    {
+     "label": "(b) 设点",
+     "labelEn": "(b) Set up",
+     "text": "设 $P(x,-2x+2)$，由 $AP=BC$ 得 $\\sqrt{(x-1)^2+(-2x+2)^2}=\\sqrt{(3-2)^2+(3-5)^2}=\\sqrt5$。",
+     "textEn": "Let $P(x,-2x+2)$; from $AP=BC$, $\\sqrt{(x-1)^2+(-2x+2)^2}=\\sqrt{(3-2)^2+(3-5)^2}=\\sqrt5$."
+    },
+    {
+     "label": "(b) 解方程",
+     "labelEn": "(b) Solve",
+     "text": "$x^2-2x+1+4x^2-8x+4=5\\Rightarrow 5x^2-10x=0\\Rightarrow 5x(x-2)=0\\Rightarrow x=0$ 或 $x=2$。",
+     "textEn": "$x^2-2x+1+4x^2-8x+4=5\\Rightarrow 5x^2-10x=0\\Rightarrow 5x(x-2)=0\\Rightarrow x=0$ or $x=2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{P(0,2)\\ \\text{或}\\ P(2,-2)}$；前者是 $A\\,P\\,B\\,C$，后者是 $A\\,P\\,C\\,B$，都满足“不计顺序”。",
+     "textEn": "$\\boxed{P(0,2)\\ \\text{or}\\ P(2,-2)}$: the first gives $A\\,P\\,B\\,C$, the second $A\\,P\\,C\\,B$."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-02-01",
+   "page": 2,
+   "file": "2025-02-01-p02-2_6.webp",
+   "files": [
+    "2025-02-01-p02-2_6.webp",
+    "2025-02-01-p02-2_6_2.webp"
+   ],
+   "nq": "notes/q/ch01/2025-02-01-p02-2_6.webp",
+   "topicZh": "不过第一象限 · 求参数范围",
+   "topicEn": "Missing the first quadrant",
+   "zh": "直线 $kx+3y+k+6=0$ 不经过第一象限，求 $k$ 的范围。",
+   "en": "The line $kx+3y+k+6=0$ does not pass through the first quadrant. Find the range of $k$.",
+   "hint": "化斜截式 $y=-\\dfrac{k}{3}x-\\dfrac{k+6}{3}$，看斜率 $m$ 与 $y$ 截距 $c$：只有「$m<0$ 且 $c<0$」或「$m=0$ 且 $c<0$」才完全不进第一象限。$m>0$ 时无论截距正负，往右走一定会进第一象限。",
+   "hintEn": "Write $y=-\\dfrac{k}{3}x-\\dfrac{k+6}{3}$ and look at $m$ and the $y$-intercept $c$: the line misses the first quadrant only when ($m<0$ and $c<0$) or ($m=0$ and $c<0$). With $m>0$ the line always reaches the first quadrant eventually.",
+   "sol": [
+    {
+     "label": "斜率与截距",
+     "labelEn": "Gradient and intercept",
+     "text": "$3y=-kx-(k+6)\\Rightarrow y=-\\dfrac{k}{3}x-\\dfrac{k+6}{3}$，$m=-\\dfrac{k}{3}$，$c=-\\dfrac{k+6}{3}$。",
+     "textEn": "$3y=-kx-(k+6)\\Rightarrow y=-\\dfrac{k}{3}x-\\dfrac{k+6}{3}$, so $m=-\\dfrac{k}{3}$, $c=-\\dfrac{k+6}{3}$."
+    },
+    {
+     "label": "条件",
+     "labelEn": "Conditions",
+     "text": "$-\\dfrac{k}{3}\\le 0\\Rightarrow k\\ge 0$；$-\\dfrac{k+6}{3}<0\\Rightarrow k+6>0\\Rightarrow k>-6$。两者取交。",
+     "textEn": "$-\\dfrac{k}{3}\\le 0\\Rightarrow k\\ge 0$, and $-\\dfrac{k+6}{3}<0\\Rightarrow k+6>0\\Rightarrow k>-6$; intersect the two."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{k\\ge 0}$。（$k=0$ 时直线为 $y=-2$，确实不过第一象限。）",
+     "textEn": "$\\boxed{k\\ge 0}$; when $k=0$ the line is $y=-2$, which indeed misses the first quadrant."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写 $k>0$，漏了 $m=0$ 的情形；原稿另一分支「$m>0$ 且 $c>0\\Rightarrow k<-6$」不成立——取 $k=-7$ 得 $y=\\dfrac{7x+1}{3}$，明显经过第一象限。",
+     "textEn": "The notes give $k>0$, missing the case $m=0$; the notes' other branch ($m>0$, $c>0\\Rightarrow k<-6$) fails — take $k=-7$: $y=\\dfrac{7x+1}{3}$, which clearly enters the first quadrant."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-02-01",
+   "page": 2,
+   "file": "2025-02-01-p02-2_7.webp",
+   "nq": "notes/q/ch01/2025-02-01-p02-2_7.webp",
+   "topicZh": "垂足与线段比",
+   "topicEn": "Foot of a perpendicular and a ratio",
+   "zh": "已知三点 $A(4,6)$、$B(-3,5)$、$C(9,-4)$。$P$ 是 $A$ 到 $BC$ 的垂足，求 $P$ 的坐标及 $BP:PC$。",
+   "en": "Given three points $A(4,6)$, $B(-3,5)$, $C(9,-4)$. The point $P$ is the foot of the perpendicular from $A$ to $BC$. Find the coordinates of $P$ and the ratio $BP:PC$.",
+   "hint": "两条直线：$BC$ 用两点式，$AP$ 用负倒斜率过 $A$，联立得 $P$。比值不用量距离，直接看 $BP$ 与 $PC$ 的坐标差是否成倍数。",
+   "hintEn": "Two lines: $BC$ from the two points, $AP$ through $A$ with the negative reciprocal gradient; intersect for $P$. For the ratio, don't measure lengths — compare the components of $BP$ and $PC$.",
+   "sol": [
+    {
+     "label": "BC 与 AP",
+     "labelEn": "BC and AP",
+     "text": "$m_{BC}=\\dfrac{-4-5}{9+3}=-\\dfrac34$，$BC:y-5=-\\dfrac34(x+3)$，即 $y=-\\dfrac34x+\\dfrac{11}{4}$；$m_{AP}=\\dfrac43$，$AP:y-6=\\dfrac43(x-4)$，即 $y=\\dfrac43x+\\dfrac23$。",
+     "textEn": "$m_{BC}=\\dfrac{-4-5}{9+3}=-\\dfrac34$, $BC:y-5=-\\dfrac34(x+3)$, i.e. $y=-\\dfrac34x+\\dfrac{11}{4}$; $m_{AP}=\\dfrac43$, $AP:y-6=\\dfrac43(x-4)$, i.e. $y=\\dfrac43x+\\dfrac23$."
+    },
+    {
+     "label": "求交点",
+     "labelEn": "Intersect",
+     "text": "$-\\dfrac34x+\\dfrac{11}{4}=\\dfrac43x+\\dfrac23$，乘 $12$：$-9x+33=16x+8\\Rightarrow 25x=25\\Rightarrow x=1$，$y=2$。",
+     "textEn": "$-\\dfrac34x+\\dfrac{11}{4}=\\dfrac43x+\\dfrac23$; multiply by $12$: $-9x+33=16x+8\\Rightarrow 25x=25\\Rightarrow x=1$, $y=2$."
+    },
+    {
+     "label": "比值",
+     "labelEn": "Ratio",
+     "text": "$\\overrightarrow{BP}=(4,-3)$，$\\overrightarrow{PC}=(8,-6)=2\\overrightarrow{BP}$，故 $BP:PC=1:2$。",
+     "textEn": "$\\overrightarrow{BP}=(4,-3)$ and $\\overrightarrow{PC}=(8,-6)=2\\overrightarrow{BP}$, so $BP:PC=1:2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{P(1,2)}$，$\\boxed{BP:PC=1:2}$。",
+     "textEn": "$\\boxed{P(1,2)}$, $\\boxed{BP:PC=1:2}$."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-02-01",
+   "page": 3,
+   "file": "2025-02-01-p03-2_8.webp",
+   "nq": "notes/q/ch01/2025-02-01-p03-2_8.webp",
+   "topicZh": "风筝形 · 对角线互垂",
+   "topicEn": "Kite: perpendicular diagonals",
+   "zh": "如图，风筝形 $ABCD$ 中 $B$ 在 $x$ 轴上，$M$ 是 $AC$ 的中点且 $M$ 在对角线 $BD$ 上。已知 $A(6,1)$、$C(1,3)$，且 $2BD=7BM$。(a) 求 $BD$ 的方程；(b) 求 $D$ 的坐标。",
+   "en": "As shown in a kite $ABCD$, $B$ lies on the $x$-axis and $M$ is the midpoint of $AC$ lying on the diagonal $BD$. Given that $A(6,1)$, $C(1,3)$ and $2BD=7BM$. (a) Find the equation of $BD$. (b) Find the coordinates of $D$.",
+   "hint": "风筝形的两条对角线互相垂直：$m_{BD}=-\\dfrac{1}{m_{AC}}$，再代入中点 $M$。$2BD=7BM$ 说明 $BD:BM=7:2$，把 $B$、$M$、$D$ 的共线关系写成内分比 $BM:MD=2:5$，用分点公式反求 $D$。",
+   "hintEn": "The diagonals of a kite are perpendicular, so $m_{BD}=-\\dfrac{1}{m_{AC}}$ through the midpoint $M$. From $2BD=7BM$, $BD:BM=7:2$; since $B$, $M$, $D$ are collinear this is $BM:MD=2:5$, and the division formula gives $D$.",
+   "sol": [
+    {
+     "label": "中点 M",
+     "labelEn": "Midpoint M",
+     "text": "$M\\left(\\dfrac{1+6}{2},\\dfrac{3+1}{2}\\right)=M\\left(\\dfrac72,2\\right)$。",
+     "textEn": "$M\\left(\\dfrac{1+6}{2},\\dfrac{3+1}{2}\\right)=M\\left(\\dfrac72,2\\right)$."
+    },
+    {
+     "label": "(a) BD",
+     "labelEn": "(a) BD",
+     "text": "$m_{AC}=\\dfrac{3-1}{1-6}=-\\dfrac25$，$m_{BD}=\\dfrac52$，故 $y-2=\\dfrac52\\left(x-\\dfrac72\\right)$，即 $\\boxed{10x-4y-27=0}$。",
+     "textEn": "$m_{AC}=\\dfrac{3-1}{1-6}=-\\dfrac25$, so $m_{BD}=\\dfrac52$ and $y-2=\\dfrac52\\left(x-\\dfrac72\\right)$, i.e. $\\boxed{10x-4y-27=0}$."
+    },
+    {
+     "label": "(b) 先求 B",
+     "labelEn": "(b) Find B",
+     "text": "$B(a,0)$ 在 $BD$ 上：$0=\\dfrac52a-\\dfrac{27}{4}\\Rightarrow a=\\dfrac{27}{10}$，$B\\left(\\dfrac{27}{10},0\\right)$。",
+     "textEn": "$B(a,0)$ on $BD$: $0=\\dfrac52a-\\dfrac{27}{4}$, so $a=\\dfrac{27}{10}$ and $B\\left(\\dfrac{27}{10},0\\right)$."
+    },
+    {
+     "label": "(b) 求 D",
+     "labelEn": "(b) Find D",
+     "text": "$BD:BM=7:2\\Rightarrow BM:MD=2:5$，$M$ 内分 $BD$：$\\dfrac72=\\dfrac{5\\cdot\\frac{27}{10}+2x_D}{7}\\Rightarrow x_D=\\dfrac{11}{2}$；$2=\\dfrac{2y_D+0}{7}\\Rightarrow y_D=7$。",
+     "textEn": "$BD:BM=7:2\\Rightarrow BM:MD=2:5$ and $M$ divides $BD$: $\\dfrac72=\\dfrac{5\\cdot\\frac{27}{10}+2x_D}{7}\\Rightarrow x_D=\\dfrac{11}{2}$, and $2=\\dfrac{2y_D}{7}\\Rightarrow y_D=7$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{BD:\\ 10x-4y-27=0}$，$\\boxed{D\\left(\\dfrac{11}{2},7\\right)}$（此时 $B\\left(\\dfrac{27}{10},0\\right)$）。",
+     "textEn": "$\\boxed{BD:\\ 10x-4y-27=0}$, $\\boxed{D\\left(\\dfrac{11}{2},7\\right)}$ with $B\\left(\\dfrac{27}{10},0\\right)$."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-02-01",
+   "page": 3,
+   "file": "2025-02-01-p03-2_9.webp",
+   "nq": "notes/q/ch01/2025-02-01-p03-2_9.webp",
+   "topicZh": "垂直条件求关系式",
+   "topicEn": "Perpendicularity giving a relation",
+   "zh": "已知两点 $P(1,-2)$、$Q(b,c)$。$P$ 在斜率为 $\\dfrac12$ 的直线 $l$ 上，且 $l\\perp PQ$，求 $b$ 与 $c$ 的关系。",
+   "en": "Given two points $P(1,-2)$ and $Q(b,c)$. $P$ lies on a line $l$ with gradient $\\dfrac{1}{2}$. If $l$ is perpendicular to $PQ$, find the relation between $b$ and $c$.",
+   "hint": "只要一个条件：$m_{PQ}\\cdot m_l=-1$。把 $m_{PQ}=\\dfrac{c+2}{b-1}$ 代进去整理，注意 $b\\ne1$。",
+   "hintEn": "One condition suffices: $m_{PQ}\\cdot m_l=-1$. Substitute $m_{PQ}=\\dfrac{c+2}{b-1}$ and simplify, noting $b\\ne1$.",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$m_{PQ}=\\dfrac{c-(-2)}{b-1}=\\dfrac{c+2}{b-1}$，$\\dfrac{c+2}{b-1}\\cdot\\dfrac12=-1$。",
+     "textEn": "$m_{PQ}=\\dfrac{c-(-2)}{b-1}=\\dfrac{c+2}{b-1}$ and $\\dfrac{c+2}{b-1}\\cdot\\dfrac12=-1$."
+    },
+    {
+     "label": "整理",
+     "labelEn": "Simplify",
+     "text": "$\\dfrac{c+2}{b-1}=-2\\Rightarrow c+2=-2b+2\\Rightarrow c=-2b$。",
+     "textEn": "$\\dfrac{c+2}{b-1}=-2\\Rightarrow c+2=-2b+2\\Rightarrow c=-2b$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{c=-2b}$（$b\\ne1$）。",
+     "textEn": "$\\boxed{c=-2b}$, with $b\\ne1$."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-02-01",
+   "page": 3,
+   "file": "2025-02-01-p03-3_1.webp",
+   "nq": "notes/q/ch01/2025-02-01-p03-3_1.webp",
+   "topicZh": "交点在 y 轴正半轴",
+   "topicEn": "Intersection on the positive y-axis",
+   "zh": "已知直线 $2kx+(k+1)y-6=0$ 与 $(2k-1)x-y+3k=0$ 相交于 $y$ 轴正半轴上一点，求 $k$。",
+   "en": "Given that $2kx+(k+1)y-6=0$ and $(2k-1)x-y+3k=0$ intersect at a point on the positive $y$-axis, find $k$.",
+   "hint": "交点设为 $(0,b)$，$b>0$。两条直线各代一次 $x=0$：一条给出 $b$ 与 $k$ 的关系，另一条给出 $(k+1)b=6$，消去 $b$ 得 $k$ 的二次方程，最后用 $b>0$ 筛根。",
+   "hintEn": "Let the intersection be $(0,b)$ with $b>0$. Setting $x=0$ in each line gives a relation between $b$ and $k$, and $(k+1)b=6$; eliminating $b$ leaves a quadratic in $k$, then use $b>0$ to choose.",
+   "sol": [
+    {
+     "label": "代 x=0",
+     "labelEn": "Put x=0",
+     "text": "第一条：$(k+1)b-6=0$ ①；第二条：$-b+3k=0\\Rightarrow b=3k$ ②。",
+     "textEn": "First line: $(k+1)b-6=0$ (1); second: $-b+3k=0\\Rightarrow b=3k$ (2)."
+    },
+    {
+     "label": "消 b",
+     "labelEn": "Eliminate b",
+     "text": "②代入①：$(k+1)(3k)-6=0\\Rightarrow 3k^2+3k-6=0\\Rightarrow k^2+k-2=0\\Rightarrow (k+2)(k-1)=0$，$k=-2$ 或 $k=1$。",
+     "textEn": "Put (2) into (1): $(k+1)(3k)-6=0\\Rightarrow 3k^2+3k-6=0\\Rightarrow k^2+k-2=0\\Rightarrow (k+2)(k-1)=0$, so $k=-2$ or $k=1$."
+    },
+    {
+     "label": "筛根",
+     "labelEn": "Choose",
+     "text": "$k=-2$ 时 $b=-6<0$，落在 $y$ 轴负半轴，舍去；$k=1$ 时 $b=3>0$。",
+     "textEn": "$k=-2$ gives $b=-6<0$ (negative $y$-axis) and is rejected; $k=1$ gives $b=3>0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{k=1}$，交点为 $(0,3)$。",
+     "textEn": "$\\boxed{k=1}$, the intersection being $(0,3)$."
+    }
+   ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-02-01",
+   "page": 4,
+   "file": "2025-02-01-p04-1_1.webp",
+   "nq": "notes/q/ch01/2025-02-01-p04-1_1.webp",
+   "topicZh": "等腰直角三角形求第三点",
+   "topicEn": "Isosceles right triangle vertex",
+   "zh": "已知 $\\triangle OAB$ 是直角三角形，$|OA|=|AB|$，$A(3,2)$，$O$ 为原点，求 $B$ 的坐标。",
+   "en": "Given that $\\triangle OAB$ is a right triangle with $|OA|=|AB|$ and $A(3,2)$, $O$ being the origin, find the coordinates of point $B$.",
+   "hint": "等腰直角三角形里相等的两腰是 $OA$、$AB$，直角在 $A$。所以 $AB\\perp OA$：先取 $m_{AB}=-\\dfrac{1}{m_{OA}}$ 写出 $AB$ 的方程，再用 $AB=OA$ 列一个二次方程，得到两个解。",
+   "hintEn": "The equal legs are $OA$ and $AB$, so the right angle is at $A$: $AB\\perp OA$. Write $AB$ with $m_{AB}=-\\dfrac{1}{m_{OA}}$, then impose $AB=OA$ — a quadratic with two roots.",
+   "sol": [
+    {
+     "label": "AB 的方程",
+     "labelEn": "Line AB",
+     "text": "$m_{OA}=\\dfrac{2}{3}$，$m_{AB}=-\\dfrac32$，$AB:y-2=-\\dfrac32(x-3)$，即 $y=-\\dfrac32x+\\dfrac{13}{2}$。",
+     "textEn": "$m_{OA}=\\dfrac{2}{3}$, $m_{AB}=-\\dfrac32$, so $AB:y-2=-\\dfrac32(x-3)$, i.e. $y=-\\dfrac32x+\\dfrac{13}{2}$."
+    },
+    {
+     "label": "长度相等",
+     "labelEn": "Equal lengths",
+     "text": "设 $B\\left(x,-\\dfrac32x+\\dfrac{13}{2}\\right)$，$OA^2=13$，$AB^2=(x-3)^2+\\left(-\\dfrac32x+\\dfrac92\\right)^2$，令其等于 $13$：$13x^2-78x+65=0\\Rightarrow x^2-6x+5=0$。",
+     "textEn": "Let $B\\left(x,-\\dfrac32x+\\dfrac{13}{2}\\right)$; $OA^2=13$ and $AB^2=(x-3)^2+\\left(-\\dfrac32x+\\dfrac92\\right)^2$; setting it equal to $13$: $13x^2-78x+65=0\\Rightarrow x^2-6x+5=0$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$(x-1)(x-5)=0\\Rightarrow x=1$ 或 $x=5$，对应 $y=5$ 或 $y=-1$。",
+     "textEn": "$(x-1)(x-5)=0\\Rightarrow x=1$ or $x=5$, giving $y=5$ or $y=-1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{B(1,5)\\ \\text{或}\\ B(5,-1)}$（两点分居 $OA$ 两侧，图上取 $B(1,5)$ 那个）。",
+     "textEn": "$\\boxed{B(1,5)\\ \\text{or}\\ B(5,-1)}$; the figure shows the $B(1,5)$ position."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-02-01",
+   "page": 4,
+   "file": "2025-02-01-p04-1_2.webp",
+   "nq": "notes/q/ch01/2025-02-01-p04-1_2.webp",
+   "topicZh": "等面积 + 直角求点",
+   "topicEn": "Equal areas with a right angle",
+   "zh": "已知 $A(-2,2)$、$B(3,7)$、$C(4,0)$ 为三角形的三个顶点，且 $S_{\\triangle ACD}=S_{\\triangle ABC}$，$\\angle ACD=90^\\circ$，求 $D$ 的坐标。",
+   "en": "Given $A(-2,2)$, $B(3,7)$, $C(4,0)$ are three vertices of a triangle, and $S_{\\triangle ACD}=S_{\\triangle ABC}$ with $\\angle ACD=90^\\circ$, find the coordinates of point $D$.",
+   "hint": "直角在 $C$：由 $m_{AC}$ 取负倒数得 $CD$ 的斜率，$D$ 就是这条线上一点。再用鞋带公式把 $S_{\\triangle ACD}$ 写成 $x$ 的式子，令它等于 $S_{\\triangle ABC}=20$。绝对值给出两解。",
+   "hintEn": "The right angle is at $C$: take the negative reciprocal of $m_{AC}$ for $CD$, so $D$ lies on that line. Use the shoelace formula to express $S_{\\triangle ACD}$ in terms of $x$ and set it equal to $S_{\\triangle ABC}=20$; the modulus gives two roots.",
+   "sol": [
+    {
+     "label": "ABC 的面积",
+     "labelEn": "Area of ABC",
+     "text": "鞋带：$S_{\\triangle ABC}=\\dfrac12\\left|(-14+0+8)-(6+28+0)\\right|=\\dfrac12|-6-34|=20$。",
+     "textEn": "Shoelace: $S_{\\triangle ABC}=\\dfrac12\\left|(-14+0+8)-(6+28+0)\\right|=\\dfrac12|-6-34|=20$."
+    },
+    {
+     "label": "CD 的方程",
+     "labelEn": "Line CD",
+     "text": "$m_{AC}=\\dfrac{0-2}{4+2}=-\\dfrac13$，$m_{CD}=3$，$CD:y-0=3(x-4)$，即 $y=3x-12$，设 $D(x,3x-12)$。",
+     "textEn": "$m_{AC}=\\dfrac{0-2}{4+2}=-\\dfrac13$, $m_{CD}=3$, so $CD:y=3(x-4)$, i.e. $y=3x-12$, and $D(x,3x-12)$."
+    },
+    {
+     "label": "等面积",
+     "labelEn": "Equal areas",
+     "text": "$S_{\\triangle ACD}=\\dfrac12\\left|(0+4(3x-12)+2x)-(8+0-2(3x-12))\\right|=\\dfrac12|20x-80|=20$。",
+     "textEn": "$S_{\\triangle ACD}=\\dfrac12\\left|(0+4(3x-12)+2x)-(8+0-2(3x-12))\\right|=\\dfrac12|20x-80|=20$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$|20x-80|=40\\Rightarrow 20x=120$ 或 $20x=40\\Rightarrow x=6$ 或 $x=2$，$y=6$ 或 $y=-6$。",
+     "textEn": "$|20x-80|=40\\Rightarrow 20x=120$ or $20x=40\\Rightarrow x=6$ or $x=2$, giving $y=6$ or $y=-6$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{D(6,6)\\ \\text{或}\\ D(2,-6)}$。（原稿把第二解写成 $(2,-18)$，是解方程组时的笔误，代回 $y=3x-12$ 应为 $-6$。）",
+     "textEn": "$\\boxed{D(6,6)\\ \\text{or}\\ D(2,-6)}$; the notes record $(2,-18)$ for the second root, a slip — substituting back into $y=3x-12$ gives $-6$."
+    }
+   ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-02-01",
+   "page": 4,
+   "file": "2025-02-01-p04-3_2.webp",
+   "nq": "notes/q/ch01/2025-02-01-p04-3_2.webp",
+   "topicZh": "点线距反求常数",
+   "topicEn": "Distance from a point to a line",
+   "zh": "已知点 $(2,1)$ 到直线 $3x-4y=c$ 的距离为 $5$，求 $c$ 的值。",
+   "en": "Given that the distance from the point $(2,1)$ to the line $3x-4y=c$ is $5$, find the value of $c$.",
+   "hint": "先把直线写成 $3x-4y-c=0$，再套点线距公式，分母是 $\\sqrt{3^2+(-4)^2}=5$，绝对值方程会给出两个 $c$。",
+   "hintEn": "Write the line as $3x-4y-c=0$ and apply the point–line distance formula; the denominator is $\\sqrt{3^2+(-4)^2}=5$, and the modulus equation yields two values of $c$.",
+   "sol": [
+    {
+     "label": "套公式",
+     "labelEn": "Apply the formula",
+     "text": "$5=\\dfrac{|3(2)-4(1)-c|}{\\sqrt{3^2+(-4)^2}}=\\dfrac{|2-c|}{5}\\Rightarrow |2-c|=25$。",
+     "textEn": "$5=\\dfrac{|3(2)-4(1)-c|}{\\sqrt{3^2+(-4)^2}}=\\dfrac{|2-c|}{5}$, so $|2-c|=25$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$2-c=25\\Rightarrow c=-23$；或 $2-c=-25\\Rightarrow c=27$。",
+     "textEn": "$2-c=25\\Rightarrow c=-23$, or $2-c=-25\\Rightarrow c=27$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{c=-23\\ \\text{或}\\ c=27}$。",
+     "textEn": "$\\boxed{c=-23\\ \\text{or}\\ c=27}$."
+    }
+   ]
+  },
+  {
+   "no": "14",
+   "date": "2026-08-26",
+   "page": 1,
+   "file": "2026-08-26-p01-14.webp",
+   "nq": "notes/q/ch01/2026-08-26-p01-14.webp",
+   "topicZh": "三点共线与定比",
+   "topicEn": "Collinear points and a ratio",
+   "zh": "已知三点 $P(1,2)$、$Q(4,5)$、$R(h,8)$ 共线，且点 $Q$ 在点 $P$ 与 $R$ 之间。(a) 求 $h$；(b) 求 $PQ:PR$。",
+   "en": "Given that points $P(1,2)$, $Q(4,5)$ and $R(h,8)$ are collinear and $Q$ lies between $P$ and $R$. (a) Find $h$. (b) Find the ratio $PQ:PR$.",
+   "hint": "共线最省事的写法是「$\\overrightarrow{PQ}$ 是 $\\overrightarrow{PR}$ 的倍数」：$\\overrightarrow{PQ}=(3,3)$、$\\overrightarrow{PR}=(h-1,6)$，比较 $y$ 分量先定倍数，再回代求 $h$。那个倍数本身就是长度比。",
+   "hintEn": "For collinearity, write $\\overrightarrow{PQ}$ as a multiple of $\\overrightarrow{PR}$: $\\overrightarrow{PQ}=(3,3)$, $\\overrightarrow{PR}=(h-1,6)$; the $y$-components fix the multiplier, then substitute back for $h$. That multiplier is the length ratio.",
+   "sol": [
+    {
+     "label": "向量",
+     "labelEn": "Vectors",
+     "text": "$\\overrightarrow{PQ}=(3,3)$，$\\overrightarrow{PR}=(h-1,6)$。",
+     "textEn": "$\\overrightarrow{PQ}=(3,3)$, $\\overrightarrow{PR}=(h-1,6)$."
+    },
+    {
+     "label": "共线",
+     "labelEn": "Collinear",
+     "text": "$\\overrightarrow{PQ}=k\\overrightarrow{PR}$：$3=6k\\Rightarrow k=\\dfrac12$，再由 $3=\\dfrac12(h-1)\\Rightarrow h=7$。",
+     "textEn": "$\\overrightarrow{PQ}=k\\overrightarrow{PR}$: $3=6k\\Rightarrow k=\\dfrac12$, then $3=\\dfrac12(h-1)\\Rightarrow h=7$."
+    },
+    {
+     "label": "比值",
+     "labelEn": "Ratio",
+     "text": "$|PQ|=\\sqrt{18}=3\\sqrt2$，$|PR|=\\sqrt{36+36}=6\\sqrt2$，故 $PQ:PR=3\\sqrt2:6\\sqrt2=1:2$（与 $k=\\dfrac12$ 一致）。",
+     "textEn": "$|PQ|=\\sqrt{18}=3\\sqrt2$, $|PR|=\\sqrt{36+36}=6\\sqrt2$, so $PQ:PR=3\\sqrt2:6\\sqrt2=1:2$, consistent with $k=\\dfrac12$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{h=7}$，$\\boxed{PQ:PR=1:2}$。",
+     "textEn": "$\\boxed{h=7}$, $\\boxed{PQ:PR=1:2}$."
+    }
+   ]
+  },
+  {
+   "no": "15",
+   "date": "2026-08-26",
+   "page": 1,
+   "file": "2026-08-26-p01-15.webp",
+   "nq": "notes/q/ch01/2026-08-26-p01-15.webp",
+   "topicZh": "内分点反求端点",
+   "topicEn": "Internal division reversed",
+   "zh": "已知点 $A(3,4)$、$B(h,k)$，点 $P(5,6)$ 内分线段 $AB$ 成 $2:3$，求 $h$ 与 $k$。",
+   "en": "Given points $A(3,4)$, $B(h,k)$, and point $P(5,6)$ divides segment $AB$ internally in the ratio $2:3$, find the values of $h$ and $k$.",
+   "hint": "$P$ 靠近 $A$（$AP:PB=2:3$），所以远端的 $A$ 拿大权重 $3$、近端的 $B$ 拿 $2$：$P=\\dfrac{3A+2B}{5}$，两个分量各解一次。",
+   "hintEn": "$P$ is closer to $A$ ($AP:PB=2:3$), so the far end $A$ takes the larger weight $3$ and $B$ takes $2$: $P=\\dfrac{3A+2B}{5}$; solve each component.",
+   "sol": [
+    {
+     "label": "公式",
+     "labelEn": "Formula",
+     "text": "$AP:PB=2:3\\Rightarrow P=\\dfrac{3\\overrightarrow{OA}+2\\overrightarrow{OB}}{2+3}$。",
+     "textEn": "$AP:PB=2:3\\Rightarrow P=\\dfrac{3\\overrightarrow{OA}+2\\overrightarrow{OB}}{2+3}$."
+    },
+    {
+     "label": "横坐标",
+     "labelEn": "x-coordinate",
+     "text": "$5=\\dfrac{3(3)+2h}{5}\\Rightarrow 25=9+2h\\Rightarrow h=8$。",
+     "textEn": "$5=\\dfrac{3(3)+2h}{5}\\Rightarrow 25=9+2h\\Rightarrow h=8$."
+    },
+    {
+     "label": "纵坐标",
+     "labelEn": "y-coordinate",
+     "text": "$6=\\dfrac{3(4)+2k}{5}\\Rightarrow 30=12+2k\\Rightarrow k=9$。",
+     "textEn": "$6=\\dfrac{3(4)+2k}{5}\\Rightarrow 30=12+2k\\Rightarrow k=9$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{h=8,\\ k=9}$，即 $B(8,9)$。",
+     "textEn": "$\\boxed{h=8,\\ k=9}$, i.e. $B(8,9)$."
+    }
+   ]
+  },
+  {
+   "no": "16",
+   "date": "2026-08-26",
+   "page": 1,
+   "file": "2026-08-26-p01-16.webp",
+   "files": [
+    "2026-08-26-p01-16.webp"
+   ],
+   "nq": "notes/q/ch01/2026-08-26-p01-16.webp",
+   "topicZh": "平行四边形 + 两条内分",
+   "topicEn": "Parallelogram with two division points",
+   "zh": "已知平行四边形 $ABCD$ 的顶点为 $A(1,2)$、$B(4,6)$、$C(h,k)$、$D(3,1)$。点 $E$ 在线段 $AC$ 上且 $AE:EC=2:1$，点 $F$ 在线段 $BD$ 上且 $BF:FD=1:2$，求 $h$、$k$ 以及 $E$、$F$ 的坐标。",
+   "en": "Given the vertices $A(1,2)$, $B(4,6)$, $C(h,k)$, $D(3,1)$ of a parallelogram $ABCD$. Point $E$ lies on segment $AC$ with $AE:EC=2:1$, and point $F$ lies on segment $BD$ with $BF:FD=1:2$. Find $h$, $k$ and the coordinates of $E$ and $F$.",
+   "hint": "平行四边形的两条对角线 $AC$、$BD$ 互相平分——中点重合，这是求 $h$、$k$ 的钥匙。然后两条线段各用一次内分公式，注意权重方向（离哪个端点近，哪个端点权重小）。",
+   "hintEn": "The diagonals $AC$ and $BD$ of a parallelogram bisect each other, so their midpoints coincide — that gives $h$ and $k$. Then apply the internal-division formula twice, minding which end gets the smaller weight.",
+   "sol": [
+    {
+     "label": "对角线中点",
+     "labelEn": "Common midpoint",
+     "text": "$\\dfrac{x_A+x_C}{2}=\\dfrac{x_B+x_D}{2}$：$\\dfrac{1+h}{2}=\\dfrac{4+3}{2}\\Rightarrow h=6$；$\\dfrac{2+k}{2}=\\dfrac{6+1}{2}\\Rightarrow k=5$。",
+     "textEn": "$\\dfrac{x_A+x_C}{2}=\\dfrac{x_B+x_D}{2}$: $\\dfrac{1+h}{2}=\\dfrac{4+3}{2}\\Rightarrow h=6$; $\\dfrac{2+k}{2}=\\dfrac{6+1}{2}\\Rightarrow k=5$."
+    },
+    {
+     "label": "E",
+     "labelEn": "E",
+     "text": "$AE:EC=2:1\\Rightarrow E=\\dfrac{1\\cdot A+2\\cdot C}{3}=\\left(\\dfrac{1+12}{3},\\dfrac{2+10}{3}\\right)=\\left(\\dfrac{13}{3},4\\right)$。",
+     "textEn": "$AE:EC=2:1\\Rightarrow E=\\dfrac{1\\cdot A+2\\cdot C}{3}=\\left(\\dfrac{1+12}{3},\\dfrac{2+10}{3}\\right)=\\left(\\dfrac{13}{3},4\\right)$."
+    },
+    {
+     "label": "F",
+     "labelEn": "F",
+     "text": "$BF:FD=1:2\\Rightarrow F=\\dfrac{2\\cdot B+1\\cdot D}{3}=\\left(\\dfrac{8+3}{3},\\dfrac{12+1}{3}\\right)=\\left(\\dfrac{11}{3},\\dfrac{13}{3}\\right)$。",
+     "textEn": "$BF:FD=1:2\\Rightarrow F=\\dfrac{2\\cdot B+1\\cdot D}{3}=\\left(\\dfrac{8+3}{3},\\dfrac{12+1}{3}\\right)=\\left(\\dfrac{11}{3},\\dfrac{13}{3}\\right)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{h=6,\\ k=5}$，$\\boxed{E\\left(\\dfrac{13}{3},4\\right)}$，$\\boxed{F\\left(\\dfrac{11}{3},\\dfrac{13}{3}\\right)}$。",
+     "textEn": "$\\boxed{h=6,\\ k=5}$, $\\boxed{E\\left(\\dfrac{13}{3},4\\right)}$, $\\boxed{F\\left(\\dfrac{11}{3},\\dfrac{13}{3}\\right)}$."
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "no": "1.5",
+   "date": "2025-03-05",
+   "page": 1,
+   "file": "2025-03-05-p01-1_5.webp",
+   "nq": "notes/q/ch03/2025-03-05-p01-1_5.webp",
+   "topicZh": "余式定理定两个系数",
+   "topicEn": "Two conditions, two unknowns",
+   "zh": "已知多项式 $ax^2+5x+c$ 能被 $x-1$ 整除，且除以 $x+2$ 时余式为 $21$。求 $a$、$c$ 的值。",
+   "en": "Given that $ax^2+5x+c$ is exactly divisible by $x-1$ and has a remainder of $21$ when divided by $x+2$, find the values of $a$ and $c$.",
+   "hint": "「整除」就是余式 $0$；除以 $x-k$ 余 $f(k)$。两个条件各给一条方程。",
+   "hintEn": "Exactly divisible means zero remainder, and dividing by $x-k$ leaves $f(k)$. Each condition gives one equation.",
+   "sol": [
+    {
+     "label": "设函数",
+     "labelEn": "Set up",
+     "text": "令 $f(x)=ax^2+5x+c$。",
+     "textEn": "Let $f(x)=ax^2+5x+c$."
+    },
+    {
+     "label": "条件①",
+     "labelEn": "Condition 1",
+     "text": "$f(1)=0\\Rightarrow a+5+c=0\\Rightarrow a+c=-5$。",
+     "textEn": "$f(1)=0\\Rightarrow a+5+c=0$, so $a+c=-5$."
+    },
+    {
+     "label": "条件②",
+     "labelEn": "Condition 2",
+     "text": "$f(-2)=21\\Rightarrow 4a-10+c=21\\Rightarrow 4a+c=31$。",
+     "textEn": "$f(-2)=21\\Rightarrow 4a-10+c=21$, so $4a+c=31$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "相减得 $3a=36\\Rightarrow \\boxed{a=12}$，$\\boxed{c=-17}$。",
+     "textEn": "Subtracting, $3a=36\\Rightarrow \\boxed{a=12}$ and $\\boxed{c=-17}$."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-03-05",
+   "page": 1,
+   "file": "2025-03-05-p01-1_6.webp",
+   "nq": "notes/q/ch03/2025-03-05-p01-1_6.webp",
+   "topicZh": "二次因式定 $a,b$",
+   "topicEn": "Quadratic factor, find $a$ and $b$",
+   "zh": "已知 $x^2+6x+8$ 是 $2x^3-x^2+ax+b$ 的因式，求 $a$、$b$ 的值。",
+   "en": "Given that $x^2+6x+8$ is a factor of $2x^3-x^2+ax+b$, find the values of $a$ and $b$.",
+   "hint": "$x^2+6x+8=(x+2)(x+4)$，两个根代进去都是 $0$，得两条方程。",
+   "hintEn": "$x^2+6x+8=(x+2)(x+4)$, so both roots give zero. That is two equations.",
+   "sol": [
+    {
+     "label": "拆因式",
+     "labelEn": "Factorise",
+     "text": "$x^2+6x+8=(x+2)(x+4)$，故 $f(-2)=f(-4)=0$。",
+     "textEn": "$x^2+6x+8=(x+2)(x+4)$, so $f(-2)=f(-4)=0$."
+    },
+    {
+     "label": "方程①",
+     "labelEn": "Equation 1",
+     "text": "$f(-2)=-16-4-2a+b=0\\Rightarrow -2a+b=20$。",
+     "textEn": "$f(-2)=-16-4-2a+b=0\\Rightarrow -2a+b=20$."
+    },
+    {
+     "label": "方程②",
+     "labelEn": "Equation 2",
+     "text": "$f(-4)=-128-16-4a+b=0\\Rightarrow -4a+b=144$。",
+     "textEn": "$f(-4)=-128-16-4a+b=0\\Rightarrow -4a+b=144$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "②−①：$-2a=124\\Rightarrow \\boxed{a=-62}$，$\\boxed{b=-104}$。验算 $(x^2+6x+8)(2x-13)$ 正是原式。",
+     "textEn": "②−① gives $-2a=124\\Rightarrow \\boxed{a=-62}$, $\\boxed{b=-104}$. Check: $(x^2+6x+8)(2x-13)$ is the cubic."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-03-05",
+   "page": 1,
+   "file": "2025-03-05-p01-1_7.webp",
+   "nq": "notes/q/ch03/2025-03-05-p01-1_7.webp",
+   "topicZh": "四次式被 $x^2+x$ 整除",
+   "topicEn": "Divisible by $x^2+x$",
+   "zh": "已知 $x^2+x$ 是 $3x^4-mx^3-11x^2-7x+n-5$ 的因式，求 $m$、$n$ 的值。",
+   "en": "Given that $x^2+x$ is a factor of $3x^4-mx^3-11x^2-7x+n-5$, find the values of $m$ and $n$.",
+   "hint": "$x^2+x=x(x+1)$，两个根 $0$ 与 $-1$ 各给一条方程。",
+   "hintEn": "$x^2+x=x(x+1)$, so the roots $0$ and $-1$ each give one equation.",
+   "sol": [
+    {
+     "label": "拆因式",
+     "labelEn": "Factorise",
+     "text": "$x^2+x=x(x+1)$，故 $f(0)=f(-1)=0$。",
+     "textEn": "$x^2+x=x(x+1)$, so $f(0)=f(-1)=0$."
+    },
+    {
+     "label": "代 $x=0$",
+     "labelEn": "Put $x=0$",
+     "text": "$f(0)=n-5=0\\Rightarrow \\boxed{n=5}$。",
+     "textEn": "$f(0)=n-5=0\\Rightarrow \\boxed{n=5}$."
+    },
+    {
+     "label": "代 $x=-1$",
+     "labelEn": "Put $x=-1$",
+     "text": "$3+m-11+7+n-5=0\\Rightarrow m+n=6$。",
+     "textEn": "$3+m-11+7+n-5=0\\Rightarrow m+n=6$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{m=1}$，$\\boxed{n=5}$。",
+     "textEn": "$\\boxed{m=1}$, $\\boxed{n=5}$."
+    }
+   ]
+  },
+  {
+   "no": "1.7 (2)",
+   "date": "2025-03-05",
+   "page": 1,
+   "file": "2025-03-05-p01-1_7_2.webp",
+   "nq": "notes/q/ch03/2025-03-05-p01-1_7_2.webp",
+   "topicZh": "两次余式合成一次余式",
+   "topicEn": "Two remainders into one",
+   "zh": "若 $f(x)$ 除以 $x+1$ 余 $2$，除以 $x-2$ 余 $5$，求 $f(x)$ 除以 $(x+1)(x-2)$ 的余式。（原稿这一页把题号印成 1.7 两次，此处照原样分出第二题。）",
+   "en": "If the remainder is $2$ when $f(x)$ is divided by $x+1$ and $5$ when divided by $x-2$, find the remainder when $f(x)$ is divided by $(x+1)(x-2)$. (The page prints the number 1.7 twice; kept as printed.)",
+   "hint": "除式是二次，余式设 $ax+b$，把 $-1$ 与 $2$ 代进去。",
+   "hintEn": "The divisor is quadratic, so write $ax+b$ and substitute $-1$ and $2$.",
+   "sol": [
+    {
+     "label": "设余式",
+     "labelEn": "Set up",
+     "text": "$R(x)=ax+b$，则 $R(-1)=f(-1)=2$，$R(2)=f(2)=5$。",
+     "textEn": "$R(x)=ax+b$, so $R(-1)=f(-1)=2$ and $R(2)=f(2)=5$."
+    },
+    {
+     "label": "列方程",
+     "labelEn": "Equations",
+     "text": "$-a+b=2$；$2a+b=5$。",
+     "textEn": "$-a+b=2$; $2a+b=5$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a=1$、$b=3$，$\\boxed{R(x)=x+3}$。",
+     "textEn": "$a=1$, $b=3$, so $\\boxed{R(x)=x+3}$."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-03-05",
+   "page": 2,
+   "file": "2025-03-05-p02-1_8.webp",
+   "nq": "notes/q/ch03/2025-03-05-p02-1_8.webp",
+   "topicZh": "除式可拆成两个一次式",
+   "topicEn": "Divisor splits into two linear factors",
+   "zh": "若 $f(x)$ 除以 $3x-1$ 余 $3$，除以 $x-1$ 余 $5$，求 $f(x)$ 除以 $3x^2-4x+1$ 的余式。",
+   "en": "If the remainder is $3$ when $f(x)$ is divided by $3x-1$ and $5$ when divided by $x-1$, find the remainder when $f(x)$ is divided by $3x^2-4x+1$.",
+   "hint": "$3x^2-4x+1=(3x-1)(x-1)$，余式设 $ax+b$，代 $x=\\frac13$ 与 $x=1$。",
+   "hintEn": "$3x^2-4x+1=(3x-1)(x-1)$; write the remainder as $ax+b$ and put $x=\\frac13$, $x=1$.",
+   "sol": [
+    {
+     "label": "拆除式",
+     "labelEn": "Factorise",
+     "text": "$3x^2-4x+1=(3x-1)(x-1)$。",
+     "textEn": "$3x^2-4x+1=(3x-1)(x-1)$."
+    },
+    {
+     "label": "方程①",
+     "labelEn": "Equation 1",
+     "text": "$R(\\tfrac13)=3\\Rightarrow \\tfrac{a}{3}+b=3\\Rightarrow a+3b=9$。",
+     "textEn": "$R(\\tfrac13)=3\\Rightarrow \\tfrac{a}{3}+b=3\\Rightarrow a+3b=9$."
+    },
+    {
+     "label": "方程②",
+     "labelEn": "Equation 2",
+     "text": "$R(1)=5\\Rightarrow a+b=5$。",
+     "textEn": "$R(1)=5\\Rightarrow a+b=5$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$2b=4\\Rightarrow b=2$、$a=3$，$\\boxed{R(x)=3x+2}$。",
+     "textEn": "$2b=4\\Rightarrow b=2$, $a=3$, so $\\boxed{R(x)=3x+2}$."
+    }
+   ]
+  },
+  {
+   "no": "1.8 (2)",
+   "date": "2025-03-05",
+   "page": 2,
+   "file": "2025-03-05-p02-1_8_2.webp",
+   "nq": "notes/q/ch03/2025-03-05-p02-1_8_2.webp",
+   "topicZh": "四点定三次多项式",
+   "topicEn": "Cubic from four values",
+   "zh": "已知 $f(-5)=0$、$f(3)=0$、$f(1)=12$、$f(4)=18$，求这个三次多项式 $f(x)$。（原稿这一页把 1.8 印了两次，此处为第二题。）",
+   "en": "Given that $f(-5)=0$, $f(3)=0$, $f(1)=12$ and $f(4)=18$, find the cubic polynomial $f(x)$. (The page prints 1.8 twice; this is the second one.)",
+   "hint": "两个根先摆出两个因式，剩下的线性因子设 $ax+b$，用另外两个条件定它。",
+   "hintEn": "Two roots give two factors; leave the last linear factor as $ax+b$ and use the other two values.",
+   "sol": [
+    {
+     "label": "设式",
+     "labelEn": "Set up",
+     "text": "$f(x)=(x+5)(x-3)(ax+b)$。",
+     "textEn": "$f(x)=(x+5)(x-3)(ax+b)$."
+    },
+    {
+     "label": "$f(1)=12$",
+     "labelEn": "$f(1)=12$",
+     "text": "$(6)(-2)(a+b)=12\\Rightarrow a+b=-1$。",
+     "textEn": "$(6)(-2)(a+b)=12\\Rightarrow a+b=-1$."
+    },
+    {
+     "label": "$f(4)=18$",
+     "labelEn": "$f(4)=18$",
+     "text": "$(9)(1)(4a+b)=18\\Rightarrow 4a+b=2$。",
+     "textEn": "$(9)(1)(4a+b)=18\\Rightarrow 4a+b=2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a=1$、$b=-2$，$\\boxed{f(x)=(x+5)(x-3)(x-2)=x^3-19x+30}$。",
+     "textEn": "$a=1$, $b=-2$, so $\\boxed{f(x)=(x+5)(x-3)(x-2)=x^3-19x+30}$."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-03-05",
+   "page": 2,
+   "file": "2025-03-05-p02-1_9.webp",
+   "nq": "notes/q/ch03/2025-03-05-p02-1_9.webp",
+   "topicZh": "五点定四次多项式",
+   "topicEn": "Quartic from five values",
+   "zh": "已知 $f(-2)=f(1)=f(3)=0$、$f(0)=-12$、$f(-1)=-24$，求这个四次多项式 $f(x)$。",
+   "en": "Given that $f(-2)=f(1)=f(3)=0$, $f(0)=-12$ and $f(-1)=-24$, find the quartic polynomial $f(x)$.",
+   "hint": "三个根给出三因子，只剩一层线性因子；先用 $f(0)$ 定常数，再用 $f(-1)$ 定系数。",
+   "hintEn": "Three roots give three factors, leaving one linear factor: use $f(0)$ for the constant, then $f(-1)$ for the coefficient.",
+   "sol": [
+    {
+     "label": "设式",
+     "labelEn": "Set up",
+     "text": "$f(x)=(x+2)(x-1)(x-3)(ax+b)$。",
+     "textEn": "$f(x)=(x+2)(x-1)(x-3)(ax+b)$."
+    },
+    {
+     "label": "$f(0)=-12$",
+     "labelEn": "$f(0)=-12$",
+     "text": "$(2)(-1)(-3)b=6b=-12\\Rightarrow b=-2$。",
+     "textEn": "$(2)(-1)(-3)b=6b=-12\\Rightarrow b=-2$."
+    },
+    {
+     "label": "$f(-1)=-24$",
+     "labelEn": "$f(-1)=-24$",
+     "text": "$(1)(-2)(-4)(-a+b)=8(-a+b)=-24\\Rightarrow -a+b=-3\\Rightarrow a=1$。",
+     "textEn": "$(1)(-2)(-4)(-a+b)=8(-a+b)=-24\\Rightarrow -a+b=-3$, so $a=1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{f(x)=(x+2)(x-1)(x-3)(x-2)=x^4-4x^3-x^2+16x-12}$。",
+     "textEn": "$\\boxed{f(x)=(x+2)(x-1)(x-3)(x-2)=x^4-4x^3-x^2+16x-12}$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-03-05",
+   "page": 2,
+   "file": "2025-03-05-p02-2_1.webp",
+   "nq": "notes/q/ch03/2025-03-05-p02-2_1.webp",
+   "topicZh": "两零点定二次式",
+   "topicEn": "Quadratic from two roots",
+   "zh": "已知 $f(1)=f(-2)=0$、$f(4)=36$，求这个二次多项式 $f(x)$。",
+   "en": "Given that $f(1)=f(-2)=0$ and $f(4)=36$, find the quadratic polynomial $f(x)$.",
+   "hint": "两个零点直接写成 $a(x-1)(x+2)$，系数用 $f(4)$ 求。",
+   "hintEn": "Write $a(x-1)(x+2)$ at once, then fix $a$ with $f(4)$.",
+   "sol": [
+    {
+     "label": "设式",
+     "labelEn": "Set up",
+     "text": "$f(x)=a(x-1)(x+2)$。",
+     "textEn": "$f(x)=a(x-1)(x+2)$."
+    },
+    {
+     "label": "$f(4)=36$",
+     "labelEn": "$f(4)=36$",
+     "text": "$a(3)(6)=18a=36\\Rightarrow a=2$。",
+     "textEn": "$a(3)(6)=18a=36\\Rightarrow a=2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{f(x)=2(x-1)(x+2)=2x^2+2x-4}$。",
+     "textEn": "$\\boxed{f(x)=2(x-1)(x+2)=2x^2+2x-4}$."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-03-05",
+   "page": 3,
+   "file": "2025-03-05-p03-2_2.webp",
+   "nq": "notes/q/ch03/2025-03-05-p03-2_2.webp",
+   "topicZh": "五种手法因式分解",
+   "topicEn": "Factorising: five tools",
+   "zh": "因式分解：(a) $125x^3-64$；(b) $4x^3+16x^2+x+4$；(d) $x^3-6x^2+11x-6$；(e) $x^6-64$；(f) $2x^3-3x^2-4x-1$。（原稿这一页没有 (c)，照原样保留编号。）",
+   "en": "Factorise: (a) $125x^3-64$; (b) $4x^3+16x^2+x+4$; (d) $x^3-6x^2+11x-6$; (e) $x^6-64$; (f) $2x^3-3x^2-4x-1$. (The page has no part (c); labels kept as printed.)",
+   "hint": "先看能不能提公因式、套公式（平方差／立方和差），再试整数根做长除。",
+   "hintEn": "Try common factors and formulae (difference of squares, sum/difference of cubes) first, then test simple roots and divide.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "立方差：$125x^3-64=(5x)^3-4^3=(5x-4)(25x^2+20x+16)$。",
+     "textEn": "Difference of cubes: $125x^3-64=(5x)^3-4^3=(5x-4)(25x^2+20x+16)$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "分组：$4x^2(x+4)+(x+4)=(x+4)(4x^2+1)$。",
+     "textEn": "Grouping: $4x^2(x+4)+(x+4)=(x+4)(4x^2+1)$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "试 $x=1$ 为根，长除：$(x-1)(x^2-5x+6)=(x-1)(x-2)(x-3)$。",
+     "textEn": "Test $x=1$, divide: $(x-1)(x^2-5x+6)=(x-1)(x-2)(x-3)$."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "平方差再拆立方：$(x^3-8)(x^3+8)=(x-2)(x^2+2x+4)(x+2)(x^2-2x+4)$。",
+     "textEn": "Difference of squares, then cubes: $(x^3-8)(x^3+8)=(x-2)(x^2+2x+4)(x+2)(x^2-2x+4)$."
+    },
+    {
+     "label": "(f)",
+     "labelEn": "(f)",
+     "text": "试 $x=-\\tfrac12$ 为根：$(2x+1)(x^2-2x-1)=(2x+1)(x-1-\\sqrt2)(x-1+\\sqrt2)$。",
+     "textEn": "Test $x=-\\tfrac12$: $(2x+1)(x^2-2x-1)=(2x+1)(x-1-\\sqrt2)(x-1+\\sqrt2)$."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-03-05",
+   "page": 4,
+   "file": "2025-03-05-p04-2_3.webp",
+   "nq": "notes/q/ch03/2025-03-05-p04-2_3.webp",
+   "topicZh": "高次方程换元",
+   "topicEn": "Solving by substitution",
+   "zh": "解方程：(a) $2x^3-11x^2-75x+378=0$；(b) $4x^4-5x^2+1=0$；(c) $(x-2)^4-10(x-2)^2+9=0$；(d) $(x^2+14x+24)(x^2+14x-6)=-200$。",
+   "en": "Solve: (a) $2x^3-11x^2-75x+378=0$; (b) $4x^4-5x^2+1=0$; (c) $(x-2)^4-10(x-2)^2+9=0$; (d) $(x^2+14x+24)(x^2+14x-6)=-200$.",
+   "hint": "四项式先除 $x^2$ 换元，双二次令 $x^2=t$，成对的括号令中间那块 $=t$。",
+   "hintEn": "For the palindromic one divide by $x^2$; for the biquadratic put $t=x^2$; for paired brackets put the shared middle part $=t$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "试 $x=7$：$(x-7)(2x^2+3x-54)=(x-7)(2x-9)(x+6)$，得 $x=7,\\ \\tfrac92,\\ -6$。",
+     "textEn": "Test $x=7$: $(x-7)(2x^2+3x-54)=(x-7)(2x-9)(x+6)$, so $x=7,\\ \\tfrac92,\\ -6$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$(x^2-1)(4x^2-1)=0$，得 $x=\\pm1,\\ \\pm\\tfrac12$。",
+     "textEn": "$(x^2-1)(4x^2-1)=0$, so $x=\\pm1,\\ \\pm\\tfrac12$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "令 $t=(x-2)^2$：$t^2-10t+9=0\\Rightarrow t=1,9$，得 $x=1,3,5,-1$。",
+     "textEn": "Put $t=(x-2)^2$: $t^2-10t+9=0\\Rightarrow t=1,9$, so $x=1,3,5,-1$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "令 $t=x^2+14x$：$t^2+18t+56=0\\Rightarrow t=-4,-14$，得 $x=-7\\pm3\\sqrt5$ 或 $x=-7\\pm\\sqrt{35}$。",
+     "textEn": "Put $t=x^2+14x$: $t^2+18t+56=0\\Rightarrow t=-4,-14$, so $x=-7\\pm3\\sqrt5$ or $x=-7\\pm\\sqrt{35}$."
+    }
+   ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-03-12",
+   "page": 2,
+   "file": "2025-03-12-p02-1_1.webp",
+   "nq": "notes/q/ch03/2025-03-12-p02-1_1.webp",
+   "topicZh": "指数里的未知数",
+   "topicEn": "Unknown in the exponent",
+   "zh": "若 $x^{2n}-7x^n+5$ 除以 $x-2$ 的余式为 $13$，求 $n$ 的值。",
+   "en": "The remainder when $x^{2n}-7x^n+5$ is divided by $x-2$ is $13$. Find the value of $n$.",
+   "hint": "余式定理代 $x=2$，再把 $2^n$ 当作一个整体 $y$，方程就成了二次。",
+   "hintEn": "By the remainder theorem put $x=2$; then treat $2^n$ as a single $y$ and the equation becomes quadratic.",
+   "sol": [
+    {
+     "label": "代 $x=2$",
+     "labelEn": "Put $x=2$",
+     "text": "$2^{2n}-7\\cdot2^n+5=13$。",
+     "textEn": "$2^{2n}-7\\cdot2^n+5=13$."
+    },
+    {
+     "label": "换元",
+     "labelEn": "Substitute",
+     "text": "令 $y=2^n$：$y^2-7y-8=0\\Rightarrow(y-8)(y+1)=0$。",
+     "textEn": "Let $y=2^n$: $y^2-7y-8=0\\Rightarrow(y-8)(y+1)=0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$2^n=8$（$-1$ 舍去，因 $2^n>0$），$\\boxed{n=3}$。",
+     "textEn": "$2^n=8$ ($-1$ rejected since $2^n>0$), so $\\boxed{n=3}$."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-03-12",
+   "page": 2,
+   "file": "2025-03-12-p02-1_2.webp",
+   "nq": "notes/q/ch03/2025-03-12-p02-1_2.webp",
+   "topicZh": "余式读出函数值",
+   "topicEn": "Reading values off a remainder",
+   "zh": "$f(x)$ 除以 $(x-1)(x-2)$ 的余式为 $2x+5$，且 $f(3)=5$。求 $f(x)$ 除以 $(x-1)(x-3)$ 的余式。",
+   "en": "The remainder when $f(x)$ is divided by $(x-1)(x-2)$ is $2x+5$, and $f(3)=5$. Find the remainder when $f(x)$ is divided by $(x-1)(x-3)$.",
+   "hint": "余式在 $x=1,2$ 处的值就等于 $f(1),f(2)$；第二问除式仍是二次。",
+   "hintEn": "The remainder at $x=1,2$ gives $f(1),f(2)$; the second divisor is again quadratic.",
+   "sol": [
+    {
+     "label": "取函数值",
+     "labelEn": "Values",
+     "text": "$f(1)=2+5=7$，$f(2)=2(2)+5=9$。",
+     "textEn": "$f(1)=2+5=7$, $f(2)=2(2)+5=9$."
+    },
+    {
+     "label": "设余式",
+     "labelEn": "Set up",
+     "text": "$R=ax+b$：$a+b=7$；$3a+b=5$。",
+     "textEn": "$R=ax+b$: $a+b=7$; $3a+b=5$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$2a=-2\\Rightarrow a=-1$、$b=8$，$\\boxed{R(x)=-x+8}$。",
+     "textEn": "$2a=-2\\Rightarrow a=-1$, $b=8$, so $\\boxed{R(x)=-x+8}$."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-03-12",
+   "page": 2,
+   "file": "2025-03-12-p02-1_3.webp",
+   "nq": "notes/q/ch03/2025-03-12-p02-1_3.webp",
+   "topicZh": "两个因式定系数",
+   "topicEn": "Two factors, two unknowns",
+   "zh": "若 $x+1$ 与 $x-2$ 都是 $x^3+mx^2+nx+2$ 的因式，求 $m$、$n$ 的值。",
+   "en": "If $x+1$ and $x-2$ are both factors of $x^3+mx^2+nx+2$, find the values of $m$ and $n$.",
+   "hint": "因式定理：$f(-1)=0$、$f(2)=0$。",
+   "hintEn": "Factor theorem: $f(-1)=0$ and $f(2)=0$.",
+   "sol": [
+    {
+     "label": "$f(-1)=0$",
+     "labelEn": "$f(-1)=0$",
+     "text": "$-1+m-n+2=0\\Rightarrow m-n=-1$。",
+     "textEn": "$-1+m-n+2=0\\Rightarrow m-n=-1$."
+    },
+    {
+     "label": "$f(2)=0$",
+     "labelEn": "$f(2)=0$",
+     "text": "$8+4m+2n+2=0\\Rightarrow 2m+n=-5$。",
+     "textEn": "$8+4m+2n+2=0\\Rightarrow 2m+n=-5$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "相加 $3m=-6\\Rightarrow \\boxed{m=-2}$，$\\boxed{n=-1}$。",
+     "textEn": "Adding, $3m=-6\\Rightarrow \\boxed{m=-2}$, $\\boxed{n=-1}$."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-03-12",
+   "page": 3,
+   "file": "2025-03-12-p03-1_4.webp",
+   "nq": "notes/q/ch03/2025-03-12-p03-1_4.webp",
+   "topicZh": "余式反求参数",
+   "topicEn": "Remainders give the parameters",
+   "zh": "若 $f(x)=x^3+4x^2-ax+b$ 除以 $x+1$、$x-2$ 的余式分别是 $3$ 与 $-3$，求 $f(x)$ 除以 $x-1$ 的余式。",
+   "en": "If the remainders when $f(x)=x^3+4x^2-ax+b$ is divided by $x+1$ and $x-2$ are $3$ and $-3$ respectively, find the remainder when $f(x)$ is divided by $x-1$.",
+   "hint": "先两条方程求 $a,b$，最后只需 $f(1)$。",
+   "hintEn": "Get $a,b$ from the two conditions, then you only need $f(1)$.",
+   "sol": [
+    {
+     "label": "$f(-1)=3$",
+     "labelEn": "$f(-1)=3$",
+     "text": "$-1+4+a+b=3\\Rightarrow a+b=0$。",
+     "textEn": "$-1+4+a+b=3\\Rightarrow a+b=0$."
+    },
+    {
+     "label": "$f(2)=-3$",
+     "labelEn": "$f(2)=-3$",
+     "text": "$8+16-2a+b=-3\\Rightarrow -2a+b=-27$。",
+     "textEn": "$8+16-2a+b=-3\\Rightarrow -2a+b=-27$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a=9$、$b=-9$；$f(1)=1+4-9-9=\\boxed{-13}$。",
+     "textEn": "$a=9$, $b=-9$; $f(1)=1+4-9-9=\\boxed{-13}$."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-03-12",
+   "page": 3,
+   "file": "2025-03-12-p03-1_5.webp",
+   "nq": "notes/q/ch03/2025-03-12-p03-1_5.webp",
+   "topicZh": "公余式求参数",
+   "topicEn": "Common remainder",
+   "zh": "若多项式 $x^3+4x^2+x-2$ 除以 $x-a$ 与 $x+3a$ 的余式相同，求 $a$ 的值。",
+   "en": "If the polynomial $x^3+4x^2+x-2$ has a common remainder when divided by $x-a$ and $x+3a$, find the value of $a$.",
+   "hint": "「余式相同」就是 $f(a)=f(-3a)$。",
+   "hintEn": "Equal remainders means $f(a)=f(-3a)$.",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$a^3+4a^2+a-2=-27a^3+36a^2-3a-2$。",
+     "textEn": "$a^3+4a^2+a-2=-27a^3+36a^2-3a-2$."
+    },
+    {
+     "label": "整理",
+     "labelEn": "Simplify",
+     "text": "$28a^3-32a^2+4a=0\\Rightarrow4a(7a^2-8a+1)=0\\Rightarrow4a(7a-1)(a-1)=0$。",
+     "textEn": "$28a^3-32a^2+4a=0\\Rightarrow4a(7a^2-8a+1)=0\\Rightarrow4a(7a-1)(a-1)=0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{a=0,\\ 1,\\ \\tfrac17}$。",
+     "textEn": "$\\boxed{a=0,\\ 1,\\ \\tfrac17}$."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-03-12",
+   "page": 3,
+   "file": "2025-03-12-p03-1_6.webp",
+   "nq": "notes/q/ch03/2025-03-12-p03-1_6.webp",
+   "topicZh": "三次方程试根",
+   "topicEn": "Cubic by testing a root",
+   "zh": "解方程 $6x^3+13x^2-4=0$。",
+   "en": "Solve the equation $6x^3+13x^2-4=0$.",
+   "hint": "三次先试整数根，命中一个就长除降成二次。",
+   "hintEn": "Test integer roots on the cubic; once one works, divide down to a quadratic.",
+   "sol": [
+    {
+     "label": "试根",
+     "labelEn": "Test",
+     "text": "$x=-2$：$-48+52-4=0$，故 $x+2$ 是因式。",
+     "textEn": "$x=-2$: $-48+52-4=0$, so $x+2$ is a factor."
+    },
+    {
+     "label": "长除",
+     "labelEn": "Divide",
+     "text": "$6x^3+13x^2-4=(x+2)(6x^2+x-2)=(x+2)(3x+2)(2x-1)$。",
+     "textEn": "$6x^3+13x^2-4=(x+2)(6x^2+x-2)=(x+2)(3x+2)(2x-1)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{x=-2,\\ -\\tfrac23,\\ \\tfrac12}$。",
+     "textEn": "$\\boxed{x=-2,\\ -\\tfrac23,\\ \\tfrac12}$."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-03-12",
+   "page": 4,
+   "file": "2025-03-12-p04-1_7.webp",
+   "nq": "notes/q/ch03/2025-03-12-p04-1_7.webp",
+   "topicZh": "被二次式整除",
+   "topicEn": "Divisible by a quadratic",
+   "zh": "已知 $f(x)=x^3+3x^2+ax+2$、$g(x)=x^2+bx+1$，若 $f(x)$ 能被 $g(x)$ 整除，求 $a$、$b$ 的关系（并给出取值）。",
+   "en": "Given $f(x)=x^3+3x^2+ax+2$ and $g(x)=x^2+bx+1$, if $f(x)$ is divisible by $g(x)$ exactly, find the relation between $a$ and $b$.",
+   "hint": "长除之后令余式为 $0$：常数项先给 $b$，再回代得 $a$。",
+   "hintEn": "Divide and set the remainder to zero: the constant part fixes $b$, then back-substitute for $a$.",
+   "sol": [
+    {
+     "label": "长除",
+     "labelEn": "Divide",
+     "text": "商 $x+(3-b)$，余式 $\\big[(a-1-3b+b^2)x+(b-1)\\big]$。",
+     "textEn": "Quotient $x+(3-b)$, remainder $\\big[(a-1-3b+b^2)x+(b-1)\\big]$."
+    },
+    {
+     "label": "余式为 $0$",
+     "labelEn": "Remainder zero",
+     "text": "$b-1=0\\Rightarrow b=1$；代回 $a-1-3+1=0\\Rightarrow a=3$。",
+     "textEn": "$b-1=0\\Rightarrow b=1$; back-substitute $a-1-3+1=0\\Rightarrow a=3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{a=3,\\ b=1}$，此时 $f(x)=(x^2+x+1)(x+2)$。",
+     "textEn": "$\\boxed{a=3,\\ b=1}$, and then $f(x)=(x^2+x+1)(x+2)$."
+    }
+   ]
+  },
+  {
+   "no": "•1.1",
+   "date": "2025-03-12",
+   "page": 4,
+   "file": "2025-03-12-p04-1_1.webp",
+   "nq": "notes/q/ch03/2025-03-12-p04-1_1.webp",
+   "topicZh": "复合函数回推",
+   "topicEn": "Composite functions",
+   "zh": "已知 $f(x)=x^3+2x^2-x+3$，且 $g(x-1)=f(x)$、$h(x+1)=g(x+3)$。求 $f(x)+x\\,h(x)$ 除以 $x+1$ 的余式。",
+   "en": "Given $f(x)=x^3+2x^2-x+3$, $g(x-1)=f(x)$ and $h(x+1)=g(x+3)$, find the remainder when $f(x)+xh(x)$ is divided by $x+1$.",
+   "hint": "别去求 $g$、$h$ 的表达式，一路把自变量回推到 $f$ 的具体取值。",
+   "hintEn": "Do not find $g$ or $h$; push the inputs back to values of $f$.",
+   "sol": [
+    {
+     "label": "目标",
+     "labelEn": "Target",
+     "text": "余式 $=f(-1)+(-1)h(-1)=f(-1)-h(-1)$。",
+     "textEn": "Remainder $=f(-1)+(-1)h(-1)=f(-1)-h(-1)$."
+    },
+    {
+     "label": "$f(-1)$",
+     "labelEn": "$f(-1)$",
+     "text": "$-1+2+1+3=5$。",
+     "textEn": "$-1+2+1+3=5$."
+    },
+    {
+     "label": "$h(-1)$",
+     "labelEn": "$h(-1)$",
+     "text": "$x=-2$ 时 $h(-1)=g(1)$；由 $g(x-1)=f(x)$ 取 $x=2$ 得 $g(1)=f(2)=8+8-2+3=17$。",
+     "textEn": "With $x=-2$, $h(-1)=g(1)$; from $g(x-1)=f(x)$ at $x=2$, $g(1)=f(2)=8+8-2+3=17$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$5-17=\\boxed{-12}$。",
+     "textEn": "$5-17=\\boxed{-12}$."
+    }
+   ]
+  },
+  {
+   "no": "•1.2",
+   "date": "2025-03-12",
+   "page": 4,
+   "file": "2025-03-12-p04-1_2.webp",
+   "nq": "notes/q/ch03/2025-03-12-p04-1_2.webp",
+   "topicZh": "两余式相等",
+   "topicEn": "Equal remainders, find $p$",
+   "zh": "若 $2x^3-x^2-2x+p$ 除以 $x+1$ 的余式，等于 $2x^3+x-p$ 除以 $2x+1$ 的余式，求 $p$ 的值。",
+   "en": "If the remainder when $2x^3-x^2-2x+p$ is divided by $x+1$ equals the remainder when $2x^3+x-p$ is divided by $2x+1$, find $p$.",
+   "hint": "两边的除式都是 $x-k$ 形，各代一次根，等式就出来了。",
+   "hintEn": "Both divisors are of the form $x-k$; substitute each root and equate.",
+   "sol": [
+    {
+     "label": "左边",
+     "labelEn": "Left",
+     "text": "$f(-1)=-2-1+2+p=p-1$。",
+     "textEn": "$f(-1)=-2-1+2+p=p-1$."
+    },
+    {
+     "label": "右边",
+     "labelEn": "Right",
+     "text": "$g(-\\tfrac12)=-\\tfrac14-\\tfrac12-p=-\\tfrac34-p$。",
+     "textEn": "$g(-\\tfrac12)=-\\tfrac14-\\tfrac12-p=-\\tfrac34-p$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$p-1=-\\tfrac34-p\\Rightarrow 2p=\\tfrac14\\Rightarrow \\boxed{p=\\tfrac18}$。",
+     "textEn": "$p-1=-\\tfrac34-p\\Rightarrow 2p=\\tfrac14\\Rightarrow \\boxed{p=\\tfrac18}$."
+    }
+   ]
+  },
+  {
+   "no": "•1.3",
+   "date": "2025-03-12",
+   "page": 5,
+   "file": "2025-03-12-p05-1_4_1_3.webp",
+   "nq": "notes/q/ch03/2025-03-12-p05-1_4_1_3.webp",
+   "topicZh": "选择题 · 合成余式",
+   "topicEn": "MCQ · combined remainder",
+   "zh": "若 $f(x)$ 除以 $x-2$ 余 $3$，除以 $x-3$ 余 $4$，求 $f(x)$ 除以 $(x-2)(x-3)$ 的余式。A $x+1$　B $x-1$　C $3x+4$　D $3x-4$",
+   "en": "Given that the remainder when $f(x)$ is divided by $x-2$ is $3$ and the remainder when divided by $x-3$ is $4$, find the remainder when $f(x)$ is divided by $(x-2)(x-3)$. A $x+1$　B $x-1$　C $3x+4$　D $3x-4$",
+   "hint": "设 $ax+b$，两个根各代一次。（这题与上面的 1.3 印在同一张切图里）",
+   "hintEn": "Write $ax+b$ and substitute both roots. (It sits in the same crop as 1.3 above.)",
+   "sol": [
+    {
+     "label": "列方程",
+     "labelEn": "Equations",
+     "text": "$2a+b=3$；$3a+b=4$。",
+     "textEn": "$2a+b=3$; $3a+b=4$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a=1$、$b=1$，余式 $x+1$，$\\boxed{\\text{A}}$。",
+     "textEn": "$a=1$, $b=1$, remainder $x+1$, so $\\boxed{\\text{A}}$."
+    }
+   ]
+  },
+  {
+   "no": "•1.4",
+   "date": "2025-03-12",
+   "page": 5,
+   "file": "2025-03-12-p05-1_4_1_3.webp",
+   "nq": "notes/q/ch03/2025-03-12-p05-1_4_1_3.webp",
+   "topicZh": "选择题 · 二次除式",
+   "topicEn": "MCQ · quadratic divisor",
+   "zh": "若 $f(x)$ 除以 $x+1$ 余 $-2$，除以 $x-2$ 余 $1$，求 $f(x)$ 除以 $x^2-x-2$ 的余式。A $x-1$　B $x+1$　C $x-3$　D $3-x$",
+   "en": "If the remainder when $f(x)$ is divided by $x+1$ is $-2$ and the remainder when divided by $x-2$ is $1$, find the remainder when $f(x)$ is divided by $x^2-x-2$. A $x-1$　B $x+1$　C $x-3$　D $3-x$",
+   "hint": "$x^2-x-2=(x-2)(x+1)$，先拆除式再代两根。（与 •1.3 同一张切图）",
+   "hintEn": "$x^2-x-2=(x-2)(x+1)$; factor the divisor, then substitute. (Same crop as •1.3.)",
+   "sol": [
+    {
+     "label": "拆除式",
+     "labelEn": "Factorise",
+     "text": "$x^2-x-2=(x-2)(x+1)$，$R(-1)=-2$，$R(2)=1$。",
+     "textEn": "$x^2-x-2=(x-2)(x+1)$, $R(-1)=-2$, $R(2)=1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$-a+b=-2$、$2a+b=1\\Rightarrow a=1$、$b=-1$，余式 $x-1$，$\\boxed{\\text{A}}$。",
+     "textEn": "$-a+b=-2$, $2a+b=1\\Rightarrow a=1$, $b=-1$, remainder $x-1$, so $\\boxed{\\text{A}}$."
+    }
+   ]
+  },
+  {
+   "no": "•1.5",
+   "date": "2025-03-12",
+   "page": 5,
+   "file": "2025-03-12-p05-1_5.webp",
+   "nq": "notes/q/ch03/2025-03-12-p05-1_5.webp",
+   "topicZh": "商的余式",
+   "topicEn": "Remainder of the quotient",
+   "zh": "若 $f(x)=x^{32}+3x^{21}-2$ 除以 $x-1$ 的商为 $Q(x)$、余式为 $R(x)$，求 $Q(x)$ 除以 $x+1$ 的余式。",
+   "en": "If $f(x)=x^{32}+3x^{21}-2$ is divided by $x-1$ with quotient $Q(x)$ and remainder $R(x)$, find the remainder when $Q(x)$ is divided by $x+1$.",
+   "hint": "先由 $f(1)$ 求余式，再把 $x=-1$ 代回除式关系式解 $Q(-1)$。",
+   "hintEn": "Find the remainder from $f(1)$, then put $x=-1$ into the division identity to solve for $Q(-1)$.",
+   "sol": [
+    {
+     "label": "余式",
+     "labelEn": "Remainder",
+     "text": "$R=f(1)=1+3-2=2$，故 $f(x)=(x-1)Q(x)+2$。",
+     "textEn": "$R=f(1)=1+3-2=2$, so $f(x)=(x-1)Q(x)+2$."
+    },
+    {
+     "label": "代 $x=-1$",
+     "labelEn": "Put $x=-1$",
+     "text": "$f(-1)=1-3-2=-4=(-2)Q(-1)+2$。",
+     "textEn": "$f(-1)=1-3-2=-4=(-2)Q(-1)+2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$Q(-1)=\\boxed{3}$，即余式 $3$。",
+     "textEn": "$Q(-1)=\\boxed{3}$, so the remainder is $3$."
+    }
+   ]
+  },
+  {
+   "no": "•1.6",
+   "date": "2025-03-12",
+   "page": 5,
+   "file": "2025-03-12-p05-1_6.webp",
+   "nq": "notes/q/ch03/2025-03-12-p05-1_6.webp",
+   "topicZh": "差式定系数",
+   "topicEn": "Difference fixes coefficients",
+   "zh": "若 $f(x)=ax^2+bx+c$、$f(x+1)-f(x)=2x$，且 $f(x)$ 除以 $x-2$ 的余式为 $-3$，求 $a+b+c$。",
+   "en": "If $f(x)=ax^2+bx+c$ and $f(x+1)-f(x)=2x$, and the remainder when $f(x)$ is divided by $x-2$ is $-3$, find $a+b+c$.",
+   "hint": "先展开差式比系数，再用 $f(2)=-3$ 定 $c$。",
+   "hintEn": "Expand the difference and compare coefficients, then use $f(2)=-3$ for $c$.",
+   "sol": [
+    {
+     "label": "比系数",
+     "labelEn": "Compare",
+     "text": "$f(x+1)-f(x)=2ax+(a+b)=2x\\Rightarrow a=1$，$b=-1$。",
+     "textEn": "$f(x+1)-f(x)=2ax+(a+b)=2x\\Rightarrow a=1$, $b=-1$."
+    },
+    {
+     "label": "$f(2)=-3$",
+     "labelEn": "$f(2)=-3$",
+     "text": "$2+c=-3\\Rightarrow c=-5$。",
+     "textEn": "$2+c=-3\\Rightarrow c=-5$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a+b+c=1-1-5=\\boxed{-5}$。",
+     "textEn": "$a+b+c=1-1-5=\\boxed{-5}$."
+    }
+   ]
+  },
+  {
+   "no": "•1.7",
+   "date": "2025-03-12",
+   "page": 5,
+   "file": "2025-03-12-p05-1_7.webp",
+   "nq": "notes/q/ch03/2025-03-12-p05-1_7.webp",
+   "topicZh": "选择题 · 三次除式",
+   "topicEn": "MCQ · cubic divisor",
+   "zh": "若 $f(x)$ 除以 $x^2+x+1$ 余 $x+5$，除以 $(x+1)^2$ 余 $x-1$，求 $f(x)$ 除以 $(x^2+x+1)(x+1)$ 的余式。A $x^2+2x+1$　B $x^2-3x-5$　C $6x^2+5x-1$　D $-6x^2-5x-1$",
+   "en": "If the remainder when $f(x)$ is divided by $x^2+x+1$ is $x+5$, and the remainder when divided by $(x+1)^2$ is $x-1$, find the remainder when $f(x)$ is divided by $(x^2+x+1)(x+1)$. A $x^2+2x+1$　B $x^2-3x-5$　C $6x^2+5x-1$　D $-6x^2-5x-1$",
+   "hint": "除式三次，余式设 $ax^2+bx+c$；除以 $x^2+x+1$ 时把它写成 $a(x^2+x+1)+\\cdots$，余式就露出来了。",
+   "hintEn": "The divisor is cubic, so write the remainder as $ax^2+bx+c$; split off $a(x^2+x+1)$ to expose the quadratic remainder.",
+   "sol": [
+    {
+     "label": "第一条件",
+     "labelEn": "Condition 1",
+     "text": "$R=a(x^2+x+1)+\\big[(b-a)x+(c-a)\\big]$，余 $x+5$ $\\Rightarrow b-a=1$，$c-a=5$。",
+     "textEn": "$R=a(x^2+x+1)+\\big[(b-a)x+(c-a)\\big]$ with remainder $x+5$ gives $b-a=1$, $c-a=5$."
+    },
+    {
+     "label": "第二条件",
+     "labelEn": "Condition 2",
+     "text": "原稿只取 $R(-1)=-2$：$a-b+c=-2$。",
+     "textEn": "The original uses only $R(-1)=-2$: $a-b+c=-2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "代 $b=a+1$、$c=a+5$ 得 $a=-6$，$b=-5$，$c=-1$，余式 $-6x^2-5x-1$，$\\boxed{\\text{D}}$。",
+     "textEn": "With $b=a+1$, $c=a+5$ we get $a=-6$, $b=-5$, $c=-1$: remainder $-6x^2-5x-1$, so $\\boxed{\\text{D}}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原题数据其实过定：余式只有二次，要真正满足「除以 $(x+1)^2$ 余 $x-1$」，斜率也得对上（$R'(-1)=1$），而 $a=-6$ 给出 $R'(-1)=7$，四个选项都不合格。原稿是只用 $f(-1)=-2$ 这一条求的，答案按原稿取 D。",
+     "textEn": "The printed data is over-determined: a quadratic remainder needs $R'(-1)=1$ as well as $R(-1)=-2$, but $a=-6$ gives $R'(-1)=7$, so strictly none of the four options fits. The teacher used only $f(-1)=-2$; the key is D, kept as printed."
+    }
+   ]
+  },
+  {
+   "no": "•1.8",
+   "date": "2025-03-12",
+   "page": 6,
+   "file": "2025-03-12-p06-1_8.webp",
+   "nq": "notes/q/ch03/2025-03-12-p06-1_8.webp",
+   "topicZh": "选择题 · 余式求值",
+   "topicEn": "MCQ · value of the remainder",
+   "zh": "若 $f(x)$ 除以 $x^4-1$ 余 $2x^3-5x+7$，除以 $x^2-1$ 余 $R(x)$，求 $R(-2)$。A $-13$　B $-1$　C $1$　D $13$",
+   "en": "Given that the remainder when $f(x)$ is divided by $x^4-1$ is $2x^3-5x+7$, and the remainder when divided by $x^2-1$ is $R(x)$, find $R(-2)$. A $-13$　B $-1$　C $1$　D $13$",
+   "hint": "$x^2-1$ 整除 $x^4-1$，所以 $f$ 与 $2x^3-5x+7$ 除以 $x^2-1$ 的余式相同。",
+   "hintEn": "$x^2-1$ divides $x^4-1$, so $f$ and $2x^3-5x+7$ leave the same remainder modulo $x^2-1$.",
+   "sol": [
+    {
+     "label": "化简",
+     "labelEn": "Reduce",
+     "text": "$f(x)\\equiv 2x^3-5x+7\\pmod{x^2-1}$。",
+     "textEn": "$f(x)\\equiv 2x^3-5x+7\\pmod{x^2-1}$."
+    },
+    {
+     "label": "求 $R$",
+     "labelEn": "Find $R$",
+     "text": "$R(1)=2-5+7=4$，$R(-1)=-2+5+7=10$，设 $R=ax+b$ 得 $a=-3$，$b=7$。",
+     "textEn": "$R(1)=2-5+7=4$, $R(-1)=-2+5+7=10$; with $R=ax+b$, $a=-3$, $b=7$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$R(x)=-3x+7$，$R(-2)=6+7=13$，$\\boxed{\\text{D}}$。",
+     "textEn": "$R(x)=-3x+7$, $R(-2)=6+7=13$, so $\\boxed{\\text{D}}$."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-03-19",
+   "page": 1,
+   "file": "2025-03-19-p01-1_9.webp",
+   "nq": "notes/q/ch03/2025-03-19-p01-1_9.webp",
+   "topicZh": "选择题 · 因式＋余式",
+   "topicEn": "MCQ · factor plus remainder",
+   "zh": "已知 $x+1$ 是 $f(x)$ 的因式，且 $f(x)$ 除以 $(x-2)(x^2+1)$ 的余式为 $2x^2+3x-2$，求 $f(x)$ 除以 $(x-2)(x+1)$ 的余式。A $3x-3$　B $3x+3$　C $4x+4$　D $6x+6$",
+   "en": "Given that $x+1$ is a factor of $f(x)$, and the remainder when $f(x)$ is divided by $(x-2)(x^2+1)$ is $2x^2+3x-2$, find the remainder when $f(x)$ is divided by $(x-2)(x+1)$. A $3x-3$　B $3x+3$　C $4x+4$　D $6x+6$",
+   "hint": "因式给 $f(-1)=0$；余式在 $x=2$ 处给 $f(2)$。两条就够设 $ax+b$。",
+   "hintEn": "The factor gives $f(-1)=0$; the remainder at $x=2$ gives $f(2)$. Two values fix $ax+b$.",
+   "sol": [
+    {
+     "label": "两个值",
+     "labelEn": "Two values",
+     "text": "$f(-1)=0$（因式）；$f(2)=2(4)+6-2=12$。",
+     "textEn": "$f(-1)=0$ (factor); $f(2)=2(4)+6-2=12$."
+    },
+    {
+     "label": "设余式",
+     "labelEn": "Set up",
+     "text": "$R=ax+b$：$-a+b=0$，$2a+b=12$。",
+     "textEn": "$R=ax+b$: $-a+b=0$, $2a+b=12$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a=4$、$b=4$，余式 $4x+4$，$\\boxed{\\text{C}}$。",
+     "textEn": "$a=4$, $b=4$, remainder $4x+4$, so $\\boxed{\\text{C}}$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-03-19",
+   "page": 1,
+   "file": "2025-03-19-p01-2_1.webp",
+   "nq": "notes/q/ch03/2025-03-19-p01-2_1.webp",
+   "topicZh": "公余式求 $a-b$",
+   "topicEn": "Common remainder, find $a-b$",
+   "zh": "若 $f(x)=x^3+ax+b$ 与 $g(x)=2x^3+3x^2-1$ 除以 $x^2+x-2$ 的余式相同，求 $a-b$ 的值。",
+   "en": "If $f(x)=x^3+ax+b$ and $g(x)=2x^3+3x^2-1$ leave the same remainder when divided by $x^2+x-2$, find the value of $a-b$.",
+   "hint": "$x^2+x-2=(x+2)(x-1)$，两个根处函数值相等。",
+   "hintEn": "$x^2+x-2=(x+2)(x-1)$, so the two functions agree at both roots.",
+   "sol": [
+    {
+     "label": "拆除式",
+     "labelEn": "Factorise",
+     "text": "$x^2+x-2=(x+2)(x-1)$，故 $f(-2)=g(-2)$、$f(1)=g(1)$。",
+     "textEn": "$x^2+x-2=(x+2)(x-1)$, so $f(-2)=g(-2)$ and $f(1)=g(1)$."
+    },
+    {
+     "label": "方程",
+     "labelEn": "Equations",
+     "text": "$-2a+b=3$；$a+b=3$。",
+     "textEn": "$-2a+b=3$; $a+b=3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$3a=0\\Rightarrow a=0$、$b=3$，$\\boxed{a-b=-3}$。",
+     "textEn": "$3a=0\\Rightarrow a=0$, $b=3$, so $\\boxed{a-b=-3}$."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-03-19",
+   "page": 1,
+   "file": "2025-03-19-p01-2_2.webp",
+   "nq": "notes/q/ch03/2025-03-19-p01-2_2.webp",
+   "topicZh": "选择题 · 同余式",
+   "topicEn": "MCQ · same remainder",
+   "zh": "若 $f(x)$ 与 $(4x+k)f(x)$ 除以 $2x+3$ 的余式同为 $2$，求 $k$ 的值。A $-5$　B $-\\dfrac52$　C $\\dfrac52$　D $7$",
+   "en": "If $f(x)$ and $(4x+k)f(x)$ leave the same remainder $2$ when divided by $2x+3$, find $k$. A $-5$　B $-\\dfrac52$　C $\\dfrac52$　D $7$",
+   "hint": "$2x+3=0\\Rightarrow x=-\\tfrac32$；余式就是代这个值，把 $f(-\\tfrac32)=2$ 代进去即可。",
+   "hintEn": "$2x+3=0$ gives $x=-\\tfrac32$; the remainder is just the value there, so use $f(-\\tfrac32)=2$.",
+   "sol": [
+    {
+     "label": "代数",
+     "labelEn": "Substitute",
+     "text": "$f(-\\tfrac32)=2$；$(4(-\\tfrac32)+k)\\,f(-\\tfrac32)=(k-6)\\cdot2$。",
+     "textEn": "$f(-\\tfrac32)=2$; $(4(-\\tfrac32)+k)\\,f(-\\tfrac32)=(k-6)\\cdot2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$2(k-6)=2\\Rightarrow k=7$，$\\boxed{\\text{D}}$。",
+     "textEn": "$2(k-6)=2\\Rightarrow k=7$, so $\\boxed{\\text{D}}$."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-03-19",
+   "page": 2,
+   "file": "2025-03-19-p02-2_3.webp",
+   "nq": "notes/q/ch03/2025-03-19-p02-2_3.webp",
+   "topicZh": "恒等式比系数",
+   "topicEn": "Identity by comparing coefficients",
+   "zh": "已知 $x^3-2x^2+ax+b\\equiv(x^2+2x-3)Q(x)-2x+7$，求 $a$、$b$ 与 $Q(x)$。",
+   "en": "Given $x^3-2x^2+ax+b\\equiv(x^2+2x-3)Q(x)-2x+7$, find $a$, $b$ and $Q(x)$.",
+   "hint": "被除式三次、除式二次，$Q$ 只能是一次，设 $x+c$ 后展开比系数。",
+   "hintEn": "Cubic over quadratic leaves a linear quotient: write $x+c$, expand and compare.",
+   "sol": [
+    {
+     "label": "设 $Q$",
+     "labelEn": "Let $Q$",
+     "text": "$Q(x)=x+c$：$(x^2+2x-3)(x+c)-2x+7=x^3+(c+2)x^2+(2c-5)x+(-3c+7)$。",
+     "textEn": "$Q(x)=x+c$: $(x^2+2x-3)(x+c)-2x+7=x^3+(c+2)x^2+(2c-5)x+(-3c+7)$."
+    },
+    {
+     "label": "比系数",
+     "labelEn": "Compare",
+     "text": "$c+2=-2\\Rightarrow c=-4$；$a=2(-4)-5=-13$；$b=-3(-4)+7=19$。",
+     "textEn": "$c+2=-2\\Rightarrow c=-4$; $a=2(-4)-5=-13$; $b=-3(-4)+7=19$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{Q(x)=x-4,\\ a=-13,\\ b=19}$。",
+     "textEn": "$\\boxed{Q(x)=x-4,\\ a=-13,\\ b=19}$."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-03-19",
+   "page": 2,
+   "file": "2025-03-19-p02-2_4.webp",
+   "nq": "notes/q/ch03/2025-03-19-p02-2_4.webp",
+   "topicZh": "完全平方除式",
+   "topicEn": "Divisor a perfect square",
+   "zh": "若 $f(x)=x^3+bx+c$ 除以 $(x-2)^2$ 的商为 $Q(x)$、余式为 $5x+4$，求 $b$、$c$ 与 $Q(x)$。",
+   "en": "If $f(x)=x^3+bx+c$ divided by $(x-2)^2$ gives quotient $Q(x)$ and remainder $5x+4$, find $b$, $c$ and $Q(x)$.",
+   "hint": "商补一次项：$Q=x+a$，展开后 $x^2$ 项必须为 $0$。",
+   "hintEn": "The quotient needs one more term: $Q=x+a$; after expanding, the $x^2$ coefficient must vanish.",
+   "sol": [
+    {
+     "label": "展开",
+     "labelEn": "Expand",
+     "text": "$(x^2-4x+4)(x+a)+5x+4=x^3+(a-4)x^2+(9-4a)x+(4a+4)$。",
+     "textEn": "$(x^2-4x+4)(x+a)+5x+4=x^3+(a-4)x^2+(9-4a)x+(4a+4)$."
+    },
+    {
+     "label": "比系数",
+     "labelEn": "Compare",
+     "text": "$a-4=0\\Rightarrow a=4$。",
+     "textEn": "$a-4=0\\Rightarrow a=4$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{Q(x)=x+4,\\ b=9-16=-7,\\ c=20}$。",
+     "textEn": "$\\boxed{Q(x)=x+4,\\ b=9-16=-7,\\ c=20}$."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-03-19",
+   "page": 2,
+   "file": "2025-03-19-p02-2_5.webp",
+   "nq": "notes/q/ch03/2025-03-19-p02-2_5.webp",
+   "topicZh": "三次式反求",
+   "topicEn": "Reconstruct the cubic",
+   "zh": "已知 $f(x)$ 是三次多项式，且除以 $x-1$、$x+1$、$x^2+1$ 的余式分别是 $9$、$-5$、$3x-4$，求 $f(x)$ 的表达式。",
+   "en": "Given that $f(x)$ is a cubic polynomial, and the remainders when divided by $x-1$, $x+1$ and $x^2+1$ are $9$, $-5$ and $3x-4$ respectively, find $f(x)$.",
+   "hint": "二次除式的余式已经给了一次，直接用 $f=(x^2+1)(ax+b)+3x-4$，再用两个点定 $a,b$。",
+   "hintEn": "The quadratic divisor already leaves a linear remainder, so write $f=(x^2+1)(ax+b)+3x-4$ and use the two points.",
+   "sol": [
+    {
+     "label": "设式",
+     "labelEn": "Set up",
+     "text": "$f(x)=(x^2+1)(ax+b)+3x-4$。",
+     "textEn": "$f(x)=(x^2+1)(ax+b)+3x-4$."
+    },
+    {
+     "label": "两点",
+     "labelEn": "Two points",
+     "text": "$f(1)=2(a+b)-1=9\\Rightarrow a+b=5$；$f(-1)=2(-a+b)-7=-5\\Rightarrow -a+b=1$。",
+     "textEn": "$f(1)=2(a+b)-1=9\\Rightarrow a+b=5$; $f(-1)=2(-a+b)-7=-5\\Rightarrow -a+b=1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$b=3$、$a=2$，$\\boxed{f(x)=2x^3+3x^2+5x-1}$。",
+     "textEn": "$b=3$, $a=2$, so $\\boxed{f(x)=2x^3+3x^2+5x-1}$."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-03-19",
+   "page": 3,
+   "file": "2025-03-19-p03-2_6.webp",
+   "nq": "notes/q/ch03/2025-03-19-p03-2_6.webp",
+   "topicZh": "余式 + 复合",
+   "topicEn": "Remainder with shifted input",
+   "zh": "已知 $f(x)$ 除以 $(x-2)(x-3)(x-4)$ 的余式为 $2x^2-x+3$，$g(x)$ 除以同一个除式的余式为 $x^2-5x-1$。求 $p(x)=f(x-1)+g(x+1)$ 除以 $x-3$ 的余式。",
+   "en": "The remainder when $f(x)$ is divided by $(x-2)(x-3)(x-4)$ is $2x^2-x+3$, and the remainder when $g(x)$ is divided by the same divisor is $x^2-5x-1$. Find the remainder when $p(x)=f(x-1)+g(x+1)$ is divided by $x-3$.",
+   "hint": "除以 $x-3$ 的余式就是 $p(3)$，拆成 $f(2)+g(4)$，再回到各自的余式取值。",
+   "hintEn": "The remainder modulo $x-3$ is $p(3)=f(2)+g(4)$; evaluate each from its own remainder.",
+   "sol": [
+    {
+     "label": "拆目标",
+     "labelEn": "Reduce",
+     "text": "$p(3)=f(2)+g(4)$。",
+     "textEn": "$p(3)=f(2)+g(4)$."
+    },
+    {
+     "label": "取函数值",
+     "labelEn": "Values",
+     "text": "$f(2)=2(4)-2+3=9$；$g(4)=16-20-1=-5$。",
+     "textEn": "$f(2)=2(4)-2+3=9$; $g(4)=16-20-1=-5$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$p(3)=9-5=\\boxed{4}$。",
+     "textEn": "$p(3)=9-5=\\boxed{4}$."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-03-19",
+   "page": 3,
+   "file": "2025-03-19-p03-2_7.webp",
+   "nq": "notes/q/ch03/2025-03-19-p03-2_7.webp",
+   "topicZh": "四点定三次式",
+   "topicEn": "Cubic from four values",
+   "zh": "已知三次多项式 $f(x)$ 满足 $f(0)=20$、$f(1)=8$、$f(2)=0$、$f(3)=14$，求 $f(x)$。",
+   "en": "Given that the cubic polynomial $f(x)$ satisfies $f(0)=20$, $f(1)=8$, $f(2)=0$ and $f(3)=14$, find $f(x)$.",
+   "hint": "$f(2)=0$ 是关键，用它提出 $(x-2)$ 后，剩下的二次式用另三点定。",
+   "hintEn": "$f(2)=0$ is the key: factor out $(x-2)$ and fix the quadratic with the other three values.",
+   "sol": [
+    {
+     "label": "设式",
+     "labelEn": "Set up",
+     "text": "$f(x)=(x-2)(ax^2+bx+c)$。",
+     "textEn": "$f(x)=(x-2)(ax^2+bx+c)$."
+    },
+    {
+     "label": "$f(0)=20$",
+     "labelEn": "$f(0)=20$",
+     "text": "$-2c=20\\Rightarrow c=-10$。",
+     "textEn": "$-2c=20\\Rightarrow c=-10$."
+    },
+    {
+     "label": "另两点",
+     "labelEn": "Other two",
+     "text": "$f(1)=8\\Rightarrow a+b=2$；$f(3)=14\\Rightarrow 3a+b=8$ → $a=3$，$b=-1$。",
+     "textEn": "$f(1)=8\\Rightarrow a+b=2$; $f(3)=14\\Rightarrow 3a+b=8$, so $a=3$, $b=-1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{f(x)=(x-2)(3x^2-x-10)=3x^3-7x^2-8x+20}$。",
+     "textEn": "$\\boxed{f(x)=(x-2)(3x^2-x-10)=3x^3-7x^2-8x+20}$."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-03-19",
+   "page": 3,
+   "file": "2025-03-19-p03-2_8.webp",
+   "nq": "notes/q/ch03/2025-03-19-p03-2_8.webp",
+   "topicZh": "分式是多项式",
+   "topicEn": "Fraction is a polynomial",
+   "zh": "若 $\\dfrac{ax^3+bx^2-3x+2b}{x^2-x-2}$ 是关于 $x$ 的多项式，求 $a$、$b$ 的值。",
+   "en": "If $\\dfrac{ax^3+bx^2-3x+2b}{x^2-x-2}$ is a polynomial in $x$, find the values of $a$ and $b$.",
+   "hint": "「是多项式」＝分母整除分子，分母两个根都是分子的根。",
+   "hintEn": "\"Is a polynomial\" means the denominator divides the numerator, so both roots of the denominator are roots of the numerator.",
+   "sol": [
+    {
+     "label": "拆分母",
+     "labelEn": "Factorise",
+     "text": "$x^2-x-2=(x-2)(x+1)$，需 $f(2)=f(-1)=0$。",
+     "textEn": "$x^2-x-2=(x-2)(x+1)$, so $f(2)=f(-1)=0$."
+    },
+    {
+     "label": "方程",
+     "labelEn": "Equations",
+     "text": "$f(2)=8a+6b-6=0\\Rightarrow 4a+3b=3$；$f(-1)=-a+3b+3=0\\Rightarrow -a+3b=-3$。",
+     "textEn": "$f(2)=8a+6b-6=0\\Rightarrow 4a+3b=3$; $f(-1)=-a+3b+3=0\\Rightarrow -a+3b=-3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "相减 $5a=6\\Rightarrow \\boxed{a=\\tfrac65,\\ b=-\\tfrac35}$。",
+     "textEn": "Subtracting, $5a=6\\Rightarrow \\boxed{a=\\tfrac65,\\ b=-\\tfrac35}$."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-03-19",
+   "page": 4,
+   "file": "2025-03-19-p04-2_9.webp",
+   "nq": "notes/q/ch03/2025-03-19-p04-2_9.webp",
+   "topicZh": "对称式换元（差）",
+   "topicEn": "Reciprocal substitution",
+   "zh": "若 $y=x-\\dfrac1x$，解方程 $x^4+5x^3-2x^2-5x+1=0$。",
+   "en": "If $y=x-\\dfrac1x$, solve the equation $x^4+5x^3-2x^2-5x+1=0$.",
+   "hint": "系数对称（1, 5, −2, −5, 1），两边同除 $x^2$，把 $x-\\frac1x$ 整块换成 $y$。",
+   "hintEn": "The coefficients are antisymmetric (1, 5, −2, −5, 1): divide by $x^2$ and replace the block $x-\\frac1x$ by $y$.",
+   "sol": [
+    {
+     "label": "除 $x^2$",
+     "labelEn": "Divide",
+     "text": "$\\left(x^2+\\frac1{x^2}\\right)+5\\left(x-\\frac1x\\right)-2=0$，且 $x^2+\\frac1{x^2}=y^2+2$。",
+     "textEn": "$\\left(x^2+\\frac1{x^2}\\right)+5\\left(x-\\frac1x\\right)-2=0$, with $x^2+\\frac1{x^2}=y^2+2$."
+    },
+    {
+     "label": "换元",
+     "labelEn": "Substitute",
+     "text": "$y^2+5y=0\\Rightarrow y=0$ 或 $y=-5$。",
+     "textEn": "$y^2+5y=0\\Rightarrow y=0$ or $y=-5$."
+    },
+    {
+     "label": "解回",
+     "labelEn": "Back",
+     "text": "$y=0$：$x^2=1\\Rightarrow x=\\pm1$；$y=-5$：$x^2+5x-1=0\\Rightarrow x=\\frac{-5\\pm\\sqrt{29}}{2}$。",
+     "textEn": "$y=0$: $x^2=1\\Rightarrow x=\\pm1$; $y=-5$: $x^2+5x-1=0\\Rightarrow x=\\frac{-5\\pm\\sqrt{29}}{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{x=1,\\ -1,\\ \\frac{-5+\\sqrt{29}}{2},\\ \\frac{-5-\\sqrt{29}}{2}}$。",
+     "textEn": "$\\boxed{x=1,\\ -1,\\ \\frac{-5+\\sqrt{29}}{2},\\ \\frac{-5-\\sqrt{29}}{2}}$."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-03-19",
+   "page": 4,
+   "file": "2025-03-19-p04-3_1.webp",
+   "nq": "notes/q/ch03/2025-03-19-p04-3_1.webp",
+   "topicZh": "对称式换元（和）",
+   "topicEn": "Substitution $u=x+\\frac1x$",
+   "zh": "若 $u=x+\\dfrac1x$，解方程 $3x^4+4x^3-14x^2+4x+3=0$。",
+   "en": "If $u=x+\\dfrac1x$, solve the equation $3x^4+4x^3-14x^2+4x+3=0$.",
+   "hint": "系数对称（3, 4, −14, 4, 3），除 $x^2$ 后把 $x+\\frac1x$ 换成 $u$，$x^2+\\frac1{x^2}=u^2-2$。",
+   "hintEn": "Symmetric coefficients (3, 4, −14, 4, 3): divide by $x^2$, put $x+\\frac1x=u$ and $x^2+\\frac1{x^2}=u^2-2$.",
+   "sol": [
+    {
+     "label": "除 $x^2$",
+     "labelEn": "Divide",
+     "text": "$3\\left(x^2+\\frac1{x^2}\\right)+4\\left(x+\\frac1x\\right)-14=0$。",
+     "textEn": "$3\\left(x^2+\\frac1{x^2}\\right)+4\\left(x+\\frac1x\\right)-14=0$."
+    },
+    {
+     "label": "方程",
+     "labelEn": "Equation",
+     "text": "$3(u^2-2)+4u-14=0\\Rightarrow 3u^2+4u-20=0\\Rightarrow(3u+10)(u-2)=0$，$u=2$ 或 $-\\tfrac{10}3$。",
+     "textEn": "$3(u^2-2)+4u-14=0\\Rightarrow 3u^2+4u-20=0\\Rightarrow(3u+10)(u-2)=0$, so $u=2$ or $-\\tfrac{10}3$."
+    },
+    {
+     "label": "解回",
+     "labelEn": "Back",
+     "text": "$u=2$：$x^2-2x+1=0\\Rightarrow x=1$（重根）；$u=-\\tfrac{10}3$：$3x^2+10x+3=0\\Rightarrow x=-3$ 或 $-\\tfrac13$。",
+     "textEn": "$u=2$: $x^2-2x+1=0\\Rightarrow x=1$ (double); $u=-\\tfrac{10}3$: $3x^2+10x+3=0\\Rightarrow x=-3$ or $-\\tfrac13$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{x=1,\\ -3,\\ -\\tfrac13}$。",
+     "textEn": "$\\boxed{x=1,\\ -3,\\ -\\tfrac13}$."
+    }
+   ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-03-19",
+   "page": 4,
+   "file": "2025-03-19-p04-3_2.webp",
+   "nq": "notes/q/ch03/2025-03-19-p04-3_2.webp",
+   "topicZh": "对称四项式",
+   "topicEn": "Palindromic quartic",
+   "zh": "解方程 $6x^4-35x^3+62x^2-35x+6=0$。",
+   "en": "Solve the equation $6x^4-35x^3+62x^2-35x+6=0$.",
+   "hint": "系数回文（6, −35, 62, −35, 6），除 $x^2$ 换 $u=x+\\frac1x$。",
+   "hintEn": "Palindromic coefficients (6, −35, 62, −35, 6): divide by $x^2$ and put $u=x+\\frac1x$.",
+   "sol": [
+    {
+     "label": "换元",
+     "labelEn": "Substitute",
+     "text": "$6(u^2-2)-35u+62=0\\Rightarrow 6u^2-35u+50=0$。",
+     "textEn": "$6(u^2-2)-35u+62=0\\Rightarrow 6u^2-35u+50=0$."
+    },
+    {
+     "label": "解 $u$",
+     "labelEn": "Solve $u$",
+     "text": "$(3u-10)(2u-5)=0\\Rightarrow u=\\tfrac{10}3$ 或 $\\tfrac52$。",
+     "textEn": "$(3u-10)(2u-5)=0\\Rightarrow u=\\tfrac{10}3$ or $\\tfrac52$."
+    },
+    {
+     "label": "解回",
+     "labelEn": "Back",
+     "text": "$u=\\tfrac{10}3$：$3x^2-10x+3=0\\Rightarrow x=3,\\ \\tfrac13$；$u=\\tfrac52$：$2x^2-5x+2=0\\Rightarrow x=2,\\ \\tfrac12$。",
+     "textEn": "$u=\\tfrac{10}3$: $3x^2-10x+3=0\\Rightarrow x=3,\\ \\tfrac13$; $u=\\tfrac52$: $2x^2-5x+2=0\\Rightarrow x=2,\\ \\tfrac12$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{x=2,\\ 3,\\ \\tfrac12,\\ \\tfrac13}$。",
+     "textEn": "$\\boxed{x=2,\\ 3,\\ \\tfrac12,\\ \\tfrac13}$."
+    }
+   ]
+  },
+  {
+   "no": "3.4",
+   "date": "2025-03-19",
+   "page": 4,
+   "file": "2025-03-19-p04-3_4.webp",
+   "nq": "notes/q/ch03/2025-03-19-p04-3_4.webp",
+   "topicZh": "商的余式回推",
+   "topicEn": "Quotient remainder fed back",
+   "zh": "已知 $P(x)$ 除以 $x-1$ 的商为 $Q(x)$、余式为 $1$；$Q(x)$ 除以 $x+2$ 的余式为 $-2$。求 $P(x)$ 除以 $(x-1)(x+2)$ 的余式。",
+   "en": "Given that dividing $P(x)$ by $x-1$ gives quotient $Q(x)$ and remainder $1$, and that $Q(x)$ leaves a remainder of $-2$ when divided by $x+2$, find the remainder when $P(x)$ is divided by $(x-1)(x+2)$.",
+   "hint": "先把 $Q(-2)=-2$ 翻译成 $P(-2)$ 的值，再用 $P(1)=1$ 设 $ax+b$。",
+   "hintEn": "Turn $Q(-2)=-2$ into a value of $P(-2)$, then use $P(1)=1$ with $ax+b$.",
+   "sol": [
+    {
+     "label": "两个值",
+     "labelEn": "Two values",
+     "text": "$P(x)=(x-1)Q(x)+1\\Rightarrow P(1)=1$；$P(-2)=(-3)(-2)+1=7$。",
+     "textEn": "$P(x)=(x-1)Q(x)+1\\Rightarrow P(1)=1$; $P(-2)=(-3)(-2)+1=7$."
+    },
+    {
+     "label": "设余式",
+     "labelEn": "Set up",
+     "text": "$a+b=1$；$-2a+b=7$。",
+     "textEn": "$a+b=1$; $-2a+b=7$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a=-2$、$b=3$，$\\boxed{R(x)=-2x+3}$。",
+     "textEn": "$a=-2$, $b=3$, so $\\boxed{R(x)=-2x+3}$."
+    }
+   ]
+  },
+  {
+   "no": "3.5",
+   "date": "2025-03-19",
+   "page": 4,
+   "file": "2025-03-19-p04-3_5.webp",
+   "nq": "notes/q/ch03/2025-03-19-p04-3_5.webp",
+   "topicZh": "选择题 · 整体代入",
+   "topicEn": "MCQ · shifted polynomial",
+   "zh": "求多项式 $f(x+2)$ 除以 $x-2$ 的余式。A $f(-2)$　B $f(0)$　C $f(2)$　D $f(4)$",
+   "en": "Find the remainder when the polynomial $f(x+2)$ is divided by $x-2$. A $f(-2)$　B $f(0)$　C $f(2)$　D $f(4)$",
+   "hint": "除以 $x-2$ 的余式＝整个式子代 $x=2$，注意代进去是 $f(4)$ 而不是 $f(2)$。",
+   "hintEn": "The remainder modulo $x-2$ is the value at $x=2$ — which is $f(4)$, not $f(2)$.",
+   "sol": [
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "余式 $=f(2+2)=f(4)$。",
+     "textEn": "Remainder $=f(2+2)=f(4)$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "余式是常数 $f(4)$，$\\boxed{\\text{D}}$。",
+     "textEn": "The remainder is the constant $f(4)$, so $\\boxed{\\text{D}}$."
+    }
+   ]
+  },
+  {
+   "no": "3.6",
+   "date": "2025-03-19",
+   "page": 5,
+   "file": "2025-03-19-p05-3_6.webp",
+   "files": [
+    "2025-03-19-p05-8.webp"
+   ],
+   "nq": "notes/q/ch03/2025-03-19-p05-3_6.webp",
+   "topicZh": "二次因式定 $a$",
+   "topicEn": "Quadratic factor, find $a$",
+   "zh": "若 $x^2-3x+1$ 是 $2x^4+ax^3+9x^2+bx-2$ 的因式，求 $a$ 的值。A $-9$　B $-6$　C $6$　D $9$（同一页还印了一道同题的往年题第 8 题，选项 D 改成 $10$，两张切图已合并为本卡。）",
+   "en": "If $x^2-3x+1$ is a factor of $2x^4+ax^3+9x^2+bx-2$, find $a$. A $-9$　B $-6$　C $6$　D $9$ (A duplicate past-year copy, Q8, with option D changed to 10, is printed on the same page; both crops are merged into this card.)",
+   "hint": "商是二次：设 $(x^2-3x+1)(2x^2+px+q)$，常数项先定 $q$，再用 $x^2$ 项定 $p$。",
+   "hintEn": "The quotient is quadratic: write $(x^2-3x+1)(2x^2+px+q)$, fix $q$ from the constant, then $p$ from the $x^2$ term.",
+   "sol": [
+    {
+     "label": "设商",
+     "labelEn": "Set up",
+     "text": "$(x^2-3x+1)(2x^2+px+q)$，常数项给 $q=-2$。",
+     "textEn": "$(x^2-3x+1)(2x^2+px+q)$; the constant term gives $q=-2$."
+    },
+    {
+     "label": "$x^2$ 项",
+     "labelEn": "$x^2$ term",
+     "text": "$q-3p+2=9\\Rightarrow -3p=9\\Rightarrow p=-3$。",
+     "textEn": "$q-3p+2=9\\Rightarrow -3p=9\\Rightarrow p=-3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a=p-6=-9$，$\\boxed{\\text{A}}$；顺带 $b=-3q+p=6-3=3$。",
+     "textEn": "$a=p-6=-9$, so $\\boxed{\\text{A}}$; also $b=-3q+p=6-3=3$."
+    }
+   ]
+  },
+  {
+   "no": "3.7",
+   "date": "2025-03-19",
+   "page": 5,
+   "file": "2025-03-19-p05-3_7.webp",
+   "nq": "notes/q/ch03/2025-03-19-p05-3_7.webp",
+   "topicZh": "选择题 · 谁不是因式",
+   "topicEn": "MCQ · which is not a factor",
+   "zh": "下列哪一项不是 $x^{48}-4x^{12}+3$ 的因式？A $x+1$　B $x^2+1$　C $x^3+1$　D $x^4+1$",
+   "en": "Which of the following is not a factor of $x^{48}-4x^{12}+3$? A $x+1$　B $x^2+1$　C $x^3+1$　D $x^4+1$",
+   "hint": "把 $x^{12}$ 当整体：$x^{48}=(x^{12})^4$；每个选项都在给 $x^{12}$ 或 $x^4$ 一个特殊值。",
+   "hintEn": "Treat $x^{12}$ as one block since $x^{48}=(x^{12})^4$; each option imposes a special value on $x^4$.",
+   "sol": [
+    {
+     "label": "A",
+     "labelEn": "A",
+     "text": "$x=-1$：$1-4+3=0$，是因式。",
+     "textEn": "$x=-1$: $1-4+3=0$, so it is a factor."
+    },
+    {
+     "label": "B",
+     "labelEn": "B",
+     "text": "$x^2=-1\\Rightarrow x^{12}=1$：$1-4+3=0$，是因式。",
+     "textEn": "$x^2=-1\\Rightarrow x^{12}=1$: $1-4+3=0$, so it is a factor."
+    },
+    {
+     "label": "C",
+     "labelEn": "C",
+     "text": "$x^3=-1\\Rightarrow x^{12}=1$：$0$，是因式。",
+     "textEn": "$x^3=-1\\Rightarrow x^{12}=1$, giving $0$: a factor."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$x^4=-1\\Rightarrow x^{12}=-1$、$x^{48}=1$：$1+4+3=8\\neq0$，$\\boxed{\\text{D}}$ 不是因式。",
+     "textEn": "$x^4=-1\\Rightarrow x^{12}=-1$, $x^{48}=1$: $1+4+3=8\\neq0$, so $\\boxed{\\text{D}}$ is not a factor."
+    }
+   ]
+  },
+  {
+   "no": "3.8",
+   "date": "2025-03-19",
+   "page": 5,
+   "file": "2025-03-19-p05-3_8.webp",
+   "nq": "notes/q/ch03/2025-03-19-p05-3_8.webp",
+   "topicZh": "三个余式求 $a+b+c$",
+   "topicEn": "Three remainders, find $a+b+c$",
+   "zh": "若 $f(x)$ 除以 $(x-a)(x-b)$、$(x-b)(x-c)$、$(x-c)(x-a)$ 的余式分别是 $3x+2$、$5x-4$、$4x-3$，求 $a+b+c$ 的值。",
+   "en": "If the remainders when $f(x)$ is divided by $(x-a)(x-b)$, $(x-b)(x-c)$ and $(x-c)(x-a)$ are $3x+2$, $5x-4$ and $4x-3$ respectively, find $a+b+c$.",
+   "hint": "每个余式都含一个共同的根：$f(a)$ 可以从第一、第三两个余式各算一次，令它们相等就解出 $a$。",
+   "hintEn": "Each pair of remainders shares a root: compute $f(a)$ from the first and third remainders, equate and solve for $a$.",
+   "sol": [
+    {
+     "label": "$a$",
+     "labelEn": "$a$",
+     "text": "$f(a)=3a+2=4a-3\\Rightarrow a=5$。",
+     "textEn": "$f(a)=3a+2=4a-3\\Rightarrow a=5$."
+    },
+    {
+     "label": "$b$",
+     "labelEn": "$b$",
+     "text": "$f(b)=3b+2=5b-4\\Rightarrow b=3$。",
+     "textEn": "$f(b)=3b+2=5b-4\\Rightarrow b=3$."
+    },
+    {
+     "label": "$c$",
+     "labelEn": "$c$",
+     "text": "$f(c)=5c-4=4c-3\\Rightarrow c=1$。",
+     "textEn": "$f(c)=5c-4=4c-3\\Rightarrow c=1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a+b+c=5+3+1=\\boxed{9}$。",
+     "textEn": "$a+b+c=5+3+1=\\boxed{9}$."
+    }
+   ]
+  }
+ ],
+ "26": [
+  {
+   "no": "11",
+   "date": "2026-07-15",
+   "page": 1,
+   "file": "2026-07-15-p01-11.webp",
+   "nq": "notes/q/ch26/2026-07-15-p01-11.webp",
+   "topicZh": "组合概率",
+   "topicEn": "Probability by counting",
+   "zh": "在 $15$ 张一样的卡片上分别写上 $1,2,3,\\dots,15$。从中任意抽取 $4$ 张，求抽得 $2$ 张小于 $5$、$2$ 张大于 $10$ 的概率。",
+   "en": "On $15$ identical cards are written $1,2,3,\\dots,15$. Four cards are drawn at random. Find the probability that two of the cards are less than $5$ and two are greater than $10$.",
+   "hint": "先数清两堆各几张：小于 $5$ 的是 $1$–$4$ 共 $4$ 张，大于 $10$ 的是 $11$–$15$ 共 $5$ 张。再从两堆各取 $2$ 张，分母是全部 $15$ 张里抽 $4$ 张。",
+   "hintEn": "Count each pile first: below $5$ means $1$–$4$, four cards; above $10$ means $11$–$15$, five cards. Take two from each pile, over all choices of four from fifteen.",
+   "sol": [
+    {
+     "label": "分子",
+     "labelEn": "Numerator",
+     "text": "两张来自 $\\{1,2,3,4\\}$、两张来自 $\\{11,12,13,14,15\\}$：$\\dbinom{4}{2}\\times\\dbinom{5}{2}=6\\times10=60$。",
+     "textEn": "Two from $\\{1,2,3,4\\}$ and two from $\\{11,\\dots,15\\}$: $\\dbinom{4}{2}\\times\\dbinom{5}{2}=6\\times10=60$."
+    },
+    {
+     "label": "分母",
+     "labelEn": "Denominator",
+     "text": "从 $15$ 张里抽 $4$ 张，不计顺序：$\\dbinom{15}{4}=\\dfrac{15\\cdot14\\cdot13\\cdot12}{24}=1365$。",
+     "textEn": "Draw four of fifteen, order irrelevant: $\\dbinom{15}{4}=\\dfrac{15\\cdot14\\cdot13\\cdot12}{24}=1365$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$P=\\dfrac{60}{1365}=\\boxed{\\dfrac{4}{91}}\\approx0.0440$。老师原稿停在这一步没写完，但式子已经对了。",
+     "textEn": "$P=\\dfrac{60}{1365}=\\boxed{\\dfrac{4}{91}}\\approx0.0440$. The teacher's notes stop at the set-up, which is already correct."
+    }
+   ]
+  }
+ ]
+}

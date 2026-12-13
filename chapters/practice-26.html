@@ -312,6 +312,21 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 .ncr button{background:none;border:0;color:#e8e6e0;border-radius:999px;padding:3px 9px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .ncr button:hover{background:rgba(255,255,255,.16)}
 @media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
+.nqsec{margin:34px 0 20px}
+.nqgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.nqcard{border:1px solid var(--border);border-radius:4px;background:var(--card);overflow:hidden}
+.nqcard>summary{list-style:none;cursor:pointer;display:block}
+.nqcard>summary::-webkit-details-marker{display:none}
+.nqbox{max-height:168px;overflow:hidden;position:relative;background:#fff}
+.nqbox::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff)}
+.nqbox img{display:block;width:100%}
+.nqcard[open] .nqbox{max-height:none}
+.nqcard[open] .nqbox::after{display:none}
+.nqcap{display:flex;align-items:baseline;gap:8px;padding:8px 11px;border-top:1px solid var(--border);font-family:var(--mono);font-size:11px;color:var(--muted,#7b766c)}
+.nqcap b{color:var(--accent);font-size:12px}
+.nqcap i{margin-left:auto;font-style:normal;color:var(--accent)}
+.nqcard[open] .nqcap i::after{content:"▴"}
+.nqcap i::after{content:"▾"}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
 @media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
@@ -489,6 +504,360 @@ body{background-image:none}
         <a class="tpback" href="26.html#notes" data-zh="这一章的笔记 · 30 页 →" data-en="Notes for this chapter · 30 pages →">这一章的笔记 · 30 页 →</a>
         <div class="tpnbs"><a href="26.html#notes"><img loading="lazy" src="../notes/ch26/2026-07-29-p01.webp" alt=""></a><a href="26.html#notes"><img loading="lazy" src="../notes/ch26/2026-07-29-p02.webp" alt=""></a><a href="26.html#notes"><img loading="lazy" src="../notes/ch26/2026-07-29-p03.webp" alt=""></a></div>
       </div>
+      <section class="nqsec" id="nq">
+    <h2 class="chsec"><b>NOTES</b><span data-zh="笔记题" data-en="From the notes">笔记题</span>
+      <span style="font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);margin-left:auto">105 <span data-zh="道" data-en="items">道</span> · 1 <span data-zh="已排版" data-en="typeset">已排版</span></span></h2>
+    <div class="note" data-zh="老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。" data-en="Questions your teacher worked through in class. Typeset ones come first: open Teacher's scan for the handwriting. The rest are still the original crops.">老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。</div>
+    <article class="qcard nqtyped">
+        <header class="qhead">
+          <span class="qno">11</span>
+          <span class="chip" data-zh="组合概率" data-en="Probability by counting">组合概率</span>
+          <span class="badge" data-zh="笔记 · 2026-07-15 p.1" data-en="Notes · 2026-07-15 p.1">笔记 · 2026-07-15 p.1</span>
+          <div class="right"></div>
+        </header>
+        <div class="qbody">
+          <p class="stem" data-lang="en">On <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span> identical cards are written <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">15</span></span></span></span>. Four cards are drawn at random. Find the probability that two of the cards are less than <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span> and two are greater than <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span>.</p>
+          <p class="stem" data-lang="zh">在 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span> 张一样的卡片上分别写上 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">15</span></span></span></span>。从中任意抽取 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 张，求抽得 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> 张小于 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span>、<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> 张大于 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span> 的概率。</p>
+          <details class="fold nqimg">
+            <summary><span class="fico">▣</span><span class="ftitle" data-zh="老师原稿 · 展开看整段演算" data-en="Teacher's scan · the whole stretch">老师原稿 · 展开看整段演算</span><span class="fchev"></span></summary>
+            <div class="fold-body figbox"><img src="../notes/q/ch26/2026-07-15-p01-11.webp" alt="2026-07-15 p1 原稿" loading="eager" decoding="async"></div>
+          </details>
+          <details class="fold hint">
+            <summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint · open only if stuck">提示 · 卡住了再看</span><span class="fchev"></span></summary>
+            <div class="fold-body"><span data-lang="zh">先数清两堆各几张：小于 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span> 的是 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>–<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 共 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 张，大于 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span> 的是 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">11</span></span></span></span>–<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span> 共 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span> 张。再从两堆各取 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> 张，分母是全部 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span> 张里抽 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 张。</span><span data-lang="en">Count each pile first: below <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span> means <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>–<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>, four cards; above <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span> means <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">11</span></span></span></span>–<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span>, five cards. Take two from each pile, over all choices of four from fifteen.</span></div>
+          </details>
+          <details class="fold sol">
+            <summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span><span class="fchev"></span></summary>
+            <div class="fold-body">
+            <div class="srow">
+              <span class="slabel" data-zh="分子" data-en="Numerator">分子</span>
+              <div class="stext"><span data-lang="zh">两张来自 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mclose">}</span></span></span></span>、两张来自 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">11</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">12</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">13</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">14</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">15</span><span class="mclose">}</span></span></span></span>：<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">5</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">6</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">60</span></span></span></span>。</span><span data-lang="en">Two from <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mclose">}</span></span></span></span> and two from <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">11</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">15</span><span class="mclose">}</span></span></span></span>: <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">5</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">6</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">60</span></span></span></span>.</span></div>
+            </div>
+            <div class="srow">
+              <span class="slabel" data-zh="分母" data-en="Denominator">分母</span>
+              <div class="stext"><span data-lang="zh">从 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span> 张里抽 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 张，不计顺序：<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">15</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">24</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">15</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">14</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">13</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">12</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1365</span></span></span></span>。</span><span data-lang="en">Draw four of fifteen, order irrelevant: <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">15</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">24</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">15</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">14</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">13</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">12</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1365</span></span></span></span>.</span></div>
+            </div>
+            <div class="srow">
+              <span class="slabel" data-zh="答案" data-en="Answer">答案</span>
+              <div class="stext"><span data-lang="zh"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1365</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">60</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.6874em;vertical-align:-1.026em;"></span><span class="mord"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6614em;"><span style="top:-4.6874em;"><span class="pstrut" style="height:4.6874em;"></span><span class="boxpad"><span class="mord"><span class="mord"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">91</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span><span style="top:-3.6614em;"><span class="pstrut" style="height:4.6874em;"></span><span class="katex-stretchy fbox" style="height:2.6874em;border-style:solid;border-width:0.04em;"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.026em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.0440</span></span></span></span>。老师原稿停在这一步没写完，但式子已经对了。</span><span data-lang="en"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1365</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">60</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.6874em;vertical-align:-1.026em;"></span><span class="mord"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6614em;"><span style="top:-4.6874em;"><span class="pstrut" style="height:4.6874em;"></span><span class="boxpad"><span class="mord"><span class="mord"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">91</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span><span style="top:-3.6614em;"><span class="pstrut" style="height:4.6874em;"></span><span class="katex-stretchy fbox" style="height:2.6874em;border-style:solid;border-width:0.04em;"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.026em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.0440</span></span></span></span>. The teacher's notes stop at the set-up, which is already correct.</span></div>
+            </div></div>
+          </details>
+        </div>
+      </article>
+    <div class="nqgrid"><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p09-31.webp" alt="2026-07-29 p9 31"></div>
+      <div class="nqcap"><b>31</b><span>2026-07-29 · p9</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p09-31_2.webp" alt="2026-07-29 p9 31_2"></div>
+      <div class="nqcap"><b>31</b><span>2026-07-29 · p9</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p09-32.webp" alt="2026-07-29 p9 32"></div>
+      <div class="nqcap"><b>32</b><span>2026-07-29 · p9</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p09-33.webp" alt="2026-07-29 p9 33"></div>
+      <div class="nqcap"><b>33</b><span>2026-07-29 · p9</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p09-33_2.webp" alt="2026-07-29 p9 33_2"></div>
+      <div class="nqcap"><b>33</b><span>2026-07-29 · p9</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p09-34.webp" alt="2026-07-29 p9 34"></div>
+      <div class="nqcap"><b>34</b><span>2026-07-29 · p9</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p09-34_2.webp" alt="2026-07-29 p9 34_2"></div>
+      <div class="nqcap"><b>34</b><span>2026-07-29 · p9</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p09-35.webp" alt="2026-07-29 p9 35"></div>
+      <div class="nqcap"><b>35</b><span>2026-07-29 · p9</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p08-27.webp" alt="2026-07-29 p8 27"></div>
+      <div class="nqcap"><b>27</b><span>2026-07-29 · p8</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p08-28.webp" alt="2026-07-29 p8 28"></div>
+      <div class="nqcap"><b>28</b><span>2026-07-29 · p8</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p08-29.webp" alt="2026-07-29 p8 29"></div>
+      <div class="nqcap"><b>29</b><span>2026-07-29 · p8</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p08-30.webp" alt="2026-07-29 p8 30"></div>
+      <div class="nqcap"><b>30</b><span>2026-07-29 · p8</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-17.webp" alt="2026-07-29 p7 17"></div>
+      <div class="nqcap"><b>17</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-18.webp" alt="2026-07-29 p7 18"></div>
+      <div class="nqcap"><b>18</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-19.webp" alt="2026-07-29 p7 19"></div>
+      <div class="nqcap"><b>19</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-20.webp" alt="2026-07-29 p7 20"></div>
+      <div class="nqcap"><b>20</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-21.webp" alt="2026-07-29 p7 21"></div>
+      <div class="nqcap"><b>21</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-22.webp" alt="2026-07-29 p7 22"></div>
+      <div class="nqcap"><b>22</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-23.webp" alt="2026-07-29 p7 23"></div>
+      <div class="nqcap"><b>23</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-24.webp" alt="2026-07-29 p7 24"></div>
+      <div class="nqcap"><b>24</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-25.webp" alt="2026-07-29 p7 25"></div>
+      <div class="nqcap"><b>25</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p07-26.webp" alt="2026-07-29 p7 26"></div>
+      <div class="nqcap"><b>26</b><span>2026-07-29 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-10.webp" alt="2026-07-29 p6 10"></div>
+      <div class="nqcap"><b>10</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-11.webp" alt="2026-07-29 p6 11"></div>
+      <div class="nqcap"><b>11</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-12.webp" alt="2026-07-29 p6 12"></div>
+      <div class="nqcap"><b>12</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-13.webp" alt="2026-07-29 p6 13"></div>
+      <div class="nqcap"><b>13</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-14.webp" alt="2026-07-29 p6 14"></div>
+      <div class="nqcap"><b>14</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-15.webp" alt="2026-07-29 p6 15"></div>
+      <div class="nqcap"><b>15</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-16.webp" alt="2026-07-29 p6 16"></div>
+      <div class="nqcap"><b>16</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-7.webp" alt="2026-07-29 p6 7"></div>
+      <div class="nqcap"><b>7</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-8.webp" alt="2026-07-29 p6 8"></div>
+      <div class="nqcap"><b>8</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p06-9.webp" alt="2026-07-29 p6 9"></div>
+      <div class="nqcap"><b>9</b><span>2026-07-29 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p05-1.webp" alt="2026-07-29 p5 1"></div>
+      <div class="nqcap"><b>1</b><span>2026-07-29 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p05-2.webp" alt="2026-07-29 p5 2"></div>
+      <div class="nqcap"><b>2</b><span>2026-07-29 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p05-3.webp" alt="2026-07-29 p5 3"></div>
+      <div class="nqcap"><b>3</b><span>2026-07-29 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p05-4.webp" alt="2026-07-29 p5 4"></div>
+      <div class="nqcap"><b>4</b><span>2026-07-29 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p05-5.webp" alt="2026-07-29 p5 5"></div>
+      <div class="nqcap"><b>5</b><span>2026-07-29 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p05-6.webp" alt="2026-07-29 p5 6"></div>
+      <div class="nqcap"><b>6</b><span>2026-07-29 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p05-6_2.webp" alt="2026-07-29 p5 6_2"></div>
+      <div class="nqcap"><b>6</b><span>2026-07-29 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p04-25.webp" alt="2026-07-29 p4 25"></div>
+      <div class="nqcap"><b>25</b><span>2026-07-29 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p04-26.webp" alt="2026-07-29 p4 26"></div>
+      <div class="nqcap"><b>26</b><span>2026-07-29 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p04-27.webp" alt="2026-07-29 p4 27"></div>
+      <div class="nqcap"><b>27</b><span>2026-07-29 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p03-20.webp" alt="2026-07-29 p3 20"></div>
+      <div class="nqcap"><b>20</b><span>2026-07-29 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p03-22.webp" alt="2026-07-29 p3 22"></div>
+      <div class="nqcap"><b>22</b><span>2026-07-29 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p03-23.webp" alt="2026-07-29 p3 23"></div>
+      <div class="nqcap"><b>23</b><span>2026-07-29 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p02-14.webp" alt="2026-07-29 p2 14"></div>
+      <div class="nqcap"><b>14</b><span>2026-07-29 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p02-16.webp" alt="2026-07-29 p2 16"></div>
+      <div class="nqcap"><b>16</b><span>2026-07-29 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p02-19.webp" alt="2026-07-29 p2 19"></div>
+      <div class="nqcap"><b>19</b><span>2026-07-29 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p10-36.webp" alt="2026-07-29 p10 36"></div>
+      <div class="nqcap"><b>36</b><span>2026-07-29 · p10</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p01-6.webp" alt="2026-07-29 p1 6"></div>
+      <div class="nqcap"><b>6</b><span>2026-07-29 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p01-7.webp" alt="2026-07-29 p1 7"></div>
+      <div class="nqcap"><b>7</b><span>2026-07-29 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p01-8.webp" alt="2026-07-29 p1 8"></div>
+      <div class="nqcap"><b>8</b><span>2026-07-29 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-29-p01-9.webp" alt="2026-07-29 p1 9"></div>
+      <div class="nqcap"><b>9</b><span>2026-07-29 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p07-1.webp" alt="2026-07-22 p7 1"></div>
+      <div class="nqcap"><b>1</b><span>2026-07-22 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p07-3.webp" alt="2026-07-22 p7 3"></div>
+      <div class="nqcap"><b>3</b><span>2026-07-22 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p07-4.webp" alt="2026-07-22 p7 4"></div>
+      <div class="nqcap"><b>4</b><span>2026-07-22 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p06-37.webp" alt="2026-07-22 p6 37"></div>
+      <div class="nqcap"><b>37</b><span>2026-07-22 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p05-36.webp" alt="2026-07-22 p5 36"></div>
+      <div class="nqcap"><b>36</b><span>2026-07-22 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p04-35.webp" alt="2026-07-22 p4 35"></div>
+      <div class="nqcap"><b>35</b><span>2026-07-22 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p04-35_2.webp" alt="2026-07-22 p4 35_2"></div>
+      <div class="nqcap"><b>35</b><span>2026-07-22 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p03-35.webp" alt="2026-07-22 p3 35"></div>
+      <div class="nqcap"><b>35</b><span>2026-07-22 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p02-33.webp" alt="2026-07-22 p2 33"></div>
+      <div class="nqcap"><b>33</b><span>2026-07-22 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p02-34.webp" alt="2026-07-22 p2 34"></div>
+      <div class="nqcap"><b>34</b><span>2026-07-22 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p02-34_2.webp" alt="2026-07-22 p2 34_2"></div>
+      <div class="nqcap"><b>34</b><span>2026-07-22 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p01-30.webp" alt="2026-07-22 p1 30"></div>
+      <div class="nqcap"><b>30</b><span>2026-07-22 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p01-31.webp" alt="2026-07-22 p1 31"></div>
+      <div class="nqcap"><b>31</b><span>2026-07-22 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-22-p01-32.webp" alt="2026-07-22 p1 32"></div>
+      <div class="nqcap"><b>32</b><span>2026-07-22 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p07-28.webp" alt="2026-07-15 p7 28"></div>
+      <div class="nqcap"><b>28</b><span>2026-07-15 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p07-29.webp" alt="2026-07-15 p7 29"></div>
+      <div class="nqcap"><b>29</b><span>2026-07-15 · p7</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p06-25.webp" alt="2026-07-15 p6 25"></div>
+      <div class="nqcap"><b>25</b><span>2026-07-15 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p06-26.webp" alt="2026-07-15 p6 26"></div>
+      <div class="nqcap"><b>26</b><span>2026-07-15 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p06-27.webp" alt="2026-07-15 p6 27"></div>
+      <div class="nqcap"><b>27</b><span>2026-07-15 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p05-22.webp" alt="2026-07-15 p5 22"></div>
+      <div class="nqcap"><b>22</b><span>2026-07-15 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p05-23.webp" alt="2026-07-15 p5 23"></div>
+      <div class="nqcap"><b>23</b><span>2026-07-15 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p05-24.webp" alt="2026-07-15 p5 24"></div>
+      <div class="nqcap"><b>24</b><span>2026-07-15 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p04-19.webp" alt="2026-07-15 p4 19"></div>
+      <div class="nqcap"><b>19</b><span>2026-07-15 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p04-20.webp" alt="2026-07-15 p4 20"></div>
+      <div class="nqcap"><b>20</b><span>2026-07-15 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p04-21.webp" alt="2026-07-15 p4 21"></div>
+      <div class="nqcap"><b>21</b><span>2026-07-15 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p03-17.webp" alt="2026-07-15 p3 17"></div>
+      <div class="nqcap"><b>17</b><span>2026-07-15 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p03-18.webp" alt="2026-07-15 p3 18"></div>
+      <div class="nqcap"><b>18</b><span>2026-07-15 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p02-14.webp" alt="2026-07-15 p2 14"></div>
+      <div class="nqcap"><b>14</b><span>2026-07-15 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p02-15.webp" alt="2026-07-15 p2 15"></div>
+      <div class="nqcap"><b>15</b><span>2026-07-15 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p02-16.webp" alt="2026-07-15 p2 16"></div>
+      <div class="nqcap"><b>16</b><span>2026-07-15 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p01-10.webp" alt="2026-07-15 p1 10"></div>
+      <div class="nqcap"><b>10</b><span>2026-07-15 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p01-12.webp" alt="2026-07-15 p1 12"></div>
+      <div class="nqcap"><b>12</b><span>2026-07-15 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-15-p01-13.webp" alt="2026-07-15 p1 13"></div>
+      <div class="nqcap"><b>13</b><span>2026-07-15 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p06-7.webp" alt="2026-07-08 p6 7"></div>
+      <div class="nqcap"><b>7</b><span>2026-07-08 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p06-8.webp" alt="2026-07-08 p6 8"></div>
+      <div class="nqcap"><b>8</b><span>2026-07-08 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p06-9.webp" alt="2026-07-08 p6 9"></div>
+      <div class="nqcap"><b>9</b><span>2026-07-08 · p6</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p05-4.webp" alt="2026-07-08 p5 4"></div>
+      <div class="nqcap"><b>4</b><span>2026-07-08 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p05-5.webp" alt="2026-07-08 p5 5"></div>
+      <div class="nqcap"><b>5</b><span>2026-07-08 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p05-6.webp" alt="2026-07-08 p5 6"></div>
+      <div class="nqcap"><b>6</b><span>2026-07-08 · p5</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p04-1.webp" alt="2026-07-08 p4 1"></div>
+      <div class="nqcap"><b>1</b><span>2026-07-08 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p04-2.webp" alt="2026-07-08 p4 2"></div>
+      <div class="nqcap"><b>2</b><span>2026-07-08 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p04-3.webp" alt="2026-07-08 p4 3"></div>
+      <div class="nqcap"><b>3</b><span>2026-07-08 · p4</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p03-19.webp" alt="2026-07-08 p3 19"></div>
+      <div class="nqcap"><b>19</b><span>2026-07-08 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p03-20.webp" alt="2026-07-08 p3 20"></div>
+      <div class="nqcap"><b>20</b><span>2026-07-08 · p3</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p02-15.webp" alt="2026-07-08 p2 15"></div>
+      <div class="nqcap"><b>15</b><span>2026-07-08 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p02-16.webp" alt="2026-07-08 p2 16"></div>
+      <div class="nqcap"><b>16</b><span>2026-07-08 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p02-17.webp" alt="2026-07-08 p2 17"></div>
+      <div class="nqcap"><b>17</b><span>2026-07-08 · p2</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p01-11.webp" alt="2026-07-08 p1 11"></div>
+      <div class="nqcap"><b>11</b><span>2026-07-08 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p01-12.webp" alt="2026-07-08 p1 12"></div>
+      <div class="nqcap"><b>12</b><span>2026-07-08 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p01-13.webp" alt="2026-07-08 p1 13"></div>
+      <div class="nqcap"><b>13</b><span>2026-07-08 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details><details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="../notes/q/ch26/2026-07-08-p01-14.webp" alt="2026-07-08 p1 14"></div>
+      <div class="nqcap"><b>14</b><span>2026-07-08 · p1</span><i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details></div>
+  </section>
     </div>
   </div>
 </main>

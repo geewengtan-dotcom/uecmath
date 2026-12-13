@@ -783,8 +783,18 @@ const mixPages = MIXED.reduce((s, f) => s + f.pages.length, 0);
 const NOTES_OCR = existsSync(join(ROOT, "data", "notes-ocr.json")) ? read("data/notes-ocr.json") : {};
 const OCR_NORM = new Map(Object.keys(NOTES_OCR).map((k) => [k.replace(/\s+/g, ""), k]));
 const ocrOf = (file) => NOTES_OCR[file] || NOTES_OCR[OCR_NORM.get(file.replace(/\s+/g, ""))] || null;
-/* 综合卷题级锚点：data/notes-mix-ocr.json，key 也是 PDF 文件名，页图在 notes/mix/ */
+/* 综合卷的题级锚点：data/notes-mix-ocr.json，key 也是 PDF 文件名，页图在 notes/mix/ */
 const MIX_OCR = existsSync(join(ROOT, "data", "notes-mix-ocr.json")) ? read("data/notes-mix-ocr.json") : {};
+/* 题片清单：data/notes-q.json，章 → [{date,page,no,file}]，图在 notes/q/chNN/ */
+const NOTES_Q = existsSync(join(ROOT, "data", "notes-q.json")) ? read("data/notes-q.json") : {};
+/* 已排成正式题目的笔记题（题目由图打出来，解区放原稿 + hint + 参考解） */
+const NOTES_TYPED = existsSync(join(ROOT, "data", "notes-typed.json")) ? read("data/notes-typed.json") : {};
+const noteTypedOf = (no) => NOTES_TYPED[String(no)] || [];
+/* 章归属表：某些题片挂在 chNN 目录下但内容属于别的章 */
+const NOTES_BELONG = existsSync(join(ROOT, "data", "notes-q-belong.json")) ? read("data/notes-q-belong.json") : [];
+const belongKey = (ch, file) => `${ch}|${file}`;
+const BELONG_MAP = new Map(NOTES_BELONG.map((b) => [belongKey(b.ch, b.file), b]));
+const noteQOf = (no) => (NOTES_Q[String(no)] || []).slice().sort((a, b) => (b.date + b.page).localeCompare(a.date + a.page));
 /* 每份笔记的题号索引：点题号直接开该页并裁出该题 */
 /* 下一题的上界：同页里 y 更大的最近一个锚点，找不到就留 0.18 的窗口 */
 const y2of = (list, k) => {
@@ -942,6 +952,21 @@ const CH_CSS = `
 .ncr button{background:none;border:0;color:#e8e6e0;border-radius:999px;padding:3px 9px;cursor:pointer;font-family:var(--mono);font-size:12px}
 .ncr button:hover{background:rgba(255,255,255,.16)}
 @media(max-width:640px){.notegrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
+.nqsec{margin:34px 0 20px}
+.nqgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.nqcard{border:1px solid var(--border);border-radius:4px;background:var(--card);overflow:hidden}
+.nqcard>summary{list-style:none;cursor:pointer;display:block}
+.nqcard>summary::-webkit-details-marker{display:none}
+.nqbox{max-height:168px;overflow:hidden;position:relative;background:#fff}
+.nqbox::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff)}
+.nqbox img{display:block;width:100%}
+.nqcard[open] .nqbox{max-height:none}
+.nqcard[open] .nqbox::after{display:none}
+.nqcap{display:flex;align-items:baseline;gap:8px;padding:8px 11px;border-top:1px solid var(--border);font-family:var(--mono);font-size:11px;color:var(--muted,#7b766c)}
+.nqcap b{color:var(--accent);font-size:12px}
+.nqcap i{margin-left:auto;font-style:normal;color:var(--accent)}
+.nqcard[open] .nqcap i::after{content:"▴"}
+.nqcap i::after{content:"▾"}
 .chip.ch{text-decoration:none}
 .cchip{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10.5px;color:var(--accent);border:1px solid var(--border-strong);border-radius:3px;padding:0 4px;text-decoration:none;vertical-align:1px}
 @media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
@@ -1052,6 +1077,71 @@ ${chHead("笔记", "Handwritten notes", "../")}
 <footer><div class="wrap" data-zh="同一份笔记若跨章，归到最早出现的那一章；跨章综合卷单独放综合复习。" data-en="A set that spans several chapters is filed under the earliest one; cross-chapter papers live in Mixed revision.">同一份笔记若跨章，归到最早出现的那一章；跨章综合卷单独放综合复习。</div></footer>
 ${LANGJS}
 </body></html>`;
+};
+
+/* 笔记题（已排版）：题目在上，解区依次是 原稿图 / hint / 参考解 */
+const nqCard = (q) => {
+  const sol = (q.sol || []).map((s) => `
+            <div class="srow">
+              ${s.label ? biSpan("slabel", s.label, s.labelEn || "") : ""}
+              <div class="stext">${biText(s.text, s.textEn)}</div>
+            </div>`).join("");
+  return `<article class="qcard nqtyped">
+        <header class="qhead">
+          <span class="qno">${esc(q.no)}</span>
+          ${q.topicZh ? biSpan("chip", q.topicZh, q.topicEn || "") : ""}
+          <span class="badge" data-zh="笔记 · ${esc(q.date)} p.${q.page}" data-en="Notes · ${esc(q.date)} p.${q.page}">笔记 · ${esc(q.date)} p.${q.page}</span>
+          <div class="right"></div>
+        </header>
+        <div class="qbody">
+          <p class="stem" data-lang="en">${renderText(q.en)}</p>
+          <p class="stem" data-lang="zh">${renderText(q.zh || q.en)}</p>
+          ${q.nq ? `<details class="fold nqimg">
+            <summary><span class="fico">▣</span><span class="ftitle" data-zh="老师原稿 · 展开看整段演算" data-en="Teacher's scan · the whole stretch">老师原稿 · 展开看整段演算</span><span class="fchev"></span></summary>
+            <div class="fold-body figbox"><img src="../${q.nq}" alt="${esc(q.date)} p${q.page} 原稿" loading="eager" decoding="async"></div>
+          </details>` : ""}
+          ${q.hint ? `<details class="fold hint">
+            <summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint · open only if stuck">提示 · 卡住了再看</span><span class="fchev"></span></summary>
+            <div class="fold-body">${biText(q.hint, q.hintEn)}</div>
+          </details>` : ""}
+          ${sol ? `<details class="fold sol">
+            <summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span><span class="fchev"></span></summary>
+            <div class="fold-body">${sol}</div>
+          </details>` : ""}
+        </div>
+      </article>`;
+};
+
+/* 练习页的「笔记题」区：题片来自课堂笔记原件（notes/q/chNN/） */
+const noteQHtml = (c) => {
+  const typed = noteTypedOf(c.no);
+  const done = new Set(typed.flatMap((t) => [t.file, ...(t.files || [])]).filter(Boolean));
+  const movedOut = NOTES_BELONG.filter((b) => String(b.ch) === String(c.no));
+  const movedIn = NOTES_BELONG.filter((b) => String(b.to) === String(c.no));
+  const list = [
+    ...noteQOf(c.no)
+      .filter((it) => !done.has(it.file) && !BELONG_MAP.has(belongKey(c.no, it.file)))
+      .map((it) => ({ ...it, ch: c.no })),
+    ...movedIn.map((b) => ({ ...b, ch: b.ch }))]
+    .sort((a, b) => (b.date + b.page).localeCompare(a.date + a.page));
+  if (!typed.length && !list.length) return "";
+  const pre = `../notes/q/ch${String(c.no).padStart(2, "0")}`;
+  return `<section class="nqsec" id="nq">
+    <h2 class="chsec"><b>NOTES</b><span data-zh="笔记题" data-en="From the notes">笔记题</span>
+      <span style="font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);margin-left:auto">${typed.length + list.length} <span data-zh="道" data-en="items">道</span>${typed.length ? ` · ${typed.length} <span data-zh="已排版" data-en="typeset">已排版</span>` : ""}</span></h2>
+    <div class="note" data-zh="老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。" data-en="Questions your teacher worked through in class. Typeset ones come first: open Teacher's scan for the handwriting. The rest are still the original crops.">老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。</div>
+    ${typed.map((t) => nqCard(t)).join("")}
+    ${list.length ? `<div class="nqgrid">${list.map((it) => {
+      const src = `../notes/q/ch${String(it.ch || c.no).padStart(2, "0")}`;
+      const tag = it.ch && String(it.ch) !== String(c.no)
+        ? `<span>${esc(it.date)} · p${it.page} · <b style="color:var(--gold,#a8802a)">CH${String(it.ch).padStart(2, "0")}</b></span>`
+        : `<span>${esc(it.date)} · p${it.page}</span>`;
+      return `<details class="nqcard">
+      <summary><div class="nqbox"><img loading="lazy" src="${src}/${it.file}" alt="${esc(it.date)} p${it.page} ${esc(it.no)}"></div>
+      <div class="nqcap"><b>${esc(it.no.replace(/_\d+$/, "").replace(/_/g, " "))}</b>${tag}<i data-zh="看做法" data-en="Working">看做法</i></div></summary>
+    </details>`;
+    }).join("")}</div>` : ""}
+  </section>`;
 };
 
 const chapterHtml = (c) => {
@@ -1256,6 +1346,7 @@ ${header(c.zh, "../", c.en)}
         <a class="tpback" href="${c.id}.html#notes" data-zh="这一章的笔记 · ${notePageCount(c.no)} 页 →" data-en="Notes for this chapter · ${notePageCount(c.no)} pages →">这一章的笔记 · ${notePageCount(c.no)} 页 →</a>
         <div class="tpnbs">${(NOTES[c.no] || []).slice(-1).map((f) => f.pages.slice(0, 3).map((pg) => `<a href="${c.id}.html#notes"><img loading="lazy" src="../notes/ch${String(c.no).padStart(2, "0")}/${pg}" alt=""></a>`).join("")).join("")}</div>
       </div>` : ""}
+      ${noteQHtml(c)}
     </div>
   </div>
 </main>
