@@ -12338,5 +12338,1217 @@
     }
    ]
   }
+ ],
+ "7": [
+  {
+   "no": "1",
+   "date": "2026-10-21",
+   "page": 1,
+   "file": "2026-10-21-p01-1.webp",
+   "nq": "notes/q/ch07/2026-10-21-p01-1.webp",
+   "topicZh": "充分、必要、充要条件的真假",
+   "topicEn": "Truth value of sufficient and necessary claims",
+   "zh": "判断下列各命题的真假：(a) 「$a>b$」是「$a^{2}>b^{2}$」的充分条件；(b) 「$|a|>|b|$」是「$a^{2}>b^{2}$」的必要条件；(c) 「$a>b$」是「$a+c>b+c$」的充要条件。",
+   "en": "Determine the truth value of each statement: (a) \\\"$a>b$\\\" is a sufficient condition for \\\"$a^{2}>b^{2}$\\\"; (b) \\\"$|a|>|b|$\\\" is a necessary condition for \\\"$a^{2}>b^{2}$\\\"; (c) \\\"$a>b$\\\" is a necessary and sufficient condition for \\\"$a+c>b+c$\\\".",
+   "hint": "判「充分」就是验 $p\\Rightarrow q$ 是否恒成立——找一个反例比正面证明快得多。",
+   "hintEn": "Testing \\\"sufficient\\\" means asking whether $p\\Rightarrow q$ always holds; a single counterexample settles it faster than a proof.",
+   "sol": [
+    {
+     "label": "(a) 假",
+     "labelEn": "(a) False",
+     "text": "取 $a=1$、$b=-3$：$a>b$ 成立，但 $a^{2}=1<9=b^{2}$，所以 $a>b$ 推不出 $a^{2}>b^{2}$。",
+     "textEn": "Take $a=1$, $b=-3$: $a>b$ holds yet $a^{2}=1<9=b^{2}$, so $a>b$ does not imply $a^{2}>b^{2}$."
+    },
+    {
+     "label": "(b) 真",
+     "labelEn": "(b) True",
+     "text": "$|a|>|b|\\Leftrightarrow a^{2}>b^{2}$（两边都是非负数，可以平方）。所以它既是 $q$ 的充分条件也是必要条件，题问「必要」，成立。",
+     "textEn": "$|a|>|b|\\Leftrightarrow a^{2}>b^{2}$, since both sides are non-negative and may be squared. It is therefore both sufficient and necessary; the question asks about necessary, which holds."
+    },
+    {
+     "label": "(c) 真",
+     "labelEn": "(c) True",
+     "text": "不等式两边同加同一个数 $c$ 是可逆变形，所以 $a>b\\Leftrightarrow a+c>b+c$，是充要条件。",
+     "textEn": "Adding the same $c$ to both sides is reversible, so $a>b\\Leftrightarrow a+c>b+c$ and the condition is necessary and sufficient."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "三个词的方向别混：$p\\Rightarrow q$ 时 $p$ 是充分条件；$q\\Rightarrow p$ 时 $p$ 是必要条件；两边都成立才是充要。",
+     "textEn": "Keep the directions straight: $p\\Rightarrow q$ makes $p$ sufficient; $q\\Rightarrow p$ makes $p$ necessary; only both together make it necessary and sufficient."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2026-10-21",
+   "page": 2,
+   "file": "2026-10-21-p02-2.webp",
+   "nq": "notes/q/ch07/2026-10-21-p02-2.webp",
+   "topicZh": "判断充分条件与必要条件",
+   "topicEn": "Testing sufficiency and necessity",
+   "zh": "下列各题中，$p$ 是否为 $q$ 的充分条件？$p$ 是否为 $q$ 的必要条件？(a) $p:x^{2}=x$，$q:x=1$；(b) $p:b^{2}-4ac=0$，$q$：一元二次方程 $ax^{2}+bx+c=0$（$a,b,c\\in\\mathbb{R}$）有相等的实根。",
+   "en": "In each case, is $p$ a sufficient condition for $q$? Is $p$ a necessary condition for $q$? (a) $p:x^{2}=x$, $q:x=1$; (b) $p:b^{2}-4ac=0$, $q:$ the quadratic equation $ax^{2}+bx+c=0$ ($a,b,c\\in\\mathbb{R}$) has equal real roots.",
+   "hint": "分别验两个方向：$p\\Rightarrow q$ 看充分，$q\\Rightarrow p$ 看必要。",
+   "hintEn": "Test the two directions separately: $p\\Rightarrow q$ for sufficiency, $q\\Rightarrow p$ for necessity.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$q\\Rightarrow p$：$x=1$ 时 $1^{2}=1$，成立。$p\\Rightarrow q$：$x=0$ 时 $0^{2}=0$ 也满足 $p$，但 $x\\ne 1$，不成立。所以 $p$ 是 $q$ 的必要但不充分条件。",
+     "textEn": "$q\\Rightarrow p$: at $x=1$, $1^{2}=1$, so it holds. $p\\Rightarrow q$: $x=0$ satisfies $x^{2}=x$ but $x\\ne1$, so it fails. Hence $p$ is necessary but not sufficient for $q$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "判别式为零与「有相等实根」在 $a\\ne 0$ 时互为充要，所以 $p$ 既是充分条件也是必要条件（充要条件）。",
+     "textEn": "With $a\\ne 0$, a zero discriminant and equal real roots are equivalent, so $p$ is both sufficient and necessary."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(b) 里「一元二次方程」这五个字已经保证 $a\\ne0$；若允许 $a=0$，$b^{2}-4ac=0$ 就只是必要条件，方向会塌一边。",
+     "textEn": "The phrase \\\"quadratic equation\\\" already guarantees $a\\ne0$; if $a=0$ were allowed, $b^{2}-4ac=0$ would only be necessary and the equivalence would collapse."
+    }
+   ]
+  },
+  {
+   "no": "7.5",
+   "date": "2026-10-21",
+   "page": 2,
+   "file": "2026-10-21-p02-2.webp",
+   "nq": "notes/q/ch07/2026-10-21-p02-2.webp",
+   "topicZh": "推理：肯定前件与否定后件",
+   "topicEn": "Modus ponens and modus tollens",
+   "zh": "7.5 推理——根据以下前提，我们能作什么结论？(a) $P_1$：若 $y=f(x)$ 的图像对称于 $y$ 轴，则 $f(x)=x^{4}$ 是偶函数；$P_2$：$y=x^{4}$ 的图像对称于 $y$ 轴。(b) $P_1$：如果今天下雨，就没有户外活动；$P_2$：今天有户外活动。",
+   "en": "7.5 Reasoning — what conclusion can we draw? (a) $P_1$: if the graph of $y=f(x)$ is symmetric about the $y$-axis, then $f(x)=x^{4}$ is an even function; $P_2$: the graph of $y=x^{4}$ is symmetric about the $y$-axis. (b) $P_1$: if it rains today, there will be no outdoor activities; $P_2$: there are outdoor activities today.",
+   "hint": "把两句各缩成一个字母：$p\\to q$ 配 $p$，或者 $p\\to q$ 配 $\\neg q$，两种都是有效形式。",
+   "hintEn": "Shrink each pair to letters: $p\\to q$ with $p$, or $p\\to q$ with $\\neg q$ — both are valid forms.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "结论 $C$：$y=x^{4}$ 是偶函数。形式为 $p\\to q$、$p\\vdash q$，即肯定前件，有效。",
+     "textEn": "Conclusion $C$: $y=x^{4}$ is an even function. The form is $p\\to q$, $p\\vdash q$ — affirming the antecedent, valid."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "结论 $C$：今天没下雨。形式为 $p\\to q$、$\\neg q\\vdash\\neg p$，即否定后件，有效。",
+     "textEn": "Conclusion $C$: it did not rain today. The form is $p\\to q$, $\\neg q\\vdash\\neg p$ — denying the consequent, valid."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "已有的判断叫前提（premise），新得出的判断叫结论（conclusion）。这一节只需牢牢记住两种有效形式：肯定前件、否定后件。",
+     "textEn": "Given judgements are premises, the new one is the conclusion. Only two forms need memorising: affirming the antecedent and denying the consequent."
+    }
+   ]
+  },
+  {
+   "no": "练习",
+   "date": "2026-10-21",
+   "page": 2,
+   "file": "2026-10-21-p02-2.webp",
+   "nq": "notes/q/ch07/2026-10-21-p02-2.webp",
+   "topicZh": "肯定后件的谬误",
+   "topicEn": "The fallacy of affirming the consequent",
+   "zh": "根据以下前提，能否作结论「小明超过 7 点起床」？$P_1$：如果小明超过 7 点起床，他就会迟到；$P_2$：小明迟到了。",
+   "en": "From these premises, can we conclude \\\"Xiaoming got up after 7 o'clock\\\"? $P_1$: if Xiaoming gets up after 7, he will be late; $P_2$: Xiaoming is late.",
+   "hint": "看清已知的是「后件」还是「前件」：已知后件成立，推不出前件。",
+   "hintEn": "Check whether what is given is the consequent or the antecedent; a true consequent says nothing about the antecedent.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "不能。设 $p$：超过 7 点起床，$q$：迟到。已知 $p\\to q$ 与 $q$，想推 $p$，这是肯定后件，无效。",
+     "textEn": "Cannot. Let $p$: got up after 7, $q$: late. We have $p\\to q$ and $q$, and want $p$ — affirming the consequent, invalid."
+    },
+    {
+     "label": "反例",
+     "labelEn": "Counterexample",
+     "text": "小明 6 点起床，但路上塞车，照样迟到：$p$ 假而 $q$ 真，前提全部成立、结论却是假的。",
+     "textEn": "Xiaoming gets up at 6 but is stuck in traffic and is late anyway: $p$ false while $q$ true, so the premises hold and the conclusion fails."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "把 $P_2$ 换成「小明没有迟到」，由 $\\neg q$ 推 $\\neg p$（否定后件）就有效了。前提差一个「不」字，推理的有效性就翻转。",
+     "textEn": "Change $P_2$ to \\\"Xiaoming is not late\\\" and $\\neg q\\vdash\\neg p$ becomes valid. One missing \\\"not\\\" flips the validity."
+    }
+   ]
+  },
+  {
+   "no": "1",
+   "date": "2026-10-21",
+   "page": 4,
+   "file": "2026-10-21-p04-1.webp",
+   "nq": "notes/q/ch07/2026-10-21-p04-1.webp",
+   "topicZh": "补出缺失的前提使推理有效",
+   "topicEn": "Supplying the missing premise",
+   "zh": "写出下列各推理中所缺失的命题，使推理有效：(a) $P_1$：若一个图形是正方形，则它的对角线互相垂直；$P_2$：____；$C$：$ABCD$ 的对角线互相垂直。(b) $P_1$：若一个平面图形是正方形，则它的对角线互相垂直；$P_2$：____；$C$：该图形不是正方形。(c) $P_1$：$x$ 小于 $-2$ 或 $x$ 大于 $3$；$P_2$：____；$C$：$x$ 小于 $-2$。(f) $P_1$：____；$P_2$：小明有撑伞；$C$：今天有下雨。",
+   "en": "Write the missing statement in each reasoning so that it becomes valid: (a) $P_1$: if a figure is a square, its diagonals are perpendicular; $P_2$: ____; $C$: the diagonals of $ABCD$ are perpendicular. (b) $P_1$: if a plane figure is a square, its diagonals are perpendicular; $P_2$: ____; $C$: the figure is not a square. (c) $P_1$: $x$ is less than $-2$ or greater than $3$; $P_2$: ____; $C$: $x$ is less than $-2$. (f) $P_1$: ____; $P_2$: Xiaoming has an umbrella; $C$: it rained today.",
+   "hint": "先看结论是从「前件」还是从「后件」推出来的，再倒推缺的那一句。",
+   "hintEn": "Decide first whether the conclusion comes from the antecedent or the consequent, then work backwards to the missing sentence.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "缺 $P_2$：「$ABCD$ 是正方形」。形式为 $p\\to q$、$p\\vdash q$（肯定前件）。",
+     "textEn": "Missing $P_2$: $ABCD$ is a square. The form is $p\\to q$, $p\\vdash q$ (affirming the antecedent)."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "缺 $P_2$：「该平面图形的对角线并不互相垂直」。形式为 $p\\to q$、$\\neg q\\vdash\\neg p$（否定后件）。",
+     "textEn": "Missing $P_2$: the diagonals of that plane figure are not perpendicular. The form is $p\\to q$, $\\neg q\\vdash\\neg p$ (denying the consequent)."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "缺 $P_2$：「$x$ 不大于 $3$」（即 $\\neg q$，其中 $q$：$x>3$）。这是析取三段论 $(p\\vee q)\\wedge\\neg q\\vdash p$。",
+     "textEn": "Missing $P_2$: $x$ is not greater than $3$ (i.e. $\\neg q$ with $q$: $x>3$). This is the disjunctive syllogism $(p\\vee q)\\wedge\\neg q\\vdash p$."
+    },
+    {
+     "label": "(f)",
+     "labelEn": "(f)",
+     "text": "缺 $P_1$：「若小明有撑伞，则今天有下雨」。这样 $P_1$ 与 $P_2$ 正好构成肯定前件。",
+     "textEn": "Missing $P_1$: if Xiaoming has an umbrella, then it rained today. Then $P_1$ with $P_2$ is affirming the antecedent."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(f) 若把 $P_1$ 写成「若今天下雨，则小明有撑伞」，那么由「有撑伞」推「下雨」就成了肯定后件，推理无效——原稿上老师先试的正是这一种，标了 invalid，随后改成了「带伞 ⇒ 下雨」的方向。",
+     "textEn": "In (f), writing $P_1$ as \\\"if it rains, Xiaoming carries an umbrella\\\" would make the inference an affirming of the consequent, hence invalid; that is exactly the version the teacher tried first on the scan, marked invalid, before reversing the direction."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2026-10-21",
+   "page": 4,
+   "file": "2026-10-21-p04-2.webp",
+   "nq": "notes/q/ch07/2026-10-21-p04-2.webp",
+   "topicZh": "否定前件与肯定后件的谬误",
+   "topicEn": "Denying the antecedent and affirming the consequent",
+   "zh": "判断以下的推理是否有效：(a) $P_1$：若小慧吃了雪糕，她的心情就好；$P_2$：小慧没有吃雪糕；$C$：小慧的心情不好。(b) $P_1$：若小明得了肺炎，他就会发烧；$P_2$：小明发烧；$C$：小明得了肺炎。(c) $P_1$：所有的等边三角形都是等腰三角形；$P_2$：$\\triangle ABC$ 是等腰三角形；$C$：$\\triangle ABC$ 是等边三角形。",
+   "en": "Determine whether the following reasonings are valid: (a) $P_1$: if Xiaohui eats ice cream, her mood will be good; $P_2$: Xiaohui did not eat ice cream; $C$: Xiaohui's mood is not good. (b) $P_1$: if Xiaoming gets pneumonia, he will have a fever; $P_2$: Xiaoming has a fever; $C$: Xiaoming got pneumonia. (c) $P_1$: all equilateral triangles are isosceles; $P_2$: $\\triangle ABC$ is isosceles; $C$: $\\triangle ABC$ is equilateral.",
+   "hint": "三小题各对应一种经典谬误，先认出形式再判断。",
+   "hintEn": "Each part is a textbook fallacy; name the form before judging.",
+   "sol": [
+    {
+     "label": "(a) 无效",
+     "labelEn": "(a) Invalid",
+     "text": "否定前件：由 $\\neg p$ 推 $\\neg q$ 不成立。心情好还有别的原因（考完试、吃甜点）。",
+     "textEn": "Denying the antecedent: $\\neg p\\vdash\\neg q$ fails. Good mood may come from other causes."
+    },
+    {
+     "label": "(b) 无效",
+     "labelEn": "(b) Invalid",
+     "text": "肯定后件：由 $q$ 推 $p$ 不成立。感冒同样会发烧。",
+     "textEn": "Affirming the consequent: $q\\vdash p$ fails. A cold also causes fever."
+    },
+    {
+     "label": "(c) 无效",
+     "labelEn": "(c) Invalid",
+     "text": "肯定后件：等腰三角形不一定是等边（如三边 $3,3,4$），全称命题的结论方向不能反推。",
+     "textEn": "Affirming the consequent: an isosceles triangle need not be equilateral (sides $3,3,4$); a universal statement cannot be reversed."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "三小题都是「读起来很顺、逻辑上无效」的典型。判断有效只有两条可靠通道：肯定前件、否定后件。",
+     "textEn": "All three read smoothly yet are invalid. Only two reliable routes to validity exist: affirming the antecedent and denying the consequent."
+    }
+   ]
+  },
+  {
+   "no": "1",
+   "date": "2026-10-21",
+   "page": 5,
+   "file": "2026-10-21-p05-1.webp",
+   "nq": "notes/q/ch07/2026-10-21-p05-1.webp",
+   "topicZh": "命题与假命题的辨析（选择）",
+   "topicEn": "Propositions and false propositions",
+   "zh": "下列语句中，是命题且为假命题的是（　）",
+   "en": "Which of the following statements is a proposition and is false?",
+   "hint": "先筛掉「不能判真假」的句子，再在剩下的里面看真假。",
+   "hintEn": "First discard the sentences that cannot be judged true or false, then check truth value among the rest.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "A「请关门」是祈使句，没有真假，不是命题；B 对一切实数成立，真；C「所有质数都是奇数」是假命题，$2$ 是质数却是偶数；D 是真命题。所以选 C。",
+     "textEn": "A \\\"Please close the door\\\" is a command with no truth value; B holds for all real numbers, true; C \\\"all primes are odd\\\" is false because $2$ is an even prime; D is true. Hence C."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "B 写成「$x^{2}+1>0$」时 $x$ 是自由变量，严格说不算命题；要读成「对任意实数 $x$，$x^{2}+1>0$」才成立。原稿把它当全称命题处理。",
+     "textEn": "As printed, $x^{2}+1>0$ has a free variable and is strictly speaking not a proposition; it only becomes one when read as \\\"for all real $x$, $x^{2}+1>0$\\\", which is how the scan treats it."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "请关门。",
+     "en": "Please close the door."
+    },
+    {
+     "zh": "$x^{2}+1>0$",
+     "en": "$x^{2}+1>0$"
+    },
+    {
+     "zh": "所有质数都是奇数。",
+     "en": "All prime numbers are odd numbers."
+    },
+    {
+     "zh": "若 $a=b$，则 $a+c=b+c$。",
+     "en": "If $a=b$, then $a+c=b+c$."
+    }
+   ],
+   "ans": "C"
+  },
+  {
+   "no": "2",
+   "date": "2026-10-21",
+   "page": 5,
+   "file": "2026-10-21-p05-2.webp",
+   "nq": "notes/q/ch07/2026-10-21-p05-2.webp",
+   "topicZh": "真值表求复合命题（选择）",
+   "topicEn": "Truth value of a compound statement",
+   "zh": "已知命题 $p$ 为真，命题 $q$ 为假，则下列命题为真的是（　）",
+   "en": "Given proposition $p$ is true and $q$ is false, which of the following is true?",
+   "hint": "逐个代入算四个复合式，别凭感觉。",
+   "hintEn": "Substitute into all four compound statements instead of guessing.",
+   "sol": [
+    {
+     "label": "逐个算",
+     "labelEn": "Evaluate each",
+     "text": "$p$ 真、$q$ 假。A：$p\\wedge q$ 为假；B：$\\neg p\\vee q$ 即假∨假，为假；C：$p\\to q$ 即真→假，为假；D：$q\\to p$ 即假→真，为真。",
+     "textEn": "$p$ true, $q$ false. A: $p\\wedge q$ is false; B: $\\neg p\\vee q$ is false or false, false; C: $p\\to q$ is true implies false, false; D: $q\\to p$ is false implies true, true."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Answer",
+     "text": "选 D。",
+     "textEn": "Option D."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "蕴含式只有「真→假」这一种情况为假；前件为假时整个式子恒真。这解释了为什么 D 反而是真的。",
+     "textEn": "An implication is false only in the case true implies false; when the antecedent is false the whole statement is vacuously true, which is why D comes out true."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$p\\wedge q$",
+     "en": "$p\\wedge q$"
+    },
+    {
+     "zh": "$\\neg p\\vee q$",
+     "en": "$\\neg p\\vee q$"
+    },
+    {
+     "zh": "$p\\to q$",
+     "en": "$p\\to q$"
+    },
+    {
+     "zh": "$q\\to p$",
+     "en": "$q\\to p$"
+    }
+   ],
+   "ans": "D"
+  },
+  {
+   "no": "3",
+   "date": "2026-10-21",
+   "page": 5,
+   "file": "2026-10-21-p05-3.webp",
+   "nq": "notes/q/ch07/2026-10-21-p05-3.webp",
+   "topicZh": "全称命题的否定（选择）",
+   "topicEn": "Negating a universal statement",
+   "zh": "命题「$\\forall x\\in\\mathbb{R}$，$x^{2}+1>0$」的否定是（　）",
+   "en": "The negation of \\\"$\\forall x\\in\\mathbb{R}$, $x^{2}+1>0$\\\" is",
+   "hint": "量词要换（$\\forall\\to\\exists$），结论也要取反（$>\\to\\le$），两处都得动。",
+   "hintEn": "Two changes are needed: swap the quantifier ($\\forall\\to\\exists$) and negate the inequality ($>\\to\\le$).",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "全称命题的否定是特称命题：$\\forall$ 变 $\\exists$，「$x^{2}+1>0$」变「$x^{2}+1\\le 0$」。得 $\\exists x\\in\\mathbb{R}$，$x^{2}+1\\le 0$，选 B。",
+     "textEn": "The negation of a universal statement is existential: $\\forall$ becomes $\\exists$ and $x^{2}+1>0$ becomes $x^{2}+1\\le 0$. This gives $\\exists x\\in\\mathbb{R}$, $x^{2}+1\\le 0$: option B."
+    },
+    {
+     "label": "检验",
+     "labelEn": "Check",
+     "text": "原命题真（$x^{2}+1\\ge 1$），所以它的否定必假——确实没有任何实数使 $x^{2}+1\\le 0$，一致。",
+     "textEn": "The original is true since $x^{2}+1\\ge 1$, so its negation must be false; indeed no real $x$ makes $x^{2}+1\\le0$, as required."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "只把量词换掉、不改结论（得到 $\\exists x, x^{2}+1>0$）是最常见的错——那不是否定，而是更弱的真命题。",
+     "textEn": "A common slip is to change only the quantifier, giving $\\exists x, x^{2}+1>0$; that is a weaker true statement, not the negation."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$\\forall x\\in\\mathbb{R},\\ x^{2}+1\\le 0$",
+     "en": "$\\forall x\\in\\mathbb{R},\\ x^{2}+1\\le 0$"
+    },
+    {
+     "zh": "$\\exists x\\in\\mathbb{R},\\ x^{2}+1\\le 0$",
+     "en": "$\\exists x\\in\\mathbb{R},\\ x^{2}+1\\le 0$"
+    },
+    {
+     "zh": "$\\exists x\\in\\mathbb{R},\\ x^{2}+1<0$",
+     "en": "$\\exists x\\in\\mathbb{R},\\ x^{2}+1<0$"
+    },
+    {
+     "zh": "$\\forall x\\in\\mathbb{R},\\ x^{2}+1<0$",
+     "en": "$\\forall x\\in\\mathbb{R},\\ x^{2}+1<0$"
+    }
+   ],
+   "ans": "B"
+  },
+  {
+   "no": "4",
+   "date": "2026-10-21",
+   "page": 5,
+   "file": "2026-10-21-p05-4.webp",
+   "nq": "notes/q/ch07/2026-10-21-p05-4.webp",
+   "topicZh": "充分不必要条件的判断（选择）",
+   "topicEn": "Sufficient but not necessary",
+   "zh": "「$x>3$」是「$x^{2}>9$」的（　）条件。",
+   "en": "\\\"$x>3$\\\" is a ( ) condition for \\\"$x^{2}>9$\\\".",
+   "hint": "两个方向都试：正着推成立吗？倒着推找得到反例吗？",
+   "hintEn": "Try both directions: does the forward implication hold, and is there a counterexample to the reverse?",
+   "sol": [
+    {
+     "label": "正推",
+     "labelEn": "Forward",
+     "text": "$x>3\\Rightarrow x^{2}>9$：两边都是正数，平方保序，成立。",
+     "textEn": "$x>3\\Rightarrow x^{2}>9$: both sides are positive and squaring preserves order, so it holds."
+    },
+    {
+     "label": "反推",
+     "labelEn": "Reverse",
+     "text": "$x^{2}>9\\Rightarrow x>3$ 不成立：取 $x=-4$，$x^{2}=16>9$ 但 $x<3$。所以是充分不必要条件，选 A。",
+     "textEn": "$x^{2}>9\\Rightarrow x>3$ fails: take $x=-4$, where $x^{2}=16>9$ but $x<3$. Hence sufficient but not necessary, option A."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "反例要往负数一侧找；只盯正数会误判成「充要」。",
+     "textEn": "Look for the counterexample on the negative side; staring only at positive numbers wrongly suggests equivalence."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "充分不必要",
+     "en": "sufficient but not necessary"
+    },
+    {
+     "zh": "必要不充分",
+     "en": "necessary but not sufficient"
+    },
+    {
+     "zh": "充要",
+     "en": "necessary and sufficient"
+    },
+    {
+     "zh": "既不充分也不必要",
+     "en": "neither sufficient nor necessary"
+    }
+   ],
+   "ans": "A"
+  },
+  {
+   "no": "5",
+   "date": "2026-10-21",
+   "page": 5,
+   "file": "2026-10-21-p05-5.webp",
+   "nq": "notes/q/ch07/2026-10-21-p05-5.webp",
+   "topicZh": "等边与等腰的条件关系（选择）",
+   "topicEn": "Equilateral versus isosceles",
+   "zh": "设 $p$：三角形是等边三角形；$q$：三角形是等腰三角形。则 $p$ 是 $q$ 的（　）",
+   "en": "Let $p$: the triangle is equilateral; $q$: the triangle is isosceles. Then $p$ is a ( ) condition for $q$.",
+   "hint": "等边一定等腰，等腰不一定等边——举一个「等腰但不等边」的三边就够了。",
+   "hintEn": "Equilateral implies isosceles, but not conversely; one set of sides like $3,3,4$ settles it.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "等边 $\\Rightarrow$ 等腰成立；等腰 $\\Rightarrow$ 等边不成立（三边 $3,3,4$）。所以 $p$ 是 $q$ 的充分不必要条件，选 A。",
+     "textEn": "Equilateral $\\Rightarrow$ isosceles holds; isosceles $\\Rightarrow$ equilateral fails (sides $3,3,4$). So $p$ is sufficient but not necessary, option A."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿这一页只露出选项 A 的开头，其余选项被切在页边；按逻辑这一支只能是「充分不必要」。",
+     "textEn": "On the scan only the beginning of option A survives at the page edge; logically only \\\"sufficient but not necessary\\\" can be right."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "充分不必要条件",
+     "en": "sufficient but not necessary"
+    },
+    {
+     "zh": "必要不充分条件",
+     "en": "necessary but not sufficient"
+    },
+    {
+     "zh": "充要条件",
+     "en": "necessary and sufficient"
+    },
+    {
+     "zh": "既不充分也不必要条件",
+     "en": "neither sufficient nor necessary"
+    }
+   ],
+   "ans": "A"
+  },
+  {
+   "no": "6",
+   "date": "2026-10-21",
+   "page": 6,
+   "file": "2026-10-21-p06-6.webp",
+   "nq": "notes/q/ch07/2026-10-21-p06-6.webp",
+   "topicZh": "析取命题为假的条件（选择）",
+   "topicEn": "When a disjunction is false",
+   "zh": "若命题 $p\\vee q$ 为假命题，则下列说法正确的是（　）",
+   "en": "If the proposition $p\\vee q$ is false, which statement is correct?",
+   "hint": "「或」只有在两支都假时才假。",
+   "hintEn": "An \\\"or\\\" statement is false only when both parts are false.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "$p\\vee q$ 为假 $\\Leftrightarrow$ $p$ 假且 $q$ 假，选 B。",
+     "textEn": "$p\\vee q$ is false exactly when both $p$ and $q$ are false: option B."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "对比记忆：$p\\vee q$ 假要两支都假；$p\\wedge q$ 真要两支都真。两个条件方向相反，最容易被抄反。",
+     "textEn": "Remember the pair: a disjunction is false only when both parts fail, a conjunction is true only when both hold. The two run in opposite directions."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$p$ 真，$q$ 真",
+     "en": "$p$ true, $q$ true"
+    },
+    {
+     "zh": "$p$ 假，$q$ 假",
+     "en": "$p$ false, $q$ false"
+    },
+    {
+     "zh": "$p$ 真，$q$ 假",
+     "en": "$p$ true, $q$ false"
+    },
+    {
+     "zh": "$p$ 假，$q$ 真",
+     "en": "$p$ false, $q$ true"
+    }
+   ],
+   "ans": "B"
+  },
+  {
+   "no": "7",
+   "date": "2026-10-21",
+   "page": 6,
+   "file": "2026-10-21-p06-7.webp",
+   "nq": "notes/q/ch07/2026-10-21-p06-7.webp",
+   "topicZh": "有效推理形式（选择）",
+   "topicEn": "Valid argument forms",
+   "zh": "下列推理形式中，有效的是（　）",
+   "en": "Which of the following argument forms is valid?",
+   "hint": "只有「肯定前件」和「否定后件」两种有效；其余形式都能构造反例。",
+   "hintEn": "Only affirming the antecedent and denying the consequent are valid; every other form admits a counterexample.",
+   "sol": [
+    {
+     "label": "逐个看",
+     "labelEn": "Check each",
+     "text": "A：$p\\to q$，$q\\vdash p$ 是肯定后件，无效；B：$p\\to q$，$\\neg p\\vdash\\neg q$ 是否定前件，无效；C：$p\\to q$，$\\neg q\\vdash\\neg p$ 是否定后件，有效；D：$p\\vee q$，$p\\vdash\\neg q$ 无效（$p$、$q$ 可同时为真）。",
+     "textEn": "A: $p\\to q$, $q\\vdash p$ affirms the consequent, invalid; B: $p\\to q$, $\\neg p\\vdash\\neg q$ denies the antecedent, invalid; C: $p\\to q$, $\\neg q\\vdash\\neg p$ denies the consequent, valid; D: $p\\vee q$, $p\\vdash\\neg q$ is invalid since $p$ and $q$ may both hold."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Answer",
+     "text": "选 C。",
+     "textEn": "Option C."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "另外还有一条也有效：析取三段论 $(p\\vee q)\\wedge\\neg p\\vdash q$。它和 D 的差别就在于否定的是哪一支。",
+     "textEn": "One more valid form exists: the disjunctive syllogism $(p\\vee q)\\wedge\\neg p\\vdash q$; it differs from D only in which disjunct is denied."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$p\\to q,\\ q\\vdash p$",
+     "en": "$p\\to q,\\ q\\vdash p$"
+    },
+    {
+     "zh": "$p\\to q,\\ \\neg p\\vdash\\neg q$",
+     "en": "$p\\to q,\\ \\neg p\\vdash\\neg q$"
+    },
+    {
+     "zh": "$p\\to q,\\ \\neg q\\vdash\\neg p$",
+     "en": "$p\\to q,\\ \\neg q\\vdash\\neg p$"
+    },
+    {
+     "zh": "$p\\vee q,\\ p\\vdash\\neg q$",
+     "en": "$p\\vee q,\\ p\\vdash\\neg q$"
+    }
+   ],
+   "ans": "C"
+  },
+  {
+   "no": "8",
+   "date": "2026-10-21",
+   "page": 6,
+   "file": "2026-10-21-p06-8.webp",
+   "nq": "notes/q/ch07/2026-10-21-p06-8.webp",
+   "topicZh": "特称命题的否定（选择）",
+   "topicEn": "Negating an existential statement",
+   "zh": "命题「有些偶数能被 $3$ 整除」的否定是（　）",
+   "en": "The negation of the proposition \\\"some even numbers are divisible by 3\\\" is",
+   "hint": "「有些 A 是 B」的否定不是「有些 A 不是 B」，而是「所有 A 都不是 B」。",
+   "hintEn": "The negation of \\\"some $A$ are $B$\\\" is not \\\"some $A$ are not $B$\\\" but \\\"no $A$ is $B$\\\".",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "「有些」的否定是「所有都不」。所以否定为「所有偶数都不能被 $3$ 整除」，选 C。",
+     "textEn": "\\\"Some\\\" negates to \\\"none\\\". Hence the negation is \\\"no even number is divisible by 3\\\": option C."
+    },
+    {
+     "label": "检验",
+     "labelEn": "Check",
+     "text": "原命题真（$6$ 是偶数且被 $3$ 整除），所以它的否定必须假。而「所有偶数都不能被 $3$ 整除」确实假（$6$ 就是反例），两边互补，答案自洽。",
+     "textEn": "The original is true ($6$ is even and divisible by 3), so its negation must be false; \\\"no even number is divisible by 3\\\" is indeed false, with 6 as a counterexample. The pair is consistent."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "A 与 D 意思相同（都只是「有些偶数不能被 $3$ 整除」），它们既不否定原命题，也不与原命题互补——这类选项是专门用来钓「把否定写成反义」的。",
+     "textEn": "A and D say the same thing, that some even numbers are not divisible by 3; neither negates the original, and neither complements it — such options target the habit of writing an opposite instead of a negation."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "有的偶数不能被 $3$ 整除",
+     "en": "some even numbers are not divisible by 3"
+    },
+    {
+     "zh": "所有偶数都能被 $3$ 整除",
+     "en": "all even numbers are divisible by 3"
+    },
+    {
+     "zh": "所有偶数都不能被 $3$ 整除",
+     "en": "no even number is divisible by 3"
+    },
+    {
+     "zh": "存在偶数不能被 $3$ 整除",
+     "en": "there exists an even number that is not divisible by 3"
+    }
+   ],
+   "ans": "C"
+  },
+  {
+   "no": "9",
+   "date": "2026-10-21",
+   "page": 6,
+   "file": "2026-10-21-p06-9.webp",
+   "nq": "notes/q/ch07/2026-10-21-p06-9.webp",
+   "topicZh": "德摩根律：或的否定（选择）",
+   "topicEn": "De Morgan: negating a disjunction",
+   "zh": "设 $A$、$B$ 为集合，命题「$x\\in A$ 或 $x\\in B$」的否定是（　）",
+   "en": "Let $A$, $B$ be sets. The negation of \\\"$x\\in A$ or $x\\in B$\\\" is",
+   "hint": "「或」的否定要变「且」，两个结论同时取反。",
+   "hintEn": "The negation of \\\"or\\\" is \\\"and\\\", with both parts negated.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "由德摩根律 $\\neg(p\\vee q)=\\neg p\\wedge\\neg q$：否定为「$x\\notin A$ 且 $x\\notin B$」，选 B。",
+     "textEn": "By De Morgan's law $\\neg(p\\vee q)=\\neg p\\wedge\\neg q$ the negation is \\\"$x\\notin A$ and $x\\notin B$\\\": option B."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "A 只把「或」换成了「或」、各自取反，是最典型的错——「不在 A 或不在 B」几乎总成立，与原命题毫无互补关系。",
+     "textEn": "Option A keeps the \\\"or\\\" and merely negates each part, the classic error: \\\"not in $A$ or not in $B$\\\" is almost always true and does not complement the original at all."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$x\\notin A$ 或 $x\\notin B$",
+     "en": "$x\\notin A$ or $x\\notin B$"
+    },
+    {
+     "zh": "$x\\notin A$ 且 $x\\notin B$",
+     "en": "$x\\notin A$ and $x\\notin B$"
+    },
+    {
+     "zh": "$x\\in A$ 且 $x\\in B$",
+     "en": "$x\\in A$ and $x\\in B$"
+    },
+    {
+     "zh": "$x\\notin A$ 且 $x\\in B$",
+     "en": "$x\\notin A$ and $x\\in B$"
+    }
+   ],
+   "ans": "B"
+  },
+  {
+   "no": "1",
+   "date": "2026-10-21",
+   "page": 7,
+   "file": "2026-10-21-p07-1.webp",
+   "nq": "notes/q/ch07/2026-10-21-p07-1.webp",
+   "topicZh": "写出否定并判断真假",
+   "topicEn": "Negate a statement and judge both truth values",
+   "zh": "写出命题「所有能被 $4$ 整除的整数都能被 $2$ 整除」的否定，并判断原命题和否定的真假。",
+   "en": "Write the negation of \\\"all integers divisible by 4 are divisible by 2\\\", and determine the truth values of the original statement and of its negation.",
+   "hint": "否定只动「所有」和最后的结论，中间那个「能被 4 整除」不许动。",
+   "hintEn": "The negation touches only the quantifier and the conclusion; the condition \\\"divisible by 4\\\" stays put.",
+   "sol": [
+    {
+     "label": "原命题",
+     "labelEn": "Original",
+     "text": "记作 $\\forall n\\in\\mathbb{Z}$，$4\\mid n\\Rightarrow 2\\mid n$。真：设 $n=4k$，则 $n=2\\cdot 2k$，必被 $2$ 整除。",
+     "textEn": "Written as $\\forall n\\in\\mathbb{Z}$, $4\\mid n\\Rightarrow 2\\mid n$. True: if $n=4k$ then $n=2\\cdot2k$, so 2 divides it."
+    },
+    {
+     "label": "否定",
+     "labelEn": "Negation",
+     "text": "$\\exists n\\in\\mathbb{Z}$，$4\\mid n$ 且 $2\\nmid n$，即「存在能被 $4$ 整除的整数不能被 $2$ 整除」。假：被 $4$ 整除必被 $2$ 整除，这样的整数不存在。",
+     "textEn": "$\\exists n\\in\\mathbb{Z}$ with $4\\mid n$ but $2\\nmid n$, i.e. \\\"some integer divisible by 4 is not divisible by 2\\\". False: such an integer cannot exist."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原命题与其否定必然一真一假；这里原真否假，两边互补。若把否定写成「所有能被 4 整除的整数都不能被 2 整除」，方向就过头了（那是更强的假命题）。",
+     "textEn": "A statement and its negation must take opposite truth values; here the original is true and the negation false. Writing \\\"no integer divisible by 4 is divisible by 2\\\" would overshoot into a stronger, still false claim."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2026-10-21",
+   "page": 7,
+   "file": "2026-10-21-p07-1.webp",
+   "nq": "notes/q/ch07/2026-10-21-p07-1.webp",
+   "topicZh": "用真值表证明等价",
+   "topicEn": "Proving equivalence with a truth table",
+   "zh": "用真值表验证：$p\\to q$ 与 $\\neg p\\vee q$ 逻辑等价。",
+   "en": "Use a truth table to verify that $p\\to q$ and $\\neg p\\vee q$ are logically equivalent.",
+   "hint": "把 $p$、$q$ 的四种组合列齐，再各算一列，逐行对照。",
+   "hintEn": "List all four combinations of $p$ and $q$, compute each column, and compare row by row.",
+   "sol": [
+    {
+     "label": "真值表",
+     "labelEn": "Truth table",
+     "text": "$p=T,q=T$：$p\\to q$ 为 $T$，$\\neg p\\vee q$ 为 $F\\vee T=T$；$p=T,q=F$：$F$ 与 $F\\vee F=F$；$p=F,q=T$：$T$ 与 $T\\vee T=T$；$p=F,q=F$：$T$ 与 $T\\vee F=T$。",
+     "textEn": "$p=T,q=T$: $p\\to q$ is $T$, $\\neg p\\vee q$ is $F\\vee T=T$; $p=T,q=F$: $F$ and $F\\vee F=F$; $p=F,q=T$: $T$ and $T\\vee T=T$; $p=F,q=F$: $T$ and $T\\vee F=T$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "两列四行完全相同，所以 $p\\to q\\equiv\\neg p\\vee q$。",
+     "textEn": "The two columns agree in all four rows, so $p\\to q\\equiv\\neg p\\vee q$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这条等价是本章的枢纽：把「蕴含」翻成「或」，后面的否定、逆否、推理形式就都能用 $\\\\wedge$、$\\\\vee$ 的规则处理了。",
+     "textEn": "This equivalence is the hinge of the chapter: once an implication becomes an \\\"or\\\", negation, contraposition and argument forms can all be handled with the rules for $\\\\wedge$ and $\\\\vee$."
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "date": "2026-10-21",
+   "page": 7,
+   "file": "2026-10-21-p07-3.webp",
+   "nq": "notes/q/ch07/2026-10-21-p07-3.webp",
+   "topicZh": "析取三段论",
+   "topicEn": "The disjunctive syllogism",
+   "zh": "判断下列推理是否有效，并说明理由：$P_1:p\\vee q$；$P_2:\\neg p$；$C:q$。",
+   "en": "Determine whether the argument is valid and explain why: $P_1:p\\vee q$; $P_2:\\neg p$; $C:q$.",
+   "hint": "「或」说明至少一支成立，再排掉一支，剩下的那支必然成立。",
+   "hintEn": "An \\\"or\\\" guarantees at least one part holds; eliminate one and the other must hold.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "有效。$p\\vee q$ 表示 $p$、$q$ 至少一个为真；$\\neg p$ 排除 $p$，于是只能是 $q$ 真。",
+     "textEn": "Valid. $p\\vee q$ says at least one of $p$, $q$ is true; $\\neg p$ rules out $p$, leaving $q$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这叫析取三段论。注意与「$p\\to q$，$\\neg p\\vdash\\neg q$」（否定前件）区分：把「或」误当成「蕴含」，就会把无效形式看成有效。",
+     "textEn": "This is the disjunctive syllogism. Distinguish it from $p\\to q$, $\\neg p\\vdash\\neg q$ (denying the antecedent): mistaking an \\\"or\\\" for an implication turns an invalid form into an apparent valid one."
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "date": "2026-10-21",
+   "page": 8,
+   "file": "2026-10-21-p08-4.webp",
+   "nq": "notes/q/ch07/2026-10-21-p08-4.webp",
+   "topicZh": "互逆的两个条件判断",
+   "topicEn": "Two condition claims in opposite directions",
+   "zh": "已知 $p:x>2$，$q:x^{2}>4$。判断 $p$ 是 $q$ 的什么条件？$q$ 是 $p$ 的什么条件？",
+   "en": "Given $p:x>2$ and $q:x^{2}>4$, what kind of condition is $p$ for $q$? What kind of condition is $q$ for $p$?",
+   "hint": "先判 $p\\Rightarrow q$ 与 $q\\Rightarrow p$ 各成不成立，再把两个答案各归各位。",
+   "hintEn": "Decide whether $p\\Rightarrow q$ and $q\\Rightarrow p$ hold, then assign each answer to the right direction.",
+   "sol": [
+    {
+     "label": "两个方向",
+     "labelEn": "Both directions",
+     "text": "$p\\Rightarrow q$：$x>2\\Rightarrow x^{2}>4$，成立。$q\\Rightarrow p$：$x=-3$ 时 $x^{2}=9>4$ 但 $x<2$，不成立。",
+     "textEn": "$p\\Rightarrow q$: $x>2\\Rightarrow x^{2}>4$ holds. $q\\Rightarrow p$: at $x=-3$, $x^{2}=9>4$ yet $x<2$, so it fails."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Answer",
+     "text": "$p$ 是 $q$ 的充分不必要条件；$q$ 是 $p$ 的必要不充分条件。",
+     "textEn": "$p$ is sufficient but not necessary for $q$; $q$ is necessary but not sufficient for $p$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "同一对命题，问法一换，「充分」就变「必要」——这不是两个结论，而是同一个事实的两个说法。原稿把它写成一上一下两行箭头，正是为了看清这点。",
+     "textEn": "Swapping the question swaps the word: it is one fact stated twice, not two conclusions. The scan draws the two arrows one above the other precisely to show this."
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "date": "2026-10-21",
+   "page": 7,
+   "file": "2026-10-21-p07-10.webp",
+   "nq": "notes/q/ch07/2026-10-21-p07-10.webp",
+   "topicZh": "逆否命题的写法（选择）",
+   "topicEn": "Writing the contrapositive",
+   "zh": "命题「若 $ab=0$，则 $a=0$ 或 $b=0$」的逆否命题是（　）",
+   "en": "The contrapositive of \\\"if $ab=0$, then $a=0$ or $b=0$\\\" is",
+   "hint": "逆否＝把结论否定后放到前面，把条件否定后放到后面。两处都要取反，还要交换位置。",
+   "hintEn": "Contrapositive: negate the conclusion and put it first, negate the condition and put it second.",
+   "sol": [
+    {
+     "label": "后件取反",
+     "labelEn": "Negate the conclusion",
+     "text": "「$a=0$ 或 $b=0$」的否定是「$a\\ne0$ 且 $b\\ne0$」（德摩根律）。这是新命题的前件。",
+     "textEn": "The negation of \\\"$a=0$ or $b=0$\\\" is \\\"$a\\ne0$ and $b\\ne0$\\\" by De Morgan; this becomes the new antecedent."
+    },
+    {
+     "label": "前件取反",
+     "labelEn": "Negate the condition",
+     "text": "「$ab=0$」的否定是「$ab\\ne0$」。这是新命题的后件。",
+     "textEn": "The negation of \\\"$ab=0$\\\" is \\\"$ab\\ne0$\\\", the new consequent."
+    },
+    {
+     "label": "合成",
+     "labelEn": "Assemble",
+     "text": "逆否命题：若 $a\\ne0$ 且 $b\\ne0$，则 $ab\\ne0$，选 B。",
+     "textEn": "Contrapositive: if $a\\ne0$ and $b\\ne0$, then $ab\\ne0$: option B."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "C 也是一个真命题（$ab\\ne0$ 确实推出 $a\\ne0$ 且 $b\\ne0$），但它是原命题的「逆」，不是「逆否」——题目问的是形式，不是真假。",
+     "textEn": "Option C is also true ($ab\\ne0$ does force $a\\ne0$ and $b\\ne0$), but it is the converse, not the contrapositive; the question asks about form, not truth."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "若 $a\\ne0$ 或 $b\\ne0$，则 $ab\\ne0$",
+     "en": "if $a\\ne0$ or $b\\ne0$, then $ab\\ne0$"
+    },
+    {
+     "zh": "若 $a\\ne0$ 且 $b\\ne0$，则 $ab\\ne0$",
+     "en": "if $a\\ne0$ and $b\\ne0$, then $ab\\ne0$"
+    },
+    {
+     "zh": "若 $ab\\ne0$，则 $a\\ne0$ 且 $b\\ne0$",
+     "en": "if $ab\\ne0$, then $a\\ne0$ and $b\\ne0$"
+    },
+    {
+     "zh": "若 $ab=0$，则 $a\\ne0$ 且 $b\\ne0$",
+     "en": "if $ab=0$, then $a\\ne0$ and $b\\ne0$"
+    }
+   ],
+   "ans": "B"
+  },
+  {
+   "no": "5",
+   "date": "2026-10-21",
+   "page": 8,
+   "file": "2026-10-21-p08-5.webp",
+   "nq": "notes/q/ch07/2026-10-21-p08-5.webp",
+   "topicZh": "含「且」命题的逆否",
+   "topicEn": "Contrapositive of a conjunction",
+   "zh": "写出命题「若 $a=0$ 且 $b=0$，则 $ab=0$」的逆否命题，并判断真假。",
+   "en": "Write the contrapositive of \\\"if $a=0$ and $b=0$, then $ab=0$\\\" and determine its truth value.",
+   "hint": "条件里是「且」，被否定后就变「或」——德摩根律这一关躲不开。",
+   "hintEn": "The condition is an \\\"and\\\", so its negation becomes an \\\"or\\\"; De Morgan's law is unavoidable here.",
+   "sol": [
+    {
+     "label": "逆否",
+     "labelEn": "Contrapositive",
+     "text": "结论取反：$ab\\ne0$；条件取反：$a\\ne0$ 或 $b\\ne0$。所以逆否为「若 $ab\\ne0$，则 $a\\ne0$ 或 $b\\ne0$」。",
+     "textEn": "Negate the conclusion: $ab\\ne0$; negate the condition: $a\\ne0$ or $b\\ne0$. The contrapositive is \\\"if $ab\\ne0$, then $a\\ne0$ or $b\\ne0$\\\"."
+    },
+    {
+     "label": "真假",
+     "labelEn": "Truth value",
+     "text": "真。$ab\\ne0$ 说明乘积不为零，$a$、$b$ 都不能为零，所以「$a\\ne0$ 或 $b\\ne0$」当然成立（其实两者都成立）。",
+     "textEn": "True. $ab\\ne0$ means neither factor is zero, so \\\"$a\\ne0$ or $b\\ne0$\\\" certainly holds — in fact both hold."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原命题与逆否命题同真同假，所以这题也可以用「原命题显然真」直接得答案；但写的形式必须是「或」，写成「且」就错了。",
+     "textEn": "A statement and its contrapositive share a truth value, so the truth part is immediate from the obvious original; the form, however, must use \\\"or\\\"."
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "date": "2026-10-21",
+   "page": 8,
+   "file": "2026-10-21-p08-6.webp",
+   "nq": "notes/q/ch07/2026-10-21-p08-6.webp",
+   "topicZh": "含嵌套量词的命题的否定",
+   "topicEn": "Negating a statement with nested quantifiers",
+   "zh": "写出命题「$\\forall\\varepsilon>0$，$\\exists N\\in\\mathbb{N}$，当 $n>N$ 时，$|a_{n}-a|<\\varepsilon$」的否定。",
+   "en": "Write the negation of \\\"$\\forall\\varepsilon>0$, $\\exists N\\in\\mathbb{N}$ such that when $n>N$, $|a_{n}-a|<\\varepsilon$\\\".",
+   "hint": "从最外层往里一层层翻：$\\forall\\to\\exists$、$\\exists\\to\\forall$，最后的不等式取反。",
+   "hintEn": "Peel from the outside in: $\\forall\\to\\exists$, $\\exists\\to\\forall$, and finally negate the inequality.",
+   "sol": [
+    {
+     "label": "否定",
+     "labelEn": "Negation",
+     "text": "$\\exists\\varepsilon>0$，$\\forall N\\in\\mathbb{N}$，$\\exists n>N$，使得 $|a_{n}-a|\\ge\\varepsilon$。",
+     "textEn": "$\\exists\\varepsilon>0$, $\\forall N\\in\\mathbb{N}$, $\\exists n>N$ with $|a_{n}-a|\\ge\\varepsilon$."
+    },
+    {
+     "label": "逐层看",
+     "labelEn": "Layer by layer",
+     "text": "$\\neg\\big(\\forall\\varepsilon>0\\,\\exists N\\,\\forall n>N:\\ |a_{n}-a|<\\varepsilon\\big)$ 等于 $\\exists\\varepsilon>0\\,\\forall N\\,\\exists n>N:\\ |a_{n}-a|\\ge\\varepsilon$。注意「$\\exists N$ 之后跟着 $\\forall n>N$」这个隐藏的全称量词也要一起翻。",
+     "textEn": "$\\neg\\big(\\forall\\varepsilon>0\\,\\exists N\\,\\forall n>N:\\ |a_{n}-a|<\\varepsilon\\big)$ is the same as $\\exists\\varepsilon>0\\,\\forall N\\,\\exists n>N:\\ |a_{n}-a|\\ge\\varepsilon$. Note that the hidden universal quantifier \"for all $n>N$\" that follows \"$\\exists N$\" must be flipped too."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把否定写成「$\\exists\\varepsilon>0$，$\\forall n\\in\\mathbb{N}$，当 $n>N$ 时 $|a_{n}-a|\\ge\\varepsilon$」，这里漏了两件事：一是 $\\exists N$ 被否定后应保留为 $\\forall N$，二是「当 $n>N$ 时」这句要变成「存在 $n>N$ 使结论不成立」。严格以第二段那一行为准。",
+     "textEn": "The scan writes the negation as \\\"$\\exists\\varepsilon>0$, $\\forall n\\in\\mathbb{N}$, when $n>N$, $|a_{n}-a|\\ge\\varepsilon$\\\", which drops two things: the $\\exists N$ should survive as $\\forall N$, and \\\"when $n>N$\\\" should become \\\"there exists $n>N$ for which the conclusion fails\\\". The second step above is the rigorous form."
+    }
+   ]
+  },
+  {
+   "no": "7",
+   "date": "2026-10-21",
+   "page": 8,
+   "file": "2026-10-21-p08-7.webp",
+   "nq": "notes/q/ch07/2026-10-21-p08-7.webp",
+   "topicZh": "反例与否定",
+   "topicEn": "Counterexample and negation",
+   "zh": "命题「若 $n$ 是质数，则 $n$ 是奇数」是否正确？若为假命题，请举出反例，并写出该命题的否定。",
+   "en": "Is the proposition \\\"if $n$ is a prime number, then $n$ is an odd number\\\" correct? If it is false, give a counterexample and write its negation.",
+   "hint": "质数里有一个特别的偶数，先想到它。",
+   "hintEn": "One prime is even; think of it first.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "假。反例 $n=2$：$2$ 是质数，但 $2$ 不是奇数。",
+     "textEn": "False. Counterexample $n=2$: prime, yet not odd."
+    },
+    {
+     "label": "否定",
+     "labelEn": "Negation",
+     "text": "「存在质数 $n$ 且 $n$ 不是奇数」。这个否定为真（$n=2$ 就是）。",
+     "textEn": "\\\"There exists a prime $n$ that is not odd\\\", which is true (take $n=2$)."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "「若 $p$ 则 $q$」的否定是「$p$ 且非 $q$」，不是「若非 $p$ 则非 $q$」。这里就是「$n$ 是质数且 $n$ 不是奇数」。",
+     "textEn": "The negation of \\\"if $p$ then $q$\\\" is \\\"$p$ and not $q$\\\", not \\\"if not $p$ then not $q$\\\" — here, \\\"$n$ is prime and $n$ is not odd\\\"."
+    }
+   ]
+  },
+  {
+   "no": "8",
+   "date": "2026-10-21",
+   "page": 8,
+   "file": "2026-10-21-p08-8.webp",
+   "nq": "notes/q/ch07/2026-10-21-p08-8.webp",
+   "topicZh": "复合命题求真值",
+   "topicEn": "Evaluating a compound statement",
+   "zh": "已知 $p:3>2$，$q:2>3$，$r:5$ 是偶数。求 $(p\\wedge q)\\vee(\\neg r)$ 的真假，并说明理由。",
+   "en": "Given $p:3>2$, $q:2>3$ and $r:5$ is an even number, determine the truth value of $(p\\wedge q)\\vee(\\neg r)$ and explain.",
+   "hint": "先把 $p$、$q$、$r$ 各自的真假定下来，再由内向外算。",
+   "hintEn": "Fix the truth value of $p$, $q$, $r$ first, then evaluate from the inside out.",
+   "sol": [
+    {
+     "label": "定值",
+     "labelEn": "Truth values",
+     "text": "$p$ 真；$q$ 假；$r$ 假，故 $\\neg r$ 真。",
+     "textEn": "$p$ true; $q$ false; $r$ false, so $\\neg r$ true."
+    },
+    {
+     "label": "计算",
+     "labelEn": "Evaluate",
+     "text": "$p\\wedge q$ 为假，于是 $(p\\wedge q)\\vee(\\neg r)$ 即假 $\\vee$ 真，结果为真。",
+     "textEn": "$p\\wedge q$ is false, so $(p\\wedge q)\\vee(\\neg r)$ is false $\\vee$ true, which is true."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "括号里先算：$\\wedge$ 的优先级高于 $\\vee$，即使不写括号也先算合取。",
+     "textEn": "Work inside the bracket first: $\\wedge$ binds tighter than $\\vee$, so the conjunction is evaluated first even without brackets."
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "date": "2026-10-21",
+   "page": 9,
+   "file": "2026-10-21-p09-9.webp",
+   "nq": "notes/q/ch07/2026-10-21-p09-9.webp",
+   "topicZh": "否定后件的日常推理",
+   "topicEn": "Modus tollens in everyday language",
+   "zh": "判断下列推理是否有效，并说明理由：$P_1$：如果小明去图书馆，那么他借书；$P_2$：小明没有借书；$C$：小明没有去图书馆。",
+   "en": "Determine whether the argument is valid and explain: $P_1$: if Xiaoming goes to the library, he borrows books; $P_2$: Xiaoming did not borrow books; $C$: Xiaoming did not go to the library.",
+   "hint": "看 $P_2$ 否定的是前件还是后件。",
+   "hintEn": "Check whether $P_2$ negates the antecedent or the consequent.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "有效。$p\\to q$ 与 $\\neg q$，得 $\\neg p$，是否定后件。",
+     "textEn": "Valid. From $p\\to q$ and $\\neg q$ we get $\\neg p$ — denying the consequent."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "若 $P_2$ 改成「小明没有去图书馆」，那就是否定前件，推不出「没有借书」（他可以托同学代借）。一字之差，有效性相反。",
+     "textEn": "If $P_2$ were \\\"Xiaoming did not go to the library\\\", that would deny the antecedent and would not yield \\\"did not borrow\\\" — he might have asked a classmate. One word decides validity."
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "date": "2026-10-21",
+   "page": 9,
+   "file": "2026-10-21-p09-9.webp",
+   "nq": "notes/q/ch07/2026-10-21-p09-9.webp",
+   "topicZh": "肯定前件",
+   "topicEn": "Modus ponens",
+   "zh": "判断下列推理是否有效，并说明理由：$P_1$：如果今天下雨，那么地面会湿；$P_2$：今天下雨；$C$：地面会湿。",
+   "en": "Determine whether the argument is valid and explain: $P_1$: if it rains today, the ground will be wet; $P_2$: it rains today; $C$: the ground will be wet.",
+   "hint": "已知前件成立，直接顺着蕴含走。",
+   "hintEn": "The antecedent is given, so follow the implication straight through.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "有效。$p\\to q$ 与 $p$，得 $q$，是肯定前件，也是最基本的推理形式。",
+     "textEn": "Valid. From $p\\to q$ and $p$ we get $q$ — affirming the antecedent, the most basic form."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "如果把 $P_2$ 换成「地面会湿」，那就变成肯定后件，推不出「今天下雨」（洒水车也行）。",
+     "textEn": "Replace $P_2$ by \\\"the ground is wet\\\" and it becomes affirming the consequent, which cannot yield \\\"it rained\\\" — a sprinkler would do."
+    }
+   ]
+  },
+  {
+   "no": "11",
+   "date": "2026-10-21",
+   "page": 9,
+   "file": "2026-10-21-p09-11.webp",
+   "nq": "notes/q/ch07/2026-10-21-p09-11.webp",
+   "topicZh": "否定后件（冠军与金牌）",
+   "topicEn": "Modus tollens with a medal",
+   "zh": "判断下列推理是否有效，并说明理由：$P_1$：如果小王是冠军，那么他会获得金牌；$P_2$：小王没有获得金牌；$C$：小王不是冠军。",
+   "en": "Determine whether the argument is valid and explain: $P_1$: if Xiaowang is the champion, he will win a gold medal; $P_2$: Xiaowang did not win a gold medal; $C$: Xiaowang is not the champion.",
+   "hint": "「没有金牌」否定的是结论，正是否定后件的形状。",
+   "hintEn": "\\\"No gold medal\\\" negates the consequent, the exact shape of modus tollens.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "有效。$p\\to q$、$\\neg q\\vdash\\neg p$。",
+     "textEn": "Valid: $p\\to q$, $\\neg q\\vdash\\neg p$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "若 $P_2$ 改成「小王获得金牌」，由 $q$ 推 $p$ 就是肯定后件——获奖的可能还有亚军补位、团体项目，不能反推冠军。",
+     "textEn": "If $P_2$ were \\\"Xiaowang won a gold medal\\\", inferring $p$ from $q$ would affirm the consequent; medals also come from team events or promotion, so the title cannot be recovered."
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "date": "2026-10-21",
+   "page": 9,
+   "file": "2026-10-21-p09-12.webp",
+   "nq": "notes/q/ch07/2026-10-21-p09-12.webp",
+   "topicZh": "假言三段论",
+   "topicEn": "Hypothetical syllogism",
+   "zh": "判断下列推理是否有效，并说明理由：$P_1$：如果努力学习，那么成绩会提高；$P_2$：如果成绩提高，那么能获得奖学金；$C$：如果努力学习，那么能获得奖学金。",
+   "en": "Determine whether the argument is valid and explain: $P_1$: if one studies hard, one's grades will improve; $P_2$: if one's grades improve, one can get a scholarship; $C$: if one studies hard, one can get a scholarship.",
+   "hint": "两条蕴含首尾相接，把中间那一环消掉。",
+   "hintEn": "Two implications link head to tail; eliminate the middle term.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "有效。记作 $A\\to B$、$B\\to C\\vdash A\\to C$，即假言三段论（三段式）。",
+     "textEn": "Valid. Written $A\\to B$, $B\\to C\\vdash A\\to C$, the hypothetical syllogism."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这里结论本身还是个蕴含式（「如果…那么…」），不是单一命题，所以不能拿「努力学习」当已知去推「获得奖学金」。",
+     "textEn": "The conclusion is itself an implication rather than a plain proposition, so \\\"studies hard\\\" is not given as a fact; the derivation stops at the conditional."
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "date": "2026-10-21",
+   "page": 9,
+   "file": "2026-10-21-p09-13.webp",
+   "nq": "notes/q/ch07/2026-10-21-p09-13.webp",
+   "topicZh": "析取三段论（地铁与公交）",
+   "topicEn": "Disjunctive syllogism with transport",
+   "zh": "判断下列推理是否有效，并说明理由：$P_1$：小张今天坐地铁或坐公交去上班；$P_2$：小张今天没有坐地铁；$C$：小张今天坐公交去上班。",
+   "en": "Determine whether the argument is valid and explain: $P_1$: Xiaozhang goes to work by subway or by bus today; $P_2$: Xiaozhang did not go by subway today; $C$: Xiaozhang goes to work by bus today.",
+   "hint": "「或」加一个否定，是析取三段论的标准形状。",
+   "hintEn": "An \\\"or\\\" plus one denial is the standard disjunctive syllogism.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "有效。$p\\vee q$、$\\neg p\\vdash q$。",
+     "textEn": "Valid: $p\\vee q$, $\\neg p\\vdash q$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在这题右侧把结论的符号误写成 $p$（应为 $q$），结论 Valid 不受影响；形式本身仍是析取三段论。",
+     "textEn": "On the scan the symbol for the conclusion is written as $p$ instead of $q$; the verdict Valid is unaffected and the form is still the disjunctive syllogism."
+    }
+   ]
+  },
+  {
+   "no": "14",
+   "date": "2026-10-21",
+   "page": 10,
+   "file": "2026-10-21-p10-14.webp",
+   "nq": "notes/q/ch07/2026-10-21-p10-14.webp",
+   "topicZh": "全称例化的三段论",
+   "topicEn": "Syllogism by universal instantiation",
+   "zh": "判断下列推理是否有效，并说明理由：$P_1$：所有的金属都导电；$P_2$：铁是金属；$C$：铁导电。",
+   "en": "Determine whether the argument is valid and explain: $P_1$: all metals conduct electricity; $P_2$: iron is a metal; $C$: iron conducts electricity.",
+   "hint": "把全称命题套到「铁」这个具体对象上，就是肯定前件。",
+   "hintEn": "Instantiate the universal statement at iron; the result is affirming the antecedent.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Verdict",
+     "text": "有效。$P_1$ 可读成 $\\forall x(M(x)\\to C(x))$，$P_2$ 是 $M(\\text{铁})$，代入得 $C(\\text{铁})$。",
+     "textEn": "Valid. $P_1$ reads $\\forall x(M(x)\\to C(x))$ and $P_2$ supplies $M(\\text{iron})$, giving $C(\\text{iron})$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这类「所有…都是…」的推理，有效性来自全称量词，不来自对象本身；把 $P_1$ 换成「有些金属导电」就不再有效。",
+     "textEn": "The validity comes from the universal quantifier, not from the object; replace $P_1$ by \\\"some metals conduct\\\" and it collapses."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2026-10-21",
+   "page": 10,
+   "file": "2026-10-21-p10-2.webp",
+   "nq": "notes/q/ch07/2026-10-21-p10-2.webp",
+   "topicZh": "含「也」「或」的命题求否定",
+   "topicEn": "Negating statements with \"also\" and \"or\"",
+   "zh": "写出下列各命题的否定：$p$：这次考试中，有人考 $100$ 分，也有人考 $0$ 分。$r$：所有的独中生都报考历史或物理。",
+   "en": "Write the negation of each statement: $p$: in this exam, someone scored 100 and someone scored 0. $r$: all independent Chinese secondary school students register for history or physics.",
+   "hint": "两个命题都藏着一个「且」的结构，否定时第一件事就是把它换成「或」。",
+   "hintEn": "Both statements hide a conjunction; negating starts by turning it into a disjunction.",
+   "sol": [
+    {
+     "label": "¬p",
+     "labelEn": "¬p",
+     "text": "$p$ 是「有人考 100 分 且 有人考 0 分」。否定：这次考试中，没有人考 $100$ 分，或没有人考 $0$ 分。",
+     "textEn": "$p$ is \\\"someone scored 100 and someone scored 0\\\". Its negation: in this exam, no one scored 100, or no one scored 0."
+    },
+    {
+     "label": "¬r",
+     "labelEn": "¬r",
+     "text": "$r$ 是「所有独中生都（报考历史 或 报考物理）」。否定：有些独中生既不报考历史，也不报考物理。",
+     "textEn": "$r$ is \\\"every such student registers for history or physics\\\". Its negation: some such student registers for neither history nor physics."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 ¬p 写成「没有人考 100 或 0 分」，字面容易读成「这两个分数都没人考」，那其实是更强的命题。严格要写成「没有人考 100 分，或没有人考 0 分」。",
+     "textEn": "The scan writes ¬p as \\\"no one scored 100 or 0\\\", which reads like \\\"neither score occurred\\\" — a stronger claim. Strictly it should be \\\"no one scored 100, or no one scored 0\\\"."
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "date": "2026-10-21",
+   "page": 10,
+   "file": "2026-10-21-p10-6.webp",
+   "nq": "notes/q/ch07/2026-10-21-p10-6.webp",
+   "topicZh": "找出推导中的错误等价",
+   "topicEn": "Spotting the faulty equivalence",
+   "zh": "下面的推导过程中，哪几个符号「$\\Leftrightarrow$」是不对的？$a=b\\Leftrightarrow a^{2}=ab\\Leftrightarrow a^{2}-b^{2}=ab-b^{2}\\Leftrightarrow(a+b)(a-b)=b(a-b)\\Leftrightarrow(a+b)=b\\Leftrightarrow 2b=b\\Leftrightarrow 2=1$",
+   "en": "In the derivation below, which symbols \\\"$\\Leftrightarrow$\\\" are wrong? $a=b\\Leftrightarrow a^{2}=ab\\Leftrightarrow a^{2}-b^{2}=ab-b^{2}\\Leftrightarrow(a+b)(a-b)=b(a-b)\\Leftrightarrow(a+b)=b\\Leftrightarrow 2b=b\\Leftrightarrow 2=1$",
+   "hint": "每一步都是恒等变形吗？特别留意「约掉」了什么。",
+   "hintEn": "Is every step reversible? Watch closely what gets cancelled.",
+   "sol": [
+    {
+     "label": "出错处",
+     "labelEn": "The faulty step",
+     "text": "错在 $(a+b)(a-b)=b(a-b)\\Leftrightarrow(a+b)=b$ 这一步。已知 $a=b$，所以 $a-b=0$；这一步等于两边同除以 $0$，不是等价变形。",
+     "textEn": "The error is $(a+b)(a-b)=b(a-b)\\Leftrightarrow(a+b)=b$. Since $a=b$ we have $a-b=0$, so this step divides both sides by zero and is not an equivalence."
+    },
+    {
+     "label": "前几步",
+     "labelEn": "The earlier steps",
+     "text": "从 $a=b$ 到 $a^{2}=ab$ 是两边乘 $a$（可逆，$a\\ne0$ 与否都不影响这一步的等价性方向）；到 $a^{2}-b^{2}=ab-b^{2}$ 是两边减 $b^{2}$；到 $(a+b)(a-b)=b(a-b)$ 是分解因式——这三步都是等价变形。",
+     "textEn": "From $a=b$ to $a^{2}=ab$ multiplies by $a$; to $a^{2}-b^{2}=ab-b^{2}$ subtracts $b^{2}$; to the factorised form uses the difference of squares — all three are reversible."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧举的 $0\\times3=0\\times5\\Rightarrow 3=5$ 是同一个错误的缩影：两边同乘 $0$ 会把信息抹平，反过来就不能「约」。",
+     "textEn": "The $0\\times3=0\\times5\\Rightarrow 3=5$ example on the scan is the same error in miniature: multiplying by zero erases information, so it cannot be cancelled afterwards."
+    }
+   ]
+  }
  ]
 }
