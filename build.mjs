@@ -1119,6 +1119,11 @@ const nqCard = (q) => {
               ${s.label ? biSpan("slabel", s.label, s.labelEn || "") : ""}
               <div class="stext">${biText(s.text, s.textEn)}</div>
             </div>`).join("");
+  /* 选择题：选项排成两列方框，与试卷题卡同一套 .opts / .opt 样式；ans 有值时给正确项加绿框 + 「答案」chip */
+  const ansIdx = q.ans ? "ABCDE".indexOf(String(q.ans).toUpperCase()) : -1;
+  const opts = (q.opts || []).length ? `<ol class="opts">${q.opts.map((o, i) => `
+            <li class="opt${i === ansIdx ? " is-answer" : ""}"><span class="mark">${"ABCDE"[i] || i + 1}</span><span class="opt-body">${typeof o === "string" ? renderText(o) : biText(o.zh, o.en)}</span>${i === ansIdx ? '<span class="tag-ans" data-zh="答案" data-en="Key">答案</span>' : ""}</li>`).join("")}
+          </ol>` : "";
   return `<article class="qcard nqtyped">
         <header class="qhead">
           <span class="qno">${esc(q.no)}</span>
@@ -1129,6 +1134,7 @@ const nqCard = (q) => {
         <div class="qbody">
           <p class="stem" data-lang="en">${renderText(q.en)}</p>
           <p class="stem" data-lang="zh">${renderText(q.zh || q.en)}</p>
+          ${opts}
           ${q.nq ? `<details class="fold nqimg">
             <summary><span class="fico">▣</span><span class="ftitle" data-zh="老师原稿 · 展开看整段演算" data-en="Teacher's scan · the whole stretch">老师原稿 · 展开看整段演算</span><span class="fchev"></span></summary>
             <div class="fold-body figbox"><img src="../${q.nq}" alt="${esc(q.date)} p${q.page} 原稿" loading="eager" decoding="async"></div>
