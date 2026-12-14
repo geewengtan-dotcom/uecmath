@@ -1539,6 +1539,935 @@
    ]
   }
  ],
+ "2": [
+  {
+   "no": "1.1",
+   "date": "2025-02-05",
+   "page": 2,
+   "file": "2025-02-05-p02-1_1.webp",
+   "nq": "notes/q/ch02/2025-02-05-p02-1_1.webp",
+   "topicZh": "判别式求 m 的范围",
+   "topicEn": "Range of m from the discriminant",
+   "zh": "已知方程式 $mx^2+(2m-1)x+(m-2)=0$。求 $m$ 的范围使得该方程式 (a) 有两相等的实根；(b) 有两相异的实根；(c) 没有实根。",
+   "en": "Given $mx^2+(2m-1)x+(m-2)=0$, find the range of $m$ if the equation (a) has two equal real roots; (b) has two distinct real roots; (c) has no real roots.",
+   "hint": "先把 $a,b,c$ 认清：$a=m,\\ b=2m-1,\\ c=m-2$，代入 $\\Delta=b^2-4ac$ 化简得 $\\Delta=4m+1$。之后三种情形只是把 $\\Delta$ 分别设成 $=0$、$>0$、$<0$。别忘了原式是「二次」方程，$m\\neq0$。",
+   "hintEn": "Read off $a=m$, $b=2m-1$, $c=m-2$ and simplify $\\Delta=b^2-4ac$ to $\\Delta=4m+1$. The three cases are then $\\Delta=0$, $\\Delta>0$, $\\Delta<0$. Remember the equation is quadratic, so $m\\neq0$.",
+   "sol": [
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=(2m-1)^2-4m(m-2)=4m^2-4m+1-4m^2+8m=4m+1$。",
+     "textEn": "$\\Delta=(2m-1)^2-4m(m-2)=4m^2-4m+1-4m^2+8m=4m+1$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$4m+1=0\\Rightarrow\\boxed{m=-\\dfrac{1}{4}}$。",
+     "textEn": "$4m+1=0\\Rightarrow\\boxed{m=-\\dfrac{1}{4}}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$4m+1>0\\Rightarrow\\boxed{m>-\\dfrac{1}{4},\\ m\\neq0}$。",
+     "textEn": "$4m+1>0\\Rightarrow\\boxed{m>-\\dfrac{1}{4},\\ m\\neq0}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$4m+1<0\\Rightarrow\\boxed{m<-\\dfrac{1}{4}}$。",
+     "textEn": "$4m+1<0\\Rightarrow\\boxed{m<-\\dfrac{1}{4}}$."
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "date": "2025-02-05",
+   "page": 2,
+   "file": "2025-02-05-p02-6.webp",
+   "nq": "notes/q/ch02/2025-02-05-p02-6.webp",
+   "topicZh": "两相异实根·求 k 范围（选择题）",
+   "topicEn": "Distinct real roots, range of k (MCQ)",
+   "zh": "已知 $k$ 为实数，若 $4(k+1)x^2+2(2k-1)x+k-1=0$ 有两相异实根，求 $k$ 的范围。\n\nA $k>\\dfrac{5}{4}$　B $k<\\dfrac{5}{4},\\ k\\neq\\dfrac{1}{2}$　C $k<\\dfrac{5}{4},\\ k\\neq1$　D $-1<k<\\dfrac{5}{4}$　E $k<\\dfrac{5}{4},\\ k\\neq-1$",
+   "en": "Given that $k$ is real, if $4(k+1)x^2+2(2k-1)x+k-1=0$ has two distinct real roots, find the range of $k$.\n\nA $k>\\dfrac{5}{4}$　B $k<\\dfrac{5}{4},\\ k\\neq\\dfrac{1}{2}$　C $k<\\dfrac{5}{4},\\ k\\neq1$　D $-1<k<\\dfrac{5}{4}$　E $k<\\dfrac{5}{4},\\ k\\neq-1$",
+   "hint": "这道是「相异实根」，条件 $\\Delta>0$ 且首项系数不为 $0$。$a=4(k+1)$，所以除了算 $\\Delta$，还要 $4(k+1)\\neq0$，即 $k\\neq-1$ —— 选项里就靠这一条排除其他。",
+   "hintEn": "Distinct real roots mean $\\Delta>0$ together with a non-zero leading coefficient. Here $a=4(k+1)$, so besides $\\Delta$ you also need $4(k+1)\\neq0$, i.e. $k\\neq-1$ — that condition rules out the other options.",
+   "sol": [
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=[2(2k-1)]^2-4\\cdot4(k+1)(k-1)=4(4k^2-4k+1)-16(k^2-1)$\n$=16k^2-16k+4-16k^2+16=-16k+20$。",
+     "textEn": "$\\Delta=[2(2k-1)]^2-4\\cdot4(k+1)(k-1)=4(4k^2-4k+1)-16(k^2-1)$\n$=16k^2-16k+4-16k^2+16=-16k+20$."
+    },
+    {
+     "label": "解不等式",
+     "labelEn": "Solve",
+     "text": "$-16k+20>0\\Rightarrow k<\\dfrac{5}{4}$。",
+     "textEn": "$-16k+20>0\\Rightarrow k<\\dfrac{5}{4}$."
+    },
+    {
+     "label": "首项条件",
+     "labelEn": "Leading coefficient",
+     "text": "$4(k+1)\\neq0\\Rightarrow k\\neq-1$。",
+     "textEn": "$4(k+1)\\neq0\\Rightarrow k\\neq-1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{\\text{E}}$：$k<\\dfrac{5}{4},\\ k\\neq-1$。",
+     "textEn": "$\\boxed{\\text{E}}$: $k<\\dfrac{5}{4},\\ k\\neq-1$."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-02-05",
+   "page": 2,
+   "file": "2025-02-05-p02-1_2.webp",
+   "nq": "notes/q/ch02/2025-02-05-p02-1_2.webp",
+   "topicZh": "有实根·最大整数 m",
+   "topicEn": "Real roots, greatest integer m",
+   "zh": "若 $2x^2-7x+m=0$ 有实根，求 $m$ 的最大整数值。",
+   "en": "If $2x^2-7x+m=0$ has real roots, find the greatest integer value of $m$.",
+   "hint": "「有实根」= $\\Delta\\ge0$（含等号）。解得 $m\\le6.125$，最大整数就是不超过它的那个整数，不是四舍五入。",
+   "hintEn": "\"Has real roots\" means $\\Delta\\ge0$, equality included. This gives $m\\le6.125$; take the largest integer below that, not a rounding.",
+   "sol": [
+    {
+     "label": "条件",
+     "labelEn": "Condition",
+     "text": "$\\Delta=49-8m\\ge0\\Rightarrow m\\le\\dfrac{49}{8}=6.125$。",
+     "textEn": "$\\Delta=49-8m\\ge0\\Rightarrow m\\le\\dfrac{49}{8}=6.125$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{m=6}$。",
+     "textEn": "$\\boxed{m=6}$."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-02-05",
+   "page": 2,
+   "file": "2025-02-05-p02-1_3.webp",
+   "nq": "notes/q/ch02/2025-02-05-p02-1_3.webp",
+   "topicZh": "完全平方·求 m",
+   "topicEn": "Perfect square, find m",
+   "zh": "若 $3mx^2-4mx+4$ 是一个完全平方，求 $m$ 的值。\n\nA $m=0,\\ m=3$　B $m=0$　C $m=3$",
+   "en": "If $3mx^2-4mx+4$ is a perfect square, find the value of $m$.\n\nA $m=0,\\ m=3$　B $m=0$　C $m=3$",
+   "hint": "二次式是完全平方 $\\Leftrightarrow$ 对应方程有两相等实根 $\\Leftrightarrow\\Delta=0$。注意 $m=0$ 会让二次项消失，代回检验：$m=0$ 时整式变成常数 $4=2^2$，也算完全平方。",
+   "hintEn": "A quadratic being a perfect square means its equation has two equal roots, $\\Delta=0$. Check $m=0$ separately: then the expression is the constant $4=2^2$, also a perfect square.",
+   "sol": [
+    {
+     "label": "令 Δ=0",
+     "labelEn": "Set Δ=0",
+     "text": "$(-4m)^2-4(3m)(4)=16m^2-48m=0$。",
+     "textEn": "$(-4m)^2-4(3m)(4)=16m^2-48m=0$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$16m(m-3)=0\\Rightarrow m=0$ 或 $m=3$。",
+     "textEn": "$16m(m-3)=0\\Rightarrow m=0$ or $m=3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{\\text{A}}$：$m=0,\\ m=3$。",
+     "textEn": "$\\boxed{\\text{A}}$: $m=0,\\ m=3$."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-02-05",
+   "page": 3,
+   "file": "2025-02-05-p03-1_4.webp",
+   "nq": "notes/q/ch02/2025-02-05-p03-1_4.webp",
+   "topicZh": "证明无实根",
+   "topicEn": "Prove no real roots",
+   "zh": "证明 $a^2x^2+2ax+2=0\\ (a\\neq0)$ 没有实根。",
+   "en": "Prove that $a^2x^2+2ax+2=0\\ (a\\neq0)$ has no real roots.",
+   "hint": "只需证 $\\Delta<0$。算得 $\\Delta=-4a^2$，再用「$a\\neq0$ 时 $a^2>0$」把符号定死，不必求根。",
+   "hintEn": "It suffices to show $\\Delta<0$. You get $\\Delta=-4a^2$, and since $a\\neq0$, $a^2>0$ fixes the sign — no need to solve.",
+   "sol": [
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=(2a)^2-4(a^2)(2)=4a^2-8a^2=-4a^2$。",
+     "textEn": "$\\Delta=(2a)^2-4(a^2)(2)=4a^2-8a^2=-4a^2$."
+    },
+    {
+     "label": "定符号",
+     "labelEn": "Sign",
+     "text": "$a\\neq0\\Rightarrow a^2>0\\Rightarrow-4a^2<0$。",
+     "textEn": "$a\\neq0\\Rightarrow a^2>0\\Rightarrow-4a^2<0$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$\\Delta<0$，故方程式没有实根。$\\blacksquare$",
+     "textEn": "$\\Delta<0$, so the equation has no real roots. $\\blacksquare$"
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-02-05",
+   "page": 3,
+   "file": "2025-02-05-p03-1_5.webp",
+   "nq": "notes/q/ch02/2025-02-05-p03-1_5.webp",
+   "topicZh": "两等根·证恒等式",
+   "topicEn": "Equal roots, prove an identity",
+   "zh": "若 $a(1-x^2)+2bx+c(1+x^2)=0$ 有两相等的实根，证明 $c^2=a^2+b^2$ 且 $a\\neq c$。",
+   "en": "If $a(1-x^2)+2bx+c(1+x^2)=0$ has two equal real roots, prove that $c^2=a^2+b^2$ and $a\\neq c$.",
+   "hint": "第一步一定要先整理成标准式，否则 $a,b,c$ 全读错：把 $x^2$ 项并起来得 $(c-a)x^2+2bx+(a+c)=0$。之后令 $\\Delta=0$ 并把 $4b^2-4(c^2-a^2)$ 化简。",
+   "hintEn": "First rearrange into standard form or the coefficients mislead you: collecting $x^2$ gives $(c-a)x^2+2bx+(a+c)=0$. Then set $\\Delta=0$ and simplify $4b^2-4(c^2-a^2)$.",
+   "sol": [
+    {
+     "label": "标准式",
+     "labelEn": "Standard form",
+     "text": "$(c-a)x^2+2bx+(a+c)=0$，即 $A=c-a,\\ B=2b,\\ C=a+c$。",
+     "textEn": "$(c-a)x^2+2bx+(a+c)=0$, so $A=c-a$, $B=2b$, $C=a+c$."
+    },
+    {
+     "label": "令 Δ=0",
+     "labelEn": "Set Δ=0",
+     "text": "$(2b)^2-4(c-a)(c+a)=0\\Rightarrow4b^2-4(c^2-a^2)=0\\Rightarrow b^2-c^2+a^2=0$。",
+     "textEn": "$(2b)^2-4(c-a)(c+a)=0\\Rightarrow4b^2-4(c^2-a^2)=0\\Rightarrow b^2-c^2+a^2=0$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$c^2=a^2+b^2$。又 $A=c-a\\neq0$（否则不是二次方程，$\"两相等实根\"$ 无从谈起），故 $a\\neq c$。$\\blacksquare$",
+     "textEn": "$c^2=a^2+b^2$. Also $A=c-a\\neq0$ (otherwise the equation is not quadratic and \"two equal roots\" makes no sense), hence $a\\neq c$. $\\blacksquare$"
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-02-05",
+   "page": 3,
+   "file": "2025-02-05-p03-1_6.webp",
+   "nq": "notes/q/ch02/2025-02-05-p03-1_6.webp",
+   "topicZh": "两根互为相反数",
+   "topicEn": "Roots opposite in sign",
+   "zh": "若 $9x^2+px-16=0$ 的两根互为相反数，求 $p$ 的值及这两个根。",
+   "en": "If the two roots of $9x^2+px-16=0$ are opposite numbers of each other, find the value of $p$ and the two roots.",
+   "hint": "设两根为 $\\alpha,-\\alpha$。两根之和为 $0$ 立刻给 $p$；两根之积为 $-\\alpha^2$ 给 $\\alpha$。不要先去解方程。",
+   "hintEn": "Let the roots be $\\alpha$ and $-\\alpha$. Their sum being $0$ gives $p$ at once; their product being $-\\alpha^2$ gives $\\alpha$. Do not solve the equation directly.",
+   "sol": [
+    {
+     "label": "和",
+     "labelEn": "Sum",
+     "text": "$\\alpha+(-\\alpha)=-\\dfrac{p}{9}\\Rightarrow0=-\\dfrac{p}{9}\\Rightarrow\\boxed{p=0}$。",
+     "textEn": "$\\alpha+(-\\alpha)=-\\dfrac{p}{9}\\Rightarrow0=-\\dfrac{p}{9}\\Rightarrow\\boxed{p=0}$."
+    },
+    {
+     "label": "积",
+     "labelEn": "Product",
+     "text": "$\\alpha(-\\alpha)=\\dfrac{-16}{9}\\Rightarrow\\alpha^2=\\dfrac{16}{9}\\Rightarrow\\alpha=\\pm\\dfrac{4}{3}$。",
+     "textEn": "$\\alpha(-\\alpha)=\\dfrac{-16}{9}\\Rightarrow\\alpha^2=\\dfrac{16}{9}\\Rightarrow\\alpha=\\pm\\dfrac{4}{3}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{p=0}$，两根为 $\\dfrac{4}{3}$ 与 $-\\dfrac{4}{3}$。",
+     "textEn": "$\\boxed{p=0}$, the roots are $\\dfrac{4}{3}$ and $-\\dfrac{4}{3}$."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-02-05",
+   "page": 3,
+   "file": "2025-02-05-p03-1_7.webp",
+   "nq": "notes/q/ch02/2025-02-05-p03-1_7.webp",
+   "topicZh": "一根是另一根三倍",
+   "topicEn": "One root three times the other",
+   "zh": "方程式 $x^2+cx+c=0$ 有两个相异实根，且其中一根是另一根的 $3$ 倍。求这两个根。",
+   "en": "The equation $x^2+cx+c=0$ has two distinct real roots, one of which is $3$ times the other. Find the two roots.",
+   "hint": "设两根 $\\alpha,3\\alpha$。由和得 $4\\alpha=-c$，由积得 $3\\alpha^2=c$，两式消 $c$ 得 $3\\alpha^2=-4\\alpha$，解出 $\\alpha$ 后要用「相异」排除 $\\alpha=0$。",
+   "hintEn": "Let the roots be $\\alpha$ and $3\\alpha$. The sum gives $4\\alpha=-c$, the product gives $3\\alpha^2=c$; eliminating $c$ yields $3\\alpha^2=-4\\alpha$. Use \"distinct\" to discard $\\alpha=0$.",
+   "sol": [
+    {
+     "label": "和与积",
+     "labelEn": "Sum and product",
+     "text": "$\\alpha+3\\alpha=-c\\Rightarrow4\\alpha=-c$；$\\alpha\\cdot3\\alpha=c\\Rightarrow3\\alpha^2=c$。",
+     "textEn": "$\\alpha+3\\alpha=-c\\Rightarrow4\\alpha=-c$; $\\alpha\\cdot3\\alpha=c\\Rightarrow3\\alpha^2=c$."
+    },
+    {
+     "label": "消 c",
+     "labelEn": "Eliminate c",
+     "text": "$3\\alpha^2=-4\\alpha\\Rightarrow\\alpha(3\\alpha+4)=0\\Rightarrow\\alpha=0$ 或 $\\alpha=-\\dfrac{4}{3}$。",
+     "textEn": "$3\\alpha^2=-4\\alpha\\Rightarrow\\alpha(3\\alpha+4)=0\\Rightarrow\\alpha=0$ or $\\alpha=-\\dfrac{4}{3}$."
+    },
+    {
+     "label": "取舍",
+     "labelEn": "Choose",
+     "text": "$\\alpha=0$ 时两根都是 $0$，不满足「相异」，舍去。",
+     "textEn": "$\\alpha=0$ makes both roots $0$, contradicting \"distinct\", so reject it."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "两根为 $\\boxed{-\\dfrac{4}{3}}$ 与 $\\boxed{-4}$（此时 $c=\\dfrac{16}{3}$）。",
+     "textEn": "The roots are $\\boxed{-\\dfrac{4}{3}}$ and $\\boxed{-4}$ (with $c=\\dfrac{16}{3}$)."
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "date": "2025-02-05",
+   "page": 4,
+   "file": "2025-02-05-p04-3.webp",
+   "nq": "notes/q/ch02/2025-02-05-p04-3.webp",
+   "topicZh": "一根是另一根的倒数",
+   "topicEn": "Reciprocal roots",
+   "zh": "若方程式 $mx^2-5x+2=0$ 的一根是另一根的倒数，求此方程式的二根。",
+   "en": "If one root of $mx^2-5x+2=0$ is the reciprocal of the other, find the two roots of the equation.",
+   "hint": "两根之积 $=\\alpha\\cdot\\dfrac{1}{\\alpha}=1$，而由韦达定理积为 $\\dfrac{2}{m}$，于是 $m$ 立刻定下来；再把 $m$ 代回解方程得两根。",
+   "hintEn": "The product of reciprocal roots is $\\alpha\\cdot\\dfrac{1}{\\alpha}=1$, while Vieta gives $\\dfrac{2}{m}$; that pins $m$. Substitute back and solve.",
+   "sol": [
+    {
+     "label": "定 m",
+     "labelEn": "Find m",
+     "text": "$\\alpha\\cdot\\dfrac{1}{\\alpha}=1=\\dfrac{2}{m}\\Rightarrow m=2$。",
+     "textEn": "$\\alpha\\cdot\\dfrac{1}{\\alpha}=1=\\dfrac{2}{m}\\Rightarrow m=2$."
+    },
+    {
+     "label": "解方程",
+     "labelEn": "Solve",
+     "text": "$2x^2-5x+2=0\\Rightarrow(2x-1)(x-2)=0$。",
+     "textEn": "$2x^2-5x+2=0\\Rightarrow(2x-1)(x-2)=0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{x=\\dfrac{1}{2},\\ x=2}$（互为倒数，验证通过）。",
+     "textEn": "$\\boxed{x=\\dfrac{1}{2},\\ x=2}$ (reciprocals, as required)."
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2025-02-05",
+   "page": 4,
+   "file": "2025-02-05-p04-5.webp",
+   "nq": "notes/q/ch02/2025-02-05-p04-5.webp",
+   "topicZh": "两根之差为 2",
+   "topicEn": "Roots differing by 2",
+   "zh": "若方程式 $9x^2-48x+c=0$ 的两根之差是 $2$，求 $c$ 的值。",
+   "en": "If the two roots of $9x^2-48x+c=0$ differ by $2$, find the value of $c$.",
+   "hint": "用 $(\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta$ 最省事：左边是 $2^2=4$，右边全用 $c$ 表示，一个方程解出 $c$。",
+   "hintEn": "Use $(\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta$: the left side is $2^2=4$ and the right side is in terms of $c$, giving one equation for $c$.",
+   "sol": [
+    {
+     "label": "韦达",
+     "labelEn": "Vieta",
+     "text": "$\\alpha+\\beta=\\dfrac{48}{9}=\\dfrac{16}{3}$，$\\alpha\\beta=\\dfrac{c}{9}$。",
+     "textEn": "$\\alpha+\\beta=\\dfrac{48}{9}=\\dfrac{16}{3}$, $\\alpha\\beta=\\dfrac{c}{9}$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$4=\\left(\\dfrac{16}{3}\\right)^2-\\dfrac{4c}{9}\\Rightarrow\\dfrac{36}{9}=\\dfrac{256-4c}{9}\\Rightarrow36=256-4c$。",
+     "textEn": "$4=\\left(\\dfrac{16}{3}\\right)^2-\\dfrac{4c}{9}\\Rightarrow\\dfrac{36}{9}=\\dfrac{256-4c}{9}\\Rightarrow36=256-4c$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{c=55}$（此时两根为 $\\dfrac{5}{3},\\dfrac{11}{3}$，差确为 $2$）。",
+     "textEn": "$\\boxed{c=55}$ (the roots are $\\dfrac{5}{3},\\dfrac{11}{3}$, differing by $2$)."
+    }
+   ]
+  },
+  {
+   "no": "5 (2)",
+   "date": "2025-02-05",
+   "page": 4,
+   "file": "2025-02-05-p04-5.webp",
+   "nq": "notes/q/ch02/2025-02-05-p04-5.webp",
+   "topicZh": "一根是另一根两倍",
+   "topicEn": "One root twice the other",
+   "zh": "若方程式 $4x^2-px+2=0$ 的一根是另一根的两倍，求这两个根及 $p$ 的值。",
+   "en": "If one root of $4x^2-px+2=0$ is twice the other, find the two roots and the value of $p$.",
+   "hint": "设两根 $\\alpha,2\\alpha$。积 $2\\alpha^2=\\dfrac{2}{4}=\\dfrac{1}{2}$ 先求 $\\alpha$，和 $3\\alpha=\\dfrac{p}{4}$ 再求 $p$。$\\alpha$ 有正负两支，$p$ 也有两个答案。",
+   "hintEn": "Let the roots be $\\alpha$ and $2\\alpha$. The product $2\\alpha^2=\\dfrac{2}{4}=\\dfrac{1}{2}$ gives $\\alpha$ first, then the sum $3\\alpha=\\dfrac{p}{4}$ gives $p$. Both signs of $\\alpha$ count, so $p$ has two values.",
+   "sol": [
+    {
+     "label": "积",
+     "labelEn": "Product",
+     "text": "$\\alpha\\cdot2\\alpha=\\dfrac{1}{2}\\Rightarrow\\alpha^2=\\dfrac{1}{4}\\Rightarrow\\alpha=\\pm\\dfrac{1}{2}$。",
+     "textEn": "$\\alpha\\cdot2\\alpha=\\dfrac{1}{2}\\Rightarrow\\alpha^2=\\dfrac{1}{4}\\Rightarrow\\alpha=\\pm\\dfrac{1}{2}$."
+    },
+    {
+     "label": "和",
+     "labelEn": "Sum",
+     "text": "$3\\alpha=\\dfrac{p}{4}\\Rightarrow p=12\\alpha=\\pm6$。",
+     "textEn": "$3\\alpha=\\dfrac{p}{4}\\Rightarrow p=12\\alpha=\\pm6$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "两根 $\\boxed{\\dfrac{1}{2},\\ 1}$ 时 $p=6$；两根 $\\boxed{-\\dfrac{1}{2},\\ -1}$ 时 $p=-6$。",
+     "textEn": "Roots $\\boxed{\\dfrac{1}{2},\\ 1}$ give $p=6$; roots $\\boxed{-\\dfrac{1}{2},\\ -1}$ give $p=-6$."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-02-05",
+   "page": 4,
+   "file": "2025-02-05-p04-1_8.webp",
+   "nq": "notes/q/ch02/2025-02-05-p04-1_8.webp",
+   "topicZh": "根的对称式",
+   "topicEn": "Symmetric functions of the roots",
+   "zh": "已知 $\\alpha,\\beta$ 是 $2x^2-6x+3=0$ 的两根，求 (a) $\\alpha^2\\beta+\\alpha\\beta^2$；(b) $(3\\alpha+2)(3\\beta+2)$；(c) $\\dfrac{3-\\alpha}{\\beta}+\\dfrac{3-\\beta}{\\alpha}$；(d) $\\left(\\alpha+\\dfrac{3}{\\beta}\\right)\\left(\\beta+\\dfrac{3}{\\alpha}\\right)$；(e) $\\alpha^3+\\beta^3$；(f) $\\alpha^3\\beta+\\alpha\\beta^3$。",
+   "en": "Given that $\\alpha,\\beta$ are the roots of $2x^2-6x+3=0$, find (a) $\\alpha^2\\beta+\\alpha\\beta^2$; (b) $(3\\alpha+2)(3\\beta+2)$; (c) $\\dfrac{3-\\alpha}{\\beta}+\\dfrac{3-\\beta}{\\alpha}$; (d) $\\left(\\alpha+\\dfrac{3}{\\beta}\\right)\\left(\\beta+\\dfrac{3}{\\alpha}\\right)$; (e) $\\alpha^3+\\beta^3$; (f) $\\alpha^3\\beta+\\alpha\\beta^3$.",
+   "hint": "先算两个底数：$\\alpha+\\beta=3$、$\\alpha\\beta=\\dfrac{3}{2}$，再备一个 $\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=6$。之后每题都只是把式子拆成 $\\alpha+\\beta$ 与 $\\alpha\\beta$ 的组合，不要解出 $\\alpha,\\beta$。",
+   "hintEn": "Get the two basics first: $\\alpha+\\beta=3$, $\\alpha\\beta=\\dfrac{3}{2}$, and keep $\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=6$ handy. Every part is then just a rearrangement in terms of the sum and product — never solve for $\\alpha,\\beta$.",
+   "sol": [
+    {
+     "label": "预备",
+     "labelEn": "Preliminaries",
+     "text": "$\\alpha+\\beta=3$，$\\alpha\\beta=\\dfrac{3}{2}$，$\\alpha^2+\\beta^2=9-3=6$。",
+     "textEn": "$\\alpha+\\beta=3$, $\\alpha\\beta=\\dfrac{3}{2}$, $\\alpha^2+\\beta^2=9-3=6$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\alpha\\beta(\\alpha+\\beta)=\\dfrac{3}{2}\\times3=\\boxed{\\dfrac{9}{2}}$。",
+     "textEn": "$\\alpha\\beta(\\alpha+\\beta)=\\dfrac{3}{2}\\times3=\\boxed{\\dfrac{9}{2}}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$9\\alpha\\beta+6(\\alpha+\\beta)+4=\\dfrac{27}{2}+18+4=\\boxed{\\dfrac{71}{2}}$。",
+     "textEn": "$9\\alpha\\beta+6(\\alpha+\\beta)+4=\\dfrac{27}{2}+18+4=\\boxed{\\dfrac{71}{2}}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\dfrac{3(\\alpha+\\beta)-(\\alpha^2+\\beta^2)}{\\alpha\\beta}=\\dfrac{9-6}{\\frac{3}{2}}=\\boxed{2}$。",
+     "textEn": "$\\dfrac{3(\\alpha+\\beta)-(\\alpha^2+\\beta^2)}{\\alpha\\beta}=\\dfrac{9-6}{\\frac{3}{2}}=\\boxed{2}$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$\\alpha\\beta+3+3+\\dfrac{9}{\\alpha\\beta}=\\dfrac{3}{2}+6+6=\\boxed{\\dfrac{27}{2}}$。",
+     "textEn": "$\\alpha\\beta+3+3+\\dfrac{9}{\\alpha\\beta}=\\dfrac{3}{2}+6+6=\\boxed{\\dfrac{27}{2}}$."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "$(\\alpha+\\beta)(\\alpha^2-\\alpha\\beta+\\beta^2)=3\\left(6-\\dfrac{3}{2}\\right)=\\boxed{\\dfrac{27}{2}}$。",
+     "textEn": "$(\\alpha+\\beta)(\\alpha^2-\\alpha\\beta+\\beta^2)=3\\left(6-\\dfrac{3}{2}\\right)=\\boxed{\\dfrac{27}{2}}$."
+    },
+    {
+     "label": "(f)",
+     "labelEn": "(f)",
+     "text": "$\\alpha\\beta(\\alpha^2+\\beta^2)=\\dfrac{3}{2}\\times6=\\boxed{9}$。",
+     "textEn": "$\\alpha\\beta(\\alpha^2+\\beta^2)=\\dfrac{3}{2}\\times6=\\boxed{9}$."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-02-05",
+   "page": 4,
+   "file": "2025-02-05-p04-1_9.webp",
+   "nq": "notes/q/ch02/2025-02-05-p04-1_9.webp",
+   "topicZh": "幂差·α<β",
+   "topicEn": "Differences of powers",
+   "zh": "已知 $\\alpha,\\beta\\ (\\alpha<\\beta)$ 是 $x^2-5x-14=0$ 的两根，求 (a) $\\beta-\\alpha$；(b) $\\beta^2-\\alpha^2$；(c) $\\beta^3-\\alpha^3$；(d) $\\beta^4-\\alpha^4$。",
+   "en": "Given that $\\alpha,\\beta\\ (\\alpha<\\beta)$ are the roots of $x^2-5x-14=0$, find (a) $\\beta-\\alpha$; (b) $\\beta^2-\\alpha^2$; (c) $\\beta^3-\\alpha^3$; (d) $\\beta^4-\\alpha^4$.",
+   "hint": "先备四个量：$\\alpha+\\beta=5$、$\\alpha\\beta=-14$、$\\alpha^2+\\beta^2=53$、$\\beta-\\alpha=\\sqrt{81}=9$（用 $\\alpha<\\beta$ 取正）。每题都是「差 × 和」的因式分解。注意 $\\alpha\\beta$ 是负数，代入 $\\alpha^2+\\alpha\\beta+\\beta^2$ 时要减，不是加。",
+   "hintEn": "Prepare four quantities: $\\alpha+\\beta=5$, $\\alpha\\beta=-14$, $\\alpha^2+\\beta^2=53$, and $\\beta-\\alpha=\\sqrt{81}=9$ (positive because $\\alpha<\\beta$). Each part factors as a difference times a sum. Note $\\alpha\\beta$ is negative, so it is subtracted in $\\alpha^2+\\alpha\\beta+\\beta^2$.",
+   "sol": [
+    {
+     "label": "预备",
+     "labelEn": "Preliminaries",
+     "text": "$\\alpha+\\beta=5$，$\\alpha\\beta=-14$，$\\alpha^2+\\beta^2=25+28=53$；方程即 $(x-7)(x+2)=0$，所以 $\\alpha=-2,\\beta=7$，可用来对答案。",
+     "textEn": "$\\alpha+\\beta=5$, $\\alpha\\beta=-14$, $\\alpha^2+\\beta^2=25+28=53$; the equation is $(x-7)(x+2)=0$, so $\\alpha=-2$, $\\beta=7$ — handy for checking."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$(\\beta-\\alpha)^2=53-2(-14)=81$，$\\alpha<\\beta$ 取正：$\\boxed{9}$。",
+     "textEn": "$(\\beta-\\alpha)^2=53-2(-14)=81$; positive since $\\alpha<\\beta$: $\\boxed{9}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$(\\beta-\\alpha)(\\beta+\\alpha)=9\\times5=\\boxed{45}$。",
+     "textEn": "$(\\beta-\\alpha)(\\beta+\\alpha)=9\\times5=\\boxed{45}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$(\\beta-\\alpha)(\\beta^2+\\alpha\\beta+\\alpha^2)=9(53-14)=9\\times39=\\boxed{351}$。",
+     "textEn": "$(\\beta-\\alpha)(\\beta^2+\\alpha\\beta+\\alpha^2)=9(53-14)=9\\times39=\\boxed{351}$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$(\\beta^2-\\alpha^2)(\\beta^2+\\alpha^2)=45\\times53=\\boxed{2385}$。",
+     "textEn": "$(\\beta^2-\\alpha^2)(\\beta^2+\\alpha^2)=45\\times53=\\boxed{2385}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (c) 写 $9\\left(5^2-2(-14)+14\\right)=603$，把 $-\\alpha\\beta$ 那一步代成了 $+14$；正确是 $\\alpha^2+\\alpha\\beta+\\beta^2=53-14=39$，答案 $351$。用 $7^3-(-2)^3=351$ 可验。",
+     "textEn": "The scan writes $9\\left(5^2-2(-14)+14\\right)=603$ for (c), substituting $+14$ instead of $\\alpha\\beta=-14$; correctly $\\alpha^2+\\alpha\\beta+\\beta^2=53-14=39$, giving $351$. Check: $7^3-(-2)^3=351$."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-02-12",
+   "page": 1,
+   "file": "2025-02-12-p01-2_6.webp",
+   "nq": "notes/q/ch02/2025-02-12-p01-2_6.webp",
+   "topicZh": "直线不过第一象限",
+   "topicEn": "Line avoiding the first quadrant",
+   "zh": "直线 $kx+3y+k+6=0$ 不经过第一象限，求 $k$ 的范围。〔2020.14〕",
+   "en": "The line $kx+3y+k+6=0$ does not pass through the first quadrant. Find the range of $k$. [2020.14]",
+   "hint": "先化成斜截式 $y=mx+c$，得 $m=-\\dfrac{k}{3}$、$c=-\\dfrac{k+6}{3}$。一条直线要完全避开第一象限，只有「不上升（$m\\le0$）且交 $y$ 轴于零或负（$c\\le0$）」这一种情形，两个条件取交集。",
+   "hintEn": "Write it as $y=mx+c$ with $m=-\\dfrac{k}{3}$ and $c=-\\dfrac{k+6}{3}$. A line misses the first quadrant only when it does not rise ($m\\le0$) and meets the $y$-axis at zero or below ($c\\le0$); intersect the two conditions.",
+   "sol": [
+    {
+     "label": "斜截式",
+     "labelEn": "Slope-intercept",
+     "text": "$3y=-kx-k-6\\Rightarrow y=-\\dfrac{k}{3}x-\\dfrac{k+6}{3}$。",
+     "textEn": "$3y=-kx-k-6\\Rightarrow y=-\\dfrac{k}{3}x-\\dfrac{k+6}{3}$."
+    },
+    {
+     "label": "两条件",
+     "labelEn": "Two conditions",
+     "text": "$-\\dfrac{k}{3}\\le0\\Rightarrow k\\ge0$；$-\\dfrac{k+6}{3}\\le0\\Rightarrow k\\ge-6$。",
+     "textEn": "$-\\dfrac{k}{3}\\le0\\Rightarrow k\\ge0$; $-\\dfrac{k+6}{3}\\le0\\Rightarrow k\\ge-6$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "取交集 $\\boxed{k\\ge0}$（$k=0$ 时 $y=-2$，确实不进第一象限）。",
+     "textEn": "Intersecting gives $\\boxed{k\\ge0}$ (when $k=0$, $y=-2$, which indeed misses the first quadrant)."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-02-12",
+   "page": 1,
+   "file": "2025-02-12-p01-2_1.webp",
+   "nq": "notes/q/ch02/2025-02-12-p01-2_1.webp",
+   "topicZh": "由和与平方和造方程",
+   "topicEn": "Build the equation from sum and sum of squares",
+   "zh": "两根之和为 $\\dfrac{17}{2}$，两根的平方和为 $\\dfrac{249}{4}$。求以这两根为根的方程式（整数系数）。",
+   "en": "The sum of two roots is $\\dfrac{17}{2}$ and the sum of their squares is $\\dfrac{249}{4}$. Find the equation with these two roots (integer coefficients).",
+   "hint": "用 $\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta$ 反求 $\\alpha\\beta$，再用 $x^2-(\\text{sum})x+\\text{product}=0$ 造方程，最后乘 $2$ 化整数系数。",
+   "hintEn": "Get $\\alpha\\beta$ from $\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta$, build $x^2-(\\text{sum})x+\\text{product}=0$, then multiply by $2$ to clear denominators.",
+   "sol": [
+    {
+     "label": "求积",
+     "labelEn": "Product",
+     "text": "$\\left(\\dfrac{17}{2}\\right)^2-2\\alpha\\beta=\\dfrac{249}{4}\\Rightarrow\\dfrac{289}{4}-\\dfrac{249}{4}=2\\alpha\\beta=10\\Rightarrow\\alpha\\beta=5$。",
+     "textEn": "$\\left(\\dfrac{17}{2}\\right)^2-2\\alpha\\beta=\\dfrac{249}{4}\\Rightarrow\\dfrac{289}{4}-\\dfrac{249}{4}=2\\alpha\\beta=10\\Rightarrow\\alpha\\beta=5$."
+    },
+    {
+     "label": "造方程",
+     "labelEn": "Equation",
+     "text": "$x^2-\\dfrac{17}{2}x+5=0$，乘 $2$ 得 $\\boxed{2x^2-17x+10=0}$。",
+     "textEn": "$x^2-\\dfrac{17}{2}x+5=0$; times $2$ gives $\\boxed{2x^2-17x+10=0}$."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-02-12",
+   "page": 2,
+   "file": "2025-02-12-p02-2_2.webp",
+   "nq": "notes/q/ch02/2025-02-12-p02-2_2.webp",
+   "topicZh": "由平方和与差造方程",
+   "topicEn": "Build the equation from sum of squares and difference",
+   "zh": "已知 $\\alpha^2+\\beta^2=3$，$\\alpha-\\beta=1$。求以 $\\alpha,\\beta$ 为根的二次方程式。",
+   "en": "Given $\\alpha^2+\\beta^2=3$ and $\\alpha-\\beta=1$, find the quadratic equation with $\\alpha,\\beta$ as roots.",
+   "hint": "把 $\\alpha-\\beta=1$ 平方：$1=\\alpha^2-2\\alpha\\beta+\\beta^2=3-2\\alpha\\beta$，先得 $\\alpha\\beta$；再用 $(\\alpha+\\beta)^2=\\alpha^2+\\beta^2+2\\alpha\\beta$ 得和。注意开方出来是 $\\pm\\sqrt5$，两支都成立，所以有**两个**方程。",
+   "hintEn": "Square $\\alpha-\\beta=1$: $1=\\alpha^2-2\\alpha\\beta+\\beta^2=3-2\\alpha\\beta$ gives $\\alpha\\beta$; then $(\\alpha+\\beta)^2=\\alpha^2+\\beta^2+2\\alpha\\beta$ gives the sum. The square root is $\\pm\\sqrt5$ and both signs work, so there are **two** equations.",
+   "sol": [
+    {
+     "label": "求积",
+     "labelEn": "Product",
+     "text": "$1=3-2\\alpha\\beta\\Rightarrow\\alpha\\beta=1$。",
+     "textEn": "$1=3-2\\alpha\\beta\\Rightarrow\\alpha\\beta=1$."
+    },
+    {
+     "label": "求和",
+     "labelEn": "Sum",
+     "text": "$(\\alpha+\\beta)^2=3+2=5\\Rightarrow\\alpha+\\beta=\\pm\\sqrt5$。",
+     "textEn": "$(\\alpha+\\beta)^2=3+2=5\\Rightarrow\\alpha+\\beta=\\pm\\sqrt5$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{x^2-\\sqrt5x+1=0}$ 或 $\\boxed{x^2+\\sqrt5x+1=0}$。",
+     "textEn": "$\\boxed{x^2-\\sqrt5x+1=0}$ or $\\boxed{x^2+\\sqrt5x+1=0}$."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-02-12",
+   "page": 2,
+   "file": "2025-02-12-p02-2_3.webp",
+   "nq": "notes/q/ch02/2025-02-12-p02-2_3.webp",
+   "topicZh": "以根的平方为根",
+   "topicEn": "Roots are the squares of the roots",
+   "zh": "求一个二次方程，使其两根为 $x^2+x-5=0$ 的两根的平方。",
+   "en": "Find a quadratic equation whose two roots are the squares of the roots of $x^2+x-5=0$.",
+   "hint": "设原两根 $\\alpha,\\beta$，新根是 $\\alpha^2,\\beta^2$。新和 $=\\alpha^2+\\beta^2$，新积 $=(\\alpha\\beta)^2$。算新积时 $(\\alpha\\beta)^2$ 是「平方」，$(-5)^2=25$，别漏掉指数。",
+   "hintEn": "Let the old roots be $\\alpha,\\beta$; the new roots are $\\alpha^2,\\beta^2$. New sum $=\\alpha^2+\\beta^2$, new product $=(\\alpha\\beta)^2$ — square it, so $(-5)^2=25$, do not drop the square.",
+   "sol": [
+    {
+     "label": "旧根",
+     "labelEn": "Old roots",
+     "text": "$\\alpha+\\beta=-1$，$\\alpha\\beta=-5$。",
+     "textEn": "$\\alpha+\\beta=-1$, $\\alpha\\beta=-5$."
+    },
+    {
+     "label": "新和",
+     "labelEn": "New sum",
+     "text": "$\\alpha^2+\\beta^2=(-1)^2-2(-5)=1+10=11$。",
+     "textEn": "$\\alpha^2+\\beta^2=(-1)^2-2(-5)=1+10=11$."
+    },
+    {
+     "label": "新积",
+     "labelEn": "New product",
+     "text": "$(\\alpha\\beta)^2=(-5)^2=25$。",
+     "textEn": "$(\\alpha\\beta)^2=(-5)^2=25$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{x^2-11x+25=0}$。",
+     "textEn": "$\\boxed{x^2-11x+25=0}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $(-5)^2$ 算成 $1$，写成 $x^2-11x+1=0$；$(-5)^2=25$，故常数项应为 $25$。",
+     "textEn": "The scan computes $(-5)^2$ as $1$ and writes $x^2-11x+1=0$; but $(-5)^2=25$, so the constant term is $25$."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-02-12",
+   "page": 2,
+   "file": "2025-02-12-p02-2_4.webp",
+   "nq": "notes/q/ch02/2025-02-12-p02-2_4.webp",
+   "topicZh": "根各加 3 造方程",
+   "topicEn": "Roots each increased by 3",
+   "zh": "求一个二次方程，使其两根为 $3x^2+6x+2=0$ 的两根各加 $3$。",
+   "en": "Find a quadratic equation whose two roots are each $3$ greater than the roots of $3x^2+6x+2=0$.",
+   "hint": "新根 $\\alpha+3,\\ \\beta+3$。新和 $=\\alpha+\\beta+6$；新积 $=(\\alpha+3)(\\beta+3)=\\alpha\\beta+3(\\alpha+\\beta)+9$ —— 中间那项是 $3$ 乘「和」，不是乘 $6$。",
+   "hintEn": "New roots $\\alpha+3,\\ \\beta+3$. New sum $=\\alpha+\\beta+6$; new product $=(\\alpha+3)(\\beta+3)=\\alpha\\beta+3(\\alpha+\\beta)+9$ — the middle term is $3$ times the sum, not $6$.",
+   "sol": [
+    {
+     "label": "旧根",
+     "labelEn": "Old roots",
+     "text": "$\\alpha+\\beta=-\\dfrac{6}{3}=-2$，$\\alpha\\beta=\\dfrac{2}{3}$。",
+     "textEn": "$\\alpha+\\beta=-\\dfrac{6}{3}=-2$, $\\alpha\\beta=\\dfrac{2}{3}$."
+    },
+    {
+     "label": "新和",
+     "labelEn": "New sum",
+     "text": "$(\\alpha+3)+(\\beta+3)=-2+6=4$。",
+     "textEn": "$(\\alpha+3)+(\\beta+3)=-2+6=4$."
+    },
+    {
+     "label": "新积",
+     "labelEn": "New product",
+     "text": "$\\dfrac{2}{3}+3(-2)+9=\\dfrac{2}{3}+3=\\dfrac{11}{3}$。",
+     "textEn": "$\\dfrac{2}{3}+3(-2)+9=\\dfrac{2}{3}+3=\\dfrac{11}{3}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$x^2-4x+\\dfrac{11}{3}=0$，即 $\\boxed{3x^2-12x+11=0}$。",
+     "textEn": "$x^2-4x+\\dfrac{11}{3}=0$, i.e. $\\boxed{3x^2-12x+11=0}$."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-02-12",
+   "page": 3,
+   "file": "2025-02-12-p03-2_5.webp",
+   "files": [
+    "2025-02-12-p03-2_5.webp",
+    "2025-02-12-p03-2_5_2.webp"
+   ],
+   "nq": "notes/q/ch02/2025-02-12-p03-2_5.webp",
+   "topicZh": "描抛物线",
+   "topicEn": "Sketch the parabola",
+   "zh": "描出 $y=x^2-7x-8$ 的图像。",
+   "en": "Sketch the graph of $y=x^2-7x-8$.",
+   "hint": "五步走：$a>0$ 开口向上；对称轴 $x=\\dfrac{7}{2}=3.5$；代回求顶点 $\\left(\\dfrac{7}{2},-20.25\\right)$；令 $x=0$ 得 $y$ 轴截距 $-8$；令 $y=0$ 得两根 $8$ 与 $-1$。",
+   "hintEn": "Five steps: $a>0$ so it opens upward; axis $x=\\dfrac{7}{2}=3.5$; vertex $\\left(\\dfrac{7}{2},-20.25\\right)$; $y$-intercept $-8$ at $x=0$; roots $8$ and $-1$ at $y=0$.",
+   "sol": [
+    {
+     "label": "开口",
+     "labelEn": "Opening",
+     "text": "$a=1>0$，开口向上。",
+     "textEn": "$a=1>0$, opens upward."
+    },
+    {
+     "label": "对称轴·顶点",
+     "labelEn": "Axis and vertex",
+     "text": "$x=-\\dfrac{-7}{2}=3.5$；$y(3.5)=12.25-24.5-8=-20.25$，顶点 $\\left(\\dfrac{7}{2},-\\dfrac{81}{4}\\right)$。",
+     "textEn": "$x=-\\dfrac{-7}{2}=3.5$; $y(3.5)=12.25-24.5-8=-20.25$, vertex $\\left(\\dfrac{7}{2},-\\dfrac{81}{4}\\right)$."
+    },
+    {
+     "label": "截距·根",
+     "labelEn": "Intercepts and roots",
+     "text": "$x=0\\Rightarrow y=-8$；$x^2-7x-8=0\\Rightarrow x=8$ 或 $x=-1$。",
+     "textEn": "$x=0\\Rightarrow y=-8$; $x^2-7x-8=0\\Rightarrow x=8$ or $x=-1$."
+    },
+    {
+     "label": "配方核对",
+     "labelEn": "Check by completing the square",
+     "text": "$y=\\left(x-\\dfrac{7}{2}\\right)^2-\\dfrac{81}{4}$，与顶点一致。",
+     "textEn": "$y=\\left(x-\\dfrac{7}{2}\\right)^2-\\dfrac{81}{4}$, consistent with the vertex."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-02-12",
+   "page": 3,
+   "file": "2025-02-12-p03-2_8.webp",
+   "files": [
+    "2025-02-12-p03-2_8.webp",
+    "2025-02-12-p05-8.webp"
+   ],
+   "nq": "notes/q/ch02/2025-02-12-p03-2_8.webp",
+   "topicZh": "由顶点与截距求系数",
+   "topicEn": "Coefficients from vertex and intercept",
+   "zh": "如图所示为抛物线 $y=ax^2+bx+c$ 的图像，它的顶点 $P$ 为 $\\left(-\\dfrac{5}{3},-8\\right)$。求 $a$、$b$ 及 $c$ 的值。",
+   "en": "The figure shows the graph of the parabola $y=ax^2+bx+c$ with vertex $P\\left(-\\dfrac{5}{3},-8\\right)$. Find the values of $a$, $b$ and $c$.",
+   "hint": "三条信息写成三个方程：$y$ 轴截距给 $c$；对称轴 $x=-\\dfrac{b}{2a}=-\\dfrac{5}{3}$ 给 $a,b$ 的关系；顶点坐标代入给第三条。先代入 $c$ 与 $b=\\dfrac{10}{3}a$，只剩一个未知数。",
+   "hintEn": "Three pieces of information give three equations: the $y$-intercept gives $c$; the axis $x=-\\dfrac{b}{2a}=-\\dfrac{5}{3}$ links $a$ and $b$; the vertex coordinates give the third. Substitute $c$ and $b=\\dfrac{10}{3}a$ to leave a single unknown.",
+   "sol": [
+    {
+     "label": "c",
+     "labelEn": "c",
+     "text": "$x=0\\Rightarrow y=c=-33$。",
+     "textEn": "$x=0\\Rightarrow y=c=-33$."
+    },
+    {
+     "label": "a 与 b",
+     "labelEn": "a and b",
+     "text": "$-\\dfrac{b}{2a}=-\\dfrac{5}{3}\\Rightarrow b=\\dfrac{10}{3}a$。",
+     "textEn": "$-\\dfrac{b}{2a}=-\\dfrac{5}{3}\\Rightarrow b=\\dfrac{10}{3}a$."
+    },
+    {
+     "label": "代顶点",
+     "labelEn": "Use the vertex",
+     "text": "$-8=a\\cdot\\dfrac{25}{9}+b\\left(-\\dfrac{5}{3}\\right)-33\\Rightarrow\\dfrac{25a}{9}-\\dfrac{50a}{9}=25\\Rightarrow-\\dfrac{25a}{9}=25\\Rightarrow a=-9$。",
+     "textEn": "$-8=a\\cdot\\dfrac{25}{9}+b\\left(-\\dfrac{5}{3}\\right)-33\\Rightarrow\\dfrac{25a}{9}-\\dfrac{50a}{9}=25\\Rightarrow-\\dfrac{25a}{9}=25\\Rightarrow a=-9$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{a=-9,\\ b=-30,\\ c=-33}$，即 $y=-9x^2-30x-33$。",
+     "textEn": "$\\boxed{a=-9,\\ b=-30,\\ c=-33}$, i.e. $y=-9x^2-30x-33$."
+    }
+   ]
+  },
+  {
+   "no": "2.6 (2)",
+   "date": "2025-02-12",
+   "page": 4,
+   "file": "2025-02-12-p04-2_6.webp",
+   "nq": "notes/q/ch02/2025-02-12-p04-2_6.webp",
+   "topicZh": "配方求 c、h 与闭区间值域",
+   "topicEn": "Completing the square and a restricted range",
+   "zh": "若 $y=2x^2+7x+c=2(x+h)^2+\\dfrac{31}{8}$，(a) 求 $c$、$h$ 的值；(b) 在 $-3\\le x<1$ 时描出图像，并求 $y$ 的值域。",
+   "en": "If $y=2x^2+7x+c=2(x+h)^2+\\dfrac{31}{8}$, (a) find the values of $c$ and $h$; (b) sketch the graph for $-3\\le x<1$ and find the range of $y$.",
+   "hint": "把 $2x^2+7x$ 配方得 $2\\left(x+\\dfrac{7}{4}\\right)^2-\\dfrac{49}{8}$，与题给的 $2(x+h)^2+\\dfrac{31}{8}$ 对比即得 $h$ 与 $c$。求值域要分别看顶点（最低）与两个端点，$x=1$ 处是开区间，那一端取不到。",
+   "hintEn": "Complete the square: $2x^2+7x=2\\left(x+\\dfrac{7}{4}\\right)^2-\\dfrac{49}{8}$; comparing with $2(x+h)^2+\\dfrac{31}{8}$ gives $h$ and $c$. For the range check the vertex (lowest) and both endpoints, remembering $x=1$ is excluded so that end is not attained.",
+   "sol": [
+    {
+     "label": "(a) 配方",
+     "labelEn": "(a) Complete the square",
+     "text": "$y=2\\left(x^2+\\dfrac{7}{2}x\\right)+c=2\\left(x+\\dfrac{7}{4}\\right)^2-\\dfrac{49}{8}+c$。",
+     "textEn": "$y=2\\left(x^2+\\dfrac{7}{2}x\\right)+c=2\\left(x+\\dfrac{7}{4}\\right)^2-\\dfrac{49}{8}+c$."
+    },
+    {
+     "label": "(a) 对比",
+     "labelEn": "(a) Compare",
+     "text": "$h=\\dfrac{7}{4}$；$-\\dfrac{49}{8}+c=\\dfrac{31}{8}\\Rightarrow\\boxed{c=10,\\ h=\\dfrac{7}{4}}$。",
+     "textEn": "$h=\\dfrac{7}{4}$; $-\\dfrac{49}{8}+c=\\dfrac{31}{8}\\Rightarrow\\boxed{c=10,\\ h=\\dfrac{7}{4}}$."
+    },
+    {
+     "label": "(b) 端点",
+     "labelEn": "(b) Endpoints",
+     "text": "$x=-3$：$y=18-21+10=7$；$x\\to1^-$：$y\\to2+7+10=19$（取不到）。",
+     "textEn": "$x=-3$: $y=18-21+10=7$; $x\\to1^-$: $y\\to2+7+10=19$ (not attained)."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "顶点 $\\left(-\\dfrac{7}{4},\\dfrac{31}{8}\\right)$ 为最低点，故值域 $\\boxed{\\dfrac{31}{8}\\le y<19}$。",
+     "textEn": "The vertex $\\left(-\\dfrac{7}{4},\\dfrac{31}{8}\\right)$ is the lowest point, so the range is $\\boxed{\\dfrac{31}{8}\\le y<19}$."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-02-12",
+   "page": 4,
+   "file": "2025-02-12-p04-2_7.webp",
+   "nq": "notes/q/ch02/2025-02-12-p04-2_7.webp",
+   "topicZh": "由两交点求顶点",
+   "topicEn": "Vertex from the two intercepts",
+   "zh": "若 $y=x^2+px+q$ 与 $x$ 轴的交点为 $(-2,0)$ 及 $(4,0)$，求顶点坐标。",
+   "en": "If the intersections of $y=x^2+px+q$ and the $x$-axis are $(-2,0)$ and $(4,0)$, find the vertex.",
+   "hint": "两个交点都是根，所以 $y=(x+2)(x-4)$，展开就对出 $p,q$。顶点横坐标是两根的中点 $\\dfrac{-2+4}{2}=1$，再代回求 $y$。",
+   "hintEn": "The intersections are roots, so $y=(x+2)(x-4)$; expanding gives $p$ and $q$. The vertex sits midway between the roots, $x=\\dfrac{-2+4}{2}=1$; substitute to get $y$.",
+   "sol": [
+    {
+     "label": "方程",
+     "labelEn": "Equation",
+     "text": "$y=(x+2)(x-4)=x^2-2x-8\\Rightarrow p=-2,\\ q=-8$。",
+     "textEn": "$y=(x+2)(x-4)=x^2-2x-8\\Rightarrow p=-2,\\ q=-8$."
+    },
+    {
+     "label": "顶点",
+     "labelEn": "Vertex",
+     "text": "$x=\\dfrac{-2+4}{2}=1$，$y=1-2-8=-9$。",
+     "textEn": "$x=\\dfrac{-2+4}{2}=1$, $y=1-2-8=-9$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "顶点 $\\boxed{(1,-9)}$。",
+     "textEn": "Vertex $\\boxed{(1,-9)}$."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-02-12",
+   "page": 4,
+   "file": "2025-02-12-p04-2_9.webp",
+   "nq": "notes/q/ch02/2025-02-12-p04-2_9.webp",
+   "topicZh": "由两根与截距求系数",
+   "topicEn": "Coefficients from roots and intercept",
+   "zh": "如图所示为 $y=ax^2+bx+c$ 的图像，求 $a$、$b$、$c$ 的值。",
+   "en": "The figure shows the graph of $y=ax^2+bx+c$. Find the values of $a$, $b$ and $c$.",
+   "hint": "图上给了三个点：$y$ 轴截距 $(0,-2)$ 与两个根 $-\\dfrac{2}{3}$、$2$。最省事是用 $y=a\\left(x+\\dfrac{2}{3}\\right)(x-2)$，代 $(0,-2)$ 一次求出 $a$，再展开得 $b$。",
+   "hintEn": "The figure gives three points: the $y$-intercept $(0,-2)$ and the roots $-\\dfrac{2}{3}$, $2$. Fastest is $y=a\\left(x+\\dfrac{2}{3}\\right)(x-2)$; substituting $(0,-2)$ gives $a$, then expand for $b$.",
+   "sol": [
+    {
+     "label": "设式",
+     "labelEn": "Set up",
+     "text": "$y=a\\left(x+\\dfrac{2}{3}\\right)(x-2)$。",
+     "textEn": "$y=a\\left(x+\\dfrac{2}{3}\\right)(x-2)$."
+    },
+    {
+     "label": "求 a",
+     "labelEn": "Find a",
+     "text": "$x=0$：$-2=a\\cdot\\dfrac{2}{3}\\cdot(-2)=-\\dfrac{4}{3}a\\Rightarrow a=\\dfrac{3}{2}$。",
+     "textEn": "$x=0$: $-2=a\\cdot\\dfrac{2}{3}\\cdot(-2)=-\\dfrac{4}{3}a\\Rightarrow a=\\dfrac{3}{2}$."
+    },
+    {
+     "label": "展开",
+     "labelEn": "Expand",
+     "text": "$y=\\dfrac{3}{2}x^2-2x-2\\Rightarrow b=-2,\\ c=-2$。",
+     "textEn": "$y=\\dfrac{3}{2}x^2-2x-2\\Rightarrow b=-2,\\ c=-2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{a=\\dfrac{3}{2},\\ b=-2,\\ c=-2}$。",
+     "textEn": "$\\boxed{a=\\dfrac{3}{2},\\ b=-2,\\ c=-2}$."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-02-12",
+   "page": 5,
+   "file": "2025-02-12-p05-3_1.webp",
+   "files": [
+    "2025-02-12-p05-3_1.webp",
+    "2025-02-12-p05-11.webp"
+   ],
+   "nq": "notes/q/ch02/2025-02-12-p05-3_1.webp",
+   "topicZh": "极值与系数·判断最大或最小",
+   "topicEn": "Extreme value and the sign of a",
+   "zh": "已知函数 $y=ax^2+bx+1$ 在 $x=-\\dfrac{1}{2}$ 时有最小值 $0$。(a) 求 $a$ 及 $b$ 的值；(b) $0$ 是最大值或最小值？",
+   "en": "Given that $y=ax^2+bx+1$ has a minimum value of $0$ at $x=-\\dfrac{1}{2}$, (a) find the values of $a$ and $b$; (b) is $0$ a maximum or a minimum?",
+   "hint": "「在 $x=-\\dfrac{1}{2}$ 取极值」给对称轴方程，「极值是 $0$」给顶点在 $x$ 轴上。两式联立：$b=a$，再代顶点得 $a$。$a$ 的正负直接回答 (b)。",
+   "hintEn": "\"Extreme at $x=-\\dfrac{1}{2}$\" gives the axis; \"the extreme value is $0$\" puts the vertex on the $x$-axis. The two give $b=a$, then substituting the vertex yields $a$; the sign of $a$ answers (b).",
+   "sol": [
+    {
+     "label": "对称轴",
+     "labelEn": "Axis",
+     "text": "$-\\dfrac{b}{2a}=-\\dfrac{1}{2}\\Rightarrow b=a$。",
+     "textEn": "$-\\dfrac{b}{2a}=-\\dfrac{1}{2}\\Rightarrow b=a$."
+    },
+    {
+     "label": "顶点",
+     "labelEn": "Vertex",
+     "text": "$0=a\\cdot\\dfrac{1}{4}+a\\left(-\\dfrac{1}{2}\\right)+1\\Rightarrow-\\dfrac{a}{4}=-1\\Rightarrow a=4$，故 $b=4$。",
+     "textEn": "$0=a\\cdot\\dfrac{1}{4}+a\\left(-\\dfrac{1}{2}\\right)+1\\Rightarrow-\\dfrac{a}{4}=-1\\Rightarrow a=4$, so $b=4$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$a=4>0$，开口向上，所以 $0$ 是 $\\boxed{\\text{最小值}}$。",
+     "textEn": "$a=4>0$ opens upward, so $0$ is the $\\boxed{\\text{minimum}}$."
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "date": "2025-02-12",
+   "page": 5,
+   "file": "2025-02-12-p05-9.webp",
+   "nq": "notes/q/ch02/2025-02-12-p05-9.webp",
+   "topicZh": "由对称轴求最值",
+   "topicEn": "Extreme value from the axis",
+   "zh": "已知抛物线 $y=ax^2+x+3$ 的对称轴是直线 $x=3$，求函数 $y=ax^2+x+3$ 的最值。",
+   "en": "Given that the axis of symmetry of the parabola $y=ax^2+x+3$ is the line $x=3$, find the extreme value of $y=ax^2+x+3$.",
+   "hint": "对称轴 $x=-\\dfrac{b}{2a}=-\\dfrac{1}{2a}=3$，先解出 $a$。$a<0$ 说明开口向下、最值是最大值，把 $x=3$ 代回即可，不必配方。",
+   "hintEn": "The axis is $x=-\\dfrac{b}{2a}=-\\dfrac{1}{2a}=3$, giving $a$. Since $a<0$ the parabola opens downward and the extreme is a maximum; substitute $x=3$ — no completing the square needed.",
+   "sol": [
+    {
+     "label": "求 a",
+     "labelEn": "Find a",
+     "text": "$-\\dfrac{1}{2a}=3\\Rightarrow a=-\\dfrac{1}{6}$。",
+     "textEn": "$-\\dfrac{1}{2a}=3\\Rightarrow a=-\\dfrac{1}{6}$."
+    },
+    {
+     "label": "代点",
+     "labelEn": "Substitute",
+     "text": "$y(3)=-\\dfrac{1}{6}(9)+3+3=-\\dfrac{3}{2}+6=\\dfrac{9}{2}$。",
+     "textEn": "$y(3)=-\\dfrac{1}{6}(9)+3+3=-\\dfrac{3}{2}+6=\\dfrac{9}{2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a<0$，开口向下，最大值 $\\boxed{\\dfrac{9}{2}}$（无最小值）。",
+     "textEn": "$a<0$ opens downward: maximum $\\boxed{\\dfrac{9}{2}}$, with no minimum."
+    }
+   ]
+  }
+ ],
  "3": [
   {
    "no": "1.5",
