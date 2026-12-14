@@ -3720,6 +3720,258 @@
      "textEn": "Setting $a^2-8a+20=0$ gives $\\Delta=64-4(20)=-16<0$: no real root, so it never equals $0$ (the parabola lies entirely above the axis)."
     }
    ]
+  },
+  {
+   "no": "1",
+   "date": "2025-07-30",
+   "page": 1,
+   "file": "2025-07-30-p01-1.webp",
+   "nq": "notes/q/ch02/2025-07-30-p01-1.webp",
+   "topicZh": "无实根·求 a 范围（选择题）",
+   "topicEn": "No real roots, range of a (MCQ)",
+   "zh": "若方程 $(1-a)x^2+9=4ax$ 没有实根，求 $a$ 的取值范围。\n\nA $a<-3,\\ a>\\dfrac34$　B $3<a<-\\dfrac34$　C $-3<a<-\\dfrac34$　D $a<-\\dfrac34,\\ a>3$",
+   "en": "If the equation $(1-a)x^2+9=4ax$ has no real roots, find the range of values of $a$.\n\nA $a<-3,\\ a>\\dfrac34$　B $3<a<-\\dfrac34$　C $-3<a<-\\dfrac34$　D $a<-\\dfrac34,\\ a>3$",
+   "hint": "先移项成标准式 $(1-a)x^2-4ax+9=0$，再算 $\\Delta=(-4a)^2-4(1-a)\\cdot9$。「没有实根」就是 $\\Delta<0$。首项系数 $1-a$ 不能为 $0$，否则退化成一次方程，一定有根。",
+   "hintEn": "Move everything to one side: $(1-a)x^2-4ax+9=0$, then compute $\\Delta=(-4a)^2-4(1-a)\\cdot9$. \"No real roots\" means $\\Delta<0$. The leading coefficient $1-a$ must not be $0$, or the equation collapses to a linear one and always has a root.",
+   "sol": [
+    {
+     "label": "标准式",
+     "labelEn": "Standard form",
+     "text": "$(1-a)x^2-4ax+9=0$，且需 $1-a\\neq0$，即 $a\\neq1$。",
+     "textEn": "$(1-a)x^2-4ax+9=0$, with $1-a\\neq0$, i.e. $a\\neq1$."
+    },
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=16a^2-36(1-a)=16a^2+36a-36<0$，约去 $4$：$4a^2+9a-9<0$。",
+     "textEn": "$\\Delta=16a^2-36(1-a)=16a^2+36a-36<0$; divide by $4$: $4a^2+9a-9<0$."
+    },
+    {
+     "label": "解不等式",
+     "labelEn": "Solve",
+     "text": "因式分解 $(4a-3)(a+3)<0$，临界值 $-3$ 与 $\\dfrac34$，开口向上取中间：$-3<a<\\dfrac34$。",
+     "textEn": "Factorise: $(4a-3)(a+3)<0$; the critical values are $-3$ and $\\dfrac34$, and with an upward opening we take the inside: $-3<a<\\dfrac34$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{-3<a<\\dfrac34}$，即 B。",
+     "textEn": "$\\boxed{-3<a<\\dfrac34}$, i.e. B."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "卷面印的 B 是 $3<a<-\\dfrac34$、C 是 $-3<a<-\\dfrac34$，两处的正负号都印漏了，B、C 都成了空集；老师框出的答案 $-3<a<\\dfrac34$ 应指 B。照卷面录，答案按老师为准。",
+     "textEn": "On the sheet, B is printed as $3<a<-\\dfrac34$ and C as $-3<a<-\\dfrac34$: a sign is missing in both, so both read as empty sets. The boxed answer of the scan, $-3<a<\\dfrac34$, corresponds to B. The options are transcribed as printed; the answer follows the scan."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2025-07-30",
+   "page": 1,
+   "file": "2025-07-30-p01-2.webp",
+   "nq": "notes/q/ch02/2025-07-30-p01-2.webp",
+   "topicZh": "两等根·求 p（选择题）",
+   "topicEn": "Equal roots, find p (MCQ)",
+   "zh": "若方程 $(2p+1)x^2-3px+2(p-2)=0$ 有两个相等实根，求 $p$。\n\nA $-\\dfrac47,\\ -4$　B $-\\dfrac47,\\ 4$　C $\\dfrac47,\\ -4$　D $\\dfrac47,\\ 4$",
+   "en": "If the equation $(2p+1)x^2-3px+2(p-2)=0$ has equal roots, find the value of $p$.\n\nA $-\\dfrac47,\\ -4$　B $-\\dfrac47,\\ 4$　C $\\dfrac47,\\ -4$　D $\\dfrac47,\\ 4$",
+   "hint": "「有相等实根」$\\Rightarrow\\Delta=0$，同时二次项系数 $2p+1\\neq0$。$\\Delta$ 展开后 $p^2$ 与 $p$ 都在，整理成一条二次方程再因式分解。",
+   "hintEn": "\"Equal roots\" means $\\Delta=0$, with the leading coefficient $2p+1\\neq0$. After expanding, $\\Delta$ contains both $p^2$ and $p$, so tidy it into a quadratic and factorise.",
+   "sol": [
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=(-3p)^2-4(2p+1)\\cdot2(p-2)=9p^2-8(2p^2-3p-2)=-7p^2+24p+16$。令其 $=0$。",
+     "textEn": "$\\Delta=(-3p)^2-4(2p+1)\\cdot2(p-2)=9p^2-8(2p^2-3p-2)=-7p^2+24p+16$. Set it $=0$."
+    },
+    {
+     "label": "因式分解",
+     "labelEn": "Factorise",
+     "text": "两边乘 $-1$：$7p^2-24p-16=0\\Rightarrow(7p+4)(p-4)=0\\Rightarrow p=-\\dfrac47$ 或 $p=4$。",
+     "textEn": "Multiply by $-1$: $7p^2-24p-16=0\\Rightarrow(7p+4)(p-4)=0\\Rightarrow p=-\\dfrac47$ or $p=4$."
+    },
+    {
+     "label": "检验",
+     "labelEn": "Check",
+     "text": "$p=-\\dfrac47$ 时 $2p+1=\\dfrac17\\neq0$；$p=4$ 时 $2p+1=9\\neq0$，两根都合条件。",
+     "textEn": "For $p=-\\dfrac47$, $2p+1=\\dfrac17\\neq0$; for $p=4$, $2p+1=9\\neq0$. Both qualify."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{p=-\\dfrac47\\ \\text{或}\\ p=4}$，即 B。",
+     "textEn": "$\\boxed{p=-\\dfrac47\\ \\text{or}\\ p=4}$, i.e. B."
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "date": "2025-07-30",
+   "page": 1,
+   "file": "2025-07-30-p01-3.webp",
+   "nq": "notes/q/ch02/2025-07-30-p01-3.webp",
+   "topicZh": "两根倒数之和·求 k（选择题）",
+   "topicEn": "Reciprocal sum of roots (MCQ)",
+   "zh": "已知 $\\alpha$、$\\beta$ 是方程 $4x^2-8x+7=0$ 的两根，若 $\\dfrac{k}{\\alpha}+\\dfrac{k}{\\beta}=\\dfrac{16}{7}$，求 $k$。\n\nA $-2$　B $-1$　C $1$　D $2$",
+   "en": "Given that $\\alpha$ and $\\beta$ are the roots of $4x^2-8x+7=0$, find $k$ if $\\dfrac{k}{\\alpha}+\\dfrac{k}{\\beta}=\\dfrac{16}{7}$.\n\nA $-2$　B $-1$　C $1$　D $2$",
+   "hint": "通分：$\\dfrac{k}{\\alpha}+\\dfrac{k}{\\beta}=\\dfrac{k(\\alpha+\\beta)}{\\alpha\\beta}$。再用根与系数的关系取出 $\\alpha+\\beta=\\dfrac84$、$\\alpha\\beta=\\dfrac74$，全部换成数字后只剩 $k$。",
+   "hintEn": "Combine the fractions: $\\dfrac{k}{\\alpha}+\\dfrac{k}{\\beta}=\\dfrac{k(\\alpha+\\beta)}{\\alpha\\beta}$. Then read off $\\alpha+\\beta=\\dfrac84$ and $\\alpha\\beta=\\dfrac74$ from the sum and product of roots; everything becomes numbers except $k$.",
+   "sol": [
+    {
+     "label": "根与系数",
+     "labelEn": "Sum and product",
+     "text": "$\\alpha+\\beta=\\dfrac{8}{4}=2$，$\\alpha\\beta=\\dfrac{7}{4}$。",
+     "textEn": "$\\alpha+\\beta=\\dfrac{8}{4}=2$, $\\alpha\\beta=\\dfrac{7}{4}$."
+    },
+    {
+     "label": "通分代入",
+     "labelEn": "Substitute",
+     "text": "$\\dfrac{k(\\alpha+\\beta)}{\\alpha\\beta}=\\dfrac{k\\cdot2}{7/4}=\\dfrac{8k}{7}=\\dfrac{16}{7}$。",
+     "textEn": "$\\dfrac{k(\\alpha+\\beta)}{\\alpha\\beta}=\\dfrac{k\\cdot2}{7/4}=\\dfrac{8k}{7}=\\dfrac{16}{7}$."
+    },
+    {
+     "label": "解出 k",
+     "labelEn": "Solve for k",
+     "text": "$8k=16\\Rightarrow k=2$。",
+     "textEn": "$8k=16\\Rightarrow k=2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{k=2}$，即 D。",
+     "textEn": "$\\boxed{k=2}$, i.e. D."
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "date": "2025-07-30",
+   "page": 1,
+   "file": "2025-07-30-p01-4.webp",
+   "nq": "notes/q/ch02/2025-07-30-p01-4.webp",
+   "topicZh": "两根的对称式（选择题）",
+   "topicEn": "Symmetric expression in the roots (MCQ)",
+   "zh": "方程 $4x^2+3x-2=0$ 的两根为 $\\alpha$、$\\beta$，求 $\\dfrac{\\alpha}{\\beta^2}+\\dfrac{\\beta}{\\alpha^2}$ 的值。\n\nA $-\\dfrac{99}{16}$　B $-\\dfrac{16}{99}$　C $\\dfrac{99}{16}$　D $\\dfrac{16}{99}$",
+   "en": "The equation $4x^2+3x-2=0$ has roots $\\alpha$ and $\\beta$. Find the value of $\\dfrac{\\alpha}{\\beta^2}+\\dfrac{\\beta}{\\alpha^2}$.\n\nA $-\\dfrac{99}{16}$　B $-\\dfrac{16}{99}$　C $\\dfrac{99}{16}$　D $\\dfrac{16}{99}$",
+   "hint": "通分成 $\\dfrac{\\alpha^3+\\beta^3}{\\alpha^2\\beta^2}$；分子用立方和 $\\alpha^3+\\beta^3=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)$，分母是 $(\\alpha\\beta)^2$。",
+   "hintEn": "Put over a common denominator: $\\dfrac{\\alpha^3+\\beta^3}{\\alpha^2\\beta^2}$. Expand the top by $\\alpha^3+\\beta^3=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)$ and the bottom is $(\\alpha\\beta)^2$.",
+   "sol": [
+    {
+     "label": "根与系数",
+     "labelEn": "Sum and product",
+     "text": "$\\alpha+\\beta=-\\dfrac34$，$\\alpha\\beta=-\\dfrac12$。",
+     "textEn": "$\\alpha+\\beta=-\\dfrac34$, $\\alpha\\beta=-\\dfrac12$."
+    },
+    {
+     "label": "立方和",
+     "labelEn": "Sum of cubes",
+     "text": "$\\alpha^3+\\beta^3=\\left(-\\dfrac34\\right)^3-3\\left(-\\dfrac12\\right)\\left(-\\dfrac34\\right)=-\\dfrac{27}{64}-\\dfrac98=-\\dfrac{99}{64}$。",
+     "textEn": "$\\alpha^3+\\beta^3=\\left(-\\dfrac34\\right)^3-3\\left(-\\dfrac12\\right)\\left(-\\dfrac34\\right)=-\\dfrac{27}{64}-\\dfrac98=-\\dfrac{99}{64}$."
+    },
+    {
+     "label": "代回",
+     "labelEn": "Substitute",
+     "text": "原式 $=\\dfrac{-99/64}{1/4}=-\\dfrac{99}{16}$。",
+     "textEn": "The expression equals $\\dfrac{-99/64}{1/4}=-\\dfrac{99}{16}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{-\\dfrac{99}{16}}$，即 A。",
+     "textEn": "$\\boxed{-\\dfrac{99}{16}}$, i.e. A."
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2025-07-30",
+   "page": 1,
+   "file": "2025-07-30-p01-6.webp",
+   "nq": "notes/q/ch02/2025-07-30-p01-6.webp",
+   "topicZh": "配方法·比较系数（选择题）",
+   "topicEn": "Completing the square (MCQ)",
+   "zh": "已知 $1+x-2x^2$ 可表成 $a(x+b)^2+c$ 的形式，求 $a-b-c$。\n\nA $-\\dfrac58$　B $\\dfrac{8}{23}$　C $-\\dfrac{23}{8}$　D $\\dfrac{32}{8}$",
+   "en": "Given that $1+x-2x^2$ can be expressed in the form $a(x+b)^2+c$, find the value of $a-b-c$.\n\nA $-\\dfrac58$　B $\\dfrac{8}{23}$　C $-\\dfrac{23}{8}$　D $\\dfrac{32}{8}$",
+   "hint": "先把 $x^2$ 的系数提到括号外，再在括号里配成完全平方；也可以展开 $a(x+b)^2+c$ 逐项比较系数，得 $a$、$ab$、$ab^2+c$ 三条式子。",
+   "hintEn": "Take the coefficient of $x^2$ outside the bracket first, then complete the square inside. Alternatively expand $a(x+b)^2+c$ and compare coefficients to get $a$, $ab$ and $ab^2+c$.",
+   "sol": [
+    {
+     "label": "提系数",
+     "labelEn": "Factor out",
+     "text": "$1+x-2x^2=-2\\left(x^2-\\dfrac{x}{2}\\right)+1$。",
+     "textEn": "$1+x-2x^2=-2\\left(x^2-\\dfrac{x}{2}\\right)+1$."
+    },
+    {
+     "label": "配方",
+     "labelEn": "Complete the square",
+     "text": "$-2\\left[\\left(x-\\dfrac14\\right)^2-\\dfrac1{16}\\right]+1=-2\\left(x-\\dfrac14\\right)^2+\\dfrac18+1=-2\\left(x-\\dfrac14\\right)^2+\\dfrac98$。",
+     "textEn": "$-2\\left[\\left(x-\\dfrac14\\right)^2-\\dfrac1{16}\\right]+1=-2\\left(x-\\dfrac14\\right)^2+\\dfrac18+1=-2\\left(x-\\dfrac14\\right)^2+\\dfrac98$."
+    },
+    {
+     "label": "读出 a,b,c",
+     "labelEn": "Read off",
+     "text": "$a=-2$，$b=-\\dfrac14$，$c=\\dfrac98$（与比较系数法一致：$a=-2$、$2ab=1$、$ab^2+c=1$）。",
+     "textEn": "$a=-2$, $b=-\\dfrac14$, $c=\\dfrac98$ (the same as comparing coefficients: $a=-2$, $2ab=1$, $ab^2+c=1$)."
+    },
+    {
+     "label": "求值",
+     "labelEn": "Evaluate",
+     "text": "$a-b-c=-2+\\dfrac14-\\dfrac98=-\\dfrac{16}{8}+\\dfrac{2}{8}-\\dfrac{9}{8}=-\\dfrac{23}{8}$。",
+     "textEn": "$a-b-c=-2+\\dfrac14-\\dfrac98=-\\dfrac{16}{8}+\\dfrac{2}{8}-\\dfrac{9}{8}=-\\dfrac{23}{8}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{-\\dfrac{23}{8}}$，即 C。",
+     "textEn": "$\\boxed{-\\dfrac{23}{8}}$, i.e. C."
+    }
+   ]
+  },
+  {
+   "no": "题2",
+   "date": "2025-07-30",
+   "page": 6,
+   "file": "2025-07-30-p06-2.webp",
+   "nq": "notes/q/ch02/2025-07-30-p06-2.webp",
+   "topicZh": "根的变换·求 2h+3p（选择题）",
+   "topicEn": "Transformed roots (MCQ)",
+   "zh": "已知 $2\\alpha+23$ 与 $2\\beta+23$ 是方程 $x^2-34x+250=0$ 的两根。若以 $\\alpha$、$\\beta$ 为两根的方程是 $hx^2+px-3=0$，求 $2h+3p$ 的值。\n\nA $50$　B $60$　C $70$　D $80$",
+   "en": "Given that $2\\alpha+23$ and $2\\beta+23$ are the two roots of the quadratic equation $x^2-34x+250=0$. If the equation with roots $\\alpha$ and $\\beta$ is $hx^2+px-3=0$, find the value of $2h+3p$.\n\nA $50$　B $60$　C $70$　D $80$",
+   "hint": "两数和是 $34$、两根积是 $250$，先把 $\\alpha+\\beta$ 与 $\\alpha\\beta$ 从 $(2\\alpha+23)+(2\\beta+23)$ 和 $(2\\alpha+23)(2\\beta+23)$ 里解出来；再回到 $hx^2+px-3=0$，用和 $=-\\dfrac{p}{h}$、积 $=\\dfrac{-3}{h}$ 定 $h$、$p$。",
+   "hintEn": "The sum of the two roots is $34$ and the product is $250$; use $(2\\alpha+23)+(2\\beta+23)$ and $(2\\alpha+23)(2\\beta+23)$ to recover $\\alpha+\\beta$ and $\\alpha\\beta$. Then in $hx^2+px-3=0$ use sum $=-\\dfrac{p}{h}$ and product $=\\dfrac{-3}{h}$ to pin down $h$ and $p$.",
+   "sol": [
+    {
+     "label": "两数和",
+     "labelEn": "Sum of roots",
+     "text": "$(2\\alpha+23)+(2\\beta+23)=34\\Rightarrow2(\\alpha+\\beta)+46=34\\Rightarrow\\alpha+\\beta=-6$。",
+     "textEn": "$(2\\alpha+23)+(2\\beta+23)=34\\Rightarrow2(\\alpha+\\beta)+46=34\\Rightarrow\\alpha+\\beta=-6$."
+    },
+    {
+     "label": "两根积",
+     "labelEn": "Product of roots",
+     "text": "$(2\\alpha+23)(2\\beta+23)=250\\Rightarrow4\\alpha\\beta+46(\\alpha+\\beta)+529=250\\Rightarrow4\\alpha\\beta-276+529=250\\Rightarrow\\alpha\\beta=-\\dfrac34$。",
+     "textEn": "$(2\\alpha+23)(2\\beta+23)=250\\Rightarrow4\\alpha\\beta+46(\\alpha+\\beta)+529=250\\Rightarrow4\\alpha\\beta-276+529=250\\Rightarrow\\alpha\\beta=-\\dfrac34$."
+    },
+    {
+     "label": "定 h 与 p",
+     "labelEn": "Find h and p",
+     "text": "以 $\\alpha$、$\\beta$ 为根：和 $=-\\dfrac{p}{h}=-6\\Rightarrow p=6h$；积 $=\\dfrac{-3}{h}=-\\dfrac34\\Rightarrow h=4$，于是 $p=24$。",
+     "textEn": "With roots $\\alpha$, $\\beta$: sum $=-\\dfrac{p}{h}=-6\\Rightarrow p=6h$; product $=\\dfrac{-3}{h}=-\\dfrac34\\Rightarrow h=4$, hence $p=24$."
+    },
+    {
+     "label": "求值",
+     "labelEn": "Evaluate",
+     "text": "$2h+3p=2(4)+3(24)=8+72=80$。",
+     "textEn": "$2h+3p=2(4)+3(24)=8+72=80$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{80}$，即 D。",
+     "textEn": "$\\boxed{80}$, i.e. D."
+    }
+   ]
   }
  ],
  "3": [
