@@ -7010,6 +7010,489 @@
      "textEn": "Exam shortcut: put the midpoint $x=-\\dfrac34$ into the four options; only D holds ($0<\\dfrac14$). Then test the endpoint $x=-1$, where D becomes an equality while the others fail, so D."
     }
    ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-05-28",
+   "page": 1,
+   "file": "2025-05-28-p01-1_9.webp",
+   "nq": "notes/q/ch06/2025-05-28-p01-1_9.webp",
+   "topicZh": "二元不等式组的可行域",
+   "topicEn": "Feasible region of a two-variable system",
+   "zh": "画出满足 $\\begin{cases}x+y-3\\ge 0\\\\ x-2y+4\\le 0\\end{cases}$ 的可行域。",
+   "en": "Sketch the feasible region that satisfies $\\begin{cases}x+y-3\\ge 0\\\\ x-2y+4\\le 0\\end{cases}$.",
+   "hint": "两条边界都先用截距点连线，再各代一次点决定阴影落在哪一侧。",
+   "hintEn": "Join the intercepts to draw each boundary, then test a point to decide which side is shaded.",
+   "sol": [
+    {
+     "label": "取截距",
+     "labelEn": "Intercepts",
+     "text": "$x+y=3$ 过 $(0,3)$、$(3,0)$；$x-2y=-4$ 过 $(0,2)$、$(-4,0)$，两线都是实线。",
+     "textEn": "$x+y=3$ passes through $(0,3)$ and $(3,0)$; $x-2y=-4$ passes through $(0,2)$ and $(-4,0)$. Both lines are solid."
+    },
+    {
+     "label": "定侧",
+     "labelEn": "Which side",
+     "text": "原点代入 $x+y-3$ 得 $-3<0$，故 $x+y-3\\ge 0$ 取原点对面的上方；原点代入 $x-2y+4$ 得 $4>0$，故 $x-2y+4\\le 0$ 也取原点对面的另一侧（左上）。",
+     "textEn": "Substituting the origin into $x+y-3$ gives $-3<0$, so $x+y-3\\ge 0$ takes the side away from the origin (upper right); the origin gives $4>0$ in $x-2y+4$, so $x-2y+4\\le 0$ takes the other far side (upper left)."
+    },
+    {
+     "label": "交点",
+     "labelEn": "Intersection",
+     "text": "联立两式：$x+y=3$、$x-2y=-4$，得 $y=\\dfrac{7}{3}$、$x=\\dfrac{2}{3}$。",
+     "textEn": "Solving $x+y=3$ with $x-2y=-4$ gives $y=\\frac{7}{3}$, $x=\\frac{2}{3}$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "可行域以 $\\left(\\dfrac{2}{3},\\dfrac{7}{3}\\right)$ 为顶点向上张开，由两条边界直线共同围成，边界含直线本身。",
+     "textEn": "The region opens upwards from the vertex $\\left(\\frac{2}{3},\\frac{7}{3}\\right)$, bounded by the two lines, with the lines themselves included."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不必代原点试侧：两式都直接解成 $y$ 的下界——$y\\ge 3-x$ 与 $x-2y+4\\le 0\\Rightarrow y\\ge\\dfrac{x+4}{2}$。阴影就是两条直线的「上方并集」，两种下界在哪条更靠上就在哪换界，换界点恰是两线交点 $\\left(\\dfrac{2}{3},\\dfrac{7}{3}\\right)$。因此左侧区域的下界是 $y\\ge 3-x$，右侧区域的下界是 $y\\ge\\dfrac{x+4}{2}$，一个顶点、两个方向，图就出来了。",
+     "textEn": "You need not test the origin at all: both inequalities are already lower bounds for $y$, namely $y\\ge 3-x$ and, from $x-2y+4\\le 0$, $y\\ge\\frac{x+4}{2}$. The shaded set is simply the union above both lines: whichever bound is higher locally takes over, and the switch happens exactly at the intersection $\\left(\\frac{2}{3},\\frac{7}{3}\\right)$. So the lower bound is $y\\ge 3-x$ on the left branch and $y\\ge\\frac{x+4}{2}$ on the right branch — one vertex, two branches, and the sketch is done."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-05-28",
+   "page": 1,
+   "file": "2025-05-28-p01-2_1.webp",
+   "nq": "notes/q/ch06/2025-05-28-p01-2_1.webp",
+   "topicZh": "含上下界的可行域",
+   "topicEn": "Feasible region with bounds on $x$",
+   "zh": "画出满足 $\\begin{cases}x+2y\\le 12\\\\ 3x-y\\le 6\\\\ 0\\le x\\le 8\\end{cases}$ 的可行域。",
+   "en": "Sketch the feasible region that satisfies $\\begin{cases}x+2y\\le 12\\\\ 3x-y\\le 6\\\\ 0\\le x\\le 8\\end{cases}$.",
+   "hint": "两条斜线加两条竖线，先各求截距；注意 $x\\le 8$ 这条线未必真能围到区域。",
+   "hintEn": "Two slanted lines plus two vertical lines; find the intercepts first, and check whether $x\\le 8$ actually cuts the region.",
+   "sol": [
+    {
+     "label": "截距",
+     "labelEn": "Intercepts",
+     "text": "$x+2y=12$ 过 $(0,6)$、$(12,0)$；$3x-y=6$ 过 $(0,-6)$、$(2,0)$；另有竖线 $x=0$ 与 $x=8$。",
+     "textEn": "$x+2y=12$ passes through $(0,6)$, $(12,0)$; $3x-y=6$ passes through $(0,-6)$, $(2,0)$; the verticals are $x=0$ and $x=8$."
+    },
+    {
+     "label": "定侧",
+     "labelEn": "Which side",
+     "text": "原点满足前两式（$0\\le 12$、$0\\le 6$），故阴影取含原点的一侧；$0\\le x\\le 8$ 只需落在两条竖线之间。",
+     "textEn": "The origin satisfies both ( $0\\le 12$, $0\\le 6$ ), so shade the side containing it; $0\\le x\\le 8$ just means staying between the two verticals."
+    },
+    {
+     "label": "交点",
+     "labelEn": "Intersection",
+     "text": "联立 $x+2y=12$ 与 $3x-y=6$：$y=3x-6\\Rightarrow x+6x-12=12\\Rightarrow x=\\dfrac{24}{7}$，$y=\\dfrac{30}{7}$。",
+     "textEn": "With $y=3x-6$ substituted into $x+2y=12$: $x+6x-12=12$, so $x=\\frac{24}{7}$ and $y=\\frac{30}{7}$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "因 $\\dfrac{24}{7}<8$，$x=8$ 碰不到阴影，可行域是顶点 $(0,6)$、$\\left(\\dfrac{24}{7},\\dfrac{30}{7}\\right)$、$(0,-6)$ 的三角形。",
+     "textEn": "Since $\\frac{24}{7}<8$, the line $x=8$ never meets the region; the feasible region is the triangle with vertices $(0,6)$, $\\left(\\frac{24}{7},\\frac{30}{7}\\right)$, $(0,-6)$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不必逐个顶点画：把两条斜线夹成 $y$ 的区间 $3x-6\\le y\\le\\dfrac{12-x}{2}$，先解相容条件 $3x-6\\le\\dfrac{12-x}{2}\\Rightarrow 7x\\le 24\\Rightarrow x\\le\\dfrac{24}{7}$。一眼看出 $x\\le 8$ 是空条件，图形只存在于 $0\\le x\\le\\dfrac{24}{7}$，三角形的两个顶点自动落在 $x=0$ 上。",
+     "textEn": "Skip the vertex-by-vertex drawing: the two slanted lines pin $y$ between $3x-6$ and $\\frac{12-x}{2}$, and consistency needs $3x-6\\le\\frac{12-x}{2}$, i.e. $x\\le\\frac{24}{7}$. That immediately shows $x\\le 8$ is void, so the figure lives on $0\\le x\\le\\frac{24}{7}$ and both remaining vertices sit on $x=0$."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-05-28",
+   "page": 1,
+   "file": "2025-05-28-p01-2_2.webp",
+   "nq": "notes/q/ch06/2025-05-28-p01-2_2.webp",
+   "topicZh": "无界可行域",
+   "topicEn": "An unbounded feasible region",
+   "zh": "画出满足 $\\begin{cases}x+y<7\\\\ y<2x\\\\ x\\ge 0\\\\ y\\le 0\\end{cases}$ 的可行域。",
+   "en": "Sketch the feasible region that satisfies $\\begin{cases}x+y<7\\\\ y<2x\\\\ x\\ge 0\\\\ y\\le 0\\end{cases}$.",
+   "hint": "前两式是严格不等号，画虚线；后两式是坐标轴方向，画实线。",
+   "hintEn": "The first two use strict signs, so draw them dashed; the last two are axis directions, drawn solid.",
+   "sol": [
+    {
+     "label": "画边界",
+     "labelEn": "Draw the boundaries",
+     "text": "$x+y=7$ 过 $(0,7)$、$(7,0)$，$y=2x$ 过 $(0,0)$、$(1,2)$，两线都画虚线；$x=0$、$y=0$ 画实线。",
+     "textEn": "$x+y=7$ passes through $(0,7)$, $(7,0)$ and $y=2x$ through $(0,0)$, $(1,2)$; both are dashed. The axes $x=0$, $y=0$ are solid."
+    },
+    {
+     "label": "定侧",
+     "labelEn": "Which side",
+     "text": "取测试点 $(1,-1)$：$0<7$、$-1<2$、$1\\ge 0$、$-1\\le 0$ 全部成立，故阴影取第四象限那一块。",
+     "textEn": "Testing $(1,-1)$: $0<7$, $-1<2$, $1\\ge 0$, $-1\\le 0$ all hold, so the shading is the fourth-quadrant piece."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "阴影沿 $x$ 轴从原点到 $(7,0)$，再向右下无限延伸；$y\\le 0$ 没有下界，所以可行域是无界的。",
+     "textEn": "The region runs along the $x$-axis from the origin to $(7,0)$ and then extends indefinitely down-right; $y\\le 0$ imposes no lower bound, so the region is unbounded."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "第四象限里 $x\\ge 0$、$y\\le 0$，于是 $y\\le 0\\le 2x$ 恒成立，$y<2x$ 只在原点本身失效。也就是说这条虚线对图形几乎没有约束，真正围出阴影的只有 $x=0$、$y=0$、$x+y=7$ 三条线——画图时可以先不管 $y=2x$，最后只把原点挖掉。",
+     "textEn": "In the fourth quadrant $x\\ge 0$ and $y\\le 0$, so $y\\le 0\\le 2x$ always holds and $y<2x$ fails only at the origin itself. That dashed line therefore hardly constrains the picture: the shading is cut out by $x=0$, $y=0$ and $x+y=7$ alone, so ignore $y=2x$ while drawing and just exclude the origin at the end."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-05-28",
+   "page": 2,
+   "file": "2025-05-28-p02-2_3.webp",
+   "nq": "notes/q/ch06/2025-05-28-p02-2_3.webp",
+   "topicZh": "由图形写出不等式组",
+   "topicEn": "Read the system off a shaded region",
+   "zh": "求图中阴影区域所对应的不等式组（边界直线为 $y=2x+2$（虚线）、$2y=x$、$2x+y=4$）。",
+   "en": "Find the system of inequalities whose region is shaded (the boundary lines are $y=2x+2$ dashed, $2y=x$ and $2x+y=4$).",
+   "hint": "每条边界先看阴影落在直线的哪一侧，再看它画的是实线还是虚线：实线取等号，虚线不取。",
+   "hintEn": "For each boundary, decide which side is shaded and whether the line is solid (include $=$) or dashed (exclude it).",
+   "sol": [
+    {
+     "label": "上边界",
+     "labelEn": "Upper boundary",
+     "text": "阴影在 $y=2x+2$ 下方，且该线是虚线，故 $y<2x+2$。",
+     "textEn": "The shading lies below $y=2x+2$ and the line is dashed, so $y<2x+2$."
+    },
+    {
+     "label": "下边界",
+     "labelEn": "Lower boundary",
+     "text": "阴影在 $2y=x$（即 $y=\\dfrac{x}{2}$）上方，实线，故 $2y\\ge x$。",
+     "textEn": "The shading lies above $2y=x$ (that is $y=\\frac{x}{2}$), which is solid, so $2y\\ge x$."
+    },
+    {
+     "label": "右边界",
+     "labelEn": "Right boundary",
+     "text": "阴影在 $2x+y=4$ 靠近原点的一侧，故 $2x+y\\le 4$。",
+     "textEn": "The shading is on the origin side of $2x+y=4$, so $2x+y\\le 4$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "所求不等式组为 $\\begin{cases}y<2x+2\\\\ 2y\\ge x\\\\ 2x+y\\le 4\\end{cases}$，取阴影内一点（如 $(0,1)$）验算三式都成立。",
+     "textEn": "The system is $\\begin{cases}y<2x+2\\\\ 2y\\ge x\\\\ 2x+y\\le 4\\end{cases}$; a point inside the shading, say $(0,1)$, satisfies all three."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-05-28",
+   "page": 2,
+   "file": "2025-05-28-p02-2_4.webp",
+   "nq": "notes/q/ch06/2025-05-28-p02-2_4.webp",
+   "topicZh": "由图形写出不等式组",
+   "topicEn": "Read the system off a shaded region",
+   "zh": "求图中阴影区域所对应的不等式组（四条边界直线为 $3x+5y=25$、$7x=5y+12$、$x-4y=5$、$3x+4y=7$）。",
+   "en": "Find the system of inequalities whose region is shaded (the four boundary lines are $3x+5y=25$, $7x=5y+12$, $x-4y=5$, $3x+4y=7$).",
+   "hint": "四条线围成一个小四边形，逐条判断阴影在哪一侧，最后用阴影内一点统一验算。",
+   "hintEn": "Four lines enclose a small quadrilateral; decide the side for each one, then verify with a single interior point.",
+   "sol": [
+    {
+     "label": "上方一条",
+     "labelEn": "The upper line",
+     "text": "阴影在 $3x+5y=25$ 靠近原点的一侧，故 $3x+5y\\le 25$。",
+     "textEn": "The shading is on the origin side of $3x+5y=25$, so $3x+5y\\le 25$."
+    },
+    {
+     "label": "左侧陡线",
+     "labelEn": "The steep left line",
+     "text": "阴影在 $7x=5y+12$（即 $7x-5y=12$）的右方，故 $5y+12\\le 7x$。",
+     "textEn": "The shading lies to the right of $7x=5y+12$ (i.e. $7x-5y=12$), so $5y+12\\le 7x$."
+    },
+    {
+     "label": "右侧缓线",
+     "labelEn": "The flatter right line",
+     "text": "阴影在 $x-4y=5$ 的左方（原点一侧），故 $x-4y\\le 5$。",
+     "textEn": "The shading lies to the left of $x-4y=5$ (the origin side), so $x-4y\\le 5$."
+    },
+    {
+     "label": "下方一条",
+     "labelEn": "The lower line",
+     "text": "阴影在 $3x+4y=7$ 的上方（远离原点一侧），故 $3x+4y\\ge 7$。",
+     "textEn": "The shading lies above $3x+4y=7$, away from the origin, so $3x+4y\\ge 7$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "所求组为 $3x+5y\\le 25$、$5y+12\\le 7x$、$x-4y\\le 5$、$3x+4y\\ge 7$：前三条都取靠近原点的一侧，第四条取远离原点的一侧。四条边界两两相交出的四个顶点，正好把这个小四边形围住。",
+     "textEn": "The system is $3x+5y\\le 25$, $5y+12\\le 7x$, $x-4y\\le 5$, $3x+4y\\ge 7$: the first three take the origin side and the fourth takes the side away from the origin. The four pairwise intersections of the boundaries are exactly the corners of the small quadrilateral."
+    }
+   ]
+  },
+  {
+   "no": "3.4",
+   "date": "2025-05-28",
+   "page": 2,
+   "file": "2025-05-28-p02-3_4.webp",
+   "nq": "notes/q/ch06/2025-05-28-p02-3_4.webp",
+   "topicZh": "由图形写出不等式组",
+   "topicEn": "Read the system off a shaded region",
+   "zh": "求图中阴影区域所对应的不等式组（边界为 $2x-3y=-6$、$4x+3y=24$ 与加粗的 $x$ 轴）。",
+   "en": "Find the system of inequalities whose region is shaded (the boundaries are $2x-3y=-6$, $4x+3y=24$ and the thickened $x$-axis).",
+   "hint": "三角形三条边各对应一个不等式，其中一条就是坐标轴。",
+   "hintEn": "Each of the three sides gives one inequality, and one side is a coordinate axis.",
+   "sol": [
+    {
+     "label": "左边",
+     "labelEn": "Left side",
+     "text": "阴影在 $2x-3y=-6$ 的右方，故 $2x-3y\\ge -6$。",
+     "textEn": "The shading is to the right of $2x-3y=-6$, so $2x-3y\\ge -6$."
+    },
+    {
+     "label": "右边",
+     "labelEn": "Right side",
+     "text": "阴影在 $4x+3y=24$ 的左方，故 $4x+3y\\le 24$。",
+     "textEn": "The shading is to the left of $4x+3y=24$, so $4x+3y\\le 24$."
+    },
+    {
+     "label": "底边",
+     "labelEn": "Base",
+     "text": "加粗的是 $x$ 轴，阴影在其上方，故 $y\\ge 0$。",
+     "textEn": "The thickened line is the $x$-axis with the shading above it, so $y\\ge 0$."
+    },
+    {
+     "label": "验算顶点",
+     "labelEn": "Check the vertices",
+     "text": "两斜线联立：$6x=18\\Rightarrow x=3$，$y=4$；两侧界与 $x$ 轴交于 $(-3,0)$、$(6,0)$。三点都满足三条不等式。",
+     "textEn": "Adding the two slanted lines gives $6x=18$, so $x=3$, $y=4$; they meet the axis at $(-3,0)$ and $(6,0)$. All three vertices satisfy the system."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "所求组为 $\\begin{cases}2x-3y\\ge -6\\\\ 4x+3y\\le 24\\\\ y\\ge 0\\end{cases}$。",
+     "textEn": "The system is $\\begin{cases}2x-3y\\ge -6\\\\ 4x+3y\\le 24\\\\ y\\ge 0\\end{cases}$."
+    }
+   ]
+  },
+  {
+   "no": "3.6",
+   "date": "2025-05-28",
+   "page": 2,
+   "file": "2025-05-28-p02-3_6.webp",
+   "nq": "notes/q/ch06/2025-05-28-p02-3_6.webp",
+   "topicZh": "严格不等号围成的可行域",
+   "topicEn": "Feasible region from strict inequalities",
+   "zh": "画出满足 $\\begin{cases}5x-2y-2>0\\\\ 2x-5y-5<0\\\\ x+y-6<0\\end{cases}$ 的可行域。",
+   "en": "Sketch the feasible region that satisfies $\\begin{cases}5x-2y-2>0\\\\ 2x-5y-5<0\\\\ x+y-6<0\\end{cases}$.",
+   "hint": "三式都先解成 $y$ 的不等式，方向就告诉你取线的哪一边；严格不等号画虚线。",
+   "hintEn": "Solve each one for $y$: the direction tells you the side, and strict signs mean dashed lines.",
+   "sol": [
+    {
+     "label": "化成 y 的界",
+     "labelEn": "Solve for $y$",
+     "text": "$5x-2y>2\\Rightarrow y<\\dfrac{5x-2}{2}$；$2x-5y<5\\Rightarrow y>\\dfrac{2x-5}{5}$；$x+y<6\\Rightarrow y<6-x$。",
+     "textEn": "$5x-2y>2$ gives $y<\\frac{5x-2}{2}$; $2x-5y<5$ gives $y>\\frac{2x-5}{5}$; $x+y<6$ gives $y<6-x$."
+    },
+    {
+     "label": "两条边界的交点",
+     "labelEn": "Where two boundaries meet",
+     "text": "$5x-2y=2$ 与 $2x-5y=5$ 都过 $(0,-1)$：相减得 $3x+3y=-3\\Rightarrow x+y=-1$，代回得 $y=-1$、$x=0$。可行域从这个点向右张开，夹在两条直线之间。",
+     "textEn": "The lines $5x-2y=2$ and $2x-5y=5$ both pass through $(0,-1)$: subtracting gives $3x+3y=-3$, i.e. $x+y=-1$, hence $y=-1$, $x=0$. The region opens to the right from there, between the two lines."
+    },
+    {
+     "label": "第三条边界截断",
+     "labelEn": "The third line cuts it off",
+     "text": "$x+y=6$ 分别与 $5x-2y=2$、$2x-5y=5$ 交于 $(2,4)$、$(5,1)$。",
+     "textEn": "The line $x+y=6$ meets $5x-2y=2$ at $(2,4)$ and $2x-5y=5$ at $(5,1)$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "可行域是以 $(0,-1)$、$(2,4)$、$(5,1)$ 为顶点的三角形；三个不等号都严格，三条边画虚线，顶点本身不算在区域内。",
+     "textEn": "The region is the triangle with vertices $(0,-1)$, $(2,4)$, $(5,1)$; all three signs are strict, so every edge is dashed and the vertices themselves are excluded."
+    }
+   ]
+  },
+  {
+   "no": "3.5",
+   "date": "2025-05-28",
+   "page": 3,
+   "file": "2025-05-28-p03-3_5.webp",
+   "nq": "notes/q/ch06/2025-05-28-p03-3_5.webp",
+   "topicZh": "由图形写出不等式组",
+   "topicEn": "Read the system off a shaded region",
+   "zh": "求图中阴影区域所对应的不等式组（边界为 $2y=x+4$、$y=2x-4$、$3x+y=9$、$x+y=2$）。",
+   "en": "Find the system of inequalities whose region is shaded (the boundaries are $2y=x+4$, $y=2x-4$, $3x+y=9$, $x+y=2$).",
+   "hint": "四条边界围出的四边形，四个方向各写一条不等式。",
+   "hintEn": "Four boundaries enclose the quadrilateral, so write one inequality for each direction.",
+   "sol": [
+    {
+     "label": "上边界",
+     "labelEn": "Upper boundary",
+     "text": "阴影在 $2y=x+4$ 下方，故 $2y\\le x+4$。",
+     "textEn": "The shading is below $2y=x+4$, so $2y\\le x+4$."
+    },
+    {
+     "label": "左下边界",
+     "labelEn": "Lower-left boundary",
+     "text": "阴影在 $y=2x-4$ 上方，故 $y\\ge 2x-4$。",
+     "textEn": "The shading is above $y=2x-4$, so $y\\ge 2x-4$."
+    },
+    {
+     "label": "右上边界",
+     "labelEn": "Upper-right boundary",
+     "text": "阴影在 $3x+y=9$ 的左下方，故 $3x+y\\le 9$。",
+     "textEn": "The shading lies below-left of $3x+y=9$, so $3x+y\\le 9$."
+    },
+    {
+     "label": "左下斜边",
+     "labelEn": "Lower-left slanted edge",
+     "text": "阴影在 $x+y=2$ 的右上方，故 $x+y\\ge 2$。",
+     "textEn": "The shading lies above-right of $x+y=2$, so $x+y\\ge 2$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "所求组为 $2y\\le x+4$、$y\\ge 2x-4$、$3x+y\\le 9$、$x+y\\ge 2$。取阴影内一点（例如 $(1,1.2)$）可验算四式都成立。",
+     "textEn": "The system is $2y\\le x+4$, $y\\ge 2x-4$, $3x+y\\le 9$, $x+y\\ge 2$. An interior point such as $(1,1.2)$ satisfies all four."
+    }
+   ]
+  },
+  {
+   "no": "3.7",
+   "date": "2025-05-28",
+   "page": 3,
+   "file": "2025-05-28-p03-3_7.webp",
+   "nq": "notes/q/ch06/2025-05-28-p03-3_7.webp",
+   "topicZh": "线性规划求最大值",
+   "topicEn": "Linear programming: maximum value",
+   "zh": "画出满足 $\\begin{cases}x+y\\le 4\\\\ y\\le 3x\\\\ x\\le 3y\\end{cases}$ 的可行域 $G$，再求当 $(x,y)\\in G$ 时 $Z=x+2y$ 的最大值。",
+   "en": "Sketch the feasible region $G$ satisfying $\\begin{cases}x+y\\le 4\\\\ y\\le 3x\\\\ x\\le 3y\\end{cases}$, then find the maximum of $Z=x+2y$ for $(x,y)\\in G$.",
+   "hint": "$y\\le 3x$ 与 $x\\le 3y$ 是两条过原点的射线，把区域夹成一个扇形三角，与 $x+y=4$ 交出两个顶点。",
+   "hintEn": "$y\\le 3x$ and $x\\le 3y$ are two rays through the origin that pinch the region into a triangle, cut off by $x+y=4$.",
+   "sol": [
+    {
+     "label": "画三条边界",
+     "labelEn": "Draw the three boundaries",
+     "text": "$x+y=4$ 过 $(0,4)$、$(4,0)$；$y=3x$ 过 $(0,0)$、$(1,3)$；$x\\le 3y$ 即 $y\\ge\\dfrac{x}{3}$，过 $(0,0)$、$(3,1)$。",
+     "textEn": "$x+y=4$ passes through $(0,4)$, $(4,0)$; $y=3x$ through $(0,0)$, $(1,3)$; $x\\le 3y$ means $y\\ge\\frac{x}{3}$, through $(0,0)$, $(3,1)$."
+    },
+    {
+     "label": "求顶点",
+     "labelEn": "Vertices",
+     "text": "$y=3x$ 与 $x+y=4$ 交于 $A(1,3)$；$y=\\dfrac{x}{3}$ 与 $x+y=4$ 交于 $B(3,1)$；两条射线交于原点 $O$。故 $G$ 是三角形 $OAB$。",
+     "textEn": "$y=3x$ meets $x+y=4$ at $A(1,3)$; $y=\\frac{x}{3}$ meets it at $B(3,1)$; the two rays meet at the origin $O$. So $G$ is triangle $OAB$."
+    },
+    {
+     "label": "代顶点比较",
+     "labelEn": "Compare at the vertices",
+     "text": "$Z(O)=0$，$Z(A)=1+2\\cdot 3=7$，$Z(B)=3+2\\cdot 1=5$。",
+     "textEn": "$Z(O)=0$, $Z(A)=1+2\\cdot 3=7$, $Z(B)=3+2\\cdot 1=5$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$Z_{\\max}=7$，在 $A(1,3)$ 取得。",
+     "textEn": "$Z_{\\max}=7$, attained at $A(1,3)$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "先用 $x+y\\le 4$ 改写目标：$Z=x+2y=(x+y)+y\\le 4+y$，于是只需让 $y$ 尽量大。由 $x\\le 3y$ 与 $x\\le 4-y$ 得 $y\\le 3(4-y)\\Rightarrow y\\le 3$，等号在 $x+y=4$、$y=3$ 时成立，即 $A(1,3)$。故 $Z\\le 4+3=7$，取得到。这个写法连 $B$、$O$ 都不用算，还顺带证明了 $7$ 是上界。",
+     "textEn": "Use $x+y\\le 4$ first: $Z=x+2y=(x+y)+y\\le 4+y$, so we only need $y$ as large as possible. From $x\\le 3y$ and $x\\le 4-y$ we get $y\\le 3(4-y)$, i.e. $y\\le 3$, with equality when $x+y=4$ and $y=3$, namely $A(1,3)$. Hence $Z\\le 4+3=7$ and the bound is attained. This needs neither $B$ nor $O$, and it proves on the spot that $7$ really is the ceiling."
+    }
+   ]
+  },
+  {
+   "no": "3.8",
+   "date": "2025-05-28",
+   "page": 3,
+   "file": "2025-05-28-p03-3_8.webp",
+   "nq": "notes/q/ch06/2025-05-28-p03-3_8.webp",
+   "topicZh": "由图形写出不等式组",
+   "topicEn": "Read the system off a shaded region",
+   "zh": "求图中阴影区域所对应的不等式组（阴影的三个顶点为 $(-4,-1)$、$(0,3)$、$(3,0)$，底边是虚线的 $y=-1$）。",
+   "en": "Find the system of inequalities whose region is shaded (the vertices are $(-4,-1)$, $(0,3)$, $(3,0)$ and the base is the dashed line $y=-1$).",
+   "hint": "两个斜边界都用两点式求斜率，再判断阴影落在直线上方还是下方。",
+   "hintEn": "Get each slanted boundary from two points, then decide whether the shading is above or below it.",
+   "sol": [
+    {
+     "label": "左边界",
+     "labelEn": "Left boundary",
+     "text": "过 $(-4,-1)$ 与 $(0,3)$，斜率 $\\dfrac{3-(-1)}{0-(-4)}=1$，故 $y=x+3$；阴影在其下方，得 $y\\le x+3$。",
+     "textEn": "Through $(-4,-1)$ and $(0,3)$ the slope is $\\frac{3-(-1)}{0-(-4)}=1$, so $y=x+3$; the shading is below it, giving $y\\le x+3$."
+    },
+    {
+     "label": "右边界",
+     "labelEn": "Right boundary",
+     "text": "过 $(0,3)$ 与 $(3,0)$，斜率 $\\dfrac{0-3}{3-0}=-1$，故 $y=-x+3$；阴影在其下方，得 $y<-x+3$（虚线，不含等号）。",
+     "textEn": "Through $(0,3)$ and $(3,0)$ the slope is $\\frac{0-3}{3-0}=-1$, so $y=-x+3$; the shading is below it, giving $y<-x+3$ (dashed, strict)."
+    },
+    {
+     "label": "底边",
+     "labelEn": "Base",
+     "text": "虚线 $y=-1$，阴影在其上方，得 $y>-1$。",
+     "textEn": "The dashed line $y=-1$ has the shading above it, giving $y>-1$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "所求组为 $\\begin{cases}y\\le x+3\\\\ y<-x+3\\\\ y>-1\\end{cases}$，是一个以 $y=-1$ 为底、尖端朝上的三角形区域。",
+     "textEn": "The system is $\\begin{cases}y\\le x+3\\\\ y<-x+3\\\\ y>-1\\end{cases}$, a triangle sitting on $y=-1$ with its apex pointing up."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-05-28",
+   "page": 4,
+   "file": "2025-05-28-p04-2_5.webp",
+   "nq": "notes/q/ch06/2025-05-28-p04-2_5.webp",
+   "topicZh": "线性规划应用题（整数解）",
+   "topicEn": "Linear programming word problem (integer answer)",
+   "zh": "农夫要购入不超过 25 头牛。棕色牛每头 RM2000，黑色牛每头 RM3200，总花费不超过 RM64000，且每种颜色至少要买 9 头。售出后棕色牛每头可赚 RM2000，黑色牛每头可赚 RM2400。问应各买多少头，才可得最大利润？",
+   "en": "A farmer wants to buy up to 25 cows. A brown cow costs RM2000 and a black cow costs RM3200, and he can spend at most RM64000 in total. He must buy at least 9 cows of each colour. He makes a profit of RM2000 on each brown cow and RM2400 on each black cow. How many of each should he buy to maximise his profit?",
+   "hint": "设棕牛 $x$ 头、黑牛 $y$ 头，把「头数上限、预算、各色下限」写成四条约束，目标是利润。",
+   "hintEn": "Let $x$ be the brown cows and $y$ the black ones; write the head limit, the budget and the two minimums as four constraints, and take the profit as the objective.",
+   "sol": [
+    {
+     "label": "设变量与约束",
+     "labelEn": "Variables and constraints",
+     "text": "设棕牛 $x$ 头、黑牛 $y$ 头：$x+y\\le 25$；$2000x+3200y\\le 64000$，约简为 $5x+8y\\le 160$；$x\\ge 9$；$y\\ge 9$。",
+     "textEn": "Let $x$ be brown and $y$ be black: $x+y\\le 25$; $2000x+3200y\\le 64000$, simplified to $5x+8y\\le 160$; $x\\ge 9$; $y\\ge 9$."
+    },
+    {
+     "label": "目标函数",
+     "labelEn": "Objective",
+     "text": "$Z=2000x+2400y$（单位 RM）。",
+     "textEn": "$Z=2000x+2400y$ in RM."
+    },
+    {
+     "label": "可行域顶点",
+     "labelEn": "Vertices of the region",
+     "text": "$(9,9)$、$(16,9)$、$\\left(\\dfrac{40}{3},\\dfrac{35}{3}\\right)$、$\\left(9,\\dfrac{115}{8}\\right)$；其中 $\\left(\\dfrac{40}{3},\\dfrac{35}{3}\\right)$ 是 $x+y=25$ 与 $5x+8y=160$ 的交点。",
+     "textEn": "$(9,9)$, $(16,9)$, $\\left(\\frac{40}{3},\\frac{35}{3}\\right)$, $\\left(9,\\frac{115}{8}\\right)$; the third is the intersection of $x+y=25$ and $5x+8y=160$."
+    },
+    {
+     "label": "连续解",
+     "labelEn": "Continuous optimum",
+     "text": "$Z$ 在 $\\left(\\dfrac{40}{3},\\dfrac{35}{3}\\right)$ 最大：$Z=\\dfrac{2000\\cdot 40+2400\\cdot 35}{3}=\\dfrac{164000}{3}\\approx 54667$。",
+     "textEn": "$Z$ is largest at $\\left(\\frac{40}{3},\\frac{35}{3}\\right)$: $Z=\\frac{2000\\cdot 40+2400\\cdot 35}{3}=\\frac{164000}{3}\\approx 54667$."
+    },
+    {
+     "label": "取整",
+     "labelEn": "Round to whole cows",
+     "text": "牛只能整头，比较邻近格点：$(14,11)$ 得 $28000+26400=54400$；$(15,10)$ 得 $30000+24000=54000$；$(16,9)$ 得 $32000+21600=53600$；而 $(13,12)$ 超预算（$65+96=161>160$）、$(14,12)$ 超头数。",
+     "textEn": "Cows come in whole heads, so compare nearby lattice points: $(14,11)$ gives $28000+26400=54400$; $(15,10)$ gives $30000+24000=54000$; $(16,9)$ gives $32000+21600=53600$; $(13,12)$ breaks the budget ($65+96=161>160$) and $(14,12)$ breaks the head limit."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "买 14 头棕色牛、11 头黑色牛，最大利润 RM54,400。",
+     "textEn": "Buy 14 brown and 11 black cows for a maximum profit of RM54,400."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只画出可行域与目标函数线，切图里看不到写下的最终答案；本题问「多少头」，必须落在整数格点上，所以连续解 $\\dfrac{40}{3}$、$\\dfrac{35}{3}$ 还要再比一次邻近整数点，答案取 $(14,11)$。",
+     "textEn": "The scan only shows the feasible region and the objective line, with the final answer cut off. Since the question asks for whole cows, the continuous optimum $\\frac{40}{3}$, $\\frac{35}{3}$ still needs a check of nearby lattice points, and the answer is $(14,11)$."
+    }
+   ]
   }
  ],
  "26": [
