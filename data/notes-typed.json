@@ -7671,6 +7671,323 @@
    ]
   }
  ],
+ "15": [
+  {
+   "no": "1",
+   "date": "2026-01-21",
+   "page": 1,
+   "file": "2026-01-21-p01-1.webp",
+   "nq": "notes/q/ch15/2026-01-21-p01-1.webp",
+   "topicZh": "矩阵相等求未知数",
+   "topicEn": "Equal matrices: find the unknowns",
+   "zh": "求 $x,y,z$ 的值：$\\begin{pmatrix}2&3-x\\\\ 4-y^2&5z\\end{pmatrix}=\\begin{pmatrix}2&-2\\\\ -x&x^2\\end{pmatrix}$。",
+   "en": "Find $x$, $y$ and $z$: $\\begin{pmatrix}2&3-x\\\\ 4-y^2&5z\\end{pmatrix}=\\begin{pmatrix}2&-2\\\\ -x&x^2\\end{pmatrix}$.",
+   "hint": "两个矩阵相等，就是同型且每个对应位置的元素分别相等，能列出四个方程（其中一个可能自动成立）。",
+   "hintEn": "Equal matrices have the same order and equal entries in every position, so compare entry by entry — up to four equations, one of which may hold automatically.",
+   "sol": [
+    {
+     "label": "列出方程",
+     "labelEn": "Write the equations",
+     "text": "左上 $2=2$ 自动成立；其余三个位置给出 $3-x=-2$、$4-y^2=-x$、$5z=x^2$。",
+     "textEn": "The top-left gives $2=2$ for free; the other three positions give $3-x=-2$, $4-y^2=-x$ and $5z=x^2$."
+    },
+    {
+     "label": "解 x",
+     "labelEn": "Solve for $x$",
+     "text": "$3-x=-2\\Rightarrow x=5$。",
+     "textEn": "$3-x=-2$ gives $x=5$."
+    },
+    {
+     "label": "代回求 y、z",
+     "labelEn": "Back-substitute for $y$ and $z$",
+     "text": "$4-y^2=-5\\Rightarrow y^2=9\\Rightarrow y=\\pm 3$；$5z=5^2=25\\Rightarrow z=5$。",
+     "textEn": "$4-y^2=-5$ gives $y^2=9$, so $y=\\pm 3$; and $5z=5^2=25$ gives $z=5$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$x=5$，$y=\\pm 3$，$z=5$（$y$ 有两个值，两个都要写）。",
+     "textEn": "$x=5$, $y=\\pm 3$, $z=5$ — $y$ has two values and both must be given."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "比较位置时不必四个都写：先挑只有一个未知数的那一格（$3-x=-2$）定出 $x$，剩下的格子就变成一元方程，$y^2=9$、$5z=25$ 直接解出。凡是矩阵相等题，「先用最简单的格子定位、再回代」总比四个方程一起硬解快。",
+     "textEn": "You need not write all four equations: take the cell with a single unknown, $3-x=-2$, to pin down $x$; the remaining cells then become one-variable equations, giving $y^2=9$ and $5z=25$ directly. For any equal-matrix problem, fix the variables from the simplest cell first and back-substitute — it beats wrestling with four equations at once."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2026-01-21",
+   "page": 2,
+   "file": "2026-01-21-p02-2.webp",
+   "nq": "notes/q/ch15/2026-01-21-p02-2.webp",
+   "topicZh": "转置矩阵",
+   "topicEn": "The transpose",
+   "zh": "设 $A=\\begin{pmatrix}-1&0\\\\ 1&4\\\\ -3&2\\end{pmatrix}$，求 $A^T$ 与 $((A^T)^T)^T$。",
+   "en": "Given $A=\\begin{pmatrix}-1&0\\\\ 1&4\\\\ -3&2\\end{pmatrix}$, find $A^T$ and $((A^T)^T)^T$.",
+   "hint": "转置把行写成列；转置两次回到原矩阵，所以只需数一共转了几次。",
+   "hintEn": "Transposing turns rows into columns; two transposes return the original matrix, so just count how many transposes there are.",
+   "sol": [
+    {
+     "label": "求 A^T",
+     "labelEn": "Find $A^T$",
+     "text": "$A$ 是 $3\\times 2$，$A^T$ 是 $2\\times 3$，把三行依次写成三列：$A^T=\\begin{pmatrix}-1&1&-3\\\\ 0&4&2\\end{pmatrix}$。",
+     "textEn": "$A$ is $3\\times 2$, so $A^T$ is $2\\times 3$: write the three rows as three columns, $A^T=\\begin{pmatrix}-1&1&-3\\\\ 0&4&2\\end{pmatrix}$."
+    },
+    {
+     "label": "转两次",
+     "labelEn": "Two transposes",
+     "text": "$(A^T)^T=A$——再转一次，列又变回行。",
+     "textEn": "$(A^T)^T=A$: transposing once more turns the columns back into rows."
+    },
+    {
+     "label": "数次数",
+     "labelEn": "Count the transposes",
+     "text": "$((A^T)^T)^T$ 一共三次：前两次抵消成 $A$，第三次再转，得 $A^T$。",
+     "textEn": "$((A^T)^T)^T$ has three transposes: the first two cancel to give $A$, and the third transposes again, giving $A^T$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$A^T=\\begin{pmatrix}-1&1&-3\\\\ 0&4&2\\end{pmatrix}$；$((A^T)^T)^T=A^T$。",
+     "textEn": "$A^T=\\begin{pmatrix}-1&1&-3\\\\ 0&4&2\\end{pmatrix}$; $((A^T)^T)^T=A^T$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿最后写成 $((A^T)^T)^T=A$，但中间那层已经在括号下注明等于 $A$，再取一次转置应回到 $A^T$。规律：转置奇数次等于一次转置，偶数次才回到 $A$。",
+     "textEn": "The manuscript ends with $((A^T)^T)^T=A$, yet the bracketed inner part was already marked as $A$, and one more transpose must return $A^T$. The rule: an odd number of transposes acts like a single transpose, an even number returns $A$."
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "date": "2026-01-21",
+   "page": 2,
+   "file": "2026-01-21-p02-3.webp",
+   "nq": "notes/q/ch15/2026-01-21-p02-3.webp",
+   "topicZh": "矩阵运算求元素",
+   "topicEn": "Matrix operations: find the entries",
+   "zh": "求下列等式中 $a,b,c,d$ 的值：$2\\begin{pmatrix}a&1\\\\ b&2\\end{pmatrix}-\\begin{pmatrix}3&c\\\\ 4&d\\end{pmatrix}=\\begin{pmatrix}5&0\\\\ 2&1\\end{pmatrix}$。",
+   "en": "Find $a$, $b$, $c$, $d$: $2\\begin{pmatrix}a&1\\\\ b&2\\end{pmatrix}-\\begin{pmatrix}3&c\\\\ 4&d\\end{pmatrix}=\\begin{pmatrix}5&0\\\\ 2&1\\end{pmatrix}$.",
+   "hint": "先把数乘算进矩阵，再逐位相减，最后一边一个地比较。",
+   "hintEn": "Carry out the scalar multiplication first, subtract entrywise, then compare entry by entry.",
+   "sol": [
+    {
+     "label": "数乘",
+     "labelEn": "Scalar multiple",
+     "text": "$2\\begin{pmatrix}a&1\\\\ b&2\\end{pmatrix}=\\begin{pmatrix}2a&2\\\\ 2b&4\\end{pmatrix}$。",
+     "textEn": "$2\\begin{pmatrix}a&1\\\\ b&2\\end{pmatrix}=\\begin{pmatrix}2a&2\\\\ 2b&4\\end{pmatrix}$."
+    },
+    {
+     "label": "相减",
+     "labelEn": "Subtract",
+     "text": "$\\begin{pmatrix}2a-3&2-c\\\\ 2b-4&4-d\\end{pmatrix}=\\begin{pmatrix}5&0\\\\ 2&1\\end{pmatrix}$。",
+     "textEn": "$\\begin{pmatrix}2a-3&2-c\\\\ 2b-4&4-d\\end{pmatrix}=\\begin{pmatrix}5&0\\\\ 2&1\\end{pmatrix}$."
+    },
+    {
+     "label": "逐位比较",
+     "labelEn": "Compare entries",
+     "text": "$2a-3=5\\Rightarrow a=4$；$2-c=0\\Rightarrow c=2$；$2b-4=2\\Rightarrow b=3$；$4-d=1\\Rightarrow d=3$。",
+     "textEn": "$2a-3=5$ gives $a=4$; $2-c=0$ gives $c=2$; $2b-4=2$ gives $b=3$; $4-d=1$ gives $d=3$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$a=4$，$b=3$，$c=2$，$d=3$。",
+     "textEn": "$a=4$, $b=3$, $c=2$, $d=3$."
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "date": "2026-01-21",
+   "page": 2,
+   "file": "2026-01-21-p02-4.webp",
+   "nq": "notes/q/ch15/2026-01-21-p02-4.webp",
+   "topicZh": "由矩阵乘积求元素",
+   "topicEn": "Find entries from a product",
+   "zh": "已知矩阵 $A=\\begin{pmatrix}x&0\\\\ 1&y\\end{pmatrix}$，$B=\\begin{pmatrix}2&1\\\\ 0&3\\end{pmatrix}$，且 $AB=\\begin{pmatrix}4&2\\\\ 2&7\\end{pmatrix}$，求 $x,y$。",
+   "en": "Given $A=\\begin{pmatrix}x&0\\\\ 1&y\\end{pmatrix}$, $B=\\begin{pmatrix}2&1\\\\ 0&3\\end{pmatrix}$ and $AB=\\begin{pmatrix}4&2\\\\ 2&7\\end{pmatrix}$, find $x$ and $y$.",
+   "hint": "把 $AB$ 乘出来再逐位比较；$A$ 里的 0 会让乘积化简得很干净。",
+   "hintEn": "Multiply $AB$ out and compare entries; the zero in $A$ makes the product collapse neatly.",
+   "sol": [
+    {
+     "label": "乘出来",
+     "labelEn": "Multiply",
+     "text": "$AB=\\begin{pmatrix}x\\cdot 2+0\\cdot 0&x\\cdot 1+0\\cdot 3\\\\ 1\\cdot 2+y\\cdot 0&1\\cdot 1+y\\cdot 3\\end{pmatrix}=\\begin{pmatrix}2x&x\\\\ 2&1+3y\\end{pmatrix}$。",
+     "textEn": "$AB=\\begin{pmatrix}x\\cdot 2+0\\cdot 0&x\\cdot 1+0\\cdot 3\\\\ 1\\cdot 2+y\\cdot 0&1\\cdot 1+y\\cdot 3\\end{pmatrix}=\\begin{pmatrix}2x&x\\\\ 2&1+3y\\end{pmatrix}$."
+    },
+    {
+     "label": "比较",
+     "labelEn": "Compare",
+     "text": "$2x=4\\Rightarrow x=2$，且右上角 $x=2$ 与之相符；$1+3y=7\\Rightarrow y=2$。左下角 $2=2$ 自动成立。",
+     "textEn": "$2x=4$ gives $x=2$, and the top-right entry $x=2$ agrees with it; $1+3y=7$ gives $y=2$. The bottom-left $2=2$ holds automatically."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$x=2$，$y=2$。",
+     "textEn": "$x=2$, $y=2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不必把整个乘积写完：只需要含 $x$ 的那一行和含 $y$ 的那一列。第一行乘第一列得 $2x=4$，第一行乘第二列得 $x=2$（顺手验算），第二行乘第二列得 $1+3y=7$。乘得多余的格子只会多花时间，还可能抄错。",
+     "textEn": "There is no need to write the whole product: only the row containing $x$ and the column containing $y$ matter. Row 1 times column 1 gives $2x=4$, row 1 times column 2 gives $x=2$ as a free check, and row 2 times column 2 gives $1+3y=7$. Filling in extra cells costs time and invites copying errors."
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2026-01-21",
+   "page": 3,
+   "file": "2026-01-21-p03-5.webp",
+   "nq": "notes/q/ch15/2026-01-21-p03-5.webp",
+   "topicZh": "矩阵的平方等于单位矩阵",
+   "topicEn": "Square of a matrix equals $I$",
+   "zh": "求实数 $x,y$，使 $\\begin{pmatrix}x&1\\\\ 0&y\\end{pmatrix}^2=\\begin{pmatrix}1&0\\\\ 0&1\\end{pmatrix}$。",
+   "en": "Find real numbers $x,y$ such that $\\begin{pmatrix}x&1\\\\ 0&y\\end{pmatrix}^2=\\begin{pmatrix}1&0\\\\ 0&1\\end{pmatrix}$.",
+   "hint": "先老老实实把平方乘出来，再和单位矩阵逐位比较；注意右上角那一格会给出一条把 $x$、$y$ 串起来的方程。",
+   "hintEn": "Square the matrix honestly and compare with $I$; the top-right entry links $x$ and $y$ in one equation.",
+   "sol": [
+    {
+     "label": "平方",
+     "labelEn": "Square it",
+     "text": "$\\begin{pmatrix}x&1\\\\ 0&y\\end{pmatrix}^2=\\begin{pmatrix}x^2&x\\cdot 1+1\\cdot y\\\\ 0\\cdot x+y\\cdot 0&y^2\\end{pmatrix}=\\begin{pmatrix}x^2&x+y\\\\ 0&y^2\\end{pmatrix}$。",
+     "textEn": "$\\begin{pmatrix}x&1\\\\ 0&y\\end{pmatrix}^2=\\begin{pmatrix}x^2&x\\cdot 1+1\\cdot y\\\\ 0\\cdot x+y\\cdot 0&y^2\\end{pmatrix}=\\begin{pmatrix}x^2&x+y\\\\ 0&y^2\\end{pmatrix}$."
+    },
+    {
+     "label": "比较",
+     "labelEn": "Compare",
+     "text": "$x^2=1$，$x+y=0$，$y^2=1$。",
+     "textEn": "$x^2=1$, $x+y=0$, $y^2=1$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "由 $x^2=1$ 得 $x=\\pm 1$；由 $x+y=0$ 得 $y=-x$，此时 $y^2=x^2=1$ 自动满足。",
+     "textEn": "$x^2=1$ gives $x=\\pm 1$; from $x+y=0$ we get $y=-x$, and then $y^2=x^2=1$ holds automatically."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$(x,y)=(1,-1)$ 或 $(-1,1)$，两组都满足。",
+     "textEn": "$(x,y)=(1,-1)$ or $(-1,1)$; both work."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "容易漏解：$X^2=I$ 并不等于 $X=\\pm I$。本题的两组解 $\\begin{pmatrix}1&1\\\\ 0&-1\\end{pmatrix}$ 与 $\\begin{pmatrix}-1&1\\\\ 0&1\\end{pmatrix}$ 都不是 $\\pm I$，所以不能看到「平方等于单位矩阵」就写 $X=I$，必须逐位比较。",
+     "textEn": "A common omission: $X^2=I$ does not mean $X=\\pm I$. Both answers here, $\\begin{pmatrix}1&1\\\\ 0&-1\\end{pmatrix}$ and $\\begin{pmatrix}-1&1\\\\ 0&1\\end{pmatrix}$, differ from $\\pm I$, so never jump from \"its square is $I$\" straight to $X=I$ — compare entries."
+    }
+   ]
+  },
+  {
+   "no": "17",
+   "date": "2026-01-21",
+   "page": 8,
+   "file": "2026-01-21-p08-17.webp",
+   "nq": "notes/q/ch15/2026-01-21-p08-17.webp",
+   "topicZh": "用逆矩阵解线性方程组",
+   "topicEn": "Solving a linear system by inverse matrix",
+   "zh": "用逆矩阵解下列方程组：$\\begin{cases}2x+y+z=5\\\\ x+3y-z=2\\\\ x-y+2z=3\\end{cases}$。",
+   "en": "Using inverse matrices, solve the system $\\begin{cases}2x+y+z=5\\\\ x+3y-z=2\\\\ x-y+2z=3\\end{cases}$.",
+   "hint": "把方程组写成 $A\\mathbf{x}=\\mathbf{b}$，先算 $|A|$，再求伴随矩阵得 $A^{-1}$，最后 $\\mathbf{x}=A^{-1}\\mathbf{b}$。",
+   "hintEn": "Write the system as $A\\mathbf{x}=\\mathbf{b}$, compute $|A|$, get $A^{-1}$ from the adjugate, then $\\mathbf{x}=A^{-1}\\mathbf{b}$.",
+   "sol": [
+    {
+     "label": "写成矩阵式",
+     "labelEn": "Matrix form",
+     "text": "$A=\\begin{pmatrix}2&1&1\\\\ 1&3&-1\\\\ 1&-1&2\\end{pmatrix}$，$\\mathbf{b}=\\begin{pmatrix}5\\\\ 2\\\\ 3\\end{pmatrix}$。",
+     "textEn": "$A=\\begin{pmatrix}2&1&1\\\\ 1&3&-1\\\\ 1&-1&2\\end{pmatrix}$, $\\mathbf{b}=\\begin{pmatrix}5\\\\ 2\\\\ 3\\end{pmatrix}$."
+    },
+    {
+     "label": "行列式",
+     "labelEn": "Determinant",
+     "text": "按第一行展开：$|A|=2(6-1)-1(2+1)+1(-1-3)=10-3-4=3$。",
+     "textEn": "Expanding along the first row: $|A|=2(6-1)-1(2+1)+1(-1-3)=10-3-4=3$."
+    },
+    {
+     "label": "伴随矩阵",
+     "labelEn": "Adjugate",
+     "text": "各元素的代数余子式转置后组成 $\\begin{pmatrix}5&-3&-4\\\\ -3&3&3\\\\ -4&3&5\\end{pmatrix}$，故 $A^{-1}=\\dfrac{1}{3}\\begin{pmatrix}5&-3&-4\\\\ -3&3&3\\\\ -4&3&5\\end{pmatrix}$。",
+     "textEn": "The transposed cofactor matrix is $\\begin{pmatrix}5&-3&-4\\\\ -3&3&3\\\\ -4&3&5\\end{pmatrix}$, so $A^{-1}=\\dfrac{1}{3}\\begin{pmatrix}5&-3&-4\\\\ -3&3&3\\\\ -4&3&5\\end{pmatrix}$."
+    },
+    {
+     "label": "相乘",
+     "labelEn": "Multiply",
+     "text": "$\\begin{pmatrix}x\\\\ y\\\\ z\\end{pmatrix}=\\dfrac{1}{3}\\begin{pmatrix}5&-3&-4\\\\ -3&3&3\\\\ -4&3&5\\end{pmatrix}\\begin{pmatrix}5\\\\ 2\\\\ 3\\end{pmatrix}=\\dfrac{1}{3}\\begin{pmatrix}25-6-12\\\\ -15+6+9\\\\ -20+6+15\\end{pmatrix}=\\dfrac{1}{3}\\begin{pmatrix}7\\\\ 0\\\\ 1\\end{pmatrix}$。",
+     "textEn": "$\\begin{pmatrix}x\\\\ y\\\\ z\\end{pmatrix}=\\dfrac{1}{3}\\begin{pmatrix}5&-3&-4\\\\ -3&3&3\\\\ -4&3&5\\end{pmatrix}\\begin{pmatrix}5\\\\ 2\\\\ 3\\end{pmatrix}=\\dfrac{1}{3}\\begin{pmatrix}25-6-12\\\\ -15+6+9\\\\ -20+6+15\\end{pmatrix}=\\dfrac{1}{3}\\begin{pmatrix}7\\\\ 0\\\\ 1\\end{pmatrix}$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$x=\\dfrac{7}{3}$，$y=0$，$z=\\dfrac{1}{3}$；代回三式：$\\frac{14}{3}+0+\\frac13=5$、$\\frac73-\\frac13=2$、$\\frac73+\\frac23=3$，均成立。",
+     "textEn": "$x=\\dfrac{7}{3}$, $y=0$, $z=\\dfrac{1}{3}$. Substituting back: $\\frac{14}{3}+0+\\frac13=5$, $\\frac73-\\frac13=2$ and $\\frac73+\\frac23=3$, all correct."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "只求数值解时，代入消元比求逆快得多：由第三式 $x=3+y-2z$，代入第一式得 $2(3+y-2z)+y+z=5\\Rightarrow 3y-3z=-1$，即 $y-z=-\\dfrac13$；代入第二式得 $(3+y-2z)+3y-z=2\\Rightarrow 4y-3z=-1$。两式相减得 $y=0$，于是 $z=\\dfrac13$、$x=3+0-\\dfrac23=\\dfrac73$。求逆矩阵那套只在「要反复解同一个 $A$」或题目指定时才划算。",
+     "textEn": "When only the numbers are wanted, substitution beats inverting: the third equation gives $x=3+y-2z$. Substituting into the first, $2(3+y-2z)+y+z=5$, so $3y-3z=-1$, i.e. $y-z=-\\dfrac13$; substituting into the second, $(3+y-2z)+3y-z=2$, so $4y-3z=-1$. Subtracting, $y=0$, hence $z=\\dfrac13$ and $x=3+0-\\dfrac23=\\dfrac73$. The inverse-matrix route pays off only when the same $A$ is reused, or when the question demands it."
+    }
+   ]
+  },
+  {
+   "no": "18",
+   "date": "2026-01-21",
+   "page": 8,
+   "file": "2026-01-21-p08-18.webp",
+   "nq": "notes/q/ch15/2026-01-21-p08-18.webp",
+   "topicZh": "用高斯消元解方程组",
+   "topicEn": "Solving a system by Gaussian elimination",
+   "zh": "用高斯消元法解下列方程组：$\\begin{cases}3x+2y=8\\\\ x-y=1\\end{cases}$。",
+   "en": "Using Gaussian elimination, solve the system below: $\\begin{cases}3x+2y=8\\\\ x-y=1\\end{cases}$",
+   "hint": "先写成增广矩阵，再用初等行变换把主对角线下方消成 0（前向消元），最后回代。挑 $x$ 系数为 1 的那一行当第一行最省事。",
+   "hintEn": "Write the augmented matrix, use elementary row operations to clear the entries below the leading diagonal, then back-substitute. Starting with the row whose $x$-coefficient is 1 saves work.",
+   "sol": [
+    {
+     "label": "增广矩阵",
+     "labelEn": "Augmented matrix",
+     "text": "把 $x-y=1$ 调到第一行，得 $\\left(\\begin{array}{cc|c}1&-1&1\\\\ 3&2&8\\end{array}\\right)$。",
+     "textEn": "Move $x-y=1$ to the top: $\\left(\\begin{array}{cc|c}1&-1&1\\\\ 3&2&8\\end{array}\\right)$."
+    },
+    {
+     "label": "消去 x",
+     "labelEn": "Eliminate $x$",
+     "text": "$-3R_1+R_2$：$\\left(\\begin{array}{cc|c}1&-1&1\\\\ 0&5&5\\end{array}\\right)$。",
+     "textEn": "$-3R_1+R_2$ gives $\\left(\\begin{array}{cc|c}1&-1&1\\\\ 0&5&5\\end{array}\\right)$."
+    },
+    {
+     "label": "化成 1",
+     "labelEn": "Make the pivot 1",
+     "text": "$\\dfrac{1}{5}R_2$：$\\left(\\begin{array}{cc|c}1&-1&1\\\\ 0&1&1\\end{array}\\right)$，即 $y=1$。",
+     "textEn": "$\\dfrac{1}{5}R_2$ gives $\\left(\\begin{array}{cc|c}1&-1&1\\\\ 0&1&1\\end{array}\\right)$, i.e. $y=1$."
+    },
+    {
+     "label": "回代",
+     "labelEn": "Back-substitute",
+     "text": "$R_1+R_2$：$\\left(\\begin{array}{cc|c}1&0&2\\\\ 0&1&1\\end{array}\\right)$，故 $x=2$。",
+     "textEn": "$R_1+R_2$ gives $\\left(\\begin{array}{cc|c}1&0&2\\\\ 0&1&1\\end{array}\\right)$, so $x=2$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$x=2$，$y=1$；验算 $3(2)+2(1)=8$、$2-1=1$ 均成立。",
+     "textEn": "$x=2$, $y=1$; checking, $3(2)+2(1)=8$ and $2-1=1$ both hold."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "只有两个未知数时，代入比消元快：由 $x-y=1$ 得 $x=y+1$，代入 $3x+2y=8$ 得 $3(y+1)+2y=8\\Rightarrow 5y=5\\Rightarrow y=1$，于是 $x=2$。高斯消元真正划算是三元以上、或者要把步骤写成程序的时候。",
+     "textEn": "With only two unknowns, substitution is quicker: $x-y=1$ gives $x=y+1$, and substituting into $3x+2y=8$ gives $3(y+1)+2y=8$, so $5y=5$, $y=1$ and $x=2$. Gaussian elimination pays off from three unknowns upward, or when the steps must be written as code."
+    }
+   ]
+  }
+ ],
  "26": [
   {
    "no": "1",
