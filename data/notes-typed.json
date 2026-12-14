@@ -7715,6 +7715,501 @@
      "textEn": "Subtraction is where borrowing goes wrong, so convert to a single unit first: (b) everything in seconds — $89^\\circ=320400''$ and $32^\\circ19'40''=116380''$, whose difference is $204020''=56^\\circ40'20''$; (d) everything in decimal degrees — $176^\\circ33'=176.55^\\circ$, and dividing by $3$ gives $58.85^\\circ=58^\\circ51'$. Both routes avoid digit-by-digit borrowing."
     }
    ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-06-04",
+   "page": 1,
+   "file": "2025-06-04-p01-1_4.webp",
+   "nq": "notes/q/ch08/2025-06-04-p01-1_4.webp",
+   "topicZh": "齿轮转角",
+   "topicEn": "Gear turning angle",
+   "zh": "一个 40 齿的齿轮被带动转过 30 齿，求它转过的角度，分别用度与弧度表示。",
+   "en": "A gear with 40 teeth is turned through 30 teeth. Find the angle through which it has turned, in degrees and in radians.",
+   "hint": "整圈 $360^\\circ$ 对应 40 齿，先求一齿多少度，再乘 30；要弧度就再乘 $\\dfrac{\\pi}{180}$。",
+   "hintEn": "A full turn of $360^\\circ$ covers 40 teeth, so find the degrees per tooth first and multiply by 30; multiply by $\\dfrac{\\pi}{180}$ for radians.",
+   "sol": [
+    {
+     "label": "度数",
+     "labelEn": "In degrees",
+     "text": "每齿 $\\dfrac{360^\\circ}{40}=9^\\circ$，30 齿即 $9^\\circ\\times 30=270^\\circ$。",
+     "textEn": "Each tooth takes $\\dfrac{360^\\circ}{40}=9^\\circ$, so 30 teeth give $9^\\circ\\times 30=270^\\circ$."
+    },
+    {
+     "label": "弧度",
+     "labelEn": "In radians",
+     "text": "$270^\\circ\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{2}\\approx 4.71$ rad。",
+     "textEn": "$270^\\circ\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{2}\\approx 4.71$ rad."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Answer",
+     "text": "转过 $270^\\circ$，即 $\\dfrac{3\\pi}{2}$ rad（约 $4.71$ rad）。",
+     "textEn": "The gear turns through $270^\\circ$, i.e. $\\dfrac{3\\pi}{2}$ rad (about $4.71$ rad)."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "直接按比例求弧度：$\\dfrac{30}{40}\\times 2\\pi=\\dfrac{3\\pi}{2}$，省掉「先化度再化弧度」这一步。",
+     "textEn": "Get the radians straight from the ratio: $\\dfrac{30}{40}\\times 2\\pi=\\dfrac{3\\pi}{2}$, which skips converting to degrees and back."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-06-04",
+   "page": 1,
+   "file": "2025-06-04-p01-1_5.webp",
+   "nq": "notes/q/ch08/2025-06-04-p01-1_5.webp",
+   "topicZh": "弧长求半径",
+   "topicEn": "Radius from arc length",
+   "zh": "一段弧形跑道长 12 m，所对的圆心角是 $81^\\circ$，求这段弧的半径。",
+   "en": "An arc-shaped runway has length 12 m and subtends a central angle of $81^\\circ$. Find the radius of the arc.",
+   "hint": "先把 $81^\\circ$ 换成弧度，再用 $l=r\\theta$ 解 $r$；别直接把度代进公式。",
+   "hintEn": "Convert $81^\\circ$ to radians first, then solve $l=r\\theta$ for $r$; never put degrees into the formula.",
+   "sol": [
+    {
+     "label": "化角",
+     "labelEn": "Convert the angle",
+     "text": "$\\theta=81^\\circ\\times\\dfrac{\\pi}{180}=\\dfrac{9\\pi}{20}$，且 $l=12$。",
+     "textEn": "$\\theta=81^\\circ\\times\\dfrac{\\pi}{180}=\\dfrac{9\\pi}{20}$ and $l=12$."
+    },
+    {
+     "label": "求半径",
+     "labelEn": "Solve for r",
+     "text": "$12=r\\cdot\\dfrac{9\\pi}{20}$，故 $r=\\dfrac{12\\times 20}{9\\pi}=\\dfrac{80}{3\\pi}\\approx 8.49$ m。",
+     "textEn": "$12=r\\cdot\\dfrac{9\\pi}{20}$, so $r=\\dfrac{12\\times 20}{9\\pi}=\\dfrac{80}{3\\pi}\\approx 8.49$ m."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "半径约 $8.49$ m；写数值答案时保留单位和两位小数即可。",
+     "textEn": "The radius is about $8.49$ m; keep the unit and two decimals in the final answer."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-06-04",
+   "page": 1,
+   "file": "2025-06-04-p01-1_6.webp",
+   "nq": "notes/q/ch08/2025-06-04-p01-1_6.webp",
+   "topicZh": "扇形周长反求圆心角",
+   "topicEn": "Angle and area from a perimeter condition",
+   "zh": "已知圆的半径 14 cm，若某扇形的周长恰好是圆的周长的一半，求该扇形的圆心角与面积。",
+   "en": "A circle has radius 14 cm. If the perimeter of a sector equals half the circumference of the circle, find the central angle and the area of the sector.",
+   "hint": "扇形周长是「两条半径 + 弧长」，先由 $2r+l=\\pi r$ 解出 $l$，再回到 $\\theta=\\dfrac{l}{r}$。",
+   "hintEn": "A sector perimeter is \"two radii plus the arc\", so solve $2r+l=\\pi r$ for $l$ first, then use $\\theta=\\dfrac{l}{r}$.",
+   "sol": [
+    {
+     "label": "周长条件",
+     "labelEn": "Perimeter condition",
+     "text": "$2(14)+l=\\dfrac{1}{2}(2\\pi\\cdot 14)$，即 $28+l=14\\pi$，得 $l=14\\pi-28\\approx 15.98$ cm。",
+     "textEn": "$2(14)+l=\\dfrac{1}{2}(2\\pi\\cdot 14)$, i.e. $28+l=14\\pi$, so $l=14\\pi-28\\approx 15.98$ cm."
+    },
+    {
+     "label": "圆心角",
+     "labelEn": "Central angle",
+     "text": "$\\theta=\\dfrac{l}{r}=\\dfrac{14\\pi-28}{14}=\\pi-2\\approx 1.14$ rad，约 $65.4^\\circ$。",
+     "textEn": "$\\theta=\\dfrac{l}{r}=\\dfrac{14\\pi-28}{14}=\\pi-2\\approx 1.14$ rad, about $65.4^\\circ$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$S=\\dfrac{1}{2}rl=\\dfrac{1}{2}(14)(14\\pi-28)=98\\pi-196\\approx 111.86$ cm$^2$。",
+     "textEn": "$S=\\dfrac{1}{2}rl=\\dfrac{1}{2}(14)(14\\pi-28)=98\\pi-196\\approx 111.86$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只写了 $\\theta=1.14$，那是弧度；答案最好把度也标上（约 $65.4^\\circ$），否则读者会以为 $1.14$ 是度。",
+     "textEn": "The scan only writes $\\theta=1.14$, which is in radians; give the degree measure too (about $65.4^\\circ$), otherwise a reader may take $1.14$ for degrees."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-06-04",
+   "page": 2,
+   "file": "2025-06-04-p02-1_7.webp",
+   "nq": "notes/q/ch08/2025-06-04-p02-1_7.webp",
+   "topicZh": "两扇形之差",
+   "topicEn": "Difference of two sectors",
+   "zh": "如图，弧 $AB=6\\pi$ cm，弧 $CD=10\\pi$ cm，$AC=12$ cm，求阴影区域的面积。",
+   "en": "As shown, arc $AB=6\\pi$ cm, arc $CD=10\\pi$ cm and $AC=12$ cm. Find the area of the shaded region.",
+   "hint": "两个扇形共圆心、共圆心角。设内半径 $OA=r$，把两条弧写成 $r\\theta$ 与 $(r+12)\\theta$，两式相减就消掉 $r$。",
+   "hintEn": "The two sectors share the same centre and the same central angle. Let the inner radius be $OA=r$ and write the two arcs as $r\\theta$ and $(r+12)\\theta$; subtracting eliminates $r$.",
+   "sol": [
+    {
+     "label": "设元",
+     "labelEn": "Set up",
+     "text": "设 $OA=r$、圆心角 $\\theta$：$6\\pi=r\\theta$ ①，$10\\pi=(r+12)\\theta$ ②。",
+     "textEn": "Let $OA=r$ and the central angle be $\\theta$: $6\\pi=r\\theta$ (1) and $10\\pi=(r+12)\\theta$ (2)."
+    },
+    {
+     "label": "消元",
+     "labelEn": "Subtract",
+     "text": "② $-$ ①：$4\\pi=12\\theta$，故 $\\theta=\\dfrac{\\pi}{3}$；代回 ① 得 $r=18$，外半径 $OC=30$。",
+     "textEn": "(2) $-$ (1): $4\\pi=12\\theta$, so $\\theta=\\dfrac{\\pi}{3}$; back in (1) gives $r=18$, so $OC=30$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$S=\\dfrac{1}{2}(30)(10\\pi)-\\dfrac{1}{2}(18)(6\\pi)=150\\pi-54\\pi=96\\pi\\approx 301.59$ cm$^2$。",
+     "textEn": "$S=\\dfrac{1}{2}(30)(10\\pi)-\\dfrac{1}{2}(18)(6\\pi)=150\\pi-54\\pi=96\\pi\\approx 301.59$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$AC=12$ 是两条半径之差，不是斜边；两扇形同圆心角，所以面积相减即可，不必先求整块四边形。",
+     "textEn": "$AC=12$ is the difference of the two radii, not a slanted side; since the sectors share the same central angle, subtracting their areas is enough."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-06-04",
+   "page": 2,
+   "file": "2025-06-04-p02-1_8.webp",
+   "nq": "notes/q/ch08/2025-06-04-p02-1_8.webp",
+   "topicZh": "环带面积与周长",
+   "topicEn": "Area and perimeter of an annulus sector",
+   "zh": "如图，$\\angle COD=150^\\circ$，$OC=21$ cm，$BD=14$ cm，求阴影区域的面积与周长。",
+   "en": "As shown, $\\angle COD=150^\\circ$, $OC=21$ cm and $BD=14$ cm. Find the area and the perimeter of the shaded region.",
+   "hint": "先化角为 $\\dfrac{5\\pi}{6}$；内半径 $OB=OC-BD=7$。周长别忘了补两条直边 $BD$ 与 $AC$。",
+   "hintEn": "Convert the angle to $\\dfrac{5\\pi}{6}$; the inner radius is $OB=OC-BD=7$. Do not forget the two straight edges $BD$ and $AC$ in the perimeter.",
+   "sol": [
+    {
+     "label": "化角",
+     "labelEn": "Convert",
+     "text": "$\\theta=150^\\circ\\times\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{6}$，$OB=21-14=7$。",
+     "textEn": "$\\theta=150^\\circ\\times\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{6}$ and $OB=21-14=7$."
+    },
+    {
+     "label": "两条弧",
+     "labelEn": "The two arcs",
+     "text": "$l_{AB}=7\\cdot\\dfrac{5\\pi}{6}=\\dfrac{35\\pi}{6}$，$l_{CD}=21\\cdot\\dfrac{5\\pi}{6}=\\dfrac{35\\pi}{2}$。",
+     "textEn": "$l_{AB}=7\\cdot\\dfrac{5\\pi}{6}=\\dfrac{35\\pi}{6}$ and $l_{CD}=21\\cdot\\dfrac{5\\pi}{6}=\\dfrac{35\\pi}{2}$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$S=\\dfrac{1}{2}(21)^2\\dfrac{5\\pi}{6}-\\dfrac{1}{2}(7)^2\\dfrac{5\\pi}{6}=\\dfrac{5\\pi}{12}(441-49)=\\dfrac{490\\pi}{3}\\approx 513.13$ cm$^2$。",
+     "textEn": "$S=\\dfrac{1}{2}(21)^2\\dfrac{5\\pi}{6}-\\dfrac{1}{2}(7)^2\\dfrac{5\\pi}{6}=\\dfrac{5\\pi}{12}(441-49)=\\dfrac{490\\pi}{3}\\approx 513.13$ cm$^2$."
+    },
+    {
+     "label": "周长",
+     "labelEn": "Perimeter",
+     "text": "$P=14+14+\\dfrac{35\\pi}{6}+\\dfrac{35\\pi}{2}=28+\\dfrac{70\\pi}{3}\\approx 101.30$ cm。",
+     "textEn": "$P=14+14+\\dfrac{35\\pi}{6}+\\dfrac{35\\pi}{2}=28+\\dfrac{70\\pi}{3}\\approx 101.30$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "两条直边都是 $BD=14$（$AC=BD$），不是半径差的两倍；这里最容易多算或少算一条边。",
+     "textEn": "Both straight edges equal $BD=14$ (since $AC=BD$), not twice the difference of radii; this is the step where an edge is most often missed."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-06-04",
+   "page": 2,
+   "file": "2025-06-04-p02-1_9.webp",
+   "nq": "notes/q/ch08/2025-06-04-p02-1_9.webp",
+   "topicZh": "曲边三角形",
+   "topicEn": "A region bounded by an arc centred at B",
+   "zh": "如图，半径 $OB=20$ cm，$C$ 是垂直于 $AB$ 的半径端点，弧 $CD$ 以 $B$ 为圆心。求阴影区域的面积与周长。",
+   "en": "As shown, the radius $OB=20$ cm, $C$ is the end of the radius perpendicular to $AB$, and arc $CD$ is drawn with centre $B$. Find the area and the perimeter of the shaded region.",
+   "hint": "这段弧的圆心是 $B$ 不是 $O$，所以阴影是「曲边三角形 $OCD$」：先由 $BC=20\\sqrt{2}$ 定出 $D$，再用扇形 $CBD$ 减三角形 $CBO$。",
+   "hintEn": "The arc is centred at $B$, not at $O$, so the shaded region is the curved triangle $OCD$: locate $D$ from $BC=20\\sqrt{2}$, then take sector $CBD$ minus triangle $CBO$.",
+   "sol": [
+    {
+     "label": "定位 D",
+     "labelEn": "Locate D",
+     "text": "$OC\\perp AB$ 且 $OC=OB=20$，故 $BC=20\\sqrt{2}$、$\\angle CBO=45^\\circ$。$D$ 是弧与 $AB$ 的交点，$BD=BC=20\\sqrt{2}$，于是 $OD=20\\sqrt{2}-20\\approx 8.28$。",
+     "textEn": "Since $OC\\perp AB$ and $OC=OB=20$, we get $BC=20\\sqrt{2}$ and $\\angle CBO=45^\\circ$. $D$ lies on $AB$ with $BD=BC=20\\sqrt{2}$, so $OD=20\\sqrt{2}-20\\approx 8.28$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$S=S_{\\text{扇形}CBD}-S_{\\triangle CBO}=\\dfrac{1}{2}(20\\sqrt{2})^2\\cdot\\dfrac{\\pi}{4}-\\dfrac{1}{2}(20)(20)=100\\pi-200\\approx 114.16$ cm$^2$。",
+     "textEn": "$S=S_{\\text{sector }CBD}-S_{\\triangle CBO}=\\dfrac{1}{2}(20\\sqrt{2})^2\\cdot\\dfrac{\\pi}{4}-\\dfrac{1}{2}(20)(20)=100\\pi-200\\approx 114.16$ cm$^2$."
+    },
+    {
+     "label": "周长",
+     "labelEn": "Perimeter",
+     "text": "$P=OC+OD+\\text{弧}CD=20+8.28+20\\sqrt{2}\\cdot\\dfrac{\\pi}{4}\\approx 20+8.28+22.21=50.50$ cm。",
+     "textEn": "$P=OC+OD+\\text{arc }CD=20+8.28+20\\sqrt{2}\\cdot\\dfrac{\\pi}{4}\\approx 20+8.28+22.21=50.50$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "别把它当以 $O$ 为圆心的弓形：弧 $CD$ 的圆心在 $B$，扇形的半径是 $BC=20\\sqrt{2}$，圆心角是 $\\angle CBD=45^\\circ$。",
+     "textEn": "Do not treat it as a segment of a circle centred at $O$: arc $CD$ has centre $B$, so the sector radius is $BC=20\\sqrt{2}$ and its angle is $\\angle CBD=45^\\circ$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-06-04",
+   "page": 3,
+   "file": "2025-06-04-p03-2_1.webp",
+   "nq": "notes/q/ch08/2025-06-04-p03-2_1.webp",
+   "topicZh": "月牙面积",
+   "topicEn": "Lune area",
+   "zh": "如图，半径 $OB=5$ cm，求阴影区域的面积。",
+   "en": "As shown, the radius $OB=5$ cm. Find the area of the shaded region.",
+   "hint": "阴影是一块月牙：用四分之一圆 $AOC$ 减去曲边三角形 $OCD$，后者由扇形 $CBD$ 减三角形 $CBO$ 得到。",
+   "hintEn": "The shaded part is a lune: take quarter circle $AOC$ minus the curved triangle $OCD$, and get the latter from sector $CBD$ minus triangle $CBO$.",
+   "sol": [
+    {
+     "label": "准备",
+     "labelEn": "Preliminary",
+     "text": "$BC=\\sqrt{5^2+5^2}=5\\sqrt{2}$，$\\angle CBD=45^\\circ=\\dfrac{\\pi}{4}$。",
+     "textEn": "$BC=\\sqrt{5^2+5^2}=5\\sqrt{2}$ and $\\angle CBD=45^\\circ=\\dfrac{\\pi}{4}$."
+    },
+    {
+     "label": "曲边三角形",
+     "labelEn": "Curved triangle",
+     "text": "$S_{OCD}=\\dfrac{1}{2}(5\\sqrt{2})^2\\cdot\\dfrac{\\pi}{4}-\\dfrac{1}{2}(5)(5)=\\dfrac{25\\pi}{4}-\\dfrac{25}{2}$。",
+     "textEn": "$S_{OCD}=\\dfrac{1}{2}(5\\sqrt{2})^2\\cdot\\dfrac{\\pi}{4}-\\dfrac{1}{2}(5)(5)=\\dfrac{25\\pi}{4}-\\dfrac{25}{2}$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$S=\\dfrac{1}{4}\\pi(5)^2-\\left(\\dfrac{25\\pi}{4}-\\dfrac{25}{2}\\right)=\\dfrac{25}{2}=12.5$ cm$^2$。",
+     "textEn": "$S=\\dfrac{1}{4}\\pi(5)^2-\\left(\\dfrac{25\\pi}{4}-\\dfrac{25}{2}\\right)=\\dfrac{25}{2}=12.5$ cm$^2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "这是希波克拉底月牙：月牙面积恒等于三角形 $AOC$ 的面积。$\\dfrac{1}{2}\\cdot 5\\cdot 5=12.5$，$\\pi$ 全部抵消，一个扇形都不用算。",
+     "textEn": "This is a lune of Hippocrates: its area always equals that of triangle $AOC$. Here $\\dfrac{1}{2}\\cdot 5\\cdot 5=12.5$, with $\\pi$ cancelling completely, so no sector needs to be computed."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-06-04",
+   "page": 3,
+   "file": "2025-06-04-p03-2_2.webp",
+   "nq": "notes/q/ch08/2025-06-04-p03-2_2.webp",
+   "topicZh": "正方形内四片花瓣",
+   "topicEn": "Four petals inside a square",
+   "zh": "如图，正方形 $ABCD$ 的边长为 $a$，求阴影（四片花瓣）的面积。",
+   "en": "As shown, the square $ABCD$ has side $a$. Find the area of the shaded four petals.",
+   "hint": "一片花瓣是两段弓形拼起来的。先算以边中点为圆心、$\\dfrac{a}{2}$ 为半径的四分之一圆，减去一个等腰直角三角形。",
+   "hintEn": "One petal is two circular segments joined together. Start from a quarter circle of radius $\\dfrac{a}{2}$ centred at the midpoint of a side, minus an isosceles right triangle.",
+   "sol": [
+    {
+     "label": "一段弓形",
+     "labelEn": "One segment",
+     "text": "$\\dfrac{1}{2}\\left(\\dfrac{a}{2}\\right)^2\\dfrac{\\pi}{2}-\\dfrac{1}{2}\\left(\\dfrac{a}{2}\\right)\\left(\\dfrac{a}{2}\\right)=\\dfrac{a^2\\pi}{16}-\\dfrac{a^2}{8}$。",
+     "textEn": "$\\dfrac{1}{2}\\left(\\dfrac{a}{2}\\right)^2\\dfrac{\\pi}{2}-\\dfrac{1}{2}\\left(\\dfrac{a}{2}\\right)\\left(\\dfrac{a}{2}\\right)=\\dfrac{a^2\\pi}{16}-\\dfrac{a^2}{8}$."
+    },
+    {
+     "label": "合计",
+     "labelEn": "Total",
+     "text": "一片花瓣两段弓形，四片共 8 段：$S=8\\left(\\dfrac{a^2\\pi}{16}-\\dfrac{a^2}{8}\\right)=\\dfrac{a^2\\pi}{2}-a^2$。",
+     "textEn": "Each petal holds two segments, so the four petals hold 8: $S=8\\left(\\dfrac{a^2\\pi}{16}-\\dfrac{a^2}{8}\\right)=\\dfrac{a^2\\pi}{2}-a^2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "四条边上的半圆（直径 $a$）面积和为 $\\dfrac{\\pi a^2}{2}$。花瓣里的点被两个半圆各盖一次，正方形其余部分只被盖一次，所以「半圆和 $-$ 正方形」正好是花瓣：$\\dfrac{\\pi a^2}{2}-a^2$。",
+     "textEn": "The four semicircles on the sides (diameter $a$) add up to $\\dfrac{\\pi a^2}{2}$. A point inside a petal is covered twice, every other point of the square once, so \"semicircles minus square\" is exactly the petals: $\\dfrac{\\pi a^2}{2}-a^2$."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-06-04",
+   "page": 3,
+   "file": "2025-06-04-p03-2_3.webp",
+   "nq": "notes/q/ch08/2025-06-04-p03-2_3.webp",
+   "topicZh": "希波克拉底月牙",
+   "topicEn": "Hippocrates lunes",
+   "zh": "以直角三角形 $ABC$ 的三边为直径各作半圆（$\\angle C=90^\\circ$，直角边为 $a$、$b$，斜边为 $c$），求证两块月牙（阴影）的面积之和等于三角形 $ABC$ 的面积。",
+   "en": "Semicircles are drawn on the three sides of the right triangle $ABC$ ($\\angle C=90^\\circ$, legs $a$ and $b$, hypotenuse $c$). Prove that the two shaded lunes together have the same area as triangle $ABC$.",
+   "hint": "把三块半圆与三角形的面积按「被盖几次」相加减，最后用 $a^2+b^2=c^2$ 把 $\\pi$ 消掉。",
+   "hintEn": "Add and subtract the three semicircles and the triangle by counting how many times each part is covered, and let $a^2+b^2=c^2$ kill the $\\pi$.",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$\\dfrac{1}{2}\\pi\\left(\\dfrac{b}{2}\\right)^2+\\dfrac{1}{2}\\pi\\left(\\dfrac{a}{2}\\right)^2+\\dfrac{1}{2}ab-\\dfrac{1}{2}\\pi\\left(\\dfrac{c}{2}\\right)^2$。",
+     "textEn": "$\\dfrac{1}{2}\\pi\\left(\\dfrac{b}{2}\\right)^2+\\dfrac{1}{2}\\pi\\left(\\dfrac{a}{2}\\right)^2+\\dfrac{1}{2}ab-\\dfrac{1}{2}\\pi\\left(\\dfrac{c}{2}\\right)^2$."
+    },
+    {
+     "label": "整理",
+     "labelEn": "Simplify",
+     "text": "$=\\dfrac{1}{2}\\left[\\dfrac{\\pi}{4}(b^2+a^2-c^2)+ab\\right]$，而由勾股定理 $b^2+a^2-c^2=0$。",
+     "textEn": "$=\\dfrac{1}{2}\\left[\\dfrac{\\pi}{4}(b^2+a^2-c^2)+ab\\right]$, and $b^2+a^2-c^2=0$ by Pythagoras."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$S_{\\text{月牙}}=\\dfrac{1}{2}ab=S_{\\triangle ABC}$。月牙的面积与 $\\pi$ 无关，正好是直角三角形的面积。",
+     "textEn": "$S_{\\text{lunes}}=\\dfrac{1}{2}ab=S_{\\triangle ABC}$. The lunes do not involve $\\pi$ at all; they equal the area of the right triangle."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-06-04",
+   "page": 4,
+   "file": "2025-06-04-p04-2_4.webp",
+   "nq": "notes/q/ch08/2025-06-04-p04-2_4.webp",
+   "topicZh": "梯形减两扇形",
+   "topicEn": "Trapezium minus two sectors",
+   "zh": "如图，两圆外切于 $P$，半径分别为 $AD=4$ cm、$BC=9$ cm，$DC$ 是外公切线，$\\angle ABC=2x$。求证阴影区域的面积为 $(78-65x-8\\pi)$ cm$^2$。",
+   "en": "As shown, two circles touch externally at $P$, with radii $AD=4$ cm and $BC=9$ cm. $DC$ is a common external tangent and $\\angle ABC=2x$. Prove that the shaded region has area $(78-65x-8\\pi)$ cm$^2$.",
+   "hint": "阴影 $=$ 梯形 $ABCD$ 减两个扇形。梯形的高用勾股求：$AB=4+9=13$，水平差 $9-4=5$。",
+   "hintEn": "Shaded $=$ trapezium $ABCD$ minus two sectors. Get the height by Pythagoras: $AB=4+9=13$ and the horizontal difference is $9-4=5$.",
+   "sol": [
+    {
+     "label": "梯形",
+     "labelEn": "Trapezium",
+     "text": "$AE=\\sqrt{13^2-5^2}=12$，故 $S_{ABCD}=\\dfrac{1}{2}(4+9)(12)=78$。",
+     "textEn": "$AE=\\sqrt{13^2-5^2}=12$, so $S_{ABCD}=\\dfrac{1}{2}(4+9)(12)=78$."
+    },
+    {
+     "label": "两扇形",
+     "labelEn": "Two sectors",
+     "text": "$AD\\parallel BC$ 且同旁，$\\angle DAP=\\pi-2x$；$S_A=\\dfrac{1}{2}(4)^2(\\pi-2x)=8\\pi-16x$，$S_B=\\dfrac{1}{2}(9)^2(2x)=81x$。",
+     "textEn": "With $AD\\parallel BC$ on the same side, $\\angle DAP=\\pi-2x$; so $S_A=\\dfrac{1}{2}(4)^2(\\pi-2x)=8\\pi-16x$ and $S_B=\\dfrac{1}{2}(9)^2(2x)=81x$."
+    },
+    {
+     "label": "相减",
+     "labelEn": "Subtract",
+     "text": "$S=78-(8\\pi-16x)-81x=78-8\\pi-65x$ cm$^2$，与题目给的 $78-65x-8\\pi$ 同值。",
+     "textEn": "$S=78-(8\\pi-16x)-81x=78-8\\pi-65x$ cm$^2$, the same as the stated $78-65x-8\\pi$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "梯形的高是「外公切线与两半径围成的直角梯形」的高，等于 $\\sqrt{AB^2-(9-4)^2}$；$16x$ 这一步的符号最容易漏。",
+     "textEn": "The height is that of the right trapezium formed by the tangent and the two radii, $\\sqrt{AB^2-(9-4)^2}$; the sign of $16x$ is the easiest step to get wrong."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-06-04",
+   "page": 4,
+   "file": "2025-06-04-p04-2_5.webp",
+   "nq": "notes/q/ch08/2025-06-04-p04-2_5.webp",
+   "topicZh": "同心圆弓形",
+   "topicEn": "Segment between two concentric circles",
+   "zh": "如图，两同心圆半径分别为 $r$ cm 与 10 cm，$ABC$ 与小圆相切，已知 $\\angle AOC=120^\\circ$。求 (a) $r$；(b) 阴影区域的面积；(c) 阴影区域的周长。",
+   "en": "As shown, two concentric circles have radii $r$ cm and 10 cm, $ABC$ touches the smaller circle, and $\\angle AOC=120^\\circ$. Find (a) $r$; (b) the area of the shaded region; (c) its perimeter.",
+   "hint": "切点处半径垂直于切线，所以 $O$ 到弦 $AC$ 的距离就是 $r$，而 $\\angle AOD=60^\\circ$ 可以直接用余弦。",
+   "hintEn": "The radius to the point of contact is perpendicular to the tangent, so the distance from $O$ to chord $AC$ is exactly $r$, and $\\angle AOD=60^\\circ$ can go straight into a cosine.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\cos 60^\\circ=\\dfrac{r}{10}$，故 $r=10\\times\\dfrac{1}{2}=5$ cm。",
+     "textEn": "$\\cos 60^\\circ=\\dfrac{r}{10}$, so $r=10\\times\\dfrac{1}{2}=5$ cm."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$AC=2\\sqrt{10^2-5^2}=17.32$；$S=\\dfrac{1}{2}(10)^2\\dfrac{2\\pi}{3}-\\dfrac{1}{2}(17.32)(5)=104.72-43.30\\approx 61.42$ cm$^2$。",
+     "textEn": "$AC=2\\sqrt{10^2-5^2}=17.32$; $S=\\dfrac{1}{2}(10)^2\\dfrac{2\\pi}{3}-\\dfrac{1}{2}(17.32)(5)=104.72-43.30\\approx 61.42$ cm$^2$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$P=AC+\\text{弧}AC=17.32+10\\cdot\\dfrac{2\\pi}{3}=17.32+20.94\\approx 38.26$ cm。",
+     "textEn": "$P=AC+\\text{arc }AC=17.32+10\\cdot\\dfrac{2\\pi}{3}=17.32+20.94\\approx 38.26$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "三角形 $AOC$ 的高就是切点距离 $r=5$，不必另外作垂线；$\\angle AOC=120^\\circ$ 是优弧对应的角，扇形要取 $\\dfrac{2\\pi}{3}$。",
+     "textEn": "The height of triangle $AOC$ is just the distance to the contact point, $r=5$, so no extra perpendicular is needed; the sector uses $\\dfrac{2\\pi}{3}$ because $\\angle AOC=120^\\circ$."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-06-04",
+   "page": 4,
+   "file": "2025-06-04-p04-2_6.webp",
+   "nq": "notes/q/ch08/2025-06-04-p04-2_6.webp",
+   "topicZh": "半圆与四分之一圆",
+   "topicEn": "Semicircle with a quarter circle",
+   "zh": "如图，$AEB$ 是以 $O$ 为圆心的半圆，$DCE$ 是以 $C$ 为圆心、$EC=5$ cm 的四分之一圆，$EO=10$ cm，取 $\\pi=3.142$。求 (a) $\\angle EOB$ 的弧度值；(b) 整个图形的周长；(c) 阴影区域的面积。",
+   "en": "As shown, $AEB$ is a semicircle centred at $O$, $DCE$ is a quarter circle centred at $C$ with $EC=5$ cm, and $EO=10$ cm (take $\\pi=3.142$). Find (a) $\\angle EOB$ in radians; (b) the perimeter of the whole diagram; (c) the area of the shaded region.",
+   "hint": "$CE=5$、$EO=10$ 且 $\\angle ECO=90^\\circ$，所以 $\\angle EOC=30^\\circ$，$\\angle EOB=180^\\circ-30^\\circ$。周长沿外轮廓一段一段加。",
+   "hintEn": "With $CE=5$, $EO=10$ and $\\angle ECO=90^\\circ$, we get $\\angle EOC=30^\\circ$, hence $\\angle EOB=180^\\circ-30^\\circ$. Walk the outer boundary piece by piece for the perimeter.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sin\\angle EOC=\\dfrac{5}{10}$，$\\angle EOC=30^\\circ=\\dfrac{\\pi}{6}$；$\\angle EOB=180^\\circ-30^\\circ=150^\\circ=\\dfrac{5\\pi}{6}$。",
+     "textEn": "$\\sin\\angle EOC=\\dfrac{5}{10}$, so $\\angle EOC=30^\\circ=\\dfrac{\\pi}{6}$; then $\\angle EOB=180^\\circ-30^\\circ=150^\\circ=\\dfrac{5\\pi}{6}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "弧 $DE=5\\cdot\\dfrac{\\pi}{2}\\approx 7.85$，弧 $EB=10\\cdot\\dfrac{5\\pi}{6}=\\dfrac{25\\pi}{3}\\approx 26.18$，$DC=5$，$CO=\\sqrt{75}\\approx 8.66$，$OB=10$，合计约 $57.69$ cm。",
+     "textEn": "arc $DE=5\\cdot\\dfrac{\\pi}{2}\\approx 7.85$, arc $EB=10\\cdot\\dfrac{5\\pi}{6}=\\dfrac{25\\pi}{3}\\approx 26.18$, $DC=5$, $CO=\\sqrt{75}\\approx 8.66$, $OB=10$, giving about $57.69$ cm."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$S_{AOE}=\\dfrac{1}{2}(10)^2\\dfrac{\\pi}{6}\\approx 26.18$；$S_{ACE}=26.18-\\dfrac{1}{2}(\\sqrt{75})(5)\\approx 26.18-21.65=4.53$；$S_{\\text{阴影}}=\\dfrac{1}{4}(3.142)(25)-4.53\\approx 19.64-4.53\\approx 15.11$ cm$^2$。",
+     "textEn": "$S_{AOE}=\\dfrac{1}{2}(10)^2\\dfrac{\\pi}{6}\\approx 26.18$; $S_{ACE}=26.18-\\dfrac{1}{2}(\\sqrt{75})(5)\\approx 26.18-21.65=4.53$; $S_{\\text{shaded}}=\\dfrac{1}{4}(3.142)(25)-4.53\\approx 19.64-4.53\\approx 15.11$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "阴影这一条等价于「三角形 $AED$ + 弓形 $DE$ $-$ 弓形 $AE$」，用两个弓形去凑比直接找边界省事；另外 $C$ 在 $AB$ 上，所以 $\\angle AOE=30^\\circ$。",
+     "textEn": "The shaded strip equals \"triangle $AED$ + segment $DE$ $-$ segment $AE$\", which is easier than tracing its boundary directly; note $C$ lies on $AB$, so $\\angle AOE=30^\\circ$."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-06-04",
+   "page": 5,
+   "file": "2025-06-04-p05-2_7.webp",
+   "nq": "notes/q/ch08/2025-06-04-p05-2_7.webp",
+   "topicZh": "两圆交弦的圆心角",
+   "topicEn": "Central angles of a common chord",
+   "zh": "如图，两圆半径分别为 8 cm 与 5 cm，$C$、$D$ 是它们的圆心，$CD=5$ cm，$A$、$B$ 是两圆的交点。求 (a) $\\angle ACB$、$\\angle ADB$；(b) 阴影区域的周长。",
+   "en": "As shown, two circles of radii 8 cm and 5 cm have centres $C$ and $D$ with $CD=5$ cm; they meet at $A$ and $B$. Find (a) $\\angle ACB$ and $\\angle ADB$; (b) the perimeter of the shaded region.",
+   "hint": "设 $E$ 是 $AB$ 的中点、$CE=x$，则 $DE=x-5$。同一条半弦 $AE$ 用两次勾股（半径 8 与 5），解出 $x$ 再求角。",
+   "hintEn": "Let $E$ be the midpoint of $AB$ and $CE=x$, so $DE=x-5$. Write the same half-chord $AE$ by Pythagoras twice (radii 8 and 5), solve for $x$, then get the angles.",
+   "sol": [
+    {
+     "label": "求半弦",
+     "labelEn": "Half-chord",
+     "text": "设 $CE=x$，则 $AE^2=64-x^2$；又 $DE=x-5$，$AE^2=25-(x-5)^2=10x-x^2$。故 $64-x^2=10x-x^2$，$x=6.4$，$DE=1.4$，$AE=\\sqrt{64-6.4^2}=4.8$。",
+     "textEn": "With $CE=x$, $AE^2=64-x^2$; also $DE=x-5$, so $AE^2=25-(x-5)^2=10x-x^2$. Hence $64-x^2=10x-x^2$, giving $x=6.4$, $DE=1.4$ and $AE=\\sqrt{64-6.4^2}=4.8$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\cos\\dfrac{\\angle ACB}{2}=\\dfrac{6.4}{8}=0.8$，$\\angle ACB=2\\times 36.87^\\circ=73.74^\\circ$；$\\cos\\dfrac{\\angle ADB}{2}=\\dfrac{1.4}{5}=0.28$，$\\angle ADB=2\\times 73.74^\\circ=147.48^\\circ$。",
+     "textEn": "$\\cos\\dfrac{\\angle ACB}{2}=\\dfrac{6.4}{8}=0.8$, so $\\angle ACB=2\\times 36.87^\\circ=73.74^\\circ$; $\\cos\\dfrac{\\angle ADB}{2}=\\dfrac{1.4}{5}=0.28$, so $\\angle ADB=2\\times 73.74^\\circ=147.48^\\circ$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "弧 $AFB$（小圆）$=5\\times 147.48^\\circ\\times\\dfrac{\\pi}{180}\\approx 12.87$ cm；弧 $AGB$（大圆）$=8\\times 73.74^\\circ\\times\\dfrac{\\pi}{180}\\approx 10.30$ cm；周长 $\\approx 23.17$ cm。",
+     "textEn": "arc $AFB$ (small circle) $=5\\times 147.48^\\circ\\times\\dfrac{\\pi}{180}\\approx 12.87$ cm; arc $AGB$ (large circle) $=8\\times 73.74^\\circ\\times\\dfrac{\\pi}{180}\\approx 10.30$ cm; perimeter $\\approx 23.17$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "两个圆心角各自要配自己的半径：小圆弧配 5、大圆弧配 8，一旦互换，答案就会差出一大截。原稿写的 $EC=8\\div 2=4$ 只是笔误，$CE$ 实际是 $6.4$。",
+     "textEn": "Each central angle must be paired with its own radius: 5 for the small arc and 8 for the large one; swapping them changes the answer sharply. The line $EC=8\\div 2=4$ on the scan is only a slip; $CE$ is actually $6.4$."
+    }
+   ]
   }
  ],
  "15": [
