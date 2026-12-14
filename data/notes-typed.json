@@ -4237,33 +4237,6 @@
    ]
   },
   {
-   "no": "1.4",
-   "date": "2025-02-26",
-   "page": 6,
-   "file": "2025-02-26-p06-1_4.webp",
-   "nq": "notes/q/ch02/2025-02-26-p06-1_4.webp",
-   "topicZh": "整除条件求 k",
-   "topicEn": "Exact divisibility gives k",
-   "zh": "已知 $f(x)=2x^4+x^3+2x^2-x+k$ 能被 $x-1$ 整除，求 $k$ 的值。",
-   "en": "Given that $f(x)=2x^4+x^3+2x^2-x+k$ is exactly divisible by $x-1$, find the value of $k$.",
-   "hint": "「整除」就是余式为 $0$，而除以 $x-1$ 的余式是 $f(1)$，故令 $f(1)=0$。这是因式定理（factor theorem），与余式定理是同一件事的两种说法。",
-   "hintEn": "\"Exactly divisible\" means remainder $0$; dividing by $x-1$ leaves $f(1)$, so set $f(1)=0$. That is the factor theorem, the same fact as the remainder theorem.",
-   "sol": [
-    {
-     "label": "因式定理",
-     "labelEn": "Factor theorem",
-     "text": "$f(1)=2(1)^4+(1)^3+2(1)^2-(1)+k=3+k$。",
-     "textEn": "$f(1)=2(1)^4+(1)^3+2(1)^2-(1)+k=3+k$."
-    },
-    {
-     "label": "答案",
-     "labelEn": "Answer",
-     "text": "$3+k=0\\Rightarrow\\boxed{k=-4}$。",
-     "textEn": "$3+k=0\\Rightarrow\\boxed{k=-4}$."
-    }
-   ]
-  },
-  {
    "no": "1.2",
    "date": "2025-02-26",
    "page": 6,
@@ -4293,6 +4266,33 @@
      "labelEn": "Answer",
      "text": "$\\boxed{f(-1)=-14}$。",
      "textEn": "$\\boxed{f(-1)=-14}$."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-02-26",
+   "page": 6,
+   "file": "2025-02-26-p06-1_4.webp",
+   "nq": "notes/q/ch02/2025-02-26-p06-1_4.webp",
+   "topicZh": "整除条件求 k",
+   "topicEn": "Exact divisibility gives k",
+   "zh": "已知 $f(x)=2x^4+x^3+2x^2-x+k$ 能被 $x-1$ 整除，求 $k$ 的值。",
+   "en": "Given that $f(x)=2x^4+x^3+2x^2-x+k$ is exactly divisible by $x-1$, find the value of $k$.",
+   "hint": "「整除」就是余式为 $0$，而除以 $x-1$ 的余式是 $f(1)$，故令 $f(1)=0$。这是因式定理（factor theorem），与余式定理是同一件事的两种说法。",
+   "hintEn": "\"Exactly divisible\" means remainder $0$; dividing by $x-1$ leaves $f(1)$, so set $f(1)=0$. That is the factor theorem, the same fact as the remainder theorem.",
+   "sol": [
+    {
+     "label": "因式定理",
+     "labelEn": "Factor theorem",
+     "text": "$f(1)=2(1)^4+(1)^3+2(1)^2-(1)+k=3+k$。",
+     "textEn": "$f(1)=2(1)^4+(1)^3+2(1)^2-(1)+k=3+k$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$3+k=0\\Rightarrow\\boxed{k=-4}$。",
+     "textEn": "$3+k=0\\Rightarrow\\boxed{k=-4}$."
     }
    ]
   },
@@ -4930,39 +4930,6 @@
    ]
   },
   {
-   "no": "1.7",
-   "date": "2025-03-12",
-   "page": 4,
-   "file": "2025-03-12-p04-1_7.webp",
-   "nq": "notes/q/ch03/2025-03-12-p04-1_7.webp",
-   "topicZh": "被二次式整除",
-   "topicEn": "Divisible by a quadratic",
-   "zh": "已知 $f(x)=x^3+3x^2+ax+2$、$g(x)=x^2+bx+1$，若 $f(x)$ 能被 $g(x)$ 整除，求 $a$、$b$ 的关系（并给出取值）。",
-   "en": "Given $f(x)=x^3+3x^2+ax+2$ and $g(x)=x^2+bx+1$, if $f(x)$ is divisible by $g(x)$ exactly, find the relation between $a$ and $b$.",
-   "hint": "长除之后令余式为 $0$：常数项先给 $b$，再回代得 $a$。",
-   "hintEn": "Divide and set the remainder to zero: the constant part fixes $b$, then back-substitute for $a$.",
-   "sol": [
-    {
-     "label": "长除",
-     "labelEn": "Divide",
-     "text": "商 $x+(3-b)$，余式 $\\big[(a-1-3b+b^2)x+(b-1)\\big]$。",
-     "textEn": "Quotient $x+(3-b)$, remainder $\\big[(a-1-3b+b^2)x+(b-1)\\big]$."
-    },
-    {
-     "label": "余式为 $0$",
-     "labelEn": "Remainder zero",
-     "text": "$b-1=0\\Rightarrow b=1$；代回 $a-1-3+1=0\\Rightarrow a=3$。",
-     "textEn": "$b-1=0\\Rightarrow b=1$; back-substitute $a-1-3+1=0\\Rightarrow a=3$."
-    },
-    {
-     "label": "答案",
-     "labelEn": "Answer",
-     "text": "$\\boxed{a=3,\\ b=1}$，此时 $f(x)=(x^2+x+1)(x+2)$。",
-     "textEn": "$\\boxed{a=3,\\ b=1}$, and then $f(x)=(x^2+x+1)(x+2)$."
-    }
-   ]
-  },
-  {
    "no": "•1.1",
    "date": "2025-03-12",
    "page": 4,
@@ -5031,6 +4998,39 @@
      "labelEn": "Answer",
      "text": "$p-1=-\\tfrac34-p\\Rightarrow 2p=\\tfrac14\\Rightarrow \\boxed{p=\\tfrac18}$。",
      "textEn": "$p-1=-\\tfrac34-p\\Rightarrow 2p=\\tfrac14\\Rightarrow \\boxed{p=\\tfrac18}$."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-03-12",
+   "page": 4,
+   "file": "2025-03-12-p04-1_7.webp",
+   "nq": "notes/q/ch03/2025-03-12-p04-1_7.webp",
+   "topicZh": "被二次式整除",
+   "topicEn": "Divisible by a quadratic",
+   "zh": "已知 $f(x)=x^3+3x^2+ax+2$、$g(x)=x^2+bx+1$，若 $f(x)$ 能被 $g(x)$ 整除，求 $a$、$b$ 的关系（并给出取值）。",
+   "en": "Given $f(x)=x^3+3x^2+ax+2$ and $g(x)=x^2+bx+1$, if $f(x)$ is divisible by $g(x)$ exactly, find the relation between $a$ and $b$.",
+   "hint": "长除之后令余式为 $0$：常数项先给 $b$，再回代得 $a$。",
+   "hintEn": "Divide and set the remainder to zero: the constant part fixes $b$, then back-substitute for $a$.",
+   "sol": [
+    {
+     "label": "长除",
+     "labelEn": "Divide",
+     "text": "商 $x+(3-b)$，余式 $\\big[(a-1-3b+b^2)x+(b-1)\\big]$。",
+     "textEn": "Quotient $x+(3-b)$, remainder $\\big[(a-1-3b+b^2)x+(b-1)\\big]$."
+    },
+    {
+     "label": "余式为 $0$",
+     "labelEn": "Remainder zero",
+     "text": "$b-1=0\\Rightarrow b=1$；代回 $a-1-3+1=0\\Rightarrow a=3$。",
+     "textEn": "$b-1=0\\Rightarrow b=1$; back-substitute $a-1-3+1=0\\Rightarrow a=3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{a=3,\\ b=1}$，此时 $f(x)=(x^2+x+1)(x+2)$。",
+     "textEn": "$\\boxed{a=3,\\ b=1}$, and then $f(x)=(x^2+x+1)(x+2)$."
     }
    ]
   },
@@ -5906,6 +5906,52 @@
      "textEn": "$a+b+c=5+3+1=\\boxed{9}$."
     }
    ]
+  },
+  {
+   "no": "8",
+   "date": "2025-03-19",
+   "page": 5,
+   "file": "2025-03-19-p05-8.webp",
+   "topicZh": "选择题 · 已知因式求系数",
+   "topicEn": "MCQ · factor given, coefficient wanted",
+   "zh": "若 $x^{2}-3x+1$ 是 $2x^{4}+ax^{3}+9x^{2}+bx-2$ 的因式，求 $a$ 的值。",
+   "en": "If $x^{2}-3x+1$ is a factor of $2x^{4}+ax^{3}+9x^{2}+bx-2$, find the value of $a$.",
+   "hint": "被除式是四次、除式是二次，商一定是二次；商的首项和常数项都被两端的 $2x^{4}$、$-2$ 预先定死了。",
+   "hintEn": "A quartic divided by a quadratic leaves a quadratic quotient, and both its leading term and its constant term are forced by $2x^{4}$ and $-2$.",
+   "sol": [
+    {
+     "label": "设商",
+     "labelEn": "Set up the quotient",
+     "text": "商为二次式 $2x^{2}+kx-2$（首项 $2x^{4}\\div x^{2}=2x^{2}$，常数项 $(-2)\\div 1=-2$），于是 $2x^{4}+ax^{3}+9x^{2}+bx-2\\equiv(x^{2}-3x+1)(2x^{2}+kx-2)$。",
+     "textEn": "The quotient is quadratic: $2x^{2}+kx-2$ (leading term $2x^{4}\\div x^{2}=2x^{2}$, constant $(-2)\\div 1=-2$), so $2x^{4}+ax^{3}+9x^{2}+bx-2\\equiv(x^{2}-3x+1)(2x^{2}+kx-2)$."
+    },
+    {
+     "label": "展开比对",
+     "labelEn": "Expand and compare",
+     "text": "展开得 $2x^{4}+(k-6)x^{3}-3kx^{2}+(k+6)x-2$，比对 $x^{2}$ 项：$-3k=9$，故 $k=-3$。",
+     "textEn": "Expanding gives $2x^{4}+(k-6)x^{3}-3kx^{2}+(k+6)x-2$; comparing $x^{2}$ gives $-3k=9$, so $k=-3$."
+    },
+    {
+     "label": "求 a",
+     "labelEn": "Find $a$",
+     "text": "$a=k-6=-9$，选 $\\boxed{\\text{A}}$。顺带 $b=k+6=3$，与题中 $bx$ 相容。",
+     "textEn": "$a=k-6=-9$, so $\\boxed{\\text{A}}$. Incidentally $b=k+6=3$, consistent with $bx$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不必展开四次式：$x^{2}-3x+1=0$ 的根满足 $x^{2}=3x-1$，逐次降次得 $x^{3}=8x-3$、$x^{4}=21x-8$。代入原式整理成一次式：$(42+8a+b+27)x-(16+3a+9+2)=0$。两式恒为 $0$，由常数项立即得 $27+3a=0$，$a=-9$；再一次项得 $b=3$。降次法把四次的问题压成一条一次方程，长除法可以完全省掉。",
+     "textEn": "Skip expanding the quartic: a root of $x^{2}-3x+1=0$ satisfies $x^{2}=3x-1$, hence $x^{3}=8x-3$ and $x^{4}=21x-8$. Substituting leaves a linear expression $(42+8a+b+27)x-(16+3a+9+2)=0$ that must vanish identically. The constant part gives $27+3a=0$ at once, so $a=-9$; the $x$-coefficient gives $b=3$. Reducing the degree turns a quartic problem into one linear equation — no long division at all."
+    }
+   ],
+   "opts": [
+    "$-9$",
+    "$-6$",
+    "$6$",
+    "$9$"
+   ],
+   "ans": "A",
+   "nq": "notes/q/ch03/2025-03-19-p05-8.webp"
   }
  ],
  "6": [
@@ -9694,6 +9740,353 @@
      "labelEn": "Answer",
      "text": "$=1-0.7=\\boxed{0.3}$。",
      "textEn": "$=1-0.7=\\boxed{0.3}$."
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "no": "1.1",
+   "date": "2025-03-26",
+   "page": 1,
+   "file": "2025-03-26-p01-1_1.webp",
+   "topicZh": "根式化简（奇次与偶次）",
+   "topicEn": "Simplifying surds (odd vs even roots)",
+   "zh": "化简下列各式：(a) $\\sqrt[3]{(-3)^{3}}$；(b) $\\sqrt{x^{4}}$；(c) $\\sqrt{a^{2}}$；(d) $\\sqrt{x^{2}-6x+9}$，$x\\le 3$；(e) $\\sqrt[4]{(a-2)^{4}}+\\sqrt[6]{(a-3)^{6}}$，$2\\le a\\le 3$；(f) $\\sqrt[3]{(1-x)^{3}}+\\sqrt[7]{(1+x)^{7}}$。",
+   "en": "Simplify: (a) $\\sqrt[3]{(-3)^{3}}$; (b) $\\sqrt{x^{4}}$; (c) $\\sqrt{a^{2}}$; (d) $\\sqrt{x^{2}-6x+9}$ for $x\\le 3$; (e) $\\sqrt[4]{(a-2)^{4}}+\\sqrt[6]{(a-3)^{6}}$ for $2\\le a\\le 3$; (f) $\\sqrt[3]{(1-x)^{3}}+\\sqrt[7]{(1+x)^{7}}$.",
+   "hint": "奇次根号「原样取出」，偶次根号取出的是绝对值；有取值范围时，靠它决定去掉绝对值后要不要变号。",
+   "hintEn": "An odd root hands back exactly what is inside; an even root hands back an absolute value. When a range is given, it decides whether that absolute value flips sign.",
+   "sol": [
+    {
+     "label": "(a) 奇次根",
+     "labelEn": "(a) Odd root",
+     "text": "$\\sqrt[3]{(-3)^{3}}=-3$，负号原样取出。",
+     "textEn": "$\\sqrt[3]{(-3)^{3}}=-3$; the minus sign comes straight out."
+    },
+    {
+     "label": "(b) 偶次根",
+     "labelEn": "(b) Even root",
+     "text": "$\\sqrt{x^{4}}=x^{\\frac{4}{2}}=x^{2}$。次数减半，结果必非负。",
+     "textEn": "$\\sqrt{x^{4}}=x^{\\frac{4}{2}}=x^{2}$: halve the exponent, and the answer is never negative."
+    },
+    {
+     "label": "(c) 一般式",
+     "labelEn": "(c) General form",
+     "text": "$\\sqrt{a^{2}}=|a|=\\begin{cases}a, & a>0\\\\ 0, & a=0\\\\ -a, & a<0\\end{cases}$",
+     "textEn": "$\\sqrt{a^{2}}=|a|=\\begin{cases}a, & a>0\\\\ 0, & a=0\\\\ -a, & a<0\\end{cases}$"
+    },
+    {
+     "label": "(d) 先配方",
+     "labelEn": "(d) Complete the square",
+     "text": "$\\sqrt{x^{2}-6x+9}=\\sqrt{(x-3)^{2}}=|x-3|$；因 $x\\le 3$，有 $x-3\\le 0$，故 $=3-x$。",
+     "textEn": "$\\sqrt{x^{2}-6x+9}=\\sqrt{(x-3)^{2}}=|x-3|$. Since $x\\le 3$ we have $x-3\\le 0$, so the answer is $3-x$."
+    },
+    {
+     "label": "(e) 两个绝对值",
+     "labelEn": "(e) Two absolute values",
+     "text": "$\\sqrt[4]{(a-2)^{4}}=|a-2|$，$\\sqrt[6]{(a-3)^{6}}=|a-3|$；由 $2\\le a\\le 3$ 得 $a-2\\ge 0$、$a-3\\le 0$，所以原式 $=(a-2)+(3-a)=1$。",
+     "textEn": "$\\sqrt[4]{(a-2)^{4}}=|a-2|$ and $\\sqrt[6]{(a-3)^{6}}=|a-3|$. From $2\\le a\\le 3$ we get $a-2\\ge 0$ and $a-3\\le 0$, so the expression equals $(a-2)+(3-a)=1$."
+    },
+    {
+     "label": "(f) 一奇一奇",
+     "labelEn": "(f) Both odd",
+     "text": "$\\sqrt[3]{(1-x)^{3}}=1-x$，$\\sqrt[7]{(1+x)^{7}}=1+x$，相加得 $2$。",
+     "textEn": "$\\sqrt[3]{(1-x)^{3}}=1-x$ and $\\sqrt[7]{(1+x)^{7}}=1+x$; adding gives $2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "老师旁注把判断压缩成一句：$\\sqrt[3]{2^{3}}=2$、$\\sqrt[5]{2^{5}}=2$、$\\sqrt[7]{2^{7}}=2$ 都不带绝对值，而 $\\sqrt[4]{a^{4}}=|a|$ 要带。看到根指数是奇数就可以直接取，偶数才要讨论符号。",
+     "textEn": "The teacher's margin note compresses the rule: $\\sqrt[3]{2^{3}}=2$, $\\sqrt[5]{2^{5}}=2$, $\\sqrt[7]{2^{7}}=2$ need no modulus, whereas $\\sqrt[4]{a^{4}}=|a|$ does. An odd index lets you take the inside out as it stands; only an even index forces a sign discussion."
+    }
+   ],
+   "nq": "notes/q/ch04/2025-03-26-p01-1_1.webp"
+  },
+  {
+   "no": "1.2",
+   "date": "2025-03-26",
+   "page": 1,
+   "file": "2025-03-26-p01-1_2.webp",
+   "topicZh": "根式化简（分数指数）",
+   "topicEn": "Simplifying surds with fractional indices",
+   "zh": "化简：(a) $\\sqrt[12]{x^{4}y^{6}}$；(b) $\\sqrt[8]{(-3)^{2}a^{2}b^{2}}$；(c) $\\sqrt[3]{\\dfrac{8x^{3}y^{6}}{27a^{6}b^{9}}}$；(d) $\\sqrt[n]{\\dfrac{a^{n}b^{2n}}{c^{3n}d^{n}}}$。",
+   "en": "Simplify: (a) $\\sqrt[12]{x^{4}y^{6}}$; (b) $\\sqrt[8]{(-3)^{2}a^{2}b^{2}}$; (c) $\\sqrt[3]{\\dfrac{8x^{3}y^{6}}{27a^{6}b^{9}}}$; (d) $\\sqrt[n]{\\dfrac{a^{n}b^{2n}}{c^{3n}d^{n}}}$.",
+   "hint": "把根号写成 $\\frac{1}{n}$ 次方，每个因子的指数都能除就除；数字部分先分解成幂（$8=2^{3}$、$27=3^{3}$、$9=3^{2}$）。",
+   "hintEn": "Write the radical as a power $\\frac1n$ and divide every exponent you can; factor the numbers into powers first ($8=2^{3}$, $27=3^{3}$, $9=3^{2}$).",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$x^{\\frac{4}{12}}y^{\\frac{6}{12}}=x^{\\frac13}y^{\\frac12}=\\sqrt[6]{x^{2}y^{3}}$。",
+     "textEn": "$x^{\\frac{4}{12}}y^{\\frac{6}{12}}=x^{\\frac13}y^{\\frac12}=\\sqrt[6]{x^{2}y^{3}}$."
+    },
+    {
+     "label": "(b) 先算 (−3)²",
+     "labelEn": "(b) Evaluate $(-3)^{2}$ first",
+     "text": "$(-3)^{2}=9=3^{2}$，故原式 $=\\sqrt[8]{3^{2}a^{2}b^{2}}=\\sqrt[8]{(3ab)^{2}}=(3ab)^{\\frac{2}{8}}=\\sqrt[4]{3ab}$。",
+     "textEn": "$(-3)^{2}=9=3^{2}$, so the expression is $\\sqrt[8]{3^{2}a^{2}b^{2}}=\\sqrt[8]{(3ab)^{2}}=(3ab)^{\\frac{2}{8}}=\\sqrt[4]{3ab}$."
+    },
+    {
+     "label": "(c) 各自开立方",
+     "labelEn": "(c) Cube roots separately",
+     "text": "$\\dfrac{\\sqrt[3]{2^{3}}\\sqrt[3]{x^{3}}\\sqrt[3]{y^{6}}}{\\sqrt[3]{3^{3}}\\sqrt[3]{a^{6}}\\sqrt[3]{b^{9}}}=\\dfrac{2\\,x\\,y^{2}}{3\\,a^{2}\\,b^{3}}$。",
+     "textEn": "$\\dfrac{\\sqrt[3]{2^{3}}\\sqrt[3]{x^{3}}\\sqrt[3]{y^{6}}}{\\sqrt[3]{3^{3}}\\sqrt[3]{a^{6}}\\sqrt[3]{b^{9}}}=\\dfrac{2\\,x\\,y^{2}}{3\\,a^{2}\\,b^{3}}$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "根指数也是 $n$，逐项相约：$\\dfrac{a\\,b^{2}}{c^{3}\\,d}$。",
+     "textEn": "The index is $n$ as well, so each exponent divides out: $\\dfrac{a\\,b^{2}}{c^{3}\\,d}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(c) 最容易错的是 $b^{9}$ 与 $a^{6}$：$b^{9}$ 开三次是 $b^{3}$（不是 $b^{2}$），$a^{6}$ 是 $a^{2}$。(b) 里那个 $(-3)^{2}$ 一定先算成 $9$ 再开根，否则会把负号带进根号。",
+     "textEn": "In (c) the usual slips are $b^{9}$ and $a^{6}$: the cube root of $b^{9}$ is $b^{3}$ (not $b^{2}$) and of $a^{6}$ is $a^{2}$. In (b) the $(-3)^{2}$ must be evaluated to $9$ before taking the root, otherwise the minus sign gets carried inside."
+    }
+   ],
+   "nq": "notes/q/ch04/2025-03-26-p01-1_2.webp"
+  },
+  {
+   "no": "1.3",
+   "date": "2025-03-26",
+   "page": 2,
+   "file": "2025-03-26-p02-1_3.webp",
+   "topicZh": "根式的加减（同类根式合并）",
+   "topicEn": "Adding and subtracting surds (like surds)",
+   "zh": "化简：(a) $\\dfrac32\\sqrt[3]{\\dfrac29}+2\\sqrt{\\dfrac23}-\\sqrt[3]{48}-\\dfrac15\\sqrt{54}$；(b) $\\sqrt{24}-\\sqrt[3]{0.5}-\\sqrt[3]{0.0625}+\\sqrt{0.24}$；(c) $\\dfrac2a\\sqrt[3]{a^{4}b}-3a\\sqrt{\\dfrac ba}+4b\\sqrt[3]{\\dfrac{a}{b^{2}}}+2\\sqrt{9ab}$；(d) $\\sqrt{\\dfrac1x}+\\sqrt[3]{8y}-\\dfrac{\\sqrt x}{2}+y\\sqrt[3]{\\dfrac1{y^{2}}}$；(e) $5\\sqrt[3]{x^{4}y}-2y\\sqrt{xy}-6x\\sqrt[3]{xy}+y^{2}\\sqrt{\\dfrac xy}+x^{2}\\sqrt[3]{\\dfrac{y}{x^{2}}}$。",
+   "en": "Simplify: (a) $\\dfrac32\\sqrt[3]{\\dfrac29}+2\\sqrt{\\dfrac23}-\\sqrt[3]{48}-\\dfrac15\\sqrt{54}$; (b) $\\sqrt{24}-\\sqrt[3]{0.5}-\\sqrt[3]{0.0625}+\\sqrt{0.24}$; (c) $\\dfrac2a\\sqrt[3]{a^{4}b}-3a\\sqrt{\\dfrac ba}+4b\\sqrt[3]{\\dfrac{a}{b^{2}}}+2\\sqrt{9ab}$; (d) $\\sqrt{\\dfrac1x}+\\sqrt[3]{8y}-\\dfrac{\\sqrt x}{2}+y\\sqrt[3]{\\dfrac1{y^{2}}}$; (e) $5\\sqrt[3]{x^{4}y}-2y\\sqrt{xy}-6x\\sqrt[3]{xy}+y^{2}\\sqrt{\\dfrac xy}+x^{2}\\sqrt[3]{\\dfrac{y}{x^{2}}}$.",
+   "hint": "两步固定：先把每个根式化成最简（里面不要留能开出的因子，分母要有理化），再把同一种根式（$\\sqrt6$、$\\sqrt[3]{6}$、$\\sqrt{ab}$ 各算一类）的系数相加减。",
+   "hintEn": "Two fixed steps: reduce every radical to simplest form first (pull perfect powers out, rationalise any denominator), then add or subtract the coefficients of like surds, treating $\\sqrt6$, $\\sqrt[3]{6}$ and $\\sqrt{ab}$ as three separate families.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sqrt[3]{\\frac29}=\\frac{\\sqrt[3]{2}}{\\sqrt[3]{9}}\\cdot\\frac{\\sqrt[3]{3}}{\\sqrt[3]{3}}=\\frac{\\sqrt[3]{6}}{3}$，故首项 $=\\frac{\\sqrt[3]6}{2}$；$2\\sqrt{\\frac23}=\\frac{2\\sqrt6}{3}$；$\\sqrt[3]{48}=2\\sqrt[3]6$；$\\frac15\\sqrt{54}=\\frac{3\\sqrt6}{5}$。于是立方部分 $\\frac12-2=-\\frac32$，平方部分 $\\frac23-\\frac35=\\frac{1}{15}$，得 $-\\dfrac32\\sqrt[3]{6}+\\dfrac{1}{15}\\sqrt6$。",
+     "textEn": "$\\sqrt[3]{\\frac29}=\\frac{\\sqrt[3]{2}}{\\sqrt[3]{9}}\\cdot\\frac{\\sqrt[3]{3}}{\\sqrt[3]{3}}=\\frac{\\sqrt[3]{6}}{3}$, so the first term is $\\frac{\\sqrt[3]6}{2}$; also $2\\sqrt{\\frac23}=\\frac{2\\sqrt6}{3}$, $\\sqrt[3]{48}=2\\sqrt[3]6$ and $\\frac15\\sqrt{54}=\\frac{3\\sqrt6}{5}$. The cube-root coefficients give $\\frac12-2=-\\frac32$ and the square-root coefficients give $\\frac23-\\frac35=\\frac{1}{15}$, hence $-\\dfrac32\\sqrt[3]{6}+\\dfrac{1}{15}\\sqrt6$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\sqrt{24}=2\\sqrt6$；$\\sqrt[3]{0.5}=\\sqrt[3]{\\frac12}=\\frac{\\sqrt[3]4}{2}$；$\\sqrt[3]{0.0625}=\\sqrt[3]{\\frac1{16}}=\\frac{\\sqrt[3]4}{4}$；$\\sqrt{0.24}=\\frac{\\sqrt{24}}{10}=\\frac{\\sqrt6}{5}$。平方部分 $2+\\frac15=\\frac{11}{5}$，立方部分 $-\\frac12-\\frac14=-\\frac34$，得 $\\dfrac{11}{5}\\sqrt6-\\dfrac34\\sqrt[3]4$。",
+     "textEn": "$\\sqrt{24}=2\\sqrt6$; $\\sqrt[3]{0.5}=\\sqrt[3]{\\frac12}=\\frac{\\sqrt[3]4}{2}$; $\\sqrt[3]{0.0625}=\\sqrt[3]{\\frac1{16}}=\\frac{\\sqrt[3]4}{4}$; $\\sqrt{0.24}=\\frac{\\sqrt{24}}{10}=\\frac{\\sqrt6}{5}$. Square-root coefficients: $2+\\frac15=\\frac{11}{5}$; cube-root coefficients: $-\\frac12-\\frac14=-\\frac34$, giving $\\dfrac{11}{5}\\sqrt6-\\dfrac34\\sqrt[3]4$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\sqrt[3]{a^{4}b}=a\\sqrt[3]{ab}$，首项 $=\\frac{2}{a}\\cdot a\\sqrt[3]{ab}=2\\sqrt[3]{ab}$；$\\sqrt{\\frac ba}=\\frac{\\sqrt{ab}}{a}$，第二项 $=-3\\sqrt{ab}$；$\\sqrt[3]{\\frac{a}{b^{2}}}=\\frac{\\sqrt[3]{ab}}{b}$，第三项 $=4\\sqrt[3]{ab}$；$2\\sqrt{9ab}=6\\sqrt{ab}$。故立方部分 $2+4=6$、平方部分 $-3+6=3$，得 $6\\sqrt[3]{ab}+3\\sqrt{ab}$。",
+     "textEn": "$\\sqrt[3]{a^{4}b}=a\\sqrt[3]{ab}$, so the first term is $\\frac{2}{a}\\cdot a\\sqrt[3]{ab}=2\\sqrt[3]{ab}$; $\\sqrt{\\frac ba}=\\frac{\\sqrt{ab}}{a}$ makes the second term $-3\\sqrt{ab}$; $\\sqrt[3]{\\frac{a}{b^{2}}}=\\frac{\\sqrt[3]{ab}}{b}$ makes the third $4\\sqrt[3]{ab}$; and $2\\sqrt{9ab}=6\\sqrt{ab}$. Hence $2+4=6$ cube-root parts and $-3+6=3$ square-root parts, i.e. $6\\sqrt[3]{ab}+3\\sqrt{ab}$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$\\sqrt{\\frac1x}=\\frac{\\sqrt x}{x}$；$\\sqrt[3]{8y}=2\\sqrt[3]y$；$y\\sqrt[3]{\\frac1{y^{2}}}=y\\cdot\\frac{1}{y^{\\frac23}}=\\sqrt[3]y$。所以原式 $=\\dfrac{\\sqrt x}{x}-\\dfrac{\\sqrt x}{2}+3\\sqrt[3]y=\\left(\\dfrac1x-\\dfrac12\\right)\\sqrt x+3\\sqrt[3]y$。",
+     "textEn": "$\\sqrt{\\frac1x}=\\frac{\\sqrt x}{x}$; $\\sqrt[3]{8y}=2\\sqrt[3]y$; $y\\sqrt[3]{\\frac1{y^{2}}}=y\\cdot\\frac{1}{y^{\\frac23}}=\\sqrt[3]y$. Hence the expression is $\\dfrac{\\sqrt x}{x}-\\dfrac{\\sqrt x}{2}+3\\sqrt[3]y=\\left(\\dfrac1x-\\dfrac12\\right)\\sqrt x+3\\sqrt[3]y$."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "$\\sqrt[3]{x^{4}y}=x\\sqrt[3]{xy}$、$\\sqrt{\\frac xy}=\\frac{\\sqrt{xy}}{y}$、$\\sqrt[3]{\\frac{y}{x^{2}}}=\\frac{\\sqrt[3]{xy}}{x}$，于是立方部分 $5x-6x+x=0$，平方部分 $-2y+y=-y$，得 $-y\\sqrt{xy}$。",
+     "textEn": "$\\sqrt[3]{x^{4}y}=x\\sqrt[3]{xy}$, $\\sqrt{\\frac xy}=\\frac{\\sqrt{xy}}{y}$ and $\\sqrt[3]{\\frac{y}{x^{2}}}=\\frac{\\sqrt[3]{xy}}{x}$, so the cube-root coefficients are $5x-6x+x=0$ and the square-root ones are $-2y+y=-y$, giving $-y\\sqrt{xy}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (d) 的第一项被当成 $\\sqrt x$ 处理，得出 $\\frac12\\sqrt x+3\\sqrt[3]y$。但 $\\sqrt{\\frac1x}=\\frac{\\sqrt x}{x}$，与 $-\\frac{\\sqrt x}{2}$ 并不能合成 $\\frac12\\sqrt x$（只有 $x=1$ 时才凑巧相等）。此处按正确化简写成 $\\left(\\frac1x-\\frac12\\right)\\sqrt x+3\\sqrt[3]y$，考试时若题目另给 $x$ 的值再代入。",
+     "textEn": "In the original notes the first term of (d) is treated as $\\sqrt x$, giving $\\frac12\\sqrt x+3\\sqrt[3]y$. But $\\sqrt{\\frac1x}=\\frac{\\sqrt x}{x}$, which does not combine with $-\\frac{\\sqrt x}{2}$ into $\\frac12\\sqrt x$ (the two agree only when $x=1$). The correct reduction is $\\left(\\frac1x-\\frac12\\right)\\sqrt x+3\\sqrt[3]y$; substitute the given value of $x$ if the paper supplies one."
+    }
+   ],
+   "nq": "notes/q/ch04/2025-03-26-p02-1_3.webp"
+  },
+  {
+   "no": "1.4",
+   "date": "2025-03-26",
+   "page": 3,
+   "file": "2025-03-26-p03-1_4.webp",
+   "nq": "notes/q/ch04/2025-03-26-p03-1_4.webp",
+   "topicZh": "根式的乘除（改写成分数指数）",
+   "topicEn": "Multiplying and dividing surds via fractional indices",
+   "zh": "化简：(a) $\\sqrt{\\dfrac yx}\\cdot\\sqrt[6]{xy^{4}}$；(b) $\\dfrac{\\sqrt a\\cdot\\sqrt[3]{a^{2}}}{a\\cdot\\sqrt[6]{a}}$；(c) $\\sqrt{\\dfrac{a}{b^{3}}}\\cdot\\sqrt[6]{\\dfrac{b^{5}}{a}}$；(d) $\\dfrac{\\sqrt[3]{81}\\times\\sqrt[4]{27}}{\\sqrt[12]{3}}$；(e) $\\left(2\\sqrt[3]{9}-3\\sqrt3\\right)\\left(3\\sqrt[3]{3}-2\\sqrt3\\right)$。",
+   "en": "Simplify: (a) $\\sqrt{\\dfrac yx}\\cdot\\sqrt[6]{xy^{4}}$; (b) $\\dfrac{\\sqrt a\\cdot\\sqrt[3]{a^{2}}}{a\\cdot\\sqrt[6]{a}}$; (c) $\\sqrt{\\dfrac{a}{b^{3}}}\\cdot\\sqrt[6]{\\dfrac{b^{5}}{a}}$; (d) $\\dfrac{\\sqrt[3]{81}\\times\\sqrt[4]{27}}{\\sqrt[12]{3}}$; (e) $\\left(2\\sqrt[3]{9}-3\\sqrt3\\right)\\left(3\\sqrt[3]{3}-2\\sqrt3\\right)$.",
+   "hint": "全部改成分数指数再算：$\\sqrt[n]{a^{m}}=a^{\\frac mn}$，同底相乘指数相加、相除指数相减。乘除题不要先去有理化，指数法一步到位。",
+   "hintEn": "Turn everything into fractional indices first: $\\sqrt[n]{a^{m}}=a^{\\frac mn}$; multiply by adding exponents, divide by subtracting them. For products and quotients do not rationalise, the index method settles it in one line.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sqrt{\\frac yx}=x^{-\\frac12}y^{\\frac12}$，$\\sqrt[6]{xy^{4}}=x^{\\frac16}y^{\\frac46}$，相乘得 $x^{\\frac16-\\frac12}y^{\\frac12+\\frac23}=x^{-\\frac13}y^{\\frac76}=\\dfrac{y\\sqrt[6]{y}}{\\sqrt[3]{x}}$。",
+     "textEn": "$\\sqrt{\\frac yx}=x^{-\\frac12}y^{\\frac12}$ and $\\sqrt[6]{xy^{4}}=x^{\\frac16}y^{\\frac46}$; multiplying gives $x^{\\frac16-\\frac12}y^{\\frac12+\\frac23}=x^{-\\frac13}y^{\\frac76}=\\dfrac{y\\sqrt[6]{y}}{\\sqrt[3]{x}}$."
+    },
+    {
+     "label": "(b) 上下同底，直接相减",
+     "labelEn": "(b) Same base, subtract indices",
+     "text": "分子 $=a^{\\frac12+\\frac23}=a^{\\frac76}$，分母 $=a^{1+\\frac16}=a^{\\frac76}$，故原式 $=a^{0}=1$。",
+     "textEn": "Numerator $=a^{\\frac12+\\frac23}=a^{\\frac76}$; denominator $=a^{1+\\frac16}=a^{\\frac76}$; hence the expression is $a^{0}=1$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\sqrt{\\frac{a}{b^{3}}}=a^{\\frac12}b^{-\\frac32}$，$\\sqrt[6]{\\frac{b^{5}}{a}}=b^{\\frac56}a^{-\\frac16}$，所以 $a^{\\frac12-\\frac16}b^{-\\frac32+\\frac56}=a^{\\frac13}b^{-\\frac23}$。",
+     "textEn": "$\\sqrt{\\frac{a}{b^{3}}}=a^{\\frac12}b^{-\\frac32}$ and $\\sqrt[6]{\\frac{b^{5}}{a}}=b^{\\frac56}a^{-\\frac16}$, so the product is $a^{\\frac12-\\frac16}b^{-\\frac32+\\frac56}=a^{\\frac13}b^{-\\frac23}$."
+    },
+    {
+     "label": "(d) 先分解",
+     "labelEn": "(d) Factor first",
+     "text": "$81=3^{4}$、$27=3^{3}$，故原式 $=\\dfrac{3^{\\frac43}\\cdot3^{\\frac34}}{3^{\\frac1{12}}}=3^{\\frac43+\\frac34-\\frac1{12}}=3^{\\frac{24}{12}}=3^{2}=9$。",
+     "textEn": "$81=3^{4}$ and $27=3^{3}$, so the expression is $\\dfrac{3^{\\frac43}\\cdot3^{\\frac34}}{3^{\\frac1{12}}}=3^{\\frac43+\\frac34-\\frac1{12}}=3^{\\frac{24}{12}}=3^{2}=9$."
+    },
+    {
+     "label": "(e) 四项展开",
+     "labelEn": "(e) Expand the four terms",
+     "text": "$6\\sqrt[3]{27}-4\\sqrt[3]{9}\\sqrt3-9\\sqrt3\\sqrt[3]{3}+6\\cdot3$。其中 $\\sqrt[3]{9}\\sqrt3=3^{\\frac23+\\frac12}=3^{\\frac76}=3\\sqrt[6]{3}$，$\\sqrt3\\sqrt[3]{3}=3^{\\frac56}=\\sqrt[6]{243}$，故原式 $=18-12\\sqrt[6]{3}-9\\sqrt[6]{243}+18=36-12\\sqrt[6]{3}-9\\sqrt[6]{243}$。",
+     "textEn": "This gives $6\\sqrt[3]{27}-4\\sqrt[3]{9}\\sqrt3-9\\sqrt3\\sqrt[3]{3}+6\\cdot3$. Now $\\sqrt[3]{9}\\sqrt3=3^{\\frac23+\\frac12}=3^{\\frac76}=3\\sqrt[6]{3}$ and $\\sqrt3\\sqrt[3]{3}=3^{\\frac56}=\\sqrt[6]{243}$, so the expression is $18-12\\sqrt[6]{3}-9\\sqrt[6]{243}+18=36-12\\sqrt[6]{3}-9\\sqrt[6]{243}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(c) 原稿中间一行把 $b^{-\\frac32}$ 写成了 $b^{\\frac56}$，指数那步的笔误；结果 $a^{\\frac13}b^{-\\frac23}$ 是对的。(e) 里 $\\sqrt[3]{9}\\sqrt3$ 最容易算错：两个根式次数不同，必须先统一成 $3^{\\frac76}$ 再提 $3$。",
+     "textEn": "In (c) the middle line of the notes writes $b^{-\\frac32}$ as $b^{\\frac56}$, a slip in that step only; the final $a^{\\frac13}b^{-\\frac23}$ is right. In (e) the trap is $\\sqrt[3]{9}\\sqrt3$: the two radicals have different orders, so both must go to $3^{\\frac76}$ before the factor $3$ can be taken out."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-03-26",
+   "page": 4,
+   "file": "2025-03-26-p04-1_5.webp",
+   "nq": "notes/q/ch04/2025-03-26-p04-1_5.webp",
+   "topicZh": "双重根式化成根式之和",
+   "topicEn": "Turning a nested surd into a sum of surds",
+   "zh": "把 $\\sqrt{7+2\\sqrt{10}}$ 化成 $\\sqrt x+\\sqrt y$ 的形式。同页另练：$\\sqrt{52+16\\sqrt3}$、$\\sqrt{13-2\\sqrt{22}}$、$\\sqrt{11-\\sqrt{96}}$。",
+   "en": "Express $\\sqrt{7+2\\sqrt{10}}$ in the form $\\sqrt x+\\sqrt y$. The same page also works $\\sqrt{52+16\\sqrt3}$, $\\sqrt{13-2\\sqrt{22}}$ and $\\sqrt{11-\\sqrt{96}}$.",
+   "hint": "套 $a+b+2\\sqrt{ab}=(\\sqrt a+\\sqrt b)^{2}$：把根号里的常数拆成两个数 $x+y$，让 $xy$ 正好等于前面根号内那个数。",
+   "hintEn": "Use $a+b+2\\sqrt{ab}=(\\sqrt a+\\sqrt b)^{2}$: split the constant inside the surd into $x+y$ so that $xy$ matches the number under the inner root.",
+   "sol": [
+    {
+     "label": "比对系数",
+     "labelEn": "Match coefficients",
+     "text": "设 $\\sqrt{7+2\\sqrt{10}}=\\sqrt x+\\sqrt y$，两边平方：$x+y+2\\sqrt{xy}=7+2\\sqrt{10}$，于是 $x+y=7$、$xy=10$，解得 $x=5$、$y=2$，故原式 $=\\sqrt5+\\sqrt2$。",
+     "textEn": "Put $\\sqrt{7+2\\sqrt{10}}=\\sqrt x+\\sqrt y$ and square: $x+y+2\\sqrt{xy}=7+2\\sqrt{10}$, so $x+y=7$ and $xy=10$, giving $x=5$, $y=2$; hence $\\sqrt5+\\sqrt2$."
+    },
+    {
+     "label": "老师的写法",
+     "labelEn": "How the notes write it",
+     "text": "把 $7$ 拆成 $5+2$，把 $2\\sqrt{10}$ 看成 $2\\sqrt5\\sqrt2$，于是 $\\sqrt{5+2+2\\sqrt5\\sqrt2}=\\sqrt{(\\sqrt5)^{2}+(\\sqrt2)^{2}+2(\\sqrt5)(\\sqrt2)}=\\sqrt{(\\sqrt5+\\sqrt2)^{2}}=\\sqrt5+\\sqrt2$。",
+     "textEn": "Split $7$ into $5+2$ and read $2\\sqrt{10}$ as $2\\sqrt5\\sqrt2$: $\\sqrt{5+2+2\\sqrt5\\sqrt2}=\\sqrt{(\\sqrt5)^{2}+(\\sqrt2)^{2}+2(\\sqrt5)(\\sqrt2)}=\\sqrt{(\\sqrt5+\\sqrt2)^{2}}=\\sqrt5+\\sqrt2$."
+    },
+    {
+     "label": "练习一",
+     "labelEn": "Practice 1",
+     "text": "$\\sqrt{52+16\\sqrt3}$：$16\\sqrt3=2\\sqrt{192}$，而 $48+4=52$、$48\\times4=192$，故 $=\\sqrt{48}+\\sqrt4=4\\sqrt3+2$。",
+     "textEn": "$\\sqrt{52+16\\sqrt3}$: $16\\sqrt3=2\\sqrt{192}$, and $48+4=52$ with $48\\times4=192$, so it equals $\\sqrt{48}+\\sqrt4=4\\sqrt3+2$."
+    },
+    {
+     "label": "练习二",
+     "labelEn": "Practice 2",
+     "text": "$\\sqrt{13-2\\sqrt{22}}$：$11+2=13$、$11\\times2=22$，故 $=\\sqrt{11}-\\sqrt2$。",
+     "textEn": "$\\sqrt{13-2\\sqrt{22}}$: $11+2=13$ and $11\\times2=22$, so it equals $\\sqrt{11}-\\sqrt2$."
+    },
+    {
+     "label": "练习三",
+     "labelEn": "Practice 3",
+     "text": "$\\sqrt{11-\\sqrt{96}}=\\sqrt{11-2\\sqrt{24}}$：$8+3=11$、$8\\times3=24$，故 $=\\sqrt8-\\sqrt3=2\\sqrt2-\\sqrt3$。",
+     "textEn": "$\\sqrt{11-\\sqrt{96}}=\\sqrt{11-2\\sqrt{24}}$: $8+3=11$ and $8\\times3=24$, so it equals $\\sqrt8-\\sqrt3=2\\sqrt2-\\sqrt3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "见到 $\\sqrt{k\\sqrt m}$ 这种不是 $2\\sqrt{\\ }$ 的，先乘一个 $2$ 再折回去（$16\\sqrt3=2\\sqrt{192}$、$\\sqrt{96}=2\\sqrt{24}$），否则配不出 $2\\sqrt{xy}$。老师用计算器的 EQN 二次模式解 $t^{2}-13t+22=0$ 得 $11$、$2$，考试时心算够快就不用按。",
+     "textEn": "When the inner term is $\\sqrt{k\\sqrt m}$ rather than $2\\sqrt{\\ }$, double it and fold the $2$ back inside ($16\\sqrt3=2\\sqrt{192}$, $\\sqrt{96}=2\\sqrt{24}$), otherwise the $2\\sqrt{xy}$ pattern never appears. The notes solve $t^{2}-13t+22=0$ on the calculator's EQN mode to get $11$ and $2$; by hand the factor pair is quick enough."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-03-26",
+   "page": 5,
+   "file": "2025-03-26-p05-1_6.webp",
+   "nq": "notes/q/ch04/2025-03-26-p05-1_6.webp",
+   "topicZh": "分母有理化（含两个根号）",
+   "topicEn": "Rationalising a denominator with two surds",
+   "zh": "化简：(a) $\\dfrac{4\\sqrt6-3\\sqrt2}{5\\sqrt2+2\\sqrt6}$；(b) $\\dfrac{14+6\\sqrt5}{3+\\sqrt5}$。",
+   "en": "Simplify: (a) $\\dfrac{4\\sqrt6-3\\sqrt2}{5\\sqrt2+2\\sqrt6}$; (b) $\\dfrac{14+6\\sqrt5}{3+\\sqrt5}$.",
+   "hint": "分母是 $a+b$ 型的两项根式，就乘它的共轭；分母用平方差 $(5\\sqrt2)^{2}-(2\\sqrt6)^{2}$，分子逐项展开后把 $\\sqrt{12}$ 收成 $2\\sqrt3$。",
+   "hintEn": "For a two-term surd denominator, multiply by its conjugate; the denominator becomes the difference $(5\\sqrt2)^{2}-(2\\sqrt6)^{2}$, and in the numerator every $\\sqrt{12}$ collapses to $2\\sqrt3$.",
+   "sol": [
+    {
+     "label": "(a) 乘共轭",
+     "labelEn": "(a) Multiply by the conjugate",
+     "text": "$\\dfrac{4\\sqrt6-3\\sqrt2}{5\\sqrt2+2\\sqrt6}\\times\\dfrac{5\\sqrt2-2\\sqrt6}{5\\sqrt2-2\\sqrt6}$；分母 $=(5\\sqrt2)^{2}-(2\\sqrt6)^{2}=50-24=26$。",
+     "textEn": "$\\dfrac{4\\sqrt6-3\\sqrt2}{5\\sqrt2+2\\sqrt6}\\times\\dfrac{5\\sqrt2-2\\sqrt6}{5\\sqrt2-2\\sqrt6}$; the denominator is $(5\\sqrt2)^{2}-(2\\sqrt6)^{2}=50-24=26$."
+    },
+    {
+     "label": "(a) 展开分子",
+     "labelEn": "(a) Expand the numerator",
+     "text": "$(4\\sqrt6-3\\sqrt2)(5\\sqrt2-2\\sqrt6)=20\\sqrt{12}-8\\cdot6-15\\cdot2+6\\sqrt{12}=40\\sqrt3-48-30+12\\sqrt3=52\\sqrt3-78$。",
+     "textEn": "$(4\\sqrt6-3\\sqrt2)(5\\sqrt2-2\\sqrt6)=20\\sqrt{12}-8\\cdot6-15\\cdot2+6\\sqrt{12}=40\\sqrt3-48-30+12\\sqrt3=52\\sqrt3-78$."
+    },
+    {
+     "label": "(a) 约分",
+     "labelEn": "(a) Reduce",
+     "text": "$\\dfrac{52\\sqrt3-78}{26}=2\\sqrt3-3$。",
+     "textEn": "$\\dfrac{52\\sqrt3-78}{26}=2\\sqrt3-3$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "乘 $3-\\sqrt5$：分母 $=9-5=4$；分子 $=(14+6\\sqrt5)(3-\\sqrt5)=42-14\\sqrt5+18\\sqrt5-30=12+4\\sqrt5$。故原式 $=\\dfrac{12+4\\sqrt5}{4}=3+\\sqrt5$。",
+     "textEn": "Multiply by $3-\\sqrt5$: the denominator is $9-5=4$; the numerator is $(14+6\\sqrt5)(3-\\sqrt5)=42-14\\sqrt5+18\\sqrt5-30=12+4\\sqrt5$. So the expression is $\\dfrac{12+4\\sqrt5}{4}=3+\\sqrt5$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只写了 (b) 的题面、没有演算，上面的解是我们补的。(b) 还有一种更快看法：$(3+\\sqrt5)^{2}=9+6\\sqrt5+5=14+6\\sqrt5$，所以 $\\frac{(3+\\sqrt5)^2}{3+\\sqrt5}=3+\\sqrt5$，验算时一眼就能对上。",
+     "textEn": "The notes give only the statement of (b) with no working, so the solution above is ours. There is a faster way to see (b): $(3+\\sqrt5)^{2}=9+6\\sqrt5+5=14+6\\sqrt5$, hence $\\frac{(3+\\sqrt5)^2}{3+\\sqrt5}=3+\\sqrt5$, which is an instant check."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-03-26",
+   "page": 5,
+   "file": "2025-03-26-p05-19.webp",
+   "nq": "notes/q/ch04/2025-03-26-p05-19.webp",
+   "topicZh": "双重根式（练习册 10 · 12 · 19 · 20）",
+   "topicEn": "Nested surds (workbook Q10, 12, 19, 20)",
+   "zh": "练习册里的四题：(10) $\\sqrt{48+10\\sqrt{23}}$；(12) $\\sqrt{\\sqrt{62+14\\sqrt{13}}}$；(19) 化 $\\sqrt{7+\\sqrt{40}}$ 为 $\\sqrt x+\\sqrt y$ 的形式（$x,y$ 为有理数）；(20) 化 $\\sqrt{8-2\\sqrt{15}}$ 为 $\\sqrt x-\\sqrt y$ 的形式（$x,y$ 为有理数）。",
+   "en": "Four questions from the workbook: (10) $\\sqrt{48+10\\sqrt{23}}$; (12) $\\sqrt{\\sqrt{62+14\\sqrt{13}}}$; (19) express $\\sqrt{7+\\sqrt{40}}$ as $\\sqrt x+\\sqrt y$ with $x,y$ rational; (20) express $\\sqrt{8-2\\sqrt{15}}$ as $\\sqrt x-\\sqrt y$ with $x,y$ rational.",
+   "hint": "一律先凑成 $a+b+2\\sqrt{ab}$：系数不是 $2$ 的（$10\\sqrt{23}$、$14\\sqrt{13}$、$\\sqrt{40}$、$\\sqrt{96}$）先写成 $2\\sqrt{\\ }$，再找和为常数项、积为根号内数的那一对。",
+   "hintEn": "Always reshape into $a+b+2\\sqrt{ab}$ first: terms whose coefficient is not $2$ ($10\\sqrt{23}$, $14\\sqrt{13}$, $\\sqrt{40}$, $\\sqrt{96}$) are rewritten as $2\\sqrt{\\ }$, then look for the pair that adds to the constant and multiplies to the number under the inner root.",
+   "sol": [
+    {
+     "label": "(10)",
+     "labelEn": "(10)",
+     "text": "$10\\sqrt{23}=2\\sqrt{25\\cdot23}=2\\sqrt{575}$，且 $25+23=48$，故 $\\sqrt{48+2\\sqrt{575}}=\\sqrt{25}+\\sqrt{23}=5+\\sqrt{23}$。",
+     "textEn": "$10\\sqrt{23}=2\\sqrt{25\\cdot23}=2\\sqrt{575}$ and $25+23=48$, so $\\sqrt{48+2\\sqrt{575}}=\\sqrt{25}+\\sqrt{23}=5+\\sqrt{23}$."
+    },
+    {
+     "label": "(12) 由内往外",
+     "labelEn": "(12) Work from the inside out",
+     "text": "$14\\sqrt{13}=2\\sqrt{49\\cdot13}=2\\sqrt{637}$，且 $49+13=62$，故内层 $=\\sqrt{49}+\\sqrt{13}=7+\\sqrt{13}$。于是原式 $=\\sqrt{7+\\sqrt{13}}$，而 $\\sqrt{13}$ 的系数是 $1$ 不是 $2$，配不成 $(\\sqrt a+\\sqrt b)^{2}$，只能停在这里。",
+     "textEn": "$14\\sqrt{13}=2\\sqrt{49\\cdot13}=2\\sqrt{637}$ and $49+13=62$, so the inner surd is $\\sqrt{49}+\\sqrt{13}=7+\\sqrt{13}$. The whole expression is therefore $\\sqrt{7+\\sqrt{13}}$; since $\\sqrt{13}$ carries coefficient $1$ rather than $2$, it cannot be written as $(\\sqrt a+\\sqrt b)^{2}$ and this is as far as it goes."
+    },
+    {
+     "label": "(19)",
+     "labelEn": "(19)",
+     "text": "$\\sqrt{40}=2\\sqrt{10}$，$5+2=7$、$5\\times2=10$，故 $\\sqrt{7+2\\sqrt{10}}=\\sqrt5+\\sqrt2$，即 $x=5$、$y=2$。",
+     "textEn": "$\\sqrt{40}=2\\sqrt{10}$, and $5+2=7$ with $5\\times2=10$, so $\\sqrt{7+2\\sqrt{10}}=\\sqrt5+\\sqrt2$, i.e. $x=5$, $y=2$."
+    },
+    {
+     "label": "(20)",
+     "labelEn": "(20)",
+     "text": "$5+3=8$、$5\\times3=15$，故 $\\sqrt{8-2\\sqrt{15}}=\\sqrt5-\\sqrt3$，即 $x=5$、$y=3$。",
+     "textEn": "$5+3=8$ and $5\\times3=15$, so $\\sqrt{8-2\\sqrt{15}}=\\sqrt5-\\sqrt3$, i.e. $x=5$, $y=3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这四题是练习册上的，笔记里只抄了题号与题面、没有演算，解答由我们补。(12) 提醒一件事：外层能化简不代表一定化简得干净，配不成 $2\\sqrt{ab}$ 就该停手，别硬凑。",
+     "textEn": "These four are workbook questions; the notes copy only the numbering and the statements, with no worked solution, so the solutions are ours. (12) carries a lesson: an outer root that can be simplified does not guarantee a clean result, and once the $2\\sqrt{ab}$ pattern fails the honest answer is to stop rather than force it."
     }
    ]
   }
