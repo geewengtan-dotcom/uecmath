@@ -7495,6 +7495,182 @@
    ]
   }
  ],
+ "8": [
+  {
+   "no": "1.1",
+   "date": "2025-05-28",
+   "page": 5,
+   "file": "2025-05-28-p05-1_1.webp",
+   "nq": "notes/q/ch06/2025-05-28-p05-1_1.webp",
+   "topicZh": "度化弧度",
+   "topicEn": "Degrees to radians",
+   "zh": "把下列各角由度化为弧度：(a) $75^\\circ$；(b) $36.25^\\circ$；(c) $100^\\circ24'$；(d) $-80\\dfrac{1}{3}^\\circ$。",
+   "en": "Convert the following angles from degrees to radians: (a) $75^\\circ$; (b) $36.25^\\circ$; (c) $100^\\circ24'$; (d) $-80\\dfrac{1}{3}^\\circ$.",
+   "hint": "一律乘 $\\dfrac{\\pi}{180}$；带分的先换成小数度（$1'=\\dfrac{1}{60}^\\circ$），能保持分数就别化成小数，约分会更干净。",
+   "hintEn": "Multiply by $\\dfrac{\\pi}{180}$ every time; for degrees and minutes, convert the minutes first ($1'=\\dfrac{1}{60}^\\circ$), and keep fractions instead of decimals so the cancellation stays clean.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$75\\times\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{12}$。",
+     "textEn": "$75\\times\\dfrac{\\pi}{180}=\\dfrac{5\\pi}{12}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$36.25\\times\\dfrac{\\pi}{180}=\\dfrac{145}{4}\\cdot\\dfrac{\\pi}{180}=\\dfrac{145\\pi}{720}=\\dfrac{29\\pi}{144}$。",
+     "textEn": "$36.25\\times\\dfrac{\\pi}{180}=\\dfrac{145}{4}\\cdot\\dfrac{\\pi}{180}=\\dfrac{145\\pi}{720}=\\dfrac{29\\pi}{144}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$24'=\\dfrac{24}{60}^\\circ=0.4^\\circ$，故 $100^\\circ24'=100.4^\\circ=\\dfrac{502}{5}^\\circ$，乘 $\\dfrac{\\pi}{180}$ 得 $\\dfrac{251\\pi}{450}$。",
+     "textEn": "$24'=\\dfrac{24}{60}^\\circ=0.4^\\circ$, so $100^\\circ24'=100.4^\\circ=\\dfrac{502}{5}^\\circ$; multiplying by $\\dfrac{\\pi}{180}$ gives $\\dfrac{251\\pi}{450}$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$-80\\dfrac{1}{3}=-\\dfrac{241}{3}$，故 $-\\dfrac{241}{3}\\times\\dfrac{\\pi}{180}=-\\dfrac{241\\pi}{540}$。",
+     "textEn": "$-80\\dfrac{1}{3}=-\\dfrac{241}{3}$, so $-\\dfrac{241}{3}\\times\\dfrac{\\pi}{180}=-\\dfrac{241\\pi}{540}$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "(a) $\\dfrac{5\\pi}{12}$；(b) $\\dfrac{29\\pi}{144}$；(c) $\\dfrac{251\\pi}{450}$；(d) $-\\dfrac{241\\pi}{540}$。",
+     "textEn": "(a) $\\dfrac{5\\pi}{12}$; (b) $\\dfrac{29\\pi}{144}$; (c) $\\dfrac{251\\pi}{450}$; (d) $-\\dfrac{241\\pi}{540}$."
+    }
+   ]
+  },
+  {
+   "no": "1.1 补充",
+   "date": "2025-05-28",
+   "page": 5,
+   "file": "2025-05-28-p05-1_1_2.webp",
+   "nq": "notes/q/ch06/2025-05-28-p05-1_1_2.webp",
+   "topicZh": "度分秒互换",
+   "topicEn": "Converting degrees, minutes and seconds",
+   "zh": "完成下列单位换算（$1^\\circ=60'$，$1'=60''$）：(a) $550'=\\ ?$；(b) $80''=\\ ?$；(c) $1000'=\\ ?$；(d) $-11'=\\ ?''$；(e) $15^\\circ=\\ ?'=\\ ?''$；(f) $13^\\circ40'=\\ ?'=\\ ?''$；(g) $-20^\\circ15''=\\ ?''$。",
+   "en": "Carry out the conversions ($1^\\circ=60'$, $1'=60''$): (a) $550'=\\ ?$; (b) $80''=\\ ?$; (c) $1000'=\\ ?$; (d) $-11'=\\ ?''$; (e) $15^\\circ=\\ ?'=\\ ?''$; (f) $13^\\circ40'=\\ ?'=\\ ?''$; (g) $-20^\\circ15''=\\ ?''$.",
+   "hint": "由小单位往大单位用除法（取商与余），由大单位往小单位用乘法；负角先算绝对值再补负号。",
+   "hintEn": "Small units to large: divide and keep quotient plus remainder. Large to small: multiply. For a negative angle, work with its size and attach the minus sign at the end.",
+   "sol": [
+    {
+     "label": "小化大（a–d）",
+     "labelEn": "Small to large (a–d)",
+     "text": "(a) $550'=9\\times 60'+10'=9^\\circ10'$；(b) $80''=1\\times 60''+20''=1'20''$；(c) $1000'=16\\times 60'+40'=16^\\circ40'$；(d) $-11'=-(11\\times 60)''=-660''$。",
+     "textEn": "(a) $550'=9\\times 60'+10'=9^\\circ10'$; (b) $80''=1\\times 60''+20''=1'20''$; (c) $1000'=16\\times 60'+40'=16^\\circ40'$; (d) $-11'=-(11\\times 60)''=-660''$."
+    },
+    {
+     "label": "大化小（e–f）",
+     "labelEn": "Large to small (e–f)",
+     "text": "(e) $15^\\circ=15\\times 60'=900'$，$900\\times 60''=54000''$；(f) $13^\\circ40'=13\\times 60'+40'=820'$，$820\\times 60''=49200''$。",
+     "textEn": "(e) $15^\\circ=15\\times 60'=900'$, and $900\\times 60''=54000''$; (f) $13^\\circ40'=13\\times 60'+40'=820'$, and $820\\times 60''=49200''$."
+    },
+    {
+     "label": "(g)",
+     "labelEn": "(g)",
+     "text": "$-20^\\circ15''=-(20\\times 3600+15)''=-72015''$。",
+     "textEn": "$-20^\\circ15''=-(20\\times 3600+15)''=-72015''$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (g) 写成 $-(20\\times 60+15)=-1215''$，那是把 $20^\\circ$ 当成 $20'$ 了（$1^\\circ=3600''$ 不是 $60''$）。正确结果应为 $-72015''$，其余 (a)–(f) 都对。",
+     "textEn": "The manuscript writes (g) as $-(20\\times 60+15)=-1215''$, which treats $20^\\circ$ as $20'$ (recall $1^\\circ=3600''$, not $60''$). The right value is $-72015''$; items (a)–(f) are correct."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "这类换算只靠一条「$60$ 进制」规则：往上除、往下乘，遇到负号最后再补。检查的小技巧是看末尾数字有没有被 $60$ 整除——如 $550=9\\times60+10$、$1000=16\\times60+40$，余数就是分钟数，一步就能验算。",
+     "textEn": "Everything here is one rule in base $60$: divide going up, multiply going down, and attach a minus sign only at the end. A quick check: divide by $60$ and read off the remainder — $550=9\\times60+10$ and $1000=16\\times60+40$, so the remainder is exactly the minutes, which verifies the answer in one step."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-05-28",
+   "page": 5,
+   "file": "2025-05-28-p05-1_2.webp",
+   "nq": "notes/q/ch06/2025-05-28-p05-1_2.webp",
+   "topicZh": "弧度化度",
+   "topicEn": "Radians to degrees",
+   "zh": "把下列各角由弧度化为度：(a) $\\dfrac{7\\pi}{6}$；(b) $-\\dfrac{2\\pi}{5}$；(c) $-0.45$；(d) $-2$。",
+   "en": "Convert the following angles from radians to degrees: (a) $\\dfrac{7\\pi}{6}$; (b) $-\\dfrac{2\\pi}{5}$; (c) $-0.45$; (d) $-2$.",
+   "hint": "乘 $\\dfrac{180^\\circ}{\\pi}$：带 $\\pi$ 的会直接约掉，不带 $\\pi$ 的会留下 $\\pi$ 在分母，那是无理数角度。",
+   "hintEn": "Multiply by $\\dfrac{180^\\circ}{\\pi}$: the $\\pi$ cancels in the first two, while the last two leave $\\pi$ in the denominator, giving irrational angles.",
+   "sol": [
+    {
+     "label": "(a)(b)",
+     "labelEn": "(a)(b)",
+     "text": "$\\dfrac{7\\pi}{6}\\times\\dfrac{180^\\circ}{\\pi}=\\dfrac{7\\times 180}{6}^\\circ=210^\\circ$；$-\\dfrac{2\\pi}{5}\\times\\dfrac{180^\\circ}{\\pi}=-\\dfrac{2\\times 180}{5}^\\circ=-72^\\circ$。",
+     "textEn": "$\\dfrac{7\\pi}{6}\\times\\dfrac{180^\\circ}{\\pi}=\\dfrac{7\\times 180}{6}^\\circ=210^\\circ$; $-\\dfrac{2\\pi}{5}\\times\\dfrac{180^\\circ}{\\pi}=-\\dfrac{2\\times 180}{5}^\\circ=-72^\\circ$."
+    },
+    {
+     "label": "(c)(d)",
+     "labelEn": "(c)(d)",
+     "text": "$-0.45\\times\\dfrac{180^\\circ}{\\pi}=-\\dfrac{81}{\\pi}^\\circ\\approx -25.78^\\circ$；$-2\\times\\dfrac{180^\\circ}{\\pi}=-\\dfrac{360}{\\pi}^\\circ\\approx -114.59^\\circ$。",
+     "textEn": "$-0.45\\times\\dfrac{180^\\circ}{\\pi}=-\\dfrac{81}{\\pi}^\\circ\\approx -25.78^\\circ$; $-2\\times\\dfrac{180^\\circ}{\\pi}=-\\dfrac{360}{\\pi}^\\circ\\approx -114.59^\\circ$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "(a) $210^\\circ$；(b) $-72^\\circ$；(c) $-\\dfrac{81}{\\pi}^\\circ\\approx-25.78^\\circ$；(d) $-\\dfrac{360}{\\pi}^\\circ\\approx-114.59^\\circ$。",
+     "textEn": "(a) $210^\\circ$; (b) $-72^\\circ$; (c) $-\\dfrac{81}{\\pi}^\\circ\\approx-25.78^\\circ$; (d) $-\\dfrac{360}{\\pi}^\\circ\\approx-114.59^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (c) 只写出乘 $\\dfrac{180}{\\pi}$ 这一步，没有算完；(a)(b)(d) 的结果都对。(c)(d) 是不含 $\\pi$ 的弧度，换成度后必然带 $\\dfrac{1}{\\pi}$，所以一般保留精确值再附小数近似。",
+     "textEn": "In the manuscript, (c) stops at the multiplication by $\\dfrac{180}{\\pi}$ with no result, while (a), (b), (d) are correct. Items (c) and (d) are radian measures without $\\pi$, so their degree values must carry $\\dfrac{1}{\\pi}$; keep the exact form and add a decimal approximation."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-05-28",
+   "page": 6,
+   "file": "2025-05-28-p06-1_3.webp",
+   "nq": "notes/q/ch06/2025-05-28-p06-1_3.webp",
+   "topicZh": "度分秒的四则运算",
+   "topicEn": "Arithmetic with degrees, minutes and seconds",
+   "zh": "计算：(a) $32^\\circ39'+67^\\circ47'$；(b) $89^\\circ-32^\\circ19'40''$；(c) $22^\\circ30'\\times 8$；(d) $176^\\circ33'\\div 3$。",
+   "en": "Calculate: (a) $32^\\circ39'+67^\\circ47'$; (b) $89^\\circ-32^\\circ19'40''$; (c) $22^\\circ30'\\times 8$; (d) $176^\\circ33'\\div 3$.",
+   "hint": "分秒按 $60$ 进位：满 $60'$ 进 $1^\\circ$、满 $60''$ 进 $1'$；不够减就向度借 $1^\\circ=59'60''$。",
+   "hintEn": "Carry in base $60$: sixty minutes make a degree and sixty seconds make a minute; when subtracting, borrow $1^\\circ=59'60''$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$39'+47'=86'=1^\\circ26'$，故 $32^\\circ+67^\\circ+1^\\circ=100^\\circ$，结果 $100^\\circ26'$。",
+     "textEn": "$39'+47'=86'=1^\\circ26'$, so $32^\\circ+67^\\circ+1^\\circ=100^\\circ$ and the answer is $100^\\circ26'$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$89^\\circ=88^\\circ59'60''$，逐位相减：$88^\\circ-32^\\circ=56^\\circ$、$59'-19'=40'$、$60''-40''=20''$，得 $56^\\circ40'20''$。",
+     "textEn": "Write $89^\\circ=88^\\circ59'60''$ and subtract part by part: $88^\\circ-32^\\circ=56^\\circ$, $59'-19'=40'$, $60''-40''=20''$, giving $56^\\circ40'20''$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$30'\\times 8=240'=4^\\circ$，$22^\\circ\\times 8=176^\\circ$，合计 $180^\\circ$。",
+     "textEn": "$30'\\times 8=240'=4^\\circ$ and $22^\\circ\\times 8=176^\\circ$, totalling $180^\\circ$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$176^\\circ\\div 3=58^\\circ$ 余 $2^\\circ$；$2^\\circ=120'$，$120'+33'=153'$，$153'\\div 3=51'$，故为 $58^\\circ51'$。",
+     "textEn": "$176^\\circ\\div 3=58^\\circ$ with $2^\\circ$ left over; $2^\\circ=120'$, and $120'+33'=153'$, $153'\\div 3=51'$, so the answer is $58^\\circ51'$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "含减法的分秒题最容易借位借错，改成「先统一化成同一单位」就不会错：(b) 全部化成秒——$89^\\circ=320400''$，$32^\\circ19'40''=116380''$，相减得 $204020''$，再化回 $56^\\circ40'20''$；(d) 化成度的小数——$176^\\circ33'=176.55^\\circ$，除以 $3$ 得 $58.85^\\circ=58^\\circ51'$。两种都能绕开逐位借位。",
+     "textEn": "Subtraction is where borrowing goes wrong, so convert to a single unit first: (b) everything in seconds — $89^\\circ=320400''$ and $32^\\circ19'40''=116380''$, whose difference is $204020''=56^\\circ40'20''$; (d) everything in decimal degrees — $176^\\circ33'=176.55^\\circ$, and dividing by $3$ gives $58.85^\\circ=58^\\circ51'$. Both routes avoid digit-by-digit borrowing."
+    }
+   ]
+  }
+ ],
  "26": [
   {
    "no": "1",
