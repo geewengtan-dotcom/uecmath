@@ -2466,6 +2466,735 @@
      "textEn": "$a<0$ opens downward: maximum $\\boxed{\\dfrac{9}{2}}$, with no minimum."
     }
    ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-02-19",
+   "page": 1,
+   "file": "2025-02-19-p01-3_2.webp",
+   "nq": "notes/q/ch02/2025-02-19-p01-3_2.webp",
+   "topicZh": "矩形加四分之一圆·最大面积",
+   "topicEn": "Rectangle plus quarter circle, greatest area",
+   "zh": "如图所示，图形的周长为 $56\\text{ cm}$。求矩形面积最大时的长与宽，并求这个最大面积。",
+   "en": "As shown, the perimeter of the shape is $56\\text{ cm}$. Find the length and width of the rectangle when its area is greatest, and find the greatest area.",
+   "hint": "设宽 $x$、长 $y$。由图，右端那段弧是以 $x$ 为半径的四分之一圆弧，长 $\\dfrac{1}{4}(2\\pi x)=\\dfrac{\\pi x}{2}$，面积 $\\dfrac{\\pi x^2}{4}$。先由周长 56 把 $y$ 用 $x$ 表示，再写总面积并配方求顶点。",
+   "hintEn": "Let the width be $x$ and the length $y$. The arc on the right is a quarter circle of radius $x$, so its length is $\\dfrac{1}{4}(2\\pi x)=\\dfrac{\\pi x}{2}$ and its area is $\\dfrac{\\pi x^2}{4}$. Use the perimeter to express $y$ in $x$, then write the total area and complete the square.",
+   "sol": [
+    {
+     "label": "周长",
+     "labelEn": "Perimeter",
+     "text": "$x+y+y+x+\\dfrac{\\pi x}{2}=56\\Rightarrow2y=56-2x-\\dfrac{\\pi x}{2}\\Rightarrow y=28-x-\\dfrac{\\pi}{4}x$。",
+     "textEn": "$x+y+y+x+\\dfrac{\\pi x}{2}=56\\Rightarrow2y=56-2x-\\dfrac{\\pi x}{2}\\Rightarrow y=28-x-\\dfrac{\\pi}{4}x$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$A=xy+\\dfrac{\\pi x^2}{4}=x\\left(28-x-\\dfrac{\\pi}{4}x\\right)+\\dfrac{\\pi x^2}{4}=28x-x^2$（两个 $\\dfrac{\\pi}{4}x^2$ 正好抵消）。",
+     "textEn": "$A=xy+\\dfrac{\\pi x^2}{4}=x\\left(28-x-\\dfrac{\\pi}{4}x\\right)+\\dfrac{\\pi x^2}{4}=28x-x^2$ (the two $\\dfrac{\\pi}{4}x^2$ cancel)."
+    },
+    {
+     "label": "配方",
+     "labelEn": "Complete the square",
+     "text": "$A=-(x-14)^2+196$，$x=14$ 时最大。",
+     "textEn": "$A=-(x-14)^2+196$, maximal at $x=14$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "宽 $\\boxed{14\\text{ cm}}$，长 $y=28-14-\\dfrac{7\\pi}{2}=\\boxed{14-\\dfrac{7\\pi}{2}\\approx3.0\\text{ cm}}$，最大面积 $\\boxed{196\\text{ cm}^2}$。",
+     "textEn": "Width $\\boxed{14\\text{ cm}}$, length $y=28-14-\\dfrac{7\\pi}{2}=\\boxed{14-\\dfrac{7\\pi}{2}\\approx3.0\\text{ cm}}$, greatest area $\\boxed{196\\text{ cm}^2}$."
+    }
+   ]
+  },
+  {
+   "no": "3.3",
+   "date": "2025-02-19",
+   "page": 1,
+   "file": "2025-02-19-p01-3_3.webp",
+   "nq": "notes/q/ch02/2025-02-19-p01-3_3.webp",
+   "topicZh": "球场跑道形·最大面积",
+   "topicEn": "Stadium shape, greatest area",
+   "zh": "如图所示，足球场的周界为 $400\\text{ m}$。求面积最大时球场的尺寸，并求这个最大面积。",
+   "en": "As shown, the perimeter of the football field is $400\\text{ m}$. Find the size of the field when its area is greatest, and find the greatest area.",
+   "hint": "设两端半圆半径为 $x$、中间矩形长 $y$。两个半圆的弧合起来是一个整圆，周长 $2\\pi x$，所以 $2y+2\\pi x=400$。面积 $=2xy+\\pi x^2$，代入 $y$ 后是一条开口向下的抛物线。",
+   "hintEn": "Let the semicircles have radius $x$ and the rectangle length $y$. The two arcs make one full circle of circumference $2\\pi x$, so $2y+2\\pi x=400$. Area $=2xy+\\pi x^2$; substituting $y$ gives a downward parabola.",
+   "sol": [
+    {
+     "label": "周长",
+     "labelEn": "Perimeter",
+     "text": "$2y+2\\pi x=400\\Rightarrow y=200-\\pi x$。",
+     "textEn": "$2y+2\\pi x=400\\Rightarrow y=200-\\pi x$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$A=2xy+\\pi x^2=2x(200-\\pi x)+\\pi x^2=400x-\\pi x^2$。",
+     "textEn": "$A=2xy+\\pi x^2=2x(200-\\pi x)+\\pi x^2=400x-\\pi x^2$."
+    },
+    {
+     "label": "配方",
+     "labelEn": "Complete the square",
+     "text": "$A=-\\pi\\left(x-\\dfrac{200}{\\pi}\\right)^2+\\dfrac{40000}{\\pi}$。",
+     "textEn": "$A=-\\pi\\left(x-\\dfrac{200}{\\pi}\\right)^2+\\dfrac{40000}{\\pi}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "半径 $x=\\dfrac{200}{\\pi}\\approx63.7\\text{ m}$，$y=0$，最大面积 $\\dfrac{40000}{\\pi}\\approx12732\\text{ m}^2$。此时图形退化成一个圆——数学上的最大值，现实中当然不会这样建球场。",
+     "textEn": "Radius $x=\\dfrac{200}{\\pi}\\approx63.7\\text{ m}$, $y=0$, greatest area $\\dfrac{40000}{\\pi}\\approx12732\\text{ m}^2$. The shape degenerates into a circle: the mathematical maximum, though no real pitch is built that way."
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2025-02-19",
+   "page": 1,
+   "file": "2025-02-19-p01-5.webp",
+   "nq": "notes/q/ch02/2025-02-19-p01-5.webp",
+   "topicZh": "长方窗加半圆·最大面积",
+   "topicEn": "Window with a semicircular top",
+   "zh": "右图所示的窗子其形状是一长方形套上一半圆所构成的，整个窗子的周长为 $300\\text{ cm}$。若欲此窗子的面积为极大，则其圆半径 $r$ 应是多少？",
+   "en": "The window shown consists of a rectangle topped by a semicircle, and its total perimeter is $300\\text{ cm}$. If the area of the window is to be maximised, what should the radius $r$ be?",
+   "hint": "周长 = 两条竖边 $2h$ ＋ 底边 $2r$ ＋ 半圆弧 $\\pi r$，得 $h=150-r-\\dfrac{\\pi r}{2}$。面积 = $2rh+\\dfrac{\\pi r^2}{2}$，代入后是 $r$ 的二次式，配方定 $r$。",
+   "hintEn": "Perimeter $=$ two uprights $2h$ $+$ base $2r$ $+$ semicircular arc $\\pi r$, giving $h=150-r-\\dfrac{\\pi r}{2}$. Area $=2rh+\\dfrac{\\pi r^2}{2}$; after substituting it is a quadratic in $r$, so complete the square.",
+   "sol": [
+    {
+     "label": "周长",
+     "labelEn": "Perimeter",
+     "text": "$2h+2r+\\pi r=300\\Rightarrow h=150-r-\\dfrac{\\pi}{2}r$。",
+     "textEn": "$2h+2r+\\pi r=300\\Rightarrow h=150-r-\\dfrac{\\pi}{2}r$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$A=2rh+\\dfrac{\\pi r^2}{2}=2r\\left(150-r-\\dfrac{\\pi}{2}r\\right)+\\dfrac{\\pi r^2}{2}=300r-2r^2-\\dfrac{\\pi}{2}r^2$。",
+     "textEn": "$A=2rh+\\dfrac{\\pi r^2}{2}=2r\\left(150-r-\\dfrac{\\pi}{2}r\\right)+\\dfrac{\\pi r^2}{2}=300r-2r^2-\\dfrac{\\pi}{2}r^2$."
+    },
+    {
+     "label": "求顶点",
+     "labelEn": "Vertex",
+     "text": "$A=-\\left(2+\\dfrac{\\pi}{2}\\right)\\left[r-\\dfrac{300}{4+\\pi}\\right]^2+\\dfrac{45000}{4+\\pi}$。",
+     "textEn": "$A=-\\left(2+\\dfrac{\\pi}{2}\\right)\\left[r-\\dfrac{300}{4+\\pi}\\right]^2+\\dfrac{45000}{4+\\pi}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{r=\\dfrac{300}{4+\\pi}\\approx42.0\\text{ cm}}$，此时 $h=150-\\dfrac{300}{4+\\pi}\\left(1+\\dfrac{\\pi}{2}\\right)\\approx27.0\\text{ cm}$。",
+     "textEn": "$\\boxed{r=\\dfrac{300}{4+\\pi}\\approx42.0\\text{ cm}}$, with $h=150-\\dfrac{300}{4+\\pi}\\left(1+\\dfrac{\\pi}{2}\\right)\\approx27.0\\text{ cm}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把面积展开成 $300r-2r^2-\\pi r^2$ 后就停了（写了「不能再做下去」）；$\\dfrac{\\pi r^2}{2}$ 那一项应抵掉一部分，正确是 $300r-2r^2-\\dfrac{\\pi}{2}r^2$，照此配方即得上面的 $r$。",
+     "textEn": "The scan expands the area to $300r-2r^2-\\pi r^2$ and stops there; the $\\dfrac{\\pi r^2}{2}$ term should cancel part of it, giving $300r-2r^2-\\dfrac{\\pi}{2}r^2$, from which the $r$ above follows."
+    }
+   ]
+  },
+  {
+   "no": "3.4",
+   "date": "2025-02-19",
+   "page": 2,
+   "file": "2025-02-19-p02-3_4.webp",
+   "nq": "notes/q/ch02/2025-02-19-p02-3_4.webp",
+   "topicZh": "抛物线与直线交点",
+   "topicEn": "Intersection of a parabola and a line",
+   "zh": "求 $y=2x^2-x+9$ 与 $y=4x+5$ 的交点。",
+   "en": "Find the intersection of $y=2x^2-x+9$ and $y=4x+5$.",
+   "hint": "交点即方程组联立：「解方程组」= 把两式相减得一个一元二次方程，再看它的判别式。$\\Delta<0$ 就是「无交点」，不必真的解出根。",
+   "hintEn": "Intersections solve the system: subtract to get one quadratic and inspect its discriminant. $\\Delta<0$ simply means no intersection — no need to find roots.",
+   "sol": [
+    {
+     "label": "联立",
+     "labelEn": "Eliminate y",
+     "text": "$4x+5=2x^2-x+9\\Rightarrow2x^2-5x+4=0$。",
+     "textEn": "$4x+5=2x^2-x+9\\Rightarrow2x^2-5x+4=0$."
+    },
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=25-4(2)(4)=25-32=-7<0$。",
+     "textEn": "$\\Delta=25-4(2)(4)=25-32=-7<0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "没有实根，所以两者 $\\boxed{\\text{没有交点}}$。",
+     "textEn": "No real roots, so there are $\\boxed{\\text{no intersections}}$."
+    }
+   ]
+  },
+  {
+   "no": "3.5",
+   "date": "2025-02-19",
+   "page": 2,
+   "file": "2025-02-19-p02-3_5.webp",
+   "nq": "notes/q/ch02/2025-02-19-p02-3_5.webp",
+   "topicZh": "与 x 轴相切",
+   "topicEn": "Tangent to the x-axis",
+   "zh": "若 $y=4x^2+(p+3)x+p-1$ 与 $x$ 轴相切，求 $p$ 的值。",
+   "en": "If $y=4x^2+(p+3)x+p-1$ is tangent to the $x$-axis, find the value of $p$.",
+   "hint": "「与 $x$ 轴相切」就是只有一个交点，即 $\\Delta=0$（$\\Delta>0$ 是两个交点，$\\Delta<0$ 是无交点）。这里算出来恰好是完全平方，只有一个 $p$。",
+   "hintEn": "\"Tangent to the $x$-axis\" means exactly one intersection, i.e. $\\Delta=0$ (while $\\Delta>0$ gives two and $\\Delta<0$ none). Here it turns out to be a perfect square, so there is a single $p$.",
+   "sol": [
+    {
+     "label": "令 Δ=0",
+     "labelEn": "Set Δ=0",
+     "text": "$(p+3)^2-4(4)(p-1)=p^2+6p+9-16p+16=p^2-10p+25=0$。",
+     "textEn": "$(p+3)^2-4(4)(p-1)=p^2+6p+9-16p+16=p^2-10p+25=0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$(p-5)^2=0\\Rightarrow\\boxed{p=5}$（此时 $y=4x^2+8x+4=4(x+1)^2$，顶点 $(-1,0)$）。",
+     "textEn": "$(p-5)^2=0\\Rightarrow\\boxed{p=5}$ (then $y=4x^2+8x+4=4(x+1)^2$, vertex $(-1,0)$)."
+    }
+   ]
+  },
+  {
+   "no": "3.6",
+   "date": "2025-02-19",
+   "page": 2,
+   "file": "2025-02-19-p02-3_6.webp",
+   "nq": "notes/q/ch02/2025-02-19-p02-3_6.webp",
+   "topicZh": "抛物线与直线相切",
+   "topicEn": "Parabola tangent to a line",
+   "zh": "若 $y=-x^2+1$ 与 $y=(2m+1)x+5$ 相切，求 $m$ 的值。",
+   "en": "If $y=-x^2+1$ is tangent to $y=(2m+1)x+5$, find the value of $m$.",
+   "hint": "把直线代进抛物线，整理成 $x^2+(2m+1)x+4=0$，相切就是 $\\Delta=0$。注意 $(2m+1)^2=16$ 开方有正负两支，所以 $m$ 有两个。",
+   "hintEn": "Substitute the line into the parabola to get $x^2+(2m+1)x+4=0$; tangency means $\\Delta=0$. Since $(2m+1)^2=16$ has both signs, there are two values of $m$.",
+   "sol": [
+    {
+     "label": "联立",
+     "labelEn": "Eliminate y",
+     "text": "$(2m+1)x+5=-x^2+1\\Rightarrow x^2+(2m+1)x+4=0$。",
+     "textEn": "$(2m+1)x+5=-x^2+1\\Rightarrow x^2+(2m+1)x+4=0$."
+    },
+    {
+     "label": "令 Δ=0",
+     "labelEn": "Set Δ=0",
+     "text": "$(2m+1)^2-16=0\\Rightarrow(2m+1)^2=16\\Rightarrow2m+1=\\pm4$。",
+     "textEn": "$(2m+1)^2-16=0\\Rightarrow(2m+1)^2=16\\Rightarrow2m+1=\\pm4$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{m=\\dfrac{3}{2}}$ 或 $\\boxed{m=-\\dfrac{5}{2}}$。",
+     "textEn": "$\\boxed{m=\\dfrac{3}{2}}$ or $\\boxed{m=-\\dfrac{5}{2}}$."
+    }
+   ]
+  },
+  {
+   "no": "3.7",
+   "date": "2025-02-19",
+   "page": 3,
+   "file": "2025-02-19-p03-3_7.webp",
+   "nq": "notes/q/ch02/2025-02-19-p03-3_7.webp",
+   "topicZh": "两交点·求 m 范围",
+   "topicEn": "Two intersections, range of m",
+   "zh": "若 $y=mx^2+9x-7$ 与 $x$ 轴有两个交点，求 $m$ 的范围。",
+   "en": "If $y=mx^2+9x-7$ has two intersection points with the $x$-axis, find the range of $m$.",
+   "hint": "两个交点 $\\Rightarrow\\Delta>0$，得 $81+28m>0$。别忘了「抛物线的二次项系数不能为 $0$」，$m\\neq0$ 要单独写出来。",
+   "hintEn": "Two intersections mean $\\Delta>0$, so $81+28m>0$. Do not forget the parabola needs a non-zero quadratic coefficient: state $m\\neq0$ separately.",
+   "sol": [
+    {
+     "label": "条件",
+     "labelEn": "Condition",
+     "text": "$\\Delta=81-4(m)(-7)=81+28m>0\\Rightarrow m>-\\dfrac{81}{28}$。",
+     "textEn": "$\\Delta=81-4(m)(-7)=81+28m>0\\Rightarrow m>-\\dfrac{81}{28}$."
+    },
+    {
+     "label": "二次项",
+     "labelEn": "Quadratic term",
+     "text": "$m\\neq0$。",
+     "textEn": "$m\\neq0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{m>-\\dfrac{81}{28},\\ m\\neq0}$。",
+     "textEn": "$\\boxed{m>-\\dfrac{81}{28},\\ m\\neq0}$."
+    }
+   ]
+  },
+  {
+   "no": "3.8",
+   "date": "2025-02-19",
+   "page": 3,
+   "file": "2025-02-19-p03-3_8.webp",
+   "nq": "notes/q/ch02/2025-02-19-p03-3_8.webp",
+   "topicZh": "无交点·求 a 范围",
+   "topicEn": "No intersection, range of a",
+   "zh": "若 $y=-x^2+(2a-3)x+7a-a^2$ 与 $y=3x-a$ 没有交点，求 $a$ 的范围。",
+   "en": "If $y=-x^2+(2a-3)x+7a-a^2$ has no intersection point with $y=3x-a$, find the range of $a$.",
+   "hint": "相减消 $y$ 得一个二次方程，再把它整体乘 $-1$ 让首项为正，方便算判别式。算完令 $\\Delta<0$ 解 $a$。",
+   "hintEn": "Subtract to eliminate $y$, then multiply by $-1$ so the leading coefficient is positive. Set $\\Delta<0$ and solve for $a$.",
+   "sol": [
+    {
+     "label": "联立",
+     "labelEn": "Eliminate y",
+     "text": "$-x^2+(2a-3)x+7a-a^2=3x-a\\Rightarrow-x^2+(2a-6)x+(8a-a^2)=0$，即 $x^2+(6-2a)x+(a^2-8a)=0$。",
+     "textEn": "$-x^2+(2a-3)x+7a-a^2=3x-a\\Rightarrow-x^2+(2a-6)x+(8a-a^2)=0$, i.e. $x^2+(6-2a)x+(a^2-8a)=0$."
+    },
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=(6-2a)^2-4(a^2-8a)=36-24a+4a^2-4a^2+32a=36+8a$。",
+     "textEn": "$\\Delta=(6-2a)^2-4(a^2-8a)=36-24a+4a^2-4a^2+32a=36+8a$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$36+8a<0\\Rightarrow\\boxed{a<-\\dfrac{9}{2}}$。",
+     "textEn": "$36+8a<0\\Rightarrow\\boxed{a<-\\dfrac{9}{2}}$."
+    }
+   ]
+  },
+  {
+   "no": "3.9",
+   "date": "2025-02-19",
+   "page": 3,
+   "file": "2025-02-19-p03-3_9.webp",
+   "nq": "notes/q/ch02/2025-02-19-p03-3_9.webp",
+   "topicZh": "证明恒有两个交点",
+   "topicEn": "Prove there are always two intersections",
+   "zh": "证明 $y=x^2+(2k-1)x-k+\\dfrac{1}{8}$ 与 $x$ 轴有两个交点。",
+   "en": "Prove that $y=x^2+(2k-1)x-k+\\dfrac{1}{8}$ has two intersections with the $x$-axis.",
+   "hint": "要证的是「对任意 $k$」都成立，所以算出 $\\Delta$ 后要说明它恒正：$4k^2+\\dfrac{1}{2}$ 是平方项加正数，与 $k$ 取什么无关。",
+   "hintEn": "You must show it holds for every $k$, so once $\\Delta$ is found, argue it is always positive: $4k^2+\\dfrac{1}{2}$ is a square plus a positive number, whatever $k$ is.",
+   "sol": [
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=(2k-1)^2-4\\left(-k+\\dfrac{1}{8}\\right)=4k^2-4k+1+4k-\\dfrac{1}{2}=4k^2+\\dfrac{1}{2}$。",
+     "textEn": "$\\Delta=(2k-1)^2-4\\left(-k+\\dfrac{1}{8}\\right)=4k^2-4k+1+4k-\\dfrac{1}{2}=4k^2+\\dfrac{1}{2}$."
+    },
+    {
+     "label": "恒正",
+     "labelEn": "Always positive",
+     "text": "$4k^2\\ge0$，故 $\\Delta\\ge\\dfrac{1}{2}>0$ 对一切实数 $k$ 成立。$\\blacksquare$",
+     "textEn": "$4k^2\\ge0$, so $\\Delta\\ge\\dfrac{1}{2}>0$ for all real $k$. $\\blacksquare$"
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$\\Delta>0\\Rightarrow$ 对任何 $k$ 都有两个相异实根，即与 $x$ 轴有两个交点。",
+     "textEn": "$\\Delta>0$ means two distinct real roots for every $k$, i.e. two intersections with the $x$-axis."
+    }
+   ]
+  },
+  {
+   "no": "4.1",
+   "date": "2025-02-19",
+   "page": 3,
+   "file": "2025-02-19-p03-4_1.webp",
+   "nq": "notes/q/ch02/2025-02-19-p03-4_1.webp",
+   "topicZh": "证明与 x 轴有交点",
+   "topicEn": "Prove an intersection with the x-axis",
+   "zh": "证明 $y=px^2-(p+q)x+q$ 与 $x$ 轴有交点。",
+   "en": "Prove that $y=px^2-(p+q)x+q$ has an intersection with the $x$-axis.",
+   "hint": "算出 $\\Delta=p^2-2pq+q^2$，看得出是 $(p-q)^2$。完全平方 $\\ge0$，就足以说明「有交点」（等号时是相切，仍算有交点）。也可以直接因式分解 $y=(x-1)(px-q)$ 看出根 $1$ 与 $\\dfrac{q}{p}$。",
+   "hintEn": "Compute $\\Delta=p^2-2pq+q^2$, which is $(p-q)^2$. A perfect square is $\\ge0$, enough for \"has an intersection\" (equality means tangency, still an intersection). Or factor $y=(x-1)(px-q)$ to see the roots $1$ and $\\dfrac{q}{p}$.",
+   "sol": [
+    {
+     "label": "判别式",
+     "labelEn": "Discriminant",
+     "text": "$\\Delta=[-(p+q)]^2-4pq=p^2+2pq+q^2-4pq=p^2-2pq+q^2=(p-q)^2$。",
+     "textEn": "$\\Delta=[-(p+q)]^2-4pq=p^2+2pq+q^2-4pq=p^2-2pq+q^2=(p-q)^2$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$(p-q)^2\\ge0$ 对一切 $p,q$ 成立，故与 $x$ 轴有交点。$\\blacksquare$",
+     "textEn": "$(p-q)^2\\ge0$ for all $p,q$, so it meets the $x$-axis. $\\blacksquare$"
+    },
+    {
+     "label": "另一种看法",
+     "labelEn": "Alternative",
+     "text": "$y=(x-1)(px-q)$，两根为 $1$ 与 $\\dfrac{q}{p}$，交点显然存在。",
+     "textEn": "$y=(x-1)(px-q)$ has roots $1$ and $\\dfrac{q}{p}$, so the intersections plainly exist."
+    }
+   ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-02-19",
+   "page": 4,
+   "file": "2025-02-19-p04-1_1.webp",
+   "nq": "notes/q/ch02/2025-02-19-p04-1_1.webp",
+   "topicZh": "无交点·求 k 范围",
+   "topicEn": "No intersection, range of k",
+   "zh": "若 $y=3x^2-6(k+1)x+(k+5)$ 的图像与 $x$ 轴没有交点，求 $k$ 的范围。",
+   "en": "If the graph of $y=3x^2-6(k+1)x+(k+5)$ has no intersection with the $x$-axis, find the range of $k$.",
+   "hint": "「没有交点」$\\Rightarrow\\Delta<0$。算前先把 $36(k+1)^2$ 里的公因数 $12$ 提出来，式子会小很多：$3(k+1)^2-(k+5)<0$，再因式分解成 $(3k-1)(k+2)<0$。",
+   "hintEn": "\"No intersection\" means $\\Delta<0$. Factor out $12$ from $36(k+1)^2$ first to keep numbers small: $3(k+1)^2-(k+5)<0$, then $(3k-1)(k+2)<0$.",
+   "sol": [
+    {
+     "label": "条件",
+     "labelEn": "Condition",
+     "text": "$\\Delta=36(k+1)^2-12(k+5)<0$，两边除 $12$：$3(k+1)^2-(k+5)<0$。",
+     "textEn": "$\\Delta=36(k+1)^2-12(k+5)<0$; divide by $12$: $3(k+1)^2-(k+5)<0$."
+    },
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$3k^2+6k+3-k-5<0\\Rightarrow3k^2+5k-2<0\\Rightarrow(3k-1)(k+2)<0$。",
+     "textEn": "$3k^2+6k+3-k-5<0\\Rightarrow3k^2+5k-2<0\\Rightarrow(3k-1)(k+2)<0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{-2<k<\\dfrac{1}{3}}$。",
+     "textEn": "$\\boxed{-2<k<\\dfrac{1}{3}}$."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-02-19",
+   "page": 4,
+   "file": "2025-02-19-p04-1_2.webp",
+   "nq": "notes/q/ch02/2025-02-19-p04-1_2.webp",
+   "topicZh": "x 轴与曲线相切",
+   "topicEn": "The x-axis is tangent to the curve",
+   "zh": "若 $x$ 轴与曲线 $y=(1-m)x^2+8x+3$ 相切，求 $m$ 的值。",
+   "en": "If the $x$-axis is tangent to the curve $y=(1-m)x^2+8x+3$, find the value of $m$.",
+   "hint": "$a=1-m$、$b=8$、$c=3$，相切即 $\\Delta=64-12(1-m)=0$。解这个一次方程即可，注意移项后的符号。",
+   "hintEn": "Here $a=1-m$, $b=8$, $c=3$; tangency means $\\Delta=64-12(1-m)=0$. Solve this linear equation, minding the signs when you move terms.",
+   "sol": [
+    {
+     "label": "令 Δ=0",
+     "labelEn": "Set Δ=0",
+     "text": "$64-4(1-m)(3)=0\\Rightarrow64-12+12m=0$。",
+     "textEn": "$64-4(1-m)(3)=0\\Rightarrow64-12+12m=0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$12m=-52\\Rightarrow\\boxed{m=-\\dfrac{13}{3}}$。",
+     "textEn": "$12m=-52\\Rightarrow\\boxed{m=-\\dfrac{13}{3}}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿上一行写对了 $12m=-52$，下一行却写成 $m=\\dfrac{13}{3}$，漏了负号；应为 $-\\dfrac{13}{3}$。另外题目印刷作 $y=x^2-mx^2+8x+3$，实际就是 $y=(1-m)x^2+8x+3$。",
+     "textEn": "The scan correctly writes $12m=-52$ but then $m=\\dfrac{13}{3}$, dropping the sign; it should be $-\\dfrac{13}{3}$. The printed $y=x^2-mx^2+8x+3$ is just $y=(1-m)x^2+8x+3$."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-02-19",
+   "page": 4,
+   "file": "2025-02-19-p04-1_3.webp",
+   "nq": "notes/q/ch02/2025-02-19-p04-1_3.webp",
+   "topicZh": "分式和求 k",
+   "topicEn": "A sum of quotients of roots",
+   "zh": "若 $\\alpha$ 与 $\\beta$ 是 $4x^2-8x+7=0$ 的两根，且 $\\dfrac{k}{\\alpha}+\\dfrac{k}{\\beta}=\\dfrac{16}{7}$，求 $k$ 的值。",
+   "en": "If $\\alpha$ and $\\beta$ are two roots of $4x^2-8x+7=0$ and $\\dfrac{k}{\\alpha}+\\dfrac{k}{\\beta}=\\dfrac{16}{7}$, find the value of $k$.",
+   "hint": "通分成 $\\dfrac{k(\\alpha+\\beta)}{\\alpha\\beta}$，再代韦达：$\\alpha+\\beta=2$、$\\alpha\\beta=\\dfrac{7}{4}$。得 $\\dfrac{8k}{7}=\\dfrac{16}{7}$。",
+   "hintEn": "Combine into $\\dfrac{k(\\alpha+\\beta)}{\\alpha\\beta}$ and use Vieta: $\\alpha+\\beta=2$, $\\alpha\\beta=\\dfrac{7}{4}$, giving $\\dfrac{8k}{7}=\\dfrac{16}{7}$.",
+   "sol": [
+    {
+     "label": "韦达",
+     "labelEn": "Vieta",
+     "text": "$\\alpha+\\beta=\\dfrac{8}{4}=2$，$\\alpha\\beta=\\dfrac{7}{4}$。",
+     "textEn": "$\\alpha+\\beta=\\dfrac{8}{4}=2$, $\\alpha\\beta=\\dfrac{7}{4}$."
+    },
+    {
+     "label": "通分",
+     "labelEn": "Combine",
+     "text": "$\\dfrac{k\\beta+k\\alpha}{\\alpha\\beta}=\\dfrac{k(2)}{\\frac{7}{4}}=\\dfrac{8k}{7}$。",
+     "textEn": "$\\dfrac{k\\beta+k\\alpha}{\\alpha\\beta}=\\dfrac{k(2)}{\\frac{7}{4}}=\\dfrac{8k}{7}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\dfrac{8k}{7}=\\dfrac{16}{7}\\Rightarrow\\boxed{k=2}$。",
+     "textEn": "$\\dfrac{8k}{7}=\\dfrac{16}{7}\\Rightarrow\\boxed{k=2}$."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-02-19",
+   "page": 4,
+   "file": "2025-02-19-p04-1_4.webp",
+   "nq": "notes/q/ch02/2025-02-19-p04-1_4.webp",
+   "topicZh": "已知根为 α 与 1/β",
+   "topicEn": "Roots α and 1/β",
+   "zh": "已知方程式 $\\beta x^2+\\alpha x-9x+2\\alpha-4=0\\ (\\beta\\neq0)$，若 $\\alpha$ 及 $\\dfrac{1}{\\beta}$ 为方程式的两根，求 $\\alpha+\\beta$ 的值。",
+   "en": "Given the equation $\\beta x^2+\\alpha x-9x+2\\alpha-4=0\\ (\\beta\\neq0)$, if $\\alpha$ and $\\dfrac{1}{\\beta}$ are two roots of the equation, find the value of $\\alpha+\\beta$.",
+   "hint": "先并项成 $\\beta x^2+(\\alpha-9)x+(2\\alpha-4)=0$，再用韦达写「积」：$\\alpha\\cdot\\dfrac{1}{\\beta}=\\dfrac{2\\alpha-4}{\\beta}$，两边乘 $\\beta$ 就得 $\\alpha$。再由「和」求 $\\beta$。",
+   "hintEn": "Collect terms: $\\beta x^2+(\\alpha-9)x+(2\\alpha-4)=0$; then use the product from Vieta, $\\alpha\\cdot\\dfrac{1}{\\beta}=\\dfrac{2\\alpha-4}{\\beta}$; multiply by $\\beta$ to get $\\alpha$. Then use the sum to get $\\beta$.",
+   "sol": [
+    {
+     "label": "并项",
+     "labelEn": "Collect",
+     "text": "$\\beta x^2+(\\alpha-9)x+(2\\alpha-4)=0$。",
+     "textEn": "$\\beta x^2+(\\alpha-9)x+(2\\alpha-4)=0$."
+    },
+    {
+     "label": "积",
+     "labelEn": "Product",
+     "text": "$\\alpha\\cdot\\dfrac{1}{\\beta}=\\dfrac{2\\alpha-4}{\\beta}\\Rightarrow\\alpha=2\\alpha-4\\Rightarrow\\alpha=4$。",
+     "textEn": "$\\alpha\\cdot\\dfrac{1}{\\beta}=\\dfrac{2\\alpha-4}{\\beta}\\Rightarrow\\alpha=2\\alpha-4\\Rightarrow\\alpha=4$."
+    },
+    {
+     "label": "和",
+     "labelEn": "Sum",
+     "text": "$\\alpha+\\dfrac{1}{\\beta}=\\dfrac{9-\\alpha}{\\beta}$，代 $\\alpha=4$：$4\\beta+1=5\\Rightarrow\\beta=1$。",
+     "textEn": "$\\alpha+\\dfrac{1}{\\beta}=\\dfrac{9-\\alpha}{\\beta}$; with $\\alpha=4$: $4\\beta+1=5\\Rightarrow\\beta=1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{\\alpha+\\beta=5}$。",
+     "textEn": "$\\boxed{\\alpha+\\beta=5}$."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-02-19",
+   "page": 5,
+   "file": "2025-02-19-p05-1_5.webp",
+   "nq": "notes/q/ch02/2025-02-19-p05-1_5.webp",
+   "topicZh": "由根的平方反求原根造方程",
+   "topicEn": "Recover roots from their squares",
+   "zh": "若 $\\alpha^2$ 与 $\\beta^2$ 是 $4x^2-12x+1=0$ 的两根，且 $\\alpha,\\beta>0$，求以 $\\alpha$ 与 $\\beta$ 为根的新二次方程式。",
+   "en": "If $\\alpha^2$ and $\\beta^2$ are two roots of $4x^2-12x+1=0$ and $\\alpha,\\beta>0$, form a new quadratic equation with $\\alpha$ and $\\beta$ as roots.",
+   "hint": "由原方程得 $\\alpha^2+\\beta^2=3$、$\\alpha^2\\beta^2=\\dfrac{1}{4}$。开方时 $\\alpha,\\beta>0$ 保证 $\\alpha\\beta=+\\dfrac{1}{2}$ 而不取负；再由 $(\\alpha+\\beta)^2=\\alpha^2+\\beta^2+2\\alpha\\beta=4$ 得和。",
+   "hintEn": "The given equation yields $\\alpha^2+\\beta^2=3$ and $\\alpha^2\\beta^2=\\dfrac{1}{4}$. Since $\\alpha,\\beta>0$, take $\\alpha\\beta=+\\dfrac{1}{2}$; then $(\\alpha+\\beta)^2=\\alpha^2+\\beta^2+2\\alpha\\beta=4$ gives the sum.",
+   "sol": [
+    {
+     "label": "韦达",
+     "labelEn": "Vieta",
+     "text": "$\\alpha^2+\\beta^2=\\dfrac{12}{4}=3$，$\\alpha^2\\beta^2=\\dfrac{1}{4}\\Rightarrow\\alpha\\beta=\\dfrac{1}{2}$。",
+     "textEn": "$\\alpha^2+\\beta^2=\\dfrac{12}{4}=3$, $\\alpha^2\\beta^2=\\dfrac{1}{4}\\Rightarrow\\alpha\\beta=\\dfrac{1}{2}$."
+    },
+    {
+     "label": "求和",
+     "labelEn": "Sum",
+     "text": "$(\\alpha+\\beta)^2=3+2\\left(\\dfrac{1}{2}\\right)=4\\Rightarrow\\alpha+\\beta=2$（取正）。",
+     "textEn": "$(\\alpha+\\beta)^2=3+2\\left(\\dfrac{1}{2}\\right)=4\\Rightarrow\\alpha+\\beta=2$ (positive)."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$x^2-2x+\\dfrac{1}{2}=0$，即 $\\boxed{2x^2-4x+1=0}$。",
+     "textEn": "$x^2-2x+\\dfrac{1}{2}=0$, i.e. $\\boxed{2x^2-4x+1=0}$."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-02-19",
+   "page": 5,
+   "file": "2025-02-19-p05-1_7.webp",
+   "nq": "notes/q/ch02/2025-02-19-p05-1_7.webp",
+   "topicZh": "两根之差·求 k",
+   "topicEn": "Given the difference of roots",
+   "zh": "已知方程式 $2x^2+7x+k=0$ 的两根之差为 $\\dfrac{1}{2}$，求 $k$ 的值。",
+   "en": "Given that the difference between the two roots of $2x^2+7x+k=0$ is $\\dfrac{1}{2}$, find the value of $k$.",
+   "hint": "两根设为 $\\alpha$、$\\alpha-\\dfrac{1}{2}$（谁大谁小不影响结果）。或者用 $(\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta$：左边 $\\dfrac{1}{4}$，右边 $\\dfrac{49}{4}-2k$，一步到位。",
+   "hintEn": "Take the roots as $\\alpha$ and $\\alpha-\\dfrac{1}{2}$ (order does not matter), or use $(\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta$: left $\\dfrac{1}{4}$, right $\\dfrac{49}{4}-2k$ — one step.",
+   "sol": [
+    {
+     "label": "韦达",
+     "labelEn": "Vieta",
+     "text": "$\\alpha+\\beta=-\\dfrac{7}{2}$，$\\alpha\\beta=\\dfrac{k}{2}$。",
+     "textEn": "$\\alpha+\\beta=-\\dfrac{7}{2}$, $\\alpha\\beta=\\dfrac{k}{2}$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$\\dfrac{1}{4}=\\dfrac{49}{4}-4\\left(\\dfrac{k}{2}\\right)=\\dfrac{49}{4}-2k$。",
+     "textEn": "$\\dfrac{1}{4}=\\dfrac{49}{4}-4\\left(\\dfrac{k}{2}\\right)=\\dfrac{49}{4}-2k$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$2k=12\\Rightarrow\\boxed{k=6}$（两根为 $-3$ 与 $-\\dfrac{5}{2}$）。",
+     "textEn": "$2k=12\\Rightarrow\\boxed{k=6}$ (roots $-3$ and $-\\dfrac{5}{2}$)."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-02-19",
+   "page": 5,
+   "file": "2025-02-19-p05-1_8.webp",
+   "nq": "notes/q/ch02/2025-02-19-p05-1_8.webp",
+   "topicZh": "由平方和与 (α−1)(β−1) 造方程",
+   "topicEn": "Equation from sum of squares and a shifted product",
+   "zh": "已知 $\\alpha>0$、$\\beta>0$，$\\alpha^2+\\beta^2=\\dfrac{17}{4}$，$(\\alpha-1)(\\beta-1)=-\\dfrac{1}{2}$。求以 $\\alpha$ 和 $\\beta$ 为根的新二次方程式。",
+   "en": "Given $\\alpha>0$, $\\beta>0$, $\\alpha^2+\\beta^2=\\dfrac{17}{4}$ and $(\\alpha-1)(\\beta-1)=-\\dfrac{1}{2}$, form a new quadratic equation with $\\alpha$ and $\\beta$ as roots.",
+   "hint": "设和 $s=\\alpha+\\beta$、积 $p=\\alpha\\beta$。第二个条件展开是 $p-s+1=-\\dfrac{1}{2}$，即 $p=s-\\dfrac{3}{2}$。代进 $s^2-2p=\\dfrac{17}{4}$ 得 $s$ 的二次方程，解出后要用 $\\alpha,\\beta>0$ 舍掉负根。",
+   "hintEn": "Let $s=\\alpha+\\beta$, $p=\\alpha\\beta$. The second condition expands to $p-s+1=-\\dfrac{1}{2}$, i.e. $p=s-\\dfrac{3}{2}$. Substitute into $s^2-2p=\\dfrac{17}{4}$ for a quadratic in $s$; then use $\\alpha,\\beta>0$ to discard the negative root.",
+   "sol": [
+    {
+     "label": "化条件",
+     "labelEn": "Rewrite",
+     "text": "$(\\alpha-1)(\\beta-1)=\\alpha\\beta-(\\alpha+\\beta)+1=-\\dfrac{1}{2}\\Rightarrow p=s-\\dfrac{3}{2}$。",
+     "textEn": "$(\\alpha-1)(\\beta-1)=\\alpha\\beta-(\\alpha+\\beta)+1=-\\dfrac{1}{2}\\Rightarrow p=s-\\dfrac{3}{2}$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$s^2-2\\left(s-\\dfrac{3}{2}\\right)=\\dfrac{17}{4}\\Rightarrow4s^2-8s-5=0$。",
+     "textEn": "$s^2-2\\left(s-\\dfrac{3}{2}\\right)=\\dfrac{17}{4}\\Rightarrow4s^2-8s-5=0$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$s=\\dfrac{8\\pm12}{8}$，即 $s=\\dfrac{5}{2}$ 或 $s=-\\dfrac{1}{2}$；因 $\\alpha,\\beta>0$，取 $s=\\dfrac{5}{2}$，于是 $p=\\dfrac{5}{2}-\\dfrac{3}{2}=1$。",
+     "textEn": "$s=\\dfrac{8\\pm12}{8}$, i.e. $s=\\dfrac{5}{2}$ or $s=-\\dfrac{1}{2}$; since $\\alpha,\\beta>0$, take $s=\\dfrac{5}{2}$, so $p=\\dfrac{5}{2}-\\dfrac{3}{2}=1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$x^2-\\dfrac{5}{2}x+1=0$，即 $\\boxed{2x^2-5x+2=0}$。",
+     "textEn": "$x^2-\\dfrac{5}{2}x+1=0$, i.e. $\\boxed{2x^2-5x+2=0}$."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-02-19",
+   "page": 6,
+   "file": "2025-02-19-p06-1_9.webp",
+   "nq": "notes/q/ch02/2025-02-19-p06-1_9.webp",
+   "topicZh": "根号之和",
+   "topicEn": "Sum of the square roots",
+   "zh": "若 $\\alpha$ 与 $\\beta$ 是 $x^2-10x+4=0$ 的两根，且 $\\alpha>0$、$\\beta>0$，求 $\\sqrt{\\alpha}+\\sqrt{\\beta}$ 的值。",
+   "en": "If $\\alpha$ and $\\beta$ are two roots of $x^2-10x+4=0$ and $\\alpha>0$, $\\beta>0$, find the value of $\\sqrt{\\alpha}+\\sqrt{\\beta}$.",
+   "hint": "设 $k=\\sqrt\\alpha+\\sqrt\\beta$，平方：$k^2=\\alpha+\\beta+2\\sqrt{\\alpha\\beta}$。$\\alpha\\beta=4$ 开根号正好是整数 $2$，所以 $k^2=10+4=14$。",
+   "hintEn": "Put $k=\\sqrt\\alpha+\\sqrt\\beta$; squaring gives $k^2=\\alpha+\\beta+2\\sqrt{\\alpha\\beta}$. Here $\\alpha\\beta=4$ so the root is exactly $2$ and $k^2=10+4=14$.",
+   "sol": [
+    {
+     "label": "韦达",
+     "labelEn": "Vieta",
+     "text": "$\\alpha+\\beta=10$，$\\alpha\\beta=4$。",
+     "textEn": "$\\alpha+\\beta=10$, $\\alpha\\beta=4$."
+    },
+    {
+     "label": "平方",
+     "labelEn": "Square",
+     "text": "$(\\sqrt\\alpha+\\sqrt\\beta)^2=10+2\\sqrt4=10+4=14$。",
+     "textEn": "$(\\sqrt\\alpha+\\sqrt\\beta)^2=10+2\\sqrt4=10+4=14$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{\\sqrt{14}}$。",
+     "textEn": "$\\boxed{\\sqrt{14}}$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-02-19",
+   "page": 6,
+   "file": "2025-02-19-p06-2_1.webp",
+   "nq": "notes/q/ch02/2025-02-19-p06-2_1.webp",
+   "topicZh": "分式之和",
+   "topicEn": "Sum of two quotients",
+   "zh": "若 $\\alpha$ 与 $\\beta$ 是方程式 $2x^2+3x-4=0$ 的两根，求 $\\dfrac{2}{\\alpha}+\\dfrac{2}{\\beta}$ 的值。",
+   "en": "If $\\alpha$ and $\\beta$ are two roots of the equation $2x^2+3x-4=0$, find the value of $\\dfrac{2}{\\alpha}+\\dfrac{2}{\\beta}$.",
+   "hint": "通分：$\\dfrac{2(\\alpha+\\beta)}{\\alpha\\beta}$。代 $\\alpha+\\beta=-\\dfrac{3}{2}$、$\\alpha\\beta=-2$，注意两个负号相除得正。",
+   "hintEn": "Combine: $\\dfrac{2(\\alpha+\\beta)}{\\alpha\\beta}$. Substitute $\\alpha+\\beta=-\\dfrac{3}{2}$ and $\\alpha\\beta=-2$; two negatives divide to a positive.",
+   "sol": [
+    {
+     "label": "韦达",
+     "labelEn": "Vieta",
+     "text": "$\\alpha+\\beta=-\\dfrac{3}{2}$，$\\alpha\\beta=-2$。",
+     "textEn": "$\\alpha+\\beta=-\\dfrac{3}{2}$, $\\alpha\\beta=-2$."
+    },
+    {
+     "label": "通分",
+     "labelEn": "Combine",
+     "text": "$\\dfrac{2\\beta+2\\alpha}{\\alpha\\beta}=\\dfrac{2\\left(-\\dfrac{3}{2}\\right)}{-2}=\\dfrac{-3}{-2}$。",
+     "textEn": "$\\dfrac{2\\beta+2\\alpha}{\\alpha\\beta}=\\dfrac{2\\left(-\\dfrac{3}{2}\\right)}{-2}=\\dfrac{-3}{-2}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{\\dfrac{3}{2}}$。",
+     "textEn": "$\\boxed{\\dfrac{3}{2}}$."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-02-19",
+   "page": 6,
+   "file": "2025-02-19-p06-2_2.webp",
+   "nq": "notes/q/ch02/2025-02-19-p06-2_2.webp",
+   "topicZh": "由图像判断系数符号（选择题）",
+   "topicEn": "Signs of coefficients from a graph (MCQ)",
+   "zh": "如图所示为 $y=ax^2+bx+c$ 的图像，下列何者正确？\n\nA $a>0$　B $ab<0$　C $\\dfrac{c}{a}>0$　D $b^2-4ac<0$",
+   "en": "The figure shows the graph of $y=ax^2+bx+c$. Which of the following is TRUE?\n\nA $a>0$　B $ab<0$　C $\\dfrac{c}{a}>0$　D $b^2-4ac<0$",
+   "hint": "从图读三件事：开口向下 $\\Rightarrow a<0$；与 $x$ 轴有两个交点 $\\Rightarrow\\Delta>0$；$y$ 轴截距在正半轴 $\\Rightarrow c>0$。再看对称轴在 $y$ 轴右侧，$x=-\\dfrac{b}{2a}>0$，配合 $a<0$ 推出 $b>0$，所以 $ab<0$。",
+   "hintEn": "Read three facts: it opens downward, so $a<0$; it cuts the $x$-axis twice, so $\\Delta>0$; the $y$-intercept is positive, so $c>0$. The axis lies right of the $y$-axis, $x=-\\dfrac{b}{2a}>0$, so with $a<0$ we get $b>0$, hence $ab<0$.",
+   "sol": [
+    {
+     "label": "符号",
+     "labelEn": "Signs",
+     "text": "$a<0$（开口向下），$c>0$（$y$ 截距为正），$\\Delta=b^2-4ac>0$（两交点）。",
+     "textEn": "$a<0$ (opens down), $c>0$ (positive $y$-intercept), $\\Delta=b^2-4ac>0$ (two intersections)."
+    },
+    {
+     "label": "定 b",
+     "labelEn": "Sign of b",
+     "text": "$-\\dfrac{b}{2a}>0$ 且 $a<0\\Rightarrow b>0$。",
+     "textEn": "$-\\dfrac{b}{2a}>0$ with $a<0\\Rightarrow b>0$."
+    },
+    {
+     "label": "逐项检验",
+     "labelEn": "Check options",
+     "text": "A 错（$a<0$）；C 错（$\\dfrac{c}{a}<0$）；D 错（$\\Delta>0$）；B 对（$ab<0$）。",
+     "textEn": "A false ($a<0$); C false ($\\dfrac{c}{a}<0$); D false ($\\Delta>0$); B true ($ab<0$)."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{\\text{B}}$。",
+     "textEn": "$\\boxed{\\text{B}}$."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-02-19",
+   "page": 6,
+   "file": "2025-02-19-p06-2_4.webp",
+   "nq": "notes/q/ch02/2025-02-19-p06-2_4.webp",
+   "topicZh": "两相异非零实根·求 m 范围",
+   "topicEn": "Two distinct non-zero roots, range of m",
+   "zh": "二次方程式 $2x^2-4x+m-2=0$ 有两个相异的非零实根，求 $m$ 的范围。",
+   "en": "The quadratic equation $2x^2-4x+m-2=0$ has two distinct non-zero real roots. Find the range of $m$.",
+   "hint": "两个字眼各给一个条件：「相异」$\\Rightarrow\\Delta>0$；「非零」$\\Rightarrow$ 常数项 $\\neq0$（两根之积 $\\dfrac{m-2}{2}\\neq0$）。两条件取交集，别只写 $m<4$。",
+   "hintEn": "Two words, two conditions: \"distinct\" means $\\Delta>0$; \"non-zero\" means the constant term is non-zero (product $\\dfrac{m-2}{2}\\neq0$). Intersect them — not just $m<4$.",
+   "sol": [
+    {
+     "label": "相异",
+     "labelEn": "Distinct",
+     "text": "$\\Delta=16-8(m-2)=32-8m>0\\Rightarrow m<4$。",
+     "textEn": "$\\Delta=16-8(m-2)=32-8m>0\\Rightarrow m<4$."
+    },
+    {
+     "label": "非零",
+     "labelEn": "Non-zero",
+     "text": "$m-2\\neq0\\Rightarrow m\\neq2$（$m=2$ 时方程为 $2x^2-4x=0$，有一根是 $0$）。",
+     "textEn": "$m-2\\neq0\\Rightarrow m\\neq2$ (at $m=2$ the equation is $2x^2-4x=0$, with a zero root)."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\boxed{m<4,\\ m\\neq2}$。",
+     "textEn": "$\\boxed{m<4,\\ m\\neq2}$."
+    }
+   ]
   }
  ],
  "3": [
