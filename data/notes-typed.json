@@ -6515,6 +6515,12 @@
      "labelEn": "Answer",
      "text": "$x<-1$ 或 $1<x<2$。",
      "textEn": "$x<-1$ or $1<x<2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "两边同乘 $x^2(x-1)^2>0$（$x\\ne0,1$）不会翻号，得 $x(x-1)^2<2(x-1)$，即 $(x-1)(x-2)(x+1)<0$，直接读出 $x<-1$ 或 $1<x<2$，不必列符号表。",
+     "textEn": "Multiply both sides by $x^2(x-1)^2>0$ (for $x\\ne 0,1$), which keeps the direction: $x(x-1)^2<2(x-1)$, i.e. $(x-1)(x-2)(x+1)<0$, so $x<-1$ or $1<x<2$ at once, with no sign chart."
     }
    ]
   },
@@ -6561,6 +6567,12 @@
      "labelEn": "Note",
      "text": "这一步用了 $b>0$。若 $b<0$，例如 $a=-8$、$b=-4$、$c=3$，则 $\\dfrac ab=2$ 而 $\\dfrac{a+c}{b+c}=5$，反而是 B 成立；原题默认 $b>0$，所以答案取 A。",
      "textEn": "The argument uses $b>0$. If $b<0$, say $a=-8$, $b=-4$, $c=3$, then $\\dfrac ab=2$ while $\\dfrac{a+c}{b+c}=5$, so option B would hold instead; the question implicitly takes $b>0$, hence A."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "把 $\\dfrac ab$ 看成原点连到 $(b,a)$ 的斜率。$a>b>0$ 说明斜率大于 $1$；分子分母同加 $c$ 后点变成 $(b+c,a+c)$，更靠近对角线，斜率下降，故 $\\dfrac ab>\\dfrac{a+c}{b+c}$。",
+     "textEn": "Read $\\dfrac ab$ as the slope of the line from the origin to $(b,a)$. Since $a>b>0$ that slope exceeds $1$; adding $c$ to both coordinates moves the point to $(b+c,a+c)$, closer to the diagonal, so the slope drops: $\\dfrac ab>\\dfrac{a+c}{b+c}$."
     }
    ]
   },
@@ -6607,6 +6619,12 @@
      "labelEn": "Check",
      "text": "取 $x=-0.1$、$y=0.8$：$-0.111<-0.109<-0.1$，与 B 一致。",
      "textEn": "Take $x=-0.1$, $y=0.8$: $-0.111<-0.109<-0.1$, consistent with B."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "两次作差即可，不必取倒数：$\\dfrac{x}{1+x}-\\dfrac{x}{1+xy}=\\dfrac{x^2(y-1)}{(1+x)(1+xy)}<0$（因 $y<1$）；$\\dfrac{x}{1+xy}-x=\\dfrac{-x^2y}{1+xy}<0$。两个分母都为正，故 $\\dfrac{x}{1+x}<\\dfrac{x}{1+xy}<x$。",
+     "textEn": "Two subtractions are enough, no reciprocals needed: $\\dfrac{x}{1+x}-\\dfrac{x}{1+xy}=\\dfrac{x^2(y-1)}{(1+x)(1+xy)}<0$ because $y<1$; and $\\dfrac{x}{1+xy}-x=\\dfrac{-x^2y}{1+xy}<0$. Both denominators are positive, hence $\\dfrac{x}{1+x}<\\dfrac{x}{1+xy}<x$."
     }
    ]
   },
@@ -6719,6 +6737,12 @@
      "labelEn": "Answer",
      "text": "$c=-9$；$f(x)<0$ 的解为 $x<-\\dfrac12$。",
      "textEn": "$c=-9$; the solution of $f(x)<0$ is $x<-\\dfrac12$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不必代 $x=-\\dfrac12$：设 $6x^3+cx^2+3=(2x+1)(3x^2+px+3)$，比较 $x$ 的系数得 $6+p=0\\Rightarrow p=-6$，再比较 $x^2$ 得 $c=2p+3=-9$，商为 $3x^2-6x+3=3(x-1)^2$。",
+     "textEn": "No need to substitute $x=-\\dfrac12$: write $6x^3+cx^2+3=(2x+1)(3x^2+px+3)$; comparing the coefficients of $x$ gives $6+p=0$, so $p=-6$, and comparing $x^2$ gives $c=2p+3=-9$, with quotient $3x^2-6x+3=3(x-1)^2$."
     }
    ]
   },
@@ -6858,6 +6882,12 @@
      "labelEn": "Answer",
      "text": "$\\left|x+\\dfrac34\\right|<\\dfrac14$，选 D（区间两端正是 $-1$ 与 $-\\dfrac12$）。",
      "textEn": "$\\left|x+\\dfrac34\\right|<\\dfrac14$, option D (its endpoints are exactly $-1$ and $-\\dfrac12$)."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "考场快法：取区间中点 $x=-\\dfrac34$ 代入四个选项，只有 D 成立（左边为 $0<\\dfrac14$）；再验端点 $x=-1$，D 恰成等号，其余都不合，锁定 D。",
+     "textEn": "Exam shortcut: put the midpoint $x=-\\dfrac34$ into the four options; only D holds ($0<\\dfrac14$). Then test the endpoint $x=-1$, where D becomes an equality while the others fail, so D."
     }
    ]
   }
