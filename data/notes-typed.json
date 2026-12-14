@@ -11499,6 +11499,844 @@
      "textEn": "In class the denominator was changed to $x+2$: then $x\\ne -2$ lies outside $\\left[\\frac{1}{3},\\infty\\right)$ and does not bite, so the answer collapses to the single interval $\\left[\\frac{1}{3},\\infty\\right)$. Change one number in the denominator and the answer goes from two intervals to one — always check whether the denominator's zero falls inside the root's range."
     }
    ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-04-23",
+   "page": 1,
+   "file": "2025-04-23-p01-1_1.webp",
+   "nq": "notes/q/ch05/2025-04-23-p01-1_1.webp",
+   "topicZh": "分式函数的值域",
+   "topicEn": "Range of a fractional function",
+   "zh": "已知 $f(x)=\\dfrac{x^{2}-1}{x^{2}+1}$（$x\\in\\mathbb{R}$），求值域 $R_f$。",
+   "en": "Given $f(x)=\\dfrac{x^{2}-1}{x^{2}+1}$ ($x\\in\\mathbb{R}$), find the range $R_f$.",
+   "hint": "上下同次，先做除法把分式拆成「常数 + 一个倒数项」，再靠 $x^{2}\\ge 0$ 夹出上下界。",
+   "hintEn": "The numerator and denominator have the same degree: divide first so the fraction becomes a constant plus a reciprocal term, then trap it with $x^{2}\\ge 0$.",
+   "sol": [
+    {
+     "label": "拆常数",
+     "labelEn": "Separate the constant",
+     "text": "$f(x)=\\dfrac{(x^{2}+1)-2}{x^{2}+1}=1-\\dfrac{2}{x^{2}+1}$。",
+     "textEn": "$f(x)=\\dfrac{(x^{2}+1)-2}{x^{2}+1}=1-\\dfrac{2}{x^{2}+1}$."
+    },
+    {
+     "label": "夹值域",
+     "labelEn": "Trap the range",
+     "text": "$x^{2}\\ge 0\\Rightarrow x^{2}+1\\ge 1\\Rightarrow 0<\\dfrac{1}{x^{2}+1}\\le 1\\Rightarrow 0<\\dfrac{2}{x^{2}+1}\\le 2$，取负得 $-2\\le -\\dfrac{2}{x^{2}+1}<0$，故 $-1\\le f(x)<1$，即 $R_f=[-1,1)$。",
+     "textEn": "$x^{2}\\ge 0\\Rightarrow x^{2}+1\\ge 1\\Rightarrow 0<\\dfrac{1}{x^{2}+1}\\le 1\\Rightarrow 0<\\dfrac{2}{x^{2}+1}\\le 2$; negating gives $-2\\le -\\dfrac{2}{x^{2}+1}<0$, so $-1\\le f(x)<1$, i.e. $R_f=[-1,1)$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$-1$ 在 $x=0$ 时取得到（方括号），$1$ 要 $x\\to\\infty$ 才逼近、永远取不到（圆括号）。端点一圆一方，是这类题最常见的失分点。",
+     "textEn": "$-1$ is attained at $x=0$ (square bracket); $1$ is only approached as $x\\to\\infty$ and never attained (round bracket). Getting these two ends right is where most marks are lost."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-04-23",
+   "page": 1,
+   "file": "2025-04-23-p01-1_1.webp",
+   "nq": "notes/q/ch05/2025-04-23-p01-1_1.webp",
+   "topicZh": "绝对值函数在闭区间上的值域",
+   "topicEn": "Range of a modulus function on a closed interval",
+   "zh": "已知 $f(x)=|2x-3|$，$0\\le x\\le 4$，求 $R_f$。",
+   "en": "Given $f(x)=|2x-3|$ with $0\\le x\\le 4$, find $R_f$.",
+   "hint": "先把里层 $2x-3$ 在区间上的范围算出来，再整体套绝对值——注意负的一段会被翻上来。",
+   "hintEn": "First find the range of the inner expression $2x-3$ on the interval, then apply the modulus; the negative part flips up.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "$0\\le x\\le 4\\Rightarrow -3\\le 2x-3\\le 5\\Rightarrow 0\\le |2x-3|\\le 5$，所以 $R_f=[0,5]$。",
+     "textEn": "$0\\le x\\le 4\\Rightarrow -3\\le 2x-3\\le 5\\Rightarrow 0\\le |2x-3|\\le 5$, so $R_f=[0,5]$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "看图更直接：折点在 $x=\\frac{3}{2}$（此时值为 0），两端 $|{-3}|=3$、$|5|=5$，最大 5，最小 0。",
+     "textEn": "Read it off the graph: the corner is at $x=\\frac{3}{2}$ where the value is 0; the two ends give $|{-3}|=3$ and $|5|=5$. Largest 5, smallest 0."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "只要零点落在区间内，最小值一定是 0；最大值在离零点较远的那一端。",
+     "textEn": "As long as the zero lies inside the interval, the minimum is exactly 0, and the maximum sits at whichever end is farther from the zero."
+    },
+    {
+     "label": "原稿旁注",
+     "labelEn": "Side note on the scan",
+     "text": "原稿这张图的「右侧」另有一道老师手写的变式 $|x^{2}-4x-5|$（$0\\le x\\le 7$），它与本题无关，也不是本题的答案：老师在那一处的板书写 $R_f=[5,16]$，只比了 $x=0$、$x=1$、$x=7$ 几个点，漏掉 $x=5$ 时括号内为 $0$，所以正确值是 $[0,16]$。",
+     "textEn": "On the the right-hand side of the same scan the teacher wrote a separate variant, $|x^{2}-4x-5|$ on $0\\le x\\le 7$. It is a different exercise, and it is not the answer to this question: there the teacher recorded $R_f=[5,16]$, having compared only $x=0$, $x=1$ and $x=7$, and so missed that the bracket vanishes at $x=5$. The correct range is $[0,16]$."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-04-23",
+   "page": 1,
+   "file": "2025-04-23-p01-1_3.webp",
+   "nq": "notes/q/ch05/2025-04-23-p01-1_3.webp",
+   "topicZh": "二次函数在闭区间上的值域",
+   "topicEn": "Range of a quadratic on a closed interval",
+   "zh": "已知 $f(x)=x^{2}-4$，$-1\\le x\\le 3$，求 $R_f$。",
+   "en": "Given $f(x)=x^{2}-4$ with $-1\\le x\\le 3$, find $R_f$.",
+   "hint": "闭区间要算三处：两个端点 + 顶点。顶点在区间内就不能只代端点。",
+   "hintEn": "On a closed interval you check three places: both ends and the vertex. If the vertex lies inside, substituting the ends alone is not enough.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "对称轴 $x=-\\frac{b}{2a}=0$ 落在 $[-1,3]$ 内。$f(-1)=-3$，$f(0)=-4$（最小），$f(3)=5$（最大），所以 $R_f=[-4,5]$。",
+     "textEn": "The axis of symmetry $x=-\\frac{b}{2a}=0$ lies inside $[-1,3]$. $f(-1)=-3$, $f(0)=-4$ (minimum), $f(3)=5$ (maximum), so $R_f=[-4,5]$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "只代端点会得 $[-3,5]$，漏掉顶点 $-4$。闭区间固定流程：顶点在不在区间内 → 代顶点 → 再比两端。",
+     "textEn": "Substituting only the ends gives $[-3,5]$ and loses the vertex value $-4$. Fixed routine: is the vertex inside? then evaluate it, then compare the ends."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-04-23",
+   "page": 1,
+   "file": "2025-04-23-p01-1_3.webp",
+   "nq": "notes/q/ch05/2025-04-23-p01-1_3.webp",
+   "topicZh": "二次函数在开区间上的值域",
+   "topicEn": "Range of a quadratic on an open interval",
+   "zh": "已知 $g(x)=2x^{2}+4x-1$，$-2<x<2$，求 $R_g$。",
+   "en": "Given $g(x)=2x^{2}+4x-1$ with $-2<x<2$, find $R_g$.",
+   "hint": "开区间比闭区间多一步：端点算出来的值要问一句「取得到吗」。",
+   "hintEn": "Open intervals add one question to closed ones: is the value at the end actually attainable?",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "顶点 $x=-\\frac{b}{2a}=-\\frac{4}{4}=-1$ 在区间内，$g(-1)=2-4-1=-3$（最小）。端点：$g(-2)=-1$、$g(2)=15$，但 $-2$ 与 $2$ 都取不到，所以 15 取不到。$R_g=[-3,15)$。",
+     "textEn": "The vertex $x=-\\frac{b}{2a}=-\\frac{4}{4}=-1$ is inside, $g(-1)=2-4-1=-3$ (minimum). Ends: $g(-2)=-1$, $g(2)=15$, but $-2$ and $2$ are excluded, so 15 is out of reach. $R_g=[-3,15)$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "最小值在内部顶点，取得到 → 方括号；最大值在端点，取不到 → 圆括号。开区间的答案常常一边方一边圆。",
+     "textEn": "The minimum sits at the inner vertex and is attained (square bracket); the maximum sits at an end and is not (round bracket). Open intervals usually give one square and one round end."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-04-23",
+   "page": 1,
+   "file": "2025-04-23-p01-1_6.webp",
+   "nq": "notes/q/ch05/2025-04-23-p01-1_6.webp",
+   "topicZh": "二次函数在开区间上的值域（顶点取到）",
+   "topicEn": "Range of a quadratic on an open interval, vertex attained",
+   "zh": "已知 $f(x)=2x^{2}-1$，$x\\in(-1,3)$，求 $R_f$。",
+   "en": "Given $f(x)=2x^{2}-1$ with $x\\in(-1,3)$, find $R_f$.",
+   "hint": "顶点在 $x=0$，正好落在开区间里，所以最小值照常取到；两个端点的值都取不到。",
+   "hintEn": "The vertex is at $x=0$, comfortably inside the open interval, so the minimum is attained; both end values are not.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "顶点 $x=0$，$f(0)=-1$（最小）。端点 $f(-1)=1$、$f(3)=17$ 都取不到。$R_f=[-1,17)$。",
+     "textEn": "The vertex is at $x=0$ with $f(0)=-1$ (minimum). The end values $f(-1)=1$ and $f(3)=17$ are not attained. $R_f=[-1,17)$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "与上一题的差别只在顶点位置：上一题最小值也在内部，同样取到。真正要判断的永远是「这个极值出现在区间内部还是端点上」。",
+     "textEn": "The only difference from the previous question is where the vertex sits: there too the minimum was interior and attained. What always decides the bracket is whether the extremum occurs inside the interval or at an end."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-04-23",
+   "page": 1,
+   "file": "2025-04-23-p01-1_6.webp",
+   "nq": "notes/q/ch05/2025-04-23-p01-1_6.webp",
+   "topicZh": "无区间的二次函数值域",
+   "topicEn": "Range of a quadratic with no interval given",
+   "zh": "求 $f(x)=x^{2}-6x-27$ 的值域 $R_f$（$x\\in\\mathbb{R}$）。",
+   "en": "Find the range $R_f$ of $f(x)=x^{2}-6x-27$ ($x\\in\\mathbb{R}$).",
+   "hint": "题目没给区间，就按 $x\\in\\mathbb{R}$；只要顶点。",
+   "hintEn": "No interval is given, so take $x\\in\\mathbb{R}$ and you only need the vertex.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "$x=-\\frac{b}{2a}=\\frac{6}{2}=3$，$f(3)=9-18-27=-36$。开口向上，所以 $R_f=[-36,\\infty)$。",
+     "textEn": "$x=-\\frac{b}{2a}=\\frac{6}{2}=3$ and $f(3)=9-18-27=-36$. The parabola opens upwards, so $R_f=[-36,\\infty)$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "开口向上取顶点以上、开口向下取顶点以下；带 $\\infty$ 的一端永远用圆括号。",
+     "textEn": "Opens up: everything from the vertex upward. Opens down: everything from the vertex downward. The end at infinity always takes a round bracket."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-04-23",
+   "page": 1,
+   "file": "2025-04-23-p01-2_2.webp",
+   "nq": "notes/q/ch05/2025-04-23-p01-2_2.webp",
+   "topicZh": "开口向下的二次函数值域",
+   "topicEn": "Range of a downward parabola",
+   "zh": "若 $f(x)=-2x^{2}+6x-9$，求 $R_f$。",
+   "en": "If $f(x)=-2x^{2}+6x-9$, find $R_f$.",
+   "hint": "先圈出 $a$ 的符号：$a<0$ 开口向下，顶点给的是最大值。",
+   "hintEn": "Mark the sign of $a$ first: here $a<0$, the parabola opens downward and the vertex gives a maximum.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "$x=-\\frac{b}{2a}=-\\frac{6}{2(-2)}=\\frac{3}{2}$，$f\\!\\left(\\frac{3}{2}\\right)=-2\\cdot\\frac{9}{4}+6\\cdot\\frac{3}{2}-9=-\\frac{9}{2}$。开口向下，$R_f=\\left(-\\infty,-\\frac{9}{2}\\right]$。",
+     "textEn": "$x=-\\frac{b}{2a}=-\\frac{6}{2(-2)}=\\frac{3}{2}$ and $f\\!\\left(\\frac{3}{2}\\right)=-2\\cdot\\frac{9}{4}+6\\cdot\\frac{3}{2}-9=-\\frac{9}{2}$. Opening downward, $R_f=\\left(-\\infty,-\\frac{9}{2}\\right]$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "把 $-\\frac{b}{2a}$ 的负号带错是这题最常见的错；代入前先写清 $a=-2$、$b=6$。",
+     "textEn": "The usual slip is a sign error inside $-\\frac{b}{2a}$; write down $a=-2$, $b=6$ before substituting."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-04-23",
+   "page": 1,
+   "file": "2025-04-23-p01-1_7.webp",
+   "nq": "notes/q/ch05/2025-04-23-p01-1_7.webp",
+   "topicZh": "由两个函数值反求系数",
+   "topicEn": "Finding coefficients from two values",
+   "zh": "已知 $f(x)=ax^{2}+\\dfrac{b}{x}$（$x\\ne 0$），且 $f(-1)=5$，$f(2)=11$，求 $a$、$b$ 与 $f(-2)$。",
+   "en": "Given $f(x)=ax^{2}+\\dfrac{b}{x}$ ($x\\ne 0$) with $f(-1)=5$ and $f(2)=11$, find $a$, $b$ and $f(-2)$.",
+   "hint": "两个条件正好给两条方程。代 $x=-1$ 时注意 $b/(-1)=-b$。",
+   "hintEn": "The two conditions give two equations. When substituting $x=-1$ remember $b/(-1)=-b$.",
+   "sol": [
+    {
+     "label": "列方程",
+     "labelEn": "Set up",
+     "text": "$f(-1)=a-b=5$ … ①；$f(2)=4a+\\dfrac{b}{2}=11$，两边乘 2 得 $8a+b=22$ … ②。",
+     "textEn": "$f(-1)=a-b=5$ (1); $f(2)=4a+\\dfrac{b}{2}=11$, i.e. $8a+b=22$ (2)."
+    },
+    {
+     "label": "解方程",
+     "labelEn": "Solve",
+     "text": "①+②：$9a=27\\Rightarrow a=3$；回代 $3-b=5\\Rightarrow b=-2$。所以 $f(x)=3x^{2}-\\dfrac{2}{x}$。",
+     "textEn": "(1)+(2): $9a=27\\Rightarrow a=3$; back-substituting gives $3-b=5\\Rightarrow b=-2$. So $f(x)=3x^{2}-\\dfrac{2}{x}$."
+    },
+    {
+     "label": "求 f(−2)",
+     "labelEn": "$f(-2)$",
+     "text": "$f(-2)=3(-2)^{2}-\\dfrac{2}{-2}=12+1=13$。",
+     "textEn": "$f(-2)=3(-2)^{2}-\\dfrac{2}{-2}=12+1=13$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$-2$ 平方得 $+4$，$\\dfrac{2}{-2}=-1$ 再取负号变 $+1$；两处符号都要小心。",
+     "textEn": "$(-2)^{2}=4$ and $\\dfrac{2}{-2}=-1$, whose negative is $+1$; both signs need care."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-04-23",
+   "page": 2,
+   "file": "2025-04-23-p02-1_4.webp",
+   "nq": "notes/q/ch05/2025-04-23-p02-1_4.webp",
+   "topicZh": "分段函数的复合",
+   "topicEn": "Composing a piecewise function",
+   "zh": "已知 $f:\\mathbb{R}\\to\\mathbb{R}$：当 $x\\ge 3$ 时 $f(x)=2x-1$；当 $-3\\le x<3$ 时 $f(x)=|x|-2x$；当 $x<-3$ 时 $f(x)=-2$。求 $f\\circ f\\circ f(-1000)$。",
+   "en": "Given $f:\\mathbb{R}\\to\\mathbb{R}$ with $f(x)=2x-1$ for $x\\ge 3$, $f(x)=|x|-2x$ for $-3\\le x<3$, and $f(x)=-2$ for $x<-3$, find $f\\circ f\\circ f(-1000)$.",
+   "hint": "从最里层往外算，每算出一层都要**重新判断**落在哪一段，不能一次判完套到底。",
+   "hintEn": "Work from the innermost value outwards, and re-test which piece applies at every step; one test does not carry through.",
+   "sol": [
+    {
+     "label": "第一层",
+     "labelEn": "Layer 1",
+     "text": "$-1000<-3$，落在第三段：$f(-1000)=-2$。",
+     "textEn": "$-1000<-3$ falls in the third piece: $f(-1000)=-2$."
+    },
+    {
+     "label": "第二层",
+     "labelEn": "Layer 2",
+     "text": "$-3\\le -2<3$，落在第二段：$f(-2)=|-2|-2(-2)=2+4=6$。",
+     "textEn": "$-3\\le -2<3$ falls in the second piece: $f(-2)=|-2|-2(-2)=2+4=6$."
+    },
+    {
+     "label": "第三层",
+     "labelEn": "Layer 3",
+     "text": "$6\\ge 3$，落在第一段：$f(6)=2(6)-1=11$。所以 $f\\circ f\\circ f(-1000)=11$。",
+     "textEn": "$6\\ge 3$ falls in the first piece: $f(6)=2(6)-1=11$. Hence $f\\circ f\\circ f(-1000)=11$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$-2$ 那里很容易误用第一段；分段函数复合题的全部功夫都在「每层重判」。",
+     "textEn": "It is tempting to reuse the first piece at $-2$; the whole skill here is re-testing at every layer."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-04-23",
+   "page": 2,
+   "file": "2025-04-23-p02-1_5.webp",
+   "nq": "notes/q/ch05/2025-04-23-p02-1_5.webp",
+   "topicZh": "g 同时出现在两边的复合方程",
+   "topicEn": "A composite equation with g on both sides",
+   "zh": "已知 $f(x)=2x+1$，且 $f(g(x))=x^{2}+x+g(x)$，求 $g(x)$。",
+   "en": "Given $f(x)=2x+1$ and $f(g(x))=x^{2}+x+g(x)$, find $g(x)$.",
+   "hint": "$g(x)$ 在等号两边都出现，先全部移到一边合并，再把它当成一个未知数解出来。",
+   "hintEn": "$g(x)$ appears on both sides: collect it on one side first, then solve for it as a single unknown.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "$2g(x)+1=x^{2}+x+g(x)$，移项得 $2g(x)-g(x)=x^{2}+x-1$，所以 $g(x)=x^{2}+x-1$。",
+     "textEn": "$2g(x)+1=x^{2}+x+g(x)$, so $2g(x)-g(x)=x^{2}+x-1$ and $g(x)=x^{2}+x-1$."
+    },
+    {
+     "label": "检验",
+     "labelEn": "Check",
+     "text": "左边 $2(x^{2}+x-1)+1=2x^{2}+2x-1$；右边 $x^{2}+x+(x^{2}+x-1)=2x^{2}+2x-1$，相等。",
+     "textEn": "Left: $2(x^{2}+x-1)+1=2x^{2}+2x-1$. Right: $x^{2}+x+(x^{2}+x-1)=2x^{2}+2x-1$. They agree."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这类题不能换元，因为 $g$ 不是单纯被套在 $f$ 里；它的做法是「当作一元一次方程解」。",
+     "textEn": "Substitution does not work here because $g$ is not simply fed into $f$; treat the equation as linear in $g(x)$."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-04-23",
+   "page": 2,
+   "file": "2025-04-23-p02-1_5.webp",
+   "nq": "notes/q/ch05/2025-04-23-p02-1_5.webp",
+   "topicZh": "已知复合与内层求外层（平移型）",
+   "topicEn": "Recovering the outer function from a shifted inner one",
+   "zh": "已知 $f:x\\mapsto x-3$，$g\\circ f:x\\mapsto 4x^{2}-20x+25$，求 $g(x)$。",
+   "en": "Given $f:x\\mapsto x-3$ and $g\\circ f:x\\mapsto 4x^{2}-20x+25$, find $g(x)$.",
+   "hint": "把 $4x^{2}-20x+25$ 配成完全平方，看括号里是不是正好等于 $f(x)$。",
+   "hintEn": "Complete the square in $4x^{2}-20x+25$ and see whether the bracket is precisely $f(x)$.",
+   "sol": [
+    {
+     "label": "换元",
+     "labelEn": "Substitute",
+     "text": "$g(x-3)=4x^{2}-20x+25$。令 $y=x-3$，$x=y+3$：$g(y)=4(y+3)^{2}-20(y+3)+25=4y^{2}+24y+36-20y-60+25=4y^{2}+4y+1$。所以 $g(x)=4x^{2}+4x+1$。",
+     "textEn": "$g(x-3)=4x^{2}-20x+25$. Put $y=x-3$, $x=y+3$: $g(y)=4(y+3)^{2}-20(y+3)+25=4y^{2}+24y+36-20y-60+25=4y^{2}+4y+1$, so $g(x)=4x^{2}+4x+1$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "$4x^{2}-20x+25=(2x-5)^{2}=\\big(2(x-3)+1\\big)^{2}$，括号里就是 $f(x)$，直接读出 $g(t)=(2t+1)^{2}=4t^{2}+4t+1$。",
+     "textEn": "$4x^{2}-20x+25=(2x-5)^{2}=\\big(2(x-3)+1\\big)^{2}$, and the bracket is exactly $f(x)$, so $g(t)=(2t+1)^{2}=4t^{2}+4t+1$ immediately."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "先看能不能配方，配得出来就不用换元；配不出来再走 $x=y+3$ 那条。",
+     "textEn": "Try completing the square first; if it works you can skip substitution entirely."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-04-23",
+   "page": 2,
+   "file": "2025-04-23-p02-1_8.webp",
+   "nq": "notes/q/ch05/2025-04-23-p02-1_8.webp",
+   "topicZh": "由函数值求参数与无定义点",
+   "topicEn": "A parameter and the point of undefinedness",
+   "zh": "已知 $f(x)=\\dfrac{2x+k}{k-x}$，且 $f(1)=2$。(a) 求 $k$；(b) 求使 $f(x)$ 无定义的 $x$。",
+   "en": "Given $f(x)=\\dfrac{2x+k}{k-x}$ with $f(1)=2$. (a) Find $k$; (b) find the value of $x$ for which $f(x)$ is undefined.",
+   "hint": "(a) 代 $x=1$ 解方程；(b) 求出 $k$ 后要用**新的**分母去找零点。",
+   "hintEn": "For (a) substitute $x=1$ and solve; for (b) use the denominator **after** $k$ is known.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\dfrac{2+k}{k-1}=2\\Rightarrow 2+k=2k-2\\Rightarrow k=4$。",
+     "textEn": "$\\dfrac{2+k}{k-1}=2\\Rightarrow 2+k=2k-2\\Rightarrow k=4$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$f(x)=\\dfrac{2x+4}{4-x}$，分母为零即 $4-x=0\\Rightarrow x=4$。所以 $x=4$ 时 $f$ 无定义。",
+     "textEn": "$f(x)=\\dfrac{2x+4}{4-x}$; the denominator vanishes when $4-x=0$, i.e. $x=4$. So $f$ is undefined at $x=4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原式的分母是 $k-x$，代入 $k=4$ 才变成 $4-x$；直接用 $k-x$ 去解会得 $x=k$ 这种没意义的答案。",
+     "textEn": "The original denominator $k-x$ only becomes $4-x$ after substituting; solving with $k-x$ would just return $x=k$, which says nothing."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-04-23",
+   "page": 2,
+   "file": "2025-04-23-p02-1_9.webp",
+   "nq": "notes/q/ch05/2025-04-23-p02-1_9.webp",
+   "topicZh": "由 f(a)=a 求参数（两支解）",
+   "topicEn": "Solving f(a)=a, with two branches",
+   "zh": "已知 $f(x)=\\dfrac{a}{3x-2}$，若 $f(a)=a$，求 $a$，并求 $f(2)$。",
+   "en": "Given $f(x)=\\dfrac{a}{3x-2}$ with $f(a)=a$, find $a$ and then $f(2)$.",
+   "hint": "代进去会得到一个二次方程，看清能不能约掉 $a$——约掉就丢解了。",
+   "hintEn": "Substituting gives a quadratic; check before dividing by $a$, or you will lose a root.",
+   "sol": [
+    {
+     "label": "解 a",
+     "labelEn": "Find $a$",
+     "text": "$\\dfrac{a}{3a-2}=a\\Rightarrow a=3a^{2}-2a\\Rightarrow 3a^{2}-3a=0\\Rightarrow 3a(a-1)=0$，所以 $a=0$ 或 $a=1$。",
+     "textEn": "$\\dfrac{a}{3a-2}=a\\Rightarrow a=3a^{2}-2a\\Rightarrow 3a^{2}-3a=0\\Rightarrow 3a(a-1)=0$, so $a=0$ or $a=1$."
+    },
+    {
+     "label": "两支代回",
+     "labelEn": "Both branches",
+     "text": "$a=0$：$f(x)=0$，故 $f(2)=0$。$a=1$：$f(x)=\\dfrac{1}{3x-2}$，故 $f(2)=\\dfrac{1}{4}$。",
+     "textEn": "$a=0$: $f(x)=0$, so $f(2)=0$. $a=1$: $f(x)=\\dfrac{1}{3x-2}$, so $f(2)=\\dfrac{1}{4}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "若一开始就把两边除以 $a$，会只剩 $a=1$，丢掉 $a=0$ 这支（此时 $f$ 是零函数，$f(a)=0=a$ 仍成立）。另外 $a\\ne\\frac{2}{3}$，否则分母为零。",
+     "textEn": "Dividing both sides by $a$ at the start would leave only $a=1$ and lose $a=0$, where $f$ is the zero function and $f(a)=0=a$ still holds. Also $a\\ne\\frac{2}{3}$ or the denominator vanishes."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-04-23",
+   "page": 3,
+   "file": "2025-04-23-p03-1_6.webp",
+   "nq": "notes/q/ch05/2025-04-23-p03-1_6.webp",
+   "topicZh": "由复合式反求 f(x)",
+   "topicEn": "Recovering $f(x)$ from a composite expression",
+   "zh": "已知 $f(3x-1)=9x^{2}+3x+5$，求 $f(x)$。",
+   "en": "Given $f(3x-1)=9x^{2}+3x+5$, find $f(x)$.",
+   "hint": "设 $y=3x-1$，把每个 $x$ 都换成 $\\frac{y+1}{3}$，最后再把 $y$ 改回 $x$。",
+   "hintEn": "Put $y=3x-1$ and replace every $x$ by $\\frac{y+1}{3}$, then rename $y$ back to $x$.",
+   "sol": [
+    {
+     "label": "换元",
+     "labelEn": "Substitute",
+     "text": "令 $y=3x-1$，$x=\\dfrac{y+1}{3}$：$f(y)=9\\left(\\dfrac{y+1}{3}\\right)^{2}+3\\cdot\\dfrac{y+1}{3}+5=(y+1)^{2}+(y+1)+5$。",
+     "textEn": "Put $y=3x-1$, $x=\\dfrac{y+1}{3}$: $f(y)=9\\left(\\dfrac{y+1}{3}\\right)^{2}+3\\cdot\\dfrac{y+1}{3}+5=(y+1)^{2}+(y+1)+5$."
+    },
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$=y^{2}+2y+1+y+1+5=y^{2}+3y+7$，所以 $f(x)=x^{2}+3x+7$。",
+     "textEn": "$=y^{2}+2y+1+y+1+5=y^{2}+3y+7$, so $f(x)=x^{2}+3x+7$."
+    },
+    {
+     "label": "检验",
+     "labelEn": "Check",
+     "text": "把 $x$ 换成 $3x-1$：$(3x-1)^{2}+3(3x-1)+7=9x^{2}-6x+1+9x-3+7=9x^{2}+3x+5$，与题设一致。",
+     "textEn": "Substituting $3x-1$: $(3x-1)^{2}+3(3x-1)+7=9x^{2}-6x+1+9x-3+7=9x^{2}+3x+5$, matching the question."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这张练习的 1.6 与 04-16 那张 1.6（读三图求 $D_f$、$R_f$）是两道完全不同的题，来自不同练习卷，题号重了。",
+     "textEn": "The 1.6 here and the 1.6 of 04-16 (reading domains and ranges off three graphs) are different questions from different worksheets that happen to share a number."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-04-23",
+   "page": 3,
+   "file": "2025-04-23-p03-1_7.webp",
+   "nq": "notes/q/ch05/2025-04-23-p03-1_7.webp",
+   "topicZh": "由复合值反推内层值（选择）",
+   "topicEn": "Reading a composite value backwards",
+   "zh": "已知 $h=f\\circ g$，且 $h(1)=6$，$g(1)=3$，下列哪一项正确？",
+   "en": "Given $h=f\\circ g$ with $h(1)=6$ and $g(1)=3$, which of the following is correct?",
+   "hint": "把 $h(1)$ 拆成 $f(g(1))$，$g(1)$ 已知，剩下的就只有 $f$ 了。",
+   "hintEn": "Write $h(1)$ as $f(g(1))$; $g(1)$ is known, so only $f$ is left.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "$h(1)=f(g(1))=f(3)=6$，所以 $f(3)=6$，选 C。",
+     "textEn": "$h(1)=f(g(1))=f(3)=6$, so $f(3)=6$: option C."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "从里往外读：先 $g(1)=3$，整块变成 $f(3)$，等于 6。不要被四个选项都写着 $f(3)$ 带偏，关键是右边那个数。",
+     "textEn": "Read inside out: $g(1)=3$ first, so the whole thing is $f(3)$, which equals 6. All four options look alike except for the number on the right."
+    }
+   ],
+   "opts": [
+    "$f(3)=2$",
+    "$f(3)=3$",
+    "$f(3)=6$",
+    "$f(3)=5$"
+   ],
+   "ans": "C"
+  },
+  {
+   "no": "1.8",
+   "date": "2025-04-23",
+   "page": 3,
+   "file": "2025-04-23-p03-1_8.webp",
+   "nq": "notes/q/ch05/2025-04-23-p03-1_8.webp",
+   "topicZh": "两条一次函数可交换的条件",
+   "topicEn": "When two linear functions commute",
+   "zh": "已知 $f(x)=3x+2$，$g(x)=ax+b$，若 $f\\circ g=g\\circ f$，求 $a$ 与 $b$ 的关系。",
+   "en": "Given $f(x)=3x+2$ and $g(x)=ax+b$, if $f\\circ g=g\\circ f$, find the relation between $a$ and $b$.",
+   "hint": "两边都展开成一次式，$x$ 的系数会一样，只剩常数项能比较。",
+   "hintEn": "Expand both sides; the coefficients of $x$ come out equal, leaving only the constants to compare.",
+   "sol": [
+    {
+     "label": "展开",
+     "labelEn": "Expand",
+     "text": "$f\\circ g=3(ax+b)+2=3ax+3b+2$；$g\\circ f=a(3x+2)+b=3ax+2a+b$。",
+     "textEn": "$f\\circ g=3(ax+b)+2=3ax+3b+2$; $g\\circ f=a(3x+2)+b=3ax+2a+b$."
+    },
+    {
+     "label": "比较",
+     "labelEn": "Compare",
+     "text": "$3b+2=2a+b\\Rightarrow 2b-2a+2=0\\Rightarrow b-a+1=0$，即 $a=b+1$。",
+     "textEn": "$3b+2=2a+b\\Rightarrow 2b-2a+2=0\\Rightarrow b-a+1=0$, i.e. $a=b+1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "两条一次函数能交换，条件是 $a=b+1$（斜率相同的前提下，截距要满足这条关系）。可以代 $a=2,b=1$ 验一下：两边都得 $6x+5$。",
+     "textEn": "Two linear functions commute exactly when $a=b+1$ here. Check with $a=2$, $b=1$: both sides give $6x+5$."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-04-23",
+   "page": 3,
+   "file": "2025-04-23-p03-1_9.webp",
+   "nq": "notes/q/ch05/2025-04-23-p03-1_9.webp",
+   "topicZh": "三重复合反求参数",
+   "topicEn": "Three-layer composition, recovering two parameters",
+   "zh": "已知 $f(x)=3x-2$，$g(x)=2x^{2}+1$，$h(x)=ax+b$。(a) 求 $f\\circ g$ 与 $g\\circ f$；(b) 若 $(f\\circ g\\circ h)(x)=6x^{2}+12x+7$，求 $a$、$b$。",
+   "en": "Given $f(x)=3x-2$, $g(x)=2x^{2}+1$ and $h(x)=ax+b$. (a) Find $f\\circ g$ and $g\\circ f$; (b) if $(f\\circ g\\circ h)(x)=6x^{2}+12x+7$, find $a$ and $b$.",
+   "hint": "三重复合先把最外层两块合成一个整体：$(f\\circ g\\circ h)=(f\\circ g)\\circ h$，先算出 $f\\circ g$ 这个二次式。",
+   "hintEn": "Collapse the two outer layers first: $(f\\circ g\\circ h)=(f\\circ g)\\circ h$, so compute the quadratic $f\\circ g$ before touching $h$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$f\\circ g=3(2x^{2}+1)-2=6x^{2}+1$；$g\\circ f=2(3x-2)^{2}+1=2(9x^{2}-12x+4)+1=18x^{2}-24x+9$。",
+     "textEn": "$f\\circ g=3(2x^{2}+1)-2=6x^{2}+1$; $g\\circ f=2(3x-2)^{2}+1=2(9x^{2}-12x+4)+1=18x^{2}-24x+9$."
+    },
+    {
+     "label": "(b) 代入",
+     "labelEn": "(b) Substitute",
+     "text": "$(f\\circ g)(h(x))=6(ax+b)^{2}+1=6a^{2}x^{2}+12abx+6b^{2}+1$。",
+     "textEn": "$(f\\circ g)(h(x))=6(ax+b)^{2}+1=6a^{2}x^{2}+12abx+6b^{2}+1$."
+    },
+    {
+     "label": "(b) 比较",
+     "labelEn": "(b) Compare",
+     "text": "逐项比：$6a^{2}=6\\Rightarrow a=\\pm1$；$12ab=12\\Rightarrow ab=1$；$6b^{2}+1=7\\Rightarrow b^{2}=1\\Rightarrow b=\\pm1$。三式同时成立得 $(a,b)=(1,1)$ 或 $(-1,-1)$。",
+     "textEn": "Term by term: $6a^{2}=6\\Rightarrow a=\\pm1$; $12ab=12\\Rightarrow ab=1$; $6b^{2}+1=7\\Rightarrow b^{2}=1\\Rightarrow b=\\pm1$. All three hold only for $(a,b)=(1,1)$ or $(-1,-1)$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$a$、$b$ 同号才对得上 $ab=1$；只写 $a=1,b=1$ 会漏掉负的那支。",
+     "textEn": "$ab=1$ forces $a$ and $b$ to share a sign, so the negative pair is a genuine second answer."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-04-23",
+   "page": 4,
+   "file": "2025-04-23-p04-2_1.webp",
+   "nq": "notes/q/ch05/2025-04-23-p04-2_1.webp",
+   "topicZh": "一次外层、二次内层的反求",
+   "topicEn": "Recovering the inner function, linear outer",
+   "zh": "已知 $f(x)=2x-3$，$f\\circ g(x)=6x^{2}+10x-15$（$x\\in\\mathbb{R}$），求 $g(x)$。",
+   "en": "Given $f(x)=2x-3$ and $f\\circ g(x)=6x^{2}+10x-15$ ($x\\in\\mathbb{R}$), find $g(x)$.",
+   "hint": "外层是一次式，把 $g(x)$ 当一个未知数解一元一次方程就够。",
+   "hintEn": "The outer function is linear, so solve a linear equation for $g(x)$.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "$2g(x)-3=6x^{2}+10x-15\\Rightarrow 2g(x)=6x^{2}+10x-12\\Rightarrow g(x)=3x^{2}+5x-6$。",
+     "textEn": "$2g(x)-3=6x^{2}+10x-15\\Rightarrow 2g(x)=6x^{2}+10x-12\\Rightarrow g(x)=3x^{2}+5x-6$."
+    },
+    {
+     "label": "检验",
+     "labelEn": "Check",
+     "text": "$2(3x^{2}+5x-6)-3=6x^{2}+10x-12-3=6x^{2}+10x-15$，与原式相符。",
+     "textEn": "$2(3x^{2}+5x-6)-3=6x^{2}+10x-12-3=6x^{2}+10x-15$, as required."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "移项时 $-3$ 要变成 $+3$ 加到右边，$10x-15+3=10x-12$，别丢这一步。",
+     "textEn": "When moving $-3$ across, add it to the right: $10x-15+3=10x-12$."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-04-23",
+   "page": 4,
+   "file": "2025-04-23-p04-2_3.webp",
+   "nq": "notes/q/ch05/2025-04-23-p04-2_3.webp",
+   "topicZh": "分式函数自反求参数",
+   "topicEn": "A fractional function equal to its own inverse",
+   "zh": "已知 $f(x)=\\dfrac{ax+3}{4x+5}$，且 $f^{-1}=f$，求 $a$。",
+   "en": "Given $f(x)=\\dfrac{ax+3}{4x+5}$ with $f^{-1}=f$, find $a$.",
+   "hint": "先把 $f^{-1}(x)$ 求出来（就是解 $y=f(x)$ 得 $x$），再让它与 $f(x)$ 逐项相同。",
+   "hintEn": "First find $f^{-1}(x)$ by solving $y=f(x)$ for $x$, then require it to match $f(x)$ term by term.",
+   "sol": [
+    {
+     "label": "求反函数",
+     "labelEn": "Find the inverse",
+     "text": "由 $y=\\dfrac{ax+3}{4x+5}$ 得 $y(4x+5)=ax+3$，整理成 $x(4y-a)=3-5y$，所以 $f^{-1}(x)=\\dfrac{3-5x}{4x-a}$。",
+     "textEn": "From $y=\\dfrac{ax+3}{4x+5}$ we get $y(4x+5)=ax+3$, i.e. $x(4y-a)=3-5y$, so $f^{-1}(x)=\\dfrac{3-5x}{4x-a}$."
+    },
+    {
+     "label": "比较",
+     "labelEn": "Compare",
+     "text": "令 $\\dfrac{3-5x}{4x-a}\\equiv\\dfrac{ax+3}{4x+5}$：分子 $3-5x$ 与 $ax+3$ 相同 → $a=-5$；分母 $4x-a$ 与 $4x+5$ 相同 → $a=-5$。两支一致，$a=-5$。",
+     "textEn": "Set $\\dfrac{3-5x}{4x-a}\\equiv\\dfrac{ax+3}{4x+5}$: the numerators give $a=-5$, the denominators give $a=-5$ too. Both agree."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "分式函数 $f=\\dfrac{ax+b}{cx+d}$ 自反的充要条件是 $a+d=0$（此时 $f(f(x))=x$）。这里 $a+5=0$ 直接读出 $a=-5$。",
+     "textEn": "A Möbius function $\\dfrac{ax+b}{cx+d}$ is its own inverse exactly when $a+d=0$. Here $a+5=0$ gives $a=-5$ at once."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "自反的含义是 $f(f(x))=x$，图像关于 $y=x$ 成镜像。求出来记得回代验一句，比空看答案稳。",
+     "textEn": "Being self-inverse means $f(f(x))=x$ and the graph is its own mirror image in $y=x$; substitute back to confirm."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-04-23",
+   "page": 4,
+   "file": "2025-04-23-p04-2_5.webp",
+   "nq": "notes/q/ch05/2025-04-23-p04-2_5.webp",
+   "topicZh": "由 f(内层) 求反函数",
+   "topicEn": "Inverse from a shifted description of $f$",
+   "zh": "已知 $f(2x-1)=x+1$，求 $f^{-1}(x)$。",
+   "en": "Given $f(2x-1)=x+1$, find $f^{-1}(x)$.",
+   "hint": "有两条路：先换元求出 $f$ 再求反；或者直接用定义把 $2x-1$ 写成 $f^{-1}$ 的自变量。",
+   "hintEn": "Two routes: substitute to get $f$ first, or use the definition to write $2x-1$ as the input of $f^{-1}$.",
+   "sol": [
+    {
+     "label": "路线一：先求 f",
+     "labelEn": "Route 1: find $f$",
+     "text": "令 $t=2x-1$，$x=\\dfrac{t+1}{2}$，$f(t)=\\dfrac{t+1}{2}+1=\\dfrac{t+3}{2}$，即 $f(x)=\\dfrac{x+3}{2}$。再由 $y=\\dfrac{x+3}{2}$ 解出 $x=2y-3$，所以 $f^{-1}(x)=2x-3$。",
+     "textEn": "Put $t=2x-1$, $x=\\dfrac{t+1}{2}$: $f(t)=\\dfrac{t+1}{2}+1=\\dfrac{t+3}{2}$, so $f(x)=\\dfrac{x+3}{2}$. Solving $y=\\dfrac{x+3}{2}$ gives $x=2y-3$, hence $f^{-1}(x)=2x-3$."
+    },
+    {
+     "label": "路线二：直接用定义",
+     "labelEn": "Route 2: straight from the definition",
+     "text": "设 $y=x+1$，则 $x=y-1$，而 $f(2x-1)=y$ 意味着 $2x-1=f^{-1}(y)$。代入 $x=y-1$：$f^{-1}(y)=2(y-1)-1=2y-3$。",
+     "textEn": "Let $y=x+1$, so $x=y-1$. Since $f(2x-1)=y$, we have $2x-1=f^{-1}(y)$; substituting $x=y-1$ gives $f^{-1}(y)=2(y-1)-1=2y-3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "路线二少求一步 $f$，考试里更快；但先求 $f$ 的思路更稳，适合不熟悉定义时用。",
+     "textEn": "Route 2 skips finding $f$ and is faster in an exam; route 1 is the safer habit when the definition is not yet second nature."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-04-23",
+   "page": 4,
+   "file": "2025-04-23-p04-2_5.webp",
+   "nq": "notes/q/ch05/2025-04-23-p04-2_5.webp",
+   "topicZh": "求反函数在某点的值",
+   "topicEn": "A single value of the inverse",
+   "zh": "已知 $f(2x-1)=x+1$，求 $f^{-1}(3)$。",
+   "en": "Given $f(2x-1)=x+1$, find $f^{-1}(3)$.",
+   "hint": "只求一个值不必求出整条反函数：让 $f$ 的输出等于 3，反推它的输入就行。",
+   "hintEn": "For one value you need not build the whole inverse: make the output of $f$ equal 3 and trace back its input.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "令 $f(2x-1)=3$，由 $f(2x-1)=x+1$ 得 $x+1=3\\Rightarrow x=2$，于是输入 $2x-1=3$。所以 $f^{-1}(3)=3$。",
+     "textEn": "Set $f(2x-1)=3$. Since $f(2x-1)=x+1$, we get $x+1=3\\Rightarrow x=2$, so the input is $2x-1=3$. Hence $f^{-1}(3)=3$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "由 2.5 已得 $f^{-1}(x)=2x-3$，直接代 $x=3$：$f^{-1}(3)=2(3)-3=3$。",
+     "textEn": "From 2.5 we have $f^{-1}(x)=2x-3$, so $f^{-1}(3)=2(3)-3=3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "答案是 $3$ 不是 $2$：$x=2$ 是中间变量，真正的输入是 $2x-1$。这一步最容易把两个数搞混。",
+     "textEn": "The answer is $3$, not $2$: $x=2$ is only the intermediate variable, while the actual input is $2x-1$."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-04-23",
+   "page": 4,
+   "file": "2025-04-23-p04-2_7.webp",
+   "nq": "notes/q/ch05/2025-04-23-p04-2_7.webp",
+   "topicZh": "由 f(内层) 求 f⁻¹(线性式)",
+   "topicEn": "Inverse composed with a linear expression",
+   "zh": "已知 $f(2x-1)=5x+2$，求 $f^{-1}(3x+1)$。",
+   "en": "Given $f(2x-1)=5x+2$, find $f^{-1}(3x+1)$.",
+   "hint": "先把 $2x-1$ 写成 $f^{-1}$ 的形式：令右侧 $5x+2=y$ 反解 $x$，左边整体就是 $f^{-1}(y)$。",
+   "hintEn": "Write $2x-1$ as the input of $f^{-1}$: set $5x+2=y$, solve for $x$, and the left side is $f^{-1}(y)$.",
+   "sol": [
+    {
+     "label": "求 f⁻¹",
+     "labelEn": "Find $f^{-1}$",
+     "text": "令 $5x+2=y$，则 $x=\\dfrac{y-2}{5}$，而 $2x-1=f^{-1}(y)$。于是 $f^{-1}(y)=2\\cdot\\dfrac{y-2}{5}-1=\\dfrac{2y-4-5}{5}=\\dfrac{2y-9}{5}$，即 $f^{-1}(x)=\\dfrac{2x-9}{5}$。",
+     "textEn": "Put $5x+2=y$, so $x=\\dfrac{y-2}{5}$ and $2x-1=f^{-1}(y)$. Then $f^{-1}(y)=2\\cdot\\dfrac{y-2}{5}-1=\\dfrac{2y-9}{5}$, i.e. $f^{-1}(x)=\\dfrac{2x-9}{5}$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$f^{-1}(3x+1)=\\dfrac{2(3x+1)-9}{5}=\\dfrac{6x+2-9}{5}=\\dfrac{6x-7}{5}$。",
+     "textEn": "$f^{-1}(3x+1)=\\dfrac{2(3x+1)-9}{5}=\\dfrac{6x+2-9}{5}=\\dfrac{6x-7}{5}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "题目要的是 $f^{-1}$ 不是 $f$。若先求 $f$，会得 $f(x)=\\dfrac{5x+9}{2}$，再求反才回到 $\\dfrac{2x-9}{5}$——多走一大圈。",
+     "textEn": "The question asks for $f^{-1}$, not $f$. Going via $f(x)=\\dfrac{5x+9}{2}$ works but costs an extra inversion."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-04-23",
+   "page": 5,
+   "file": "2025-04-23-p05-2_8.webp",
+   "nq": "notes/q/ch05/2025-04-23-p05-2_8.webp",
+   "topicZh": "外层含反函数的复合",
+   "topicEn": "A composite involving an inverse",
+   "zh": "已知 $f(x)=3-\\dfrac{x}{4}$（$x\\in\\mathbb{R}$），$g\\circ f^{-1}=2-5x-3x^{2}$，求 $g(x)$。",
+   "en": "Given $f(x)=3-\\dfrac{x}{4}$ ($x\\in\\mathbb{R}$) and $g\\circ f^{-1}=2-5x-3x^{2}$, find $g(x)$.",
+   "hint": "先把 $f^{-1}$ 求出来，再令 $t=f^{-1}(x)$ 反解 $x$，整体代进右边。",
+   "hintEn": "Find $f^{-1}$ first, then put $t=f^{-1}(x)$, solve for $x$ and substitute the whole thing.",
+   "sol": [
+    {
+     "label": "求 f⁻¹",
+     "labelEn": "Find $f^{-1}$",
+     "text": "$y=3-\\dfrac{x}{4}\\Rightarrow \\dfrac{x}{4}=3-y\\Rightarrow x=12-4y$，所以 $f^{-1}(x)=12-4x$。",
+     "textEn": "$y=3-\\dfrac{x}{4}\\Rightarrow \\dfrac{x}{4}=3-y\\Rightarrow x=12-4y$, so $f^{-1}(x)=12-4x$."
+    },
+    {
+     "label": "换元",
+     "labelEn": "Substitute",
+     "text": "$g(12-4x)=2-5x-3x^{2}$。令 $t=12-4x$，$x=\\dfrac{12-t}{4}$：$g(t)=2-5\\cdot\\dfrac{12-t}{4}-3\\left(\\dfrac{12-t}{4}\\right)^{2}$。",
+     "textEn": "$g(12-4x)=2-5x-3x^{2}$. Put $t=12-4x$, $x=\\dfrac{12-t}{4}$: $g(t)=2-5\\cdot\\dfrac{12-t}{4}-3\\left(\\dfrac{12-t}{4}\\right)^{2}$."
+    },
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "通分到 16：$g(t)=\\dfrac{32-(240-20t)-3(144-24t+t^{2})}{16}=\\dfrac{32-240+20t-432+72t-3t^{2}}{16}=\\dfrac{-3t^{2}+92t-640}{16}$。所以 $g(x)=\\dfrac{-3x^{2}+92x-640}{16}$。",
+     "textEn": "Put everything over 16: $g(t)=\\dfrac{32-(240-20t)-3(144-24t+t^{2})}{16}=\\dfrac{-3t^{2}+92t-640}{16}$, so $g(x)=\\dfrac{-3x^{2}+92x-640}{16}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "取 $t=12$（对应 $x=0$）验算：$g(12)=\\dfrac{-432+1104-640}{16}=\\dfrac{32}{16}=2$，与右边 $x=0$ 时的 2 相符。分式通分要一次到底，中途各自化简易丢系数。",
+     "textEn": "Check with $t=12$ (i.e. $x=0$): $g(12)=\\dfrac{-432+1104-640}{16}=2$, matching the right side at $x=0$. Do the fractions in one go; simplifying halfway loses coefficients."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-04-23",
+   "page": 5,
+   "file": "2025-04-23-p05-2_9.webp",
+   "nq": "notes/q/ch05/2025-04-23-p05-2_9.webp",
+   "topicZh": "倒二次式的值域",
+   "topicEn": "Range of a reciprocal quadratic",
+   "zh": "求 $f(x)=\\dfrac{1}{x^{2}+1}$ 的值域。",
+   "en": "Find the range of $f(x)=\\dfrac{1}{x^{2}+1}$.",
+   "hint": "先定 $x^{2}+1$ 的范围，再整体取倒数——取倒数时不等号方向会翻。",
+   "hintEn": "Bound $x^{2}+1$ first, then take reciprocals; the inequality flips when you do.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Solution",
+     "text": "$x^{2}+1\\ge 1\\Rightarrow 0<\\dfrac{1}{x^{2}+1}\\le 1$，所以 $R_f=(0,1]$。",
+     "textEn": "$x^{2}+1\\ge 1\\Rightarrow 0<\\dfrac{1}{x^{2}+1}\\le 1$, so $R_f=(0,1]$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$x=0$ 时取到最大值 1（方括号）；$x\\to\\infty$ 时函数值趋 0 但恒为正，0 取不到（圆括号）。这与 1.1 的 $\\frac{x^{2}-1}{x^{2}+1}$ 是同一套夹逼手法。",
+     "textEn": "The maximum 1 is attained at $x=0$ (square bracket); as $x\\to\\infty$ the value approaches 0 while staying positive, so 0 is excluded. Same squeezing trick as in 1.1."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-04-23",
+   "page": 5,
+   "file": "2025-04-23-p05-3_1.webp",
+   "nq": "notes/q/ch05/2025-04-23-p05-3_1.webp",
+   "topicZh": "偶函数定参数再求值",
+   "topicEn": "Even function: fix the parameter, then evaluate",
+   "zh": "已知 $f(x)=5x^{2}+kx-4$（$k$ 为常数）。若 $f$ 是偶函数，求 $f(3)$。",
+   "en": "Given $f(x)=5x^{2}+kx-4$ with $k$ constant. If $f$ is an even function, find $f(3)$.",
+   "hint": "偶函数的定义是 $f(-x)=f(x)$；二次式里哪些项会在这个条件下消失？",
+   "hintEn": "An even function satisfies $f(-x)=f(x)$; which terms of a quadratic survive that?",
+   "sol": [
+    {
+     "label": "定 k",
+     "labelEn": "Find $k$",
+     "text": "$f(-x)=5x^{2}-kx-4$ 要与 $5x^{2}+kx-4$ 恒等，得 $2kx=0$ 对一切 $x$ 成立，故 $k=0$。$f(x)=5x^{2}-4$。",
+     "textEn": "$f(-x)=5x^{2}-kx-4$ must equal $5x^{2}+kx-4$ for all $x$, giving $2kx=0$, so $k=0$ and $f(x)=5x^{2}-4$."
+    },
+    {
+     "label": "求值",
+     "labelEn": "Evaluate",
+     "text": "$f(3)=5(9)-4=41$。",
+     "textEn": "$f(3)=5(9)-4=41$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "偶函数的图像以 $y$ 轴为对称轴，二次函数的对称轴 $x=-\\frac{b}{2a}=-\\frac{k}{10}$ 必须是 $0$，同样得 $k=0$。",
+     "textEn": "An even function is symmetric about the $y$-axis, so the axis of symmetry $x=-\\frac{b}{2a}=-\\frac{k}{10}$ must vanish, again giving $k=0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "偶函数 ⇔ 只含偶次项（$x^{2}$、常数），奇函数 ⇔ 只含奇次项（$x$、$x^{3}$）。认这个比每次代 $f(-x)$ 快。",
+     "textEn": "Even means only even powers (and constants); odd means only odd powers. Recognising that is faster than substituting $f(-x)$ each time."
+    }
+   ]
   }
  ]
 }
