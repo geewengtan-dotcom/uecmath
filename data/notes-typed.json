@@ -10089,6 +10089,361 @@
      "textEn": "These four are workbook questions; the notes copy only the numbering and the statements, with no worked solution, so the solutions are ours. (12) carries a lesson: an outer root that can be simplified does not guarantee a clean result, and once the $2\\sqrt{ab}$ pattern fails the honest answer is to stop rather than force it."
     }
    ]
+  },
+  {
+   "no": "Ex 1.1",
+   "date": "2025-04-02",
+   "page": 5,
+   "file": "2025-04-02-p05-1_1.webp",
+   "nq": "notes/q/ch04/2025-04-02-p05-1_1.webp",
+   "topicZh": "偶次根式取绝对值（带条件定符号）",
+   "topicEn": "Even roots as moduli, with a sign condition",
+   "zh": "化简 $\\sqrt[4]{(m+1)^{4}}-\\sqrt{(m-1)^{2}}$，其中 $m<-1$。",
+   "en": "Simplify $\\sqrt[4]{(m+1)^{4}}-\\sqrt{(m-1)^{2}}$ given that $m<-1$.",
+   "hint": "偶次根号取出来是绝对值：$\\sqrt[4]{A^{4}}=|A|$、$\\sqrt{A^{2}}=|A|$。再用 $m<-1$ 判断两个绝对值里的式子是正是负。",
+   "hintEn": "An even root returns a modulus: $\\sqrt[4]{A^{4}}=|A|$ and $\\sqrt{A^{2}}=|A|$. Then use $m<-1$ to decide the sign of each expression inside.",
+   "sol": [
+    {
+     "label": "先取绝对值",
+     "labelEn": "Take the moduli",
+     "text": "$\\sqrt[4]{(m+1)^{4}}=|m+1|$，$\\sqrt{(m-1)^{2}}=|m-1|$，故原式 $=|m+1|-|m-1|$。",
+     "textEn": "$\\sqrt[4]{(m+1)^{4}}=|m+1|$ and $\\sqrt{(m-1)^{2}}=|m-1|$, so the expression is $|m+1|-|m-1|$."
+    },
+    {
+     "label": "定符号",
+     "labelEn": "Fix the signs",
+     "text": "由 $m<-1$ 得 $m+1<0$，故 $|m+1|=-(m+1)$；同样 $m-1<-2<0$，故 $|m-1|=-(m-1)$。",
+     "textEn": "Since $m<-1$ we have $m+1<0$, so $|m+1|=-(m+1)$; likewise $m-1<-2<0$, so $|m-1|=-(m-1)$."
+    },
+    {
+     "label": "代入化简",
+     "labelEn": "Substitute",
+     "text": "原式 $=-(m+1)-\\left[-(m-1)\\right]=-m-1+m-1=-2$。结果与 $m$ 无关，是常数。",
+     "textEn": "The expression becomes $-(m+1)-\\left[-(m-1)\\right]=-m-1+m-1=-2$, a constant independent of $m$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "Check",
+     "text": "取 $m=-3$：$\\sqrt[4]{(-2)^{4}}-\\sqrt{(-4)^{2}}=2-4=-2$，与上面一致。",
+     "textEn": "Take $m=-3$: $\\sqrt[4]{(-2)^{4}}-\\sqrt{(-4)^{2}}=2-4=-2$, matching the algebra."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "老师同页还写了一题 $\\sqrt{(m-2)^{2}}+\\sqrt{(m-4)^{2}}$，$2<m<4$：$=(m-2)-(m-4)=2$，用的是同一套手法——先取绝对值，再靠区间定号。",
+     "textEn": "The same page also does $\\sqrt{(m-2)^{2}}+\\sqrt{(m-4)^{2}}$ for $2<m<4$, giving $(m-2)-(m-4)=2$: the same routine, modulus first, then the interval decides the sign."
+    }
+   ]
+  },
+  {
+   "no": "Ex 1.2",
+   "date": "2025-04-02",
+   "page": 5,
+   "file": "2025-04-02-p05-1_2.webp",
+   "nq": "notes/q/ch04/2025-04-02-p05-1_2.webp",
+   "topicZh": "共轭式互为倒数（选择题）",
+   "topicEn": "Conjugates are reciprocals (multiple choice)",
+   "zh": "已知 $\\sqrt3-\\sqrt2=k$，以 $k$ 表示 $\\dfrac{1}{\\left(\\sqrt3+\\sqrt2\\right)^{6}}$。下列何者正确？",
+   "en": "Given $\\sqrt3-\\sqrt2=k$, express $\\dfrac{1}{\\left(\\sqrt3+\\sqrt2\\right)^{6}}$ in terms of $k$. Which of the following is correct?",
+   "opts": [
+    "$k^{6}$",
+    "$k^{-6}$",
+    "$-6k$",
+    "$6k$"
+   ],
+   "ans": "A",
+   "hint": "先算 $\\frac{1}{\\sqrt3+\\sqrt2}$，有理化后你会发现它就是 $\\sqrt3-\\sqrt2$，也就是 $k$；整个式子只是它的 6 次方。",
+   "hintEn": "Work out $\\frac{1}{\\sqrt3+\\sqrt2}$ first: after rationalising it is exactly $\\sqrt3-\\sqrt2$, that is $k$, and the whole expression is just its sixth power.",
+   "sol": [
+    {
+     "label": "有理化",
+     "labelEn": "Rationalise",
+     "text": "$\\dfrac{1}{\\sqrt3+\\sqrt2}=\\dfrac{1}{\\sqrt3+\\sqrt2}\\times\\dfrac{\\sqrt3-\\sqrt2}{\\sqrt3-\\sqrt2}=\\dfrac{\\sqrt3-\\sqrt2}{3-2}=\\sqrt3-\\sqrt2=k$。",
+     "textEn": "$\\dfrac{1}{\\sqrt3+\\sqrt2}=\\dfrac{1}{\\sqrt3+\\sqrt2}\\times\\dfrac{\\sqrt3-\\sqrt2}{\\sqrt3-\\sqrt2}=\\dfrac{\\sqrt3-\\sqrt2}{3-2}=\\sqrt3-\\sqrt2=k$."
+    },
+    {
+     "label": "整体 6 次方",
+     "labelEn": "Raise to the sixth",
+     "text": "$\\dfrac{1}{\\left(\\sqrt3+\\sqrt2\\right)^{6}}=\\left(\\dfrac{1}{\\sqrt3+\\sqrt2}\\right)^{6}=k^{6}$，故选 A。",
+     "textEn": "$\\dfrac{1}{\\left(\\sqrt3+\\sqrt2\\right)^{6}}=\\left(\\dfrac{1}{\\sqrt3+\\sqrt2}\\right)^{6}=k^{6}$, so the answer is A."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\sqrt3+\\sqrt2$ 与 $\\sqrt3-\\sqrt2$ 是共轭对，乘积 $=(\\sqrt3)^2-(\\sqrt2)^2=1$，所以必为倒数——看到它们同时出现，先想这一条，比每次有理化快。",
+     "textEn": "$\\sqrt3+\\sqrt2$ and $\\sqrt3-\\sqrt2$ are conjugates whose product is $(\\sqrt3)^2-(\\sqrt2)^2=1$, hence they are reciprocals. Whenever the pair appears together, start from that fact instead of rationalising each time."
+    }
+   ]
+  },
+  {
+   "no": "Ex 1.3",
+   "date": "2025-04-02",
+   "page": 6,
+   "file": "2025-04-02-p06-1_3.webp",
+   "nq": "notes/q/ch04/2025-04-02-p06-1_3.webp",
+   "topicZh": "两个分式相减（合并后再有理化）",
+   "topicEn": "Subtracting two surd fractions",
+   "zh": "化简 $\\dfrac{1-\\sqrt2+\\sqrt3}{(1+\\sqrt2)+\\sqrt3}-\\dfrac{1-\\sqrt2-\\sqrt3}{(1+\\sqrt2)-\\sqrt3}$。",
+   "en": "Simplify $\\dfrac{1-\\sqrt2+\\sqrt3}{(1+\\sqrt2)+\\sqrt3}-\\dfrac{1-\\sqrt2-\\sqrt3}{(1+\\sqrt2)-\\sqrt3}$.",
+   "hint": "别急着各自有理化。通分后分母是 $(1+\\sqrt2)^{2}-3=2\\sqrt2$，两个分子都能写成「$1^{2}-$ 某个平方」的样子，平方差一用就只剩 $\\sqrt6$。",
+   "hintEn": "Do not rationalise one fraction at a time. Over a common denominator $(1+\\sqrt2)^{2}-3=2\\sqrt2$, each numerator takes the shape $1^{2}-(\\text{something})^{2}$, and one difference of squares leaves only $\\sqrt6$.",
+   "sol": [
+    {
+     "label": "通分",
+     "labelEn": "Common denominator",
+     "text": "公共分母 $=\\left[(1+\\sqrt2)+\\sqrt3\\right]\\left[(1+\\sqrt2)-\\sqrt3\\right]=(1+\\sqrt2)^{2}-3=1+2\\sqrt2+2-3=2\\sqrt2$。",
+     "textEn": "The common denominator is $\\left[(1+\\sqrt2)+\\sqrt3\\right]\\left[(1+\\sqrt2)-\\sqrt3\\right]=(1+\\sqrt2)^{2}-3=1+2\\sqrt2+2-3=2\\sqrt2$."
+    },
+    {
+     "label": "第一个分子",
+     "labelEn": "First numerator",
+     "text": "$(1-\\sqrt2+\\sqrt3)\\left[(1+\\sqrt2)-\\sqrt3\\right]=\\left[1-(\\sqrt2-\\sqrt3)\\right]\\left[1+(\\sqrt2-\\sqrt3)\\right]=1^{2}-(\\sqrt2-\\sqrt3)^{2}=1-(5-2\\sqrt6)=-4+2\\sqrt6$。",
+     "textEn": "$(1-\\sqrt2+\\sqrt3)\\left[(1+\\sqrt2)-\\sqrt3\\right]=\\left[1-(\\sqrt2-\\sqrt3)\\right]\\left[1+(\\sqrt2-\\sqrt3)\\right]=1^{2}-(\\sqrt2-\\sqrt3)^{2}=1-(5-2\\sqrt6)=-4+2\\sqrt6$."
+    },
+    {
+     "label": "第二个分子",
+     "labelEn": "Second numerator",
+     "text": "$(1-\\sqrt2-\\sqrt3)\\left[(1+\\sqrt2)+\\sqrt3\\right]=1^{2}-(\\sqrt2+\\sqrt3)^{2}=1-(5+2\\sqrt6)=-4-2\\sqrt6$，相减时取相反号，得 $4+2\\sqrt6$。",
+     "textEn": "$(1-\\sqrt2-\\sqrt3)\\left[(1+\\sqrt2)+\\sqrt3\\right]=1^{2}-(\\sqrt2+\\sqrt3)^{2}=1-(5+2\\sqrt6)=-4-2\\sqrt6$; subtracting flips its sign to $4+2\\sqrt6$."
+    },
+    {
+     "label": "相加约分",
+     "labelEn": "Add and cancel",
+     "text": "分子合计 $(-4+2\\sqrt6)+(4+2\\sqrt6)=4\\sqrt6$，故原式 $=\\dfrac{4\\sqrt6}{2\\sqrt2}=2\\sqrt3$。",
+     "textEn": "The numerator sums to $(-4+2\\sqrt6)+(4+2\\sqrt6)=4\\sqrt6$, so the expression is $\\dfrac{4\\sqrt6}{2\\sqrt2}=2\\sqrt3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "老师旁注了 $\\frac{\\sqrt6}{\\sqrt2}=\\sqrt3$（$\\sqrt6=\\sqrt3\\sqrt2$，约掉 $\\sqrt2$）。这题若一开始分开有理化，会出现一串 $\\sqrt{12}$、$\\sqrt{18}$，比通分麻烦得多。",
+     "textEn": "The margin notes $\\frac{\\sqrt6}{\\sqrt2}=\\sqrt3$ since $\\sqrt6=\\sqrt3\\sqrt2$. Rationalising each fraction separately instead produces a trail of $\\sqrt{12}$ and $\\sqrt{18}$ and is far more work than a common denominator."
+    }
+   ]
+  },
+  {
+   "no": "Ex 1.4",
+   "date": "2025-04-02",
+   "page": 6,
+   "file": "2025-04-02-p06-1_4.webp",
+   "nq": "notes/q/ch04/2025-04-02-p06-1_4.webp",
+   "topicZh": "倒数和（裂项求和）",
+   "topicEn": "Sum of reciprocals via telescoping",
+   "zh": "已知 $f(x)=\\sqrt x+\\sqrt{x+1}$，求 $\\dfrac{1}{f(1)}+\\dfrac{1}{f(2)}+\\dfrac{1}{f(3)}+\\cdots+\\dfrac{1}{f(24)}$ 的值。",
+   "en": "Given $f(x)=\\sqrt x+\\sqrt{x+1}$, find the value of $\\dfrac{1}{f(1)}+\\dfrac{1}{f(2)}+\\dfrac{1}{f(3)}+\\cdots+\\dfrac{1}{f(24)}$.",
+   "hint": "先把 $\\frac{1}{f(x)}$ 有理化，它会变成 $\\sqrt{x+1}-\\sqrt x$；相邻两项一正一负，加起来中间全消掉。",
+   "hintEn": "Rationalise $\\frac{1}{f(x)}$ first: it becomes $\\sqrt{x+1}-\\sqrt x$. Neighbouring terms then cancel in pairs and everything in the middle disappears.",
+   "sol": [
+    {
+     "label": "有理化单项",
+     "labelEn": "Rationalise one term",
+     "text": "$\\dfrac{1}{f(x)}=\\dfrac{1}{\\sqrt x+\\sqrt{x+1}}\\times\\dfrac{\\sqrt x-\\sqrt{x+1}}{\\sqrt x-\\sqrt{x+1}}=\\dfrac{\\sqrt x-\\sqrt{x+1}}{x-(x+1)}=\\sqrt{x+1}-\\sqrt x$。",
+     "textEn": "$\\dfrac{1}{f(x)}=\\dfrac{1}{\\sqrt x+\\sqrt{x+1}}\\times\\dfrac{\\sqrt x-\\sqrt{x+1}}{\\sqrt x-\\sqrt{x+1}}=\\dfrac{\\sqrt x-\\sqrt{x+1}}{x-(x+1)}=\\sqrt{x+1}-\\sqrt x$."
+    },
+    {
+     "label": "写出前几项",
+     "labelEn": "Write the first terms",
+     "text": "于是和为 $(\\sqrt2-\\sqrt1)+(\\sqrt3-\\sqrt2)+(\\sqrt4-\\sqrt3)+\\cdots+(\\sqrt{25}-\\sqrt{24})$。",
+     "textEn": "The sum is therefore $(\\sqrt2-\\sqrt1)+(\\sqrt3-\\sqrt2)+(\\sqrt4-\\sqrt3)+\\cdots+(\\sqrt{25}-\\sqrt{24})$."
+    },
+    {
+     "label": "裂项相消",
+     "labelEn": "Telescope",
+     "text": "中间每一项都被后一项抵消，只剩 $-\\sqrt1+\\sqrt{25}=-1+5=4$。",
+     "textEn": "Every middle term cancels against the next one, leaving $-\\sqrt1+\\sqrt{25}=-1+5=4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这题与同页 1.7 的求和是同一手法：分母是 $\\sqrt a+\\sqrt b$ 且 $a-b=1$ 时，有理化后必成 $\\sqrt b-\\sqrt a$，求和只剩首尾。",
+     "textEn": "This is the same device as Q1.7 on the same page: when the denominator is $\\sqrt a+\\sqrt b$ with $a-b=1$, rationalising produces $\\sqrt b-\\sqrt a$ and only the two ends survive."
+    }
+   ]
+  },
+  {
+   "no": "Ex 1.5",
+   "date": "2025-04-02",
+   "page": 6,
+   "file": "2025-04-02-p06-1_5.webp",
+   "nq": "notes/q/ch04/2025-04-02-p06-1_5.webp",
+   "topicZh": "根式方程（平方两次 + 检验）",
+   "topicEn": "Radical equation, squared twice and checked",
+   "zh": "解方程 $\\sqrt{5x-1}+\\sqrt{x-1}=2$。",
+   "en": "Solve the equation $\\sqrt{5x-1}+\\sqrt{x-1}=2$.",
+   "hint": "把一个根号移到右边再平方，这样左边只留一个根号；第二次平方后得到二次式，最后务必代回原式检验。",
+   "hintEn": "Move one radical to the right side before squaring so that only a single radical remains on the left; the second squaring gives a quadratic, and every root must be substituted back.",
+   "sol": [
+    {
+     "label": "移项后第一次平方",
+     "labelEn": "First squaring",
+     "text": "$\\sqrt{5x-1}=2-\\sqrt{x-1}$，两边平方：$5x-1=4-4\\sqrt{x-1}+(x-1)=3+x-4\\sqrt{x-1}$。",
+     "textEn": "$\\sqrt{5x-1}=2-\\sqrt{x-1}$; squaring gives $5x-1=4-4\\sqrt{x-1}+(x-1)=3+x-4\\sqrt{x-1}$."
+    },
+    {
+     "label": "整理出单根号",
+     "labelEn": "Isolate the radical",
+     "text": "$4x-4=-4\\sqrt{x-1}$，两边除以 $-4$：$\\sqrt{x-1}=1-x$。",
+     "textEn": "$4x-4=-4\\sqrt{x-1}$; dividing by $-4$ gives $\\sqrt{x-1}=1-x$."
+    },
+    {
+     "label": "第二次平方",
+     "labelEn": "Second squaring",
+     "text": "$x-1=(1-x)^{2}=1-2x+x^{2}$，即 $x^{2}-3x+2=0$，$(x-1)(x-2)=0$，得 $x=1$ 或 $x=2$。",
+     "textEn": "$x-1=(1-x)^{2}=1-2x+x^{2}$, i.e. $x^{2}-3x+2=0$, so $(x-1)(x-2)=0$ and $x=1$ or $x=2$."
+    },
+    {
+     "label": "检验",
+     "labelEn": "Check",
+     "text": "$x=2$：左边 $\\sqrt9+\\sqrt1=3+1=4\\ne2$，不合；$x=1$：$\\sqrt4+\\sqrt0=2$，合。故 $x=1$。",
+     "textEn": "$x=2$ gives $\\sqrt9+\\sqrt1=3+1=4\\ne2$, rejected; $x=1$ gives $\\sqrt4+\\sqrt0=2$, accepted. Hence $x=1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "第二次平方前右边是 $1-x$，必须 $1-x\\ge0$，即 $x\\le1$——这条从根号有意义已经能先筛掉 $x=2$，是比代入更快的检法。 通则：凡是对含未知数的等式两边平方，都可能把 $A=-B$ 这种伪解带进来——平方几次，就要代回检验几次。",
+     "textEn": "Before the second squaring the right side is $1-x$, which forces $1-x\\ge0$, i.e. $x\\le1$. That already eliminates $x=2$ before any substitution, a faster sieve than plugging in. General rule: squaring an equation in the unknown can drag in pseudo-solutions of the type $A=-B$, so every squaring has to be paid for with a substitution back into the original equation."
+    }
+   ]
+  },
+  {
+   "no": "Ex 1.7a",
+   "date": "2025-04-02",
+   "page": 1,
+   "file": "2025-04-02-p01-1_7.webp",
+   "nq": "notes/q/ch04/2025-04-02-p01-1_7.webp",
+   "topicZh": "分母含三个根式时的有理化",
+   "topicEn": "Rationalising a denominator with three surds",
+   "zh": "有理化分母：(g) $\\dfrac{1}{(\\sqrt2+\\sqrt5)-\\sqrt7}$；(h) $\\dfrac{1-\\sqrt2+\\sqrt3}{1+\\sqrt2-\\sqrt3}$。",
+   "en": "Rationalise the denominators: (g) $\\dfrac{1}{(\\sqrt2+\\sqrt5)-\\sqrt7}$; (h) $\\dfrac{1-\\sqrt2+\\sqrt3}{1+\\sqrt2-\\sqrt3}$.",
+   "hint": "三项分母当作「两个东西之差」来处理：$(\\sqrt2+\\sqrt5)-\\sqrt7$ 的共轭是 $(\\sqrt2+\\sqrt5)+\\sqrt7$，平方差后分母只剩一个根式，再有理化一次。",
+   "hintEn": "Treat a three-term denominator as a difference of two objects: the conjugate of $(\\sqrt2+\\sqrt5)-\\sqrt7$ is $(\\sqrt2+\\sqrt5)+\\sqrt7$, and one difference of squares leaves a single surd to clear.",
+   "sol": [
+    {
+     "label": "(g) 第一次有理化",
+     "labelEn": "(g) First pass",
+     "text": "乘 $\\dfrac{(\\sqrt2+\\sqrt5)+\\sqrt7}{(\\sqrt2+\\sqrt5)+\\sqrt7}$，分母 $=(\\sqrt2+\\sqrt5)^{2}-7=(2+5+2\\sqrt{10})-7=2\\sqrt{10}$，分子 $=\\sqrt2+\\sqrt5+\\sqrt7$。",
+     "textEn": "Multiply by $\\dfrac{(\\sqrt2+\\sqrt5)+\\sqrt7}{(\\sqrt2+\\sqrt5)+\\sqrt7}$; the denominator becomes $(\\sqrt2+\\sqrt5)^{2}-7=(2+5+2\\sqrt{10})-7=2\\sqrt{10}$ and the numerator is $\\sqrt2+\\sqrt5+\\sqrt7$."
+    },
+    {
+     "label": "(g) 第二次有理化",
+     "labelEn": "(g) Second pass",
+     "text": "再乘 $\\dfrac{\\sqrt{10}}{\\sqrt{10}}$：$\\dfrac{\\sqrt{20}+\\sqrt{50}+\\sqrt{70}}{20}=\\dfrac{2\\sqrt5+5\\sqrt2+\\sqrt{70}}{20}$。",
+     "textEn": "Multiply by $\\dfrac{\\sqrt{10}}{\\sqrt{10}}$: $\\dfrac{\\sqrt{20}+\\sqrt{50}+\\sqrt{70}}{20}=\\dfrac{2\\sqrt5+5\\sqrt2+\\sqrt{70}}{20}$."
+    },
+    {
+     "label": "(h) 分母有理化",
+     "labelEn": "(h) Clear the denominator",
+     "text": "分母写成 $(1+\\sqrt2)-\\sqrt3$，乘 $(1+\\sqrt2)+\\sqrt3$：分母 $=(1+\\sqrt2)^{2}-3=2\\sqrt2$。",
+     "textEn": "Write the denominator as $(1+\\sqrt2)-\\sqrt3$ and multiply by $(1+\\sqrt2)+\\sqrt3$: it becomes $(1+\\sqrt2)^{2}-3=2\\sqrt2$."
+    },
+    {
+     "label": "(h) 分子用平方差",
+     "labelEn": "(h) Numerator by difference of squares",
+     "text": "分子 $=(1-\\sqrt2+\\sqrt3)\\left[(1+\\sqrt2)+\\sqrt3\\right]=\\left[(1+\\sqrt3)-\\sqrt2\\right]\\left[(1+\\sqrt3)+\\sqrt2\\right]=(1+\\sqrt3)^{2}-2=2+2\\sqrt3$。",
+     "textEn": "The numerator is $(1-\\sqrt2+\\sqrt3)\\left[(1+\\sqrt2)+\\sqrt3\\right]=\\left[(1+\\sqrt3)-\\sqrt2\\right]\\left[(1+\\sqrt3)+\\sqrt2\\right]=(1+\\sqrt3)^{2}-2=2+2\\sqrt3$."
+    },
+    {
+     "label": "(h) 收尾",
+     "labelEn": "(h) Finish",
+     "text": "原式 $=\\dfrac{2+2\\sqrt3}{2\\sqrt2}=\\dfrac{1+\\sqrt3}{\\sqrt2}\\times\\dfrac{\\sqrt2}{\\sqrt2}=\\dfrac{\\sqrt2+\\sqrt6}{2}$。",
+     "textEn": "So the expression is $\\dfrac{2+2\\sqrt3}{2\\sqrt2}=\\dfrac{1+\\sqrt3}{\\sqrt2}\\times\\dfrac{\\sqrt2}{\\sqrt2}=\\dfrac{\\sqrt2+\\sqrt6}{2}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "两项根式要乘共轭一次；三项就要「分组当两项」再乘一次，最后往往还剩一个单项根号，得再有理化一遍。(g) 的分子 $\\sqrt{20}$、$\\sqrt{50}$ 别忘了先化简成 $2\\sqrt5$、$5\\sqrt2$。",
+     "textEn": "Two surds need one conjugate; three surds are grouped into two blocks and conjugated once, after which a single surd usually remains and needs a second pass. In (g) remember to reduce $\\sqrt{20}$ and $\\sqrt{50}$ to $2\\sqrt5$ and $5\\sqrt2$."
+    }
+   ]
+  },
+  {
+   "no": "Ex 1.7b",
+   "date": "2025-04-02",
+   "page": 2,
+   "file": "2025-04-02-p02-1_7.webp",
+   "nq": "notes/q/ch04/2025-04-02-p02-1_7.webp",
+   "topicZh": "分母有理化的通式与求和",
+   "topicEn": "The general rationalising identity and a long sum",
+   "zh": "先有理化 $\\dfrac{1}{\\sqrt{n+1}+\\sqrt n}$，再用它化简 $\\dfrac{1}{\\sqrt1+\\sqrt2}+\\dfrac{1}{\\sqrt2+\\sqrt3}+\\cdots+\\dfrac{1}{\\sqrt{99}+\\sqrt{100}}$。",
+   "en": "Rationalise $\\dfrac{1}{\\sqrt{n+1}+\\sqrt n}$, then use it to simplify $\\dfrac{1}{\\sqrt1+\\sqrt2}+\\dfrac{1}{\\sqrt2+\\sqrt3}+\\cdots+\\dfrac{1}{\\sqrt{99}+\\sqrt{100}}$.",
+   "hint": "分母 $\\sqrt{n+1}+\\sqrt n$ 的共轭是 $\\sqrt{n+1}-\\sqrt n$，两者相乘得 $(n+1)-n=1$，所以每一项就化成 $\\sqrt{n+1}-\\sqrt n$，然后全部裂项相消。",
+   "hintEn": "The conjugate of $\\sqrt{n+1}+\\sqrt n$ is $\\sqrt{n+1}-\\sqrt n$; their product is $(n+1)-n=1$, so every term collapses to $\\sqrt{n+1}-\\sqrt n$ and the whole sum telescopes.",
+   "sol": [
+    {
+     "label": "通式",
+     "labelEn": "The general identity",
+     "text": "$\\dfrac{1}{\\sqrt{n+1}+\\sqrt n}\\times\\dfrac{\\sqrt{n+1}-\\sqrt n}{\\sqrt{n+1}-\\sqrt n}=\\dfrac{\\sqrt{n+1}-\\sqrt n}{(n+1)-n}=\\sqrt{n+1}-\\sqrt n$。",
+     "textEn": "$\\dfrac{1}{\\sqrt{n+1}+\\sqrt n}\\times\\dfrac{\\sqrt{n+1}-\\sqrt n}{\\sqrt{n+1}-\\sqrt n}=\\dfrac{\\sqrt{n+1}-\\sqrt n}{(n+1)-n}=\\sqrt{n+1}-\\sqrt n$."
+    },
+    {
+     "label": "代入求和",
+     "labelEn": "Apply to the sum",
+     "text": "原式 $=(\\sqrt2-\\sqrt1)+(\\sqrt3-\\sqrt2)+(\\sqrt4-\\sqrt3)+\\cdots+(\\sqrt{100}-\\sqrt{99})$。",
+     "textEn": "The sum becomes $(\\sqrt2-\\sqrt1)+(\\sqrt3-\\sqrt2)+(\\sqrt4-\\sqrt3)+\\cdots+(\\sqrt{100}-\\sqrt{99})$."
+    },
+    {
+     "label": "相消",
+     "labelEn": "Cancel",
+     "text": "中间项两两抵消，只剩 $-\\sqrt1+\\sqrt{100}=-1+10=9$。",
+     "textEn": "The inner terms cancel in pairs, leaving $-\\sqrt1+\\sqrt{100}=-1+10=9$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这题的分数上限是 $n=99$，所以末项是 $\\sqrt{100}-\\sqrt{99}$，答案是 $9$ 而不是 $10$——起点的 $-\\sqrt1$ 千万别漏。",
+     "textEn": "The last denominator is $n=99$, so the final term is $\\sqrt{100}-\\sqrt{99}$ and the answer is $9$, not $10$; the leading $-\\sqrt1$ is easy to drop."
+    }
+   ]
+  },
+  {
+   "no": "Ex 1.8",
+   "date": "2025-04-02",
+   "page": 3,
+   "file": "2025-04-02-p03-1_8.webp",
+   "nq": "notes/q/ch04/2025-04-02-p03-1_8.webp",
+   "topicZh": "根式方程五题（平方并检验）",
+   "topicEn": "Five radical equations: square, then check",
+   "zh": "解下列方程：(a) $\\sqrt{x^{2}+4x-1}-\\sqrt{x-3}=0$；(b) $\\sqrt{3x-2}+\\sqrt{x+3}=3$；(c) $\\sqrt{x+7}-\\sqrt x=1$；(d) $\\sqrt{3(2x+1)}+\\sqrt{2(3x-1)}=5$；(e) $\\left(\\sqrt{x+5}+\\dfrac{3}{\\sqrt{x+5}}\\right)^{2}=\\left(\\sqrt{3x+4}\\right)^{2}$。",
+   "en": "Solve: (a) $\\sqrt{x^{2}+4x-1}-\\sqrt{x-3}=0$; (b) $\\sqrt{3x-2}+\\sqrt{x+3}=3$; (c) $\\sqrt{x+7}-\\sqrt x=1$; (d) $\\sqrt{3(2x+1)}+\\sqrt{2(3x-1)}=5$; (e) $\\left(\\sqrt{x+5}+\\dfrac{3}{\\sqrt{x+5}}\\right)^{2}=\\left(\\sqrt{3x+4}\\right)^{2}$.",
+   "hint": "统一套路：把一个根号留在一侧再平方，重复到根号清光；每得到一个候选值，都代回原式检验——平方会让增根混进来。",
+   "hintEn": "One routine for all five: keep a single radical on one side and square, repeating until no radical is left. Then substitute every candidate back, because squaring can introduce extraneous roots.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "平方得 $x^{2}+4x-1=x-3$，即 $x^{2}+3x+2=0$，$(x+1)(x+2)=0$，$x=-1$ 或 $-2$。检验：$x=-1$ 时 $x-3=-4<0$，$\\sqrt{x-3}$ 无意义；$x=-2$ 时 $x-3=-5<0$ 同样不行。故方程无实根。",
+     "textEn": "Squaring gives $x^{2}+4x-1=x-3$, i.e. $x^{2}+3x+2=0$, so $(x+1)(x+2)=0$ and $x=-1$ or $-2$. Checking: at $x=-1$, $x-3=-4<0$ and $\\sqrt{x-3}$ is undefined; at $x=-2$, $x-3=-5<0$ fails too. The equation has no real root."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\sqrt{3x-2}=3-\\sqrt{x+3}$，平方得 $3x-2=9-6\\sqrt{x+3}+x+3$，整理为 $3\\sqrt{x+3}=7-x$；再平方：$9(x+3)=49-14x+x^{2}$，即 $x^{2}-23x+22=0$，$(x-1)(x-22)=0$，$x=1$ 或 $22$。检验：$x=22$ 时左边 $8+5=13\\ne3$，剔除；$x=1$ 时 $1+2=3$ 成立。故 $x=1$。",
+     "textEn": "$\\sqrt{3x-2}=3-\\sqrt{x+3}$; squaring gives $3x-2=9-6\\sqrt{x+3}+x+3$, that is $3\\sqrt{x+3}=7-x$; squaring again, $9(x+3)=49-14x+x^{2}$, i.e. $x^{2}-23x+22=0$, so $(x-1)(x-22)=0$ and $x=1$ or $22$. Check: $x=22$ gives $8+5=13\\ne3$ and is rejected; $x=1$ gives $1+2=3$ and works. Hence $x=1$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\sqrt{x+7}=\\sqrt x+1$，平方得 $x+7=x+2\\sqrt x+1$，即 $2\\sqrt x=6$、$\\sqrt x=3$，$x=9$。检验：$\\sqrt{16}-\\sqrt9=4-3=1$，成立。故 $x=9$。",
+     "textEn": "$\\sqrt{x+7}=\\sqrt x+1$; squaring gives $x+7=x+2\\sqrt x+1$, so $2\\sqrt x=6$, $\\sqrt x=3$ and $x=9$. Check: $\\sqrt{16}-\\sqrt9=4-3=1$ holds. Hence $x=9$."
+    },
+    {
+     "label": "(d) 先化简根号内",
+     "labelEn": "(d) Simplify inside first",
+     "text": "$\\sqrt{6x+3}+\\sqrt{6x-2}=5$，移项平方：$6x+3=25-10\\sqrt{6x-2}+6x-2$，整理得 $10\\sqrt{6x-2}=20$，$\\sqrt{6x-2}=2$，$6x-2=4$，$x=1$。检验：$\\sqrt9+\\sqrt4=3+2=5$，成立。",
+     "textEn": "$\\sqrt{6x+3}+\\sqrt{6x-2}=5$; squaring after moving a radical gives $6x+3=25-10\\sqrt{6x-2}+6x-2$, which reduces to $10\\sqrt{6x-2}=20$, so $\\sqrt{6x-2}=2$, $6x-2=4$ and $x=1$. Check: $\\sqrt9+\\sqrt4=3+2=5$ holds."
+    },
+    {
+     "label": "(e) 先展开左边",
+     "labelEn": "(e) Expand the left side",
+     "text": "左边 $=(x+5)+2\\cdot\\sqrt{x+5}\\cdot\\dfrac{3}{\\sqrt{x+5}}+\\dfrac{9}{x+5}=x+11+\\dfrac{9}{x+5}$，右边 $=3x+4$。于是 $\\dfrac{9}{x+5}=2x-7$，即 $9=(x+5)(2x-7)=2x^{2}+3x-35$，得 $2x^{2}+3x-44=0$，$(x-4)(2x+11)=0$，$x=4$ 或 $-\\dfrac{11}{2}$。检验：$x=-\\dfrac{11}{2}$ 时 $x+5<0$，根号无意义，剔除；$x=4$ 时 $\\left(3+1\\right)^{2}=16=\\left(\\sqrt{16}\\right)^{2}$，成立。故 $x=4$。",
+     "textEn": "The left side is $(x+5)+2\\cdot\\sqrt{x+5}\\cdot\\dfrac{3}{\\sqrt{x+5}}+\\dfrac{9}{x+5}=x+11+\\dfrac{9}{x+5}$ and the right side is $3x+4$, so $\\dfrac{9}{x+5}=2x-7$, i.e. $9=(x+5)(2x-7)=2x^{2}+3x-35$, giving $2x^{2}+3x-44=0$ and $(x-4)(2x+11)=0$, so $x=4$ or $-\\dfrac{11}{2}$. Check: at $x=-\\dfrac{11}{2}$, $x+5<0$ and the radical is undefined, so it is rejected; at $x=4$, $\\left(3+1\\right)^{2}=16=\\left(\\sqrt{16}\\right)^{2}$ holds. Hence $x=4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "老师每题都写了 After checking：(a) 两候选都让根号内为负，直接「No real roots」；这是本组最容易漏的一步。(e) 的中间项 $2\\cdot\\sqrt{x+5}\\cdot\\frac{3}{\\sqrt{x+5}}$ 正好把根号约掉，平方后反而没有根号了，别习惯性地再平方一次。 通则：凡是对含未知数的等式两边平方，都可能把 $A=-B$ 这种伪解带进来——平方几次，就要代回检验几次。",
+     "textEn": "Every item ends with an after-check: in (a) both candidates make the radicand negative, so the honest answer is no real roots, the step most often skipped. In (e) the cross term $2\\cdot\\sqrt{x+5}\\cdot\\frac{3}{\\sqrt{x+5}}$ cancels the radicals, so squaring actually removes them; do not square a third time out of habit. General rule: squaring an equation in the unknown can drag in pseudo-solutions of the type $A=-B$, so every squaring has to be paid for with a substitution back into the original equation."
+    }
+   ]
   }
  ]
 }

@@ -8,8 +8,10 @@
   const K = window.katex;
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
+  /* 选项里用 @@ 表示「或 / or」的连接词，单独包一层，避免被当成普通文字显示 */
+  const CONJ = '<span class="conj" data-zh="或" data-en="or">或</span>';
   /* 混排：把 $...$ / $$...$$ 交给 KaTeX，其余转义 */
-  const tex = (s) => {
+  const texOne = (s) => {
     s = String(s ?? "");
     let out = "", last = 0, m;
     const re = /\$\$([\s\S]+?)\$\$|\$([^$]+?)\$/g;
@@ -22,6 +24,7 @@
     out += esc(s.slice(last)).replace(/\n/g, "<br>");
     return out;
   };
+  const tex = (s) => String(s ?? "").split("@@").map(texOne).join(CONJ);
   const bi = (zh, en) =>
     `<span data-lang="zh">${tex(zh)}</span><span data-lang="en">${tex(en || zh)}</span>`;
 
