@@ -8210,6 +8210,507 @@
      "textEn": "Each central angle must be paired with its own radius: 5 for the small arc and 8 for the large one; swapping them changes the answer sharply. The line $EC=8\\div 2=4$ on the scan is only a slip; $CE$ is actually $6.4$."
     }
    ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-06-11",
+   "page": 1,
+   "file": "2025-06-11-p01-1_1.webp",
+   "nq": "notes/q/ch08/2025-06-11-p01-1_1.webp",
+   "topicZh": "面积比求半径",
+   "topicEn": "Radius from an area ratio",
+   "zh": "如图，$OA=10$ cm，区域 $K$ 与区域 $L$ 的面积比为 $1:3$，求 $OC$ 的值。",
+   "en": "As shown, $OA=10$ cm and the areas of region $K$ and region $L$ are in the ratio $1:3$. Find $OC$.",
+   "hint": "两个扇形共圆心角，面积比就是半径平方比；$K$ 加 $L$ 是整块大扇形，所以 $K$ 占全部的 $\\dfrac{1}{4}$。",
+   "hintEn": "The two sectors share a central angle, so their areas are in the ratio of the squared radii; $K$ plus $L$ is the whole large sector, so $K$ occupies $\\dfrac{1}{4}$ of it.",
+   "sol": [
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "设 $OC=10+x$，$\\dfrac{S_{OAD}}{S_{OBC}}=\\dfrac{1}{4}$，即 $\\dfrac{\\frac{1}{2}(10)^2\\theta}{\\frac{1}{2}(10+x)^2\\theta}=\\dfrac{1}{4}$。",
+     "textEn": "Let $OC=10+x$. Then $\\dfrac{S_{OAD}}{S_{OBC}}=\\dfrac{1}{4}$, i.e. $\\dfrac{\\frac{1}{2}(10)^2\\theta}{\\frac{1}{2}(10+x)^2\\theta}=\\dfrac{1}{4}$."
+    },
+    {
+     "label": "解方程",
+     "labelEn": "Solve",
+     "text": "$\\dfrac{100}{(10+x)^2}=\\dfrac{1}{4}$，$(10+x)^2=400$，$x=10$（$x=-30$ 舍弃），故 $OC=20$ cm。",
+     "textEn": "$\\dfrac{100}{(10+x)^2}=\\dfrac{1}{4}$, so $(10+x)^2=400$, $x=10$ (reject $x=-30$), hence $OC=20$ cm."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "两个扇形相似，面积比 $1:4$ 对应半径比 $1:2$，所以 $OC=2\\times OA=20$，连 $\\theta$ 都不用出现。",
+     "textEn": "The sectors are similar, so an area ratio of $1:4$ means a radius ratio of $1:2$; hence $OC=2\\times OA=20$, without even writing $\\theta$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "长度比是面积比的平方根，这是这类题唯一容易翻车的地方；$x$ 解出两个值时用长度为正筛掉负根。",
+     "textEn": "A length ratio is the square root of an area ratio, the one place these questions go wrong; when $x$ has two roots, keep the positive one."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-06-11",
+   "page": 1,
+   "file": "2025-06-11-p01-1_2.webp",
+   "nq": "notes/q/ch08/2025-06-11-p01-1_2.webp",
+   "topicZh": "切线定角求扇形面积",
+   "topicEn": "Sector area from a tangent condition",
+   "zh": "如图，$CD$ 与圆相切于 $C$，$D$、$O$、$A$ 共线，$CD=3$ cm，$\\angle CDO=45^\\circ$，弧 $BC=\\pi$ cm，求阴影（扇形 $AOB$）的面积。",
+   "en": "As shown, $CD$ is tangent to the circle at $C$, $D$, $O$ and $A$ are collinear, $CD=3$ cm, $\\angle CDO=45^\\circ$ and arc $BC=\\pi$ cm. Find the area of the shaded sector $AOB$.",
+   "hint": "切点处半径垂直于切线，所以 $\\triangle COD$ 是等腰直角三角形，半径 $OC=CD$；再由弧 $BC=\\pi$ 反求 $\\angle BOC$。",
+   "hintEn": "The radius at the point of contact is perpendicular to the tangent, so $\\triangle COD$ is an isosceles right triangle with $OC=CD$; then arc $BC=\\pi$ gives $\\angle BOC$.",
+   "sol": [
+    {
+     "label": "半径",
+     "labelEn": "Radius",
+     "text": "$OC\\perp CD$，$\\angle CDO=45^\\circ$ 故 $\\angle COD=45^\\circ$，$OC=CD=3$。",
+     "textEn": "Since $OC\\perp CD$ and $\\angle CDO=45^\\circ$, we get $\\angle COD=45^\\circ$ and $OC=CD=3$."
+    },
+    {
+     "label": "两个角",
+     "labelEn": "Two angles",
+     "text": "$\\pi=3\\cdot\\angle BOC$，故 $\\angle BOC=\\dfrac{\\pi}{3}$；又 $\\angle COD=\\dfrac{\\pi}{4}$，于是 $\\angle AOB=\\pi-\\dfrac{\\pi}{4}-\\dfrac{\\pi}{3}=\\dfrac{5\\pi}{12}$。",
+     "textEn": "$\\pi=3\\cdot\\angle BOC$, so $\\angle BOC=\\dfrac{\\pi}{3}$; with $\\angle COD=\\dfrac{\\pi}{4}$ we get $\\angle AOB=\\pi-\\dfrac{\\pi}{4}-\\dfrac{\\pi}{3}=\\dfrac{5\\pi}{12}$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$S=\\dfrac{1}{2}(3)^2\\dfrac{5\\pi}{12}=\\dfrac{15\\pi}{8}\\approx 5.89$ cm$^2$。",
+     "textEn": "$S=\\dfrac{1}{2}(3)^2\\dfrac{5\\pi}{12}=\\dfrac{15\\pi}{8}\\approx 5.89$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$A$、$O$、$D$ 共线所以三个角相加是 $\\pi$；求 $\\angle BOC$ 时弧长公式里的 $r$ 是 $OC=3$，不是 $CD$。",
+     "textEn": "Because $A$, $O$, $D$ are collinear the three angles add to $\\pi$; in the arc formula the radius is $OC=3$, not $CD$."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-06-11",
+   "page": 1,
+   "file": "2025-06-11-p01-1_3.webp",
+   "nq": "notes/q/ch08/2025-06-11-p01-1_3.webp",
+   "topicZh": "弧长与余弦",
+   "topicEn": "Arc length via cosine",
+   "zh": "如图，$AO=2$ cm，$AB=3$ cm，$D$ 在圆上，求弧 $AD$ 的长度。",
+   "en": "As shown, $AO=2$ cm and $AB=3$ cm, with $D$ on the circle. Find the length of arc $AD$.",
+   "hint": "先求 $OB=AB-AO$，再在直角三角形里用余弦定出 $\\angle DOB$，最后用 $\\pi$ 减去它。",
+   "hintEn": "Get $OB=AB-AO$ first, use a cosine to pin down $\\angle DOB$ in the right triangle, then subtract it from $\\pi$.",
+   "sol": [
+    {
+     "label": "求角",
+     "labelEn": "Find the angle",
+     "text": "$OB=3-2=1$，$OD=OA=2$，故 $\\cos\\angle DOB=\\dfrac{1}{2}$，$\\angle DOB=60^\\circ=\\dfrac{\\pi}{3}$。",
+     "textEn": "$OB=3-2=1$ and $OD=OA=2$, so $\\cos\\angle DOB=\\dfrac{1}{2}$ and $\\angle DOB=60^\\circ=\\dfrac{\\pi}{3}$."
+    },
+    {
+     "label": "圆心角",
+     "labelEn": "Central angle",
+     "text": "$\\angle AOD=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}$。",
+     "textEn": "$\\angle AOD=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}$."
+    },
+    {
+     "label": "弧长",
+     "labelEn": "Arc length",
+     "text": "$l=2\\cdot\\dfrac{2\\pi}{3}=\\dfrac{4\\pi}{3}\\approx 4.19$ cm。",
+     "textEn": "$l=2\\cdot\\dfrac{2\\pi}{3}=\\dfrac{4\\pi}{3}\\approx 4.19$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$OD$ 是半径，所以 $OD=AO=2$；$OB$ 是半径以外的余段，别把它当半径代进公式。",
+     "textEn": "$OD$ is a radius, so $OD=AO=2$; $OB$ is the leftover outside part, not a radius to be put into the formula."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-06-11",
+   "page": 1,
+   "file": "2025-06-11-p01-2_8.webp",
+   "nq": "notes/q/ch08/2025-06-11-p01-2_8.webp",
+   "topicZh": "扇形卷成圆锥",
+   "topicEn": "Sector rolled into a cone",
+   "zh": "把一个半径 20 cm、圆心角 $135^\\circ$ 的扇形卷成一个圆锥，求圆锥的底面半径与侧面积。",
+   "en": "A sector of radius 20 cm and central angle $135^\\circ$ is rolled into a cone. Find the radius of the cone base and its lateral surface area.",
+   "hint": "扇形的弧长变成底圆的周长，扇形的半径变成圆锥的母线；侧面积就是扇形面积本身。",
+   "hintEn": "The arc of the sector becomes the circumference of the base, the sector radius becomes the slant height, and the lateral area is just the sector area.",
+   "sol": [
+    {
+     "label": "弧长",
+     "labelEn": "Arc length",
+     "text": "$\\theta=135^\\circ\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{4}$，弧长 $=20\\cdot\\dfrac{3\\pi}{4}=15\\pi$ cm。",
+     "textEn": "$\\theta=135^\\circ\\times\\dfrac{\\pi}{180}=\\dfrac{3\\pi}{4}$, so the arc length is $20\\cdot\\dfrac{3\\pi}{4}=15\\pi$ cm."
+    },
+    {
+     "label": "底面半径",
+     "labelEn": "Base radius",
+     "text": "$2\\pi r=15\\pi$，故 $r=7.5$ cm。",
+     "textEn": "$2\\pi r=15\\pi$, so $r=7.5$ cm."
+    },
+    {
+     "label": "侧面积",
+     "labelEn": "Lateral area",
+     "text": "$S=\\dfrac{1}{2}(20)^2\\dfrac{3\\pi}{4}=150\\pi\\approx 471.24$ cm$^2$。",
+     "textEn": "$S=\\dfrac{1}{2}(20)^2\\dfrac{3\\pi}{4}=150\\pi\\approx 471.24$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿这一题的上半截被切在页外，题干按图补全成「扇形卷成圆锥」；底面半径由弧长、侧面积由扇形面积得来，两者不必再另外记公式。",
+     "textEn": "The top of this question is cut off on the scan, so the wording is restored from the diagram as \"sector rolled into a cone\"; the base radius comes from the arc length and the lateral area from the sector area itself."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-06-11",
+   "page": 2,
+   "file": "2025-06-11-p02-1_4.webp",
+   "nq": "notes/q/ch08/2025-06-11-p02-1_4.webp",
+   "topicZh": "环形段周长",
+   "topicEn": "Perimeter of an annular sector",
+   "zh": "如图，$OC=10$ cm，$OB=20$ cm，扇形 $OAB$ 的面积为 $40\\pi$ cm$^2$，求阴影区域的周长。",
+   "en": "As shown, $OC=10$ cm, $OB=20$ cm and sector $OAB$ has area $40\\pi$ cm$^2$. Find the perimeter of the shaded region.",
+   "hint": "先用扇形面积反求圆心角，再把两条弧与两条半径段加起来。",
+   "hintEn": "Use the sector area to recover the central angle first, then add the two arcs and the two radial segments.",
+   "sol": [
+    {
+     "label": "圆心角",
+     "labelEn": "Central angle",
+     "text": "$\\dfrac{1}{2}(20)^2\\theta=40\\pi$，$200\\theta=40\\pi$，$\\theta=\\dfrac{\\pi}{5}$。",
+     "textEn": "$\\dfrac{1}{2}(20)^2\\theta=40\\pi$ gives $200\\theta=40\\pi$, so $\\theta=\\dfrac{\\pi}{5}$."
+    },
+    {
+     "label": "两条弧",
+     "labelEn": "Two arcs",
+     "text": "$l_{AB}=20\\cdot\\dfrac{\\pi}{5}=4\\pi$，$l_{CD}=10\\cdot\\dfrac{\\pi}{5}=2\\pi$。",
+     "textEn": "$l_{AB}=20\\cdot\\dfrac{\\pi}{5}=4\\pi$ and $l_{CD}=10\\cdot\\dfrac{\\pi}{5}=2\\pi$."
+    },
+    {
+     "label": "周长",
+     "labelEn": "Perimeter",
+     "text": "$AC=BD=20-10=10$，故 $P=10+2\\pi+10+4\\pi=20+6\\pi\\approx 38.85$ cm。",
+     "textEn": "$AC=BD=20-10=10$, so $P=10+2\\pi+10+4\\pi=20+6\\pi\\approx 38.85$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这里求的是周长不是面积，两个 $10$ 是两条半径段，不是把 $20-10$ 再乘 2 之后又多算一遍。",
+     "textEn": "This asks for a perimeter, not an area: the two 10s are the radial segments, each counted once."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-06-11",
+   "page": 2,
+   "file": "2025-06-11-p02-1_5.webp",
+   "nq": "notes/q/ch08/2025-06-11-p02-1_5.webp",
+   "topicZh": "圆减去两扇形",
+   "topicEn": "Circle minus two sectors",
+   "zh": "如图，$OC=4$ cm，$OA=2$ cm，$\\angle AOB=1.5$ rad，求阴影区域的面积。",
+   "en": "As shown, $OC=4$ cm, $OA=2$ cm and $\\angle AOB=1.5$ rad. Find the area of the shaded region.",
+   "hint": "阴影是一整个大圆挖掉上下两个扇形；两个扇形共用同一个圆心角 $1.5$ rad，只是半径不同。",
+   "hintEn": "The shaded part is the whole large circle with two sectors removed; both sectors share the angle $1.5$ rad and differ only in radius.",
+   "sol": [
+    {
+     "label": "两块扇形",
+     "labelEn": "Two sectors",
+     "text": "$S_{小}=\\dfrac{1}{2}(2)^2(1.5)=3$，$S_{大}=\\dfrac{1}{2}(4)^2(1.5)=12$。",
+     "textEn": "$S_{\\text{small}}=\\dfrac{1}{2}(2)^2(1.5)=3$ and $S_{\\text{large}}=\\dfrac{1}{2}(4)^2(1.5)=12$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$S=\\pi(4)^2-3-12=16\\pi-15\\approx 35.26$ cm$^2$。",
+     "textEn": "$S=\\pi(4)^2-3-12=16\\pi-15\\approx 35.26$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "题目原稿把角写成 $\\angle OAB$，但图上 $1.5$ rad 标在圆心 $O$ 处，应为 $\\angle AOB$；两扇形对顶，角相等。",
+     "textEn": "The scan writes the angle as $\\angle OAB$, but the diagram marks $1.5$ rad at the centre $O$, so it should be $\\angle AOB$; the two sectors are vertically opposite and share the angle."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-06-11",
+   "page": 2,
+   "file": "2025-06-11-p02-1_6.webp",
+   "nq": "notes/q/ch08/2025-06-11-p02-1_6.webp",
+   "topicZh": "切线型扇形四问",
+   "topicEn": "Radius, angle, perimeter and area",
+   "zh": "如图，$PR\\perp OQ$，$PQ=4\\sqrt{5}$ cm，$PR=8$ cm。求 (a) 半径；(b) $\\angle POR$（弧度）；(c) 阴影区域的周长；(d) 阴影区域的面积。",
+   "en": "As shown, $PR\\perp OQ$, $PQ=4\\sqrt{5}$ cm and $PR=8$ cm. Find (a) the radius; (b) $\\angle POR$ in radians; (c) the perimeter of the shaded region; (d) its area.",
+   "hint": "先用 $\\triangle PRQ$ 求 $RQ$，再设 $OP=x$、$OR=x-4$ 用勾股解出半径；阴影是扇形减去三角形。",
+   "hintEn": "Use $\\triangle PRQ$ to get $RQ$, then put $OP=x$ and $OR=x-4$ into Pythagoras to find the radius; the shaded part is a sector minus a triangle.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$RQ^2=(4\\sqrt{5})^2-8^2=16$，$RQ=4$。设 $OP=x$，$OR=x-4$，则 $x^2=8^2+(x-4)^2$，$8x=80$，$x=10$，半径 $OP=10$ cm。",
+     "textEn": "$RQ^2=(4\\sqrt{5})^2-8^2=16$, so $RQ=4$. With $OP=x$ and $OR=x-4$, $x^2=8^2+(x-4)^2$ gives $8x=80$, $x=10$; the radius is $OP=10$ cm."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\sin\\angle POR=\\dfrac{8}{10}$，$\\angle POR=53.13^\\circ=0.927$ rad。",
+     "textEn": "$\\sin\\angle POR=\\dfrac{8}{10}$, so $\\angle POR=53.13^\\circ=0.927$ rad."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$P=PR+RQ+\\text{弧}PQ=8+4+10(0.927)\\approx 21.27$ cm。",
+     "textEn": "$P=PR+RQ+\\text{arc }PQ=8+4+10(0.927)\\approx 21.27$ cm."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$S=\\dfrac{1}{2}(10)^2(0.927)-\\dfrac{1}{2}(6)(8)=46.35-24\\approx 22.35$ cm$^2$。",
+     "textEn": "$S=\\dfrac{1}{2}(10)^2(0.927)-\\dfrac{1}{2}(6)(8)=46.35-24\\approx 22.35$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(d) 里减掉的三角形是 $\\triangle POR$，底 $OR=10-4=6$、高 $PR=8$；不要拿 $\\triangle PRQ$ 去减。",
+     "textEn": "The triangle removed in (d) is $\\triangle POR$, base $OR=10-4=6$ and height $PR=8$; not $\\triangle PRQ$."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-06-11",
+   "page": 2,
+   "file": "2025-06-11-p02-1_7.webp",
+   "nq": "notes/q/ch08/2025-06-11-p02-1_7.webp",
+   "topicZh": "相似定角求扇形",
+   "topicEn": "Similar triangles then a sector",
+   "zh": "如图，圆以 $O$ 为圆心，已知 $AO=AT=AB$，$BC\\parallel AT$，$OC=4\\sqrt{2}$ cm，求扇形 $AOD$ 的面积。",
+   "en": "As shown, the circle has centre $O$, with $AO=AT=AB$, $BC\\parallel AT$ and $OC=4\\sqrt{2}$ cm. Find the area of sector $AOD$.",
+   "hint": "$BC\\parallel AT$ 给出 $\\triangle OAT\\sim\\triangle OBC$，相似比 $1:2$ 定出 $OT$；再由等腰直角三角形求 $OA$。",
+   "hintEn": "$BC\\parallel AT$ gives $\\triangle OAT\\sim\\triangle OBC$, and the ratio $1:2$ fixes $OT$; then an isosceles right triangle gives $OA$.",
+   "sol": [
+    {
+     "label": "相似比",
+     "labelEn": "Similarity",
+     "text": "$\\triangle OAT\\sim\\triangle OBC$，$\\dfrac{OA}{OB}=\\dfrac{AT}{BC}=\\dfrac{1}{2}$，故 $OT=\\dfrac{1}{2}OC=2\\sqrt{2}$。",
+     "textEn": "$\\triangle OAT\\sim\\triangle OBC$ with ratio $\\dfrac{1}{2}$, so $OT=\\dfrac{1}{2}OC=2\\sqrt{2}$."
+    },
+    {
+     "label": "半径",
+     "labelEn": "Radius",
+     "text": "设 $OA=AT=x$，由 $\\angle AOT=45^\\circ$ 得 $\\angle ATO=45^\\circ$，即 $x^2+x^2=(2\\sqrt{2})^2$，$x=2$。",
+     "textEn": "Let $OA=AT=x$. Since $\\angle AOT=45^\\circ$ we get $\\angle ATO=45^\\circ$, so $x^2+x^2=(2\\sqrt{2})^2$ and $x=2$."
+    },
+    {
+     "label": "面积",
+     "labelEn": "Area",
+     "text": "$\\angle AOD=45^\\circ=\\dfrac{\\pi}{4}$，$S=\\dfrac{1}{2}(2)^2\\dfrac{\\pi}{4}=\\dfrac{\\pi}{2}\\approx 1.57$ cm$^2$。",
+     "textEn": "$\\angle AOD=45^\\circ=\\dfrac{\\pi}{4}$, so $S=\\dfrac{1}{2}(2)^2\\dfrac{\\pi}{4}=\\dfrac{\\pi}{2}\\approx 1.57$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$OA=AT$ 且 $\\angle AOT=45^\\circ$ 说明 $\\triangle OAT$ 是等腰直角三角，斜边 $OT$ 已知就能定出两腰；扇形的半径是 $OA=2$，不是 $OB=4$。",
+     "textEn": "$OA=AT$ together with $\\angle AOT=45^\\circ$ makes $\\triangle OAT$ an isosceles right triangle, so the known hypotenuse $OT$ fixes both legs; the sector radius is $OA=2$, not $OB=4$."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-06-11",
+   "page": 3,
+   "file": "2025-06-11-p03-1_8.webp",
+   "nq": "notes/q/ch08/2025-06-11-p03-1_8.webp",
+   "topicZh": "两等圆相交",
+   "topicEn": "Two equal circles overlapping",
+   "zh": "如图，圆 $A$ 与圆 $B$ 半径都是 10 cm，$AB=12$ cm，求阴影区域的面积。",
+   "en": "As shown, circles $A$ and $B$ both have radius 10 cm and $AB=12$ cm. Find the area of the shaded region.",
+   "hint": "公共弦 $CE$ 把阴影切成上下两块，每块是「大扇形减三角形」；先由 $AD=6$ 求半弦。",
+   "hintEn": "The common chord $CE$ splits the shaded area into two equal pieces, each a sector minus a triangle; get the half-chord from $AD=6$ first.",
+   "sol": [
+    {
+     "label": "半弦",
+     "labelEn": "Half-chord",
+     "text": "$AD=\\dfrac{12}{2}=6$，$CD=\\sqrt{10^2-6^2}=8$，公共弦 $CE=16$。",
+     "textEn": "$AD=\\dfrac{12}{2}=6$, $CD=\\sqrt{10^2-6^2}=8$, so the common chord is $CE=16$."
+    },
+    {
+     "label": "圆心角",
+     "labelEn": "Central angle",
+     "text": "$\\cos\\angle CAD=\\dfrac{6}{10}$，$\\angle CAD=0.927$，$\\angle CAE=2(0.927)=1.8545$。",
+     "textEn": "$\\cos\\angle CAD=\\dfrac{6}{10}$, so $\\angle CAD=0.927$ and $\\angle CAE=2(0.927)=1.8545$."
+    },
+    {
+     "label": "单块",
+     "labelEn": "One piece",
+     "text": "$S_{ACE}=\\dfrac{1}{2}(10)^2(1.8545)-\\dfrac{1}{2}(16)(6)=92.73-48=44.73$ cm$^2$。",
+     "textEn": "$S_{ACE}=\\dfrac{1}{2}(10)^2(1.8545)-\\dfrac{1}{2}(16)(6)=92.73-48=44.73$ cm$^2$."
+    },
+    {
+     "label": "合计",
+     "labelEn": "Total",
+     "text": "阴影 $=44.73\\times 2\\approx 89.46$ cm$^2$。",
+     "textEn": "Shaded $=44.73\\times 2\\approx 89.46$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "减掉的三角形底是公共弦 $CE=16$、高是 $AD=6$；这里的 $\\angle CAE$ 是圆 $A$ 上的圆心角，不是圆周角。",
+     "textEn": "The triangle removed has base $CE=16$ and height $AD=6$; the angle $\\angle CAE$ is a central angle of circle $A$, not an inscribed angle."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-06-11",
+   "page": 3,
+   "file": "2025-06-11-p03-1_9.webp",
+   "nq": "notes/q/ch08/2025-06-11-p03-1_9.webp",
+   "topicZh": "周长比求外半径",
+   "topicEn": "Outer radius from a perimeter ratio",
+   "zh": "如图，区域 $P$ 与区域 $Q$ 的周长比为 $6:5$，$AO=18$ cm，$\\angle AOB=\\dfrac{2}{3}$ rad，求 $OD$ 的值。",
+   "en": "As shown, the perimeters of region $P$ and region $Q$ are in the ratio $6:5$, $AO=18$ cm and $\\angle AOB=\\dfrac{2}{3}$ rad. Find $OD$.",
+   "hint": "把两条弧都写成 $r\\theta$（$\\theta=\\dfrac{2}{3}$），再分别列出 $P$ 与 $Q$ 的周长：$P$ 是三段，$Q$ 是四段。",
+   "hintEn": "Write both arcs as $r\\theta$ with $\\theta=\\dfrac{2}{3}$, then list the perimeters: three pieces for $P$, four for $Q$.",
+   "sol": [
+    {
+     "label": "两条弧",
+     "labelEn": "Two arcs",
+     "text": "$l_{AB}=18\\cdot\\dfrac{2}{3}=12$；设 $AC=BD=x$，$l_{CD}=(18+x)\\cdot\\dfrac{2}{3}=12+\\dfrac{2}{3}x$。",
+     "textEn": "$l_{AB}=18\\cdot\\dfrac{2}{3}=12$; with $AC=BD=x$, $l_{CD}=(18+x)\\cdot\\dfrac{2}{3}=12+\\dfrac{2}{3}x$."
+    },
+    {
+     "label": "两个周长",
+     "labelEn": "Two perimeters",
+     "text": "$P$：$18+18+12=48$；$Q$：$x+\\left(12+\\dfrac{2}{3}x\\right)+x+12=\\dfrac{8}{3}x+24$。",
+     "textEn": "For $P$: $18+18+12=48$; for $Q$: $x+\\left(12+\\dfrac{2}{3}x\\right)+x+12=\\dfrac{8}{3}x+24$."
+    },
+    {
+     "label": "解",
+     "labelEn": "Solve",
+     "text": "$\\dfrac{48}{\\frac{8}{3}x+24}=\\dfrac{6}{5}$，$240=16x+144$，$x=6$，故 $OD=18+6=24$ cm。",
+     "textEn": "$\\dfrac{48}{\\frac{8}{3}x+24}=\\dfrac{6}{5}$ gives $240=16x+144$, $x=6$, hence $OD=18+6=24$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "角是 $\\dfrac{2}{3}$ rad 而不是 $\\dfrac{2\\pi}{3}$，所以 $12$ 里没有 $\\pi$；$Q$ 的四段是 $AC$、弧 $CD$、$BD$、弧 $AB$。",
+     "textEn": "The angle is $\\dfrac{2}{3}$ rad, not $\\dfrac{2\\pi}{3}$, so the 12 carries no $\\pi$; the four pieces of $Q$ are $AC$, arc $CD$, $BD$ and arc $AB$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-06-11",
+   "page": 3,
+   "file": "2025-06-11-p03-2_1.webp",
+   "nq": "notes/q/ch08/2025-06-11-p03-2_1.webp",
+   "topicZh": "两圆交叠的弦形区",
+   "topicEn": "Lens between two circles",
+   "zh": "如图，圆 $A$ 与圆 $B$ 交于 $P$、$Q$，$AB=12$ cm，$\\angle PAQ=60^\\circ$，$\\angle PBQ=120^\\circ$。(a) 求圆 $A$ 与圆 $B$ 的半径；(b) 证明阴影区域的面积为 $30\\pi-36\\sqrt{3}$。",
+   "en": "As shown, circles $A$ and $B$ meet at $P$ and $Q$, with $AB=12$ cm, $\\angle PAQ=60^\\circ$ and $\\angle PBQ=120^\\circ$. (a) Find the radii of circles $A$ and $B$. (b) Prove that the shaded area is $30\\pi-36\\sqrt{3}$.",
+   "hint": "两个圆心角都被 $AB$ 平分，所以 $\\angle PAB=30^\\circ$、$\\angle PBA=60^\\circ$，$\\triangle APB$ 是直角三角形。",
+   "hintEn": "$AB$ bisects both central angles, so $\\angle PAB=30^\\circ$ and $\\angle PBA=60^\\circ$, making $\\triangle APB$ right-angled.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\angle PAB=30^\\circ$，$\\angle PBA=60^\\circ$，故 $\\angle APB=90^\\circ$：$PA=12\\cos 30^\\circ=6\\sqrt{3}$ cm，$PB=12\\sin 30^\\circ=6$ cm。",
+     "textEn": "$\\angle PAB=30^\\circ$ and $\\angle PBA=60^\\circ$, so $\\angle APB=90^\\circ$: $PA=12\\cos 30^\\circ=6\\sqrt{3}$ cm and $PB=12\\sin 30^\\circ=6$ cm."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$S=\\dfrac{1}{2}(6\\sqrt{3})^2\\dfrac{\\pi}{3}+\\dfrac{1}{2}(6)^2\\dfrac{2\\pi}{3}-2\\cdot\\dfrac{1}{2}(6)(6\\sqrt{3})=18\\pi+12\\pi-36\\sqrt{3}=30\\pi-36\\sqrt{3}$。",
+     "textEn": "$S=\\dfrac{1}{2}(6\\sqrt{3})^2\\dfrac{\\pi}{3}+\\dfrac{1}{2}(6)^2\\dfrac{2\\pi}{3}-2\\cdot\\dfrac{1}{2}(6)(6\\sqrt{3})=18\\pi+12\\pi-36\\sqrt{3}=30\\pi-36\\sqrt{3}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "两个圆心角是 $60^\\circ=\\dfrac{\\pi}{3}$ 与 $120^\\circ=\\dfrac{2\\pi}{3}$，换弧度时别把 $120^\\circ$ 也写成 $\\dfrac{\\pi}{3}$；两个三角形全等，所以乘 2 即可。",
+     "textEn": "The angles are $60^\\circ=\\dfrac{\\pi}{3}$ and $120^\\circ=\\dfrac{2\\pi}{3}$; do not write $120^\\circ$ as $\\dfrac{\\pi}{3}$, and the two triangles are congruent so a factor 2 is enough."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-06-11",
+   "page": 4,
+   "file": "2025-06-11-p04-2_2.webp",
+   "nq": "notes/q/ch08/2025-06-11-p04-2_2.webp",
+   "topicZh": "正方形内月牙",
+   "topicEn": "Lunes inside a square",
+   "zh": "如图，正方形 $ABCD$ 的边长为 1 cm，求阴影区域的面积。",
+   "en": "As shown, the square $ABCD$ has side 1 cm. Find the area of the shaded region.",
+   "hint": "阴影由两块「以 $C$ 为圆心、$CB=1$ 为半径的 $60^\\circ$ 扇形减三角形」加中间那块三角形拼成；先求高 $EF$。",
+   "hintEn": "The shaded part is two \"sector of radius 1 and angle $60^\\circ$ minus triangle\" pieces plus the middle triangle; find the height $EF$ first.",
+   "sol": [
+    {
+     "label": "高度",
+     "labelEn": "Height",
+     "text": "$\\angle ECB=60^\\circ$，$CF=\\dfrac{1}{2}$，$EF=\\dfrac{1}{2}\\tan\\dfrac{\\pi}{3}=\\dfrac{\\sqrt{3}}{2}$。",
+     "textEn": "$\\angle ECB=60^\\circ$, $CF=\\dfrac{1}{2}$, so $EF=\\dfrac{1}{2}\\tan\\dfrac{\\pi}{3}=\\dfrac{\\sqrt{3}}{2}$."
+    },
+    {
+     "label": "单块",
+     "labelEn": "One piece",
+     "text": "$S_{BEC}=\\dfrac{1}{2}(1)^2\\dfrac{\\pi}{3}-\\dfrac{1}{2}(1)\\left(\\dfrac{\\sqrt{3}}{2}\\right)=\\dfrac{\\pi}{6}-\\dfrac{\\sqrt{3}}{4}$。",
+     "textEn": "$S_{BEC}=\\dfrac{1}{2}(1)^2\\dfrac{\\pi}{3}-\\dfrac{1}{2}(1)\\left(\\dfrac{\\sqrt{3}}{2}\\right)=\\dfrac{\\pi}{6}-\\dfrac{\\sqrt{3}}{4}$."
+    },
+    {
+     "label": "合计",
+     "labelEn": "Total",
+     "text": "$S=\\left(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt{3}}{4}\\right)\\times 2+\\dfrac{1}{2}(1)\\left(\\dfrac{\\sqrt{3}}{2}\\right)=\\dfrac{\\pi}{3}-\\dfrac{\\sqrt{3}}{4}$ cm$^2$。",
+     "textEn": "$S=\\left(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt{3}}{4}\\right)\\times 2+\\dfrac{1}{2}(1)\\left(\\dfrac{\\sqrt{3}}{2}\\right)=\\dfrac{\\pi}{3}-\\dfrac{\\sqrt{3}}{4}$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "中间的三角形以 $BC=1$ 为底、高 $EF=\\dfrac{\\sqrt{3}}{2}$，是等边三角形的一半；$\\dfrac{\\pi}{3}$ 来自 $\\angle ECB=60^\\circ$。",
+     "textEn": "The middle triangle has base $BC=1$ and height $EF=\\dfrac{\\sqrt{3}}{2}$, half of an equilateral triangle; the $\\dfrac{\\pi}{3}$ comes from $\\angle ECB=60^\\circ$."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-06-11",
+   "page": 4,
+   "file": "2025-06-11-p04-2_3.webp",
+   "nq": "notes/q/ch08/2025-06-11-p04-2_3.webp",
+   "topicZh": "两圆相交的月牙",
+   "topicEn": "Lunes from two intersecting circles",
+   "zh": "如图，圆 $O$ 与圆 $C$ 交于 $P$、$Q$，$\\angle POC=\\angle QOC=\\theta$，$\\angle QCP=40^\\circ$。(a) 若弧 $QRP=\\dfrac{2}{\\sqrt{3}}$ 弧 $QDP$，求 $\\theta$（弧度）；(b) 证明阴影区域的面积为 $\\dfrac{1}{2}r^2\\left(\\sqrt{3}-\\dfrac{\\pi}{3}\\right)$。",
+   "en": "As shown, circles $O$ and $C$ meet at $P$ and $Q$, with $\\angle POC=\\angle QOC=\\theta$ and $\\angle QCP=40^\\circ$. (a) If arc $QRP=\\dfrac{2}{\\sqrt{3}}$ arc $QDP$, find $\\theta$ in radians; (b) prove that the shaded area is $\\dfrac{1}{2}r^2\\left(\\sqrt{3}-\\dfrac{\\pi}{3}\\right)$.",
+   "hint": "设两圆半径同为 $r$，$OP=2r\\cos\\theta$；把两条弧都写成 $r\\theta$ 的形式再比，$r$ 与 $\\theta$ 会约掉一部分。",
+   "hintEn": "Let both radii be $r$, so $OP=2r\\cos\\theta$; write both arcs as $r\\theta$ and compare them, most of $r$ and $\\theta$ cancelling.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "设 $CP=CO=r$，则 $OP=2r\\cos\\theta$。弧 $QDP=r(2\\theta)$，弧 $QRP=(2r\\cos\\theta)\\theta$，故 $\\dfrac{r\\cdot 2\\theta}{2r\\cos\\theta\\cdot\\theta}=\\dfrac{2}{\\sqrt{3}}$，$\\cos\\theta=\\dfrac{\\sqrt{3}}{2}$，$\\theta=\\dfrac{\\pi}{6}$。",
+     "textEn": "Let $CP=CO=r$, so $OP=2r\\cos\\theta$. Then arc $QDP=r(2\\theta)$ and arc $QRP=(2r\\cos\\theta)\\theta$, so $\\dfrac{r\\cdot 2\\theta}{2r\\cos\\theta\\cdot\\theta}=\\dfrac{2}{\\sqrt{3}}$, giving $\\cos\\theta=\\dfrac{\\sqrt{3}}{2}$ and $\\theta=\\dfrac{\\pi}{6}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "取 $\\theta=\\dfrac{\\pi}{6}$，$OP=2r\\cos\\dfrac{\\pi}{6}=\\sqrt{3}r$。单块阴影 $=$ 大圆扇形（半径 $\\sqrt{3}r$、中心角 $\\dfrac{\\pi}{6}$）减去小圆扇形（半径 $r$、中心角 $\\dfrac{\\pi}{3}$）与中间三角形的重叠部分，合并后两侧相加得 $S=\\dfrac{1}{2}r^2\\left(\\sqrt{3}-\\dfrac{\\pi}{3}\\right)$。",
+     "textEn": "With $\\theta=\\dfrac{\\pi}{6}$, $OP=2r\\cos\\dfrac{\\pi}{6}=\\sqrt{3}r$. One shaded piece is the large sector (radius $\\sqrt{3}r$, angle $\\dfrac{\\pi}{6}$) minus the small sector (radius $r$, angle $\\dfrac{\\pi}{3}$) and the overlap with the middle triangle; adding both sides gives $S=\\dfrac{1}{2}r^2\\left(\\sqrt{3}-\\dfrac{\\pi}{3}\\right)$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿标的 $\\angle QCP=40^\\circ$ 与 (a) 解出的 $\\theta=\\dfrac{\\pi}{6}$ 不能并存（那对应 $2\\theta=60^\\circ$）。(b) 按 $2\\theta=60^\\circ$ 证；这个 $40^\\circ$ 多半是 $60^\\circ$ 的笔误，等老师订正后再统一。",
+     "textEn": "The marked $\\angle QCP=40^\\circ$ cannot coexist with $\\theta=\\dfrac{\\pi}{6}$ from (a), which would give $2\\theta=60^\\circ$. Part (b) is proved with $2\\theta=60^\\circ$; the $40^\\circ$ is most likely a slip for $60^\\circ$ and should be confirmed with the teacher."
+    }
+   ]
   }
  ],
  "15": [
