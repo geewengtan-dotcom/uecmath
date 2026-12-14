@@ -5788,6 +5788,1080 @@
    ]
   }
  ],
+ "6": [
+  {
+   "no": "1.1",
+   "date": "2025-04-30",
+   "page": 2,
+   "file": "2025-04-30-p02-1_1.webp",
+   "nq": "notes/q/ch06/2025-04-30-p02-1_1.webp",
+   "topicZh": "比较大小",
+   "topicEn": "Comparing values",
+   "zh": "比较 $(x-5)^2$ 与 $(x-8)(x-2)$ 的大小。",
+   "en": "Compare the values of $(x-5)^2$ and $(x-8)(x-2)$.",
+   "hint": "比大小就作差，只看差的正负。",
+   "hintEn": "Take the difference of the two expressions — only its sign matters.",
+   "sol": [
+    {
+     "label": "作差",
+     "labelEn": "Difference",
+     "text": "$(x-5)^2-(x-8)(x-2)=x^2-10x+25-(x^2-10x+16)=9$。",
+     "textEn": "$(x-5)^2-(x-8)(x-2)=x^2-10x+25-(x^2-10x+16)=9$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "差恒为 $9>0$，故 $(x-5)^2>(x-8)(x-2)$ 对一切实数 $x$ 成立。",
+     "textEn": "The difference is always $9>0$, so $(x-5)^2>(x-8)(x-2)$ holds for every real $x$."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-04-30",
+   "page": 2,
+   "file": "2025-04-30-p02-1_2.webp",
+   "nq": "notes/q/ch06/2025-04-30-p02-1_2.webp",
+   "topicZh": "比较大小",
+   "topicEn": "Comparing values",
+   "zh": "比较 $(1-2x)(1+2x)$ 与 $(x^2-8)^2$ 的大小。",
+   "en": "Compare the values of $(1-2x)(1+2x)$ and $(x^2-8)^2$.",
+   "hint": "作差后只剩含 $x^2$ 的项，再配方就能看出正负。",
+   "hintEn": "After subtracting, only terms in $x^2$ remain; complete the square to read off the sign.",
+   "sol": [
+    {
+     "label": "作差并展开",
+     "labelEn": "Subtract and expand",
+     "text": "$(x^2-8)^2-(1-2x)(1+2x)=x^4-16x^2+64-(1-4x^2)=x^4-12x^2+63$。",
+     "textEn": "$(x^2-8)^2-(1-2x)(1+2x)=x^4-16x^2+64-(1-4x^2)=x^4-12x^2+63$."
+    },
+    {
+     "label": "配方",
+     "labelEn": "Complete the square",
+     "text": "$x^4-12x^2+63=(x^2-6)^2+27$，对一切实数 $x$ 都大于 $0$。",
+     "textEn": "$x^4-12x^2+63=(x^2-6)^2+27$, which is positive for every real $x$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "故 $(x^2-8)^2>(1-2x)(1+2x)$。",
+     "textEn": "Hence $(x^2-8)^2>(1-2x)(1+2x)$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧那两行 $x^2-6x-1=(x-3)^2-10$、$2x^2+12x+6=2(x+3)^2-2$ 是老师顺手示范配方法，与本题无关。",
+     "textEn": "The two lines on the right of the original sheet, $x^2-6x-1=(x-3)^2-10$ and $2x^2+12x+6=2(x+3)^2-2$, are the teacher's side demonstration of completing the square and have nothing to do with this question."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-04-30",
+   "page": 3,
+   "file": "2025-04-30-p03-1_3.webp",
+   "nq": "notes/q/ch06/2025-04-30-p03-1_3.webp",
+   "topicZh": "解一元二次不等式",
+   "topicEn": "Solving quadratic inequalities",
+   "zh": "解下列不等式：(a) $(x+2)(x-1)-4\\ge 0$；(b) $3x(x-5)<2(2x-3)$。",
+   "en": "Solve the inequalities: (a) $(x+2)(x-1)-4\\ge 0$; (b) $3x(x-5)<2(2x-3)$.",
+   "hint": "先把一边化成 $0$，再把左边的二次三项式因式分解，用符号表取区间。",
+   "hintEn": "Move everything to one side first, factorise the quadratic, then read the intervals off a sign chart.",
+   "sol": [
+    {
+     "label": "(a) 整理",
+     "labelEn": "(a) Rearrange",
+     "text": "展开得 $x^2+x-2-4\\ge 0$，即 $x^2+x-6\\ge 0$，因式分解 $(x+3)(x-2)\\ge 0$。",
+     "textEn": "Expanding gives $x^2+x-2-4\\ge 0$, i.e. $x^2+x-6\\ge 0$, which factorises as $(x+3)(x-2)\\ge 0$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "开口向上，取两根外侧：$x\\le-3$ 或 $x\\ge 2$。",
+     "textEn": "The parabola opens upwards and we need the non-negative part, so we take the two outer regions: $x\\le-3$ or $x\\ge 2$."
+    },
+    {
+     "label": "(b) 整理",
+     "labelEn": "(b) Rearrange",
+     "text": "移项得 $3x^2-15x<4x-6$，即 $3x^2-19x+6<0$，因式分解 $(x-6)(3x-1)<0$。",
+     "textEn": "Bringing all terms to the left gives $3x^2-15x<4x-6$, i.e. $3x^2-19x+6<0$, which factorises as $(x-6)(3x-1)<0$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "开口向上、要取负的部分，即两根之间：$\\dfrac13<x<6$。",
+     "textEn": "The parabola opens upwards and we need the negative part, i.e. between the two roots: $\\dfrac13<x<6$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原卷 (a) 印的是 $(x+2)(x-1)\\ge 0$，那个 $-4$ 是老师手写补上的，按补上的式子作答。",
+     "textEn": "The printed question (a) reads $(x+2)(x-1)\\ge 0$; the $-4$ is handwritten on the sheet by the teacher, and we solve the amended version."
+    }
+   ]
+  },
+  {
+   "no": "3.3",
+   "date": "2025-04-30",
+   "page": 5,
+   "file": "2025-04-30-p05-3_3.webp",
+   "nq": "notes/q/ch06/2025-04-30-p05-3_3.webp",
+   "topicZh": "不等式约束下求最值",
+   "topicEn": "Extremes under an inequality constraint",
+   "zh": "已知 $x^2+x-2\\le 0$，求 $x^2+2x-1$ 的最大值与最小值。",
+   "en": "Given that $x^2+x-2\\le 0$, find the greatest value and the smallest value of $x^2+2x-1$.",
+   "hint": "先解不等式得到 $x$ 的闭区间，再在闭区间上比较顶点值与两端值。",
+   "hintEn": "Solve the inequality to get a closed interval for $x$, then compare the vertex value with the two endpoint values.",
+   "sol": [
+    {
+     "label": "定区间",
+     "labelEn": "Find the interval",
+     "text": "$(x+2)(x-1)\\le 0\\Rightarrow-2\\le x\\le 1$。",
+     "textEn": "$(x+2)(x-1)\\le 0\\Rightarrow-2\\le x\\le 1$."
+    },
+    {
+     "label": "配方找顶点",
+     "labelEn": "Complete the square",
+     "text": "设 $f(x)=x^2+2x-1=(x+1)^2-2$，顶点 $x=-1$ 落在 $[-2,1]$ 内，故最小值为 $f(-1)=-2$。",
+     "textEn": "Write $f(x)=x^2+2x-1=(x+1)^2-2$; the vertex $x=-1$ lies inside $[-2,1]$, so the minimum is $f(-1)=-2$."
+    },
+    {
+     "label": "比较两端",
+     "labelEn": "Check the endpoints",
+     "text": "$f(-2)=4-4-1=-1$，$f(1)=1+2-1=2$，故最大值为 $2$。",
+     "textEn": "$f(-2)=4-4-1=-1$ and $f(1)=1+2-1=2$, so the maximum is $2$."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "最小值 $-2$（在 $x=-1$ 取得），最大值 $2$（在 $x=1$ 取得）。",
+     "textEn": "The minimum is $-2$ (at $x=-1$) and the maximum is $2$ (at $x=1$)."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-04-30",
+   "page": 6,
+   "file": "2025-04-30-p06-1_4.webp",
+   "nq": "notes/q/ch06/2025-04-30-p06-1_4.webp",
+   "topicZh": "解不等式组",
+   "topicEn": "Solving systems of inequalities",
+   "zh": "解下列不等式组：(a) $\\begin{cases}(x-3)(x+3)\\ge 16\\\\ x^2+3\\ge 13(x-3)\\end{cases}$；(b) $\\begin{cases}(x+2)(x-3)\\le 0\\\\ (3x+2)(x-3)\\ge (x-3)^2\\end{cases}$",
+   "en": "Solve the systems of inequalities: (a) $\\begin{cases}(x-3)(x+3)\\ge 16\\\\ x^2+3\\ge 13(x-3)\\end{cases}$; (b) $\\begin{cases}(x+2)(x-3)\\le 0\\\\ (3x+2)(x-3)\\ge (x-3)^2\\end{cases}$",
+   "hint": "每一条各自解成区间，最后在数轴上取公共部分。",
+   "hintEn": "Solve each inequality separately, then intersect the resulting intervals on a number line.",
+   "sol": [
+    {
+     "label": "(a) ①",
+     "labelEn": "(a) ①",
+     "text": "$x^2-9\\ge 16\\Rightarrow x^2\\ge 25\\Rightarrow x\\le-5$ 或 $x\\ge 5$。",
+     "textEn": "$x^2-9\\ge 16\\Rightarrow x^2\\ge 25\\Rightarrow x\\le-5$ or $x\\ge 5$."
+    },
+    {
+     "label": "(a) ②",
+     "labelEn": "(a) ②",
+     "text": "$x^2-13x+42\\ge 0\\Rightarrow(x-6)(x-7)\\ge 0\\Rightarrow x\\le 6$ 或 $x\\ge 7$。",
+     "textEn": "$x^2-13x+42\\ge 0\\Rightarrow(x-6)(x-7)\\ge 0\\Rightarrow x\\le 6$ or $x\\ge 7$."
+    },
+    {
+     "label": "(a) 交集",
+     "labelEn": "(a) Intersection",
+     "text": "两段互相咬合，得 $x\\le-5$ 或 $5\\le x\\le 6$ 或 $x\\ge 7$。",
+     "textEn": "Overlapping the two sets gives $x\\le-5$, or $5\\le x\\le 6$, or $x\\ge 7$."
+    },
+    {
+     "label": "(b) ①",
+     "labelEn": "(b) ①",
+     "text": "$(x+2)(x-3)\\le 0\\Rightarrow-2\\le x\\le 3$。",
+     "textEn": "$(x+2)(x-3)\\le 0\\Rightarrow-2\\le x\\le 3$."
+    },
+    {
+     "label": "(b) ②",
+     "labelEn": "(b) ②",
+     "text": "$3x^2-7x-6\\ge x^2-6x+9\\Rightarrow 2x^2-x-15\\ge 0\\Rightarrow(2x+5)(x-3)\\ge 0\\Rightarrow x\\le-\\dfrac52$ 或 $x\\ge 3$。",
+     "textEn": "$3x^2-7x-6\\ge x^2-6x+9\\Rightarrow 2x^2-x-15\\ge 0\\Rightarrow(2x+5)(x-3)\\ge 0\\Rightarrow x\\le-\\dfrac52$ or $x\\ge 3$."
+    },
+    {
+     "label": "(b) 交集",
+     "labelEn": "(b) Intersection",
+     "text": "与 $-2\\le x\\le 3$ 取交集，只剩端点 $x=3$。",
+     "textEn": "Intersecting with $-2\\le x\\le 3$ leaves only the single point $x=3$."
+    }
+   ]
+  },
+  {
+   "no": "24",
+   "date": "2025-04-30",
+   "page": 6,
+   "file": "2025-04-30-p06-24.webp",
+   "nq": "notes/q/ch06/2025-04-30-p06-24.webp",
+   "topicZh": "解不等式组",
+   "topicEn": "Solving a system of inequalities",
+   "zh": "解不等式组：$\\begin{cases}x+\\dfrac{13}{2}>\\dfrac{7-x}{2}\\\\ 2\\left(x+\\dfrac13\\right)<2-x\\\\ x^2\\ge\\dfrac{5x}{2}\\end{cases}$",
+   "en": "Solve the system of inequalities: $\\begin{cases}x+\\dfrac{13}{2}>\\dfrac{7-x}{2}\\\\ 2\\left(x+\\dfrac13\\right)<2-x\\\\ x^2\\ge\\dfrac{5x}{2}\\end{cases}$",
+   "hint": "前两条乘掉分母，第三条移项因式分解；三条都化成区间后取公共部分。",
+   "hintEn": "Clear the denominators in the first two, and factorise the third after moving everything to one side; then intersect the three intervals.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "①",
+     "text": "$2x+13>7-x\\Rightarrow 3x>-6\\Rightarrow x>-2$。",
+     "textEn": "$2x+13>7-x\\Rightarrow 3x>-6\\Rightarrow x>-2$."
+    },
+    {
+     "label": "②",
+     "labelEn": "②",
+     "text": "$2x+\\dfrac23<2-x\\Rightarrow 3x<\\dfrac43\\Rightarrow x<\\dfrac49$。",
+     "textEn": "$2x+\\dfrac23<2-x\\Rightarrow 3x<\\dfrac43\\Rightarrow x<\\dfrac49$."
+    },
+    {
+     "label": "③",
+     "labelEn": "③",
+     "text": "$2x^2-5x\\ge 0\\Rightarrow x(2x-5)\\ge 0\\Rightarrow x\\le 0$ 或 $x\\ge\\dfrac52$。",
+     "textEn": "$2x^2-5x\\ge 0\\Rightarrow x(2x-5)\\ge 0\\Rightarrow x\\le 0$ or $x\\ge\\dfrac52$."
+    },
+    {
+     "label": "交集",
+     "labelEn": "Intersection",
+     "text": "$-2<x<\\dfrac49$ 与 $x\\le0$ 交得 $-2<x\\le0$，再与 $x\\ge\\dfrac52$ 无公共部分，故解为 $-2<x\\le0$。",
+     "textEn": "Intersecting $-2<x<\\dfrac49$ with $x\\le 0$ gives $-2<x\\le 0$, and this has no point in common with $x\\ge\\dfrac52$; the solution is therefore $-2<x\\le 0$."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-04-30",
+   "page": 7,
+   "file": "2025-04-30-p07-1_5.webp",
+   "nq": "notes/q/ch06/2025-04-30-p07-1_5.webp",
+   "topicZh": "判别式与 $k$ 的范围",
+   "topicEn": "Discriminant and the range of $k$",
+   "zh": "若抛物线 $y=kx^2-(2k+4)x+9$ 与 $x$ 轴没有交点，求 $k$ 的范围。",
+   "en": "If the parabola $y=kx^2-(2k+4)x+9$ has no intersection with the $x$-axis, find the range of $k$.",
+   "hint": "「与 $x$ 轴没有交点」就是判别式小于 $0$；同时二次项系数不能为 $0$。",
+   "hintEn": "“No intersection with the $x$-axis” means the discriminant is less than $0$; also remember the leading coefficient may not be $0$.",
+   "sol": [
+    {
+     "label": "列判别式",
+     "labelEn": "Write the discriminant",
+     "text": "$\\Delta=[-(2k+4)]^2-4(k)(9)=4k^2+16k+16-36k=4k^2-20k+16<0$。",
+     "textEn": "$\\Delta=[-(2k+4)]^2-4(k)(9)=4k^2+16k+16-36k=4k^2-20k+16<0$."
+    },
+    {
+     "label": "解不等式",
+     "labelEn": "Solve the inequality",
+     "text": "约去 $4$：$k^2-5k+4<0\\Rightarrow(k-1)(k-4)<0\\Rightarrow 1<k<4$。",
+     "textEn": "Divide by $4$: $k^2-5k+4<0\\Rightarrow(k-1)(k-4)<0\\Rightarrow 1<k<4$."
+    },
+    {
+     "label": "补条件",
+     "labelEn": "Extra condition",
+     "text": "抛物线要求 $k\\ne0$；区间 $(1,4)$ 本就不含 $0$，条件自动满足。",
+     "textEn": "A parabola requires $k\\ne0$; the interval $(1,4)$ already excludes $0$, so this is automatically satisfied."
+    },
+    {
+     "label": "结论",
+     "labelEn": "Conclusion",
+     "text": "$1<k<4$。",
+     "textEn": "$1<k<4$."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-04-30",
+   "page": 7,
+   "file": "2025-04-30-p07-1_6.webp",
+   "nq": "notes/q/ch06/2025-04-30-p07-1_6.webp",
+   "topicZh": "高次不等式",
+   "topicEn": "Higher-degree inequalities",
+   "zh": "解下列不等式：(a) $2x^3-9x^2+7x+6>0$；(b) $(x-1)(x+1)^2(x+4)\\le 0$；(c) $(x-1)(x+3)^2(2x-5)\\le 0$。",
+   "en": "Solve the inequalities: (a) $2x^3-9x^2+7x+6>0$; (b) $(x-1)(x+1)^2(x+4)\\le 0$; (c) $(x-1)(x+3)^2(2x-5)\\le 0$.",
+   "hint": "先全部因式分解、标出每个根的重数，画符号表；偶次重数的根处曲线不穿轴。",
+   "hintEn": "Factorise completely, note the multiplicity of each root and draw a sign chart; a root of even multiplicity does not cross the axis.",
+   "sol": [
+    {
+     "label": "(a) 因式分解",
+     "labelEn": "(a) Factorise",
+     "text": "$2x^3-9x^2+7x+6=(x-3)(2x+1)(x-2)$，零点为 $-\\dfrac12,\\,2,\\,3$。",
+     "textEn": "$2x^3-9x^2+7x+6=(x-3)(2x+1)(x-2)$, with zeros $-\\dfrac12$, $2$ and $3$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "首项系数为正，最右区间为正，逐点变号：$x>3$ 正、$2<x<3$ 负、$-\\dfrac12<x<2$ 正、$x<-\\dfrac12$ 负。故 $x\\in\\left(-\\dfrac12,2\\right)\\cup(3,\\infty)$。",
+     "textEn": "The leading coefficient is positive, so the rightmost interval is positive and the sign alternates at each simple root: positive for $x>3$, negative for $2<x<3$, positive for $-\\dfrac12<x<2$, negative for $x<-\\dfrac12$. Hence $x\\in\\left(-\\dfrac12,2\\right)\\cup(3,\\infty)$."
+    },
+    {
+     "label": "(b) 符号表",
+     "labelEn": "(b) Sign chart",
+     "text": "零点 $-4$（单根）、$-1$（二重根）、$1$（单根）；在 $-1$ 处不变号，所以 $-4<x<-1$ 与 $-1<x<1$ 同为负。",
+     "textEn": "Zeros at $-4$ (simple), $-1$ (double) and $1$ (simple); the sign does not change at $-1$, so both $-4<x<-1$ and $-1<x<1$ are negative."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "负区间连同两端零点：$-4\\le x\\le 1$。",
+     "textEn": "The negative region together with its two endpoints: $-4\\le x\\le 1$."
+    },
+    {
+     "label": "(c) 符号表",
+     "labelEn": "(c) Sign chart",
+     "text": "零点 $-3$（二重根）、$1$、$\\dfrac52$；在 $-3$ 处不变号，故 $x<-3$ 与 $-3<x<1$ 同为正，只有 $1<x<\\dfrac52$ 为负。",
+     "textEn": "Zeros at $-3$ (double), $1$ and $\\dfrac52$; the sign does not change at $-3$, so $x<-3$ and $-3<x<1$ are both positive, and only $1<x<\\dfrac52$ is negative."
+    },
+    {
+     "label": "(c) 答案",
+     "labelEn": "(c) Answer",
+     "text": "负区间加上零点：$x=-3$ 或 $1\\le x\\le\\dfrac52$。",
+     "textEn": "The negative region plus the zeros: $x=-3$ or $1\\le x\\le\\dfrac52$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿先用 $<0$ 解得 $1<x<\\dfrac52$，随后改成 $\\le 0$ 并把端点补上；(b)(c) 里 $(x+1)$、$(x+4)$ 肩上那一小撇是老师标「一次方」的记号，不是求导。",
+     "textEn": "The original sheet first solved the strict version $<0$, getting $1<x<\\dfrac52$, then changed it to $\\le 0$ and added the endpoints. The small dashes on $(x+1)$ and $(x+4)$ in (b) and (c) are the teacher's mark for “power one”, not a derivative."
+    }
+   ]
+  },
+  {
+   "no": "(e)",
+   "date": "2025-05-07",
+   "page": 2,
+   "file": "2025-05-07-p02-11.webp",
+   "nq": "notes/q/ch06/2025-05-07-p02-11.webp",
+   "topicZh": "高次不等式",
+   "topicEn": "Higher-degree inequality",
+   "zh": "解不等式 $(16-9x^2)(3x^2-1)\\ge 0$。",
+   "en": "Solve the inequality $(16-9x^2)(3x^2-1)\\ge 0$.",
+   "hint": "先把每个括号都化成「平方差」再分解；$3x^2-1$ 的零点是 $\\pm\\dfrac{1}{\\sqrt3}$，不是整数。",
+   "hintEn": "Write each bracket as a difference of two squares before factorising; the zeros of $3x^2-1$ are $\\pm\\dfrac{1}{\\sqrt3}$, which are not integers.",
+   "sol": [
+    {
+     "label": "变号",
+     "labelEn": "Flip the sign",
+     "text": "$(16-9x^2)(3x^2-1)\\ge 0\\Leftrightarrow(9x^2-16)(3x^2-1)\\le 0$。",
+     "textEn": "$(16-9x^2)(3x^2-1)\\ge 0\\Leftrightarrow(9x^2-16)(3x^2-1)\\le 0$."
+    },
+    {
+     "label": "因式分解",
+     "labelEn": "Factorise",
+     "text": "$(3x+4)(3x-4)\\left(x+\\dfrac{1}{\\sqrt3}\\right)\\left(x-\\dfrac{1}{\\sqrt3}\\right)\\le 0$，零点 $-\\dfrac43,\\,-\\dfrac{1}{\\sqrt3},\\,\\dfrac{1}{\\sqrt3},\\,\\dfrac43$。",
+     "textEn": "$(3x+4)(3x-4)\\left(x+\\dfrac{1}{\\sqrt3}\\right)\\left(x-\\dfrac{1}{\\sqrt3}\\right)\\le 0$, with zeros $-\\dfrac43$, $-\\dfrac{1}{\\sqrt3}$, $\\dfrac{1}{\\sqrt3}$ and $\\dfrac43$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "四次项系数为正，取两个负区间并含端点：$-\\dfrac43\\le x\\le-\\dfrac{1}{\\sqrt3}$ 或 $\\dfrac{1}{\\sqrt3}\\le x\\le\\dfrac43$。",
+     "textEn": "The leading coefficient is positive, so take the two negative intervals including their endpoints: $-\\dfrac43\\le x\\le-\\dfrac{1}{\\sqrt3}$ or $\\dfrac{1}{\\sqrt3}\\le x\\le\\dfrac43$."
+    }
+   ]
+  },
+  {
+   "no": "(f)",
+   "date": "2025-05-07",
+   "page": 2,
+   "file": "2025-05-07-p02-11.webp",
+   "nq": "notes/q/ch06/2025-05-07-p02-11.webp",
+   "topicZh": "高次不等式（重根）",
+   "topicEn": "Higher-degree inequality with repeated roots",
+   "zh": "解不等式 $(2x-1)(x+2)^2(x-3)^3<0$。",
+   "en": "Solve the inequality $(2x-1)(x+2)^2(x-3)^3<0$.",
+   "hint": "数一数每个根的重数：奇次穿轴、偶次不穿；重数只影响穿不穿，不改符号表的读法。",
+   "hintEn": "Count the multiplicity of each root: odd powers cross the axis, even powers do not. Multiplicity decides crossing, not how the sign chart is read.",
+   "sol": [
+    {
+     "label": "零点与重数",
+     "labelEn": "Zeros and multiplicities",
+     "text": "$x=\\dfrac12$（一重）、$x=-2$（二重）、$x=3$（三重）。",
+     "textEn": "$x=\\dfrac12$ (multiplicity 1), $x=-2$ (multiplicity 2) and $x=3$ (multiplicity 3)."
+    },
+    {
+     "label": "符号表",
+     "labelEn": "Sign chart",
+     "text": "$x<-2$ 正；$-2<x<\\dfrac12$ 正（$-2$ 处不变号）；$\\dfrac12<x<3$ 负；$x>3$ 正。",
+     "textEn": "Positive for $x<-2$; positive for $-2<x<\\dfrac12$ (no sign change at $-2$); negative for $\\dfrac12<x<3$; positive for $x>3$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\dfrac12<x<3$。",
+     "textEn": "$\\dfrac12<x<3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在下方还写了改成 $\\le 0$ 的版本 $x^2(2x-1)(x+2)^2(x-3)^3\\le 0$，多乘一个 $x^2\\ge0$，解变成 $x=-2$、$x=0$、$\\dfrac12\\le x\\le3$；本卡按卷面原题（$<0$）作答。",
+     "textEn": "Below the solution the original sheet rewrites the question as $\\le 0$ with an extra factor, $x^2(2x-1)(x+2)^2(x-3)^3\\le 0$; the extra $x^2\\ge 0$ changes the answer to $x=-2$, $x=0$ and $\\dfrac12\\le x\\le 3$. This card answers the printed version ($<0$)."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-05-07",
+   "page": 3,
+   "file": "2025-05-07-p03-1_7.webp",
+   "nq": "notes/q/ch06/2025-05-07-p03-1_7.webp",
+   "topicZh": "分式不等式",
+   "topicEn": "Fractional inequalities",
+   "zh": "解下列不等式：(a) $\\dfrac{x+3}{x+4}<x+1$；(b) $1+\\dfrac{x-3}{x-2}>\\dfrac{x-2}{x-1}$。",
+   "en": "Solve the inequalities: (a) $\\dfrac{x+3}{x+4}<x+1$; (b) $1+\\dfrac{x-3}{x-2}>\\dfrac{x-2}{x-1}$.",
+   "hint": "分式不等式四步：一边化零、通分、因式分解、画符号表。分母的零点一律取开区间。",
+   "hintEn": "Four steps for a fractional inequality: move everything to one side, combine into a single fraction, factorise, then use a sign chart. Zeros of the denominator are always excluded.",
+   "sol": [
+    {
+     "label": "(a) 通分",
+     "labelEn": "(a) Combine",
+     "text": "$\\dfrac{x+3-(x+1)(x+4)}{x+4}<0\\Rightarrow\\dfrac{-x^2-4x-1}{x+4}<0\\Rightarrow\\dfrac{x^2+4x+1}{x+4}>0$；分子零点为 $-2\\pm\\sqrt3$，分母零点为 $-4$。",
+     "textEn": "$\\dfrac{x+3-(x+1)(x+4)}{x+4}<0\\Rightarrow\\dfrac{-x^2-4x-1}{x+4}<0\\Rightarrow\\dfrac{x^2+4x+1}{x+4}>0$; the numerator has zeros $-2\\pm\\sqrt3$ and the denominator has the zero $-4$."
+    },
+    {
+     "label": "(a) 答案",
+     "labelEn": "(a) Answer",
+     "text": "按符号表取正区间：$-4<x<-2-\\sqrt3$ 或 $x>-2+\\sqrt3$。",
+     "textEn": "The sign chart gives the positive intervals: $-4<x<-2-\\sqrt3$ or $x>-2+\\sqrt3$."
+    },
+    {
+     "label": "(b) 通分",
+     "labelEn": "(b) Combine",
+     "text": "$1+\\dfrac{x-3}{x-2}-\\dfrac{x-2}{x-1}=\\dfrac{x^2-3x+1}{(x-2)(x-1)}>0$；分子零点 $\\dfrac{3\\pm\\sqrt5}{2}$，分母零点 $1$、$2$。",
+     "textEn": "$1+\\dfrac{x-3}{x-2}-\\dfrac{x-2}{x-1}=\\dfrac{x^2-3x+1}{(x-2)(x-1)}>0$; the numerator has zeros $\\dfrac{3\\pm\\sqrt5}{2}$ and the denominator has zeros $1$ and $2$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "$x<\\dfrac{3-\\sqrt5}{2}$ 或 $1<x<2$ 或 $x>\\dfrac{3+\\sqrt5}{2}$。",
+     "textEn": "$x<\\dfrac{3-\\sqrt5}{2}$ or $1<x<2$ or $x>\\dfrac{3+\\sqrt5}{2}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (a) 写的解是 $x<-4$、$-2-\\sqrt3<x<-2+\\sqrt3$，方向正好取反了；代 $x=0$ 得 $\\dfrac34<1$ 成立，说明 $0$ 应在解集内，故按上面的结果。(b) 原稿右侧另写的 $-1\\le x\\le2$、$x\\ge3$ 是 $(x+1)(x-2)(x-3)\\ge0$ 的解，与本题不是同一条式子，未采用。",
+     "textEn": "For (a) the original sheet gives $x<-4$ and $-2-\\sqrt3<x<-2+\\sqrt3$, which is the exact opposite of the correct set; substituting $x=0$ gives $\\dfrac34<1$, so $0$ must lie in the solution, confirming the result above. The extra lines on the right of (b), $-1\\le x\\le 2$ and $x\\ge 3$, solve $(x+1)(x-2)(x-3)\\ge 0$, a different expression, so they are not used here."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-05-07",
+   "page": 4,
+   "file": "2025-05-07-p04-1_8.webp",
+   "nq": "notes/q/ch06/2025-05-07-p04-1_8.webp",
+   "topicZh": "绝对值不等式",
+   "topicEn": "Inequalities with absolute values",
+   "zh": "解下列不等式：(a) $|3x+5|\\le 1$；(b) $3|x+1|-4>11$。",
+   "en": "Solve the inequalities: (a) $|3x+5|\\le 1$; (b) $3|x+1|-4>11$.",
+   "hint": "口诀：小于夹中间，大于分两边；两边平方也可以，但别忘把 $\\ge0$ 的条件带上。",
+   "hintEn": "Rule of thumb: “less than” traps the expression in the middle, “greater than” splits into two outer regions. Squaring both sides also works, but keep the non-negative condition in mind.",
+   "sol": [
+    {
+     "label": "(a) 夹中间",
+     "labelEn": "(a) Trap in the middle",
+     "text": "$-1\\le 3x+5\\le 1\\Rightarrow-6\\le 3x\\le-4\\Rightarrow-2\\le x\\le-\\dfrac43$。",
+     "textEn": "$-1\\le 3x+5\\le 1\\Rightarrow-6\\le 3x\\le-4\\Rightarrow-2\\le x\\le-\\dfrac43$."
+    },
+    {
+     "label": "(a) 另解",
+     "labelEn": "(a) Alternative",
+     "text": "两边平方：$(3x+5)^2\\le 1\\Rightarrow 9x^2+30x+24\\le 0\\Rightarrow 3x^2+10x+8\\le 0\\Rightarrow(3x+4)(x+2)\\le 0$，同样得 $-2\\le x\\le-\\dfrac43$。",
+     "textEn": "Squaring both sides: $(3x+5)^2\\le 1\\Rightarrow 9x^2+30x+24\\le 0\\Rightarrow 3x^2+10x+8\\le 0\\Rightarrow(3x+4)(x+2)\\le 0$, which again gives $-2\\le x\\le-\\dfrac43$."
+    },
+    {
+     "label": "(b) 整理",
+     "labelEn": "(b) Rearrange",
+     "text": "$3|x+1|>15\\Rightarrow|x+1|>5$。",
+     "textEn": "$3|x+1|>15\\Rightarrow|x+1|>5$."
+    },
+    {
+     "label": "(b) 答案",
+     "labelEn": "(b) Answer",
+     "text": "分两边：$x+1<-5$ 或 $x+1>5$，即 $x<-6$ 或 $x>4$。",
+     "textEn": "Split into two outer regions: $x+1<-5$ or $x+1>5$, i.e. $x<-6$ or $x>4$."
+    }
+   ]
+  },
+  {
+   "no": "1.8 (2)",
+   "date": "2025-05-07",
+   "page": 5,
+   "file": "2025-05-07-p05-_1_.webp",
+   "nq": "notes/q/ch06/2025-05-07-p05-_1_.webp",
+   "topicZh": "绝对值不等式",
+   "topicEn": "Inequalities with absolute values",
+   "zh": "承上题，解：(c) $3<|x+1|\\le 4$；(d) $\\dfrac{3}{|x+1|}-2\\ge 4$。",
+   "en": "Continuing the previous question, solve: (c) $3<|x+1|\\le 4$; (d) $\\dfrac{3}{|x+1|}-2\\ge 4$.",
+   "hint": "(c) 拆成「大于夹两边、小于夹中间」两个条件再取交集；(d) 先整理出 $|x+1|$ 的范围，注意 $|x+1|\\ne0$。",
+   "hintEn": "In (c), split into “greater than” (two outer regions) and “less than” (middle) and intersect them. In (d), isolate $|x+1|$ first and remember $|x+1|\\ne 0$.",
+   "sol": [
+    {
+     "label": "(c) 拆成不等式组",
+     "labelEn": "(c) Split into a system",
+     "text": "$|x+1|>3$ 且 $|x+1|\\le 4$；前者给 $x<-4$ 或 $x>2$，后者给 $-5\\le x\\le 3$。",
+     "textEn": "$|x+1|>3$ and $|x+1|\\le 4$; the first gives $x<-4$ or $x>2$, the second gives $-5\\le x\\le 3$."
+    },
+    {
+     "label": "(c) 交集",
+     "labelEn": "(c) Intersection",
+     "text": "$-5\\le x<-4$ 或 $2<x\\le 3$。",
+     "textEn": "$-5\\le x<-4$ or $2<x\\le 3$."
+    },
+    {
+     "label": "(d) 整理",
+     "labelEn": "(d) Rearrange",
+     "text": "$\\dfrac{3}{|x+1|}\\ge 6\\Rightarrow|x+1|\\le\\dfrac12$，且 $|x+1|\\ne0$。",
+     "textEn": "$\\dfrac{3}{|x+1|}\\ge 6\\Rightarrow|x+1|\\le\\dfrac12$, with $|x+1|\\ne 0$."
+    },
+    {
+     "label": "(d) 答案",
+     "labelEn": "(d) Answer",
+     "text": "$-\\dfrac12\\le x+1\\le\\dfrac12$ 且 $x\\ne-1$，即 $-\\dfrac32\\le x<-1$ 或 $-1<x\\le-\\dfrac12$。",
+     "textEn": "$-\\dfrac12\\le x+1\\le\\dfrac12$ with $x\\ne-1$, i.e. $-\\dfrac32\\le x<-1$ or $-1<x\\le-\\dfrac12$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(c) 的题干在原稿上被切在页边，按老师写出的不等式组 $|x+1|>3$、$|x+1|\\le4$ 还原。(d) 原稿写成 $-\\dfrac32<x<\\dfrac12$ 一带，端点与 $x=-1$ 都处理成开区间，实际 $x=\\pm\\dfrac32$ 时 $|x+1|=\\dfrac12$ 会让左边正好等于 $6$，应取等号；$x=-1$ 则因分母为零要挖掉。",
+     "textEn": "The statement of (c) is cut off at the page edge on the original sheet; it is restored from the system $|x+1|>3$, $|x+1|\\le 4$ that the teacher writes. In (d) the original uses open intervals throughout, but at $x=\\pm\\dfrac32$ we get $|x+1|=\\dfrac12$ and the left side equals exactly $6$, so the endpoints must be included; $x=-1$ is excluded because the denominator vanishes."
+    }
+   ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-05-07",
+   "page": 6,
+   "file": "2025-05-07-p06-1_1.webp",
+   "nq": "notes/q/ch06/2025-05-07-p06-1_1.webp",
+   "topicZh": "分式不等式",
+   "topicEn": "Fractional inequality",
+   "zh": "解不等式 $\\dfrac{15}{x-2}\\ge 3x-2$。",
+   "en": "Solve the inequality $\\dfrac{15}{x-2}\\ge 3x-2$.",
+   "hint": "不要乘分母（不知道正负），一律移到一边通分。",
+   "hintEn": "Do not multiply by the denominator (its sign is unknown) — move everything to one side and combine into a single fraction.",
+   "sol": [
+    {
+     "label": "通分",
+     "labelEn": "Combine",
+     "text": "$\\dfrac{15-(3x-2)(x-2)}{x-2}\\ge 0\\Rightarrow\\dfrac{-3x^2+8x+11}{x-2}\\ge 0\\Rightarrow\\dfrac{3x^2-8x-11}{x-2}\\le 0$。",
+     "textEn": "$\\dfrac{15-(3x-2)(x-2)}{x-2}\\ge 0\\Rightarrow\\dfrac{-3x^2+8x+11}{x-2}\\ge 0\\Rightarrow\\dfrac{3x^2-8x-11}{x-2}\\le 0$."
+    },
+    {
+     "label": "因式分解",
+     "labelEn": "Factorise",
+     "text": "$3x^2-8x-11=(3x-11)(x+1)$，临界点 $-1$、$2$、$\\dfrac{11}{3}$。",
+     "textEn": "$3x^2-8x-11=(3x-11)(x+1)$, with critical points $-1$, $2$ and $\\dfrac{11}{3}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "取负区间并含分子零点：$x\\le-1$ 或 $2<x\\le\\dfrac{11}{3}$。",
+     "textEn": "Take the negative intervals together with the zeros of the numerator: $x\\le-1$ or $2<x\\le\\dfrac{11}{3}$."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-05-07",
+   "page": 6,
+   "file": "2025-05-07-p06-1_2.webp",
+   "nq": "notes/q/ch06/2025-05-07-p06-1_2.webp",
+   "topicZh": "由解集反求参数",
+   "topicEn": "Recovering parameters from a solution set",
+   "zh": "已知 $(x-2)(x-a)(b-x)>0$ 的解是 $x<-3$ 或 $2<x<4$，求 $a+b$。",
+   "en": "Given that the solution of $(x-2)(x-a)(b-x)>0$ is $x<-3$ or $2<x<4$, find the value of $a+b$.",
+   "hint": "先把 $(b-x)$ 写成 $-(x-b)$ 统一成「$x$ 减根」的形状，再让根与解集端点对上。",
+   "hintEn": "Rewrite $(b-x)$ as $-(x-b)$ so every factor has the form “$x$ minus a root”, then match the roots with the endpoints of the solution set.",
+   "sol": [
+    {
+     "label": "统一形状",
+     "labelEn": "Rewrite",
+     "text": "$(x-2)(x-a)(b-x)>0\\Leftrightarrow(x-2)(x-a)(x-b)<0$，三个根是 $2$、$a$、$b$。",
+     "textEn": "$(x-2)(x-a)(b-x)>0\\Leftrightarrow(x-2)(x-a)(x-b)<0$, whose three roots are $2$, $a$ and $b$."
+    },
+    {
+     "label": "对照解集",
+     "labelEn": "Compare with the solution",
+     "text": "解集 $x<-3$ 或 $2<x<4$ 的两端正是 $-3$、$2$、$4$，故 $\\{a,b\\}=\\{-3,4\\}$。",
+     "textEn": "The endpoints of the solution set $x<-3$ or $2<x<4$ are exactly $-3$, $2$ and $4$, so $\\{a,b\\}=\\{-3,4\\}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a+b=(-3)+4=1$（$a=4,\\,b=-3$ 时同样得 $1$）。",
+     "textEn": "$a+b=(-3)+4=1$ (the other order $a=4,\\,b=-3$ gives the same value $1$)."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-05-07",
+   "page": 7,
+   "file": "2025-05-07-p07-1_3.webp",
+   "nq": "notes/q/ch06/2025-05-07-p07-1_3.webp",
+   "topicZh": "高次不等式（重根）",
+   "topicEn": "Higher-degree inequality with a repeated root",
+   "zh": "解不等式 $x^2(x^2-1)\\ge 0$。",
+   "en": "Solve the inequality $x^2(x^2-1)\\ge 0$.",
+   "hint": "$x^2\\ge0$ 恒成立，只需 $x^2-1\\ge0$；但别忘了 $x=0$ 让左边等于 $0$，也要收进解集。",
+   "hintEn": "Since $x^2\\ge 0$ always, we only need $x^2-1\\ge 0$; but do not forget that $x=0$ makes the left side $0$, so it also belongs to the solution set.",
+   "sol": [
+    {
+     "label": "因式分解",
+     "labelEn": "Factorise",
+     "text": "$x^2(x+1)(x-1)\\ge 0$，零点 $-1$（单根）、$0$（二重根）、$1$（单根）。",
+     "textEn": "$x^2(x+1)(x-1)\\ge 0$, with zeros $-1$ (simple), $0$ (double) and $1$ (simple)."
+    },
+    {
+     "label": "符号表",
+     "labelEn": "Sign chart",
+     "text": "$x<-1$ 正、$-1<x<0$ 负、$0<x<1$ 负（$x=0$ 处不变号）、$x>1$ 正。",
+     "textEn": "Positive for $x<-1$, negative for $-1<x<0$, negative for $0<x<1$ (no sign change at $x=0$), positive for $x>1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$x\\le-1$ 或 $x=0$ 或 $x\\ge 1$。",
+     "textEn": "$x\\le-1$ or $x=0$ or $x\\ge 1$."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-05-07",
+   "page": 7,
+   "file": "2025-05-07-p07-1_4.webp",
+   "nq": "notes/q/ch06/2025-05-07-p07-1_4.webp",
+   "topicZh": "分式不等式（分母恒正）",
+   "topicEn": "Fractional inequality with a positive denominator",
+   "zh": "解不等式 $\\dfrac{1}{x^2+1}\\ge\\dfrac{1}{x+3}$。",
+   "en": "Solve the inequality $\\dfrac{1}{x^2+1}\\ge\\dfrac{1}{x+3}$.",
+   "hint": "$x^2+1$ 恒正，可以直接乘掉；$x+3$ 不能，只能通分。",
+   "hintEn": "$x^2+1$ is always positive so it can be multiplied through; $x+3$ cannot, so combine into a single fraction instead.",
+   "sol": [
+    {
+     "label": "通分",
+     "labelEn": "Combine",
+     "text": "$\\dfrac{x+3-(x^2+1)}{(x^2+1)(x+3)}\\ge 0\\Rightarrow\\dfrac{-x^2+x+2}{(x^2+1)(x+3)}\\ge 0$。",
+     "textEn": "$\\dfrac{x+3-(x^2+1)}{(x^2+1)(x+3)}\\ge 0\\Rightarrow\\dfrac{-x^2+x+2}{(x^2+1)(x+3)}\\ge 0$."
+    },
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "两边乘 $-1$ 并把 $x^2+1>0$ 约掉：$\\dfrac{(x-2)(x+1)}{x+3}\\le 0$，临界点 $-3$、$-1$、$2$。",
+     "textEn": "Multiply by $-1$ and drop the positive factor $x^2+1$: $\\dfrac{(x-2)(x+1)}{x+3}\\le 0$, with critical points $-3$, $-1$ and $2$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$x<-3$ 或 $-1\\le x\\le 2$。",
+     "textEn": "$x<-3$ or $-1\\le x\\le 2$."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-05-07",
+   "page": 7,
+   "file": "2025-05-07-p07-1_5.webp",
+   "nq": "notes/q/ch06/2025-05-07-p07-1_5.webp",
+   "topicZh": "绝对值不等式",
+   "topicEn": "Inequality with an absolute value",
+   "zh": "解不等式 $\\dfrac{|3x-1|}{2}+3<5$。",
+   "en": "Solve the inequality $\\dfrac{|3x-1|}{2}+3<5$.",
+   "hint": "先把常数移走，化成 $|\\cdot|<k$ 的形式再夹中间。",
+   "hintEn": "Strip away the constants first so the inequality reads $|\\cdot|<k$, then trap the expression in the middle.",
+   "sol": [
+    {
+     "label": "整理",
+     "labelEn": "Rearrange",
+     "text": "$\\dfrac{|3x-1|}{2}<2\\Rightarrow|3x-1|<4$。",
+     "textEn": "$\\dfrac{|3x-1|}{2}<2\\Rightarrow|3x-1|<4$."
+    },
+    {
+     "label": "夹中间",
+     "labelEn": "Trap in the middle",
+     "text": "$-4<3x-1<4\\Rightarrow-3<3x<5\\Rightarrow-1<x<\\dfrac53$。",
+     "textEn": "$-4<3x-1<4\\Rightarrow-3<3x<5\\Rightarrow-1<x<\\dfrac53$."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-05-14",
+   "page": 1,
+   "file": "2025-05-14-p01-1_7.webp",
+   "nq": "notes/q/ch06/2025-05-14-p01-1_7.webp",
+   "topicZh": "分式不等式",
+   "topicEn": "Fractional inequality",
+   "zh": "解不等式 $\\dfrac1x<\\dfrac{2}{x^2(x-1)}$。",
+   "en": "Solve the inequality $\\dfrac1x<\\dfrac{2}{x^2(x-1)}$.",
+   "hint": "两边不要乘分母，直接移项通分；分母里的 $x^2$ 是偶次，过 $x=0$ 不变号。",
+   "hintEn": "Do not multiply by the denominator — move everything to one side and combine. The factor $x^2$ in the denominator is even, so the sign does not change at $x=0$.",
+   "sol": [
+    {
+     "label": "通分",
+     "labelEn": "Combine",
+     "text": "$\\dfrac1x-\\dfrac{2}{x^2(x-1)}=\\dfrac{x(x-1)-2}{x^2(x-1)}=\\dfrac{x^2-x-2}{x^2(x-1)}=\\dfrac{(x-2)(x+1)}{x^2(x-1)}<0$。",
+     "textEn": "$\\dfrac1x-\\dfrac{2}{x^2(x-1)}=\\dfrac{x(x-1)-2}{x^2(x-1)}=\\dfrac{x^2-x-2}{x^2(x-1)}=\\dfrac{(x-2)(x+1)}{x^2(x-1)}<0$."
+    },
+    {
+     "label": "符号表",
+     "labelEn": "Sign chart",
+     "text": "临界点 $-1$、$0$（偶次）、$1$、$2$；在 $x=0$ 处不变号。",
+     "textEn": "Critical points $-1$, $0$ (even multiplicity), $1$ and $2$; no sign change at $x=0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$x<-1$ 或 $1<x<2$。",
+     "textEn": "$x<-1$ or $1<x<2$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-05-14",
+   "page": 1,
+   "file": "2025-05-14-p01-2_1.webp",
+   "nq": "notes/q/ch06/2025-05-14-p01-2_1.webp",
+   "topicZh": "不等式的性质（选择题）",
+   "topicEn": "Properties of inequalities (MCQ)",
+   "zh": "已知 $\\dfrac ab>1$ 且 $c>0$，下列何者正确？",
+   "en": "Given $\\dfrac ab>1$ and $c>0$, which of the following is correct?",
+   "hint": "作差 $\\dfrac ab-\\dfrac{a+c}{b+c}$，化简后只剩 $c(a-b)$ 与 $b(b+c)$ 的符号问题。",
+   "hintEn": "Take the difference $\\dfrac ab-\\dfrac{a+c}{b+c}$; after simplification only the signs of $c(a-b)$ and $b(b+c)$ matter.",
+   "opts": [
+    "$\\dfrac ab>\\dfrac{a+c}{b+c}$",
+    "$\\dfrac ab<\\dfrac{a+c}{b+c}$",
+    "$\\dfrac ab\\ge\\dfrac{a+c}{b+c}$",
+    "$\\dfrac ab\\le\\dfrac{a+c}{b+c}$"
+   ],
+   "ans": "A",
+   "sol": [
+    {
+     "label": "作差",
+     "labelEn": "Take the difference",
+     "text": "$\\dfrac ab-\\dfrac{a+c}{b+c}=\\dfrac{a(b+c)-b(a+c)}{b(b+c)}=\\dfrac{c(a-b)}{b(b+c)}$。",
+     "textEn": "$\\dfrac ab-\\dfrac{a+c}{b+c}=\\dfrac{a(b+c)-b(a+c)}{b(b+c)}=\\dfrac{c(a-b)}{b(b+c)}$."
+    },
+    {
+     "label": "看符号",
+     "labelEn": "Read the signs",
+     "text": "$c>0$；由 $\\dfrac ab>1$ 且 $b>0$ 得 $a>b$，故 $a-b>0$、$b(b+c)>0$，差为正。",
+     "textEn": "$c>0$; from $\\dfrac ab>1$ with $b>0$ we get $a>b$, so $a-b>0$ and $b(b+c)>0$, and the difference is positive."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "选 A。老师用 $\\dfrac52>1$、$c=3$ 验算：$\\dfrac52=2.5>\\dfrac85=1.6$。",
+     "textEn": "Answer A. The teacher checks with $\\dfrac52>1$, $c=3$: $\\dfrac52=2.5>\\dfrac85=1.6$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这一步用了 $b>0$。若 $b<0$，例如 $a=-8$、$b=-4$、$c=3$，则 $\\dfrac ab=2$ 而 $\\dfrac{a+c}{b+c}=5$，反而是 B 成立；原题默认 $b>0$，所以答案取 A。",
+     "textEn": "The argument uses $b>0$. If $b<0$, say $a=-8$, $b=-4$, $c=3$, then $\\dfrac ab=2$ while $\\dfrac{a+c}{b+c}=5$, so option B would hold instead; the question implicitly takes $b>0$, hence A."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-05-14",
+   "page": 1,
+   "file": "2025-05-14-p01-2_2.webp",
+   "nq": "notes/q/ch06/2025-05-14-p01-2_2.webp",
+   "topicZh": "不等式比较（选择题）",
+   "topicEn": "Comparing expressions (MCQ)",
+   "zh": "已知 $-1<x<0$、$0<y<1$，下列何者正确？",
+   "en": "Given $-1<x<0$ and $0<y<1$, which of the following is correct?",
+   "hint": "先比较三个分母 $1+x$、$1+xy$、$1$ 的大小，再乘上负数 $x$（乘负数要翻号）。",
+   "hintEn": "First compare the three denominators $1+x$, $1+xy$ and $1$, then multiply by the negative number $x$ (multiplying by a negative reverses the order).",
+   "opts": [
+    "$x<\\dfrac{x}{1+xy}<\\dfrac{x}{1+x}$",
+    "$\\dfrac{x}{1+x}<\\dfrac{x}{1+xy}<x$",
+    "$\\dfrac{x}{1+xy}<\\dfrac{x}{1+x}<x$",
+    "$\\dfrac{x}{1+xy}<x<\\dfrac{x}{1+x}$"
+   ],
+   "ans": "B",
+   "sol": [
+    {
+     "label": "比较分母",
+     "labelEn": "Compare the denominators",
+     "text": "$-1<x<0$、$0<y<1$ 时 $xy>x$（负数乘以小于 $1$ 的正数变大），所以 $0<1+x<1+xy<1$。",
+     "textEn": "With $-1<x<0$ and $0<y<1$ we have $xy>x$ (a negative number times a positive number below $1$ becomes larger), hence $0<1+x<1+xy<1$."
+    },
+    {
+     "label": "倒数",
+     "labelEn": "Take reciprocals",
+     "text": "三者都为正，取倒数翻号：$\\dfrac{1}{1+x}>\\dfrac{1}{1+xy}>1$。",
+     "textEn": "All three are positive, so taking reciprocals reverses the order: $\\dfrac{1}{1+x}>\\dfrac{1}{1+xy}>1$."
+    },
+    {
+     "label": "乘负数",
+     "labelEn": "Multiply by a negative",
+     "text": "乘 $x<0$ 再翻一次：$\\dfrac{x}{1+x}<\\dfrac{x}{1+xy}<x$，选 B。",
+     "textEn": "Multiplying by $x<0$ reverses once more: $\\dfrac{x}{1+x}<\\dfrac{x}{1+xy}<x$, option B."
+    },
+    {
+     "label": "验证",
+     "labelEn": "Check",
+     "text": "取 $x=-0.1$、$y=0.8$：$-0.111<-0.109<-0.1$，与 B 一致。",
+     "textEn": "Take $x=-0.1$, $y=0.8$: $-0.111<-0.109<-0.1$, consistent with B."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-05-14",
+   "page": 2,
+   "file": "2025-05-14-p02-2_3.webp",
+   "nq": "notes/q/ch06/2025-05-14-p02-2_3.webp",
+   "topicZh": "交点位置与不等式（选择题）",
+   "topicEn": "Intersection in a quadrant (MCQ)",
+   "zh": "已知直线 $x+y=k$ 与 $2x+3y=4k-1$ 的交点在第一象限，求 $k$ 的范围。",
+   "en": "Given that the intersection of $x+y=k$ and $2x+3y=4k-1$ lies in the first quadrant, find the range of $k$.",
+   "hint": "先解方程组把交点坐标写成 $k$ 的式子，再让两个坐标都大于 $0$。",
+   "hintEn": "Solve the system so that the intersection is written in terms of $k$, then require both coordinates to be positive.",
+   "opts": [
+    "$k>0$",
+    "$k>\\dfrac12$",
+    "$\\dfrac12<k<1$",
+    "$k<1$"
+   ],
+   "ans": "C",
+   "sol": [
+    {
+     "label": "解方程组",
+     "labelEn": "Solve the system",
+     "text": "$2x+2y=2k$ 与 $2x+3y=4k-1$ 相减得 $y=2k-1$，代回得 $x=k-(2k-1)=1-k$。",
+     "textEn": "Subtracting $2x+2y=2k$ from $2x+3y=4k-1$ gives $y=2k-1$, and back-substitution gives $x=k-(2k-1)=1-k$."
+    },
+    {
+     "label": "第一象限",
+     "labelEn": "First quadrant",
+     "text": "$1-k>0$ 且 $2k-1>0$，即 $k<1$ 且 $k>\\dfrac12$。",
+     "textEn": "$1-k>0$ and $2k-1>0$, i.e. $k<1$ and $k>\\dfrac12$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\dfrac12<k<1$，选 C。",
+     "textEn": "$\\dfrac12<k<1$, option C."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-05-14",
+   "page": 2,
+   "file": "2025-05-14-p02-2_4.webp",
+   "nq": "notes/q/ch06/2025-05-14-p02-2_4.webp",
+   "topicZh": "复合函数与二次不等式",
+   "topicEn": "Composite functions and a quadratic inequality",
+   "zh": "已知 $f(x)=x^2$、$g(x)=2x-2$，当 $f\\circ g(x)<g\\circ f(x)$ 时，求 $x$ 的范围。",
+   "en": "Given $f(x)=x^2$ and $g(x)=2x-2$, find the range of $x$ when $f\\circ g(x)<g\\circ f(x)$.",
+   "hint": "先把两边的复合式各自写成显式，再移项成一个二次不等式。",
+   "hintEn": "Write each composite in explicit form first, then move everything to one side to obtain a quadratic inequality.",
+   "sol": [
+    {
+     "label": "写复合式",
+     "labelEn": "Write the composites",
+     "text": "$f\\circ g(x)=f(2x-2)=(2x-2)^2$；$g\\circ f(x)=g(x^2)=2x^2-2$。",
+     "textEn": "$f\\circ g(x)=f(2x-2)=(2x-2)^2$ and $g\\circ f(x)=g(x^2)=2x^2-2$."
+    },
+    {
+     "label": "移项",
+     "labelEn": "Rearrange",
+     "text": "$(2x-2)^2<2x^2-2\\Rightarrow4x^2-8x+4<2x^2-2\\Rightarrow2x^2-8x+6<0\\Rightarrow x^2-4x+3<0$。",
+     "textEn": "$(2x-2)^2<2x^2-2\\Rightarrow4x^2-8x+4<2x^2-2\\Rightarrow2x^2-8x+6<0\\Rightarrow x^2-4x+3<0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$(x-1)(x-3)<0\\Rightarrow1<x<3$。",
+     "textEn": "$(x-1)(x-3)<0\\Rightarrow1<x<3$."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-05-14",
+   "page": 2,
+   "file": "2025-05-14-p02-2_6.webp",
+   "nq": "notes/q/ch06/2025-05-14-p02-2_6.webp",
+   "topicZh": "因式定理 + 解三次不等式",
+   "topicEn": "Factor theorem plus a cubic inequality",
+   "zh": "已知 $(2x+1)$ 是 $f(x)=6x^3+cx^2+3$ 的因式，求 $c$ 的值，并解不等式 $f(x)<0$。",
+   "en": "Given that $(2x+1)$ is a factor of $f(x)=6x^3+cx^2+3$, find the value of $c$ and solve the inequality $f(x)<0$.",
+   "hint": "因式定理：$f\\left(-\\dfrac12\\right)=0$ 先定 $c$；解不等式时把 $f$ 完全分解，注意 $(x-1)^2$ 是偶次根。",
+   "hintEn": "Use the factor theorem, $f\\left(-\\dfrac12\\right)=0$, to pin down $c$; then factorise $f$ completely, noticing that $(x-1)^2$ is an even-multiplicity root.",
+   "sol": [
+    {
+     "label": "定 $c$",
+     "labelEn": "Find $c$",
+     "text": "$f\\left(-\\dfrac12\\right)=6\\left(-\\dfrac18\\right)+c\\left(\\dfrac14\\right)+3=-\\dfrac34+\\dfrac c4+3=0\\Rightarrow c=-9$。",
+     "textEn": "$f\\left(-\\dfrac12\\right)=6\\left(-\\dfrac18\\right)+c\\left(\\dfrac14\\right)+3=-\\dfrac34+\\dfrac c4+3=0\\Rightarrow c=-9$."
+    },
+    {
+     "label": "分解",
+     "labelEn": "Factorise",
+     "text": "$f(x)=6x^3-9x^2+3=3(2x^3-3x^2+1)=3(2x+1)(x-1)^2$。",
+     "textEn": "$f(x)=6x^3-9x^2+3=3(2x^3-3x^2+1)=3(2x+1)(x-1)^2$."
+    },
+    {
+     "label": "解不等式",
+     "labelEn": "Solve",
+     "text": "$(x-1)^2\\ge0$，故需 $2x+1<0$ 且 $x\\ne1$，即 $x<-\\dfrac12$。",
+     "textEn": "Since $(x-1)^2\\ge 0$, we need $2x+1<0$ with $x\\ne 1$, i.e. $x<-\\dfrac12$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$c=-9$；$f(x)<0$ 的解为 $x<-\\dfrac12$。",
+     "textEn": "$c=-9$; the solution of $f(x)<0$ is $x<-\\dfrac12$."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-05-14",
+   "page": 3,
+   "file": "2025-05-14-p03-2_9.webp",
+   "nq": "notes/q/ch06/2025-05-14-p03-2_9.webp",
+   "topicZh": "分式不等式（三次分子）",
+   "topicEn": "Fractional inequality with a cubic numerator",
+   "zh": "解不等式 $x^2+2x-1<\\dfrac2x$。",
+   "en": "Solve the inequality $x^2+2x-1<\\dfrac2x$.",
+   "hint": "移项通分成一个分式，再把三次分子因式分解。",
+   "hintEn": "Move everything to one side as a single fraction, then factorise the cubic numerator.",
+   "sol": [
+    {
+     "label": "通分",
+     "labelEn": "Combine",
+     "text": "$x^2+2x-1-\\dfrac2x=\\dfrac{x^3+2x^2-x-2}{x}<0$。",
+     "textEn": "$x^2+2x-1-\\dfrac2x=\\dfrac{x^3+2x^2-x-2}{x}<0$."
+    },
+    {
+     "label": "分解",
+     "labelEn": "Factorise",
+     "text": "$x^3+2x^2-x-2=(x-1)(x+2)(x+1)$，临界点 $-2,-1,0,1$。",
+     "textEn": "$x^3+2x^2-x-2=(x-1)(x+2)(x+1)$, with critical points $-2,-1,0,1$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "取负区间：$-2<x<-1$ 或 $0<x<1$。",
+     "textEn": "Take the negative intervals: $-2<x<-1$ or $0<x<1$."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-05-14",
+   "page": 3,
+   "file": "2025-05-14-p03-3_1.webp",
+   "nq": "notes/q/ch06/2025-05-14-p03-3_1.webp",
+   "topicZh": "分式不等式（分母可约）",
+   "topicEn": "Fractional inequality with a cancellable factor",
+   "zh": "解不等式 $\\dfrac{2-4x}{x^2-3x+2}\\ge x+1$。",
+   "en": "Solve the inequality $\\dfrac{2-4x}{x^2-3x+2}\\ge x+1$.",
+   "hint": "通分后分子会剩一个三次式，其中 $x^2-2x+3$ 恒正，可以约掉。",
+   "hintEn": "After combining, the numerator is a cubic containing the factor $x^2-2x+3$, which is always positive and can be cancelled.",
+   "sol": [
+    {
+     "label": "通分",
+     "labelEn": "Combine",
+     "text": "$\\dfrac{2-4x-(x+1)(x^2-3x+2)}{(x-1)(x-2)}=\\dfrac{-x^3+2x^2-3x}{(x-1)(x-2)}\\ge 0$。",
+     "textEn": "$\\dfrac{2-4x-(x+1)(x^2-3x+2)}{(x-1)(x-2)}=\\dfrac{-x^3+2x^2-3x}{(x-1)(x-2)}\\ge 0$."
+    },
+    {
+     "label": "约掉恒正因式",
+     "labelEn": "Cancel the positive factor",
+     "text": "分子 $=-x(x^2-2x+3)=-x\\left[(x-1)^2+2\\right]$，而 $(x-1)^2+2>0$，故不等式化为 $\\dfrac{x}{(x-1)(x-2)}\\le 0$。",
+     "textEn": "The numerator equals $-x(x^2-2x+3)=-x\\left[(x-1)^2+2\\right]$, and $(x-1)^2+2>0$, so the inequality reduces to $\\dfrac{x}{(x-1)(x-2)}\\le 0$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "临界点 $0,1,2$，取负区间并含分子零点：$x\\le0$ 或 $1<x<2$。",
+     "textEn": "The critical points are $0,1,2$; taking the negative intervals together with the numerator zero: $x\\le 0$ or $1<x<2$."
+    }
+   ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-05-14",
+   "page": 3,
+   "file": "2025-05-14-p03-3_2.webp",
+   "nq": "notes/q/ch06/2025-05-14-p03-3_2.webp",
+   "topicZh": "绝对值不等式",
+   "topicEn": "Inequality with an absolute value",
+   "zh": "解不等式 $\\left|\\dfrac{5-x}{3}\\right|<2$。",
+   "en": "Solve the inequality $\\left|\\dfrac{5-x}{3}\\right|<2$.",
+   "hint": "小于夹中间：$-2<\\dfrac{5-x}{3}<2$；也可以两边平方。",
+   "hintEn": "“Less than” traps it in the middle: $-2<\\dfrac{5-x}{3}<2$; squaring both sides also works.",
+   "sol": [
+    {
+     "label": "夹中间",
+     "labelEn": "Trap in the middle",
+     "text": "$-2<\\dfrac{5-x}{3}<2\\Rightarrow-6<5-x<6$。",
+     "textEn": "$-2<\\dfrac{5-x}{3}<2\\Rightarrow-6<5-x<6$."
+    },
+    {
+     "label": "两边减 5",
+     "labelEn": "Subtract 5",
+     "text": "$-11<-x<1\\Rightarrow-1<x<11$。",
+     "textEn": "$-11<-x<1\\Rightarrow-1<x<11$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "平方：$\\dfrac{(5-x)^2}{9}<4\\Rightarrow x^2-10x-11<0\\Rightarrow(x-11)(x+1)<0$，同样得 $-1<x<11$。",
+     "textEn": "Squaring: $\\dfrac{(5-x)^2}{9}<4\\Rightarrow x^2-10x-11<0\\Rightarrow(x-11)(x+1)<0$, which again gives $-1<x<11$."
+    }
+   ]
+  },
+  {
+   "no": "3.3",
+   "date": "2025-05-14",
+   "page": 4,
+   "file": "2025-05-14-p04-3_3.webp",
+   "nq": "notes/q/ch06/2025-05-14-p04-3_3.webp",
+   "topicZh": "二次不等式化为绝对值（选择题）",
+   "topicEn": "Quadratic inequality rewritten with an absolute value (MCQ)",
+   "zh": "已知 $2x^2+3x+1<0$，则下列何者正确？",
+   "en": "Given $2x^2+3x+1<0$, which of the following is correct?",
+   "hint": "先解出 $x$ 的区间，再配方成「$x+\\dfrac34$ 落在半径为 $\\dfrac14$ 的区间里」。",
+   "hintEn": "Solve for the interval of $x$ first, then complete the square so that it reads “$x+\\dfrac34$ lies within $\\dfrac14$ of the centre”.",
+   "opts": [
+    "$\\left|3x+\\dfrac14\\right|<\\dfrac14$",
+    "$|4x+1|<\\dfrac34$",
+    "$\\left|x+\\dfrac14\\right|<\\dfrac23$",
+    "$\\left|x+\\dfrac34\\right|<\\dfrac14$"
+   ],
+   "ans": "D",
+   "sol": [
+    {
+     "label": "解二次不等式",
+     "labelEn": "Solve the quadratic",
+     "text": "$2x^2+3x+1=(2x+1)(x+1)<0\\Rightarrow-1<x<-\\dfrac12$。",
+     "textEn": "$2x^2+3x+1=(2x+1)(x+1)<0\\Rightarrow-1<x<-\\dfrac12$."
+    },
+    {
+     "label": "配方",
+     "labelEn": "Complete the square",
+     "text": "$x^2+\\dfrac32x+\\dfrac12<0\\Rightarrow\\left(x+\\dfrac34\\right)^2-\\dfrac1{16}<0\\Rightarrow\\left(x+\\dfrac34\\right)^2<\\dfrac1{16}$。",
+     "textEn": "$x^2+\\dfrac32x+\\dfrac12<0\\Rightarrow\\left(x+\\dfrac34\\right)^2-\\dfrac1{16}<0\\Rightarrow\\left(x+\\dfrac34\\right)^2<\\dfrac1{16}$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$\\left|x+\\dfrac34\\right|<\\dfrac14$，选 D（区间两端正是 $-1$ 与 $-\\dfrac12$）。",
+     "textEn": "$\\left|x+\\dfrac34\\right|<\\dfrac14$, option D (its endpoints are exactly $-1$ and $-\\dfrac12$)."
+    }
+   ]
+  }
+ ],
  "26": [
   {
    "no": "1",
