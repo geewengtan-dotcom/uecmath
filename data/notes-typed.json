@@ -7622,6 +7622,12 @@
      "labelEn": "Answer",
      "text": "$P(B\\mid A)=\\dfrac{30\\%}{60\\%}=\\boxed{\\dfrac{1}{2}}$。",
      "textEn": "$P(B\\mid A)=\\dfrac{30\\%}{60\\%}=\\boxed{\\dfrac{1}{2}}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "用「百人表」最直观：设全校 $100$ 人，则喜欢数学的 $60$ 人、喜欢英语的 $40$ 人、两门都喜欢的 $30$ 人。已知他喜欢数学，就把范围缩到那 $60$ 人里，其中有 $30$ 人也喜欢英语，故概率 $=\\dfrac{30}{60}=\\dfrac12$。条件概率公式与这张表是同一件事。",
+     "textEn": "A table of $100$ students is the most concrete: with $100$ students, $60$ like mathematics, $40$ like English and $30$ like both. Knowing that the chosen student likes mathematics restricts attention to those $60$, of whom $30$ also like English, so the probability is $\\dfrac{30}{60}=\\dfrac12$. The conditional-probability formula says exactly the same thing."
     }
    ]
   },
@@ -7736,6 +7742,12 @@
      "labelEn": "(c)(d)",
      "text": "同理由对称性，$P=\\boxed{\\dfrac{1}{8}}$，第 $40$ 位也是 $\\dfrac{1}{8}$。",
      "textEn": "By the same symmetry, $P=\\boxed{\\dfrac{1}{8}}$, and the $40$th student also has $\\dfrac{1}{8}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不必逐个算条件概率：签是洗匀后按学号一签一签发的，谁拿到哪一签完全等价，这就是「抽签公平性」。所以 $1$ 号、$2$ 号、$3$ 号乃至 $40$ 号拿到奖品的概率都一样，都等于奖品数除以总签数：$\\dfrac{5}{40}=\\dfrac18$。把四个小问一次答完。",
+     "textEn": "No need to compute conditional probabilities one by one: the slips are shuffled and handed out in roll-number order, so every student is equally likely to receive any given slip — the fairness of drawing lots. Hence students $1$, $2$, $3$ and even $40$ all have the same probability, equal to the number of prizes over the number of slips: $\\dfrac{5}{40}=\\dfrac18$. All four parts at once."
     }
    ]
   },
