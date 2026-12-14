@@ -1842,6 +1842,12 @@
      "labelEn": "Answer",
      "text": "$\\boxed{p=0}$，两根为 $\\dfrac{4}{3}$ 与 $-\\dfrac{4}{3}$。",
      "textEn": "$\\boxed{p=0}$, the roots are $\\dfrac{4}{3}$ and $-\\dfrac{4}{3}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "用对称性一步定 $p$：若 $x$ 是根，则 $-x$ 也是根，把 $-x$ 代回原式得 $9x^2-px-16=0$。两式相减：$2px=0$。而 $x\\neq0$（否则 $-16=0$ 不成立），故 $p=0$，不必写韦达。",
+     "textEn": "Symmetry pins down $p$ directly: if $x$ is a root then so is $-x$, and substituting $-x$ gives $9x^2-px-16=0$. Subtracting the two equations: $2px=0$. Since $x\\neq0$ (otherwise $-16=0$), $p=0$ — no Vieta needed."
     }
    ]
   },
@@ -1947,6 +1953,12 @@
      "labelEn": "Answer",
      "text": "$\\boxed{c=55}$（此时两根为 $\\dfrac{5}{3},\\dfrac{11}{3}$，差确为 $2$）。",
      "textEn": "$\\boxed{c=55}$ (the roots are $\\dfrac{5}{3},\\dfrac{11}{3}$, differing by $2$)."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "把两根设成 $t\\pm1$ 更快：和 $2t=\\dfrac{16}{3}\\Rightarrow t=\\dfrac83$，两根为 $\\dfrac{11}{3}$、$\\dfrac53$；积 $=\\dfrac{64}{9}-1=\\dfrac{55}{9}=\\dfrac c9$，故 $c=55$。省掉平方差公式。",
+     "textEn": "Setting the roots as $t\\pm1$ is quicker: the sum $2t=\\dfrac{16}{3}$ gives $t=\\dfrac83$, so the roots are $\\dfrac{11}{3}$ and $\\dfrac53$; their product is $\\dfrac{64}{9}-1=\\dfrac{55}{9}=\\dfrac c9$, hence $c=55$, with no difference-of-squares formula."
     }
    ]
   },
@@ -2037,6 +2049,12 @@
      "labelEn": "(f)",
      "text": "$\\alpha\\beta(\\alpha^2+\\beta^2)=\\dfrac{3}{2}\\times6=\\boxed{9}$。",
      "textEn": "$\\alpha\\beta(\\alpha^2+\\beta^2)=\\dfrac{3}{2}\\times6=\\boxed{9}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "(e) 也可以借原方程降次，回避立方公式：由 $2\\alpha^2-6\\alpha+3=0$ 得 $\\alpha^2=3\\alpha-\\dfrac32$，于是 $\\alpha^3=3\\alpha^2-\\dfrac32\\alpha=\\dfrac{15}{2}\\alpha-\\dfrac92$；同理对 $\\beta$，相加得 $\\dfrac{15}{2}(\\alpha+\\beta)-9=\\dfrac{45}{2}-9=\\dfrac{27}{2}$，与上面一致。",
+     "textEn": "(e) can also use the original equation to reduce the degree, avoiding the cube formula: from $2\\alpha^2-6\\alpha+3=0$ we get $\\alpha^2=3\\alpha-\\dfrac32$, so $\\alpha^3=3\\alpha^2-\\dfrac32\\alpha=\\dfrac{15}{2}\\alpha-\\dfrac92$; the same for $\\beta$, and adding gives $\\dfrac{15}{2}(\\alpha+\\beta)-9=\\dfrac{45}{2}-9=\\dfrac{27}{2}$, agreeing with the answer above."
     }
    ]
   },
@@ -3082,8 +3100,14 @@
     {
      "label": "答案",
      "labelEn": "Answer",
-     "text": "$2k=12\\Rightarrow\\boxed{k=6}$（两根为 $-3$ 与 $-\\dfrac{5}{2}$）。",
-     "textEn": "$2k=12\\Rightarrow\\boxed{k=6}$ (roots $-3$ and $-\\dfrac{5}{2}$)."
+     "text": "$2k=12\\Rightarrow\\boxed{k=6}$（此时两根为 $-\\dfrac32$ 与 $-2$，差确为 $\\dfrac12$）。",
+     "textEn": "$2k=12\\Rightarrow\\boxed{k=6}$ (the roots are $-\\dfrac32$ and $-2$, whose difference is indeed $\\dfrac12$)."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "把两根直接设成 $t\\pm\\dfrac14$：和 $2t=-\\dfrac72\\Rightarrow t=-\\dfrac74$，两根为 $-\\dfrac32$、$-2$；于是 $k=2\\alpha\\beta=2\\times3=6$。一步出根又出 $k$。",
+     "textEn": "Write the roots as $t\\pm\\dfrac14$: the sum $2t=-\\dfrac72$ gives $t=-\\dfrac74$, so the roots are $-\\dfrac32$ and $-2$, and $k=2\\alpha\\beta=2\\times3=6$. Roots and $k$ in one step."
     }
    ]
   },
@@ -3386,6 +3410,12 @@
      "labelEn": "Answer",
      "text": "$\\boxed{x^2-bx+ac=0}$。",
      "textEn": "$\\boxed{x^2-bx+ac=0}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "代换法最省力：令 $y=ax+b$，则 $x=\\dfrac{y-b}{a}$，代入原方程并乘 $a$：$(y-b)^2+b(y-b)+ac=0$，展开整理即 $y^2-by+ac=0$。不必分别算新根的和与积。",
+     "textEn": "Substitution is the least work: put $y=ax+b$, so $x=\\dfrac{y-b}{a}$; substituting into the original equation and multiplying by $a$ gives $(y-b)^2+b(y-b)+ac=0$, which simplifies to $y^2-by+ac=0$. No need to compute the new sum and product separately."
     }
    ]
   },
@@ -3683,6 +3713,12 @@
      "labelEn": "Answer",
      "text": "$\\boxed{x^3+3x^2-12x+8=0}$。",
      "textEn": "$\\boxed{x^3+3x^2-12x+8=0}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "以 $-\\alpha$、$-\\beta$ 为根，等价于把原方程的 $x$ 换成 $-x$：$(-x)^2-4(-x)-8=0\\Rightarrow x^2+4x-8=0$，一句话就得二次式；再乘 $(x-1)$ 即可，不必再算和与积。",
+     "textEn": "Having $-\\alpha$ and $-\\beta$ as roots is the same as replacing $x$ by $-x$ in the original equation: $(-x)^2-4(-x)-8=0$, i.e. $x^2+4x-8=0$ — one line for the quadratic; then multiply by $(x-1)$, with no sum-and-product computation."
     }
    ]
   },
@@ -4103,6 +4139,12 @@
      "labelEn": "Answer",
      "text": "$\\boxed{-\\dfrac{23}{8}}$，即 C。",
      "textEn": "$\\boxed{-\\dfrac{23}{8}}$, i.e. C."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "直接比较系数，比配方更短：$a(x+b)^2+c=ax^2+2abx+ab^2+c$，与 $-2x^2+x+1$ 对照得 $a=-2$、$2ab=1\\Rightarrow b=-\\dfrac14$、$ab^2+c=1\\Rightarrow c=1-\\dfrac{2}{16}=\\dfrac98$，于是 $a-b-c=-2+\\dfrac14-\\dfrac98=-\\dfrac{23}{8}$。",
+     "textEn": "Comparing coefficients is shorter than completing the square: $a(x+b)^2+c=ax^2+2abx+ab^2+c$ matched against $-2x^2+x+1$ gives $a=-2$, $2ab=1$ so $b=-\\dfrac14$, and $ab^2+c=1$ so $c=1-\\dfrac{2}{16}=\\dfrac98$; hence $a-b-c=-2+\\dfrac14-\\dfrac98=-\\dfrac{23}{8}$."
     }
    ],
    "opts": [
