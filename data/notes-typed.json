@@ -19641,6 +19641,476 @@
      "textEn": "Parts (a) and (c) match the scan; in (b) the teacher also writes $x=4n\\pi\\pm\\frac{2}{3}\\pi$, the same family of answers. Setting $u$ is optional — reading the expression as a quadratic in $\\cos\\frac x2$ works too. Note the period in (b) becomes $4\\pi$, since halving the angle doubles the period — the usual trap."
     }
    ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-07-23",
+   "page": 1,
+   "file": "2025-07-23-p01-2_7.webp",
+   "nq": "notes/q/ch11/2025-07-23-p01-2_7.webp",
+   "topicZh": "二次型三角方程的区间解",
+   "topicEn": "Quadratic trigonometric equations on a given interval",
+   "zh": "解下列方程：<br>(a) $4\\cos^{2}x+5\\sin x=3$，$-180^\\circ\\le x\\le180^\\circ$；<br>(b) $\\sin2x+\\sin x=0$，$0^\\circ\\le x\\le180^\\circ$。",
+   "en": "Solve:<br>(a) $4\\cos^{2}x+5\\sin x=3$, $-180^\\circ\\le x\\le180^\\circ$;<br>(b) $\\sin2x+\\sin x=0$, $0^\\circ\\le x\\le180^\\circ$.",
+   "hint": "(a) 用 $\\cos^{2}x=1-\\sin^{2}x$ 把式子变成关于 $\\sin x$ 的二次方程，再因式分解。(b) 把 $\\sin2x$ 拆成 $2\\sin x\\cos x$ 后提公因式 $\\sin x$——「提取公因式」是二倍角 + 一次项的通用解法。",
+   "hintEn": "(a) Use $\\cos^{2}x=1-\\sin^{2}x$ to get a quadratic in $\\sin x$, then factorise. (b) Split $\\sin2x=2\\sin x\\cos x$ and factor out $\\sin x$ — the standard move for a double angle plus a single term.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$4(1-\\sin^{2}x)+5\\sin x-3=0\\Rightarrow-4\\sin^{2}x+5\\sin x+1=0\\Rightarrow4\\sin^{2}x-5\\sin x-1=0$。",
+     "textEn": "$4(1-\\sin^{2}x)+5\\sin x-3=0\\Rightarrow-4\\sin^{2}x+5\\sin x+1=0\\Rightarrow4\\sin^{2}x-5\\sin x-1=0$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "因式分解：$(\\sin x-1)(4\\sin x-1)=0$，得 $\\sin x=1$ 或 $\\sin x=\\frac14$。",
+     "textEn": "Factorise: $(\\sin x-1)(4\\sin x-1)=0$, so $\\sin x=1$ or $\\sin x=\\frac14$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sin x=1\\Rightarrow x=90^\\circ$；$\\sin x=\\frac14\\Rightarrow x=14.48^\\circ$ 或 $x=180^\\circ-14.48^\\circ=165.52^\\circ$。在 $[-180^\\circ,180^\\circ]$ 内的解为 $x=14.48^\\circ,\\ 90^\\circ,\\ 165.52^\\circ$。",
+     "textEn": "$\\sin x=1\\Rightarrow x=90^\\circ$; $\\sin x=\\frac14\\Rightarrow x=14.48^\\circ$ or $165.52^\\circ$. On the interval: $x=14.48^\\circ,\\ 90^\\circ,\\ 165.52^\\circ$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$2\\sin x\\cos x+\\sin x=0\\Rightarrow\\sin x(2\\cos x+1)=0$。",
+     "textEn": "$2\\sin x\\cos x+\\sin x=0\\Rightarrow\\sin x(2\\cos x+1)=0$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\sin x=0\\Rightarrow x=0^\\circ$ 或 $180^\\circ$；$\\cos x=-\\frac12\\Rightarrow x=120^\\circ$。故 $x=0^\\circ,\\ 120^\\circ,\\ 180^\\circ$。",
+     "textEn": "$\\sin x=0\\Rightarrow x=0^\\circ$ or $180^\\circ$; $\\cos x=-\\frac12\\Rightarrow x=120^\\circ$. Hence $x=0^\\circ,\\ 120^\\circ,\\ 180^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(a) 的因式分解 $(\\sin x-1)(4\\sin x-1)$ 原稿写成 $(\\sin x-1)(4\\sin x-1)$ 并在旁边标了 $1,\\ -\\frac14$ 的除法检验；(b) 原稿先写 $\\sin x=0$、$\\cos x=-\\frac12$，再配象限圈选解，步骤齐全。注意 (a) 的区间含负角，$-165.5^\\circ$ 那支要判断是否落在区间内——本题 $\\sin x=\\frac14$ 的正弦为正，两支都在 $[0,180^\\circ]$，故无负角解。",
+     "textEn": "In (a) the scan factorises to $(\\sin x-1)(4\\sin x-1)$ and tests it; in (b) it lists $\\sin x=0$, $\\cos x=-\\frac12$ and picks solutions off the quadrant circles. Note (a)'s interval includes negative angles: since $\\sin x=\\frac14$ is positive, both its solutions lie in $[0^\\circ,180^\\circ]$, so no negative-angle solution appears."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-07-23",
+   "page": 1,
+   "file": "2025-07-23-p01-2_8.webp",
+   "nq": "notes/q/ch11/2025-07-23-p01-2_8.webp",
+   "topicZh": "齐次方程与辅助角：四小题",
+   "topicEn": "Homogeneous equations and an auxiliary angle",
+   "zh": "解下列方程：<br>(a) $\\sin^{2}x-2\\sin x\\cos x-3\\cos^{2}x=0$；<br>(b) $3\\sin^{2}x-2\\sin x\\cos x-5\\cos^{2}x=0$；<br>(e) $\\sin x=1-\\sqrt3\\cos x$；<br>(g) $3\\cos x-4\\sin x=5$，$0^\\circ\\le x\\le360^\\circ$。",
+   "en": "Solve:<br>(a) $\\sin^{2}x-2\\sin x\\cos x-3\\cos^{2}x=0$;<br>(b) $3\\sin^{2}x-2\\sin x\\cos x-5\\cos^{2}x=0$;<br>(e) $\\sin x=1-\\sqrt3\\cos x$;<br>(g) $3\\cos x-4\\sin x=5$, $0^\\circ\\le x\\le360^\\circ$.",
+   "hint": "(a)(b) 是「齐次二次式」：整体除以 $\\cos^{2}x$（或直接因式分解）化成 $\\tan x$ 的二次方程。(e)(g) 是辅助角：$a\\sin x+b\\cos x=\\sqrt{a^{2}+b^{2}}\\sin(x+\\varphi)$，把两项合成一项再解——系数 $3,4$ 正好配 5。",
+   "hintEn": "(a) and (b) are homogeneous of degree two: divide by $\\cos^{2}x$ (or factorise directly) to reach a quadratic in $\\tan x$. (e) and (g) use the auxiliary angle $a\\sin x+b\\cos x=\\sqrt{a^{2}+b^{2}}\\sin(x+\\varphi)$ — and $3,4$ pair neatly with 5.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "因式分解：$(\\sin x+\\cos x)(\\sin x-3\\cos x)=0$，故 $\\tan x=-1$ 或 $\\tan x=3$。",
+     "textEn": "Factorise: $(\\sin x+\\cos x)(\\sin x-3\\cos x)=0$, so $\\tan x=-1$ or $\\tan x=3$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$x=180^\\circ n-45^\\circ$ 或 $x=180^\\circ n+71.6^\\circ$（$\\tan^{-1}3\\approx71.57^\\circ$）。",
+     "textEn": "$x=180^\\circ n-45^\\circ$ or $x=180^\\circ n+71.6^\\circ$ (as $\\tan^{-1}3\\approx71.57^\\circ$)."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "因式分解：$(\\sin x+\\cos x)(3\\sin x-5\\cos x)=0$，故 $\\tan x=-1$ 或 $\\tan x=\\dfrac53$。",
+     "textEn": "Factorise: $(\\sin x+\\cos x)(3\\sin x-5\\cos x)=0$, so $\\tan x=-1$ or $\\tan x=\\dfrac53$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$x=180^\\circ n-45^\\circ$ 或 $x=180^\\circ n+59.04^\\circ$。",
+     "textEn": "$x=180^\\circ n-45^\\circ$ or $x=180^\\circ n+59.04^\\circ$."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "移项：$\\sin x+\\sqrt3\\cos x=1$。合成：$2\\sin(x+60^\\circ)=1$，即 $\\sin(x+60^\\circ)=\\frac12$。",
+     "textEn": "Rearrange: $\\sin x+\\sqrt3\\cos x=1$. Combine: $2\\sin(x+60^\\circ)=1$, i.e. $\\sin(x+60^\\circ)=\\frac12$."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "故 $x+60^\\circ=180^\\circ n+(-1)^{n}30^\\circ$，即 $x=180^\\circ n+(-1)^{n}30^\\circ-60^\\circ$。",
+     "textEn": "So $x+60^\\circ=180^\\circ n+(-1)^{n}30^\\circ$, i.e. $x=180^\\circ n+(-1)^{n}30^\\circ-60^\\circ$."
+    },
+    {
+     "label": "(g)",
+     "labelEn": "(g)",
+     "text": "设 $3\\cos x-4\\sin x=R\\cos(x+\\alpha)$，则 $R\\cos\\alpha=3$、$R\\sin\\alpha=4$，$R=\\sqrt{3^{2}+4^{2}}=5$，$\\tan\\alpha=\\frac43$，$\\alpha=53.13^\\circ$。",
+     "textEn": "Write $3\\cos x-4\\sin x=R\\cos(x+\\alpha)$ with $R\\cos\\alpha=3$, $R\\sin\\alpha=4$, so $R=5$, $\\tan\\alpha=\\frac43$ and $\\alpha=53.13^\\circ$."
+    },
+    {
+     "label": "(g)",
+     "labelEn": "(g)",
+     "text": "方程变成 $5\\cos(x+53.13^\\circ)=5$，即 $\\cos(x+53.13^\\circ)=1$。在 $0^\\circ\\le x\\le360^\\circ$ 上 $x+53.13^\\circ$ 落在 $[53.13^\\circ,413.13^\\circ]$，只有 $360^\\circ$ 在余弦为 1 的位置，故 $x=360^\\circ-53.13^\\circ=306.87^\\circ$。",
+     "textEn": "The equation becomes $5\\cos(x+53.13^\\circ)=5$, i.e. $\\cos(x+53.13^\\circ)=1$. On $0^\\circ\\le x\\le360^\\circ$ the angle $x+53.13^\\circ$ ranges over $[53.13^\\circ,413.13^\\circ]$ and only $360^\\circ$ gives cosine 1, so $x=306.87^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(a)(b) 原稿的因式分解是靠「十字相乘 + 试根」：$x^{2}-2xy-3y^{2}=(x-3y)(x+y)$，$3x^{2}-2xy-5y^{2}=(3x-5y)(x+y)$，老师把 $\\sin$、$\\cos$ 当成两个字母处理，避免除 $\\cos^{2}x$ 时丢了 $\\cos x=0$ 的讨论。(g) 也可用 $\\sin$ 形式合成 $5\\sin(\\alpha-x)$，结论相同。",
+     "textEn": "The scan factorises by inspection — $x^{2}-2xy-3y^{2}=(x-3y)(x+y)$ and $3x^{2}-2xy-5y^{2}=(3x-5y)(x+y)$ — treating $\\sin$ and $\\cos$ as two letters, which also avoids losing the $\\cos x=0$ case that division by $\\cos^{2}x$ would hide. In (g) a sine form $5\\sin(\\alpha-x)$ leads to the same answer."
+    }
+   ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-07-23",
+   "page": 3,
+   "file": "2025-07-23-p03-1_1.webp",
+   "nq": "notes/q/ch11/2025-07-23-p03-1_1.webp",
+   "topicZh": "两根关系 + 象限：求差角的正弦余弦",
+   "topicEn": "Root relations and quadrant signs",
+   "zh": "已知 $\\tan\\theta$ 与 $\\cot\\theta$ 是方程 $2x^{2}-2kx+k-3=0$ 的两个实根，且 $\\pi<\\theta<\\dfrac{5\\pi}{4}$，求 $\\cos\\theta-\\sin\\theta$ 的值。",
+   "en": "Given that $\\tan\\theta$ and $\\cot\\theta$ are the two real roots of $2x^{2}-2kx+k-3=0$ with $\\pi<\\theta<\\dfrac{5\\pi}{4}$, find $\\cos\\theta-\\sin\\theta$.",
+   "hint": "两条信息：① 两根之积 $\\tan\\theta\\cot\\theta=1$，由此定出 $k$；② 两根之和给出 $\\tan\\theta+\\cot\\theta$，也就是 $\\dfrac{1}{\\sin\\theta\\cos\\theta}$。再用 $(\\cos\\theta-\\sin\\theta)^{2}=1-2\\sin\\theta\\cos\\theta$，最后靠象限定符号。",
+   "hintEn": "Two facts: ① the product $\\tan\\theta\\cot\\theta=1$ fixes $k$; ② the sum gives $\\tan\\theta+\\cot\\theta=\\dfrac{1}{\\sin\\theta\\cos\\theta}$. Then use $(\\cos\\theta-\\sin\\theta)^{2}=1-2\\sin\\theta\\cos\\theta$, and fix the sign from the quadrant.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "两根之积：$\\tan\\theta\\cdot\\cot\\theta=\\dfrac{k-3}{2}$，而 $\\tan\\theta\\cot\\theta=1$，故 $\\dfrac{k-3}{2}=1$，$k=5$。",
+     "textEn": "Product of roots: $\\tan\\theta\\cdot\\cot\\theta=\\dfrac{k-3}{2}$, and $\\tan\\theta\\cot\\theta=1$, so $\\dfrac{k-3}{2}=1$ and $k=5$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "两根之和：$\\tan\\theta+\\cot\\theta=\\dfrac{2k}{2}=k=5$。而 $\\tan\\theta+\\cot\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}+\\dfrac{\\cos\\theta}{\\sin\\theta}=\\dfrac{1}{\\sin\\theta\\cos\\theta}$，故 $\\sin\\theta\\cos\\theta=\\dfrac15$。",
+     "textEn": "Sum of roots: $\\tan\\theta+\\cot\\theta=\\dfrac{2k}{2}=k=5$. But $\\tan\\theta+\\cot\\theta=\\dfrac{1}{\\sin\\theta\\cos\\theta}$, so $\\sin\\theta\\cos\\theta=\\dfrac15$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$(\\cos\\theta-\\sin\\theta)^{2}=1-2\\sin\\theta\\cos\\theta=1-\\dfrac25=\\dfrac35$，故 $|\\cos\\theta-\\sin\\theta|=\\sqrt{\\dfrac35}$。",
+     "textEn": "$(\\cos\\theta-\\sin\\theta)^{2}=1-2\\sin\\theta\\cos\\theta=1-\\dfrac25=\\dfrac35$, so $|\\cos\\theta-\\sin\\theta|=\\sqrt{\\dfrac35}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\theta\\in\\left(\\pi,\\frac{5\\pi}{4}\\right)$ 是第三象限且已越过 $225^\\circ$ 之前的区段，此处 $\\sin\\theta$ 比 $\\cos\\theta$ 更负（如 $\\theta=210^\\circ$：$\\sin=-0.5$、$\\cos=-0.866$），故 $\\cos\\theta-\\sin\\theta<0$，取 $\\cos\\theta-\\sin\\theta=-\\sqrt{\\dfrac35}=-\\dfrac{\\sqrt{15}}{5}$。",
+     "textEn": "For $\\theta\\in\\left(\\pi,\\frac{5\\pi}{4}\\right)$ — third quadrant, before $225^\\circ$ — the sine is more negative than the cosine (e.g. $\\theta=210^\\circ$: $\\sin=-0.5$, $\\cos=-0.866$), so $\\cos\\theta-\\sin\\theta<0$ and $\\cos\\theta-\\sin\\theta=-\\sqrt{\\dfrac35}=-\\dfrac{\\sqrt{15}}{5}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿答案是 $-\\sqrt{\\frac35}$（老师圈起并画了正弦/余弦曲线比较大小），与 $-\\frac{\\sqrt{15}}{5}$ 是同一个数。**同页下方还有一题**（标注「2018 年第 10 题」）：已知 $\\frac{\\pi}{4}<\\alpha<\\frac{\\pi}{2}$ 且 $\\sin\\alpha\\cos\\alpha=\\frac29$，求 $\\cos\\alpha-\\sin\\alpha$，选项 $\\pm\\frac{\\sqrt5}{3},\\ \\pm\\frac{\\sqrt2}{3}$，答案 **A（$-\\frac{\\sqrt5}{3}$）**——同一套办法，只是象限换成第一象限、$\\cos<\\sin$ 所以仍取负。",
+     "textEn": "The scan gives $-\\sqrt{\\frac35}$ (circled, after comparing the sine and cosine curves) — the same number as $-\\frac{\\sqrt{15}}{5}$. **The same page carries a second question** (marked \"2018, Q10\"): given $\\frac{\\pi}{4}<\\alpha<\\frac{\\pi}{2}$ and $\\sin\\alpha\\cos\\alpha=\\frac29$, find $\\cos\\alpha-\\sin\\alpha$; answer **A, $-\\frac{\\sqrt5}{3}$** — same routine, first quadrant, and $\\cos<\\sin$ again forces the negative sign."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-07-23",
+   "page": 4,
+   "file": "2025-07-23-p04-1_2.webp",
+   "nq": "notes/q/ch11/2025-07-23-p04-1_2.webp",
+   "topicZh": "根式化简：先配方再定符号",
+   "topicEn": "Simplifying a radical: complete the square, then fix the sign",
+   "zh": "已知 $270^\\circ<\\theta<360^\\circ$，化简 $\\sqrt{1-2\\sin\\theta\\cos\\theta}$。",
+   "en": "Given $270^\\circ<\\theta<360^\\circ$, simplify $\\sqrt{1-2\\sin\\theta\\cos\\theta}$.",
+   "hint": "$1$ 写成 $\\sin^{2}\\theta+\\cos^{2}\\theta$，根号里就是完全平方 $(\\cos\\theta-\\sin\\theta)^{2}$。开方要取绝对值，再用第四象限 $\\cos\\theta>0>\\sin\\theta$ 判断括号里的正负。",
+   "hintEn": "Write $1=\\sin^{2}\\theta+\\cos^{2}\\theta$ so the radicand is $(\\cos\\theta-\\sin\\theta)^{2}$. Opening the root gives an absolute value; in the fourth quadrant $\\cos\\theta>0>\\sin\\theta$ settles the sign.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$1-2\\sin\\theta\\cos\\theta=\\sin^{2}\\theta+\\cos^{2}\\theta-2\\sin\\theta\\cos\\theta=(\\cos\\theta-\\sin\\theta)^{2}$。",
+     "textEn": "$1-2\\sin\\theta\\cos\\theta=\\sin^{2}\\theta+\\cos^{2}\\theta-2\\sin\\theta\\cos\\theta=(\\cos\\theta-\\sin\\theta)^{2}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "故原式 $=|\\cos\\theta-\\sin\\theta|$。",
+     "textEn": "So the expression equals $|\\cos\\theta-\\sin\\theta|$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$270^\\circ<\\theta<360^\\circ$ 时 $\\cos\\theta>0$、$\\sin\\theta<0$，所以 $\\cos\\theta-\\sin\\theta>0$，原式 $=\\cos\\theta-\\sin\\theta$。选 C。",
+     "textEn": "On $270^\\circ<\\theta<360^\\circ$, $\\cos\\theta>0$ and $\\sin\\theta<0$, so $\\cos\\theta-\\sin\\theta>0$ and the expression is $\\cos\\theta-\\sin\\theta$. Answer C."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "老师在图旁写了 $a^{2}+b^{2}-2ab=(a-b)^{2}$ 与 $(b-a)^{2}$ 两条，就是提醒「配方有两种写法，开方后差一个符号」，再用 S、A、T、C 四格圈出第四象限（C 打勾）。若错选 B（$\\sin\\theta-\\cos\\theta$）就是漏了符号判断这一步。",
+     "textEn": "The margin notes $a^{2}+b^{2}-2ab=(a-b)^{2}$ and $(b-a)^{2}$ — the same square, opposite sign after rooting — and the ASTC grid ticks C. Choosing B ($\\sin\\theta-\\cos\\theta$) is exactly the sign slip this warning guards against."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$1-\\sin2\\theta$",
+     "en": "$1-\\sin2\\theta$"
+    },
+    {
+     "zh": "$\\sin\\theta-\\cos\\theta$",
+     "en": "$\\sin\\theta-\\cos\\theta$"
+    },
+    {
+     "zh": "$\\cos\\theta-\\sin\\theta$",
+     "en": "$\\cos\\theta-\\sin\\theta$"
+    },
+    {
+     "zh": "$-\\sin\\theta-\\cos\\theta$",
+     "en": "$-\\sin\\theta-\\cos\\theta$"
+    }
+   ],
+   "ans": "C"
+  },
+  {
+   "no": "1.3",
+   "date": "2025-07-23",
+   "page": 4,
+   "file": "2025-07-23-p04-1_3.webp",
+   "nq": "notes/q/ch11/2025-07-23-p04-1_3.webp",
+   "topicZh": "化简：平方差与 $\\cos^{2}=1-\\sin^{2}$",
+   "topicEn": "Simplifying with $\\cos^{2}=1-\\sin^{2}$",
+   "zh": "化简 $\\sin^{2}\\theta\\cos^{2}\\beta-\\cos^{2}\\theta\\sin^{2}\\beta$。",
+   "en": "Simplify $\\sin^{2}\\theta\\cos^{2}\\beta-\\cos^{2}\\theta\\sin^{2}\\beta$.",
+   "hint": "把两个 $\\cos^{2}$ 都换成 $1-\\sin^{2}$，展开后中间那项 $\\sin^{2}\\theta\\sin^{2}\\beta$ 一正一负抵消，只剩两个正弦。要留意四个选项里有一个是「相反数」的陷阱。",
+   "hintEn": "Replace both $\\cos^{2}$ by $1-\\sin^{2}$; the middle term $\\sin^{2}\\theta\\sin^{2}\\beta$ cancels and only the two sines remain. Watch out — one option is the negative of the answer.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "原式 $=\\sin^{2}\\theta(1-\\sin^{2}\\beta)-(1-\\sin^{2}\\theta)\\sin^{2}\\beta$。",
+     "textEn": "Expression $=\\sin^{2}\\theta(1-\\sin^{2}\\beta)-(1-\\sin^{2}\\theta)\\sin^{2}\\beta$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$=\\sin^{2}\\theta-\\sin^{2}\\theta\\sin^{2}\\beta-\\sin^{2}\\beta+\\sin^{2}\\theta\\sin^{2}\\beta=\\sin^{2}\\theta-\\sin^{2}\\beta$。",
+     "textEn": "$=\\sin^{2}\\theta-\\sin^{2}\\theta\\sin^{2}\\beta-\\sin^{2}\\beta+\\sin^{2}\\theta\\sin^{2}\\beta=\\sin^{2}\\theta-\\sin^{2}\\beta$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "而 $\\cos^{2}\\beta-\\cos^{2}\\theta=(1-\\sin^{2}\\beta)-(1-\\sin^{2}\\theta)=\\sin^{2}\\theta-\\sin^{2}\\beta$，故原式 $=\\cos^{2}\\beta-\\cos^{2}\\theta$，选 D。",
+     "textEn": "Since $\\cos^{2}\\beta-\\cos^{2}\\theta=(1-\\sin^{2}\\beta)-(1-\\sin^{2}\\theta)=\\sin^{2}\\theta-\\sin^{2}\\beta$, the expression equals $\\cos^{2}\\beta-\\cos^{2}\\theta$. Answer D."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿这一题没写答案（只抄了 $\\sin^{2}\\theta+\\cos^{2}\\theta=1$ 在旁边），答案应是 **D**。用数值验算：取 $\\theta=30^\\circ$、$\\beta=60^\\circ$，原式 $=\\frac14\\cdot\\frac14-\\frac34\\cdot\\frac34=-\\frac12$；D 给的 $\\cos^{2}60^\\circ-\\cos^{2}30^\\circ=\\frac14-\\frac34=-\\frac12$ ✓；而 C 的 $\\sin^{2}\\beta-\\sin^{2}\\theta=\\frac34-\\frac14=\\frac12$ 恰好反号，是最容易错选的坑。",
+     "textEn": "The scan leaves this one unanswered (only $\\sin^{2}\\theta+\\cos^{2}\\theta=1$ is jotted beside it); the answer is **D**. Numerically with $\\theta=30^\\circ$, $\\beta=60^\\circ$: the expression is $-\\frac12$, and D gives $\\cos^{2}60^\\circ-\\cos^{2}30^\\circ=-\\frac12$ ✓, while C gives $+\\frac12$ — the trap option."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$\\sin^{2}\\theta+\\sin^{2}\\beta$",
+     "en": "$\\sin^{2}\\theta+\\sin^{2}\\beta$"
+    },
+    {
+     "zh": "$\\sin^{2}\\theta+\\cos^{2}\\beta$",
+     "en": "$\\sin^{2}\\theta+\\cos^{2}\\beta$"
+    },
+    {
+     "zh": "$\\sin^{2}\\beta-\\sin^{2}\\theta$",
+     "en": "$\\sin^{2}\\beta-\\sin^{2}\\theta$"
+    },
+    {
+     "zh": "$\\cos^{2}\\beta-\\cos^{2}\\theta$",
+     "en": "$\\cos^{2}\\beta-\\cos^{2}\\theta$"
+    }
+   ],
+   "ans": "D"
+  },
+  {
+   "no": "1.4",
+   "date": "2025-07-23",
+   "page": 4,
+   "file": "2025-07-23-p04-1_4.webp",
+   "nq": "notes/q/ch11/2025-07-23-p04-1_4.webp",
+   "topicZh": "只要一个 cot 值就能算的平方和",
+   "topicEn": "A sum of squares from a single cotangent",
+   "zh": "已知 $\\cot x=\\dfrac{\\sqrt3}{2}$，求 $\\sec^{2}x+\\tan^{2}x$ 的值。",
+   "en": "Given $\\cot x=\\dfrac{\\sqrt3}{2}$, find the value of $\\sec^{2}x+\\tan^{2}x$.",
+   "hint": "先用 $\\sec^{2}x=1+\\tan^{2}x$ 把式子压成 $1+2\\tan^{2}x$，再由 $\\cot x=\\frac{\\sqrt3}{2}$ 取倒数得 $\\tan x=\\frac{2}{\\sqrt3}$——不必求角，也不必求 $\\sin$、$\\cos$。",
+   "hintEn": "Use $\\sec^{2}x=1+\\tan^{2}x$ to reduce the expression to $1+2\\tan^{2}x$, then invert $\\cot x=\\frac{\\sqrt3}{2}$ to $\\tan x=\\frac{2}{\\sqrt3}$ — no need for the angle or for $\\sin$, $\\cos$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\tan x=\\dfrac{1}{\\cot x}=\\dfrac{2}{\\sqrt3}$。",
+     "textEn": "$\\tan x=\\dfrac{1}{\\cot x}=\\dfrac{2}{\\sqrt3}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\sec^{2}x+\\tan^{2}x=(1+\\tan^{2}x)+\\tan^{2}x=1+2\\tan^{2}x$。",
+     "textEn": "$\\sec^{2}x+\\tan^{2}x=(1+\\tan^{2}x)+\\tan^{2}x=1+2\\tan^{2}x$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$=1+2\\left(\\dfrac{2}{\\sqrt3}\\right)^{2}=1+2\\cdot\\dfrac43=1+\\dfrac83=\\dfrac{11}{3}$。",
+     "textEn": "$=1+2\\left(\\dfrac{2}{\\sqrt3}\\right)^{2}=1+2\\cdot\\dfrac43=1+\\dfrac83=\\dfrac{11}{3}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $\\tan^{-1}$ 那一步省略了，直接写 $\\tan x=\\frac{2}{\\sqrt3}$ 再代，结果 $\\frac{11}{3}$ 与这里一致。另一条路：设 $\\cot x=\\frac{\\sqrt3}{2}$ 的直角三角形邻边 $\\sqrt3$、对边 $2$、斜边 $\\sqrt7$，则 $\\sec^{2}x=\\frac{7}{3}$、$\\tan^{2}x=\\frac43$，和为 $\\frac{11}{3}$，可互检。",
+     "textEn": "The scan skips the reciprocal line and substitutes $\\tan x=\\frac{2}{\\sqrt3}$ directly, giving $\\frac{11}{3}$ as here. Cross-check with the triangle $\\sqrt3$-$2$-$\\sqrt7$: $\\sec^{2}x=\\frac73$, $\\tan^{2}x=\\frac43$, sum $\\frac{11}{3}$."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-07-23",
+   "page": 4,
+   "file": "2025-07-23-p04-1_8.webp",
+   "nq": "notes/q/ch11/2025-07-23-p04-1_8.webp",
+   "topicZh": "由分式定出 tan B，再求诱导公式",
+   "topicEn": "Finding tan B from a fraction, then an allied angle",
+   "zh": "已知 $\\dfrac{\\sin(A-B)}{\\sin(A+B)}=\\dfrac57$，$\\tan A=2$，求 $\\tan\\left(\\dfrac{\\pi}{2}+B\\right)$ 的值。",
+   "en": "Given $\\dfrac{\\sin(A-B)}{\\sin(A+B)}=\\dfrac57$ and $\\tan A=2$, find $\\tan\\left(\\dfrac{\\pi}{2}+B\\right)$.",
+   "hint": "展开 $\\sin(A\\mp B)$ 后上下同除 $\\cos A\\cos B$，左边立刻变成 $\\dfrac{\\tan A-\\tan B}{\\tan A+\\tan B}$，解方程得 $\\tan B$。最后 $\\tan\\left(\\frac{\\pi}{2}+B\\right)=-\\cot B$。",
+   "hintEn": "Expand both sines and divide top and bottom by $\\cos A\\cos B$; the left side becomes $\\dfrac{\\tan A-\\tan B}{\\tan A+\\tan B}$, which yields $\\tan B$. Finally $\\tan\\left(\\frac{\\pi}{2}+B\\right)=-\\cot B$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\dfrac{\\sin A\\cos B-\\cos A\\sin B}{\\sin A\\cos B+\\cos A\\sin B}=\\dfrac{\\tan A-\\tan B}{\\tan A+\\tan B}$（上下同除 $\\cos A\\cos B$）。",
+     "textEn": "$\\dfrac{\\sin A\\cos B-\\cos A\\sin B}{\\sin A\\cos B+\\cos A\\sin B}=\\dfrac{\\tan A-\\tan B}{\\tan A+\\tan B}$ (divide by $\\cos A\\cos B$)."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "代入 $\\tan A=2$：$\\dfrac{2-\\tan B}{2+\\tan B}=\\dfrac57$，交叉相乘 $14-7\\tan B=10+5\\tan B$，得 $\\tan B=\\dfrac13$。",
+     "textEn": "With $\\tan A=2$: $\\dfrac{2-\\tan B}{2+\\tan B}=\\dfrac57$, and cross-multiplying gives $14-7\\tan B=10+5\\tan B$, so $\\tan B=\\dfrac13$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\tan\\left(\\dfrac{\\pi}{2}+B\\right)=-\\cot B=-\\dfrac{1}{\\tan B}=-3$。",
+     "textEn": "$\\tan\\left(\\dfrac{\\pi}{2}+B\\right)=-\\cot B=-\\dfrac{1}{\\tan B}=-3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $\\tan\\left(\\frac{\\pi}{2}+B\\right)$ 的变形写成 $\\tan\\left(90^\\circ+B\\right)=-\\cot B$ 并画了「S|A / T|C」的第四象限圈选（$90^\\circ+B$ 若 $B$ 在第一象限则落在第二象限），确认符号为负。答案 $-3$。若把 $\\tan B=\\frac13$ 直接当答案就漏了最后一步诱导公式。",
+     "textEn": "The scan rewrites $\\tan\\left(\\frac{\\pi}{2}+B\\right)$ as $\\tan\\left(90^\\circ+B\\right)=-\\cot B$ with an ASTC sketch (for $B$ in the first quadrant, $90^\\circ+B$ lies in the second), confirming the minus sign. Answer $-3$; stopping at $\\tan B=\\frac13$ would miss the last step."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-07-23",
+   "page": 5,
+   "file": "2025-07-23-p05-1_5.webp",
+   "nq": "notes/q/ch11/2025-07-23-p05-1_5.webp",
+   "topicZh": "比值给的是半角余弦",
+   "topicEn": "A ratio that hands you the half-angle cosine",
+   "zh": "已知 $\\sin x:\\sin\\dfrac{x}{2}=6:5$，求 $\\cos x$ 的值。",
+   "en": "Given $\\sin x:\\sin\\dfrac{x}{2}=6:5$, find $\\cos x$.",
+   "hint": "把 $\\sin x$ 写成 $2\\sin\\frac x2\\cos\\frac x2$，除以后 $\\sin\\frac x2$ 整个约掉，剩下 $2\\cos\\frac x2=\\frac65$——先得半角余弦，再用 $\\cos x=2\\cos^{2}\\frac x2-1$。",
+   "hintEn": "Write $\\sin x=2\\sin\\frac x2\\cos\\frac x2$; dividing cancels $\\sin\\frac x2$ entirely and leaves $2\\cos\\frac x2=\\frac65$. Then apply $\\cos x=2\\cos^{2}\\frac x2-1$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\dfrac{\\sin x}{\\sin\\frac x2}=\\dfrac{2\\sin\\frac x2\\cos\\frac x2}{\\sin\\frac x2}=\\dfrac65$，故 $\\cos\\dfrac x2=\\dfrac35$。",
+     "textEn": "$\\dfrac{\\sin x}{\\sin\\frac x2}=\\dfrac{2\\sin\\frac x2\\cos\\frac x2}{\\sin\\frac x2}=\\dfrac65$, so $\\cos\\dfrac x2=\\dfrac35$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\cos x=2\\cos^{2}\\dfrac x2-1=2\\left(\\dfrac35\\right)^{2}-1=\\dfrac{18}{25}-1=-\\dfrac{7}{25}$。",
+     "textEn": "$\\cos x=2\\cos^{2}\\dfrac x2-1=2\\left(\\dfrac35\\right)^{2}-1=\\dfrac{18}{25}-1=-\\dfrac{7}{25}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\cos\\frac x2=\\frac35$ 有两族 $x$（$\\frac x2$ 可在一或四象限），但代入 $2\\cos^{2}\\frac x2-1$ 后余弦相同，所以 $\\cos x$ 唯一，这正是二倍角公式的好处。原稿在旁边写了「$\\sin2A=2\\sin A\\cos A$」与「$\\frac A2,\\ \\frac A2$」的提示，思路相同。",
+     "textEn": "$\\cos\\frac x2=\\frac35$ allows two families of $x$ (half angle in quadrant I or IV), yet $2\\cos^{2}\\frac x2-1$ is unchanged, so $\\cos x$ is unique — the virtue of the double-angle form. The margin reminds \"$\\sin2A=2\\sin A\\cos A$\" with \"$\\frac A2,\\ \\frac A2$\", the same idea."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-07-23",
+   "page": 5,
+   "file": "2025-07-23-p05-1_9.webp",
+   "nq": "notes/q/ch11/2025-07-23-p05-1_9.webp",
+   "topicZh": "由和角余弦反求乘积，再化切",
+   "topicEn": "Recovering a product from a cosine, then converting to tangent",
+   "zh": "已知 $\\cos(A+B)=\\dfrac34$，$\\sin A\\sin B=-\\dfrac14$，求 $\\dfrac{\\tan A}{\\cot B}$ 的值。",
+   "en": "Given $\\cos(A+B)=\\dfrac34$ and $\\sin A\\sin B=-\\dfrac14$, find $\\dfrac{\\tan A}{\\cot B}$.",
+   "hint": "展开 $\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B$ 就能反解出 $\\cos A\\cos B$。要算的式子换成 $\\sin$、$\\cos$ 后是 $\\dfrac{\\sin A\\sin B}{\\cos A\\cos B}$，正好是两个已知量的比。",
+   "hintEn": "Expanding $\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B$ determines $\\cos A\\cos B$. Convert the required expression to sines and cosines: it becomes $\\dfrac{\\sin A\\sin B}{\\cos A\\cos B}$, a ratio of the two known quantities.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\cos A\\cos B-\\sin A\\sin B=\\dfrac34$，代入 $\\sin A\\sin B=-\\dfrac14$：$\\cos A\\cos B+\\dfrac14=\\dfrac34$，故 $\\cos A\\cos B=\\dfrac12$。",
+     "textEn": "$\\cos A\\cos B-\\sin A\\sin B=\\dfrac34$; substituting $\\sin A\\sin B=-\\dfrac14$ gives $\\cos A\\cos B+\\dfrac14=\\dfrac34$, so $\\cos A\\cos B=\\dfrac12$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\dfrac{\\tan A}{\\cot B}=\\dfrac{\\sin A}{\\cos A}\\cdot\\dfrac{\\sin B}{\\cos B}=\\dfrac{\\sin A\\sin B}{\\cos A\\cos B}$。",
+     "textEn": "$\\dfrac{\\tan A}{\\cot B}=\\dfrac{\\sin A}{\\cos A}\\cdot\\dfrac{\\sin B}{\\cos B}=\\dfrac{\\sin A\\sin B}{\\cos A\\cos B}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$=\\dfrac{-\\frac14}{\\frac12}=-\\dfrac12$。",
+     "textEn": "$=\\dfrac{-\\frac14}{\\frac12}=-\\dfrac12$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这题与 1.8 结构对称：1.8 用 $\\sin(A\\pm B)$ 造出 $\\dfrac{\\tan A-\\tan B}{\\tan A+\\tan B}$，这里用 $\\cos(A+B)$ 造出两个积。要留意 $\\sin A\\sin B$ 是负数——代入时写成「减去负数」，一步错符号答案就从 $-\\frac12$ 变成 $\\frac12$。",
+     "textEn": "Mirror image of 1.8: there the sine sum/difference produced $\\dfrac{\\tan A-\\tan B}{\\tan A+\\tan B}$, here the cosine produces two products. Note $\\sin A\\sin B$ is negative — substituting it means \"minus a negative\", and a slip flips the answer between $-\\frac12$ and $\\frac12$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-07-23",
+   "page": 5,
+   "file": "2025-07-23-p05-2_1.webp",
+   "nq": "notes/q/ch11/2025-07-23-p05-2_1.webp",
+   "topicZh": "三角形内角：用 $\\cos C=-\\cos(A+B)$",
+   "topicEn": "Triangle angles: use $\\cos C=-\\cos(A+B)$",
+   "zh": "在 $\\triangle ABC$ 中，$\\sin A=\\dfrac35$，$\\cos B=\\dfrac{5}{13}$，求 $\\cos C$ 的值。",
+   "en": "In $\\triangle ABC$, $\\sin A=\\dfrac35$ and $\\cos B=\\dfrac{5}{13}$. Find $\\cos C$.",
+   "hint": "$A+B+C=180^\\circ$，故 $C=180^\\circ-(A+B)$，$\\cos C=-\\cos(A+B)$——这一步是全题关键。再由 $\\sin A$、$\\cos B$ 各补一个 $\\cos A$、$\\sin B$（三角形内角的正弦都正，余弦的正负按锐角假设）。",
+   "hintEn": "Since $A+B+C=180^\\circ$, $C=180^\\circ-(A+B)$ and $\\cos C=-\\cos(A+B)$ — the key step. Then supply $\\cos A$ from $\\sin A$ and $\\sin B$ from $\\cos B$ (sines are positive in a triangle; the cosine is taken acute here).",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$C=180^\\circ-(A+B)$，故 $\\cos C=\\cos\\left(180^\\circ-(A+B)\\right)=-\\cos(A+B)$。",
+     "textEn": "$C=180^\\circ-(A+B)$, so $\\cos C=\\cos\\left(180^\\circ-(A+B)\\right)=-\\cos(A+B)$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "由 $\\sin A=\\frac35$ 取 $\\cos A=\\frac45$；由 $\\cos B=\\frac5{13}$ 取 $\\sin B=\\frac{12}{13}$。",
+     "textEn": "From $\\sin A=\\frac35$ take $\\cos A=\\frac45$; from $\\cos B=\\frac5{13}$ take $\\sin B=\\frac{12}{13}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\cos C=-\\left(\\cos A\\cos B-\\sin A\\sin B\\right)=-\\left(\\dfrac45\\cdot\\dfrac5{13}-\\dfrac35\\cdot\\dfrac{12}{13}\\right)=-\\left(\\dfrac{20}{65}-\\dfrac{36}{65}\\right)=\\dfrac{16}{65}$。",
+     "textEn": "$\\cos C=-\\left(\\cos A\\cos B-\\sin A\\sin B\\right)=-\\left(\\dfrac45\\cdot\\dfrac5{13}-\\dfrac35\\cdot\\dfrac{12}{13}\\right)=-\\left(\\dfrac{20}{65}-\\dfrac{36}{65}\\right)=\\dfrac{16}{65}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把三个步骤写在左侧（① $A+B+C=180^\\circ$、② $C=180^\\circ-(A+B)$、③ $\\frac C2=90^\\circ-\\frac{A+B}{2}$），右栏画了 $\\cos(180^\\circ-\\theta)=-\\cos\\theta$ 的示意图，最后得 $\\frac{16}{65}$，与这里一致。$\\sin A=\\frac35$ 若取钝角（$A\\approx143^\\circ$）则 $\\cos A=-\\frac45$，结果会变成 $-\\frac{56}{65}$；按图 $A$ 为锐角，取正。",
+     "textEn": "The scan lays the steps down the left margin and sketches $\\cos(180^\\circ-\\theta)=-\\cos\\theta$ on the right, ending at $\\frac{16}{65}$, as here. If $A$ were obtuse (taking $\\cos A=-\\frac45$) the result would be $-\\frac{56}{65}$; the figure shows $A$ acute, so the positive value is used."
+    }
+   ]
   }
  ]
 }
