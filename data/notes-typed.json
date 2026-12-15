@@ -1649,8 +1649,8 @@
     {
      "label": "判别式",
      "labelEn": "Discriminant",
-     "text": "$\\Delta=[2(2k-1)]^2-4\\cdot4(k+1)(k-1)=4(4k^2-4k+1)-16(k^2-1)$\n$=16k^2-16k+4-16k^2+16=-16k+20$。",
-     "textEn": "$\\Delta=[2(2k-1)]^2-4\\cdot4(k+1)(k-1)=4(4k^2-4k+1)-16(k^2-1)$\n$=16k^2-16k+4-16k^2+16=-16k+20$."
+     "text": "$\\Delta=[2(2k-1)]^2-4\\cdot4(k+1)(k-1)=4(4k^2-4k+1)-16(k^2-1)$<br>$=16k^2-16k+4-16k^2+16=-16k+20$。",
+     "textEn": "$\\Delta=[2(2k-1)]^2-4\\cdot4(k+1)(k-1)=4(4k^2-4k+1)-16(k^2-1)$<br>$=16k^2-16k+4-16k^2+16=-16k+20$."
     },
     {
      "label": "解不等式",
@@ -9107,7 +9107,7 @@
    "topicEn": "Two dice sample space",
    "zh": "同时投掷两粒骰子，求下列各事件的概率：(a) 掷得的点数之和等于 $7$；(b) 掷得的点数之和大于 $7$；(c) 掷得的点数之积为奇数。",
    "en": "Throw two dice simultaneously. Find the probability that (a) the sum of the points is equal to $7$; (b) the sum of the points is greater than $7$; (c) the product of the points is odd.",
-   "hint": "两粒骰子共 $6\\times6=36$ 个等可能结果，画 $6\\times6$ 表最稳。(c) 积为奇数 $\n\\Leftrightarrow$ 两粒都是奇数。",
+   "hint": "两粒骰子共 $6\\times6=36$ 个等可能结果，画 $6\\times6$ 表最稳。(c) 积为奇数 $<br>\\Leftrightarrow$ 两粒都是奇数。",
    "hintEn": "Two dice give $6\\times6=36$ equally likely outcomes; a $6\\times6$ table is safest. For (c), an odd product needs both dice odd.",
    "sol": [
     {
@@ -16523,20 +16523,20 @@
     {
      "label": "(a)",
      "labelEn": "(a)",
-     "text": "① 求 $B$：$\\frac{15}{\\sin60^\\circ}=\\frac{10}{\\sin B}$，得 $\\sin B=\\frac{10\\sin60^\\circ}{15}=0.5774$，所以 $B=35.26^\\circ$ 或 $144.74^\\circ$。\n② 检验：若 $B=144.74^\\circ$，则 $B+A=204.74^\\circ>180^\\circ$，舍去；故 $B=35.26^\\circ$。",
-     "textEn": "① For $B$: $\\frac{15}{\\sin60^\\circ}=\\frac{10}{\\sin B}$, so $\\sin B=\\frac{10\\sin60^\\circ}{15}=0.5774$, giving $B=35.26^\\circ$ or $144.74^\\circ$.\n② Test: $B=144.74^\\circ$ makes $B+A=204.74^\\circ>180^\\circ$, so it is rejected; hence $B=35.26^\\circ$."
+     "text": "① 求 $B$：$\\frac{15}{\\sin60^\\circ}=\\frac{10}{\\sin B}$，得 $\\sin B=\\frac{10\\sin60^\\circ}{15}=0.5774$，所以 $B=35.26^\\circ$ 或 $144.74^\\circ$。<br>② 检验：若 $B=144.74^\\circ$，则 $B+A=204.74^\\circ>180^\\circ$，舍去；故 $B=35.26^\\circ$。",
+     "textEn": "① For $B$: $\\frac{15}{\\sin60^\\circ}=\\frac{10}{\\sin B}$, so $\\sin B=\\frac{10\\sin60^\\circ}{15}=0.5774$, giving $B=35.26^\\circ$ or $144.74^\\circ$.<br>② Test: $B=144.74^\\circ$ makes $B+A=204.74^\\circ>180^\\circ$, so it is rejected; hence $B=35.26^\\circ$."
     },
     {
      "label": "(a) 续",
      "labelEn": "(a) cont.",
-     "text": "③ $C=180^\\circ-60^\\circ-35.26^\\circ=84.74^\\circ$。\n④ 求 $c$：$\\frac{15}{\\sin60^\\circ}=\\frac{c}{\\sin84.74^\\circ}$，$c=\\frac{15\\sin84.74^\\circ}{\\sin60^\\circ}=17.24$ cm。",
-     "textEn": "③ $C=180^\\circ-60^\\circ-35.26^\\circ=84.74^\\circ$.\n④ For $c$: $\\frac{15}{\\sin60^\\circ}=\\frac{c}{\\sin84.74^\\circ}$, so $c=\\frac{15\\sin84.74^\\circ}{\\sin60^\\circ}=17.24$ cm."
+     "text": "③ $C=180^\\circ-60^\\circ-35.26^\\circ=84.74^\\circ$。<br>④ 求 $c$：$\\frac{15}{\\sin60^\\circ}=\\frac{c}{\\sin84.74^\\circ}$，$c=\\frac{15\\sin84.74^\\circ}{\\sin60^\\circ}=17.24$ cm。",
+     "textEn": "③ $C=180^\\circ-60^\\circ-35.26^\\circ=84.74^\\circ$.<br>④ For $c$: $\\frac{15}{\\sin60^\\circ}=\\frac{c}{\\sin84.74^\\circ}$, so $c=\\frac{15\\sin84.74^\\circ}{\\sin60^\\circ}=17.24$ cm."
     },
     {
      "label": "(b)",
      "labelEn": "(b)",
-     "text": "$B=180^\\circ-45^\\circ-30^\\circ=105^\\circ$，三个角齐全。\n$a=BC=\\frac{10\\sin45^\\circ}{\\sin30^\\circ}=14.14$ cm；$b=AC=\\frac{10\\sin105^\\circ}{\\sin30^\\circ}=19.32$ cm。",
-     "textEn": "$B=180^\\circ-45^\\circ-30^\\circ=105^\\circ$, so all three angles are known.\n$a=BC=\\frac{10\\sin45^\\circ}{\\sin30^\\circ}=14.14$ cm; $b=AC=\\frac{10\\sin105^\\circ}{\\sin30^\\circ}=19.32$ cm."
+     "text": "$B=180^\\circ-45^\\circ-30^\\circ=105^\\circ$，三个角齐全。<br>$a=BC=\\frac{10\\sin45^\\circ}{\\sin30^\\circ}=14.14$ cm；$b=AC=\\frac{10\\sin105^\\circ}{\\sin30^\\circ}=19.32$ cm。",
+     "textEn": "$B=180^\\circ-45^\\circ-30^\\circ=105^\\circ$, so all three angles are known.<br>$a=BC=\\frac{10\\sin45^\\circ}{\\sin30^\\circ}=14.14$ cm; $b=AC=\\frac{10\\sin105^\\circ}{\\sin30^\\circ}=19.32$ cm."
     },
     {
      "label": "备注",
@@ -16568,14 +16568,14 @@
     {
      "label": "(a) 续",
      "labelEn": "(a) cont.",
-     "text": "② 求 $A$（用正弦定理）：$\\frac{68.85}{\\sin85^\\circ}=\\frac{41}{\\sin A}$，$\\sin A=\\frac{41\\sin85^\\circ}{68.85}=0.5935$，$A=36.39^\\circ$（$143.61^\\circ$ 因 $B+A>180^\\circ$ 舍）。\n③ $C=180^\\circ-85^\\circ-36.39^\\circ=58.61^\\circ$。",
-     "textEn": "② For $A$ (sine rule): $\\frac{68.85}{\\sin85^\\circ}=\\frac{41}{\\sin A}$, $\\sin A=\\frac{41\\sin85^\\circ}{68.85}=0.5935$, $A=36.39^\\circ$ (the value $143.61^\\circ$ is rejected because $B+A>180^\\circ$).\n③ $C=180^\\circ-85^\\circ-36.39^\\circ=58.61^\\circ$."
+     "text": "② 求 $A$（用正弦定理）：$\\frac{68.85}{\\sin85^\\circ}=\\frac{41}{\\sin A}$，$\\sin A=\\frac{41\\sin85^\\circ}{68.85}=0.5935$，$A=36.39^\\circ$（$143.61^\\circ$ 因 $B+A>180^\\circ$ 舍）。<br>③ $C=180^\\circ-85^\\circ-36.39^\\circ=58.61^\\circ$。",
+     "textEn": "② For $A$ (sine rule): $\\frac{68.85}{\\sin85^\\circ}=\\frac{41}{\\sin A}$, $\\sin A=\\frac{41\\sin85^\\circ}{68.85}=0.5935$, $A=36.39^\\circ$ (the value $143.61^\\circ$ is rejected because $B+A>180^\\circ$).<br>③ $C=180^\\circ-85^\\circ-36.39^\\circ=58.61^\\circ$."
     },
     {
      "label": "(b)",
      "labelEn": "(b)",
-     "text": "$c=\\sqrt3+1$，先算 $c^2=4+2\\sqrt3$。\n$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{2+(4+2\\sqrt3)-4}{2\\sqrt2(\\sqrt3+1)}=\\frac{2(1+\\sqrt3)}{2\\sqrt2(1+\\sqrt3)}=\\frac{1}{\\sqrt2}$，故 $A=45^\\circ$。",
-     "textEn": "$c=\\sqrt3+1$, so $c^2=4+2\\sqrt3$.\n$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{2+(4+2\\sqrt3)-4}{2\\sqrt2(\\sqrt3+1)}=\\frac{2(1+\\sqrt3)}{2\\sqrt2(1+\\sqrt3)}=\\frac{1}{\\sqrt2}$, so $A=45^\\circ$."
+     "text": "$c=\\sqrt3+1$，先算 $c^2=4+2\\sqrt3$。<br>$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{2+(4+2\\sqrt3)-4}{2\\sqrt2(\\sqrt3+1)}=\\frac{2(1+\\sqrt3)}{2\\sqrt2(1+\\sqrt3)}=\\frac{1}{\\sqrt2}$，故 $A=45^\\circ$。",
+     "textEn": "$c=\\sqrt3+1$, so $c^2=4+2\\sqrt3$.<br>$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{2+(4+2\\sqrt3)-4}{2\\sqrt2(\\sqrt3+1)}=\\frac{2(1+\\sqrt3)}{2\\sqrt2(1+\\sqrt3)}=\\frac{1}{\\sqrt2}$, so $A=45^\\circ$."
     },
     {
      "label": "(b) 续",
@@ -17058,8 +17058,8 @@
     {
      "label": "(a)",
      "labelEn": "(a)",
-     "text": "$8$ 与 $5$ 的夹角设为 $A$（正对 7）：$\\cos A=\\frac{8^2+5^2-7^2}{2(8)(5)}=\\frac{40}{80}=\\frac12$，$A=60^\\circ$。\n$\\Delta=\\frac12(8)(5)\\sin60^\\circ=20\\times0.8660=17.32$ cm$^2$。",
-     "textEn": "Let $A$ be the angle between 8 and 5, opposite 7: $\\cos A=\\frac{8^2+5^2-7^2}{2(8)(5)}=\\frac{40}{80}=\\frac12$, so $A=60^\\circ$.\n$\\Delta=\\frac12(8)(5)\\sin60^\\circ=20\\times0.8660=17.32$ cm$^2$."
+     "text": "$8$ 与 $5$ 的夹角设为 $A$（正对 7）：$\\cos A=\\frac{8^2+5^2-7^2}{2(8)(5)}=\\frac{40}{80}=\\frac12$，$A=60^\\circ$。<br>$\\Delta=\\frac12(8)(5)\\sin60^\\circ=20\\times0.8660=17.32$ cm$^2$。",
+     "textEn": "Let $A$ be the angle between 8 and 5, opposite 7: $\\cos A=\\frac{8^2+5^2-7^2}{2(8)(5)}=\\frac{40}{80}=\\frac12$, so $A=60^\\circ$.<br>$\\Delta=\\frac12(8)(5)\\sin60^\\circ=20\\times0.8660=17.32$ cm$^2$."
     },
     {
      "label": "(a) 另解",
@@ -17076,8 +17076,8 @@
     {
      "label": "(b) 续",
      "labelEn": "(b) cont.",
-     "text": "$B=180^\\circ-130^\\circ-25.96^\\circ=24.04^\\circ$。\n$\\Delta=\\frac12(6.0)(10.5)\\sin24.04^\\circ=31.5\\times0.4074=12.83$ cm$^2$。",
-     "textEn": "$B=180^\\circ-130^\\circ-25.96^\\circ=24.04^\\circ$.\n$\\Delta=\\frac12(6.0)(10.5)\\sin24.04^\\circ=31.5\\times0.4074=12.83$ cm$^2$."
+     "text": "$B=180^\\circ-130^\\circ-25.96^\\circ=24.04^\\circ$。<br>$\\Delta=\\frac12(6.0)(10.5)\\sin24.04^\\circ=31.5\\times0.4074=12.83$ cm$^2$。",
+     "textEn": "$B=180^\\circ-130^\\circ-25.96^\\circ=24.04^\\circ$.<br>$\\Delta=\\frac12(6.0)(10.5)\\sin24.04^\\circ=31.5\\times0.4074=12.83$ cm$^2$."
     },
     {
      "label": "备注",
@@ -18955,6 +18955,416 @@
      "labelEn": "Note",
      "text": "$\\sin C=\\frac{\\sqrt3}{2}$ 本来还有 $C=120^\\circ$ 的解，但 $B=45^\\circ$ 已定，$45^\\circ+120^\\circ=165^\\circ$ 虽仍小于 $180^\\circ$，那样 $A=15^\\circ$，$BC=\\frac{4\\sin15^\\circ}{\\sin45^\\circ}=1.46$ 也解得出——不过按图形 $C$ 为锐角，取 $60^\\circ$。另一条路是余弦定理：$BC^2=24+16-2(2\\sqrt6)(4)\\cos75^\\circ=40-9.80=30.2$，$BC=5.46$ ✓。",
      "textEn": "The value $\\sin C=\\frac{\\sqrt3}{2}$ also allows $C=120^\\circ$; with $B=45^\\circ$ that would give $A=15^\\circ$ and $BC=\\frac{4\\sin15^\\circ}{\\sin45^\\circ}=1.46$, which also closes. The figure shows $C$ acute, so take $60^\\circ$. Alternatively the cosine rule gives $BC^2=24+16-2(2\\sqrt6)(4)\\cos75^\\circ=40-9.80=30.2$, i.e. $BC=5.46$ ✓."
+    }
+   ]
+  }
+ ],
+ "11": [
+  {
+   "no": "1.1",
+   "date": "2025-07-09",
+   "page": 1,
+   "file": "2025-07-09-p01-1_1.webp",
+   "nq": "notes/q/ch11/2025-07-09-p01-1_1.webp",
+   "topicZh": "恒等式入门：切化弦与通分三连",
+   "topicEn": "First identities: convert to sine and cosine, then combine",
+   "zh": "证明下列恒等式：<br>(a) $\\dfrac{\\sin\\alpha+\\cot\\alpha}{\\tan\\alpha+\\csc\\alpha}=\\cos\\alpha$；<br>(b) $(\\tan\\alpha+\\cot\\alpha)^{2}=\\sec^{2}\\alpha+\\csc^{2}\\alpha$；<br>(c) $\\sin\\alpha(1+\\tan\\alpha)+\\cos\\alpha(1+\\cot\\alpha)=\\sec\\alpha+\\csc\\alpha$。",
+   "en": "Prove the following identities:<br>(a) $\\dfrac{\\sin\\alpha+\\cot\\alpha}{\\tan\\alpha+\\csc\\alpha}=\\cos\\alpha$;<br>(b) $(\\tan\\alpha+\\cot\\alpha)^{2}=\\sec^{2}\\alpha+\\csc^{2}\\alpha$;<br>(c) $\\sin\\alpha(1+\\tan\\alpha)+\\cos\\alpha(1+\\cot\\alpha)=\\sec\\alpha+\\csc\\alpha$.",
+   "hint": "三小题都是同一套路：把 $\\tan$、$\\cot$、$\\sec$、$\\csc$ 全换成 $\\sin$、$\\cos$，再通分。右边简单就从右边证，左边复杂就在左边通分，最后一步才用 $\\sin^{2}+\\cos^{2}=1$。",
+   "hintEn": "All three follow one routine: convert $\\tan$, $\\cot$, $\\sec$, $\\csc$ into $\\sin$ and $\\cos$, then combine. Start from whichever side is simpler, and only use $\\sin^{2}+\\cos^{2}=1$ at the very end.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "L.H.S. $=\\dfrac{\\sin\\alpha+\\dfrac{\\cos\\alpha}{\\sin\\alpha}}{\\dfrac{\\sin\\alpha}{\\cos\\alpha}+\\dfrac{1}{\\sin\\alpha}}=\\dfrac{\\dfrac{\\sin^{2}\\alpha+\\cos\\alpha}{\\sin\\alpha}}{\\dfrac{\\sin^{2}\\alpha+\\cos\\alpha}{\\cos\\alpha\\sin\\alpha}}$。",
+     "textEn": "L.H.S. $=\\dfrac{\\sin\\alpha+\\dfrac{\\cos\\alpha}{\\sin\\alpha}}{\\dfrac{\\sin\\alpha}{\\cos\\alpha}+\\dfrac{1}{\\sin\\alpha}}=\\dfrac{\\dfrac{\\sin^{2}\\alpha+\\cos\\alpha}{\\sin\\alpha}}{\\dfrac{\\sin^{2}\\alpha+\\cos\\alpha}{\\cos\\alpha\\sin\\alpha}}$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "分子分母有公因式 $\\sin^{2}\\alpha+\\cos\\alpha$，约掉后 $=\\dfrac{\\sin\\alpha}{1}\\times\\dfrac{\\cos\\alpha\\sin\\alpha}{\\sin\\alpha}=\\cos\\alpha$。证毕。",
+     "textEn": "The factor $\\sin^{2}\\alpha+\\cos\\alpha$ cancels, leaving $=\\dfrac{\\sin\\alpha}{1}\\times\\dfrac{\\cos\\alpha\\sin\\alpha}{\\sin\\alpha}=\\cos\\alpha$. QED."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "L.H.S. $=\\tan^{2}\\alpha+2\\tan\\alpha\\cot\\alpha+\\cot^{2}\\alpha$；因 $\\tan\\alpha\\cot\\alpha=1$，得 $\\tan^{2}\\alpha+2+\\cot^{2}\\alpha$。",
+     "textEn": "L.H.S. $=\\tan^{2}\\alpha+2\\tan\\alpha\\cot\\alpha+\\cot^{2}\\alpha$; since $\\tan\\alpha\\cot\\alpha=1$, this is $\\tan^{2}\\alpha+2+\\cot^{2}\\alpha$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "用 $\\tan^{2}\\alpha=\\sec^{2}\\alpha-1$、$\\cot^{2}\\alpha=\\csc^{2}\\alpha-1$：$(\\sec^{2}\\alpha-1)+2+(\\csc^{2}\\alpha-1)=\\sec^{2}\\alpha+\\csc^{2}\\alpha$。证毕。",
+     "textEn": "Using $\\tan^{2}\\alpha=\\sec^{2}\\alpha-1$ and $\\cot^{2}\\alpha=\\csc^{2}\\alpha-1$: $(\\sec^{2}\\alpha-1)+2+(\\csc^{2}\\alpha-1)=\\sec^{2}\\alpha+\\csc^{2}\\alpha$. QED."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "L.H.S. $=\\sin\\alpha+\\dfrac{\\sin^{2}\\alpha}{\\cos\\alpha}+\\cos\\alpha+\\dfrac{\\cos^{2}\\alpha}{\\sin\\alpha}$，通分得到 $\\dfrac{\\cos\\alpha\\sin^{2}\\alpha+\\sin^{3}\\alpha+\\cos^{2}\\alpha\\sin\\alpha+\\cos^{3}\\alpha}{\\cos\\alpha\\sin\\alpha}$。",
+     "textEn": "L.H.S. $=\\sin\\alpha+\\dfrac{\\sin^{2}\\alpha}{\\cos\\alpha}+\\cos\\alpha+\\dfrac{\\cos^{2}\\alpha}{\\sin\\alpha}$, which over a common denominator is $\\dfrac{\\cos\\alpha\\sin^{2}\\alpha+\\sin^{3}\\alpha+\\cos^{2}\\alpha\\sin\\alpha+\\cos^{3}\\alpha}{\\cos\\alpha\\sin\\alpha}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "分子分组提公因式：$\\sin^{2}\\alpha(\\cos\\alpha+\\sin\\alpha)+\\cos^{2}\\alpha(\\sin\\alpha+\\cos\\alpha)=(\\cos\\alpha+\\sin\\alpha)(\\sin^{2}\\alpha+\\cos^{2}\\alpha)=\\cos\\alpha+\\sin\\alpha$。",
+     "textEn": "Group the numerator: $\\sin^{2}\\alpha(\\cos\\alpha+\\sin\\alpha)+\\cos^{2}\\alpha(\\sin\\alpha+\\cos\\alpha)=(\\cos\\alpha+\\sin\\alpha)(\\sin^{2}\\alpha+\\cos^{2}\\alpha)=\\cos\\alpha+\\sin\\alpha$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "故 L.H.S. $=\\dfrac{\\cos\\alpha+\\sin\\alpha}{\\cos\\alpha\\sin\\alpha}=\\dfrac{1}{\\sin\\alpha}+\\dfrac{1}{\\cos\\alpha}=\\csc\\alpha+\\sec\\alpha$。证毕。",
+     "textEn": "Hence L.H.S. $=\\dfrac{\\cos\\alpha+\\sin\\alpha}{\\cos\\alpha\\sin\\alpha}=\\dfrac{1}{\\sin\\alpha}+\\dfrac{1}{\\cos\\alpha}=\\csc\\alpha+\\sec\\alpha$. QED."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "老师在这页右栏写了证明的三条通则：① 选定左边或右边，不要两边一起动；② 全部化为 $\\sin$、$\\cos$；③ 再通分、约分、套公式。(a)、(c) 的转折点都是「分子里恰好出现一个能整体约掉的公因式」，看到 $\\sin^{2}\\alpha+\\cos\\alpha$ 这种式子先别展开。(b) 还有一条更快的路：$\\tan+\\cot=\\dfrac{1}{\\sin\\alpha\\cos\\alpha}$，平方即 $\\dfrac{1}{\\sin^{2}\\alpha\\cos^{2}\\alpha}=\\sec^{2}\\alpha\\csc^{2}\\alpha=\\sec^{2}\\alpha+\\csc^{2}\\alpha$（因 $\\sec^{2}\\alpha\\csc^{2}\\alpha=\\sec^{2}\\alpha+\\csc^{2}\\alpha$），比逐项配 $\\pm1$ 更短。",
+     "textEn": "The right column records the three rules the teacher gave: ① pick one side and stay with it; ② convert everything to $\\sin$ and $\\cos$; ③ then combine, cancel and apply formulas. In (a) and (c) the turning point is a common factor that cancels as a whole — do not expand something like $\\sin^{2}\\alpha+\\cos\\alpha$ too early. For (b) there is a faster route: $\\tan+\\cot=\\dfrac{1}{\\sin\\alpha\\cos\\alpha}$, so squaring gives $\\dfrac{1}{\\sin^{2}\\alpha\\cos^{2}\\alpha}=\\sec^{2}\\alpha\\csc^{2}\\alpha=\\sec^{2}\\alpha+\\csc^{2}\\alpha$, shorter than matching the $\\pm1$ terms one by one."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-07-09",
+   "page": 3,
+   "file": "2025-07-09-p03-1_2.webp",
+   "nq": "notes/q/ch11/2025-07-09-p03-1_2.webp",
+   "topicZh": "已知正弦与象限，求差角的余弦",
+   "topicEn": "The cosine of a difference angle from a sine and a quadrant",
+   "zh": "已知 $\\sin\\alpha=\\dfrac{12}{13}$，且 $\\alpha\\in\\left(\\dfrac{\\pi}{2},\\pi\\right)$，求 $\\cos\\left(\\dfrac{\\pi}{3}-\\alpha\\right)$ 的值。",
+   "en": "Given $\\sin\\alpha=\\dfrac{12}{13}$ with $\\alpha\\in\\left(\\dfrac{\\pi}{2},\\pi\\right)$, find $\\cos\\left(\\dfrac{\\pi}{3}-\\alpha\\right)$.",
+   "hint": "先用 $\\sin^{2}+\\cos^{2}=1$ 求出 $\\cos\\alpha$，象限决定符号（第二象限余弦为负）；再套 $\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B$，其中 $A=\\frac{\\pi}{3}$、$B=\\alpha$ 都是特殊角。",
+   "hintEn": "Use $\\sin^{2}+\\cos^{2}=1$ to get $\\cos\\alpha$, taking the sign from the quadrant (negative in the second quadrant); then apply $\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B$ with $A=\\frac{\\pi}{3}$, $B=\\alpha$ — both special angles.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\alpha$ 在第二象限，$\\cos\\alpha<0$：$\\cos\\alpha=-\\sqrt{1-\\left(\\frac{12}{13}\\right)^{2}}=-\\sqrt{\\frac{25}{169}}=-\\frac{5}{13}$。",
+     "textEn": "$\\alpha$ is in the second quadrant, so $\\cos\\alpha<0$: $\\cos\\alpha=-\\sqrt{1-\\left(\\frac{12}{13}\\right)^{2}}=-\\sqrt{\\frac{25}{169}}=-\\frac{5}{13}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\cos\\left(\\frac{\\pi}{3}-\\alpha\\right)=\\cos\\frac{\\pi}{3}\\cos\\alpha+\\sin\\frac{\\pi}{3}\\sin\\alpha$。",
+     "textEn": "$\\cos\\left(\\frac{\\pi}{3}-\\alpha\\right)=\\cos\\frac{\\pi}{3}\\cos\\alpha+\\sin\\frac{\\pi}{3}\\sin\\alpha$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$=\\dfrac{1}{2}\\left(-\\dfrac{5}{13}\\right)+\\dfrac{\\sqrt3}{2}\\cdot\\dfrac{12}{13}=-\\dfrac{5}{26}+\\dfrac{12\\sqrt3}{26}=\\dfrac{12\\sqrt3-5}{26}$。",
+     "textEn": "$=\\dfrac{1}{2}\\left(-\\dfrac{5}{13}\\right)+\\dfrac{\\sqrt3}{2}\\cdot\\dfrac{12}{13}=-\\dfrac{5}{26}+\\dfrac{12\\sqrt3}{26}=\\dfrac{12\\sqrt3-5}{26}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "数值约 $0.607$（$\\dfrac{12\\sqrt3-5}{26}\\approx\\dfrac{20.785-5}{26}$），正数合理：$\\alpha\\approx112.6^\\circ$，$60^\\circ-\\alpha\\approx-52.6^\\circ$，余弦为正。",
+     "textEn": "Numerically about $0.607$ (since $\\dfrac{12\\sqrt3-5}{26}\\approx\\dfrac{20.785-5}{26}$), and positive is sensible: $\\alpha\\approx112.6^\\circ$, so $60^\\circ-\\alpha\\approx-52.6^\\circ$ has a positive cosine."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右边画了直角三角形，用 $x^{2}=\\sqrt{13^{2}-12^{2}}=\\sqrt{25}$ 取 $x=-5$ 定出横坐标，这就是「先定坐标再读数」的办法，和代数取负号等价。最后一行原稿写成 $\\frac{12\\sqrt3-5}{26}$，与这里一致。",
+     "textEn": "The sketch on the right uses the right triangle with $x^{2}=\\sqrt{13^{2}-12^{2}}=\\sqrt{25}$ and takes $x=-5$ for the horizontal leg — the coordinate version of the sign argument, equivalent to the algebra. The final line in the scan, $\\frac{12\\sqrt3-5}{26}$, matches."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-07-09",
+   "page": 3,
+   "file": "2025-07-09-p03-1_3.webp",
+   "nq": "notes/q/ch11/2025-07-09-p03-1_3.webp",
+   "topicZh": "两个第二象限角：差角的正弦与余弦",
+   "topicEn": "Two second-quadrant angles: sine and cosine of a difference",
+   "zh": "已知 $\\sin\\alpha=\\dfrac{2}{3}$，$\\cos\\beta=-\\dfrac{3}{4}$，且 $\\alpha$、$\\beta$ 都是第二象限角，求 $\\sin(\\alpha-\\beta)$ 与 $\\cos(\\alpha-\\beta)$。",
+   "en": "Given $\\sin\\alpha=\\dfrac{2}{3}$ and $\\cos\\beta=-\\dfrac{3}{4}$, with $\\alpha$ and $\\beta$ both second-quadrant angles, find $\\sin(\\alpha-\\beta)$ and $\\cos(\\alpha-\\beta)$.",
+   "hint": "先各补一个未知量：由 $\\sin\\alpha$ 求 $\\cos\\alpha$、由 $\\cos\\beta$ 求 $\\sin\\beta$，都取第二象限的符号（正弦正、余弦负）。然后套差角公式，注意 $\\sin(\\alpha-\\beta)$ 里是减号对 $\\cos\\alpha\\sin\\beta$。",
+   "hintEn": "Supply the two missing quantities first: $\\cos\\alpha$ from $\\sin\\alpha$ and $\\sin\\beta$ from $\\cos\\beta$, both with second-quadrant signs (sine positive, cosine negative). Then apply the difference formulas — in $\\sin(\\alpha-\\beta)$ the $\\cos\\alpha\\sin\\beta$ term carries a minus sign.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\alpha$ 第二象限：$\\cos\\alpha=-\\sqrt{1-\\frac{4}{9}}=-\\frac{\\sqrt5}{3}$；$\\beta$ 第二象限：$\\sin\\beta=\\sqrt{1-\\frac{9}{16}}=\\frac{\\sqrt7}{4}$。",
+     "textEn": "$\\alpha$ is in the second quadrant: $\\cos\\alpha=-\\sqrt{1-\\frac{4}{9}}=-\\frac{\\sqrt5}{3}$; $\\beta$ is in the second quadrant: $\\sin\\beta=\\sqrt{1-\\frac{9}{16}}=\\frac{\\sqrt7}{4}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta=\\left(\\frac{2}{3}\\right)\\left(-\\frac{3}{4}\\right)-\\left(-\\frac{\\sqrt5}{3}\\right)\\left(\\frac{\\sqrt7}{4}\\right)$。",
+     "textEn": "$\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta=\\left(\\frac{2}{3}\\right)\\left(-\\frac{3}{4}\\right)-\\left(-\\frac{\\sqrt5}{3}\\right)\\left(\\frac{\\sqrt7}{4}\\right)$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$=-\\dfrac{1}{2}+\\dfrac{\\sqrt{35}}{12}=\\dfrac{\\sqrt{35}-6}{12}\\approx-0.007$。",
+     "textEn": "$=-\\dfrac{1}{2}+\\dfrac{\\sqrt{35}}{12}=\\dfrac{\\sqrt{35}-6}{12}\\approx-0.007$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta=\\left(-\\frac{\\sqrt5}{3}\\right)\\left(-\\frac{3}{4}\\right)+\\left(\\frac{2}{3}\\right)\\left(\\frac{\\sqrt7}{4}\\right)=\\dfrac{3\\sqrt5+2\\sqrt7}{12}\\approx0.9999$。",
+     "textEn": "$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta=\\left(-\\frac{\\sqrt5}{3}\\right)\\left(-\\frac{3}{4}\\right)+\\left(\\frac{2}{3}\\right)\\left(\\frac{\\sqrt7}{4}\\right)=\\dfrac{3\\sqrt5+2\\sqrt7}{12}\\approx0.9999$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\cos(\\alpha-\\beta)\\approx1$ 说明 $\\alpha\\approx\\beta$（两角都约 $138.6^\\circ$ 与 $138.6^\\circ$），所以 $\\sin(\\alpha-\\beta)$ 几乎为 0、且为负——这是检验答案的好办法。原稿只算了 $\\sin(\\alpha-\\beta)$ 并写「$\\frac{\\sqrt{35}-6}{12}$」，与这里一致；$\\cos(\\alpha-\\beta)$ 题面也问，已补上。",
+     "textEn": "Since $\\cos(\\alpha-\\beta)\\approx1$ the two angles are nearly equal (each about $138.6^\\circ$), so $\\sin(\\alpha-\\beta)$ should be close to 0 and negative — a good check. The scan computes only $\\sin(\\alpha-\\beta)=\\frac{\\sqrt{35}-6}{12}$, matching; the question also asks for $\\cos(\\alpha-\\beta)$, supplied here."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-07-09",
+   "page": 3,
+   "file": "2025-07-09-p03-1_4.webp",
+   "nq": "notes/q/ch11/2025-07-09-p03-1_4.webp",
+   "topicZh": "只给余弦值：两种象限、两个答案",
+   "topicEn": "Cosine given, quadrant unknown: two cases",
+   "zh": "已知 $\\cos\\alpha=-\\dfrac{5}{12}$，求 $\\cos\\left(\\alpha+\\dfrac{\\pi}{6}\\right)$ 的值。",
+   "en": "Given $\\cos\\alpha=-\\dfrac{5}{12}$, find $\\cos\\left(\\alpha+\\dfrac{\\pi}{6}\\right)$.",
+   "hint": "题面没说 $\\alpha$ 在第几象限，于是 $\\sin\\alpha$ 有两种可能（$\\pm\\frac{\\sqrt{119}}{12}$），必须分「第二象限」与「第三象限」两种情况作答，答案也就有两个。",
+   "hintEn": "The quadrant of $\\alpha$ is not specified, so $\\sin\\alpha=\\pm\\frac{\\sqrt{119}}{12}$ has two possibilities: answer in two cases (second and third quadrant), giving two values.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\sin^{2}\\alpha=1-\\left(\\frac{5}{12}\\right)^{2}=\\frac{119}{144}$，故 $\\sin\\alpha=\\pm\\dfrac{\\sqrt{119}}{12}$。",
+     "textEn": "$\\sin^{2}\\alpha=1-\\left(\\frac{5}{12}\\right)^{2}=\\frac{119}{144}$, so $\\sin\\alpha=\\pm\\dfrac{\\sqrt{119}}{12}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\cos\\left(\\alpha+\\frac{\\pi}{6}\\right)=\\cos\\alpha\\cos\\frac{\\pi}{6}-\\sin\\alpha\\sin\\frac{\\pi}{6}=-\\dfrac{5}{12}\\cdot\\dfrac{\\sqrt3}{2}-\\dfrac{\\sin\\alpha}{2}$。",
+     "textEn": "$\\cos\\left(\\alpha+\\frac{\\pi}{6}\\right)=\\cos\\alpha\\cos\\frac{\\pi}{6}-\\sin\\alpha\\sin\\frac{\\pi}{6}=-\\dfrac{5}{12}\\cdot\\dfrac{\\sqrt3}{2}-\\dfrac{\\sin\\alpha}{2}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "若 $\\alpha$ 在第二象限（$\\sin\\alpha>0$）：$-\\dfrac{5\\sqrt3}{24}-\\dfrac{\\sqrt{119}}{24}=-\\dfrac{5\\sqrt3+\\sqrt{119}}{24}\\approx-0.815$。",
+     "textEn": "If $\\alpha$ is in the second quadrant ($\\sin\\alpha>0$): $-\\dfrac{5\\sqrt3}{24}-\\dfrac{\\sqrt{119}}{24}=-\\dfrac{5\\sqrt3+\\sqrt{119}}{24}\\approx-0.815$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "若 $\\alpha$ 在第三象限（$\\sin\\alpha<0$）：$-\\dfrac{5\\sqrt3}{24}+\\dfrac{\\sqrt{119}}{24}=\\dfrac{\\sqrt{119}-5\\sqrt3}{24}\\approx-0.094$。",
+     "textEn": "If $\\alpha$ is in the third quadrant ($\\sin\\alpha<0$): $-\\dfrac{5\\sqrt3}{24}+\\dfrac{\\sqrt{119}}{24}=\\dfrac{\\sqrt{119}-5\\sqrt3}{24}\\approx-0.094$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿分左右两栏各画一个直角三角形（第二、第三象限），思路相同。$\\cos\\alpha=-\\frac{5}{12}$ 接近 $-0.42$，对应 $\\alpha\\approx114.6^\\circ$ 或 $245.4^\\circ$；两种情形下的余弦都落在 $-0.82$ 与 $-0.09$ 之间，量级合理。若题目另有条件（如图形位置）只取一个答案即可。",
+     "textEn": "The scan works the two cases side by side with a right triangle in each. Here $\\cos\\alpha=-\\frac{5}{12}\\approx-0.42$, i.e. $\\alpha\\approx114.6^\\circ$ or $245.4^\\circ$; both resulting cosines ($-0.82$ and $-0.09$) are plausible. If the question supplies extra information (e.g. a figure), keep only the matching case."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-07-09",
+   "page": 4,
+   "file": "2025-07-09-p04-1_5.webp",
+   "nq": "notes/q/ch11/2025-07-09-p04-1_5.webp",
+   "topicZh": "辅助角公式：从右边合成回左边",
+   "topicEn": "Auxiliary-angle identities: start from the compact side",
+   "zh": "证明下列恒等式：<br>(a) $\\dfrac{\\sqrt3}{2}\\sin\\alpha-\\dfrac{1}{2}\\cos\\alpha=\\sin\\left(\\alpha-\\dfrac{\\pi}{6}\\right)$；<br>(b) $\\cos\\alpha-\\sin\\alpha=\\sqrt2\\cos\\left(45^\\circ+\\alpha\\right)$；<br>(c) $\\dfrac{\\cos2A}{\\sec A}-\\dfrac{\\sin2A}{\\csc A}=\\cos3A$。",
+   "en": "Prove the following identities:<br>(a) $\\dfrac{\\sqrt3}{2}\\sin\\alpha-\\dfrac{1}{2}\\cos\\alpha=\\sin\\left(\\alpha-\\dfrac{\\pi}{6}\\right)$;<br>(b) $\\cos\\alpha-\\sin\\alpha=\\sqrt2\\cos\\left(45^\\circ+\\alpha\\right)$;<br>(c) $\\dfrac{\\cos2A}{\\sec A}-\\dfrac{\\sin2A}{\\csc A}=\\cos3A$.",
+   "hint": "(a)(b) 都从右边展开——右边是「一个角」的展开式，展开后自然吐出左边的两个系数 $(\\frac{\\sqrt3}{2},\\frac12)$ 与 $(\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2})$。(c) 先把 $\\sec$、$\\csc$ 翻上去变成 $\\cos2A\\cos A-\\sin2A\\sin A$，正是 $\\cos$ 的和角。",
+   "hintEn": "(a) and (b) both expand the right side: it is a single-angle expansion whose coefficients are exactly $(\\frac{\\sqrt3}{2},\\frac12)$ and $(\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2})$. In (c) move $\\sec$ and $\\csc$ up to get $\\cos2A\\cos A-\\sin2A\\sin A$, the cosine addition formula.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "R.H.S. $=\\sin\\alpha\\cos\\dfrac{\\pi}{6}-\\cos\\alpha\\sin\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2}\\sin\\alpha-\\dfrac{1}{2}\\cos\\alpha=$ L.H.S.。证毕。",
+     "textEn": "R.H.S. $=\\sin\\alpha\\cos\\dfrac{\\pi}{6}-\\cos\\alpha\\sin\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2}\\sin\\alpha-\\dfrac{1}{2}\\cos\\alpha=$ L.H.S. QED."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "R.H.S. $=\\sqrt2\\left(\\cos45^\\circ\\cos\\alpha-\\sin45^\\circ\\sin\\alpha\\right)=\\sqrt2\\left(\\dfrac{\\sqrt2}{2}\\cos\\alpha-\\dfrac{\\sqrt2}{2}\\sin\\alpha\\right)$。",
+     "textEn": "R.H.S. $=\\sqrt2\\left(\\cos45^\\circ\\cos\\alpha-\\sin45^\\circ\\sin\\alpha\\right)=\\sqrt2\\left(\\dfrac{\\sqrt2}{2}\\cos\\alpha-\\dfrac{\\sqrt2}{2}\\sin\\alpha\\right)$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "因 $\\sqrt2\\cdot\\dfrac{\\sqrt2}{2}=1$，上式 $=\\cos\\alpha-\\sin\\alpha=$ L.H.S.。证毕。",
+     "textEn": "Since $\\sqrt2\\cdot\\dfrac{\\sqrt2}{2}=1$, this is $\\cos\\alpha-\\sin\\alpha=$ L.H.S. QED."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "L.H.S. $=\\dfrac{\\cos2A}{\\frac{1}{\\cos A}}-\\dfrac{\\sin2A}{\\frac{1}{\\sin A}}=\\cos2A\\cos A-\\sin2A\\sin A$。",
+     "textEn": "L.H.S. $=\\dfrac{\\cos2A}{\\frac{1}{\\cos A}}-\\dfrac{\\sin2A}{\\frac{1}{\\sin A}}=\\cos2A\\cos A-\\sin2A\\sin A$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$=\\cos(2A+A)=\\cos3A=$ R.H.S.。证毕。",
+     "textEn": "$=\\cos(2A+A)=\\cos3A=$ R.H.S. QED."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "左边两项的系数写成 $\\frac{\\sqrt3}{2}$、$\\frac12$，正是 $\\cos\\frac{\\pi}{6}$、$\\sin\\frac{\\pi}{6}$——这就是「辅助角」的由来：$a\\sin x+b\\cos x=\\sqrt{a^{2}+b^{2}}\\sin(x+\\varphi)$，其中 $\\cos\\varphi=\\frac{a}{\\sqrt{a^{2}+b^{2}}}$。(b) 也可改写成 $\\sqrt2\\sin(45^\\circ-\\alpha)$，与题目的形式等价（因 $\\cos\\theta=\\sin(90^\\circ-\\theta)$）。",
+     "textEn": "The coefficients $\\frac{\\sqrt3}{2}$ and $\\frac12$ are $\\cos\\frac{\\pi}{6}$ and $\\sin\\frac{\\pi}{6}$ — the origin of the auxiliary angle: $a\\sin x+b\\cos x=\\sqrt{a^{2}+b^{2}}\\sin(x+\\varphi)$ with $\\cos\\varphi=\\frac{a}{\\sqrt{a^{2}+b^{2}}}$. Part (b) can equally be written $\\sqrt2\\sin(45^\\circ-\\alpha)$, since $\\cos\\theta=\\sin(90^\\circ-\\theta)$."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-07-09",
+   "page": 4,
+   "file": "2025-07-09-p04-1_6.webp",
+   "nq": "notes/q/ch11/2025-07-09-p04-1_6.webp",
+   "topicZh": "已知两角的正切与象限，求差角余弦与和角余切",
+   "topicEn": "Difference cosine and sum cotangent from two tangents",
+   "zh": "已知 $\\tan\\alpha=-\\dfrac{4}{3}$，$\\tan\\beta=\\dfrac{8}{15}$，且 $\\alpha$、$\\beta$ 分别是第四与第三象限角，求 $\\cos(\\alpha-\\beta)$ 与 $\\cot(\\alpha+\\beta)$ 的值。",
+   "en": "Given $\\tan\\alpha=-\\dfrac{4}{3}$ and $\\tan\\beta=\\dfrac{8}{15}$, where $\\alpha$ is a fourth-quadrant angle and $\\beta$ a third-quadrant angle, find $\\cos(\\alpha-\\beta)$ and $\\cot(\\alpha+\\beta)$.",
+   "hint": "用「3-4-5」「8-15-17」两组勾股数组配上象限符号，直接读出 $\\sin$、$\\cos$。和角的余切先求和角的正切，再取倒数；注意 $\\tan(\\alpha+\\beta)$ 分母是 $1-\\tan\\alpha\\tan\\beta$，这里 $\\tan\\alpha\\tan\\beta$ 是负的，所以分母在「加」。",
+   "hintEn": "Read $\\sin$ and $\\cos$ off the 3-4-5 and 8-15-17 triangles with quadrant signs. For the sum cotangent, first get $\\tan(\\alpha+\\beta)$ and take the reciprocal; its denominator is $1-\\tan\\alpha\\tan\\beta$, and here $\\tan\\alpha\\tan\\beta$ is negative, so the denominator adds.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\alpha$ 第四象限：$\\sin\\alpha=-\\frac45$，$\\cos\\alpha=\\frac35$；$\\beta$ 第三象限：$\\sin\\beta=-\\frac{8}{17}$，$\\cos\\beta=-\\frac{15}{17}$。",
+     "textEn": "$\\alpha$ in the fourth quadrant: $\\sin\\alpha=-\\frac45$, $\\cos\\alpha=\\frac35$; $\\beta$ in the third quadrant: $\\sin\\beta=-\\frac{8}{17}$, $\\cos\\beta=-\\frac{15}{17}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta=\\left(\\frac35\\right)\\left(-\\frac{15}{17}\\right)+\\left(-\\frac45\\right)\\left(-\\frac{8}{17}\\right)=-\\frac{45}{85}+\\frac{32}{85}=-\\frac{13}{85}$。",
+     "textEn": "$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta=\\left(\\frac35\\right)\\left(-\\frac{15}{17}\\right)+\\left(-\\frac45\\right)\\left(-\\frac{8}{17}\\right)=-\\frac{45}{85}+\\frac{32}{85}=-\\frac{13}{85}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\tan(\\alpha+\\beta)=\\dfrac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}=\\dfrac{-\\frac43+\\frac{8}{15}}{1-\\left(-\\frac43\\right)\\left(\\frac{8}{15}\\right)}=\\dfrac{-\\frac{12}{15}}{1+\\frac{32}{45}}=\\dfrac{-\\frac45}{\\frac{77}{45}}=-\\dfrac{36}{77}$。",
+     "textEn": "$\\tan(\\alpha+\\beta)=\\dfrac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}=\\dfrac{-\\frac43+\\frac{8}{15}}{1-\\left(-\\frac43\\right)\\left(\\frac{8}{15}\\right)}=\\dfrac{-\\frac{12}{15}}{1+\\frac{32}{45}}=\\dfrac{-\\frac45}{\\frac{77}{45}}=-\\dfrac{36}{77}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\cot(\\alpha+\\beta)=\\dfrac{1}{\\tan(\\alpha+\\beta)}=-\\dfrac{77}{36}$。",
+     "textEn": "$\\cot(\\alpha+\\beta)=\\dfrac{1}{\\tan(\\alpha+\\beta)}=-\\dfrac{77}{36}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\tan\\alpha\\tan\\beta=-\\frac{32}{45}<0$ 时 $\\tan(\\alpha+\\beta)$ 的分母 $1-\\tan\\alpha\\tan\\beta>1$，这就是上面第 ③ 步「$1+\\frac{32}{45}$」的来历——符号一错，答案立刻翻。校验：$\\alpha\\approx306.87^\\circ$、$\\beta\\approx208.07^\\circ$，差 $-98.8^\\circ$ 的余弦约为 $-0.153$，与 $-\\frac{13}{85}\\approx-0.153$ 相符。",
+     "textEn": "Because $\\tan\\alpha\\tan\\beta=-\\frac{32}{45}<0$, the denominator $1-\\tan\\alpha\\tan\\beta>1$, which is where $1+\\frac{32}{45}$ in step ③ comes from; a sign slip changes the answer at once. Check: $\\alpha\\approx306.87^\\circ$, $\\beta\\approx208.07^\\circ$, and the cosine of $-98.8^\\circ$ is about $-0.153$, matching $-\\frac{13}{85}\\approx-0.153$."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-07-09",
+   "page": 5,
+   "file": "2025-07-09-p05-1_7.webp",
+   "nq": "notes/q/ch11/2025-07-09-p05-1_7.webp",
+   "topicZh": "正切的和差：三个推导方向",
+   "topicEn": "Tangent sum and difference: three ways round",
+   "zh": "证明下列恒等式：<br>(a) $\\dfrac{\\tan x+\\tan y}{\\tan x-\\tan y}=\\dfrac{\\sin(x+y)}{\\sin(x-y)}$；<br>(b) $\\dfrac{\\sin(x+y)}{\\cos x\\cos y}=\\tan x+\\tan y$；<br>(c) $1+\\tan2\\alpha\\tan\\alpha=\\sec2\\alpha$。",
+   "en": "Prove the following identities:<br>(a) $\\dfrac{\\tan x+\\tan y}{\\tan x-\\tan y}=\\dfrac{\\sin(x+y)}{\\sin(x-y)}$;<br>(b) $\\dfrac{\\sin(x+y)}{\\cos x\\cos y}=\\tan x+\\tan y$;<br>(c) $1+\\tan2\\alpha\\tan\\alpha=\\sec2\\alpha$.",
+   "hint": "(a)(b) 都对右边动刀：$\\tan$ 化 $\\frac{\\sin}{\\cos}$ 后上下同乘 $\\cos x\\cos y$，分子的 $\\sin\\cos+\\cos\\sin$ 立刻合成 $\\sin(x+y)$。(c) 左边通分，分子凑成 $\\cos(2\\alpha-\\alpha)$。",
+   "hintEn": "For (a) and (b) work on the right: turn $\\tan$ into $\\frac{\\sin}{\\cos}$ and multiply top and bottom by $\\cos x\\cos y$; the numerator $\\sin\\cos+\\cos\\sin$ collapses to $\\sin(x+y)$. In (c) combine the left over one denominator so the numerator becomes $\\cos(2\\alpha-\\alpha)$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "R.H.S. $=\\dfrac{\\sin x\\cos y+\\cos x\\sin y}{\\sin x\\cos y-\\cos x\\sin y}$；上下同除 $\\cos x\\cos y$。",
+     "textEn": "R.H.S. $=\\dfrac{\\sin x\\cos y+\\cos x\\sin y}{\\sin x\\cos y-\\cos x\\sin y}$; divide top and bottom by $\\cos x\\cos y$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$=\\dfrac{\\frac{\\sin x}{\\cos x}+\\frac{\\sin y}{\\cos y}}{\\frac{\\sin x}{\\cos x}-\\frac{\\sin y}{\\cos y}}=\\dfrac{\\tan x+\\tan y}{\\tan x-\\tan y}=$ L.H.S.。证毕。",
+     "textEn": "$=\\dfrac{\\frac{\\sin x}{\\cos x}+\\frac{\\sin y}{\\cos y}}{\\frac{\\sin x}{\\cos x}-\\frac{\\sin y}{\\cos y}}=\\dfrac{\\tan x+\\tan y}{\\tan x-\\tan y}=$ L.H.S. QED."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "R.H.S. $=\\dfrac{\\sin x}{\\cos x}+\\dfrac{\\sin y}{\\cos y}=\\dfrac{\\sin x\\cos y+\\cos x\\sin y}{\\cos x\\cos y}=\\dfrac{\\sin(x+y)}{\\cos x\\cos y}=$ L.H.S.。证毕。",
+     "textEn": "R.H.S. $=\\dfrac{\\sin x}{\\cos x}+\\dfrac{\\sin y}{\\cos y}=\\dfrac{\\sin x\\cos y+\\cos x\\sin y}{\\cos x\\cos y}=\\dfrac{\\sin(x+y)}{\\cos x\\cos y}=$ L.H.S. QED."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "L.H.S. $=1+\\dfrac{\\sin2\\alpha}{\\cos2\\alpha}\\cdot\\dfrac{\\sin\\alpha}{\\cos\\alpha}=\\dfrac{\\cos2\\alpha\\cos\\alpha+\\sin2\\alpha\\sin\\alpha}{\\cos2\\alpha\\cos\\alpha}$。",
+     "textEn": "L.H.S. $=1+\\dfrac{\\sin2\\alpha}{\\cos2\\alpha}\\cdot\\dfrac{\\sin\\alpha}{\\cos\\alpha}=\\dfrac{\\cos2\\alpha\\cos\\alpha+\\sin2\\alpha\\sin\\alpha}{\\cos2\\alpha\\cos\\alpha}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "分子 $=\\cos(2\\alpha-\\alpha)=\\cos\\alpha$，故 L.H.S. $=\\dfrac{\\cos\\alpha}{\\cos2\\alpha\\cos\\alpha}=\\dfrac{1}{\\cos2\\alpha}=\\sec2\\alpha$。证毕。",
+     "textEn": "The numerator is $\\cos(2\\alpha-\\alpha)=\\cos\\alpha$, so L.H.S. $=\\dfrac{\\cos\\alpha}{\\cos2\\alpha\\cos\\alpha}=\\dfrac{1}{\\cos2\\alpha}=\\sec2\\alpha$. QED."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(c) 其实就是 $\\tan$ 差角公式的变形：$\\tan(2\\alpha-\\alpha)=\\dfrac{\\tan2\\alpha-\\tan\\alpha}{1+\\tan2\\alpha\\tan\\alpha}$，左边 $\\tan\\alpha=\\dfrac{\\tan2\\alpha-\\tan\\alpha}{1+\\tan2\\alpha\\tan\\alpha}$ 反解出 $1+\\tan2\\alpha\\tan\\alpha=\\dfrac{\\tan2\\alpha-\\tan\\alpha}{\\tan\\alpha}=\\sec2\\alpha$。原稿在 (c) 旁画了个圈写 $\\frac{1}{\\cos2\\alpha}$，说明老师也是这样「先看目标再倒推」。",
+     "textEn": "(c) is the tangent difference formula rearranged: with $\\tan(2\\alpha-\\alpha)=\\dfrac{\\tan2\\alpha-\\tan\\alpha}{1+\\tan2\\alpha\\tan\\alpha}$ and the left side equal to $\\tan\\alpha$, solving gives $1+\\tan2\\alpha\\tan\\alpha=\\dfrac{\\tan2\\alpha-\\tan\\alpha}{\\tan\\alpha}=\\sec2\\alpha$. The circled $\\frac{1}{\\cos2\\alpha}$ in the scan shows the teacher working backwards from the target."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-07-09",
+   "page": 6,
+   "file": "2025-07-09-p06-1_8.webp",
+   "nq": "notes/q/ch11/2025-07-09-p06-1_8.webp",
+   "topicZh": "二倍角三连：恒等于常数、互化、通分",
+   "topicEn": "Double-angle trio: a constant, a conversion, a combination",
+   "zh": "证明下列恒等式：<br>(a) $1+2\\cos^{2}\\alpha-\\cos2\\alpha=2$；<br>(b) $\\tan\\alpha-\\cot\\alpha=-2\\cot2\\alpha$；<br>(c) $\\cos2A=\\dfrac{1-\\tan^{2}A}{1+\\tan^{2}A}$；<br>(e) $\\dfrac{\\sin\\alpha}{\\cos\\alpha-\\sin\\alpha}+\\dfrac{\\cos\\alpha}{\\cos\\alpha+\\sin\\alpha}=\\sec2\\alpha$。",
+   "en": "Prove the following identities:<br>(a) $1+2\\cos^{2}\\alpha-\\cos2\\alpha=2$;<br>(b) $\\tan\\alpha-\\cot\\alpha=-2\\cot2\\alpha$;<br>(c) $\\cos2A=\\dfrac{1-\\tan^{2}A}{1+\\tan^{2}A}$;<br>(e) $\\dfrac{\\sin\\alpha}{\\cos\\alpha-\\sin\\alpha}+\\dfrac{\\cos\\alpha}{\\cos\\alpha+\\sin\\alpha}=\\sec2\\alpha$.",
+   "hint": "(a) 直接把 $\\cos2\\alpha$ 展开成 $2\\cos^{2}\\alpha-1$，$\\cos^{2}$ 项互相抵消。(b) 从右边出发，用 $\\cot2\\alpha=\\frac{1}{\\tan2\\alpha}$ 与二倍角正切公式。(c) 左边用 $\\cos2A=\\cos^{2}A-\\sin^{2}A$，上下同除 $\\cos^{2}A$。(e) 左边通分，分母是平方差 $\\cos^{2}\\alpha-\\sin^{2}\\alpha=\\cos2\\alpha$。",
+   "hintEn": "In (a) expand $\\cos2\\alpha=2\\cos^{2}\\alpha-1$ so the $\\cos^{2}$ terms cancel. In (b) start from the right with $\\cot2\\alpha=\\frac{1}{\\tan2\\alpha}$ and the double-angle tangent formula. In (c) write $\\cos2A=\\cos^{2}A-\\sin^{2}A$ and divide top and bottom by $\\cos^{2}A$. In (e) combine the left; the denominator is the difference of squares $\\cos^{2}\\alpha-\\sin^{2}\\alpha=\\cos2\\alpha$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "L.H.S. $=1+2\\cos^{2}\\alpha-(2\\cos^{2}\\alpha-1)=1+2\\cos^{2}\\alpha-2\\cos^{2}\\alpha+1=2$。证毕。",
+     "textEn": "L.H.S. $=1+2\\cos^{2}\\alpha-(2\\cos^{2}\\alpha-1)=1+2\\cos^{2}\\alpha-2\\cos^{2}\\alpha+1=2$. QED."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "R.H.S. $=-\\dfrac{2}{\\tan2\\alpha}=-\\dfrac{2}{\\dfrac{2\\tan\\alpha}{1-\\tan^{2}\\alpha}}=-\\dfrac{1-\\tan^{2}\\alpha}{\\tan\\alpha}$。",
+     "textEn": "R.H.S. $=-\\dfrac{2}{\\tan2\\alpha}=-\\dfrac{2}{\\dfrac{2\\tan\\alpha}{1-\\tan^{2}\\alpha}}=-\\dfrac{1-\\tan^{2}\\alpha}{\\tan\\alpha}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$=\\dfrac{\\tan^{2}\\alpha-1}{\\tan\\alpha}=\\tan\\alpha-\\dfrac{1}{\\tan\\alpha}=\\tan\\alpha-\\cot\\alpha=$ L.H.S.。证毕。",
+     "textEn": "$=\\dfrac{\\tan^{2}\\alpha-1}{\\tan\\alpha}=\\tan\\alpha-\\dfrac{1}{\\tan\\alpha}=\\tan\\alpha-\\cot\\alpha=$ L.H.S. QED."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "L.H.S. $=\\dfrac{\\cos^{2}A-\\sin^{2}A}{1}=\\dfrac{\\cos^{2}A-\\sin^{2}A}{\\sin^{2}A+\\cos^{2}A}$（把分母的 1 写成 $\\sin^{2}A+\\cos^{2}A$）。",
+     "textEn": "L.H.S. $=\\dfrac{\\cos^{2}A-\\sin^{2}A}{1}=\\dfrac{\\cos^{2}A-\\sin^{2}A}{\\sin^{2}A+\\cos^{2}A}$ (writing the 1 as $\\sin^{2}A+\\cos^{2}A$)."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "上下同除 $\\cos^{2}A$：$=\\dfrac{1-\\tan^{2}A}{\\tan^{2}A+1}=\\dfrac{1-\\tan^{2}A}{1+\\tan^{2}A}=$ R.H.S.。证毕。",
+     "textEn": "Divide top and bottom by $\\cos^{2}A$: $=\\dfrac{1-\\tan^{2}A}{\\tan^{2}A+1}=\\dfrac{1-\\tan^{2}A}{1+\\tan^{2}A}=$ R.H.S. QED."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "通分：L.H.S. $=\\dfrac{\\sin\\alpha(\\cos\\alpha+\\sin\\alpha)+\\cos\\alpha(\\cos\\alpha-\\sin\\alpha)}{(\\cos\\alpha-\\sin\\alpha)(\\cos\\alpha+\\sin\\alpha)}$。",
+     "textEn": "Common denominator: L.H.S. $=\\dfrac{\\sin\\alpha(\\cos\\alpha+\\sin\\alpha)+\\cos\\alpha(\\cos\\alpha-\\sin\\alpha)}{(\\cos\\alpha-\\sin\\alpha)(\\cos\\alpha+\\sin\\alpha)}$."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "分子 $=\\sin\\alpha\\cos\\alpha+\\sin^{2}\\alpha+\\cos^{2}\\alpha-\\sin\\alpha\\cos\\alpha=1$；分母 $=\\cos^{2}\\alpha-\\sin^{2}\\alpha=\\cos2\\alpha$。故 L.H.S. $=\\dfrac{1}{\\cos2\\alpha}=\\sec2\\alpha$。证毕。",
+     "textEn": "Numerator $=\\sin\\alpha\\cos\\alpha+\\sin^{2}\\alpha+\\cos^{2}\\alpha-\\sin\\alpha\\cos\\alpha=1$; denominator $=\\cos^{2}\\alpha-\\sin^{2}\\alpha=\\cos2\\alpha$. Hence L.H.S. $=\\dfrac{1}{\\cos2\\alpha}=\\sec2\\alpha$. QED."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿这里跳过了 (d)，直接写 (e)，并在旁边批了「合！！」——意思是这题的关键就是把两项当成分母互为共轭的分式通分。(d) 大概率在下一页或漏抄，本卡按原稿只收 a、b、c、e。若以后翻到 (d) 可另开一卡。",
+     "textEn": "The scan skips (d) and jumps to (e), scribbling \"combine!!\" beside it — the whole point is that the two denominators are conjugates. Part (d) is presumably on the next page or was missed; this card keeps a, b, c, e as written."
     }
    ]
   }
