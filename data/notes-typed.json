@@ -20696,8 +20696,8 @@
    "nq": "notes/q/ch12/2025-09-03-p01-1_1.webp",
    "topicZh": "指数运算律：同底相加，系数相乘",
    "topicEn": "Index laws: add exponents on one base, multiply the coefficients",
-   "zh": "(a) 化简 $5a^{-2}b^{-3}\\div5^{-1}a^{2}b^{3}\\times5^{-2}ab^{4}c$；<br>(b) 化简 $4x^{\\frac14}\\left(-3x^{\\frac14}y^{-\\frac13}\\right)\\div\\left(-6x^{-\\frac12}y^{\\frac23}\\right)$；<br>(c) 化简 $\\dfrac{\\sqrt[4]{4}\\cdot\\sqrt8\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}}{\\sqrt[3]{\\sqrt2}}$；<br>(d) 化简 $\\sqrt[3]{a}\\cdot\\sqrt{\\sqrt[3]{a}}\\cdot\\sqrt[4]{a\\sqrt[3]{a}}\\cdot\\sqrt[3]{a^{2}\\sqrt a}$。",
-   "en": "(a) Simplify $5a^{-2}b^{-3}\\div5^{-1}a^{2}b^{3}\\times5^{-2}ab^{4}c$;<br>(b) simplify $4x^{\\frac14}\\left(-3x^{\\frac14}y^{-\\frac13}\\right)\\div\\left(-6x^{-\\frac12}y^{\\frac23}\\right)$;<br>(c) simplify $\\dfrac{\\sqrt[4]{4}\\cdot\\sqrt8\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}}{\\sqrt[3]{\\sqrt2}}$;<br>(d) simplify $\\sqrt[3]{a}\\cdot\\sqrt{\\sqrt[3]{a}}\\cdot\\sqrt[4]{a\\sqrt[3]{a}}\\cdot\\sqrt[3]{a^{2}\\sqrt a}$.",
+   "zh": "(a) 化简 $5a^{-2}b^{-3}\\div5^{-1}a^{2}b^{3}\\times5^{-2}ab^{4}c$；<br>(b) 化简 $4x^{\\frac14}\\left(-3x^{\\frac14}y^{-\\frac13}\\right)\\div\\left(-6x^{-\\frac12}y^{\\frac23}\\right)$；<br>(c) 化简 $\\dfrac{\\sqrt[5]{4}\\cdot\\sqrt8\\left(\\sqrt[3]{\\sqrt[5]{4}}\\right)^{2}}{\\sqrt[3]{\\sqrt2}}$；<br>(d) 化简 $\\sqrt[3]{a}\\cdot\\sqrt{\\sqrt[3]{a}}\\cdot\\sqrt[4]{a\\sqrt[3]{a}}\\cdot\\sqrt[3]{a^{2}\\sqrt a}$。",
+   "en": "(a) Simplify $5a^{-2}b^{-3}\\div5^{-1}a^{2}b^{3}\\times5^{-2}ab^{4}c$;<br>(b) simplify $4x^{\\frac14}\\left(-3x^{\\frac14}y^{-\\frac13}\\right)\\div\\left(-6x^{-\\frac12}y^{\\frac23}\\right)$;<br>(c) simplify $\\dfrac{\\sqrt[5]{4}\\cdot\\sqrt8\\left(\\sqrt[3]{\\sqrt[5]{4}}\\right)^{2}}{\\sqrt[3]{\\sqrt2}}$;<br>(d) simplify $\\sqrt[3]{a}\\cdot\\sqrt{\\sqrt[3]{a}}\\cdot\\sqrt[4]{a\\sqrt[3]{a}}\\cdot\\sqrt[3]{a^{2}\\sqrt a}$.",
    "hint": "三条口诀够用：同底相乘指数相加、相除指数相减；系数与系数单独算。(b) 先把除法翻成乘倒数，一次把 $x$、$y$ 的指数各算清。(c)(d) 全部化成 2 的幂或 $a$ 的分数幂再合并。",
    "hintEn": "Three rules suffice: same base multiplied adds exponents, divided subtracts; coefficients are handled separately. For (b) turn the division into a reciprocal product and settle the $x$ and $y$ exponents at once. For (c) and (d) convert everything to powers of 2 or fractional powers of $a$.",
    "sol": [
@@ -20728,20 +20728,20 @@
     {
      "label": "(c)1",
      "labelEn": "(c)1",
-     "text": "全部化成 2 的幂：$\\sqrt[4]{4}=2^{\\frac12}$，$\\sqrt8=2^{\\frac32}$，$\\sqrt[3]{\\sqrt[4]{4}}=\\left(2^{\\frac12}\\right)^{\\frac13}=2^{\\frac16}$，故 $\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}=2^{\\frac13}$；分母 $\\sqrt[3]{\\sqrt2}=2^{\\frac16}$。",
-     "textEn": "Convert to powers of 2: $\\sqrt[4]{4}=2^{\\frac12}$, $\\sqrt8=2^{\\frac32}$, $\\sqrt[3]{\\sqrt[4]{4}}=2^{\\frac16}$ so $\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}=2^{\\frac13}$; the denominator is $\\sqrt[3]{\\sqrt2}=2^{\\frac16}$."
+     "text": "全部化成 2 的幂：$\\sqrt[5]{4}=\\sqrt[5]{2^{2}}=2^{\\frac25}$，$\\sqrt8=2^{\\frac32}$，$\\sqrt[3]{\\sqrt[5]{4}}=\\left(2^{\\frac25}\\right)^{\\frac13}=2^{\\frac{2}{15}}$，故 $\\left(\\sqrt[3]{\\sqrt[5]{4}}\\right)^{2}=2^{\\frac{4}{15}}$；分母 $\\sqrt[3]{\\sqrt2}=2^{\\frac16}$。",
+     "textEn": "Write everything as powers of 2: $\\sqrt[5]{4}=\\sqrt[5]{2^{2}}=2^{\\frac25}$, $\\sqrt8=2^{\\frac32}$, $\\sqrt[3]{\\sqrt[5]{4}}=\\left(2^{\\frac25}\\right)^{\\frac13}=2^{\\frac{2}{15}}$, so $\\left(\\sqrt[3]{\\sqrt[5]{4}}\\right)^{2}=2^{\\frac{4}{15}}$; the denominator is $\\sqrt[3]{\\sqrt2}=2^{\\frac16}$."
     },
     {
      "label": "(c)2",
      "labelEn": "(c)2",
-     "text": "指数合并：$\\dfrac12+\\dfrac32+\\dfrac13-\\dfrac16=\\dfrac{13}{6}$，故原式 $=2^{\\frac{13}{6}}=4\\sqrt[6]{2}\\approx4.49$。",
-     "textEn": "Add the exponents: $\\dfrac12+\\dfrac32+\\dfrac13-\\dfrac16=\\dfrac{13}{6}$, so the expression is $2^{\\frac{13}{6}}=4\\sqrt[6]{2}\\approx4.49$."
+     "text": "指数合并：$\\dfrac25+\\dfrac32+\\dfrac{4}{15}-\\dfrac16=\\dfrac{12+45+8-5}{30}=\\dfrac{60}{30}=2$，故原式 $=2^{2}=4$。",
+     "textEn": "Add the exponents: $\\dfrac25+\\dfrac32+\\dfrac{4}{15}-\\dfrac16=\\dfrac{12+45+8-5}{30}=\\dfrac{60}{30}=2$, so the expression equals $2^{2}=4$."
     },
     {
      "label": "(c)备注",
      "labelEn": "(c)Note",
-     "text": "原稿这一题得 $4$：图上中间一行把第三因子记成 $2^{\\frac16}$（没有平方），于是指数和为 $2$。若题面确实是 $\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}$，就应是 $2^{\\frac{13}{6}}$；两者只差一个 $2^{\\frac16}$ 因子，属于「平方是否漏算」，不是方法错。",
-     "textEn": "The scan answers 4: its middle line records the third factor as $2^{\\frac16}$ without squaring, making the total exponent 2. If the printed question really has the square, the answer is $2^{\\frac{13}{6}}$; the two differ by exactly one factor $2^{\\frac16}$ — a dropped square, not a wrong method."
+     "text": "容易读错的是首项：它是**五次**根号 $\\sqrt[5]{4}=2^{\\frac25}$，不是四次；第三项是三次根号套五次根号，指数先乘再平方，得 $\\frac{2}{5}\\times\\frac13\\times2=\\frac{4}{15}$。若误当四次根号，指数会多出 $\\frac{1}{10}$，答案就变成 $4\\sqrt[6]{2}\\approx4.49$。原稿右边顺手列了 $2,4,8,16,32,64\\ldots$、$3,9,27,81,243$、$5,25,125,625$ 并把 $\\sqrt2=2^{\\frac12}$ 标出来，正是提醒按「几次根号」取指数。",
+     "textEn": "The easy slip is the first factor: it is a **fifth** root $\\sqrt[5]{4}=2^{\\frac25}$, not a fourth root; the third factor is a cube root of a fifth root, so the exponent is multiplied and then doubled, giving $\\frac{2}{5}\\times\\frac13\\times2=\\frac{4}{15}$. Mistaking it for a fourth root adds $\\frac{1}{10}$ to the exponent and the answer would become $4\\sqrt[6]{2}\\approx4.49$. The column on the right lists $2,4,8,16,32,64\\ldots$, $3,9,27,81,243$ and $5,25,125,625$ and marks $\\sqrt2=2^{\\frac12}$ — a reminder to read the index of each radical carefully."
     },
     {
      "label": "(d)1",
@@ -21161,34 +21161,34 @@
    "nq": "notes/q/ch12/2025-09-10-p01-2_1.webp",
    "topicZh": "同底合并后再用 $\\log_{2}5\\cdot\\log_{5}2=1$",
    "topicEn": "Merge on one base, then use $\\log_{2}5\\cdot\\log_{5}2=1$",
-   "zh": "化简 $\\left(\\log_{2}5+\\log_{4}\\dfrac13\\right)\\left(\\log_{3}2+\\log_{25}\\dfrac12\\right)$。",
-   "en": "Simplify $\\left(\\log_{2}5+\\log_{4}\\dfrac13\\right)\\left(\\log_{3}2+\\log_{25}\\dfrac12\\right)$.",
-   "hint": "先把两个「$4$ 底」和「$25$ 底」都降成 $2$ 底、$5$ 底的一半指数，括号内就能并成一条对数；最后只剩 $\\log_{2}5$ 与 $\\log_{5}2$ 这对倒数相乘。",
-   "hintEn": "Halve the exponents to turn base 4 into base 2 and base 25 into base 5, merge each bracket into a single log, and finish with the reciprocal pair $\\log_{2}5\\cdot\\log_{5}2$.",
+   "zh": "化简 $\\left(\\log_{2}5+\\log_{4}\\dfrac15\\right)\\left(\\log_{5}2+\\log_{25}\\dfrac12\\right)$。",
+   "en": "Simplify $\\left(\\log_{2}5+\\log_{4}\\dfrac15\\right)\\left(\\log_{5}2+\\log_{25}\\dfrac12\\right)$.",
+   "hint": "两个括号里都是一对「同底倒挂」：$\\log_{4}\\dfrac15=\\dfrac12\\log_{2}\\dfrac15=-\\dfrac12\\log_{2}5$，所以第一个括号只剩一半 $\\dfrac12\\log_{2}5$；同理 $\\log_{25}\\dfrac12=-\\dfrac12\\log_{5}2$，第二个括号是 $\\dfrac12\\log_{5}2$。两个 $\\dfrac12$ 相乘得 $\\dfrac14$，剩下 $\\log_{2}5\\cdot\\log_{5}2=1$。也可以像原稿那样把括号并成 $\\log_{2}\\sqrt5$ 与 $\\log_{5}\\sqrt2$ 再收尾。",
+   "hintEn": "Each bracket holds a pair of “same base, upside down” terms: $\\log_{4}\\dfrac15=\\dfrac12\\log_{2}\\dfrac15=-\\dfrac12\\log_{2}5$, so the first bracket is just half of $\\log_{2}5$; likewise $\\log_{25}\\dfrac12=-\\dfrac12\\log_{5}2$ leaves $\\dfrac12\\log_{5}2$ in the second bracket. The two halves multiply to $\\dfrac14$, and $\\log_{2}5\\cdot\\log_{5}2=1$ finishes it. One may also merge each bracket into $\\log_{2}\\sqrt5$ and $\\log_{5}\\sqrt2$ as the manuscript does.",
    "sol": [
     {
      "label": "1",
      "labelEn": "1",
-     "text": "$\\log_{4}\\dfrac13=\\dfrac12\\log_{2}\\dfrac13=-\\dfrac12\\log_{2}3$，$\\log_{25}\\dfrac12=\\dfrac12\\log_{5}\\dfrac12=-\\dfrac12\\log_{5}2$。",
-     "textEn": "$\\log_{4}\\dfrac13=\\dfrac12\\log_{2}\\dfrac13=-\\dfrac12\\log_{2}3$ and $\\log_{25}\\dfrac12=\\dfrac12\\log_{5}\\dfrac12=-\\dfrac12\\log_{5}2$."
+     "text": "化半指数：$\\log_{4}\\dfrac15=\\dfrac12\\log_{2}\\dfrac15=-\\dfrac12\\log_{2}5$，$\\log_{25}\\dfrac12=\\dfrac12\\log_{5}\\dfrac12=-\\dfrac12\\log_{5}2$。",
+     "textEn": "Halve the exponents: $\\log_{4}\\dfrac15=\\dfrac12\\log_{2}\\dfrac15=-\\dfrac12\\log_{2}5$ and $\\log_{25}\\dfrac12=\\dfrac12\\log_{5}\\dfrac12=-\\dfrac12\\log_{5}2$."
     },
     {
      "label": "2",
      "labelEn": "2",
-     "text": "若题面的真数分别是 $\\dfrac15$ 与底 $5$（即 $\\left(\\log_{2}5+\\log_{4}\\dfrac15\\right)\\left(\\log_{5}2+\\log_{25}\\dfrac12\\right)$），则两括号各为 $\\dfrac12\\log_{2}5$ 与 $\\dfrac12\\log_{5}2$，乘积 $=\\dfrac14\\log_{2}5\\cdot\\log_{5}2=\\dfrac14$——与原稿答案一致。",
-     "textEn": "If the arguments are $\\dfrac15$ and the base is 5, i.e. $\\left(\\log_{2}5+\\log_{4}\\dfrac15\\right)\\left(\\log_{5}2+\\log_{25}\\dfrac12\\right)$, the brackets become $\\dfrac12\\log_{2}5$ and $\\dfrac12\\log_{5}2$, whose product is $\\dfrac14\\log_{2}5\\cdot\\log_{5}2=\\dfrac14$ — matching the scan."
+     "text": "两个括号各自合并：$\\log_{2}5-\\dfrac12\\log_{2}5=\\dfrac12\\log_{2}5$，$\\log_{5}2-\\dfrac12\\log_{5}2=\\dfrac12\\log_{5}2$。",
+     "textEn": "Combine each bracket: $\\log_{2}5-\\dfrac12\\log_{2}5=\\dfrac12\\log_{2}5$ and $\\log_{5}2-\\dfrac12\\log_{5}2=\\dfrac12\\log_{5}2$."
     },
     {
      "label": "3",
      "labelEn": "3",
-     "text": "但按题面印的 $\\dfrac13$ 与 $\\dfrac12$ 算，设 $u=\\log_{3}5$，乘积 $=u+\\dfrac{1}{4u}-1$（$u\\approx1.4650$ 时约 $0.636$），随 $u$ 变化，不是定值 $\\dfrac14$。",
-     "textEn": "With the printed arguments $\\dfrac13$ and $\\dfrac12$, writing $u=\\log_{3}5$ gives the product $u+\\dfrac{1}{4u}-1$ (about $0.636$ when $u\\approx1.4650$), which varies with $u$ — not the constant $\\dfrac14$."
+     "text": "相乘：$\\dfrac12\\log_{2}5\\cdot\\dfrac12\\log_{5}2=\\dfrac14\\times1=\\dfrac14$。",
+     "textEn": "Multiply: $\\dfrac12\\log_{2}5\\cdot\\dfrac12\\log_{5}2=\\dfrac14\\times1=\\dfrac14$."
     },
     {
      "label": "备注",
      "labelEn": "Note",
-     "text": "原稿中间把两项并成 $\\log_{2}\\left(5\\sqrt{\\frac13}\\right)\\cdot\\log_{5}\\left(2\\sqrt{\\frac12}\\right)$，随后直接按 $\\log_{2}5\\cdot\\log_{5}2=1$ 收尾（同页也写了这条等式），等于把两个根号因子丢掉。所以这题判为「抄题时真数与底数写错」，标准版应是 $\\left(\\log_{2}5+\\log_{4}\\frac15\\right)\\left(\\log_{5}2+\\log_{25}\\frac12\\right)=\\frac14$。",
-     "textEn": "The scan merges the brackets into $\\log_{2}\\left(5\\sqrt{\\frac13}\\right)\\cdot\\log_{5}\\left(2\\sqrt{\\frac12}\\right)$ and then closes with $\\log_{2}5\\cdot\\log_{5}2=1$ (also written on the page), effectively dropping the two surd factors. The question is therefore taken to be mis-copied; the standard version is $\\left(\\log_{2}5+\\log_{4}\\frac15\\right)\\left(\\log_{5}2+\\log_{25}\\frac12\\right)=\\frac14$."
+     "text": "原稿的写法是先把两个括号并成一条对数：$\\log_{2}\\dfrac{5}{\\sqrt5}=\\log_{2}\\sqrt5$、$\\log_{5}\\dfrac{2}{\\sqrt2}=\\log_{5}\\sqrt2$，再按 $\\log_{2}5\\cdot\\log_{5}2=1$ 收尾得 $\\dfrac12\\cdot\\dfrac12=\\dfrac14$——与上面「各取一半」是同一件事。右侧那几个 $\\log_{a}\\frac1b=\\frac1b\\log_a$ 式的小注，是在核 $\\frac15$ 与 $\\sqrt5$ 的指数形式。",
+     "textEn": "The manuscript first merges each bracket into a single logarithm: $\\log_{2}\\dfrac{5}{\\sqrt5}=\\log_{2}\\sqrt5$ and $\\log_{5}\\dfrac{2}{\\sqrt2}=\\log_{5}\\sqrt2$, then uses $\\log_{2}5\\cdot\\log_{5}2=1$ to finish with $\\dfrac12\\cdot\\dfrac12=\\dfrac14$ — the same thing as “half of each” above. The small side notes of the form $\\log_{a}\\frac1b=\\frac1b\\log_a$ are checking the exponent forms of $\\frac15$ and $\\sqrt5$."
     }
    ]
   },
