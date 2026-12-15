@@ -50,7 +50,8 @@ const renderText = (s) =>
     .join("\u0000")                                  // 保护连接词
     .replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => tex(m, true))
     .replace(/\$([^$]+?)\$/g, (_, m) => tex(m))
-    .split("\u0000").join(CONJ);
+    .split("\u0000").join(CONJ)
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");   // 笔记题卡里的 **强调** 走粗体，不再原样露出星号
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 

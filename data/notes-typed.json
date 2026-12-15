@@ -14546,5 +14546,1925 @@
     }
    ]
   }
+ ],
+ "9": [
+  {
+   "no": "1.1",
+   "date": "2025-06-18",
+   "page": 1,
+   "file": "2025-06-18-p01-1_1.webp",
+   "nq": "notes/q/ch09/2025-06-18-p01-1_1.webp",
+   "topicZh": "诱导公式求值",
+   "topicEn": "Exact values by reduction",
+   "zh": "不用计算器求下列各值：(a) $\\sin 210^\\circ$　(b) $\\cos(-150^\\circ)$　(c) $\\tan 390^\\circ$　(d) $\\sec 690^\\circ$　(e) $\\csc\\left(-\\dfrac{5\\pi}{4}\\right)$　(f) $\\cot\\dfrac{11\\pi}{6}$",
+   "en": "Without using a calculator, evaluate: (a) $\\sin 210^\\circ$　(b) $\\cos(-150^\\circ)$　(c) $\\tan 390^\\circ$　(d) $\\sec 690^\\circ$　(e) $\\csc\\left(-\\dfrac{5\\pi}{4}\\right)$　(f) $\\cot\\dfrac{11\\pi}{6}$",
+   "hint": "一律先化到 $0^\\circ\\sim360^\\circ$（或 $0\\sim2\\pi$），再用参考角定数值、用象限定符号。「All Students Take Coffee」四个象限的正负先画出来。",
+   "hintEn": "Reduce to $0^\\circ$–$360^\\circ$ (or $0$–$2\\pi$) first, then use the reference angle for the magnitude and the quadrant for the sign.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sin 210^\\circ=\\sin(180^\\circ+30^\\circ)=-\\sin 30^\\circ=-\\dfrac{1}{2}$（第三象限，$\\sin$ 取负）。",
+     "textEn": "$\\sin 210^\\circ=\\sin(180^\\circ+30^\\circ)=-\\sin 30^\\circ=-\\dfrac{1}{2}$ (third quadrant, sine is negative)."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\cos(-150^\\circ)=\\cos 150^\\circ=-\\cos 30^\\circ=-\\dfrac{\\sqrt{3}}{2}$（$\\cos$ 是偶函数，第二象限取负）。",
+     "textEn": "$\\cos(-150^\\circ)=\\cos 150^\\circ=-\\cos 30^\\circ=-\\dfrac{\\sqrt{3}}{2}$ (cosine is even; second quadrant, negative)."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\tan 390^\\circ=\\tan(390^\\circ-360^\\circ)=\\tan 30^\\circ=\\dfrac{\\sqrt{3}}{3}$。",
+     "textEn": "$\\tan 390^\\circ=\\tan(390^\\circ-360^\\circ)=\\tan 30^\\circ=\\dfrac{\\sqrt{3}}{3}$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$\\sec 690^\\circ=\\sec(690^\\circ-720^\\circ)=\\sec(-30^\\circ)=\\sec 30^\\circ=\\dfrac{2}{\\sqrt{3}}=\\dfrac{2\\sqrt{3}}{3}$。",
+     "textEn": "$\\sec 690^\\circ=\\sec(690^\\circ-720^\\circ)=\\sec(-30^\\circ)=\\sec 30^\\circ=\\dfrac{2}{\\sqrt{3}}=\\dfrac{2\\sqrt{3}}{3}$."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "$\\csc\\left(-\\dfrac{5\\pi}{4}\\right)=\\csc(-225^\\circ)=\\csc 135^\\circ=\\dfrac{2}{\\sqrt{2}}=\\sqrt{2}$（$-225^\\circ$ 与 $135^\\circ$ 同终边）。",
+     "textEn": "$\\csc\\left(-\\dfrac{5\\pi}{4}\\right)=\\csc(-225^\\circ)=\\csc 135^\\circ=\\dfrac{2}{\\sqrt{2}}=\\sqrt{2}$ ($-225^\\circ$ shares the terminal side with $135^\\circ$)."
+    },
+    {
+     "label": "(f)",
+     "labelEn": "(f)",
+     "text": "$\\cot\\dfrac{11\\pi}{6}=\\cot\\left(\\dfrac{11\\pi}{6}-2\\pi\\right)=\\cot\\left(-\\dfrac{\\pi}{6}\\right)=-\\cot\\dfrac{\\pi}{6}=-\\sqrt{3}$。",
+     "textEn": "$\\cot\\dfrac{11\\pi}{6}=\\cot\\left(\\dfrac{11\\pi}{6}-2\\pi\\right)=\\cot\\left(-\\dfrac{\\pi}{6}\\right)=-\\cot\\dfrac{\\pi}{6}=-\\sqrt{3}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(d) 先减 $720^\\circ$（两整圈）而不是 $360^\\circ$，因为 $690^\\circ$ 超过 $360^\\circ$；减到 $(-180^\\circ,180^\\circ)$ 之内最省事。",
+     "textEn": "In (d) subtract $720^\\circ$ (two whole turns), not $360^\\circ$, since $690^\\circ$ is beyond $360^\\circ$; landing inside $(-180^\\circ,180^\\circ)$ is easiest."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-06-18",
+   "page": 2,
+   "file": "2025-06-18-p02-1_2.webp",
+   "nq": "notes/q/ch09/2025-06-18-p02-1_2.webp",
+   "topicZh": "由正弦值反求角",
+   "topicEn": "Angles from a sine value",
+   "zh": "已知 $\\sin\\alpha=-\\sin\\dfrac{\\pi}{8}$，且 $0\\le\\alpha\\le2\\pi$，求 $\\alpha$。",
+   "en": "Given $\\sin\\alpha=-\\sin\\dfrac{\\pi}{8}$ and $0\\le\\alpha\\le2\\pi$, find $\\alpha$.",
+   "hint": "正弦为负只可能在第三、第四象限，各给一个解；先求参考角 $\\dfrac{\\pi}{8}$。",
+   "hintEn": "A negative sine puts $\\alpha$ in the third or fourth quadrant, one solution each; start from the reference angle $\\dfrac{\\pi}{8}$.",
+   "sol": [
+    {
+     "label": "参考角",
+     "labelEn": "Reference angle",
+     "text": "$\\sin\\dfrac{\\pi}{8}\\approx0.38268$，故 $\\sin\\alpha\\approx-0.38268$，参考角 $\\alpha_0=\\dfrac{\\pi}{8}=22.5^\\circ$。",
+     "textEn": "$\\sin\\dfrac{\\pi}{8}\\approx0.38268$, so $\\sin\\alpha\\approx-0.38268$ with reference angle $\\alpha_0=\\dfrac{\\pi}{8}=22.5^\\circ$."
+    },
+    {
+     "label": "两解",
+     "labelEn": "Two solutions",
+     "text": "第三象限：$\\alpha=180^\\circ+22.5^\\circ=202.5^\\circ=\\dfrac{9\\pi}{8}$；第四象限：$\\alpha=360^\\circ-22.5^\\circ=337.5^\\circ=\\dfrac{15\\pi}{8}$。",
+     "textEn": "Third quadrant: $\\alpha=180^\\circ+22.5^\\circ=202.5^\\circ=\\dfrac{9\\pi}{8}$; fourth quadrant: $\\alpha=360^\\circ-22.5^\\circ=337.5^\\circ=\\dfrac{15\\pi}{8}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "区间给的是 $0\\le\\alpha\\le2\\pi$ 一整个循环，所以两解都要写；$337.5^\\circ$ 与 $\\dfrac{15\\pi}{8}$ 是同一个角，写哪一种都行，但要与题目单位一致。",
+     "textEn": "The interval covers one full cycle, so both solutions are needed; $337.5^\\circ$ and $\\dfrac{15\\pi}{8}$ are the same angle, either form is fine as long as it matches the units asked."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-06-18",
+   "page": 1,
+   "file": "2025-06-18-p01-1_3.webp",
+   "nq": "notes/q/ch09/2025-06-18-p01-1_3.webp",
+   "topicZh": "补角的正弦",
+   "topicEn": "Sine of a supplementary angle",
+   "zh": "已知 $\\sin 16^\\circ\\approx0.2756$，求 $\\sin 164^\\circ$。",
+   "en": "Given $\\sin 16^\\circ\\approx0.2756$, find $\\sin 164^\\circ$.",
+   "hint": "$164^\\circ$ 与 $16^\\circ$ 互补，互为补角的正弦相等，不用再算。",
+   "hintEn": "$164^\\circ$ and $16^\\circ$ are supplementary, and supplementary angles have equal sines, so no recalculation is needed.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Working",
+     "text": "$164^\\circ=180^\\circ-16^\\circ$，故 $\\sin 164^\\circ=\\sin 16^\\circ\\approx0.2756$。",
+     "textEn": "$164^\\circ=180^\\circ-16^\\circ$, so $\\sin 164^\\circ=\\sin 16^\\circ\\approx0.2756$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "互补只保住「正弦相等」，余弦与正切都要变号：$\\cos164^\\circ=-\\cos16^\\circ$，$\\tan164^\\circ=-\\tan16^\\circ$。",
+     "textEn": "Supplementary angles keep the same sine only; cosine and tangent flip sign: $\\cos164^\\circ=-\\cos16^\\circ$, $\\tan164^\\circ=-\\tan16^\\circ$."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-06-18",
+   "page": 1,
+   "file": "2025-06-18-p01-1_4.webp",
+   "nq": "notes/q/ch09/2025-06-18-p01-1_4.webp",
+   "topicZh": "同终边的余弦",
+   "topicEn": "Cosine of a co-terminal angle",
+   "zh": "已知 $\\cos 696^\\circ\\approx0.9135$，求 $\\cos 24^\\circ$。",
+   "en": "Given $\\cos 696^\\circ\\approx0.9135$, find $\\cos 24^\\circ$.",
+   "hint": "$696^\\circ$ 减两整圈是 $696^\\circ-720^\\circ=-24^\\circ$，余弦是偶函数，所以两者相等。",
+   "hintEn": "$696^\\circ$ minus two whole turns is $696^\\circ-720^\\circ=-24^\\circ$; cosine is even, so the two are equal.",
+   "sol": [
+    {
+     "label": "解法",
+     "labelEn": "Working",
+     "text": "$696^\\circ-720^\\circ=-24^\\circ$，$\\cos(-24^\\circ)=\\cos 24^\\circ$，故 $\\cos 24^\\circ\\approx0.9135$。",
+     "textEn": "$696^\\circ-720^\\circ=-24^\\circ$ and $\\cos(-24^\\circ)=\\cos 24^\\circ$, hence $\\cos 24^\\circ\\approx0.9135$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "为什么减 $720^\\circ$ 而不是 $360^\\circ$：$696^\\circ-360^\\circ=336^\\circ$，离 $24^\\circ$ 还差一整圈，减半会得错值。",
+     "textEn": "Why $720^\\circ$ rather than $360^\\circ$: $696^\\circ-360^\\circ=336^\\circ$ is still a full turn away from $24^\\circ$, so subtracting only one turn gives a wrong value."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-06-18",
+   "page": 2,
+   "file": "2025-06-18-p02-1_5.webp",
+   "nq": "notes/q/ch09/2025-06-18-p02-1_5.webp",
+   "topicZh": "第三象限求正割正切",
+   "topicEn": "Secant and tangent in Q3",
+   "zh": "已知 $\\sin\\alpha=-\\dfrac{5}{13}$，且 $\\alpha$ 在第三象限，求 $\\sec\\alpha$、$\\tan\\alpha$。",
+   "en": "Given $\\sin\\alpha=-\\dfrac{5}{13}$ and $\\alpha$ in the third quadrant, find $\\sec\\alpha$ and $\\tan\\alpha$.",
+   "hint": "先补出 $x$：$x^2=13^2-(-5)^2$，第三象限取 $x<0$，再套 $\\sec=\\dfrac{r}{x}$、$\\tan=\\dfrac{y}{x}$。",
+   "hintEn": "Recover $x$ first: $x^2=13^2-(-5)^2$, take $x<0$ in the third quadrant, then use $\\sec=\\dfrac{r}{x}$ and $\\tan=\\dfrac{y}{x}$.",
+   "sol": [
+    {
+     "label": "求 x",
+     "labelEn": "Find x",
+     "text": "$y=-5$，$r=13$，$x^2=13^2-(-5)^2=144$，第三象限故 $x=-12$。",
+     "textEn": "$y=-5$, $r=13$, $x^2=13^2-(-5)^2=144$; the third quadrant gives $x=-12$."
+    },
+    {
+     "label": "两个值",
+     "labelEn": "Two values",
+     "text": "$\\sec\\alpha=\\dfrac{r}{x}=\\dfrac{13}{-12}=-\\dfrac{13}{12}$，$\\tan\\alpha=\\dfrac{y}{x}=\\dfrac{-5}{-12}=\\dfrac{5}{12}$。",
+     "textEn": "$\\sec\\alpha=\\dfrac{r}{x}=\\dfrac{13}{-12}=-\\dfrac{13}{12}$ and $\\tan\\alpha=\\dfrac{y}{x}=\\dfrac{-5}{-12}=\\dfrac{5}{12}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "第三象限 $\\sec$ 为负、$\\tan$ 为正，可以用「A-S-T-C」核对：$\\tan$ 与 $\\cot$ 在第三象限正是取正的那两个。",
+     "textEn": "In the third quadrant secant is negative and tangent positive; the ASTC diagram confirms it, tangent and cotangent are exactly the positive ones there."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-06-18",
+   "page": 2,
+   "file": "2025-06-18-p02-1_6.webp",
+   "nq": "notes/q/ch09/2025-06-18-p02-1_6.webp",
+   "topicZh": "第二象限求正弦加余切",
+   "topicEn": "Sine plus cotangent in Q2",
+   "zh": "已知 $\\cos\\alpha=-\\dfrac{3}{5}$，且 $\\sin\\alpha<0$，求 $\\sin\\alpha+\\cot\\alpha$。",
+   "en": "Given $\\cos\\alpha=-\\dfrac{3}{5}$ and $\\sin\\alpha<0$, find $\\sin\\alpha+\\cot\\alpha$.",
+   "hint": "$\\cos<0$ 且 $\\sin<0$ 说明是第三象限，$y$ 取负，再算 $\\cot=\\dfrac{x}{y}$。",
+   "hintEn": "$\\cos<0$ together with $\\sin<0$ puts $\\alpha$ in the third quadrant, so take $y<0$ and compute $\\cot=\\dfrac{x}{y}$.",
+   "sol": [
+    {
+     "label": "定位",
+     "labelEn": "Locate",
+     "text": "$\\cos\\alpha<0$ 且 $\\sin\\alpha<0$，故 $\\alpha$ 在第三象限。",
+     "textEn": "$\\cos\\alpha<0$ and $\\sin\\alpha<0$, so $\\alpha$ is in the third quadrant."
+    },
+    {
+     "label": "求 y",
+     "labelEn": "Find y",
+     "text": "$x=-3$，$r=5$，$y^2=5^2-(-3)^2=16$，取 $y=-4$。",
+     "textEn": "$x=-3$, $r=5$, $y^2=5^2-(-3)^2=16$, take $y=-4$."
+    },
+    {
+     "label": "求值",
+     "labelEn": "Evaluate",
+     "text": "$\\sin\\alpha=-\\dfrac{4}{5}$，$\\cot\\alpha=\\dfrac{x}{y}=\\dfrac{-3}{-4}=\\dfrac{3}{4}$，故 $\\sin\\alpha+\\cot\\alpha=-\\dfrac{4}{5}+\\dfrac{3}{4}=-\\dfrac{1}{20}$。",
+     "textEn": "$\\sin\\alpha=-\\dfrac{4}{5}$ and $\\cot\\alpha=\\dfrac{x}{y}=\\dfrac{-3}{-4}=\\dfrac{3}{4}$, so $\\sin\\alpha+\\cot\\alpha=-\\dfrac{4}{5}+\\dfrac{3}{4}=-\\dfrac{1}{20}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "题干给的是「$\\sin<0$」而不是直接说象限，这一步是本题唯一的判断点；$\\cot$ 用 $\\dfrac{x}{y}$ 最快，不必先求 $\\tan$ 再取倒数。",
+     "textEn": "The stem gives $\\sin<0$ instead of naming the quadrant, and that is the only judgment call here; using $\\cot=\\dfrac{x}{y}$ is faster than finding $\\tan$ and inverting."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-06-18",
+   "page": 2,
+   "file": "2025-06-18-p02-1_7.webp",
+   "nq": "notes/q/ch09/2025-06-18-p02-1_7.webp",
+   "topicZh": "由正切求正弦加余弦",
+   "topicEn": "Sine plus cosine from a tangent",
+   "zh": "已知 $\\tan A=2.4$，且 $A$ 是锐角，求 $\\sin A+\\cos A$。",
+   "en": "Given $\\tan A=2.4$ and $A$ an acute angle, find $\\sin A+\\cos A$.",
+   "hint": "把 $2.4=\\dfrac{12}{5}$ 看成对边比邻边，斜边 $13$，三个函数值就都出来了。",
+   "hintEn": "Read $2.4=\\dfrac{12}{5}$ as opposite over adjacent, so the hypotenuse is $13$ and all three ratios follow.",
+   "sol": [
+    {
+     "label": "三边",
+     "labelEn": "Sides",
+     "text": "$\\tan A=\\dfrac{12}{5}$，取 $y=12$、$x=5$，$r=\\sqrt{12^2+5^2}=13$。",
+     "textEn": "$\\tan A=\\dfrac{12}{5}$, take $y=12$, $x=5$, then $r=\\sqrt{12^2+5^2}=13$."
+    },
+    {
+     "label": "求值",
+     "labelEn": "Evaluate",
+     "text": "$\\sin A+\\cos A=\\dfrac{12}{13}+\\dfrac{5}{13}=\\dfrac{17}{13}$。",
+     "textEn": "$\\sin A+\\cos A=\\dfrac{12}{13}+\\dfrac{5}{13}=\\dfrac{17}{13}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$A$ 是锐角所以三个函数都取正，不需要加符号判断；若题目改成第一象限以外的角，$\\sin A$、$\\cos A$ 的符号要按象限重定。",
+     "textEn": "$A$ is acute, so all ratios are positive and no sign discussion is needed; if the angle moved outside the first quadrant the signs of $\\sin A$ and $\\cos A$ would have to be reset."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-06-18",
+   "page": 2,
+   "file": "2025-06-18-p02-1_8.webp",
+   "nq": "notes/q/ch09/2025-06-18-p02-1_8.webp",
+   "topicZh": "含参正切",
+   "topicEn": "Tangent in terms of a parameter",
+   "zh": "已知 $\\sin\\theta=k$，$k\\le0$，$\\cos\\theta>0$，以 $k$ 表示 $\\tan\\theta$。",
+   "en": "Given $\\sin\\theta=k$ with $k\\le0$ and $\\cos\\theta>0$, express $\\tan\\theta$ in terms of $k$.",
+   "hint": "$\\sin\\le0$ 且 $\\cos>0$ 锁定第四象限，$x=\\sqrt{1-k^2}$ 取正，$\\tan=\\dfrac{y}{x}$。",
+   "hintEn": "$\\sin\\le0$ with $\\cos>0$ pins $\\theta$ to the fourth quadrant; take $x=\\sqrt{1-k^2}>0$ and use $\\tan=\\dfrac{y}{x}$.",
+   "sol": [
+    {
+     "label": "定位",
+     "labelEn": "Locate",
+     "text": "$k\\le0$ 使 $\\sin\\theta\\le0$，配合 $\\cos\\theta>0$，$\\theta$ 在第四象限。",
+     "textEn": "$k\\le0$ makes $\\sin\\theta\\le0$, and with $\\cos\\theta>0$ the angle lies in the fourth quadrant."
+    },
+    {
+     "label": "求 x",
+     "labelEn": "Find x",
+     "text": "$y=k$，$r=1$，$x=\\sqrt{1-k^2}$（第四象限取正）。",
+     "textEn": "$y=k$, $r=1$, so $x=\\sqrt{1-k^2}$, positive in the fourth quadrant."
+    },
+    {
+     "label": "求值",
+     "labelEn": "Evaluate",
+     "text": "$\\tan\\theta=\\dfrac{y}{x}=\\dfrac{k}{\\sqrt{1-k^2}}$。",
+     "textEn": "$\\tan\\theta=\\dfrac{y}{x}=\\dfrac{k}{\\sqrt{1-k^2}}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "结果看起来是负的（$k\\le0$），正好符合第四象限 $\\tan$ 取负；若把 $x$ 写成 $-\\sqrt{1-k^2}$ 就会丢掉符号，是这题最常见的错。",
+     "textEn": "The answer looks negative because $k\\le0$, which matches tangent being negative in the fourth quadrant; writing $x=-\\sqrt{1-k^2}$ instead is the usual slip that loses the sign."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-06-18",
+   "page": 3,
+   "file": "2025-06-18-p03-1_9.webp",
+   "nq": "notes/q/ch09/2025-06-18-p03-1_9.webp",
+   "topicZh": "正切求齐次式",
+   "topicEn": "A homogeneous expression from a tangent",
+   "zh": "已知 $\\tan\\theta=3$，且 $\\theta$ 是锐角，求 $\\sin^2\\theta+2\\cos^2\\theta$ 的值。",
+   "en": "Given $\\tan\\theta=3$ and $\\theta$ acute, find $\\sin^2\\theta+2\\cos^2\\theta$.",
+   "hint": "画 $3$-$1$-$\\sqrt{10}$ 三角形，把 $\\sin\\theta$、$\\cos\\theta$ 直接读出来；也可以整式除以 $\\cos^2\\theta$ 化成 $\\tan$。",
+   "hintEn": "Use a $3$-$1$-$\\sqrt{10}$ triangle to read off $\\sin\\theta$ and $\\cos\\theta$, or divide the whole expression by $\\cos^2\\theta$ to work in $\\tan$.",
+   "sol": [
+    {
+     "label": "三边",
+     "labelEn": "Sides",
+     "text": "$\\tan\\theta=\\dfrac{3}{1}$，$r=\\sqrt{3^2+1^2}=\\sqrt{10}$，故 $\\sin\\theta=\\dfrac{3}{\\sqrt{10}}$、$\\cos\\theta=\\dfrac{1}{\\sqrt{10}}$。",
+     "textEn": "$\\tan\\theta=\\dfrac{3}{1}$, $r=\\sqrt{3^2+1^2}=\\sqrt{10}$, so $\\sin\\theta=\\dfrac{3}{\\sqrt{10}}$ and $\\cos\\theta=\\dfrac{1}{\\sqrt{10}}$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "$\\sin^2\\theta+2\\cos^2\\theta=\\dfrac{9}{10}+2\\cdot\\dfrac{1}{10}=\\dfrac{9}{10}+\\dfrac{2}{10}=\\dfrac{11}{10}$。",
+     "textEn": "$\\sin^2\\theta+2\\cos^2\\theta=\\dfrac{9}{10}+2\\cdot\\dfrac{1}{10}=\\dfrac{9}{10}+\\dfrac{2}{10}=\\dfrac{11}{10}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "整式除以 $\\cos^2\\theta$：$\\tan^2\\theta+2=9+2=11$，而 $\\dfrac{1}{\\cos^2\\theta}=1+\\tan^2\\theta=10$，所以原式 $=\\dfrac{11}{10}$。这一步连三角形都不用画，换成 $\\tan\\theta$ 是分数时更省事。",
+     "textEn": "Divide by $\\cos^2\\theta$: $\\tan^2\\theta+2=9+2=11$, while $\\dfrac{1}{\\cos^2\\theta}=1+\\tan^2\\theta=10$, so the expression equals $\\dfrac{11}{10}$. No triangle needed, and it pays off when the tangent is a fraction."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-06-18",
+   "page": 3,
+   "file": "2025-06-18-p03-2_1.webp",
+   "nq": "notes/q/ch09/2025-06-18-p03-2_1.webp",
+   "topicZh": "化简求值三小题",
+   "topicEn": "Three evaluation drills",
+   "zh": "不用计算器计算：(a) $\\sin120^\\circ+\\cos^2420^\\circ+\\tan225^\\circ-\\csc^2240^\\circ$　(b) $\\tan\\dfrac{8\\pi}{3}\\cos\\dfrac{37\\pi}{6}-\\sin\\dfrac{37\\pi}{6}\\cos\\dfrac{17\\pi}{4}$　(c) $\\sin\\dfrac{25\\pi}{6}+\\cos\\dfrac{25\\pi}{6}+\\tan\\left(-\\dfrac{25\\pi}{4}\\right)-\\cos2\\pi$",
+   "en": "Without a calculator: (a) $\\sin120^\\circ+\\cos^2420^\\circ+\\tan225^\\circ-\\csc^2240^\\circ$　(b) $\\tan\\dfrac{8\\pi}{3}\\cos\\dfrac{37\\pi}{6}-\\sin\\dfrac{37\\pi}{6}\\cos\\dfrac{17\\pi}{4}$　(c) $\\sin\\dfrac{25\\pi}{6}+\\cos\\dfrac{25\\pi}{6}+\\tan\\left(-\\dfrac{25\\pi}{4}\\right)-\\cos2\\pi$",
+   "hint": "每一项都先减整圈／整 $360^\\circ$ 再取参考角，最后统一成 $\\dfrac{\\sqrt{3}}{2}$、$\\dfrac{1}{2}$ 这类数值相加。",
+   "hintEn": "Reduce each factor by whole turns first, take the reference angle, then add the resulting numbers such as $\\dfrac{\\sqrt{3}}{2}$ and $\\dfrac{1}{2}$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sin120^\\circ=\\dfrac{\\sqrt{3}}{2}$；$\\cos420^\\circ=\\cos60^\\circ=\\dfrac{1}{2}$，平方为 $\\dfrac{1}{4}$；$\\tan225^\\circ=\\tan45^\\circ=1$；$\\csc240^\\circ=\\csc60^\\circ=\\dfrac{2}{\\sqrt{3}}$，平方为 $\\dfrac{4}{3}$。和 $=\\dfrac{\\sqrt{3}}{2}+\\dfrac{1}{4}+1-\\dfrac{4}{3}=\\dfrac{\\sqrt{3}}{2}-\\dfrac{1}{12}$。",
+     "textEn": "$\\sin120^\\circ=\\dfrac{\\sqrt{3}}{2}$; $\\cos420^\\circ=\\cos60^\\circ=\\dfrac{1}{2}$, squared $\\dfrac{1}{4}$; $\\tan225^\\circ=\\tan45^\\circ=1$; $\\csc240^\\circ=\\csc60^\\circ=\\dfrac{2}{\\sqrt{3}}$, squared $\\dfrac{4}{3}$. Sum $=\\dfrac{\\sqrt{3}}{2}+\\dfrac{1}{4}+1-\\dfrac{4}{3}=\\dfrac{\\sqrt{3}}{2}-\\dfrac{1}{12}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\tan\\dfrac{8\\pi}{3}=\\tan\\dfrac{2\\pi}{3}=-\\sqrt{3}$；$\\cos\\dfrac{37\\pi}{6}=\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt{3}}{2}$；$\\sin\\dfrac{37\\pi}{6}=\\sin\\dfrac{\\pi}{6}=\\dfrac{1}{2}$；$\\cos\\dfrac{17\\pi}{4}=\\cos\\dfrac{\\pi}{4}=\\dfrac{\\sqrt{2}}{2}$。原式 $=-\\sqrt{3}\\cdot\\dfrac{\\sqrt{3}}{2}-\\dfrac{1}{2}\\cdot\\dfrac{\\sqrt{2}}{2}=-\\dfrac{3}{2}-\\dfrac{\\sqrt{2}}{4}$。",
+     "textEn": "$\\tan\\dfrac{8\\pi}{3}=\\tan\\dfrac{2\\pi}{3}=-\\sqrt{3}$; $\\cos\\dfrac{37\\pi}{6}=\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt{3}}{2}$; $\\sin\\dfrac{37\\pi}{6}=\\sin\\dfrac{\\pi}{6}=\\dfrac{1}{2}$; $\\cos\\dfrac{17\\pi}{4}=\\cos\\dfrac{\\pi}{4}=\\dfrac{\\sqrt{2}}{2}$. The expression $=-\\sqrt{3}\\cdot\\dfrac{\\sqrt{3}}{2}-\\dfrac{1}{2}\\cdot\\dfrac{\\sqrt{2}}{2}=-\\dfrac{3}{2}-\\dfrac{\\sqrt{2}}{4}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\sin\\dfrac{25\\pi}{6}=\\sin\\dfrac{\\pi}{6}=\\dfrac{1}{2}$；$\\cos\\dfrac{25\\pi}{6}=\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt{3}}{2}$；$\\tan\\left(-\\dfrac{25\\pi}{4}\\right)=\\tan\\left(-\\dfrac{\\pi}{4}\\right)=-1$；$\\cos2\\pi=1$。原式 $=\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}-1-1=\\dfrac{\\sqrt{3}}{2}-\\dfrac{3}{2}$。",
+     "textEn": "$\\sin\\dfrac{25\\pi}{6}=\\sin\\dfrac{\\pi}{6}=\\dfrac{1}{2}$; $\\cos\\dfrac{25\\pi}{6}=\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt{3}}{2}$; $\\tan\\left(-\\dfrac{25\\pi}{4}\\right)=\\tan\\left(-\\dfrac{\\pi}{4}\\right)=-1$; $\\cos2\\pi=1$. The expression $=\\dfrac{1}{2}+\\dfrac{\\sqrt{3}}{2}-1-1=\\dfrac{\\sqrt{3}}{2}-\\dfrac{3}{2}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "三个小题都靠「减 $2\\pi$ 的倍数」落到主值区间；(b) 的 $\\dfrac{37\\pi}{6}=6\\pi+\\dfrac{\\pi}{6}$、$\\dfrac{17\\pi}{4}=4\\pi+\\dfrac{\\pi}{4}$，(c) 的 $\\dfrac{25\\pi}{6}=4\\pi+\\dfrac{\\pi}{6}$、$-\\dfrac{25\\pi}{4}=-6\\pi-\\dfrac{\\pi}{4}$，拆对了就不必再判象限。",
+     "textEn": "All three rely on removing multiples of $2\\pi$: in (b) $\\dfrac{37\\pi}{6}=6\\pi+\\dfrac{\\pi}{6}$ and $\\dfrac{17\\pi}{4}=4\\pi+\\dfrac{\\pi}{4}$; in (c) $\\dfrac{25\\pi}{6}=4\\pi+\\dfrac{\\pi}{6}$ and $-\\dfrac{25\\pi}{4}=-6\\pi-\\dfrac{\\pi}{4}$. Split correctly and no quadrant test is needed."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-06-18",
+   "page": 4,
+   "file": "2025-06-18-p04-2_2.webp",
+   "nq": "notes/q/ch09/2025-06-18-p04-2_2.webp",
+   "topicZh": "已知 sin15 求其他",
+   "topicEn": "Four ratios from $\\sin15^\\circ$",
+   "zh": "已知 $\\sin15^\\circ=k$，以 $k$ 表示：(a) $\\sin255^\\circ$　(b) $\\cos285^\\circ$　(c) $\\tan(-105^\\circ)$　(d) $\\sec(-15^\\circ)$",
+   "en": "Given $\\sin15^\\circ=k$, express in terms of $k$: (a) $\\sin255^\\circ$　(b) $\\cos285^\\circ$　(c) $\\tan(-105^\\circ)$　(d) $\\sec(-15^\\circ)$",
+   "hint": "四个角都要先化到 $15^\\circ$ 或它的余角 $75^\\circ$：$255^\\circ=180^\\circ+75^\\circ$、$285^\\circ=360^\\circ-75^\\circ$、$-105^\\circ$ 与 $75^\\circ$ 同终边。别忘了 $\\cos15^\\circ=\\sqrt{1-k^2}$。",
+   "hintEn": "Reduce every angle to $15^\\circ$ or its complement $75^\\circ$: $255^\\circ=180^\\circ+75^\\circ$, $285^\\circ=360^\\circ-75^\\circ$, and $-105^\\circ$ shares a terminal side with $75^\\circ$. Also $\\cos15^\\circ=\\sqrt{1-k^2}$.",
+   "sol": [
+    {
+     "label": "预备",
+     "labelEn": "Preliminaries",
+     "text": "$\\cos15^\\circ=\\sqrt{1-k^2}$，$\\sin75^\\circ=\\cos15^\\circ=\\sqrt{1-k^2}$，$\\cos75^\\circ=\\sin15^\\circ=k$。",
+     "textEn": "$\\cos15^\\circ=\\sqrt{1-k^2}$, $\\sin75^\\circ=\\cos15^\\circ=\\sqrt{1-k^2}$, $\\cos75^\\circ=\\sin15^\\circ=k$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sin255^\\circ=\\sin(180^\\circ+75^\\circ)=-\\sin75^\\circ=-\\sqrt{1-k^2}$。",
+     "textEn": "$\\sin255^\\circ=\\sin(180^\\circ+75^\\circ)=-\\sin75^\\circ=-\\sqrt{1-k^2}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\cos285^\\circ=\\cos(360^\\circ-75^\\circ)=\\cos75^\\circ=k$。",
+     "textEn": "$\\cos285^\\circ=\\cos(360^\\circ-75^\\circ)=\\cos75^\\circ=k$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\tan(-105^\\circ)=\\tan75^\\circ=\\dfrac{\\sin75^\\circ}{\\cos75^\\circ}=\\dfrac{\\sqrt{1-k^2}}{k}$。",
+     "textEn": "$\\tan(-105^\\circ)=\\tan75^\\circ=\\dfrac{\\sin75^\\circ}{\\cos75^\\circ}=\\dfrac{\\sqrt{1-k^2}}{k}$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$\\sec(-15^\\circ)=\\sec15^\\circ=\\dfrac{1}{\\cos15^\\circ}=\\dfrac{1}{\\sqrt{1-k^2}}$。",
+     "textEn": "$\\sec(-15^\\circ)=\\sec15^\\circ=\\dfrac{1}{\\cos15^\\circ}=\\dfrac{1}{\\sqrt{1-k^2}}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这组题的关键是先把目标角写成「整圈或半圈 $\\pm$ 参考角」，再决定要不要变余函数；$-105^\\circ$ 加 $180^\\circ$ 是 $75^\\circ$，符号不变（$\\tan$ 周期为 $\\pi$）。",
+     "textEn": "The key is to write each angle as whole or half turns plus a reference angle, then decide whether to switch to the co-function; $-105^\\circ$ plus $180^\\circ$ gives $75^\\circ$ with no sign change since tangent has period $\\pi$."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-06-18",
+   "page": 4,
+   "file": "2025-06-18-p04-2_3.webp",
+   "nq": "notes/q/ch09/2025-06-18-p04-2_3.webp",
+   "topicZh": "诱导公式化简四题",
+   "topicEn": "Simplifying with reduction formulae",
+   "zh": "化简：(a) $\\cos(360^\\circ+\\theta)-\\cos(180^\\circ-\\theta)$　(b) $\\cos(\\pi+\\theta)\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)-\\sin\\left(\\dfrac{\\pi}{2}-\\theta\\right)\\cos(180^\\circ-\\theta)$　(c) $\\dfrac{\\sec(-\\theta)}{\\csc\\left(\\dfrac{3\\pi}{2}-\\theta\\right)}+\\dfrac{\\cot(2\\pi-\\theta)}{\\cot(\\pi+\\theta)}$　(d) $\\dfrac{\\sin(-\\theta)}{\\sin(2\\pi-\\theta)}-\\dfrac{\\cos(-\\theta)}{\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)}$",
+   "en": "Simplify: (a) $\\cos(360^\\circ+\\theta)-\\cos(180^\\circ-\\theta)$　(b) $\\cos(\\pi+\\theta)\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)-\\sin\\left(\\dfrac{\\pi}{2}-\\theta\\right)\\cos(180^\\circ-\\theta)$　(c) $\\dfrac{\\sec(-\\theta)}{\\csc\\left(\\dfrac{3\\pi}{2}-\\theta\\right)}+\\dfrac{\\cot(2\\pi-\\theta)}{\\cot(\\pi+\\theta)}$　(d) $\\dfrac{\\sin(-\\theta)}{\\sin(2\\pi-\\theta)}-\\dfrac{\\cos(-\\theta)}{\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)}$",
+   "hint": "口诀「奇变偶不变，符号看象限」：$\\dfrac{\\pi}{2}$、$\\dfrac{3\\pi}{2}$ 的奇数倍换余函数，$\\pi$、$2\\pi$ 的整数倍保持原函数，符号按把 $\\theta$ 当锐角时的象限定。",
+   "hintEn": "Use the rule \"odd multiple of $\\dfrac{\\pi}{2}$ switches to the co-function, even multiple keeps it\", with the sign taken from the quadrant assuming $\\theta$ acute.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\cos(360^\\circ+\\theta)=\\cos\\theta$，$\\cos(180^\\circ-\\theta)=-\\cos\\theta$，故原式 $=\\cos\\theta-(-\\cos\\theta)=2\\cos\\theta$。",
+     "textEn": "$\\cos(360^\\circ+\\theta)=\\cos\\theta$ and $\\cos(180^\\circ-\\theta)=-\\cos\\theta$, so the expression $=\\cos\\theta+\\cos\\theta=2\\cos\\theta$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\cos(\\pi+\\theta)=-\\cos\\theta$，$\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\cos\\theta$，$\\sin\\left(\\dfrac{\\pi}{2}-\\theta\\right)=\\cos\\theta$，$\\cos(180^\\circ-\\theta)=-\\cos\\theta$。原式 $=(-\\cos\\theta)(\\cos\\theta)-(\\cos\\theta)(-\\cos\\theta)=-\\cos^2\\theta+\\cos^2\\theta=0$。",
+     "textEn": "$\\cos(\\pi+\\theta)=-\\cos\\theta$, $\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\cos\\theta$, $\\sin\\left(\\dfrac{\\pi}{2}-\\theta\\right)=\\cos\\theta$, $\\cos(180^\\circ-\\theta)=-\\cos\\theta$. The expression $=-\\cos^2\\theta+\\cos^2\\theta=0$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\sec(-\\theta)=\\sec\\theta$；$\\csc\\left(\\dfrac{3\\pi}{2}-\\theta\\right)=-\\sec\\theta$；$\\cot(2\\pi-\\theta)=-\\cot\\theta$；$\\cot(\\pi+\\theta)=\\cot\\theta$。原式 $=\\dfrac{\\sec\\theta}{-\\sec\\theta}+\\dfrac{-\\cot\\theta}{\\cot\\theta}=-1-1=-2$。",
+     "textEn": "$\\sec(-\\theta)=\\sec\\theta$; $\\csc\\left(\\dfrac{3\\pi}{2}-\\theta\\right)=-\\sec\\theta$; $\\cot(2\\pi-\\theta)=-\\cot\\theta$; $\\cot(\\pi+\\theta)=\\cot\\theta$. The expression $=\\dfrac{\\sec\\theta}{-\\sec\\theta}+\\dfrac{-\\cot\\theta}{\\cot\\theta}=-1-1=-2$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$\\sin(-\\theta)=-\\sin\\theta$，$\\sin(2\\pi-\\theta)=-\\sin\\theta$，$\\cos(-\\theta)=\\cos\\theta$，$\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\cos\\theta$。原式 $=\\dfrac{-\\sin\\theta}{-\\sin\\theta}-\\dfrac{\\cos\\theta}{\\cos\\theta}=1-1=0$。",
+     "textEn": "$\\sin(-\\theta)=-\\sin\\theta$, $\\sin(2\\pi-\\theta)=-\\sin\\theta$, $\\cos(-\\theta)=\\cos\\theta$, $\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\cos\\theta$. The expression $=\\dfrac{-\\sin\\theta}{-\\sin\\theta}-\\dfrac{\\cos\\theta}{\\cos\\theta}=1-1=0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(c) 里 $\\csc\\left(\\dfrac{3\\pi}{2}-\\theta\\right)$ 最容易错：它是 $\\dfrac{3\\pi}{2}$ 的奇数倍，$\\csc$ 与 $\\sec$ 互换，而 $\\dfrac{3\\pi}{2}-\\theta$ 落在第三象限、$\\csc$ 为负，故为 $-\\sec\\theta$。",
+     "textEn": "In (c) the trap is $\\csc\\left(\\dfrac{3\\pi}{2}-\\theta\\right)$: an odd multiple of $\\dfrac{3\\pi}{2}$ swaps cosecant with secant, and $\\dfrac{3\\pi}{2}-\\theta$ is in the third quadrant where cosecant is negative, giving $-\\sec\\theta$."
+    }
+   ]
+  },
+  {
+   "no": "21",
+   "date": "2025-06-25",
+   "page": 1,
+   "file": "2025-06-25-p01-21.webp",
+   "nq": "notes/q/ch09/2025-06-25-p01-21.webp",
+   "topicZh": "诱导公式求分式",
+   "topicEn": "A rational expression via reduction",
+   "zh": "已知 $4\\tan\\theta=-3$，$\\cos\\theta$ 为正，求 $$\\dfrac{5\\cos(90^\\circ+\\theta)+4\\csc(90^\\circ-\\theta)}{3\\tan(270^\\circ-\\theta)-10\\sin(270^\\circ+\\theta)}$$。",
+   "en": "Given $4\\tan\\theta=-3$ with $\\cos\\theta>0$, evaluate $$\\dfrac{5\\cos(90^\\circ+\\theta)+4\\csc(90^\\circ-\\theta)}{3\\tan(270^\\circ-\\theta)-10\\sin(270^\\circ+\\theta)}$$.",
+   "hint": "先把四个括号各化成 $\\pm\\sin\\theta$、$\\pm\\cos\\theta$ 一类，再画 $3$-$4$-$5$ 三角形定值；$\\cos>0$ 且 $\\tan<0$ 说明在第四象限。",
+   "hintEn": "Reduce each bracket to $\\pm\\sin\\theta$ or $\\pm\\cos\\theta$ first, then use a $3$-$4$-$5$ triangle; $\\cos>0$ with $\\tan<0$ means the fourth quadrant.",
+   "sol": [
+    {
+     "label": "定位",
+     "labelEn": "Locate",
+     "text": "$\\tan\\theta=-\\dfrac{3}{4}<0$ 且 $\\cos\\theta>0$，故 $\\theta$ 在第四象限，$\\sin\\theta=-\\dfrac{3}{5}$、$\\cos\\theta=\\dfrac{4}{5}$。",
+     "textEn": "$\\tan\\theta=-\\dfrac{3}{4}<0$ with $\\cos\\theta>0$ puts $\\theta$ in the fourth quadrant, so $\\sin\\theta=-\\dfrac{3}{5}$ and $\\cos\\theta=\\dfrac{4}{5}$."
+    },
+    {
+     "label": "分子",
+     "labelEn": "Numerator",
+     "text": "$5\\cos(90^\\circ+\\theta)=5(-\\sin\\theta)=3$；$4\\csc(90^\\circ-\\theta)=4\\sec\\theta=4\\cdot\\dfrac{5}{4}=5$。分子 $=8$。",
+     "textEn": "$5\\cos(90^\\circ+\\theta)=5(-\\sin\\theta)=3$ and $4\\csc(90^\\circ-\\theta)=4\\sec\\theta=4\\cdot\\dfrac{5}{4}=5$; the numerator is $8$."
+    },
+    {
+     "label": "分母",
+     "labelEn": "Denominator",
+     "text": "$3\\tan(270^\\circ-\\theta)=3\\cot\\theta=3\\cdot\\left(-\\dfrac{4}{3}\\right)=-4$；$10\\sin(270^\\circ+\\theta)=10(-\\cos\\theta)=-8$。分母 $=-4-(-8)=4$。",
+     "textEn": "$3\\tan(270^\\circ-\\theta)=3\\cot\\theta=3\\cdot\\left(-\\dfrac{4}{3}\\right)=-4$ and $10\\sin(270^\\circ+\\theta)=10(-\\cos\\theta)=-8$; the denominator is $-4-(-8)=4$."
+    },
+    {
+     "label": "结果",
+     "labelEn": "Result",
+     "text": "$\\dfrac{8}{4}=2$。",
+     "textEn": "$\\dfrac{8}{4}=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\tan(270^\\circ-\\theta)=\\cot\\theta$ 这一步先换函数再定符号，两个动作分开做不易乱；分母里的 $10\\sin(270^\\circ+\\theta)$ 是 $-10\\cos\\theta$，负号别丢。",
+     "textEn": "In $\\tan(270^\\circ-\\theta)=\\cot\\theta$ switch the function first and fix the sign second, keeping the two steps apart; the term $10\\sin(270^\\circ+\\theta)$ is $-10\\cos\\theta$, so do not drop the minus."
+    }
+   ]
+  },
+  {
+   "no": "22",
+   "date": "2025-06-25",
+   "page": 1,
+   "file": "2025-06-25-p01-22.webp",
+   "nq": "notes/q/ch09/2025-06-25-p01-22.webp",
+   "topicZh": "诱导公式求分式",
+   "topicEn": "A rational expression via reduction",
+   "zh": "已知 $12\\tan\\theta=5$ 且 $\\cos\\theta<0$，求 $$\\dfrac{13\\sin(180^\\circ-\\theta)-12\\sec(180^\\circ+\\theta)}{5\\cot(-\\theta)+26\\cos(360^\\circ+\\theta)}$$。",
+   "en": "Given $12\\tan\\theta=5$ with $\\cos\\theta<0$, evaluate $$\\dfrac{13\\sin(180^\\circ-\\theta)-12\\sec(180^\\circ+\\theta)}{5\\cot(-\\theta)+26\\cos(360^\\circ+\\theta)}$$.",
+   "hint": "$\\tan=\\dfrac{5}{12}>0$ 而 $\\cos<0$，落在第三象限，$\\sin$、$\\cos$ 都取负；四个括号分别化成 $\\sin\\theta$、$-\\sec\\theta$、$-\\cot\\theta$、$\\cos\\theta$。",
+   "hintEn": "$\\tan=\\dfrac{5}{12}>0$ with $\\cos<0$ gives the third quadrant, so both sine and cosine are negative; the brackets become $\\sin\\theta$, $-\\sec\\theta$, $-\\cot\\theta$ and $\\cos\\theta$.",
+   "sol": [
+    {
+     "label": "定位",
+     "labelEn": "Locate",
+     "text": "$\\tan\\theta=\\dfrac{5}{12}$，第三象限：$\\sin\\theta=-\\dfrac{5}{13}$、$\\cos\\theta=-\\dfrac{12}{13}$。",
+     "textEn": "$\\tan\\theta=\\dfrac{5}{12}$ in the third quadrant: $\\sin\\theta=-\\dfrac{5}{13}$ and $\\cos\\theta=-\\dfrac{12}{13}$."
+    },
+    {
+     "label": "分子",
+     "labelEn": "Numerator",
+     "text": "$13\\sin(180^\\circ-\\theta)=13\\sin\\theta=-5$；$12\\sec(180^\\circ+\\theta)=12(-\\sec\\theta)=-12\\cdot\\left(-\\dfrac{13}{12}\\right)=13$。分子 $=-18$。",
+     "textEn": "$13\\sin(180^\\circ-\\theta)=13\\sin\\theta=-5$ and $12\\sec(180^\\circ+\\theta)=12(-\\sec\\theta)=-12\\cdot\\left(-\\dfrac{13}{12}\\right)=13$; the numerator is $-18$."
+    },
+    {
+     "label": "分母",
+     "labelEn": "Denominator",
+     "text": "$5\\cot(-\\theta)=-5\\cot\\theta=-5\\cdot\\dfrac{12}{5}=-12$；$26\\cos(360^\\circ+\\theta)=26\\cos\\theta=-24$。分母 $=-36$。",
+     "textEn": "$5\\cot(-\\theta)=-5\\cot\\theta=-5\\cdot\\dfrac{12}{5}=-12$ and $26\\cos(360^\\circ+\\theta)=26\\cos\\theta=-24$; the denominator is $-36$."
+    },
+    {
+     "label": "结果",
+     "labelEn": "Result",
+     "text": "$\\dfrac{-18}{-36}=\\dfrac{1}{2}$。",
+     "textEn": "$\\dfrac{-18}{-36}=\\dfrac{1}{2}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\cot\\theta=\\dfrac{1}{\\tan\\theta}=\\dfrac{12}{5}$，第三象限 $\\cot$ 为正；系数 $13$、$12$、$26$ 与分母恰好约掉，题目是刻意配的，所以答案很干净。",
+     "textEn": "$\\cot\\theta=\\dfrac{1}{\\tan\\theta}=\\dfrac{12}{5}$, positive in the third quadrant; the coefficients 13, 12 and 26 are chosen to cancel, which is why the answer comes out clean."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-06-25",
+   "page": 1,
+   "file": "2025-06-25-p01-2_4.webp",
+   "nq": "notes/q/ch09/2025-06-25-p01-2_4.webp",
+   "topicZh": "参数角求正弦与余割",
+   "topicEn": "Sine and cosecant from a cotangent",
+   "zh": "已知 $\\cot\\theta=k$，$\\dfrac{3\\pi}{2}<\\theta<2\\pi$，以 $k$ 表示：(a) $\\sin(3\\pi+\\theta)$　(b) $\\csc\\left(-\\theta-\\dfrac{5\\pi}{2}\\right)$",
+   "en": "Given $\\cot\\theta=k$ with $\\dfrac{3\\pi}{2}<\\theta<2\\pi$, express in terms of $k$: (a) $\\sin(3\\pi+\\theta)$　(b) $\\csc\\left(-\\theta-\\dfrac{5\\pi}{2}\\right)$",
+   "hint": "第四象限里 $\\cot$ 取负，所以 $k<0$；取 $y=-1$、$x=-k$、$r=\\sqrt{1+k^2}$ 最省事，再用诱导公式把式子化到 $\\sin\\theta$、$\\cos\\theta$。",
+   "hintEn": "In the fourth quadrant $\\cot$ is negative, so $k<0$; take $y=-1$, $x=-k$, $r=\\sqrt{1+k^2}$, then reduce both expressions to $\\sin\\theta$ and $\\cos\\theta$.",
+   "sol": [
+    {
+     "label": "取点",
+     "labelEn": "Coordinates",
+     "text": "$\\cot\\theta=\\dfrac{x}{y}=k$，取 $x=-k$、$y=-1$（因 $k<0$ 故 $x>0$），$r=\\sqrt{1+k^2}$。于是 $\\sin\\theta=-\\dfrac{1}{\\sqrt{1+k^2}}$，$\\cos\\theta=\\dfrac{-k}{\\sqrt{1+k^2}}$。",
+     "textEn": "From $\\cot\\theta=\\dfrac{x}{y}=k$ take $x=-k$, $y=-1$ (so $x>0$ as $k<0$) and $r=\\sqrt{1+k^2}$; hence $\\sin\\theta=-\\dfrac{1}{\\sqrt{1+k^2}}$ and $\\cos\\theta=\\dfrac{-k}{\\sqrt{1+k^2}}$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sin(3\\pi+\\theta)=-\\sin\\theta=\\dfrac{1}{\\sqrt{1+k^2}}$。",
+     "textEn": "$\\sin(3\\pi+\\theta)=-\\sin\\theta=\\dfrac{1}{\\sqrt{1+k^2}}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\sin\\left(-\\theta-\\dfrac{5\\pi}{2}\\right)=-\\sin\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=-\\sin\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\cos\\theta$，故 $\\csc\\left(-\\theta-\\dfrac{5\\pi}{2}\\right)=-\\sec\\theta=\\dfrac{\\sqrt{1+k^2}}{k}$。",
+     "textEn": "$\\sin\\left(-\\theta-\\dfrac{5\\pi}{2}\\right)=-\\sin\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=-\\sin\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\cos\\theta$, so $\\csc\\left(-\\theta-\\dfrac{5\\pi}{2}\\right)=-\\sec\\theta=\\dfrac{\\sqrt{1+k^2}}{k}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(b) 按定义算得 $\\dfrac{\\sqrt{1+k^2}}{k}$；原稿这里写成负号，与其上一行 $\\cos\\theta=\\dfrac{-k}{\\sqrt{1+k^2}}$ 对不上。因为 $k<0$，正确答案为负值，与原稿差一个符号。",
+     "textEn": "(b) comes out as $\\dfrac{\\sqrt{1+k^2}}{k}$; the scan writes it with a leading minus, which contradicts its own line $\\cos\\theta=\\dfrac{-k}{\\sqrt{1+k^2}}$. Since $k<0$ the correct value is negative, so the scan is off by one sign."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-06-25",
+   "page": 1,
+   "file": "2025-06-25-p01-2_5.webp",
+   "nq": "notes/q/ch09/2025-06-25-p01-2_5.webp",
+   "topicZh": "由分式方程求余弦",
+   "topicEn": "Cosine from a rational equation",
+   "zh": "已知 $\\dfrac{\\sec(\\pi-\\theta)}{3\\cot\\left(\\dfrac{\\pi}{2}+\\theta\\right)}=\\dfrac{1}{2}$，$\\dfrac{\\pi}{2}<\\theta<\\pi$，求 $\\cos(\\pi-\\theta)$。",
+   "en": "Given $\\dfrac{\\sec(\\pi-\\theta)}{3\\cot\\left(\\dfrac{\\pi}{2}+\\theta\\right)}=\\dfrac{1}{2}$ with $\\dfrac{\\pi}{2}<\\theta<\\pi$, find $\\cos(\\pi-\\theta)$.",
+   "hint": "$\\sec(\\pi-\\theta)=-\\sec\\theta$，$\\cot\\left(\\dfrac{\\pi}{2}+\\theta\\right)=-\\tan\\theta$，两个负号先约掉，方程会缩成只含 $\\sin\\theta$。",
+   "hintEn": "$\\sec(\\pi-\\theta)=-\\sec\\theta$ and $\\cot\\left(\\dfrac{\\pi}{2}+\\theta\\right)=-\\tan\\theta$; the two minus signs cancel and the equation collapses to one in $\\sin\\theta$.",
+   "sol": [
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$\\sec(\\pi-\\theta)=-\\sec\\theta$，$\\cot\\left(\\dfrac{\\pi}{2}+\\theta\\right)=-\\tan\\theta$，故 $\\dfrac{-\\sec\\theta}{-3\\tan\\theta}=\\dfrac{\\sec\\theta}{3\\tan\\theta}=\\dfrac{1}{2}$。",
+     "textEn": "$\\sec(\\pi-\\theta)=-\\sec\\theta$ and $\\cot\\left(\\dfrac{\\pi}{2}+\\theta\\right)=-\\tan\\theta$, so $\\dfrac{-\\sec\\theta}{-3\\tan\\theta}=\\dfrac{\\sec\\theta}{3\\tan\\theta}=\\dfrac{1}{2}$."
+    },
+    {
+     "label": "求 sin",
+     "labelEn": "Find sine",
+     "text": "$\\dfrac{\\sec\\theta}{3\\tan\\theta}=\\dfrac{1}{3\\sin\\theta}=\\dfrac{1}{2}$，故 $\\sin\\theta=\\dfrac{2}{3}$。",
+     "textEn": "$\\dfrac{\\sec\\theta}{3\\tan\\theta}=\\dfrac{1}{3\\sin\\theta}=\\dfrac{1}{2}$, so $\\sin\\theta=\\dfrac{2}{3}$."
+    },
+    {
+     "label": "求值",
+     "labelEn": "Evaluate",
+     "text": "$\\theta$ 在第二象限，$\\cos\\theta=-\\sqrt{1-\\dfrac{4}{9}}=-\\dfrac{\\sqrt{5}}{3}$，故 $\\cos(\\pi-\\theta)=-\\cos\\theta=\\dfrac{\\sqrt{5}}{3}$。",
+     "textEn": "$\\theta$ is in the second quadrant, so $\\cos\\theta=-\\sqrt{1-\\dfrac{4}{9}}=-\\dfrac{\\sqrt{5}}{3}$ and $\\cos(\\pi-\\theta)=-\\cos\\theta=\\dfrac{\\sqrt{5}}{3}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\dfrac{\\sec\\theta}{\\tan\\theta}=\\dfrac{1/\\cos\\theta}{\\sin\\theta/\\cos\\theta}=\\dfrac{1}{\\sin\\theta}$，把 $\\cos\\theta$ 约掉是本题的关键一步；最后 $\\cos(\\pi-\\theta)=-\\cos\\theta$ 又翻一次符号。",
+     "textEn": "$\\dfrac{\\sec\\theta}{\\tan\\theta}=\\dfrac{1/\\cos\\theta}{\\sin\\theta/\\cos\\theta}=\\dfrac{1}{\\sin\\theta}$ cancels the cosine and is the key step; finally $\\cos(\\pi-\\theta)=-\\cos\\theta$ flips the sign again."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-06-25",
+   "page": 2,
+   "file": "2025-06-25-p02-2_6.webp",
+   "nq": "notes/q/ch09/2025-06-25-p02-2_6.webp",
+   "topicZh": "绝对值正弦作图",
+   "topicEn": "Sketching an absolute sine",
+   "zh": "画出 $y=|\\sin 2x|$ 的图象，$-\\pi<x<\\pi$。",
+   "en": "Sketch $y=|\\sin 2x|$ for $-\\pi<x<\\pi$.",
+   "hint": "先画 $y=\\sin2x$（周期 $\\pi$），再把 $x$ 轴下方的拱翻上去；$|\\sin|$ 的周期因此减半成 $\\dfrac{\\pi}{2}$。",
+   "hintEn": "Draw $y=\\sin2x$ (period $\\pi$), then reflect the arches below the axis upward; this halves the period to $\\dfrac{\\pi}{2}$.",
+   "sol": [
+    {
+     "label": "周期",
+     "labelEn": "Period",
+     "text": "$y=\\sin2x$ 的周期 $T=\\dfrac{2\\pi}{2}=\\pi$；取绝对值后负拱翻正，周期再减半，$T=\\dfrac{\\pi}{2}$。",
+     "textEn": "$y=\\sin2x$ has period $T=\\dfrac{2\\pi}{2}=\\pi$; taking the modulus turns negative arches positive, halving it again to $T=\\dfrac{\\pi}{2}$."
+    },
+    {
+     "label": "关键点",
+     "labelEn": "Key points",
+     "text": "在 $-\\pi<x<\\pi$ 内 $2x$ 走过 $-2\\pi$ 到 $2\\pi$，零点为 $x=-\\pi,-\\dfrac{\\pi}{2},0,\\dfrac{\\pi}{2},\\pi$，每段中点取到峰值 $1$。",
+     "textEn": "On $-\\pi<x<\\pi$ the angle $2x$ runs from $-2\\pi$ to $2\\pi$, with zeros at $x=-\\pi,-\\dfrac{\\pi}{2},0,\\dfrac{\\pi}{2},\\pi$ and peaks of $1$ at the midpoints."
+    },
+    {
+     "label": "形状",
+     "labelEn": "Shape",
+     "text": "图上是四个高为 $1$ 的拱，全部在 $x$ 轴上方，每个端点与 $x$ 轴相切。",
+     "textEn": "The picture shows four arches of height $1$, all above the axis and tangent to it at each end."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写「$2T=2\\pi$ 故 $T=\\pi$」，那是 $y=\\sin2x$ 的周期；加了绝对值后图上实际是四个拱、间距 $\\dfrac{\\pi}{2}$，横轴应按 $\\dfrac{\\pi}{2}$ 标。",
+     "textEn": "The scan writes \"$2T=2\\pi$ so $T=\\pi$\", the period of $y=\\sin2x$; with the modulus the drawing has four arches spaced $\\dfrac{\\pi}{2}$ apart, so the axis should be labelled with $\\dfrac{\\pi}{2}$."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-06-25",
+   "page": 3,
+   "file": "2025-06-25-p03-2_7.webp",
+   "nq": "notes/q/ch09/2025-06-25-p03-2_7.webp",
+   "topicZh": "同坐标系连环作图",
+   "topicEn": "Four graphs in one system",
+   "zh": "在同一坐标系里依次画出下列图象，$-2\\pi<x<2\\pi$：(a) $y=\\sin(2x)$　(b) $y=\\sin\\left(2x+\\dfrac{\\pi}{2}\\right)$　(c) $y=3\\sin\\left(2x+\\dfrac{\\pi}{2}\\right)$　(d) $y=1+3\\sin\\left(2x+\\dfrac{\\pi}{2}\\right)$",
+   "en": "Sketch sequentially in the same coordinate system, $-2\\pi<x<2\\pi$: (a) $y=\\sin(2x)$　(b) $y=\\sin\\left(2x+\\dfrac{\\pi}{2}\\right)$　(c) $y=3\\sin\\left(2x+\\dfrac{\\pi}{2}\\right)$　(d) $y=1+3\\sin\\left(2x+\\dfrac{\\pi}{2}\\right)$",
+   "hint": "四步各只改一个要素：先压周期，再左移 $\\dfrac{\\pi}{4}$，再拉高三倍，最后整体上移 $1$。把 $2x+\\dfrac{\\pi}{2}$ 提成 $2\\left(x+\\dfrac{\\pi}{4}\\right)$ 才看得出平移量。",
+   "hintEn": "Each step changes one feature only: compress the period, shift left by $\\dfrac{\\pi}{4}$, stretch threefold, then lift by $1$. Rewrite $2x+\\dfrac{\\pi}{2}$ as $2\\left(x+\\dfrac{\\pi}{4}\\right)$ to read off the shift.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$y=\\sin2x$：周期 $\\pi$，振幅 $1$，过原点。",
+     "textEn": "$y=\\sin2x$: period $\\pi$, amplitude $1$, through the origin."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$y=\\sin\\left[2\\left(x+\\dfrac{\\pi}{4}\\right)\\right]$：把 (a) 整条左移 $\\dfrac{\\pi}{4}$，周期仍为 $\\pi$。",
+     "textEn": "$y=\\sin\\left[2\\left(x+\\dfrac{\\pi}{4}\\right)\\right]$: shift (a) left by $\\dfrac{\\pi}{4}$, period still $\\pi$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$y=3\\sin\\left[2\\left(x+\\dfrac{\\pi}{4}\\right)\\right]$：振幅放大到 $3$，峰 $3$、谷 $-3$，零点位置与 (b) 相同。",
+     "textEn": "$y=3\\sin\\left[2\\left(x+\\dfrac{\\pi}{4}\\right)\\right]$: amplitude becomes $3$, peaks $3$ and troughs $-3$, zeros unchanged from (b)."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$y=1+3\\sin\\left[2\\left(x+\\dfrac{\\pi}{4}\\right)\\right]$：把 (c) 整体上移 $1$，峰 $4$、谷 $-2$，平衡线为 $y=1$。",
+     "textEn": "$y=1+3\\sin\\left[2\\left(x+\\dfrac{\\pi}{4}\\right)\\right]$: lift (c) by $1$, giving peaks $4$, troughs $-2$ and equilibrium $y=1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "「左加右减」作用在 $x$ 上，但系数 $2$ 要先提出来，否则会把 $\\dfrac{\\pi}{4}$ 的平移误读成 $\\dfrac{\\pi}{2}$。",
+     "textEn": "The shift rule acts on $x$, but the factor $2$ must be taken out first, or the shift of $\\dfrac{\\pi}{4}$ is misread as $\\dfrac{\\pi}{2}$."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-06-25",
+   "page": 3,
+   "file": "2025-06-25-p03-2_8.webp",
+   "nq": "notes/q/ch09/2025-06-25-p03-2_8.webp",
+   "topicZh": "由极值与周期定系数",
+   "topicEn": "Coefficients from extremes and period",
+   "zh": "已知函数 $y=a\\sin bx+c$，$a>0$，$b>0$。最大值为 $4$，最小值为 $-2$，周期为 $\\dfrac{\\pi}{2}$，求 $a$、$b$、$c$。",
+   "en": "Given $y=a\\sin bx+c$ with $a>0$ and $b>0$, maximum $4$, minimum $-2$ and period $\\dfrac{\\pi}{2}$, find $a$, $b$ and $c$.",
+   "hint": "振幅是极差的一半，竖直位移是极值的平均；周期用 $\\dfrac{2\\pi}{b}$ 反解 $b$。",
+   "hintEn": "The amplitude is half the range, the vertical shift is the average of the extremes, and $\\dfrac{2\\pi}{b}$ gives $b$.",
+   "sol": [
+    {
+     "label": "振幅",
+     "labelEn": "Amplitude",
+     "text": "$a=\\dfrac{4-(-2)}{2}=3$。",
+     "textEn": "$a=\\dfrac{4-(-2)}{2}=3$."
+    },
+    {
+     "label": "位移",
+     "labelEn": "Shift",
+     "text": "$c=\\dfrac{4+(-2)}{2}=1$。",
+     "textEn": "$c=\\dfrac{4+(-2)}{2}=1$."
+    },
+    {
+     "label": "周期",
+     "labelEn": "Period",
+     "text": "$\\dfrac{2\\pi}{b}=\\dfrac{\\pi}{2}$，故 $b=4$。",
+     "textEn": "$\\dfrac{2\\pi}{b}=\\dfrac{\\pi}{2}$, so $b=4$."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "$a=3$，$b=4$，$c=1$。",
+     "textEn": "$a=3$, $b=4$, $c=1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写 $bT=2\\pi$ 再代 $T=\\dfrac{\\pi}{2}$，与 $\\dfrac{2\\pi}{b}=T$ 是同一件事。",
+     "textEn": "The scan writes $bT=2\\pi$ and substitutes $T=\\dfrac{\\pi}{2}$, the same relation as $\\dfrac{2\\pi}{b}=T$."
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "date": "2025-06-25",
+   "page": 3,
+   "file": "2025-06-25-p03-13.webp",
+   "nq": "notes/q/ch09/2025-06-25-p03-13.webp",
+   "topicZh": "辨认余弦图象",
+   "topicEn": "Identifying a cosine graph",
+   "zh": "以下何者是 $y=-2\\cos2x$ 的图像？",
+   "en": "Which of the following is the graph of $y=-2\\cos2x$?",
+   "hint": "先看 $x=0$：$y=-2$，起点在谷底；再看周期 $T=\\pi$。两个条件就能筛掉大部分选项。",
+   "hintEn": "Test $x=0$: $y=-2$, so it starts at a trough; then the period $T=\\pi$. Two facts screen most options.",
+   "sol": [
+    {
+     "label": "起点",
+     "labelEn": "Starting point",
+     "text": "$x=0$ 时 $y=-2\\cos0=-2$，曲线从最低点出发，排除在 $y=2$ 或 $y=0$ 起步的选项。",
+     "textEn": "At $x=0$, $y=-2\\cos0=-2$, so the curve starts at its lowest point, ruling out options starting at $y=2$ or $y=0$."
+    },
+    {
+     "label": "周期",
+     "labelEn": "Period",
+     "text": "$T=\\dfrac{2\\pi}{2}=\\pi$，在 $[0,2\\pi]$ 内应有两个完整周期，排除只画一个周期的选项。",
+     "textEn": "$T=\\dfrac{2\\pi}{2}=\\pi$, so $[0,2\\pi]$ holds two full cycles, ruling out options with a single cycle."
+    },
+    {
+     "label": "答案",
+     "labelEn": "Answer",
+     "text": "符合「起点 $-2$、周期 $\\pi$」的是 B。",
+     "textEn": "The option with start $-2$ and period $\\pi$ is B."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$y=-2\\cos2x$ 与 $y=2\\cos2x$ 互为上下倒反，就是原稿旁注写的「上下倒反」；也可看成 $y=2\\sin\\left(2x-\\dfrac{\\pi}{2}\\right)$，起点同样落在谷底。",
+     "textEn": "$y=-2\\cos2x$ is $y=2\\cos2x$ flipped vertically, exactly the note on the scan; equivalently $y=2\\sin\\left(2x-\\dfrac{\\pi}{2}\\right)$, which also starts at a trough."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-06-25",
+   "page": 3,
+   "file": "2025-06-25-p03-2_9.webp",
+   "nq": "notes/q/ch09/2025-06-25-p03-2_9.webp",
+   "topicZh": "反三角求值",
+   "topicEn": "Evaluating inverse trigonometric values",
+   "zh": "求下列各值：(a) $\\cos^{-1}0.6959$　(b) $\\sin^{-1}\\left(-\\dfrac{\\pi}{6}\\right)$　(c) $\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{4}\\right)$",
+   "en": "Find: (a) $\\cos^{-1}0.6959$　(b) $\\sin^{-1}\\left(-\\dfrac{\\pi}{6}\\right)$　(c) $\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{4}\\right)$",
+   "hint": "反三角函数给的是「角度」，注意 (b) 括号里是数值 $-\\dfrac{\\pi}{6}\\approx-0.5236$，不是角 $\\dfrac{\\pi}{6}$；(c) 要先看 $\\dfrac{3\\pi}{4}$ 是否落在 $\\tan^{-1}$ 的主值区间。",
+   "hintEn": "Inverse functions return an angle. In (b) the argument is the number $-\\dfrac{\\pi}{6}\\approx-0.5236$, not an angle; in (c) check whether $\\dfrac{3\\pi}{4}$ lies in the principal range of $\\tan^{-1}$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\cos^{-1}0.6959\\approx45.9^\\circ$（约 $0.801$ rad）。",
+     "textEn": "$\\cos^{-1}0.6959\\approx45.9^\\circ$ (about $0.801$ rad)."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "括号里是数值 $-\\dfrac{\\pi}{6}$，用弧度模式算：$\\sin^{-1}(-0.5236)\\approx-31.5^\\circ$（约 $-0.550$ rad）。",
+     "textEn": "The bracket is the number $-\\dfrac{\\pi}{6}$; in radian mode $\\sin^{-1}(-0.5236)\\approx-31.5^\\circ$ (about $-0.550$ rad)."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\tan\\dfrac{3\\pi}{4}=-1$，而 $\\tan^{-1}(-1)=-\\dfrac{\\pi}{4}=-45^\\circ$，因为主值区间是 $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$，不含 $\\dfrac{3\\pi}{4}$。",
+     "textEn": "$\\tan\\dfrac{3\\pi}{4}=-1$ and $\\tan^{-1}(-1)=-\\dfrac{\\pi}{4}=-45^\\circ$, since the principal range $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$ excludes $\\dfrac{3\\pi}{4}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(c) 是这组题唯一有陷阱的：$\\tan^{-1}(\\tan x)=x$ 只在 $x\\in\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$ 时成立，$\\dfrac{3\\pi}{4}$ 超出区间，必须先算 $\\tan$ 再取反。",
+     "textEn": "(c) is the only trap: since $\\tan^{-1}(\\tan x)=x$ holds only on $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$, the tangent must be evaluated before inverting."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-06-25",
+   "page": 4,
+   "file": "2025-06-25-p04-3_1.webp",
+   "nq": "notes/q/ch09/2025-06-25-p04-3_1.webp",
+   "topicZh": "反三角与三角的复合",
+   "topicEn": "Composites with inverse functions",
+   "zh": "求下列各值：(a) $\\sin\\left(\\sin^{-1}\\dfrac{4}{5}\\right)$　(b) $\\sin\\left[\\sin^{-1}\\left(-\\dfrac{4}{5}\\right)\\right]$　(c) $\\sin(\\sin^{-1}0)$　(d) $\\sin^{-1}\\left(\\sin\\dfrac{\\pi}{4}\\right)$　(e) $\\cos^{-1}\\left(-\\dfrac{3}{4}\\right)$　(f) $\\cos\\left[\\cos^{-1}\\left(-\\dfrac{1}{4}\\right)\\right]$　(g) $\\cot(\\cot^{-1}\\sqrt{3})$　(h) $\\tan(\\tan^{-1}0.4)$　(i) $\\sin\\left(\\sin^{-1}\\dfrac{1}{2}+\\cos^{-1}\\dfrac{1}{2}\\right)$",
+   "en": "Find: (a) $\\sin\\left(\\sin^{-1}\\dfrac{4}{5}\\right)$　(b) $\\sin\\left[\\sin^{-1}\\left(-\\dfrac{4}{5}\\right)\\right]$　(c) $\\sin(\\sin^{-1}0)$　(d) $\\sin^{-1}\\left(\\sin\\dfrac{\\pi}{4}\\right)$　(e) $\\cos^{-1}\\left(-\\dfrac{3}{4}\\right)$　(f) $\\cos\\left[\\cos^{-1}\\left(-\\dfrac{1}{4}\\right)\\right]$　(g) $\\cot(\\cot^{-1}\\sqrt{3})$　(h) $\\tan(\\tan^{-1}0.4)$　(i) $\\sin\\left(\\sin^{-1}\\dfrac{1}{2}+\\cos^{-1}\\dfrac{1}{2}\\right)$",
+   "hint": "「函数套反函数」在定义域内直接抵消；「反函数套函数」要先确认角在主值区间内。两种顺序是这九小题的唯一区别。",
+   "hintEn": "\"Function outside inverse\" cancels within the domain; \"inverse outside function\" needs the angle checked against the principal range. That ordering is the only distinction among the nine items.",
+   "sol": [
+    {
+     "label": "(a)-(c)",
+     "labelEn": "(a)-(c)",
+     "text": "(a) $=\\dfrac{4}{5}$；(b) $=-\\dfrac{4}{5}$；(c) $=0$。反函数给的是 $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$ 内的角，$\\sin$ 作用回去就是原数。",
+     "textEn": "(a) $=\\dfrac{4}{5}$; (b) $=-\\dfrac{4}{5}$; (c) $=0$. The inverse returns an angle in $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, and sine sends it back to the original number."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$\\dfrac{\\pi}{4}\\in\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$，故 $\\sin^{-1}\\left(\\sin\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi}{4}$。",
+     "textEn": "$\\dfrac{\\pi}{4}\\in\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, so $\\sin^{-1}\\left(\\sin\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi}{4}$."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "$\\cos^{-1}\\left(-\\dfrac{3}{4}\\right)\\approx138.59^\\circ$，在 $[0,\\pi]$ 内的第二象限。",
+     "textEn": "$\\cos^{-1}\\left(-\\dfrac{3}{4}\\right)\\approx138.59^\\circ$, second quadrant within $[0,\\pi]$."
+    },
+    {
+     "label": "(f)-(h)",
+     "labelEn": "(f)-(h)",
+     "text": "(f) $=-\\dfrac{1}{4}$；(g) $=\\sqrt{3}$，也可写 $\\cot\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi}{3}\\right)=\\cot\\dfrac{\\pi}{6}=\\sqrt{3}$；(h) $=0.4$。",
+     "textEn": "(f) $=-\\dfrac{1}{4}$; (g) $=\\sqrt{3}$, also $\\cot\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi}{3}\\right)=\\cot\\dfrac{\\pi}{6}=\\sqrt{3}$; (h) $=0.4$."
+    },
+    {
+     "label": "(i)",
+     "labelEn": "(i)",
+     "text": "两个反函数值都在 $\\left[0,\\dfrac{\\pi}{2}\\right]$ 内且互为余角，和为 $\\dfrac{\\pi}{2}$，故 $\\sin\\dfrac{\\pi}{2}=1$。",
+     "textEn": "Both inverse values lie in $\\left[0,\\dfrac{\\pi}{2}\\right]$ and are complementary, so their sum is $\\dfrac{\\pi}{2}$ and the answer is $1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(g) 的原稿写成 $\\cot\\left(\\dfrac{\\pi}{2}-\\tan^{-1}\\sqrt{3}\\right)$，是借 $\\cot^{-1}x=\\dfrac{\\pi}{2}-\\tan^{-1}x$ 来算；直接看出 $\\cot^{-1}\\sqrt{3}=\\dfrac{\\pi}{6}$ 也一样得 $\\sqrt{3}$。",
+     "textEn": "In (g) the scan writes $\\cot\\left(\\dfrac{\\pi}{2}-\\tan^{-1}\\sqrt{3}\\right)$, using $\\cot^{-1}x=\\dfrac{\\pi}{2}-\\tan^{-1}x$; reading $\\cot^{-1}\\sqrt{3}=\\dfrac{\\pi}{6}$ directly gives the same $\\sqrt{3}$."
+    }
+   ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-06-25",
+   "page": 5,
+   "file": "2025-06-25-p05-3_2.webp",
+   "nq": "notes/q/ch09/2025-06-25-p05-3_2.webp",
+   "topicZh": "解含反三角的方程",
+   "topicEn": "Equations with inverse functions",
+   "zh": "解下列方程：(a) $\\cos^{-1}(3x+2)=\\dfrac{\\pi}{3}$　(b) $\\tan^{-1}x^2=\\dfrac{\\pi}{4}$　(c) $\\pi-4\\tan^{-1}(3x+2)=0$",
+   "en": "Solve: (a) $\\cos^{-1}(3x+2)=\\dfrac{\\pi}{3}$　(b) $\\tan^{-1}x^2=\\dfrac{\\pi}{4}$　(c) $\\pi-4\\tan^{-1}(3x+2)=0$",
+   "hint": "反函数方程的做法固定：两边取对应的三角函数把反函数剥掉，再解代数方程；解完检查是否落在反函数的定义域内。",
+   "hintEn": "Always the same move: apply the matching trigonometric function to both sides, strip the inverse, solve, then check the domain.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$3x+2=\\cos\\dfrac{\\pi}{3}=\\dfrac{1}{2}$，故 $3x=-\\dfrac{3}{2}$，$x=-\\dfrac{1}{2}$。",
+     "textEn": "$3x+2=\\cos\\dfrac{\\pi}{3}=\\dfrac{1}{2}$, so $3x=-\\dfrac{3}{2}$ and $x=-\\dfrac{1}{2}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$x^2=\\tan\\dfrac{\\pi}{4}=1$，故 $x=\\pm1$。",
+     "textEn": "$x^2=\\tan\\dfrac{\\pi}{4}=1$, so $x=\\pm1$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\tan^{-1}(3x+2)=\\dfrac{\\pi}{4}$，$3x+2=1$，故 $x=-\\dfrac{1}{3}$。",
+     "textEn": "$\\tan^{-1}(3x+2)=\\dfrac{\\pi}{4}$, so $3x+2=1$ and $x=-\\dfrac{1}{3}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(b) 的平方在 $\\tan^{-1}$ 里面，两个根 $\\pm1$ 都留；(a) 的答案要满足 $-1\\le3x+2\\le1$，$x=-\\dfrac{1}{2}$ 代回得 $\\dfrac{1}{2}$，符合。",
+     "textEn": "In (b) the square sits inside $\\tan^{-1}$, so both roots are kept; in (a) the answer must satisfy $-1\\le3x+2\\le1$, and $x=-\\dfrac{1}{2}$ gives $\\dfrac{1}{2}$, which is valid."
+    }
+   ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-06-25",
+   "page": 5,
+   "file": "2025-06-25-p05-1_1.webp",
+   "nq": "notes/q/ch09/2025-06-25-p05-1_1.webp",
+   "topicZh": "第三象限求正切减正割",
+   "topicEn": "Tangent minus secant in Q3",
+   "zh": "已知 $\\sin\\theta=-\\dfrac{3}{5}$，$180^\\circ<\\theta<270^\\circ$，求 $\\tan\\theta-\\sec\\theta$。［2001］",
+   "en": "Given $\\sin\\theta=-\\dfrac{3}{5}$ with $180^\\circ<\\theta<270^\\circ$, find $\\tan\\theta-\\sec\\theta$. [2001]",
+   "hint": "第三象限补出 $x=-4$，$\\tan=\\dfrac{y}{x}$、$\\sec=\\dfrac{r}{x}$，两项都是负除负，结果为正是关键。",
+   "hintEn": "In the third quadrant $x=-4$; both $\\tan=\\dfrac{y}{x}$ and $\\sec=\\dfrac{r}{x}$ divide negative by negative, which is the crux.",
+   "sol": [
+    {
+     "label": "补边",
+     "labelEn": "Find the side",
+     "text": "$y=-3$，$r=5$，$x^2=25-9=16$，第三象限取 $x=-4$。",
+     "textEn": "$y=-3$, $r=5$, $x^2=25-9=16$, and $x=-4$ in the third quadrant."
+    },
+    {
+     "label": "两项",
+     "labelEn": "Two values",
+     "text": "$\\tan\\theta=\\dfrac{-3}{-4}=\\dfrac{3}{4}$，$\\sec\\theta=\\dfrac{5}{-4}=-\\dfrac{5}{4}$。",
+     "textEn": "$\\tan\\theta=\\dfrac{-3}{-4}=\\dfrac{3}{4}$ and $\\sec\\theta=\\dfrac{5}{-4}=-\\dfrac{5}{4}$."
+    },
+    {
+     "label": "结果",
+     "labelEn": "Result",
+     "text": "$\\tan\\theta-\\sec\\theta=\\dfrac{3}{4}+\\dfrac{5}{4}=2$。",
+     "textEn": "$\\tan\\theta-\\sec\\theta=\\dfrac{3}{4}+\\dfrac{5}{4}=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\sec$ 在第三象限为负，减一个负数就变成加；漏掉这个符号会得到 $-\\dfrac{1}{2}$，是最常见的错法。",
+     "textEn": "Secant is negative in the third quadrant, so subtracting it adds; missing the sign gives $-\\dfrac{1}{2}$, the usual mistake."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-06-25",
+   "page": 5,
+   "file": "2025-06-25-p05-1_2.webp",
+   "nq": "notes/q/ch09/2025-06-25-p05-1_2.webp",
+   "topicZh": "第二象限求平移余弦",
+   "topicEn": "A shifted cosine in Q2",
+   "zh": "已知 $\\sin\\theta=a$，$\\theta$ 在第二象限，求 $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)$ 的值。",
+   "en": "Given $\\sin\\theta=a$ with $\\theta$ in the second quadrant, find $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)$.",
+   "hint": "$\\dfrac{5\\pi}{2}$ 是 $\\dfrac{\\pi}{2}$ 的奇数倍，$\\cos$ 会变 $\\sin$；先减 $2\\pi$ 再看符号，最后只剩 $\\sin\\theta$。",
+   "hintEn": "$\\dfrac{5\\pi}{2}$ is an odd multiple of $\\dfrac{\\pi}{2}$, so cosine switches to sine; drop $2\\pi$, fix the sign, and only $\\sin\\theta$ remains.",
+   "sol": [
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=\\cos\\left(\\theta+\\dfrac{\\pi}{2}+2\\pi\\right)=\\cos\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\sin\\theta$。",
+     "textEn": "$\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=\\cos\\left(\\theta+\\dfrac{\\pi}{2}+2\\pi\\right)=\\cos\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\sin\\theta$."
+    },
+    {
+     "label": "代入",
+     "labelEn": "Substitute",
+     "text": "原式 $=-\\sin\\theta=-a$。",
+     "textEn": "The expression equals $-\\sin\\theta=-a$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "「第二象限」这个条件其实用不到，因为结果里没有 $\\cos\\theta$；多余条件不影响作答，但要知道它为什么多余。",
+     "textEn": "The second-quadrant condition is not actually used, since no cosine survives; it does no harm, but it is worth seeing why it is surplus."
+    }
+   ]
+  },
+  {
+   "no": "8",
+   "date": "2025-06-25",
+   "page": 1,
+   "file": "2025-06-25-p01-8.webp",
+   "nq": "notes/q/ch09/2025-06-25-p01-8.webp",
+   "topicZh": "平方形式的方程",
+   "topicEn": "An equation in squared ratios",
+   "zh": "若 $\\dfrac{\\sec^2(\\pi-\\theta)}{3\\cot^2\\left(\\dfrac{\\pi}{2}+\\theta\\right)}=\\dfrac{1}{2}$，且 $\\dfrac{\\pi}{2}<\\theta<\\pi$，求 $\\cos\\theta$ 的值。",
+   "en": "If $\\dfrac{\\sec^2(\\pi-\\theta)}{3\\cot^2\\left(\\dfrac{\\pi}{2}+\\theta\\right)}=\\dfrac{1}{2}$ with $\\dfrac{\\pi}{2}<\\theta<\\pi$, find $\\cos\\theta$.",
+   "hint": "$\\sec^2(\\pi-\\theta)=\\sec^2\\theta$、$\\cot^2\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\tan^2\\theta$；平方把符号全吃掉了，化完只剩 $\\sin^2\\theta$。",
+   "hintEn": "$\\sec^2(\\pi-\\theta)=\\sec^2\\theta$ and $\\cot^2\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\tan^2\\theta$; squaring kills the signs, leaving only $\\sin^2\\theta$.",
+   "sol": [
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$\\sec^2(\\pi-\\theta)=(-\\sec\\theta)^2=\\sec^2\\theta$，$\\cot^2\\left(\\dfrac{\\pi}{2}+\\theta\\right)=(-\\tan\\theta)^2=\\tan^2\\theta$。原式 $=\\dfrac{\\sec^2\\theta}{3\\tan^2\\theta}=\\dfrac{1}{3\\sin^2\\theta}$。",
+     "textEn": "$\\sec^2(\\pi-\\theta)=(-\\sec\\theta)^2=\\sec^2\\theta$ and $\\cot^2\\left(\\dfrac{\\pi}{2}+\\theta\\right)=(-\\tan\\theta)^2=\\tan^2\\theta$, so the expression is $\\dfrac{\\sec^2\\theta}{3\\tan^2\\theta}=\\dfrac{1}{3\\sin^2\\theta}$."
+    },
+    {
+     "label": "求 sin",
+     "labelEn": "Find sine",
+     "text": "$\\dfrac{1}{3\\sin^2\\theta}=\\dfrac{1}{2}$，$\\sin^2\\theta=\\dfrac{2}{3}$，$\\sin\\theta=\\dfrac{\\sqrt{6}}{3}$（第二象限取正）。",
+     "textEn": "$\\dfrac{1}{3\\sin^2\\theta}=\\dfrac{1}{2}$ gives $\\sin^2\\theta=\\dfrac{2}{3}$ and $\\sin\\theta=\\dfrac{\\sqrt{6}}{3}$, positive in the second quadrant."
+    },
+    {
+     "label": "求 cos",
+     "labelEn": "Find cosine",
+     "text": "$\\cos^2\\theta=1-\\dfrac{2}{3}=\\dfrac{1}{3}$，第二象限 $\\cos\\theta<0$，故 $\\cos\\theta=-\\dfrac{\\sqrt{3}}{3}$。",
+     "textEn": "$\\cos^2\\theta=1-\\dfrac{2}{3}=\\dfrac{1}{3}$; in the second quadrant $\\cos\\theta<0$, so $\\cos\\theta=-\\dfrac{\\sqrt{3}}{3}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "与 2.5 那题只差平方：有平方时不必再逐项判符号，但最后从 $\\cos^2\\theta$ 取 $\\cos\\theta$ 时仍要用象限定正负，$-\\dfrac{\\sqrt{3}}{3}$ 才是答案。",
+     "textEn": "This differs from question 2.5 only by the squares: no sign work is needed mid-way, but recovering $\\cos\\theta$ from $\\cos^2\\theta$ still needs the quadrant, giving $-\\dfrac{\\sqrt{3}}{3}$."
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "date": "2025-06-25",
+   "page": 1,
+   "file": "2025-06-25-p01-9.webp",
+   "nq": "notes/q/ch09/2025-06-25-p01-9.webp",
+   "topicZh": "平方形式的方程",
+   "topicEn": "An equation in squared ratios",
+   "zh": "若 $\\dfrac{\\csc^2(2\\pi-\\theta)}{\\sec^2(\\pi+\\theta)}=3$，且 $\\dfrac{3\\pi}{2}<\\theta<2\\pi$，求 $\\sin\\theta$ 的值。",
+   "en": "If $\\dfrac{\\csc^2(2\\pi-\\theta)}{\\sec^2(\\pi+\\theta)}=3$ with $\\dfrac{3\\pi}{2}<\\theta<2\\pi$, find $\\sin\\theta$.",
+   "hint": "$\\csc^2(2\\pi-\\theta)=\\csc^2\\theta$、$\\sec^2(\\pi+\\theta)=\\sec^2\\theta$，相除得 $\\cot^2\\theta$，直接解出 $\\tan^2\\theta$。",
+   "hintEn": "$\\csc^2(2\\pi-\\theta)=\\csc^2\\theta$ and $\\sec^2(\\pi+\\theta)=\\sec^2\\theta$; the quotient is $\\cot^2\\theta$, which gives $\\tan^2\\theta$ at once.",
+   "sol": [
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "$\\dfrac{\\csc^2\\theta}{\\sec^2\\theta}=\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}=\\cot^2\\theta=3$，故 $\\tan^2\\theta=\\dfrac{1}{3}$。",
+     "textEn": "$\\dfrac{\\csc^2\\theta}{\\sec^2\\theta}=\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}=\\cot^2\\theta=3$, so $\\tan^2\\theta=\\dfrac{1}{3}$."
+    },
+    {
+     "label": "定象限",
+     "labelEn": "Fix the sign",
+     "text": "$\\theta$ 在第四象限，$\\tan\\theta<0$，故 $\\tan\\theta=-\\dfrac{1}{\\sqrt{3}}$。",
+     "textEn": "In the fourth quadrant $\\tan\\theta<0$, so $\\tan\\theta=-\\dfrac{1}{\\sqrt{3}}$."
+    },
+    {
+     "label": "结果",
+     "labelEn": "Result",
+     "text": "画 $1$-$\\sqrt{3}$-$2$ 三角形，第四象限 $\\sin\\theta<0$，得 $\\sin\\theta=-\\dfrac{1}{2}$。",
+     "textEn": "From a $1$-$\\sqrt{3}$-$2$ triangle with sine negative in the fourth quadrant, $\\sin\\theta=-\\dfrac{1}{2}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这题也可以直接由 $\\cot^2\\theta=3$ 得 $\\csc^2\\theta=1+\\cot^2\\theta=4$，$\\sin^2\\theta=\\dfrac{1}{4}$，再用象限定负号，比先转 $\\tan$ 更快。",
+     "textEn": "Alternatively $\\cot^2\\theta=3$ gives $\\csc^2\\theta=1+\\cot^2\\theta=4$ and $\\sin^2\\theta=\\dfrac{1}{4}$; the quadrant then fixes the sign, faster than switching to tangent first."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-07-02",
+   "page": 1,
+   "file": "2025-07-02-p01-1_3.webp",
+   "nq": "notes/q/ch09/2025-07-02-p01-1_3.webp",
+   "topicZh": "奇偶性拆解求函数值",
+   "topicEn": "Splitting odd and even parts",
+   "zh": "已知 $f(x)=m\\sin x+nx\\cos x+x^2$，且 $f(3)=10$，求 $f(-3)$。",
+   "en": "Given $f(x)=m\\sin x+nx\\cos x+x^2$ with $f(3)=10$, find $f(-3)$.",
+   "hint": "把 $f$ 拆成「奇部 + 偶部」：$m\\sin x$ 与 $nx\\cos x$ 都是奇函数，剩下的 $x^2$ 是偶函数。奇部在 $x=-3$ 处只翻符号。",
+   "hintEn": "Split $f$ into an odd part and an even part: both $m\\sin x$ and $nx\\cos x$ are odd, while $x^2$ is even, so the odd part merely flips sign at $x=-3$.",
+   "sol": [
+    {
+     "label": "拆解",
+     "labelEn": "Split",
+     "text": "令 $g(x)=m\\sin x+nx\\cos x$。$\\sin(-x)=-\\sin x$，$(-x)\\cos(-x)=-x\\cos x$，故 $g$ 为奇函数；$x^2$ 为偶函数，$f(x)=g(x)+x^2$。",
+     "textEn": "Let $g(x)=m\\sin x+nx\\cos x$. Since $\\sin(-x)=-\\sin x$ and $(-x)\\cos(-x)=-x\\cos x$, $g$ is odd; $x^2$ is even, so $f(x)=g(x)+x^2$."
+    },
+    {
+     "label": "用已知",
+     "labelEn": "Use the given",
+     "text": "$f(3)=g(3)+9=10$，故 $g(3)=1$。",
+     "textEn": "$f(3)=g(3)+9=10$, so $g(3)=1$."
+    },
+    {
+     "label": "求值",
+     "labelEn": "Evaluate",
+     "text": "$f(-3)=g(-3)+9=-g(3)+9=-1+9=8$。",
+     "textEn": "$f(-3)=g(-3)+9=-g(3)+9=-1+9=8$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "关键在 $nx\\cos x$ 这一项：$x$ 是奇、$\\cos x$ 是偶，相乘为奇，和 $m\\sin x$ 同类。若误读成 $n\\cos x$（偶），就只剩 $m\\sin x$ 一个奇项，条件不足、得不出 $8$。",
+     "textEn": "The crux is the term $nx\\cos x$: odd times even is odd, the same type as $m\\sin x$. Misreading it as $n\\cos x$ (even) would leave only $m\\sin x$ as the odd piece, and the data would no longer determine the value."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-07-02",
+   "page": 1,
+   "file": "2025-07-02-p01-1_4.webp",
+   "nq": "notes/q/ch09/2025-07-02-p01-1_4.webp",
+   "topicZh": "三角形内角的恒等式",
+   "topicEn": "Identities among angles of a triangle",
+   "zh": "已知 $\\triangle ABC$，下列哪一个式子**错误**？",
+   "en": "Given $\\triangle ABC$, which of the following is **incorrect**?",
+   "hint": "一切从 $A+B+C=180^\\circ$ 出发：先把 $A+B$ 换成 $180^\\circ-C$，再把半角换成 $90^\\circ-\\dfrac{C}{2}$，逐个代入验证。",
+   "hintEn": "Everything follows from $A+B+C=180^\\circ$: replace $A+B$ by $180^\\circ-C$, then the half-angle by $90^\\circ-\\dfrac{C}{2}$, and test each option.",
+   "sol": [
+    {
+     "label": "(A)",
+     "labelEn": "(A)",
+     "text": "$A+B=180^\\circ-C$，$\\sin(A+B)=\\sin(180^\\circ-C)=\\sin C$，正确。",
+     "textEn": "$A+B=180^\\circ-C$, so $\\sin(A+B)=\\sin(180^\\circ-C)=\\sin C$; correct."
+    },
+    {
+     "label": "(C)",
+     "labelEn": "(C)",
+     "text": "$\\dfrac{A+B}{2}=90^\\circ-\\dfrac{C}{2}$，$\\cos\\left(90^\\circ-\\dfrac{C}{2}\\right)=\\sin\\dfrac{C}{2}$，正确。",
+     "textEn": "$\\dfrac{A+B}{2}=90^\\circ-\\dfrac{C}{2}$, and $\\cos\\left(90^\\circ-\\dfrac{C}{2}\\right)=\\sin\\dfrac{C}{2}$; correct."
+    },
+    {
+     "label": "(D)",
+     "labelEn": "(D)",
+     "text": "$\\cos(A+B)=\\cos(180^\\circ-C)=-\\cos C$，正确。",
+     "textEn": "$\\cos(A+B)=\\cos(180^\\circ-C)=-\\cos C$; correct."
+    },
+    {
+     "label": "(B)",
+     "labelEn": "(B)",
+     "text": "同 (C) 的换角：$\\sin\\left(90^\\circ-\\dfrac{C}{2}\\right)=\\cos\\dfrac{C}{2}$，不是 $-\\cos\\dfrac{C}{2}$，所以 (B) 错。",
+     "textEn": "Same substitution as (C): $\\sin\\left(90^\\circ-\\dfrac{C}{2}\\right)=\\cos\\dfrac{C}{2}$, not $-\\cos\\dfrac{C}{2}$, so (B) is the incorrect one."
+    }
+   ],
+   "opts": [
+    "$\\sin(A+B)=\\sin C$",
+    "$\\sin\\dfrac{A+B}{2}=-\\cos\\dfrac{C}{2}$",
+    "$\\cos\\dfrac{A+B}{2}=\\sin\\dfrac{C}{2}$",
+    "$\\cos(A+B)=-\\cos C$"
+   ],
+   "ans": "B"
+  },
+  {
+   "no": "1.5",
+   "date": "2025-07-02",
+   "page": 1,
+   "file": "2025-07-02-p01-1_5.webp",
+   "nq": "notes/q/ch09/2025-07-02-p01-1_5.webp",
+   "topicZh": "由有实根定参数范围",
+   "topicEn": "Range of a parameter from real roots",
+   "zh": "若 $k\\sin^2x=1$ 有实根，求 $k$ 的范围。［2009］",
+   "en": "Find the range of $k$ if $k\\sin^2x=1$ has real roots. [2009]",
+   "hint": "先把方程化成 $\\sin^2x=\\dfrac{1}{k}$，再用 $\\sin^2x$ 的值域 $[0,1]$ 去夹 $\\dfrac{1}{k}$，两侧都要管。",
+   "hintEn": "Write $\\sin^2x=\\dfrac{1}{k}$, then trap $\\dfrac{1}{k}$ inside the range of $\\sin^2x$, namely $[0,1]$; both ends matter.",
+   "sol": [
+    {
+     "label": "整理",
+     "labelEn": "Rearrange",
+     "text": "$k\\neq0$，$k\\sin^2x=1\\Rightarrow\\sin^2x=\\dfrac{1}{k}$。",
+     "textEn": "$k\\neq0$ and $k\\sin^2x=1$ give $\\sin^2x=\\dfrac{1}{k}$."
+    },
+    {
+     "label": "夹值域",
+     "labelEn": "Trap the range",
+     "text": "$0\\le\\sin^2x\\le1$，故 $0<\\dfrac{1}{k}\\le1$。",
+     "textEn": "Since $0\\le\\sin^2x\\le1$, we need $0<\\dfrac{1}{k}\\le1$."
+    },
+    {
+     "label": "解出",
+     "labelEn": "Solve",
+     "text": "$\\dfrac{1}{k}>0\\Rightarrow k>0$；$\\dfrac{1}{k}\\le1\\Rightarrow k\\ge1$。合并得 $k\\ge1$。",
+     "textEn": "$\\dfrac{1}{k}>0$ gives $k>0$ and $\\dfrac{1}{k}\\le1$ gives $k\\ge1$; together $k\\ge1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$k\\ge1$ 时取 $\\sin^2x=\\dfrac{1}{k}\\in(0,1]$ 确有实根 $x$，端点 $k=1$ 对应 $\\sin^2x=1$，也要留。漏掉 $k=1$ 是最常见的失分点。",
+     "textEn": "For $k\\ge1$ the value $\\sin^2x=\\dfrac{1}{k}$ lies in $(0,1]$ and real $x$ exists; the endpoint $k=1$ gives $\\sin^2x=1$, so it stays. Dropping $k=1$ is the usual error."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-07-02",
+   "page": 1,
+   "file": "2025-07-02-p01-1_6.webp",
+   "nq": "notes/q/ch09/2025-07-02-p01-1_6.webp",
+   "topicZh": "由余弦值域定参数范围",
+   "topicEn": "Range of a parameter from the cosine range",
+   "zh": "若 $\\cos x=2k+1$ 有实根，求 $k$ 的范围。",
+   "en": "Find the range of $k$ if $\\cos x=2k+1$ has real roots.",
+   "hint": "$\\cos x$ 只能在 $[-1,1]$ 里取值，把 $2k+1$ 直接夹在中间，解一个双边不等式。",
+   "hintEn": "Cosine only takes values in $[-1,1]$; trap $2k+1$ there and solve the double inequality.",
+   "sol": [
+    {
+     "label": "夹值域",
+     "labelEn": "Trap the range",
+     "text": "$-1\\le2k+1\\le1$。",
+     "textEn": "$-1\\le2k+1\\le1$."
+    },
+    {
+     "label": "解出",
+     "labelEn": "Solve",
+     "text": "各边减 $1$：$-2\\le2k\\le0$，再除 $2$：$-1\\le k\\le0$。",
+     "textEn": "Subtract $1$: $-2\\le2k\\le0$; divide by $2$: $-1\\le k\\le0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "和 1.5 是同一套路，但这里值域两端都能取到 $[-1,1]$，所以是闭区间；1.5 的 $\\sin^2x$ 下限 $0$ 取不到（$\\dfrac{1}{k}=0$ 无解），那一边才变成开。",
+     "textEn": "Same idea as 1.5, but here both ends of $[-1,1]$ are attainable, so the interval is closed; in 1.5 the lower end $0$ is not attainable ($\\dfrac{1}{k}=0$ has no solution), which is why that side opened up."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-07-02",
+   "page": 2,
+   "file": "2025-07-02-p02-1_7.webp",
+   "nq": "notes/q/ch09/2025-07-02-p02-1_7.webp",
+   "topicZh": "判断函数图像",
+   "topicEn": "Identifying a graph",
+   "zh": "下列哪一个的图像是 $y=-x\\sin x$？（A–D 四图见老师原稿）",
+   "en": "Which one of the following is the graph of $y=-x\\sin x$? (graphs A–D are in the scan)",
+   "hint": "先看奇偶：$x\\sin x$ 是偶函数，加个负号仍是偶函数，图像必须关于 $y$ 轴对称；再取 $x$ 略大于 $0$ 定第一段在轴上方还是下方。",
+   "hintEn": "Check parity first: $x\\sin x$ is even, and so is its negative, so the graph must be symmetric about the $y$-axis. Then test a small positive $x$ to place the first lobe.",
+   "sol": [
+    {
+     "label": "奇偶",
+     "labelEn": "Parity",
+     "text": "$(-x)\\sin(-x)=x\\sin x$，故 $y=-x\\sin x$ 为偶函数，图像左右对称，只剩 B、D 两个候选。",
+     "textEn": "$(-x)\\sin(-x)=x\\sin x$, so $y=-x\\sin x$ is even and the graph is symmetric about the $y$-axis, leaving only B and D."
+    },
+    {
+     "label": "定号",
+     "labelEn": "Fix the sign",
+     "text": "取 $x\\in\\left(0,\\dfrac{\\pi}{2}\\right)$：$\\sin x>0$，$-x<0$，故 $y<0$，第一段在 $x$ 轴下方；$x\\in\\left(\\pi,\\dfrac{3\\pi}{2}\\right)$ 时 $\\sin x<0$、$-x<0$，$y>0$。",
+     "textEn": "For $x\\in\\left(0,\\dfrac{\\pi}{2}\\right)$, $\\sin x>0$ and $-x<0$, so $y<0$ and the first lobe lies below the axis; for $x\\in\\left(\\pi,\\dfrac{3\\pi}{2}\\right)$, $\\sin x<0$ with $-x<0$ gives $y>0$."
+    },
+    {
+     "label": "振幅",
+     "labelEn": "Amplitude",
+     "text": "零点在 $x=0,\\ \\pm\\pi,\\ \\pm2\\pi$，峰值高度 $\\left|x\\right|$ 随 $|x|$ 增大，图像向外张开。三条合起来是 D。",
+     "textEn": "Zeros at $x=0,\\ \\pm\\pi,\\ \\pm2\\pi$, and the peak height $|x|$ grows with $|x|$, so the graph opens outwards. All three facts give D."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "把 $y=-x\\sin x$ 看成 $y=-x$ 与 $y=\\sin x$ 相乘：$|x|$ 大时按直线 $y=\\pm x$ 包络增长，$|x|$ 小时贴近 $x$ 轴，两种极端一合就只剩 D。",
+     "textEn": "View $y=-x\\sin x$ as the product of $y=-x$ and $y=\\sin x$: for large $|x|$ it grows inside the envelope $y=\\pm x$, and near the origin it hugs the axis; these two extremes already single out D."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "D。",
+     "textEn": "D."
+    }
+   ],
+   "ans": "D"
+  },
+  {
+   "no": "1.8",
+   "date": "2025-07-02",
+   "page": 2,
+   "file": "2025-07-02-p02-1_8.webp",
+   "nq": "notes/q/ch09/2025-07-02-p02-1_8.webp",
+   "topicZh": "由图像反认函数",
+   "topicEn": "Recovering a function from its graph",
+   "zh": "右图所示的是下列哪一个函数？（A–D 四图与原图见老师原稿）",
+   "en": "Which one of the following is shown in the graph? (graph and options A–D are in the scan)",
+   "hint": "读出三件事：零点在整数处、竖直渐近线在半整数处、周期为 $2$。再把 $x=0.5$ 那一侧的走向用来定正负号。",
+   "hintEn": "Read three things off the graph: zeros at integers, vertical asymptotes at half-integers, period $2$. Then use the branch just right of $x=0$ to fix the sign.",
+   "sol": [
+    {
+     "label": "零点与渐近线",
+     "labelEn": "Zeros and asymptotes",
+     "text": "图像过 $x=0,\\pm2,\\ldots$ 且在这些处取 $0$，在 $x=\\pm1,\\pm3,\\ldots$ 处有竖直渐近线。$\\tan\\dfrac{\\pi x}{2}$ 的零点在 $x=0,\\pm2$、渐近线在 $x=\\pm1,\\pm3$，周期 $\\dfrac{\\pi}{\\pi/2}=2$，完全吻合。",
+     "textEn": "The curve passes through $x=0,\\pm2,\\ldots$ with value $0$ and has vertical asymptotes at $x=\\pm1,\\pm3,\\ldots$. For $\\tan\\dfrac{\\pi x}{2}$ the zeros are at $x=0,\\pm2$, the asymptotes at $x=\\pm1,\\pm3$, and the period is $\\dfrac{\\pi}{\\pi/2}=2$ — an exact match."
+    },
+    {
+     "label": "定符号",
+     "labelEn": "Fix the sign",
+     "text": "$0<x<1$ 时 $\\tan\\dfrac{\\pi x}{2}>0$，而图上的这一支在轴下方，故函数是 $-\\tan\\dfrac{\\pi x}{2}$。",
+     "textEn": "For $0<x<1$, $\\tan\\dfrac{\\pi x}{2}>0$ while the drawn branch lies below the axis, so the function is $-\\tan\\dfrac{\\pi x}{2}$."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "A。",
+     "textEn": "A."
+    },
+    {
+     "label": "原稿旁注",
+     "labelEn": "Side note on the scan",
+     "text": "老师用 $x=0.5$ 代入检验，写的是 $-\\tan\\dfrac{\\pi}{2}\\times0.5=-0.0137$。这个数值是计算器还停在**角度制**造成的（$\\tan0.7854^\\circ=0.0137$）；正确值应为 $-\\tan\\dfrac{\\pi}{4}=-1$。符号判断不受影响，答案仍是 A。",
+     "textEn": "The teacher checked by substituting $x=0.5$ and wrote $-\\tan\\dfrac{\\pi}{2}\\times0.5=-0.0137$. That number comes from the calculator still being in **degree** mode ($\\tan0.7854^\\circ=0.0137$); the correct value is $-\\tan\\dfrac{\\pi}{4}=-1$. The sign argument is unaffected, so A still stands."
+    }
+   ],
+   "ans": "A"
+  },
+  {
+   "no": "1.9",
+   "date": "2025-07-02",
+   "page": 2,
+   "file": "2025-07-02-p02-1_9.webp",
+   "nq": "notes/q/ch09/2025-07-02-p02-1_9.webp",
+   "topicZh": "圆内接四边形的三角函数关系",
+   "topicEn": "Trigonometric relations in a cyclic quadrilateral",
+   "zh": "如图所示，下列哪一个叙述正确？　I $\\cos B+\\cos D=0$　II $\\sin A+\\sin C=0$　III $\\cos B=\\cos D$　IV $\\sin A=\\sin C$",
+   "en": "As shown, which statement is correct?  I $\\cos B+\\cos D=0$  II $\\sin A+\\sin C=0$  III $\\cos B=\\cos D$  IV $\\sin A=\\sin C$",
+   "hint": "圆内接四边形对角互补：$A+C=180^\\circ$、$B+D=180^\\circ$。把互补角的正余弦关系代进去，四项一眼可分。",
+   "hintEn": "Opposite angles of a cyclic quadrilateral are supplementary: $A+C=180^\\circ$, $B+D=180^\\circ$. Substituting the sine and cosine of supplementary angles settles all four at once.",
+   "sol": [
+    {
+     "label": "I",
+     "labelEn": "I",
+     "text": "$\\cos B+\\cos D=\\cos B+\\cos(180^\\circ-B)=\\cos B-\\cos B=0$，成立。",
+     "textEn": "$\\cos B+\\cos D=\\cos B+\\cos(180^\\circ-B)=\\cos B-\\cos B=0$; true."
+    },
+    {
+     "label": "II",
+     "labelEn": "II",
+     "text": "$\\sin A+\\sin C=\\sin A+\\sin(180^\\circ-A)=2\\sin A\\neq0$（$A$ 不是 $0^\\circ$ 或 $180^\\circ$），不成立。",
+     "textEn": "$\\sin A+\\sin C=\\sin A+\\sin(180^\\circ-A)=2\\sin A\\neq0$ since $A$ is neither $0^\\circ$ nor $180^\\circ$; false."
+    },
+    {
+     "label": "III",
+     "labelEn": "III",
+     "text": "$\\cos B=\\cos D=\\cos(180^\\circ-B)=-\\cos B$，只有 $\\cos B=0$ 才成立，一般不成立。",
+     "textEn": "$\\cos B=\\cos D=\\cos(180^\\circ-B)=-\\cos B$ holds only if $\\cos B=0$, so in general false."
+    },
+    {
+     "label": "IV",
+     "labelEn": "IV",
+     "text": "$\\sin A=\\sin(180^\\circ-C)=\\sin C$，成立。",
+     "textEn": "$\\sin A=\\sin(180^\\circ-C)=\\sin C$; true."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "I 与 IV 成立，选 C。",
+     "textEn": "I and IV hold, so the answer is C."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "I、II",
+     "en": "I, II"
+    },
+    {
+     "zh": "I、III",
+     "en": "I, III"
+    },
+    {
+     "zh": "I、IV",
+     "en": "I, IV"
+    },
+    {
+     "zh": "II、III",
+     "en": "II, III"
+    }
+   ],
+   "ans": "C"
+  },
+  {
+   "no": "2.1",
+   "date": "2025-07-02",
+   "page": 3,
+   "file": "2025-07-02-p03-2_1.webp",
+   "nq": "notes/q/ch09/2025-07-02-p03-2_1.webp",
+   "topicZh": "三角函数最值与平方",
+   "topicEn": "Extremes of a squared trigonometric expression",
+   "zh": "已知 $y=(3\\sin x-4\\cos x+6)^2$，$0\\le x\\le2\\pi$，求 $y$ 的最小值。［2015］",
+   "en": "Given $y=(3\\sin x-4\\cos x+6)^2$ for $0\\le x\\le2\\pi$, find the smallest value of $y$. [2015]",
+   "hint": "内层 $3\\sin x-4\\cos x$ 的振幅是 $\\sqrt{3^2+4^2}=5$，只能跑在 $[-5,5]$；加 $6$ 之后整体为正，平方不改变最小值的位置。",
+   "hintEn": "The inner part $3\\sin x-4\\cos x$ has amplitude $\\sqrt{3^2+4^2}=5$, so it runs over $[-5,5]$; adding $6$ makes the whole thing positive, and squaring keeps the minimum where it is.",
+   "sol": [
+    {
+     "label": "内层范围",
+     "labelEn": "Range inside",
+     "text": "$3\\sin x-4\\cos x$ 的最大值 $\\sqrt{3^2+(-4)^2}=5$，最小值 $-5$。",
+     "textEn": "The maximum of $3\\sin x-4\\cos x$ is $\\sqrt{3^2+(-4)^2}=5$ and the minimum is $-5$."
+    },
+    {
+     "label": "整体范围",
+     "labelEn": "Range overall",
+     "text": "$3\\sin x-4\\cos x+6\\in[1,11]$，平方后 $y\\in[1,121]$。",
+     "textEn": "$3\\sin x-4\\cos x+6\\in[1,11]$, so $y\\in[1,121]$."
+    },
+    {
+     "label": "取到",
+     "labelEn": "Attainment",
+     "text": "内层取 $-5$ 时（$\\sin x$、$\\cos x$ 取到相应的角，$0\\le x\\le2\\pi$ 内存在）$y=(-5+6)^2=1$，故最小值为 $1$。",
+     "textEn": "When the inner part equals $-5$ (attainable for some $x$ in $0\\le x\\le2\\pi$), $y=(-5+6)^2=1$, so the minimum is $1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "因为 $3\\sin x-4\\cos x+6\\ge1>0$，内层符号恒定，平方才不会把最小值翻到另一侧；若常数小于 $5$，最小值就要改看内层最接近 $0$ 的地方。",
+     "textEn": "Since $3\\sin x-4\\cos x+6\\ge1>0$ never changes sign, squaring cannot move the minimum to the other side; had the constant been below $5$, the minimum would instead sit where the inner part is closest to $0$."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-07-02",
+   "page": 3,
+   "file": "2025-07-02-p03-2_2.webp",
+   "nq": "notes/q/ch09/2025-07-02-p03-2_2.webp",
+   "topicZh": "直线不过哪个象限",
+   "topicEn": "Quadrant missed by a line",
+   "zh": "若 $\\theta$ 在第三象限，则直线 $x\\sin\\theta+y\\cos\\theta=\\tan\\theta$ 不经过哪个象限？［2017］",
+   "en": "If $\\theta$ is in the third quadrant, the line $x\\sin\\theta+y\\cos\\theta=\\tan\\theta$ does not pass through which quadrant? [2017]",
+   "hint": "先定三个三角值的符号：$\\sin\\theta<0$、$\\cos\\theta<0$、$\\tan\\theta>0$。再看两个截距的正负，截距都同号时直线只扫过三个象限。",
+   "hintEn": "First fix the signs: $\\sin\\theta<0$, $\\cos\\theta<0$, $\\tan\\theta>0$. Then look at the two intercepts; when both share a sign the line sweeps only three quadrants.",
+   "sol": [
+    {
+     "label": "符号",
+     "labelEn": "Signs",
+     "text": "第三象限：$\\sin\\theta<0$，$\\cos\\theta<0$，$\\tan\\theta>0$。",
+     "textEn": "Third quadrant: $\\sin\\theta<0$, $\\cos\\theta<0$, $\\tan\\theta>0$."
+    },
+    {
+     "label": "截距",
+     "labelEn": "Intercepts",
+     "text": "令 $y=0$：$x=\\dfrac{\\tan\\theta}{\\sin\\theta}=\\dfrac{1}{\\cos\\theta}<0$；令 $x=0$：$y=\\dfrac{\\tan\\theta}{\\cos\\theta}=\\dfrac{\\sin\\theta}{\\cos^2\\theta}<0$。两个截距都为负。",
+     "textEn": "Setting $y=0$ gives $x=\\dfrac{\\tan\\theta}{\\sin\\theta}=\\dfrac{1}{\\cos\\theta}<0$; setting $x=0$ gives $y=\\dfrac{\\tan\\theta}{\\cos\\theta}=\\dfrac{\\sin\\theta}{\\cos^2\\theta}<0$. Both intercepts are negative."
+    },
+    {
+     "label": "扫过",
+     "labelEn": "Sweep",
+     "text": "直线过 $(-a,0)$ 与 $(0,-b)$（$a,b>0$），斜率为负，第二、第三、第四象限都经过，唯独第一象限进不去。",
+     "textEn": "The line passes $(-a,0)$ and $(0,-b)$ with $a,b>0$ and negative slope, so it crosses the second, third and fourth quadrants but never the first."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "不经过第一象限，选 A。",
+     "textEn": "It misses the first quadrant: A."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "取 $\\theta=225^\\circ$ 作特值：$\\sin\\theta=\\cos\\theta=-\\dfrac{\\sqrt2}{2}$，$\\tan\\theta=1$，直线化为 $x+y=-\\sqrt2$，图上直接看出只缺第一象限。",
+     "textEn": "Take $\\theta=225^\\circ$: $\\sin\\theta=\\cos\\theta=-\\dfrac{\\sqrt2}{2}$ and $\\tan\\theta=1$, so the line becomes $x+y=-\\sqrt2$, and the drawing shows the first quadrant is the missing one."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "第一象限",
+     "en": "First quadrant"
+    },
+    {
+     "zh": "第二象限",
+     "en": "Second quadrant"
+    },
+    {
+     "zh": "第三象限",
+     "en": "Third quadrant"
+    },
+    {
+     "zh": "第四象限",
+     "en": "Fourth quadrant"
+    }
+   ],
+   "ans": "A"
+  },
+  {
+   "no": "2.3",
+   "date": "2025-07-02",
+   "page": 4,
+   "file": "2025-07-02-p04-2_3.webp",
+   "nq": "notes/q/ch09/2025-07-02-p04-2_3.webp",
+   "topicZh": "诱导公式与二倍角",
+   "topicEn": "Reduction formulae and the double angle",
+   "zh": "已知 $\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=k$，求 $\\sin\\left(\\dfrac{3\\pi}{2}+2\\theta\\right)$。［2018］",
+   "en": "Given $\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=k$, find $\\sin\\left(\\dfrac{3\\pi}{2}+2\\theta\\right)$. [2018]",
+   "hint": "两处诱导公式：$\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\cos\\theta$，$\\sin\\left(\\dfrac{3\\pi}{2}+2\\theta\\right)=-\\cos2\\theta$。再用 $\\cos2\\theta=2\\cos^2\\theta-1$ 全部换成 $k$。",
+   "hintEn": "Two reductions: $\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\cos\\theta$ and $\\sin\\left(\\dfrac{3\\pi}{2}+2\\theta\\right)=-\\cos2\\theta$. Then $\\cos2\\theta=2\\cos^2\\theta-1$ turns everything into $k$.",
+   "sol": [
+    {
+     "label": "第一个条件",
+     "labelEn": "First condition",
+     "text": "$\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\cos\\theta=k$。",
+     "textEn": "$\\sin\\left(\\dfrac{\\pi}{2}+\\theta\\right)=\\cos\\theta=k$."
+    },
+    {
+     "label": "第二个式子",
+     "labelEn": "The target",
+     "text": "$\\sin\\left(\\dfrac{3\\pi}{2}+2\\theta\\right)=-\\cos2\\theta$。",
+     "textEn": "$\\sin\\left(\\dfrac{3\\pi}{2}+2\\theta\\right)=-\\cos2\\theta$."
+    },
+    {
+     "label": "代二倍角",
+     "labelEn": "Double angle",
+     "text": "$\\cos2\\theta=2\\cos^2\\theta-1=2k^2-1$，故原式 $=-(2k^2-1)=1-2k^2$。",
+     "textEn": "$\\cos2\\theta=2\\cos^2\\theta-1=2k^2-1$, so the expression equals $-(2k^2-1)=1-2k^2$."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "$1-2k^2$。",
+     "textEn": "$1-2k^2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "也可先把目标角写成 $\\dfrac{3\\pi}{2}+2\\theta=\\pi+\\left(\\dfrac{\\pi}{2}+2\\theta\\right)$，直接得 $-\\sin\\left(\\dfrac{\\pi}{2}+2\\theta\\right)=-\\cos2\\theta$，一步到位，免去先求 $\\cos\\theta$ 再套二倍角。",
+     "textEn": "Write the target as $\\dfrac{3\\pi}{2}+2\\theta=\\pi+\\left(\\dfrac{\\pi}{2}+2\\theta\\right)$, giving $-\\sin\\left(\\dfrac{\\pi}{2}+2\\theta\\right)=-\\cos2\\theta$ at once and skipping the separate step through $\\cos\\theta$."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-07-02",
+   "page": 4,
+   "file": "2025-07-02-p04-2_5.webp",
+   "nq": "notes/q/ch09/2025-07-02-p04-2_5.webp",
+   "topicZh": "大角化小角求余切",
+   "topicEn": "Reducing a large angle to find a cotangent",
+   "zh": "已知 $\\cos(-110^\\circ)=k$，求 $\\cot1150^\\circ$。［2019］",
+   "en": "Given $\\cos(-110^\\circ)=k$, find $\\cot1150^\\circ$. [2019]",
+   "hint": "两件事：$1150^\\circ$ 减去 $3\\times360^\\circ$ 得 $70^\\circ$（同终边），$\\cos(-110^\\circ)=\\cos110^\\circ=-\\cos70^\\circ$（补角）。于是 $\\cos70^\\circ=-k$，再用 $\\sin70^\\circ=\\sqrt{1-k^2}$ 组出 $\\cot$。",
+   "hintEn": "Two steps: $1150^\\circ-3\\times360^\\circ=70^\\circ$ (same terminal side), and $\\cos(-110^\\circ)=\\cos110^\\circ=-\\cos70^\\circ$ (supplementary angles). So $\\cos70^\\circ=-k$, and $\\sin70^\\circ=\\sqrt{1-k^2}$ assembles the cotangent.",
+   "sol": [
+    {
+     "label": "化简角",
+     "labelEn": "Reduce the angle",
+     "text": "$1150^\\circ=3\\times360^\\circ+70^\\circ$，故 $\\cot1150^\\circ=\\cot70^\\circ$。",
+     "textEn": "$1150^\\circ=3\\times360^\\circ+70^\\circ$, so $\\cot1150^\\circ=\\cot70^\\circ$."
+    },
+    {
+     "label": "用已知",
+     "labelEn": "Use the given",
+     "text": "$\\cos(-110^\\circ)=\\cos110^\\circ=\\cos(180^\\circ-70^\\circ)=-\\cos70^\\circ=k$，故 $\\cos70^\\circ=-k$。",
+     "textEn": "$\\cos(-110^\\circ)=\\cos110^\\circ=\\cos(180^\\circ-70^\\circ)=-\\cos70^\\circ=k$, so $\\cos70^\\circ=-k$."
+    },
+    {
+     "label": "求正弦",
+     "labelEn": "Find the sine",
+     "text": "$70^\\circ$ 在第一象限，$\\sin70^\\circ=\\sqrt{1-\\cos^270^\\circ}=\\sqrt{1-k^2}$。",
+     "textEn": "Since $70^\\circ$ is in the first quadrant, $\\sin70^\\circ=\\sqrt{1-\\cos^270^\\circ}=\\sqrt{1-k^2}$."
+    },
+    {
+     "label": "组出",
+     "labelEn": "Assemble",
+     "text": "$\\cot70^\\circ=\\dfrac{\\cos70^\\circ}{\\sin70^\\circ}=\\dfrac{-k}{\\sqrt{1-k^2}}$，选 A。",
+     "textEn": "$\\cot70^\\circ=\\dfrac{\\cos70^\\circ}{\\sin70^\\circ}=\\dfrac{-k}{\\sqrt{1-k^2}}$, i.e. A."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "选项里的 $\\sqrt{1+k^2}$ 是给 $\\csc$、$\\cot$ 恒等式准备错项的陷阱：$\\cot^2\\theta=\\csc^2\\theta-1$ 才有 $1+k^2$ 的形；这里由 $\\cos$ 出发，分母一定是 $\\sqrt{1-k^2}$。",
+     "textEn": "The $\\sqrt{1+k^2}$ options are distractors from the $\\csc$/$\\cot$ identity $\\cot^2\\theta=\\csc^2\\theta-1$; starting from a cosine, the denominator must be $\\sqrt{1-k^2}$."
+    }
+   ],
+   "opts": [
+    "$-\\dfrac{k}{\\sqrt{1-k^2}}$",
+    "$-\\dfrac{k}{\\sqrt{1+k^2}}$",
+    "$\\dfrac{k}{\\sqrt{1-k^2}}$",
+    "$\\dfrac{k}{\\sqrt{1+k^2}}$"
+   ],
+   "ans": "A"
+  },
+  {
+   "no": "2.6",
+   "date": "2025-07-02",
+   "page": 4,
+   "file": "2025-07-02-p04-2_6.webp",
+   "nq": "notes/q/ch09/2025-07-02-p04-2_6.webp",
+   "topicZh": "反函数与函数复合",
+   "topicEn": "Composing a function with its inverse",
+   "zh": "下列哪一个的图像是 $y=\\sin(\\sin^{-1}x)$？（A–D 四图见老师原稿）",
+   "en": "Which one is the graph of $y=\\sin(\\sin^{-1}x)$? (graphs A–D are in the scan)",
+   "hint": "由内而外：先要 $\\sin^{-1}x$ 有意义，得 $x\\in[-1,1]$；在这个范围内 $\\sin$ 与 $\\sin^{-1}$ 互相抵消，函数就是 $y=x$，一条线段。",
+   "hintEn": "Work from the inside out: $\\sin^{-1}x$ needs $x\\in[-1,1]$; inside that range the sine and its inverse cancel, so the function is simply $y=x$, a straight segment.",
+   "sol": [
+    {
+     "label": "定义域",
+     "labelEn": "Domain",
+     "text": "$\\sin^{-1}x$ 的定义域是 $[-1,1]$，故图像只在 $-1\\le x\\le1$ 上有定义。",
+     "textEn": "The domain of $\\sin^{-1}x$ is $[-1,1]$, so the graph exists only for $-1\\le x\\le1$."
+    },
+    {
+     "label": "化简",
+     "labelEn": "Simplify",
+     "text": "在此区间内 $\\sin(\\sin^{-1}x)=x$，图像是从 $(-1,-1)$ 到 $(1,1)$ 的直线段。",
+     "textEn": "On that interval $\\sin(\\sin^{-1}x)=x$, so the graph is the segment from $(-1,-1)$ to $(1,1)$."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "A。",
+     "textEn": "A."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "反过来的 $y=\\sin^{-1}(\\sin x)$ 就复杂得多：那时 $x$ 可以任意，但值被压回 $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$，图像是折线而不是直线。两者的差别正是「谁在外层」。",
+     "textEn": "The reverse composition $y=\\sin^{-1}(\\sin x)$ is much less simple: $x$ is unrestricted but the value is folded back into $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, giving a zigzag rather than a straight line. Which function is on the outside is exactly the difference."
+    }
+   ],
+   "ans": "A"
+  },
+  {
+   "no": "2.7",
+   "date": "2025-07-02",
+   "page": 5,
+   "file": "2025-07-02-p05-2_7.webp",
+   "nq": "notes/q/ch09/2025-07-02-p05-2_7.webp",
+   "topicZh": "反余弦的图像",
+   "topicEn": "The graph of an inverse cosine",
+   "zh": "下列哪一个的图像是 $y=\\cos^{-1}\\dfrac{x}{2}$？（A–D 四图见老师原稿）",
+   "en": "Which one is the graph of $y=\\cos^{-1}\\dfrac{x}{2}$? (graphs A–D are in the scan)",
+   "hint": "$\\cos^{-1}$ 的定义域 $[-1,1]$、值域 $[0,\\pi]$，对自变量 $\\dfrac{x}{2}$ 来说就把 $x$ 的范围放大成 $[-2,2]$；再取两个端点和一个中点定形。",
+   "hintEn": "$\\cos^{-1}$ has domain $[-1,1]$ and range $[0,\\pi]$; applied to $\\dfrac{x}{2}$ this stretches $x$ to $[-2,2]$. Two endpoints plus the middle point fix the shape.",
+   "sol": [
+    {
+     "label": "定义域",
+     "labelEn": "Domain",
+     "text": "$-1\\le\\dfrac{x}{2}\\le1\\Rightarrow-2\\le x\\le2$，图像只在 $[-2,2]$ 上出现。",
+     "textEn": "$-1\\le\\dfrac{x}{2}\\le1$ gives $-2\\le x\\le2$, so the graph lives only on $[-2,2]$."
+    },
+    {
+     "label": "端点",
+     "labelEn": "Endpoints",
+     "text": "$x=-2$：$y=\\cos^{-1}(-1)=\\pi$；$x=2$：$y=\\cos^{-1}1=0$。",
+     "textEn": "$x=-2$ gives $y=\\cos^{-1}(-1)=\\pi$; $x=2$ gives $y=\\cos^{-1}1=0$."
+    },
+    {
+     "label": "中点",
+     "labelEn": "Middle",
+     "text": "$x=0$：$y=\\cos^{-1}0=\\dfrac{\\pi}{2}$；$x=1$：$y=\\cos^{-1}\\dfrac{1}{2}=\\dfrac{\\pi}{3}$。",
+     "textEn": "$x=0$ gives $y=\\cos^{-1}0=\\dfrac{\\pi}{2}$; $x=1$ gives $y=\\cos^{-1}\\dfrac{1}{2}=\\dfrac{\\pi}{3}$."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "从 $(-2,\\pi)$ 单调下降到 $(2,0)$、经过 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 的那张是 D。",
+     "textEn": "The graph falling monotonically from $(-2,\\pi)$ to $(2,0)$ through $\\left(0,\\dfrac{\\pi}{2}\\right)$ is D."
+    }
+   ],
+   "ans": "D"
+  },
+  {
+   "no": "2.8",
+   "date": "2025-07-02",
+   "page": 3,
+   "file": "2025-07-02-p03-2_8.webp",
+   "nq": "notes/q/ch09/2025-07-02-p03-2_8.webp",
+   "topicZh": "由最值反求系数",
+   "topicEn": "Coefficient from a maximum value",
+   "zh": "已知 $y=3\\sin x-m\\cos x$ 的最大值为 $5$，求 $m$ 的所有可能值。",
+   "en": "Given that the largest value of $y=3\\sin x-m\\cos x$ is $5$, find all possible values of $m$.",
+   "hint": "$a\\sin x+b\\cos x$ 的振幅是 $\\sqrt{a^2+b^2}$，这正是最大值。于是 $\\sqrt{3^2+m^2}=5$，平方就能解出两个 $m$。",
+   "hintEn": "The amplitude of $a\\sin x+b\\cos x$ is $\\sqrt{a^2+b^2}$, which is exactly the maximum. So $\\sqrt{3^2+m^2}=5$, and squaring gives both values of $m$.",
+   "sol": [
+    {
+     "label": "公式",
+     "labelEn": "The formula",
+     "text": "$y=a\\sin x+b\\cos x$ 时 $y_{\\max}=\\sqrt{a^2+b^2}$，$y_{\\min}=-\\sqrt{a^2+b^2}$。",
+     "textEn": "For $y=a\\sin x+b\\cos x$, $y_{\\max}=\\sqrt{a^2+b^2}$ and $y_{\\min}=-\\sqrt{a^2+b^2}$."
+    },
+    {
+     "label": "列式",
+     "labelEn": "Set up",
+     "text": "$\\sqrt{3^2+m^2}=5$。",
+     "textEn": "$\\sqrt{3^2+m^2}=5$."
+    },
+    {
+     "label": "解出",
+     "labelEn": "Solve",
+     "text": "平方：$9+m^2=25$，$m^2=16$，$m=\\pm4$。",
+     "textEn": "Squaring: $9+m^2=25$, then $m^2=16$ and $m=\\pm4$."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "$m=\\pm4$，选 D。",
+     "textEn": "$m=\\pm4$, i.e. D."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "平方会自动带上正负两个解，所以选项里「$4$」单独一项正是漏解陷阱；另外「最大值 $5$」只约束 $|m|$，$m$ 的正负本身不影响振幅。",
+     "textEn": "Squaring brings both signs automatically, so the option \"4\" alone is the lost-solution trap; a maximum of $5$ constrains only $|m|$, and the sign of $m$ does not change the amplitude."
+    }
+   ],
+   "opts": [
+    "$2$",
+    "$\\pm2$",
+    "$4$",
+    "$\\pm4$"
+   ],
+   "ans": "D"
+  },
+  {
+   "no": "2.8b",
+   "date": "2025-07-02",
+   "page": 5,
+   "file": "2025-07-02-p05-2_8.webp",
+   "nq": "notes/q/ch09/2025-07-02-p05-2_8.webp",
+   "topicZh": "反余弦套余弦",
+   "topicEn": "Inverse cosine of a cosine",
+   "zh": "已知 $\\theta=\\dfrac{4\\pi}{3}$，求 $\\cos^{-1}(\\cos\\theta)$（以计算器验证）。",
+   "en": "Given $\\theta=\\dfrac{4\\pi}{3}$, calculate $\\cos^{-1}(\\cos\\theta)$ (verify with a calculator).",
+   "hint": "这是「反函数套函数」，不能直接抵消：先要确认 $\\theta$ 是否落在 $\\cos^{-1}$ 的主值区间 $[0,\\pi]$。$\\dfrac{4\\pi}{3}$ 超出了，得换一个同余弦值、又在 $[0,\\pi]$ 内的角。",
+   "hintEn": "An inverse outside a function does not cancel: first check whether $\\theta$ lies in the principal range $[0,\\pi]$. Here $\\dfrac{4\\pi}{3}$ does not, so replace it by an angle in $[0,\\pi]$ with the same cosine.",
+   "sol": [
+    {
+     "label": "判断",
+     "labelEn": "Check",
+     "text": "$\\dfrac{4\\pi}{3}=240^\\circ\\notin[0,\\pi]$，故 $\\cos^{-1}\\left(\\cos\\dfrac{4\\pi}{3}\\right)\\neq\\dfrac{4\\pi}{3}$。",
+     "textEn": "$\\dfrac{4\\pi}{3}=240^\\circ\\notin[0,\\pi]$, so $\\cos^{-1}\\left(\\cos\\dfrac{4\\pi}{3}\\right)\\neq\\dfrac{4\\pi}{3}$."
+    },
+    {
+     "label": "换角",
+     "labelEn": "Replace",
+     "text": "$\\cos\\dfrac{4\\pi}{3}=-\\dfrac{1}{2}$，而 $\\cos\\dfrac{2\\pi}{3}=-\\dfrac{1}{2}$ 且 $\\dfrac{2\\pi}{3}\\in[0,\\pi]$，所以答案取 $\\dfrac{2\\pi}{3}$。",
+     "textEn": "$\\cos\\dfrac{4\\pi}{3}=-\\dfrac{1}{2}$ and $\\cos\\dfrac{2\\pi}{3}=-\\dfrac{1}{2}$ with $\\dfrac{2\\pi}{3}\\in[0,\\pi]$, so the value is $\\dfrac{2\\pi}{3}$."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "$\\dfrac{2\\pi}{3}$（即 $120^\\circ$）。若写成 $120^\\circ$ 就与用弧度制表示的题目不一致，原稿把 $120^\\circ$ 打了叉、改成 $\\dfrac{2\\pi}{3}$，正是这个原因。",
+     "textEn": "$\\dfrac{2\\pi}{3}$, i.e. $120^\\circ$. Writing $120^\\circ$ clashes with a question stated in radians; the scan crosses out $120^\\circ$ and writes $\\dfrac{2\\pi}{3}$ for exactly that reason."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "用计算器要先把模式切到弧度制，否则 $\\cos^{-1}(\\cos 240)$ 会按角度制算成别的数。这类题的通法是：$\\cos^{-1}(\\cos\\theta)=|\\theta|$ 折回 $[0,\\pi]$，或写成 $2\\pi-\\theta$（$\\theta\\in[\\pi,2\\pi]$）。",
+     "textEn": "Set the calculator to radian mode first, otherwise $\\cos^{-1}(\\cos 240)$ is read as degrees. In general $\\cos^{-1}(\\cos\\theta)$ folds $\\theta$ back into $[0,\\pi]$, e.g. $2\\pi-\\theta$ for $\\theta\\in[\\pi,2\\pi]$."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-07-02",
+   "page": 1,
+   "file": "2025-07-02-p01-2_9.webp",
+   "nq": "notes/q/ch09/2025-07-02-p01-2_9.webp",
+   "topicZh": "分式函数的值域",
+   "topicEn": "Range of a rational function",
+   "zh": "求 $f(x)=\\dfrac{1}{x^2+1}$ 的值域。",
+   "en": "Find the range of $f(x)=\\dfrac{1}{x^2+1}$.",
+   "hint": "分母 $x^2+1\\ge1$ 恒正，所以 $f(x)>0$；分母越大值越小，$x\\to\\pm\\infty$ 时分母趋于无穷、$f\\to0$ 但取不到 $0$。",
+   "hintEn": "The denominator $x^2+1\\ge1$ is always positive, so $f(x)>0$; a larger denominator means a smaller value, and as $x\\to\\pm\\infty$ we have $f\\to0$ without ever reaching $0$.",
+   "sol": [
+    {
+     "label": "下界",
+     "labelEn": "Lower bound",
+     "text": "$x^2\\ge0\\Rightarrow x^2+1\\ge1\\Rightarrow0<\\dfrac{1}{x^2+1}\\le1$。",
+     "textEn": "$x^2\\ge0$ gives $x^2+1\\ge1$, hence $0<\\dfrac{1}{x^2+1}\\le1$."
+    },
+    {
+     "label": "取到",
+     "labelEn": "Attainment",
+     "text": "$x=0$ 时 $f(0)=1$，上界取到；$x\\to\\pm\\infty$ 时 $f\\to0$，但 $x^2+1$ 有限，$f$ 永远不为 $0$。",
+     "textEn": "$f(0)=1$ at $x=0$, so the upper bound is attained; as $x\\to\\pm\\infty$, $f\\to0$ but $f$ is never $0$ because $x^2+1$ stays finite."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "值域 $0<f(x)\\le1$，即 $(0,1]$。",
+     "textEn": "Range $0<f(x)\\le1$, i.e. $(0,1]$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "令 $y=\\dfrac{1}{x^2+1}$，反解 $x^2=\\dfrac{1}{y}-1\\ge0$，故 $\\dfrac{1}{y}\\ge1$，$0<y\\le1$。反解法的好处是不必单独论证 $0$ 取不到。",
+     "textEn": "Let $y=\\dfrac{1}{x^2+1}$ and solve back: $x^2=\\dfrac{1}{y}-1\\ge0$, so $\\dfrac{1}{y}\\ge1$ and $0<y\\le1$. The reverse solve shows $0$ is unattainable without a separate argument."
+    }
+   ]
+  },
+  {
+   "no": "2.9b",
+   "date": "2025-07-02",
+   "page": 5,
+   "file": "2025-07-02-p05-2_9.webp",
+   "nq": "notes/q/ch09/2025-07-02-p05-2_9.webp",
+   "topicZh": "反三角的和",
+   "topicEn": "Sum of two inverse values",
+   "zh": "求 $\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)+\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{5}\\right)$（以计算器验证）。",
+   "en": "Calculate $\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)+\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{5}\\right)$ (verify with a calculator).",
+   "hint": "两项都要先检查主值区间：$\\sin^{-1}$ 的值域是 $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$，$\\tan^{-1}$ 是 $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$。两个角都超界，都要折算。",
+   "hintEn": "Both terms need a principal-range check: the range of $\\sin^{-1}$ is $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$ and of $\\tan^{-1}$ is $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$. Both angles lie outside, so both must be folded back.",
+   "sol": [
+    {
+     "label": "第一项",
+     "labelEn": "First term",
+     "text": "$\\dfrac{2\\pi}{3}=120^\\circ$ 不在 $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$，但 $\\sin\\dfrac{2\\pi}{3}=\\sin\\dfrac{\\pi}{3}$，故 $\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)=\\dfrac{\\pi}{3}=60^\\circ$。",
+     "textEn": "$\\dfrac{2\\pi}{3}=120^\\circ$ is outside $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$, but $\\sin\\dfrac{2\\pi}{3}=\\sin\\dfrac{\\pi}{3}$, so $\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)=\\dfrac{\\pi}{3}=60^\\circ$."
+    },
+    {
+     "label": "第二项",
+     "labelEn": "Second term",
+     "text": "$\\dfrac{3\\pi}{5}=108^\\circ$ 不在 $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$，用周期 $\\pi$ 减回去：$\\tan\\dfrac{3\\pi}{5}=\\tan\\left(\\dfrac{3\\pi}{5}-\\pi\\right)=\\tan\\left(-\\dfrac{2\\pi}{5}\\right)$，故取 $-\\dfrac{2\\pi}{5}=-72^\\circ$。",
+     "textEn": "$\\dfrac{3\\pi}{5}=108^\\circ$ is outside $\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)$; subtracting the period $\\pi$ gives $\\tan\\dfrac{3\\pi}{5}=\\tan\\left(-\\dfrac{2\\pi}{5}\\right)$, so the value is $-\\dfrac{2\\pi}{5}=-72^\\circ$."
+    },
+    {
+     "label": "相加",
+     "labelEn": "Add",
+     "text": "$60^\\circ+(-72^\\circ)=-12^\\circ$，用弧度写是 $\\dfrac{\\pi}{3}-\\dfrac{2\\pi}{5}=-\\dfrac{\\pi}{15}$。",
+     "textEn": "$60^\\circ+(-72^\\circ)=-12^\\circ$, i.e. $\\dfrac{\\pi}{3}-\\dfrac{2\\pi}{5}=-\\dfrac{\\pi}{15}$ in radians."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "$-12^\\circ$，即 $-\\dfrac{\\pi}{15}$（约 $-0.209$）。",
+     "textEn": "$-12^\\circ$, that is $-\\dfrac{\\pi}{15}$ (about $-0.209$)."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "两项都不能直接抵消：直接写 $\\dfrac{2\\pi}{3}+\\dfrac{3\\pi}{5}$ 会得到 $\\dfrac{19\\pi}{15}$，与答案差得远。用计算器时应先切弧度制，再核对 $\\tan^{-1}\\tan$ 那项是否落在第四象限（负值）。",
+     "textEn": "Neither term cancels directly: writing $\\dfrac{2\\pi}{3}+\\dfrac{3\\pi}{5}$ would give $\\dfrac{19\\pi}{15}$, far from the truth. On a calculator, switch to radians first and check that the tangent term lands in the fourth quadrant (negative)."
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "date": "2025-07-02",
+   "page": 3,
+   "file": "2025-07-02-p03-10.webp",
+   "nq": "notes/q/ch09/2025-07-02-p03-10.webp",
+   "topicZh": "由角的象限判断点的象限",
+   "topicEn": "Quadrant of a point from the quadrant of an angle",
+   "zh": "(1) 若角 $\\theta$ 落在第三象限，则点 $(\\sin\\theta\\cos\\theta,\\ \\sin\\theta+\\cos\\theta)$ 落在第几象限？(2) 若角 $\\theta$ 落在第二象限，则点 $(1-\\cos\\theta,\\ 1+\\cos\\theta)$ 落在第几象限？",
+   "en": "(1) If $\\theta$ is in the third quadrant, in which quadrant does the point $(\\sin\\theta\\cos\\theta,\\ \\sin\\theta+\\cos\\theta)$ lie? (2) If $\\theta$ is in the second quadrant, in which quadrant does $(1-\\cos\\theta,\\ 1+\\cos\\theta)$ lie?",
+   "hint": "两小问都只看**符号**，不必求值。(1) 第三象限 $\\sin$、$\\cos$ 同为负，乘积为正、和位负；(2) 第二象限 $\\cos\\in(-1,0)$，于是 $1-\\cos$ 与 $1+\\cos$ 都为正。",
+   "hintEn": "Both parts need only **signs**, not values. (1) In the third quadrant both $\\sin$ and $\\cos$ are negative, so the product is positive and the sum negative; (2) in the second quadrant $\\cos\\in(-1,0)$, so both $1-\\cos$ and $1+\\cos$ are positive.",
+   "sol": [
+    {
+     "label": "(1) 符号",
+     "labelEn": "(1) Signs",
+     "text": "第三象限：$\\sin\\theta<0$，$\\cos\\theta<0$。故 $\\sin\\theta\\cos\\theta>0$（负乘负），$\\sin\\theta+\\cos\\theta<0$。点为 $(+,-)$。",
+     "textEn": "Third quadrant: $\\sin\\theta<0$ and $\\cos\\theta<0$, so $\\sin\\theta\\cos\\theta>0$ (negative times negative) while $\\sin\\theta+\\cos\\theta<0$. The point is $(+,-)$."
+    },
+    {
+     "label": "(1) 答",
+     "labelEn": "(1) Answer",
+     "text": "$(+,-)$ 落在第四象限，选 D。",
+     "textEn": "$(+,-)$ lies in the fourth quadrant: D."
+    },
+    {
+     "label": "(2) 符号",
+     "labelEn": "(2) Signs",
+     "text": "第二象限：$-1<\\cos\\theta<0$，于是 $1-\\cos\\theta>1>0$，且 $1+\\cos\\theta>0$（因为 $\\cos\\theta>-1$）。点为 $(+,+)$。",
+     "textEn": "Second quadrant: $-1<\\cos\\theta<0$, so $1-\\cos\\theta>1>0$ and $1+\\cos\\theta>0$ since $\\cos\\theta>-1$. The point is $(+,+)$."
+    },
+    {
+     "label": "(2) 答",
+     "labelEn": "(2) Answer",
+     "text": "$(+,+)$ 落在第一象限，选 A。",
+     "textEn": "$(+,+)$ lies in the first quadrant: A."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "第 (2) 问的关键是 $\\cos\\theta\\neq-1$：第二象限的角是开区间，$1+\\cos\\theta$ 只是趋近 $0$ 而不等于 $0$，所以点不会落到坐标轴上。",
+     "textEn": "The point of part (2) is that $\\cos\\theta\\neq-1$: an angle in the second quadrant is strictly inside, so $1+\\cos\\theta$ approaches $0$ without reaching it and the point never sits on an axis."
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "date": "2025-07-02",
+   "page": 2,
+   "file": "2025-07-02-p02-12.webp",
+   "nq": "notes/q/ch09/2025-07-02-p02-12.webp",
+   "topicZh": "判断三角函数图像",
+   "topicEn": "Identifying a sinusoidal graph",
+   "zh": "以下哪个是 $y=2\\sin2x-1$ 的图像？（A–D 四图见老师原稿）",
+   "en": "Which of the following is the graph of $y=2\\sin2x-1$? (graphs A–D are in the scan)",
+   "hint": "三个数决定图像：振幅 $2$、周期 $\\dfrac{2\\pi}{2}=\\pi$、竖直位移 $-1$。只要算 $x=0$、$x=\\dfrac{\\pi}{4}$、$x=\\dfrac{3\\pi}{4}$ 三点就能定图。",
+   "hintEn": "Three numbers fix the graph: amplitude $2$, period $\\dfrac{2\\pi}{2}=\\pi$, vertical shift $-1$. Evaluating at $x=0$, $x=\\dfrac{\\pi}{4}$ and $x=\\dfrac{3\\pi}{4}$ settles it.",
+   "sol": [
+    {
+     "label": "截距",
+     "labelEn": "Intercept",
+     "text": "$x=0$：$y=2\\sin0-1=-1$，图像过 $(0,-1)$，先排除过原点或过 $(0,1)$ 的选项。",
+     "textEn": "At $x=0$, $y=2\\sin0-1=-1$, so the graph passes through $(0,-1)$; this already removes options through the origin or through $(0,1)$."
+    },
+    {
+     "label": "极大",
+     "labelEn": "Maximum",
+     "text": "$x=\\dfrac{\\pi}{4}$：$y=2\\sin\\dfrac{\\pi}{2}-1=1$，故最高点 $1$。",
+     "textEn": "At $x=\\dfrac{\\pi}{4}$, $y=2\\sin\\dfrac{\\pi}{2}-1=1$, so the maximum is $1$."
+    },
+    {
+     "label": "极小",
+     "labelEn": "Minimum",
+     "text": "$x=\\dfrac{3\\pi}{4}$：$y=2\\sin\\dfrac{3\\pi}{2}-1=-3$，最低点 $-3$，周期 $\\pi$。",
+     "textEn": "At $x=\\dfrac{3\\pi}{4}$, $y=2\\sin\\dfrac{3\\pi}{2}-1=-3$, so the minimum is $-3$ and the period is $\\pi$."
+    },
+    {
+     "label": "答",
+     "labelEn": "Answer",
+     "text": "最高 $1$、最低 $-3$、周期 $\\pi$、过 $(0,-1)$ 的那张是 D。",
+     "textEn": "The graph with max $1$, min $-3$, period $\\pi$ and passing $(0,-1)$ is D."
+    }
+   ],
+   "ans": "D"
+  }
  ]
 }
