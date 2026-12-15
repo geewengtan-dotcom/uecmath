@@ -20111,6 +20111,448 @@
      "textEn": "The scan lays the steps down the left margin and sketches $\\cos(180^\\circ-\\theta)=-\\cos\\theta$ on the right, ending at $\\frac{16}{65}$, as here. If $A$ were obtuse (taking $\\cos A=-\\frac45$) the result would be $-\\frac{56}{65}$; the figure shows $A$ acute, so the positive value is used."
     }
    ]
+  },
+  {
+   "no": "11",
+   "date": "2026-05-13",
+   "page": 1,
+   "file": "2026-05-13-p01-11.webp",
+   "nq": "notes/q/ch11/2026-05-13-p01-11.webp",
+   "topicZh": "两角都是反三角：求和角",
+   "topicEn": "Two inverse-sine angles: find the sum",
+   "zh": "若 $\\alpha$、$\\beta$ 为锐角，且 $\\sin\\alpha=\\dfrac{1}{\\sqrt5}$、$\\sin\\beta=\\dfrac{1}{\\sqrt{10}}$，则 $\\alpha+\\beta=$",
+   "en": "If $\\alpha$ and $\\beta$ are acute angles with $\\sin\\alpha=\\dfrac{1}{\\sqrt5}$ and $\\sin\\beta=\\dfrac{1}{\\sqrt{10}}$, then $\\alpha+\\beta=$",
+   "hint": "两个角都是锐角，余弦取正：$\\cos\\alpha=\\sqrt{1-\\frac15}$、$\\cos\\beta=\\sqrt{1-\\frac1{10}}$。展开 $\\sin(\\alpha+\\beta)$，若得 $\\frac{\\sqrt2}{2}$ 就是 $45^\\circ$——这比分别求角更快。",
+   "hintEn": "Both angles are acute, so the cosines are positive. Expand $\\sin(\\alpha+\\beta)$; if it comes out $\\frac{\\sqrt2}{2}$, the sum is $45^\\circ$ — faster than finding each angle.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\cos\\alpha=\\sqrt{1-\\dfrac15}=\\dfrac{2}{\\sqrt5}$，$\\cos\\beta=\\sqrt{1-\\dfrac1{10}}=\\dfrac{3}{\\sqrt{10}}$。",
+     "textEn": "$\\cos\\alpha=\\sqrt{1-\\dfrac15}=\\dfrac{2}{\\sqrt5}$ and $\\cos\\beta=\\sqrt{1-\\dfrac1{10}}=\\dfrac{3}{\\sqrt{10}}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta=\\dfrac{1}{\\sqrt5}\\cdot\\dfrac{3}{\\sqrt{10}}+\\dfrac{2}{\\sqrt5}\\cdot\\dfrac{1}{\\sqrt{10}}=\\dfrac{5}{\\sqrt{50}}=\\dfrac{1}{\\sqrt2}$。",
+     "textEn": "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta=\\dfrac{1}{\\sqrt5}\\cdot\\dfrac{3}{\\sqrt{10}}+\\dfrac{2}{\\sqrt5}\\cdot\\dfrac{1}{\\sqrt{10}}=\\dfrac{5}{\\sqrt{50}}=\\dfrac{1}{\\sqrt2}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\alpha+\\beta=45^\\circ=\\dfrac{\\pi}{4}$，选 B。",
+     "textEn": "$\\alpha+\\beta=45^\\circ=\\dfrac{\\pi}{4}$. Answer B."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "也可各自求角验证：$\\alpha=\\sin^{-1}\\frac{1}{\\sqrt5}=26.57^\\circ$、$\\beta=18.43^\\circ$，和恰为 $45^\\circ$。要留意「两个锐角之和」的范围是 $(0^\\circ,180^\\circ)$，所以 $\\sin$ 值定出后还要确认落在哪个角——本题和为 $45^\\circ$ 没有歧义，若算出 $\\sin=0.5$ 就要讨论 $30^\\circ$ 还是 $150^\\circ$。",
+     "textEn": "Check by computing each angle: $\\alpha=26.57^\\circ$, $\\beta=18.43^\\circ$, sum $45^\\circ$. Remember the sum of two acute angles lies in $(0^\\circ,180^\\circ)$, so a sine value alone may need the supplementary discussion — here $45^\\circ$ is unambiguous."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$\\dfrac{\\pi}{6}$",
+     "en": "$\\dfrac{\\pi}{6}$"
+    },
+    {
+     "zh": "$\\dfrac{\\pi}{4}$",
+     "en": "$\\dfrac{\\pi}{4}$"
+    },
+    {
+     "zh": "$\\dfrac{\\pi}{3}$",
+     "en": "$\\dfrac{\\pi}{3}$"
+    },
+    {
+     "zh": "$\\dfrac{5\\pi}{12}$",
+     "en": "$\\dfrac{5\\pi}{12}$"
+    }
+   ],
+   "ans": "B"
+  },
+  {
+   "no": "2.3",
+   "date": "2026-05-13",
+   "page": 1,
+   "file": "2026-05-13-p01-2_3.webp",
+   "nq": "notes/q/ch11/2026-05-13-p01-2_3.webp",
+   "topicZh": "诱导公式把四项都化回 $\\theta$",
+   "topicEn": "Allied angles reduce everything to $\\theta$",
+   "zh": "已知 $\\dfrac{\\sec^{2}(\\pi-\\theta)}{3\\cot^{2}\\left(\\dfrac{\\pi}{2}+\\theta\\right)}=\\dfrac12$，$\\dfrac{\\pi}{2}<\\theta<\\pi$，求 $\\cos\\theta$。",
+   "en": "Given $\\dfrac{\\sec^{2}(\\pi-\\theta)}{3\\cot^{2}\\left(\\dfrac{\\pi}{2}+\\theta\\right)}=\\dfrac12$ with $\\dfrac{\\pi}{2}<\\theta<\\pi$, find $\\cos\\theta$.",
+   "hint": "先用诱导公式把复合角拆平：$\\sec^{2}(\\pi-\\theta)=\\sec^{2}\\theta$，$\\cot^{2}\\left(\\frac{\\pi}{2}+\\theta\\right)=\\tan^{2}\\theta$。再整体化成 $\\sin^{2}\\theta$，最后按第二象限取负号。",
+   "hintEn": "Use allied-angle formulas first: $\\sec^{2}(\\pi-\\theta)=\\sec^{2}\\theta$ and $\\cot^{2}\\left(\\frac{\\pi}{2}+\\theta\\right)=\\tan^{2}\\theta$. Reduce to $\\sin^{2}\\theta$, then take the negative root for the second quadrant.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\sec^{2}(\\pi-\\theta)=(-\\sec\\theta)^{2}=\\sec^{2}\\theta$；$\\cot\\left(\\frac{\\pi}{2}+\\theta\\right)=-\\tan\\theta$，平方后 $\\cot^{2}\\left(\\frac{\\pi}{2}+\\theta\\right)=\\tan^{2}\\theta$。",
+     "textEn": "$\\sec^{2}(\\pi-\\theta)=(-\\sec\\theta)^{2}=\\sec^{2}\\theta$; and $\\cot\\left(\\frac{\\pi}{2}+\\theta\\right)=-\\tan\\theta$, so squaring gives $\\tan^{2}\\theta$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "原式 $=\\dfrac{\\sec^{2}\\theta}{3\\tan^{2}\\theta}=\\dfrac{\\frac{1}{\\cos^{2}\\theta}}{3\\cdot\\frac{\\sin^{2}\\theta}{\\cos^{2}\\theta}}=\\dfrac{1}{3\\sin^{2}\\theta}=\\dfrac12$，故 $\\sin^{2}\\theta=\\dfrac23$。",
+     "textEn": "The expression is $\\dfrac{\\sec^{2}\\theta}{3\\tan^{2}\\theta}=\\dfrac{\\frac{1}{\\cos^{2}\\theta}}{3\\cdot\\frac{\\sin^{2}\\theta}{\\cos^{2}\\theta}}=\\dfrac{1}{3\\sin^{2}\\theta}=\\dfrac12$, so $\\sin^{2}\\theta=\\dfrac23$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\cos^{2}\\theta=1-\\dfrac23=\\dfrac13$；$\\theta\\in\\left(\\frac{\\pi}{2},\\pi\\right)$ 时 $\\cos\\theta<0$，故 $\\cos\\theta=-\\dfrac{1}{\\sqrt3}=-\\dfrac{\\sqrt3}{3}$。",
+     "textEn": "$\\cos^{2}\\theta=1-\\dfrac23=\\dfrac13$; for $\\theta\\in\\left(\\frac{\\pi}{2},\\pi\\right)$, $\\cos\\theta<0$, so $\\cos\\theta=-\\dfrac{1}{\\sqrt3}=-\\dfrac{\\sqrt3}{3}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $\\cot\\left(\\frac{\\pi}{2}+\\theta\\right)$ 也写成 $-\\tan\\theta$（图上标了「S|T」的象限判断），与这里一致；中间一步写成 $\\frac{1}{\\cos^{2}\\theta}\\times\\frac{\\cos^{2}\\theta}{3\\sin^{2}\\theta}=\\frac12$，正是把 $\\cos^{2}\\theta$ 约掉。答案 $-\\frac{\\sqrt3}{3}$。",
+     "textEn": "The scan also writes $\\cot\\left(\\frac{\\pi}{2}+\\theta\\right)=-\\tan\\theta$ (with an S/T quadrant mark), and its middle line $\\frac{1}{\\cos^{2}\\theta}\\times\\frac{\\cos^{2}\\theta}{3\\sin^{2}\\theta}=\\frac12$ cancels $\\cos^{2}\\theta$ exactly. Answer $-\\frac{\\sqrt3}{3}$."
+    }
+   ]
+  },
+  {
+   "no": "38",
+   "date": "2026-05-13",
+   "page": 1,
+   "file": "2026-05-13-p01-38.webp",
+   "nq": "notes/q/ch11/2026-05-13-p01-38.webp",
+   "topicZh": "合成一项求最大值",
+   "topicEn": "Maximum of a combined sine and cosine",
+   "zh": "5$\\cos\\theta$ + 12$\\sin\\theta$ 的极大值是",
+   "en": "The maximum value of $5\\cos\\theta+12\\sin\\theta$ is",
+   "hint": "这是 $a\\cos\\theta+b\\sin\\theta$ 的标准型：合成后幅值为 $\\sqrt{a^{2}+b^{2}}$，与 $\\theta$ 无关。$5$、$12$ 正好配 $13$。",
+   "hintEn": "This is the standard form $a\\cos\\theta+b\\sin\\theta$: the amplitude is $\\sqrt{a^{2}+b^{2}}$, independent of $\\theta$. Here 5 and 12 pair with 13.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "设 $5\\cos\\theta+12\\sin\\theta=R\\cos(\\theta-\\varphi)$，则 $R=\\sqrt{5^{2}+12^{2}}=13$。",
+     "textEn": "Write $5\\cos\\theta+12\\sin\\theta=R\\cos(\\theta-\\varphi)$ with $R=\\sqrt{5^{2}+12^{2}}=13$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "因 $\\cos(\\theta-\\varphi)$ 的最大值为 1，故原式的极大值为 13。",
+     "textEn": "Since $\\cos(\\theta-\\varphi)\\le1$, the maximum is 13."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "一般结论：$a\\sin\\theta+b\\cos\\theta$ 的极大值为 $\\sqrt{a^{2}+b^{2}}$、极小值为 $-\\sqrt{a^{2}+b^{2}}$（题单下方老师专门写了 $y_{\\max}=\\sqrt{a^{2}+b^{2}}$、$y_{\\min}=-\\sqrt{a^{2}+b^{2}}$ 并把 $y=a\\sin\\alpha+b\\cos\\alpha$ 圈起来）。",
+     "textEn": "In general $a\\sin\\theta+b\\cos\\theta$ has maximum $\\sqrt{a^{2}+b^{2}}$ and minimum $-\\sqrt{a^{2}+b^{2}}$; the teacher circles $y=a\\sin\\alpha+b\\cos\\alpha$ with exactly these two formulas underneath."
+    }
+   ]
+  },
+  {
+   "no": "39",
+   "date": "2026-05-13",
+   "page": 1,
+   "file": "2026-05-13-p01-39.webp",
+   "nq": "notes/q/ch11/2026-05-13-p01-39.webp",
+   "topicZh": "先看系数再求极值",
+   "topicEn": "Read the coefficients, then take the amplitude",
+   "zh": "函数 $f(x)=\\sqrt3\\sin x-\\cos x$ 的极大值为",
+   "en": "The maximum value of $f(x)=\\sqrt3\\sin x-\\cos x$ is",
+   "hint": "系数是 $\\sqrt3$ 与 $-1$，幅值 $\\sqrt{3+1}=2$。也可先化成 $2\\sin\\left(x-30^\\circ\\right)$，一眼看出极大值 2。",
+   "hintEn": "The coefficients are $\\sqrt3$ and $-1$, so the amplitude is $\\sqrt{3+1}=2$. Equivalently $f(x)=2\\sin\\left(x-30^\\circ\\right)$, whose maximum is plainly 2.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$f(x)=2\\left(\\dfrac{\\sqrt3}{2}\\sin x-\\dfrac12\\cos x\\right)=2\\sin\\left(x-30^\\circ\\right)$。",
+     "textEn": "$f(x)=2\\left(\\dfrac{\\sqrt3}{2}\\sin x-\\dfrac12\\cos x\\right)=2\\sin\\left(x-30^\\circ\\right)$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\sin$ 的最大值为 1，故 $f$ 的极大值为 $2$。",
+     "textEn": "The sine has maximum 1, so the maximum of $f$ is $2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "题单上 39、40 是同一手法：$\\sqrt3\\sin x-\\cos x$ 与 $\\sqrt3\\cos\\theta+\\sin\\theta$ 的幅值都是 $\\sqrt{3+1}=2$，所以两题极大值都是 2——别看系数换了位置就以为答案不同。",
+     "textEn": "Questions 39 and 40 use the same trick: $\\sqrt3\\sin x-\\cos x$ and $\\sqrt3\\cos\\theta+\\sin\\theta$ both have amplitude $\\sqrt{3+1}=2$, so both maxima are 2 — the coefficients swapping places changes nothing."
+    }
+   ]
+  },
+  {
+   "no": "40",
+   "date": "2026-05-13",
+   "page": 1,
+   "file": "2026-05-13-p01-40.webp",
+   "nq": "notes/q/ch11/2026-05-13-p01-40.webp",
+   "topicZh": "余弦在前，幅值不变",
+   "topicEn": "Cosine first, same amplitude",
+   "zh": "$\\sqrt3\\cos\\theta+\\sin\\theta$ 之极大值等于",
+   "en": "The maximum value of $\\sqrt3\\cos\\theta+\\sin\\theta$ is",
+   "hint": "与上一题只是 $\\sin$、$\\cos$ 互换，幅值仍是 $\\sqrt{3+1}=2$。可化成 $2\\cos\\left(\\theta-30^\\circ\\right)$，也可化成 $2\\sin\\left(\\theta+60^\\circ\\right)$。",
+   "hintEn": "Just a swap of sine and cosine from the previous question: the amplitude is still $\\sqrt{3+1}=2$. Write it as $2\\cos\\left(\\theta-30^\\circ\\right)$ or $2\\sin\\left(\\theta+60^\\circ\\right)$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\sqrt3\\cos\\theta+\\sin\\theta=2\\left(\\dfrac{\\sqrt3}{2}\\cos\\theta+\\dfrac12\\sin\\theta\\right)=2\\cos\\left(\\theta-30^\\circ\\right)$。",
+     "textEn": "$\\sqrt3\\cos\\theta+\\sin\\theta=2\\left(\\dfrac{\\sqrt3}{2}\\cos\\theta+\\dfrac12\\sin\\theta\\right)=2\\cos\\left(\\theta-30^\\circ\\right)$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\cos$ 的最大值为 1，故极大值为 2。",
+     "textEn": "The cosine has maximum 1, so the maximum is 2."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "想确认合成角对不对，可以代 $\\theta=0$：$\\sqrt3\\cos0+\\sin0=\\sqrt3$，而 $2\\cos(-30^\\circ)=2\\cdot\\frac{\\sqrt3}{2}=\\sqrt3$ ✓。这种「代一个特殊角验系数」的办法在考场上很省时间。",
+     "textEn": "To check the phase, put $\\theta=0$: $\\sqrt3\\cos0+\\sin0=\\sqrt3$ and $2\\cos(-30^\\circ)=\\sqrt3$ ✓. Testing one special angle is a quick way to verify a combination."
+    }
+   ]
+  },
+  {
+   "no": "41",
+   "date": "2026-05-13",
+   "page": 1,
+   "file": "2026-05-13-p01-41.webp",
+   "nq": "notes/q/ch11/2026-05-13-p01-41.webp",
+   "topicZh": "带常数项的极值",
+   "topicEn": "Maximum with a constant term",
+   "zh": "$5\\sin\\theta-12\\cos\\theta-2$ 的极大值等于",
+   "en": "The maximum value of $5\\sin\\theta-12\\cos\\theta-2$ is",
+   "hint": "常数项不影响「何时取到」，只把整条曲线上下平移：先算 $5\\sin\\theta-12\\cos\\theta$ 的幅值 $\\sqrt{25+144}=13$，再减 2。",
+   "hintEn": "The constant does not affect where the maximum occurs — it only shifts the graph: first take the amplitude $\\sqrt{25+144}=13$ of $5\\sin\\theta-12\\cos\\theta$, then subtract 2.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$5\\sin\\theta-12\\cos\\theta$ 的幅值 $=\\sqrt{5^{2}+(-12)^{2}}=13$，故它的极大值为 13。",
+     "textEn": "The amplitude of $5\\sin\\theta-12\\cos\\theta$ is $\\sqrt{5^{2}+(-12)^{2}}=13$, so its maximum is 13."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "整体减 2：极大值 $=13-2=11$。",
+     "textEn": "Subtracting 2 gives a maximum of $13-2=11$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 41 与 38 并在一起批注，写了 $y_{\\max}=\\sqrt{a^{2}+b^{2}}=13$ 与 $13-2=11$。极小值同理为 $-13-2=-15$——常数项对极大、极小是同一个平移量。",
+     "textEn": "The scan groups 41 with 38, writing $y_{\\max}=\\sqrt{a^{2}+b^{2}}=13$ and $13-2=11$. The minimum is likewise $-13-2=-15$: the constant shifts both ends equally."
+    }
+   ]
+  },
+  {
+   "no": "42",
+   "date": "2026-05-13",
+   "page": 1,
+   "file": "2026-05-13-p01-42.webp",
+   "nq": "notes/q/ch11/2026-05-13-p01-42.webp",
+   "topicZh": "由值域反求参数范围",
+   "topicEn": "A range condition turned into a parameter range",
+   "zh": "已知 $\\sin x-\\sqrt3\\cos x=\\dfrac{6-2m}{3+m}$，求 $m$ 的值域。",
+   "en": "Given $\\sin x-\\sqrt3\\cos x=\\dfrac{6-2m}{3+m}$, find the range of $m$.",
+   "hint": "左边是有界的：$\\sin x-\\sqrt3\\cos x=2\\sin\\left(x-60^\\circ\\right)$，取值只能在 $[-2,2]$，所以右边那个分式必须落在 $[-2,2]$。解这对不等式时**不能直接乘 $3+m$**，因为它可能是负数，正确做法是移项通分。",
+   "hintEn": "The left side is bounded: $\\sin x-\\sqrt3\\cos x=2\\sin\\left(x-60^\\circ\\right)\\in[-2,2]$, so the fraction must lie in $[-2,2]$. Do **not** multiply by $3+m$ blindly — it may be negative; bring everything over one denominator instead.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\sin x-\\sqrt3\\cos x=2\\left(\\dfrac12\\sin x-\\dfrac{\\sqrt3}{2}\\cos x\\right)=2\\sin\\left(x-60^\\circ\\right)$，其值域为 $[-2,2]$。",
+     "textEn": "$\\sin x-\\sqrt3\\cos x=2\\left(\\dfrac12\\sin x-\\dfrac{\\sqrt3}{2}\\cos x\\right)=2\\sin\\left(x-60^\\circ\\right)$, with range $[-2,2]$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "故 $-2\\le\\dfrac{6-2m}{3+m}\\le2$。先解右边：$\\dfrac{6-2m}{3+m}-2\\le0\\Rightarrow\\dfrac{6-2m-6-2m}{3+m}\\le0\\Rightarrow\\dfrac{-4m}{3+m}\\le0\\Rightarrow\\dfrac{m}{3+m}\\ge0$，得 $m\\in(-\\infty,-3)\\cup[0,\\infty)$。",
+     "textEn": "So $-2\\le\\dfrac{6-2m}{3+m}\\le2$. Right inequality: $\\dfrac{6-2m}{3+m}-2\\le0\\Rightarrow\\dfrac{-4m}{3+m}\\le0\\Rightarrow\\dfrac{m}{3+m}\\ge0$, giving $m\\in(-\\infty,-3)\\cup[0,\\infty)$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "再解左边：$\\dfrac{6-2m}{3+m}+2\\ge0\\Rightarrow\\dfrac{6-2m+6+2m}{3+m}\\ge0\\Rightarrow\\dfrac{12}{3+m}\\ge0$，得 $m>-3$。",
+     "textEn": "Left inequality: $\\dfrac{6-2m}{3+m}+2\\ge0\\Rightarrow\\dfrac{12}{3+m}\\ge0$, giving $m>-3$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "两条件取交集：$m\\ge0$。",
+     "textEn": "Intersecting: $m\\ge0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿分两支讨论分母：先按 $3+m>0$、再按 $3+m<0$ 各解一次（图上画了两条数轴，标 $m>-3$ 与 $m<-3$），最后取 $m\\ge0$。要注意 $m<-3$ 那支解完其实与 $-2\\le\\frac{6-2m}{3+m}$ 无交集，第 ③ 步已经把它排掉。验算：取 $m=0$，右边 $=2$，$\\sin\\left(x-60^\\circ\\right)=1$ 有解 ✓；取 $m=1$，右边 $=\\frac43<2$ ✓；取 $m=-4$（$<-3$ 的一支），右边 $=\\frac{6+8}{-1}=-14$，超出 $[-2,2]$，确实不成立。",
+     "textEn": "The scan splits into two cases according to the sign of the denominator ($3+m>0$ and $3+m<0$, with number lines marked $m>-3$ and $m<-3$) and keeps $m\\ge0$. Note the branch $m<-3$ ultimately has no overlap with $-2\\le\\frac{6-2m}{3+m}$, so step 3 already removes it. Check: $m=0$ gives right side 2 and $\\sin\\left(x-60^\\circ\\right)=1$ solvable ✓; $m=1$ gives $\\frac43<2$ ✓; $m=-4$ (the $<-3$ branch) gives $\\frac{6+8}{-1}=-14$, outside $[-2,2]$, so it fails."
+    }
+   ]
+  },
+  {
+   "no": "20",
+   "date": "2026-05-13",
+   "page": 2,
+   "file": "2026-05-13-p02-20.webp",
+   "nq": "notes/q/ch11/2026-05-13-p02-20.webp",
+   "topicZh": "关于 $\\sin x$ 的二次式，一支剔除",
+   "topicEn": "A quadratic in $\\sin x$ with one branch rejected",
+   "zh": "求方程式 $2\\sin^{2}x+3\\sin x-2=0$ 的解集，式中 $0^\\circ\\le x<360^\\circ$。",
+   "en": "Find the solution set of the equation $2\\sin^{2}x+3\\sin x-2=0$ for $0^\\circ\\le x<360^\\circ$.",
+   "hint": "把 $\\sin x$ 看成未知数直接十字相乘：$2t^{2}+3t-2=(2t-1)(t+2)$。得 $\\sin x=\\frac12$ 与 $\\sin x=-2$ 两支，第二支要马上用 $-1\\le\\sin x\\le1$ 剔掉。",
+   "hintEn": "Treat $\\sin x$ as the unknown and factor: $2t^{2}+3t-2=(2t-1)(t+2)$. This gives $\\sin x=\\frac12$ and $\\sin x=-2$; the second must be killed at once by $-1\\le\\sin x\\le1$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$2\\sin^{2}x+3\\sin x-2=0\\Rightarrow(2\\sin x-1)(\\sin x+2)=0$。",
+     "textEn": "$2\\sin^{2}x+3\\sin x-2=0\\Rightarrow(2\\sin x-1)(\\sin x+2)=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\sin x=\\dfrac12$ 或 $\\sin x=-2$。因 $-1\\le\\sin x\\le1$，$\\sin x=-2$ 无解。",
+     "textEn": "$\\sin x=\\dfrac12$ or $\\sin x=-2$. Since $-1\\le\\sin x\\le1$, the second has no solution."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\sin x=\\dfrac12$ 在第一、二象限为正，$0^\\circ\\le x<360^\\circ$ 内解为 $x=30^\\circ$、$150^\\circ$。",
+     "textEn": "$\\sin x=\\dfrac12$ is positive in the first and second quadrants, so on $0^\\circ\\le x<360^\\circ$ the solutions are $30^\\circ$ and $150^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿特别圈了「$\\therefore-1\\le\\sin x\\le1$」再写「$\\therefore$ No solution」，这一步是这类题的分水岭——很多人只写 $\\sin x=-2$ 就停手。",
+     "textEn": "The scan circles \"$-1\\le\\sin x\\le1$\" and then writes \"No solution\" — exactly the step that decides this type of question."
+    }
+   ]
+  },
+  {
+   "no": "3.4",
+   "date": "2026-05-13",
+   "page": 2,
+   "file": "2026-05-13-p02-3_4.webp",
+   "nq": "notes/q/ch11/2026-05-13-p02-3_4.webp",
+   "topicZh": "由图定 $\\omega$、$\\varphi$ 再求函数值",
+   "topicEn": "Read $\\omega$ and $\\varphi$ off the graph, then evaluate",
+   "zh": "如图是 $y=2\\cos(\\omega x+\\varphi)$ 的部分图像，求 $f\\left(\\dfrac{\\pi}{2}\\right)$。",
+   "en": "The figure shows part of the graph of $y=2\\cos(\\omega x+\\varphi)$. Find $f\\left(\\dfrac{\\pi}{2}\\right)$.",
+   "hint": "图上给了零点 $x=\\frac{\\pi}{3}$ 和相邻的波峰 $x=\\frac{13\\pi}{12}$：从零点到波峰是 $\\frac34$ 个周期，可定 $T$ 与 $\\omega$；再用波峰处相位为 $2n\\pi$ 定 $\\varphi$。",
+   "hintEn": "The graph marks the zero $x=\\frac{\\pi}{3}$ and the neighbouring peak $x=\\frac{13\\pi}{12}$: zero to peak is $\\frac34$ of a period, which fixes $T$ and $\\omega$; the peak occurs where the phase is $2n\\pi$, which fixes $\\varphi$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\dfrac34T=\\dfrac{13\\pi}{12}-\\dfrac{\\pi}{3}=\\dfrac{13\\pi}{12}-\\dfrac{4\\pi}{12}=\\dfrac{3\\pi}{4}$，故 $T=\\pi$，$\\omega=\\dfrac{2\\pi}{T}=2$。",
+     "textEn": "$\\dfrac34T=\\dfrac{13\\pi}{12}-\\dfrac{\\pi}{3}=\\dfrac{3\\pi}{4}$, so $T=\\pi$ and $\\omega=\\dfrac{2\\pi}{T}=2$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$x=\\dfrac{13\\pi}{12}$ 处取最大值 2，故 $2\\cdot\\dfrac{13\\pi}{12}+\\varphi=2n\\pi\\Rightarrow\\varphi=-\\dfrac{\\pi}{6}+2n\\pi$。取 $\\varphi=-\\dfrac{\\pi}{6}$。",
+     "textEn": "At $x=\\dfrac{13\\pi}{12}$ the value is the maximum 2, so $2\\cdot\\dfrac{13\\pi}{12}+\\varphi=2n\\pi$, giving $\\varphi=-\\dfrac{\\pi}{6}+2n\\pi$; take $\\varphi=-\\dfrac{\\pi}{6}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$f(x)=2\\cos\\left(2x-\\dfrac{\\pi}{6}\\right)$，于是 $f\\left(\\dfrac{\\pi}{2}\\right)=2\\cos\\left(\\pi-\\dfrac{\\pi}{6}\\right)=2\\cos\\dfrac{5\\pi}{6}=-\\sqrt3\\approx-1.732$。",
+     "textEn": "$f(x)=2\\cos\\left(2x-\\dfrac{\\pi}{6}\\right)$, so $f\\left(\\dfrac{\\pi}{2}\\right)=2\\cos\\left(\\pi-\\dfrac{\\pi}{6}\\right)=2\\cos\\dfrac{5\\pi}{6}=-\\sqrt3\\approx-1.732$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "验算零点：$2x-\\frac{\\pi}{6}=\\frac{\\pi}{2}$ 得 $x=\\frac{\\pi}{3}$ ✓，与图上零点吻合；波谷应在 $x=\\frac{7\\pi}{12}$。原稿另抄了周期对照：$y=\\sin x$ 的 $T=2\\pi$、$y=\\sin3x$ 的 $T=\\frac{2\\pi}{3}$、$y=\\cos\\frac{x}{2}$ 的 $T=4\\pi$，正是「$\\omega$ 越大周期越短」的备忘。原稿只写到 $f\\left(\\frac{\\pi}{2}\\right)=2\\cos\\left(\\pi-\\frac{\\pi}{6}\\right)$ 就停笔，最后的值是这里补完的。",
+     "textEn": "Check the zero: $2x-\\frac{\\pi}{6}=\\frac{\\pi}{2}$ gives $x=\\frac{\\pi}{3}$ ✓ as marked; the trough is at $x=\\frac{7\\pi}{12}$. The scan also lists period comparisons ($y=\\sin x$: $2\\pi$; $y=\\sin3x$: $\\frac{2\\pi}{3}$; $y=\\cos\\frac{x}{2}$: $4\\pi$). It stops at $f\\left(\\frac{\\pi}{2}\\right)=2\\cos\\left(\\pi-\\frac{\\pi}{6}\\right)$; the final value is supplied here."
+    }
+   ]
+  },
+  {
+   "no": "48",
+   "date": "2026-05-13",
+   "page": 2,
+   "file": "2026-05-13-p02-48.webp",
+   "nq": "notes/q/ch11/2026-05-13-p02-48.webp",
+   "topicZh": "齐二次式：用 $\\sin^{2}+\\cos^{2}=1$ 降常数",
+   "topicEn": "Homogeneous quadratic: absorb the constant with $\\sin^{2}+\\cos^{2}=1$",
+   "zh": "求方程式 $5\\sin^{2}x+\\sin2x-3\\cos^{2}x=2$ 的一般解。",
+   "en": "Find the general solution of $5\\sin^{2}x+\\sin2x-3\\cos^{2}x=2$.",
+   "hint": "右边常数 2 要「换成二次」才配得上左边：$2=2\\left(\\sin^{2}x+\\cos^{2}x\\right)$，移项后整式成为齐二次式，再用 $\\sin2x=2\\sin x\\cos x$ 展开、因式分解成两条 $\\tan x$ 方程。",
+   "hintEn": "Turn the constant into a quadratic first: $2=2\\left(\\sin^{2}x+\\cos^{2}x\\right)$. After moving terms the equation becomes homogeneous of degree two; expand $\\sin2x=2\\sin x\\cos x$ and factor into two equations in $\\tan x$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$5\\sin^{2}x+2\\sin x\\cos x-3\\cos^{2}x-2\\left(\\sin^{2}x+\\cos^{2}x\\right)=0$，即 $3\\sin^{2}x+2\\sin x\\cos x-5\\cos^{2}x=0$。",
+     "textEn": "$5\\sin^{2}x+2\\sin x\\cos x-3\\cos^{2}x-2\\left(\\sin^{2}x+\\cos^{2}x\\right)=0$, i.e. $3\\sin^{2}x+2\\sin x\\cos x-5\\cos^{2}x=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "因式分解：$3\\sin^{2}x+2\\sin x\\cos x-5\\cos^{2}x=(\\sin x-\\cos x)(3\\sin x+5\\cos x)=0$。",
+     "textEn": "Factor: $3\\sin^{2}x+2\\sin x\\cos x-5\\cos^{2}x=(\\sin x-\\cos x)(3\\sin x+5\\cos x)=0$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "第一支：$\\sin x=\\cos x\\Rightarrow\\tan x=1\\Rightarrow x=n\\pi+\\dfrac{\\pi}{4}$，$n\\in\\mathbb{Z}$。",
+     "textEn": "First branch: $\\sin x=\\cos x\\Rightarrow\\tan x=1\\Rightarrow x=n\\pi+\\dfrac{\\pi}{4}$, $n\\in\\mathbb{Z}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "第二支：$3\\sin x=-5\\cos x\\Rightarrow\\tan x=-\\dfrac53\\Rightarrow x=n\\pi-59.04^\\circ$（即 $n\\pi-\\arctan\\frac53$），$n\\in\\mathbb{Z}$。",
+     "textEn": "Second branch: $3\\sin x=-5\\cos x\\Rightarrow\\tan x=-\\dfrac53\\Rightarrow x=n\\pi-59.04^\\circ$ (i.e. $n\\pi-\\arctan\\frac53$), $n\\in\\mathbb{Z}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "因式分解的十字相乘可以这样试：要凑 $\\sin^{2}$ 系数 3 与 $\\cos^{2}$ 系数 $-5$，交叉项 $2\\sin x\\cos x$，取 $(1,-1)$ 与 $(3,5)$：$1\\cdot5+(-1)\\cdot3=2$ ✓。原稿第二支写成 $x=180^\\circ n-59^\\circ$，与 $n\\pi-\\arctan\\frac53$ 一致；若用弧度精确表达，$\\arctan\\frac53\\approx1.0304$ rad。",
+     "textEn": "To factor, match coefficients 3 and $-5$ with cross term 2: $(1,-1)$ and $(3,5)$ give $1\\cdot5-3=2$ ✓. The scan writes $180^\\circ n-59^\\circ$ for the second branch, consistent with $n\\pi-\\arctan\\frac53$ ($\\approx1.0304$ rad)."
+    }
+   ]
+  },
+  {
+   "no": "32",
+   "date": "2026-05-13",
+   "page": 3,
+   "file": "2026-05-13-p03-32.webp",
+   "nq": "notes/q/ch11/2026-05-13-p03-32.webp",
+   "topicZh": "先合成一项，再解方程",
+   "topicEn": "Combine into one term, then solve",
+   "zh": "将 $\\sqrt3\\cos\\theta+\\sin\\theta$ 表示成 $R\\cos(\\theta-\\alpha)$ 的形式，其中 $R>0$，$0^\\circ<\\alpha<90^\\circ$。据此，解方程式 $\\sqrt3\\cos\\theta+\\sin\\theta=-1$，$0^\\circ<\\theta<360^\\circ$。",
+   "en": "Express $\\sqrt3\\cos\\theta+\\sin\\theta$ in the form $R\\cos(\\theta-\\alpha)$, where $R>0$ and $0^\\circ<\\alpha<90^\\circ$. Hence solve $\\sqrt3\\cos\\theta+\\sin\\theta=-1$ for $0^\\circ<\\theta<360^\\circ$.",
+   "hint": "拆开 $R\\cos(\\theta-\\alpha)=R\\cos\\theta\\cos\\alpha+R\\sin\\theta\\sin\\alpha$，与系数逐项比对：$R\\cos\\alpha=\\sqrt3$、$R\\sin\\alpha=1$。两式平方相加得 $R$，相除得 $\\tan\\alpha$。",
+   "hintEn": "Expand $R\\cos(\\theta-\\alpha)=R\\cos\\theta\\cos\\alpha+R\\sin\\theta\\sin\\alpha$ and compare coefficients: $R\\cos\\alpha=\\sqrt3$, $R\\sin\\alpha=1$. Squaring and adding gives $R$; dividing gives $\\tan\\alpha$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$R\\cos\\alpha=\\sqrt3$，$R\\sin\\alpha=1$。平方相加：$R^{2}\\left(\\cos^{2}\\alpha+\\sin^{2}\\alpha\\right)=3+1=4$，故 $R=2$。",
+     "textEn": "$R\\cos\\alpha=\\sqrt3$, $R\\sin\\alpha=1$. Squaring and adding: $R^{2}=3+1=4$, so $R=2$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\tan\\alpha=\\dfrac{R\\sin\\alpha}{R\\cos\\alpha}=\\dfrac{1}{\\sqrt3}$，$0^\\circ<\\alpha<90^\\circ$，故 $\\alpha=30^\\circ$。即 $\\sqrt3\\cos\\theta+\\sin\\theta=2\\cos(\\theta-30^\\circ)$。",
+     "textEn": "$\\tan\\alpha=\\dfrac{1}{\\sqrt3}$ with $0^\\circ<\\alpha<90^\\circ$, so $\\alpha=30^\\circ$; hence $\\sqrt3\\cos\\theta+\\sin\\theta=2\\cos(\\theta-30^\\circ)$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$2\\cos(\\theta-30^\\circ)=-1\\Rightarrow\\cos(\\theta-30^\\circ)=-\\dfrac12$。",
+     "textEn": "$2\\cos(\\theta-30^\\circ)=-1\\Rightarrow\\cos(\\theta-30^\\circ)=-\\dfrac12$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$0^\\circ<\\theta<360^\\circ$ 时 $-30^\\circ<\\theta-30^\\circ<330^\\circ$，得 $\\theta-30^\\circ=120^\\circ$ 或 $240^\\circ$，故 $\\theta=150^\\circ$ 或 $270^\\circ$。",
+     "textEn": "For $0^\\circ<\\theta<360^\\circ$ we have $-30^\\circ<\\theta-30^\\circ<330^\\circ$, so $\\theta-30^\\circ=120^\\circ$ or $240^\\circ$, giving $\\theta=150^\\circ$ or $270^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "验算：$\\theta=150^\\circ$ 时 $\\sqrt3\\left(-\\frac{\\sqrt3}{2}\\right)+\\frac12=-\\frac32+\\frac12=-1$ ✓；$\\theta=270^\\circ$ 时 $\\sqrt3\\cdot0+(-1)=-1$ ✓。注意第 ④ 步必须先把 $\\theta-30^\\circ$ 的真实范围写出来再取角，否则容易多写 $\\theta=390^\\circ$ 之类的解。",
+     "textEn": "Check: at $\\theta=150^\\circ$, $\\sqrt3\\left(-\\frac{\\sqrt3}{2}\\right)+\\frac12=-1$ ✓; at $\\theta=270^\\circ$, $\\sqrt3\\cdot0+(-1)=-1$ ✓. Step 4 needs the true range of $\\theta-30^\\circ$ before listing angles, otherwise spurious answers like $\\theta=390^\\circ$ creep in."
+    }
+   ]
   }
  ]
 }
