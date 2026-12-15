@@ -19367,6 +19367,280 @@
      "textEn": "The scan skips (d) and jumps to (e), scribbling \"combine!!\" beside it — the whole point is that the two denominators are conjugates. Part (d) is presumably on the next page or was missed; this card keeps a, b, c, e as written."
     }
    ]
+  },
+  {
+   "no": "2",
+   "date": "2025-07-16",
+   "page": 1,
+   "file": "2025-07-16-p01-2.webp",
+   "nq": "notes/q/ch11/2025-07-16-p01-2.webp",
+   "topicZh": "齊次分式：同除正弦化为 cot",
+   "topicEn": "A homogeneous fraction: divide by sine to reach cot",
+   "zh": "若 $\\cot x=\\dfrac{3}{4}$，求 $\\dfrac{3\\cos x-4\\sin x}{3\\cos x+4\\sin x}$ 的值。",
+   "en": "If $\\cot x=\\dfrac{3}{4}$, find the value of $\\dfrac{3\\cos x-4\\sin x}{3\\cos x+4\\sin x}$.",
+   "hint": "分子分母都是 $\\cos x$、$\\sin x$ 的一次齐次式，把上下同除 $\\sin x$，全部换成 $\\cot x$，一个未知数一步到位。",
+   "hintEn": "Both numerator and denominator are homogeneous of degree one in $\\cos x$ and $\\sin x$; dividing top and bottom by $\\sin x$ converts everything to $\\cot x$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "上下同除 $\\sin x$：$\\dfrac{3\\cot x-4}{3\\cot x+4}$。",
+     "textEn": "Divide top and bottom by $\\sin x$: $\\dfrac{3\\cot x-4}{3\\cot x+4}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "代入 $\\cot x=\\dfrac34$：$\\dfrac{3\\left(\\frac34\\right)-4}{3\\left(\\frac34\\right)+4}=\\dfrac{\\frac94-4}{\\frac94+4}=\\dfrac{-\\frac74}{\\frac{25}{4}}=-\\dfrac{7}{25}$。",
+     "textEn": "Substituting $\\cot x=\\dfrac34$: $\\dfrac{3\\left(\\frac34\\right)-4}{3\\left(\\frac34\\right)+4}=\\dfrac{\\frac94-4}{\\frac94+4}=\\dfrac{-\\frac74}{\\frac{25}{4}}=-\\dfrac{7}{25}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "故选 A。",
+     "textEn": "The answer is A."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这题与下一页 2.1 的思路一致——「上下同除」把齐次式压成一个变量。若改用 $\\cot x=\\frac34$ 配 $3$-$4$-$5$ 三角形直接取 $\\cos x=\\frac35$、$\\sin x=\\frac45$，得 $\\frac{9/5-16/5}{9/5+16/5}=\\frac{-7}{25}$，结果相同，可用来验算。",
+     "textEn": "Same idea as question 2.1 on the next page: divide through to collapse a homogeneous expression into one variable. Using $\\cot x=\\frac34$ with a 3-4-5 triangle, $\\cos x=\\frac35$, $\\sin x=\\frac45$, gives $\\frac{9/5-16/5}{9/5+16/5}=\\frac{-7}{25}$ — a good cross-check."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$-\\dfrac{7}{25}$",
+     "en": "$-\\dfrac{7}{25}$"
+    },
+    {
+     "zh": "$\\dfrac{7}{25}$",
+     "en": "$\\dfrac{7}{25}$"
+    },
+    {
+     "zh": "$-\\dfrac{1}{7}$",
+     "en": "$-\\dfrac{1}{7}$"
+    },
+    {
+     "zh": "$\\dfrac{25}{7}$",
+     "en": "$\\dfrac{25}{7}$"
+    }
+   ],
+   "ans": "A"
+  },
+  {
+   "no": "2.1",
+   "date": "2025-07-16",
+   "page": 1,
+   "file": "2025-07-16-p01-2_1.webp",
+   "nq": "notes/q/ch11/2025-07-16-p01-2_1.webp",
+   "topicZh": "半角正切：把整角化成半角的齐次式",
+   "topicEn": "Half-angle tangent: rewrite the whole angle in terms of the half angle",
+   "zh": "已知 $\\tan\\dfrac{\\alpha}{2}=\\dfrac{m}{n}$，求 $m\\cos\\alpha+n\\sin\\alpha$ 的值。",
+   "en": "Given $\\tan\\dfrac{\\alpha}{2}=\\dfrac{m}{n}$, find the value of $m\\cos\\alpha+n\\sin\\alpha$.",
+   "hint": "把 $\\cos\\alpha$、$\\sin\\alpha$ 全用半角写开：$\\cos\\alpha=\\cos^{2}\\frac{\\alpha}{2}-\\sin^{2}\\frac{\\alpha}{2}$、$\\sin\\alpha=2\\sin\\frac{\\alpha}{2}\\cos\\frac{\\alpha}{2}$；再上下同除 $\\cos^{2}\\frac{\\alpha}{2}$，整式就只剩 $\\tan\\frac{\\alpha}{2}$。",
+   "hintEn": "Rewrite both $\\cos\\alpha$ and $\\sin\\alpha$ in the half angle, then divide through by $\\cos^{2}\\frac{\\alpha}{2}$ so only $\\tan\\frac{\\alpha}{2}$ survives.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$m\\cos\\alpha+n\\sin\\alpha=m\\left(\\cos^{2}\\frac{\\alpha}{2}-\\sin^{2}\\frac{\\alpha}{2}\\right)+2n\\sin\\frac{\\alpha}{2}\\cos\\frac{\\alpha}{2}$。",
+     "textEn": "$m\\cos\\alpha+n\\sin\\alpha=m\\left(\\cos^{2}\\frac{\\alpha}{2}-\\sin^{2}\\frac{\\alpha}{2}\\right)+2n\\sin\\frac{\\alpha}{2}\\cos\\frac{\\alpha}{2}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "上下同除 $\\cos^{2}\\frac{\\alpha}{2}$（分母补上 $\\sin^{2}\\frac{\\alpha}{2}+\\cos^{2}\\frac{\\alpha}{2}=1$）：$\\dfrac{m-m\\tan^{2}\\frac{\\alpha}{2}+2n\\tan\\frac{\\alpha}{2}}{\\tan^{2}\\frac{\\alpha}{2}+1}$。",
+     "textEn": "Divide by $\\cos^{2}\\frac{\\alpha}{2}$ (writing the hidden 1 as $\\sin^{2}\\frac{\\alpha}{2}+\\cos^{2}\\frac{\\alpha}{2}$): $\\dfrac{m-m\\tan^{2}\\frac{\\alpha}{2}+2n\\tan\\frac{\\alpha}{2}}{\\tan^{2}\\frac{\\alpha}{2}+1}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "代入 $\\tan\\frac{\\alpha}{2}=\\frac{m}{n}$，分子分母同乘 $n^{2}$：$\\dfrac{mn^{2}-m^{3}+2mn^{2}}{m^{2}+n^{2}}=\\dfrac{m(3n^{2}-m^{2})}{m^{2}+n^{2}}$。",
+     "textEn": "With $\\tan\\frac{\\alpha}{2}=\\frac{m}{n}$ and multiplying by $n^{2}$: $\\dfrac{mn^{2}-m^{3}+2mn^{2}}{m^{2}+n^{2}}=\\dfrac{m(3n^{2}-m^{2})}{m^{2}+n^{2}}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "即 $m\\cos\\alpha+n\\sin\\alpha=\\dfrac{3mn^{2}-m^{3}}{m^{2}+n^{2}}$。",
+     "textEn": "Hence $m\\cos\\alpha+n\\sin\\alpha=\\dfrac{3mn^{2}-m^{3}}{m^{2}+n^{2}}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写到「$=\\dfrac{m-m\\left(\\frac{m}{n}\\right)^{2}+2n\\left(\\frac{m}{n}\\right)}{\\left(\\frac{m}{n}\\right)^{2}+1}$」就停笔，最后一行只留了个等号——代进去化简的活没做完，答案即上式。也可用万能公式一步到位：$\\cos\\alpha=\\frac{1-t^{2}}{1+t^{2}}$、$\\sin\\alpha=\\frac{2t}{1+t^{2}}$（$t=\\frac{m}{n}$），代进去同样得 $\\frac{m(3n^{2}-m^{2})}{m^{2}+n^{2}}$。",
+     "textEn": "The scan stops at \"$=\\dfrac{m-m\\left(\\frac{m}{n}\\right)^{2}+2n\\left(\\frac{m}{n}\\right)}{\\left(\\frac{m}{n}\\right)^{2}+1}$\" with an empty equals sign — the simplification is unfinished; it is the expression above. The $t$-formulas $\\cos\\alpha=\\frac{1-t^{2}}{1+t^{2}}$, $\\sin\\alpha=\\frac{2t}{1+t^{2}}$ give the same result in one step."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-07-16",
+   "page": 1,
+   "file": "2025-07-16-p01-2_4.webp",
+   "nq": "notes/q/ch11/2025-07-16-p01-2_4.webp",
+   "topicZh": "在给定区间内解基本三角方程",
+   "topicEn": "Solving basic trigonometric equations on a given interval",
+   "zh": "解下列方程：<br>(a) $\\tan x=1$，$0^\\circ\\le x\\le360^\\circ$；<br>(b) $\\cos x=\\dfrac{\\sqrt3}{2}$，$0^\\circ\\le x\\le180^\\circ$；<br>(c) $2\\sin x=-1$，$0^\\circ\\le x\\le360^\\circ$；<br>(d) $2\\sin^{2}x=1$，$0^\\circ\\le x\\le180^\\circ$。",
+   "en": "Solve:<br>(a) $\\tan x=1$, $0^\\circ\\le x\\le360^\\circ$;<br>(b) $\\cos x=\\dfrac{\\sqrt3}{2}$, $0^\\circ\\le x\\le180^\\circ$;<br>(c) $2\\sin x=-1$, $0^\\circ\\le x\\le360^\\circ$;<br>(d) $2\\sin^{2}x=1$, $0^\\circ\\le x\\le180^\\circ$.",
+   "hint": "先求「参考角」（reference angle），再用 ASTC 四象限图挑出落在区间里的解：正切在一、三象限为正，正弦在一、二象限为正，余弦在一、四象限为正。",
+   "hintEn": "Find the reference angle first, then use the ASTC diagram to pick the solutions inside the interval: tangent is positive in quadrants I and III, sine in I and II, cosine in I and IV.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\tan x=1$ 的参考角为 $45^\\circ$，正切在一、三象限为正，故 $x=45^\\circ$ 或 $225^\\circ$。",
+     "textEn": "The reference angle of $\\tan x=1$ is $45^\\circ$ and tangent is positive in quadrants I and III, so $x=45^\\circ$ or $225^\\circ$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\cos x=\\frac{\\sqrt3}{2}$ 的参考角为 $30^\\circ$；余弦在四象限为正，但 $0^\\circ\\le x\\le180^\\circ$ 只含一、二象限，故只有 $x=30^\\circ$。",
+     "textEn": "The reference angle of $\\cos x=\\frac{\\sqrt3}{2}$ is $30^\\circ$; cosine is positive in quadrants I and IV, but $0^\\circ\\le x\\le180^\\circ$ only covers quadrants I and II, so $x=30^\\circ$ only."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\sin x=-\\frac12$ 的参考角为 $30^\\circ$，正弦在第三、四象限为负，故 $x=180^\\circ+30^\\circ=210^\\circ$ 或 $x=360^\\circ-30^\\circ=330^\\circ$。",
+     "textEn": "$\\sin x=-\\frac12$ has reference angle $30^\\circ$ and sine is negative in quadrants III and IV, so $x=210^\\circ$ or $330^\\circ$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$\\sin^{2}x=\\frac12$ 即 $\\sin x=\\pm\\frac{\\sqrt2}{2}$；但 $0^\\circ\\le x\\le180^\\circ$ 时 $\\sin x\\ge0$，负根无解。$\\sin x=\\frac{\\sqrt2}{2}$ 的参考角为 $45^\\circ$，故 $x=45^\\circ$ 或 $135^\\circ$。",
+     "textEn": "$\\sin^{2}x=\\frac12$ gives $\\sin x=\\pm\\frac{\\sqrt2}{2}$; on $0^\\circ\\le x\\le180^\\circ$ we have $\\sin x\\ge0$, so the negative root is rejected. The reference angle of $\\sin x=\\frac{\\sqrt2}{2}$ is $45^\\circ$, so $x=45^\\circ$ or $135^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把最后一小题也标成了 c)，实际应是 (d)，本卡按顺序改号；其余三步与老师的象限图一致。老师每步都画了 S、A、T、C 四个格子和勾叉，这个习惯值得保留：先定位象限，再算具体角，比背公式可靠。",
+     "textEn": "The scan labels the last part c) as well; it should be (d), renumbered here. Steps match the teacher's ASTC diagrams — tick or cross each quadrant before computing the angles, which is more reliable than memorising formulas."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-07-16",
+   "page": 3,
+   "file": "2025-07-16-p03-2_5.webp",
+   "nq": "notes/q/ch11/2025-07-16-p03-2_5.webp",
+   "topicZh": "一般解：七种方程一次过",
+   "topicEn": "General solutions: seven equations in one pass",
+   "zh": "解下列方程（$n\\in\\mathbb{Z}$）：<br>(a) $2\\sin(x+45^\\circ)=\\sqrt2$；<br>(b) $\\tan\\left(\\dfrac{x}{4}+30^\\circ\\right)=-1$；<br>(c) $\\sin x=\\sin\\dfrac{4\\pi}{3}$；<br>(d) $\\cot x=\\sqrt3$；<br>(e) $\\sin\\left(x+\\dfrac{\\pi}{6}\\right)+\\cos\\left(x+\\dfrac{\\pi}{6}\\right)=0$；<br>(f) $3\\tan\\dfrac{x+20^\\circ}{3}=\\sqrt3$，$0^\\circ\\le x\\le180^\\circ$；<br>(g) $2\\sin^{2}x-\\sin x-1=0$ 的一般解。",
+   "en": "Solve ($n\\in\\mathbb{Z}$):<br>(a) $2\\sin(x+45^\\circ)=\\sqrt2$;<br>(b) $\\tan\\left(\\dfrac{x}{4}+30^\\circ\\right)=-1$;<br>(c) $\\sin x=\\sin\\dfrac{4\\pi}{3}$;<br>(d) $\\cot x=\\sqrt3$;<br>(e) $\\sin\\left(x+\\dfrac{\\pi}{6}\\right)+\\cos\\left(x+\\dfrac{\\pi}{6}\\right)=0$;<br>(f) $3\\tan\\dfrac{x+20^\\circ}{3}=\\sqrt3$, $0^\\circ\\le x\\le180^\\circ$;<br>(g) find the general solution of $2\\sin^{2}x-\\sin x-1=0$.",
+   "hint": "全部归结为三条模板：$\\sin x=a\\Rightarrow x=n\\pi+(-1)^{n}\\alpha$，$\\cos x=a\\Rightarrow x=2n\\pi\\pm\\alpha$，$\\tan x=a\\Rightarrow x=n\\pi+\\alpha$（$\\alpha$ 为参考角）。角度制就把 $\\pi$ 换成 $180^\\circ$，(e)(g) 先化成同一角或先因式分解。",
+   "hintEn": "Everything reduces to three templates: $\\sin x=a\\Rightarrow x=n\\pi+(-1)^{n}\\alpha$, $\\cos x=a\\Rightarrow x=2n\\pi\\pm\\alpha$, $\\tan x=a\\Rightarrow x=n\\pi+\\alpha$, where $\\alpha$ is the reference angle. In degrees replace $\\pi$ by $180^\\circ$; for (e) and (g) merge the angle or factorise first.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sin(x+45^\\circ)=\\frac{\\sqrt2}{2}$，参考角 $45^\\circ$，故 $x+45^\\circ=180^\\circ n+(-1)^{n}45^\\circ$，即 $x=180^\\circ n+(-1)^{n}45^\\circ-45^\\circ$。$n=0$ 得 $0^\\circ$，$n=1$ 得 $90^\\circ$，$n=2$ 得 $360^\\circ$……",
+     "textEn": "$\\sin(x+45^\\circ)=\\frac{\\sqrt2}{2}$ has reference angle $45^\\circ$, so $x+45^\\circ=180^\\circ n+(-1)^{n}45^\\circ$, i.e. $x=180^\\circ n+(-1)^{n}45^\\circ-45^\\circ$. For $n=0$: $0^\\circ$; $n=1$: $90^\\circ$; $n=2$: $360^\\circ$, and so on."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\frac x4+30^\\circ=180^\\circ n-45^\\circ$，故 $\\frac x4=180^\\circ n-75^\\circ$，$x=720^\\circ n-300^\\circ$。",
+     "textEn": "$\\frac x4+30^\\circ=180^\\circ n-45^\\circ$, so $\\frac x4=180^\\circ n-75^\\circ$ and $x=720^\\circ n-300^\\circ$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\sin\\frac{4\\pi}{3}=-\\frac{\\sqrt3}{2}$，参考角 $\\frac{\\pi}{3}$，第三、四象限为负：$x=n\\pi+(-1)^{n}\\left(-\\frac{\\pi}{3}\\right)$，即 $x=n\\pi-(-1)^{n}\\frac{\\pi}{3}$。",
+     "textEn": "$\\sin\\frac{4\\pi}{3}=-\\frac{\\sqrt3}{2}$ with reference angle $\\frac{\\pi}{3}$; sine is negative in quadrants III and IV: $x=n\\pi+(-1)^{n}\\left(-\\frac{\\pi}{3}\\right)$, i.e. $x=n\\pi-(-1)^{n}\\frac{\\pi}{3}$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "$\\cot x=\\sqrt3\\Rightarrow\\tan x=\\frac{1}{\\sqrt3}$，参考角 $\\frac{\\pi}{6}$，故 $x=n\\pi+\\frac{\\pi}{6}$。",
+     "textEn": "$\\cot x=\\sqrt3\\Rightarrow\\tan x=\\frac{1}{\\sqrt3}$ with reference angle $\\frac{\\pi}{6}$, so $x=n\\pi+\\frac{\\pi}{6}$."
+    },
+    {
+     "label": "(e)",
+     "labelEn": "(e)",
+     "text": "两项同角，除以 $\\cos\\left(x+\\frac{\\pi}{6}\\right)$ 得 $\\tan\\left(x+\\frac{\\pi}{6}\\right)=-1$，故 $x+\\frac{\\pi}{6}=n\\pi-\\frac{\\pi}{4}$，即 $x=n\\pi-\\frac{5\\pi}{12}$。",
+     "textEn": "Same angle in both terms: dividing by $\\cos\\left(x+\\frac{\\pi}{6}\\right)$ gives $\\tan\\left(x+\\frac{\\pi}{6}\\right)=-1$, so $x+\\frac{\\pi}{6}=n\\pi-\\frac{\\pi}{4}$ and $x=n\\pi-\\frac{5\\pi}{12}$."
+    },
+    {
+     "label": "(f)",
+     "labelEn": "(f)",
+     "text": "$\\tan\\frac{x+20^\\circ}{3}=\\frac{1}{\\sqrt3}$，参考角 $30^\\circ$：$\\frac{x+20^\\circ}{3}=180^\\circ n+30^\\circ$，故 $x=540^\\circ n+70^\\circ$。由 $0^\\circ\\le x\\le180^\\circ$ 只有 $n=0$，得 $x=70^\\circ$。",
+     "textEn": "$\\tan\\frac{x+20^\\circ}{3}=\\frac{1}{\\sqrt3}$ with reference angle $30^\\circ$: $\\frac{x+20^\\circ}{3}=180^\\circ n+30^\\circ$, so $x=540^\\circ n+70^\\circ$. On $0^\\circ\\le x\\le180^\\circ$ only $n=0$ survives, giving $x=70^\\circ$."
+    },
+    {
+     "label": "(g)",
+     "labelEn": "(g)",
+     "text": "因式分解：$(2\\sin x+1)(\\sin x-1)=0$，得 $\\sin x=-\\frac12$ 或 $\\sin x=1$。",
+     "textEn": "Factorise: $(2\\sin x+1)(\\sin x-1)=0$, giving $\\sin x=-\\frac12$ or $\\sin x=1$."
+    },
+    {
+     "label": "(g)",
+     "labelEn": "(g)",
+     "text": "$\\sin x=-\\frac12$：$x=n\\pi+(-1)^{n}\\left(-\\frac{\\pi}{6}\\right)=n\\pi-(-1)^{n}\\frac{\\pi}{6}$；$\\sin x=1$：$x=2n\\pi+\\frac{\\pi}{2}$（也可写成 $n\\pi+(-1)^{n}\\frac{\\pi}{2}$，两者表示同一集合）。",
+     "textEn": "$\\sin x=-\\frac12$: $x=n\\pi-(-1)^{n}\\frac{\\pi}{6}$; $\\sin x=1$: $x=2n\\pi+\\frac{\\pi}{2}$ (equivalently $x=n\\pi+(-1)^{n}\\frac{\\pi}{2}$ — the same set)."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在页眉抄了三条一般解公式并注明 $\\sin$ 的 $\\alpha\\in\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$、$\\cos$ 的 $\\alpha\\in[0,\\pi]$、$\\tan$ 的 $\\alpha\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$。(c) 原稿把答案写成「$x=n(180^\\circ)+(-1)^{n}(-60^\\circ)$」，方向对但混用了度数，本卡统一成弧度。(f) 的区间限制原稿只用 $x=70^\\circ$，与本卡一致；页边另试了 $0^\\circ\\le x\\le720^\\circ$ 得 $30^\\circ,150^\\circ,390^\\circ,510^\\circ$（那是另一题 $\\sin x=\\frac12$ 的练习）。",
+     "textEn": "The header lists the three templates with $\\alpha$ ranges $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$ for sine, $[0,\\pi]$ for cosine and $\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$ for tangent. In (c) the scan writes \"$x=n(180^\\circ)+(-1)^{n}(-60^\\circ)$\", correct in direction but mixing degrees; radians are used here. For (f) only $x=70^\\circ$ is kept, as here; the margin also explores $0^\\circ\\le x\\le720^\\circ$ for the separate exercise $\\sin x=\\frac12$, giving $30^\\circ,150^\\circ,390^\\circ,510^\\circ$."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-07-16",
+   "page": 4,
+   "file": "2025-07-16-p04-2_6.webp",
+   "nq": "notes/q/ch11/2025-07-16-p04-2_6.webp",
+   "topicZh": "化成同角同名：二次型与半角型",
+   "topicEn": "Reducing to one function of one angle",
+   "zh": "解下列方程（$n\\in\\mathbb{Z}$）：<br>(a) $3\\sin x+\\cos2x=2$；<br>(b) $2\\cos^{2}\\dfrac{x}{2}+3\\cos\\dfrac{x}{2}+1=0$；<br>(c) $1-\\cos x=2\\sin\\dfrac{x}{2}$。",
+   "en": "Solve ($n\\in\\mathbb{Z}$):<br>(a) $3\\sin x+\\cos2x=2$;<br>(b) $2\\cos^{2}\\dfrac{x}{2}+3\\cos\\dfrac{x}{2}+1=0$;<br>(c) $1-\\cos x=2\\sin\\dfrac{x}{2}$.",
+   "hint": "三题都用「二倍角把角统一」这一招：(a) 用 $\\cos2x=1-2\\sin^{2}x$ 只留 $\\sin x$；(b) 令 $u=\\cos\\frac x2$ 就是二次方程；(c) 用 $1-\\cos x=2\\sin^{2}\\frac x2$ 只留 $\\sin\\frac x2$。统一后再因式分解。",
+   "hintEn": "All three unify the angle with a double-angle formula: (a) use $\\cos2x=1-2\\sin^{2}x$, (b) set $u=\\cos\\frac x2$ to get a quadratic, (c) use $1-\\cos x=2\\sin^{2}\\frac x2$. Then factorise.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$3\\sin x+1-2\\sin^{2}x=2\\Rightarrow2\\sin^{2}x-3\\sin x+1=0\\Rightarrow(2\\sin x-1)(\\sin x-1)=0$。",
+     "textEn": "$3\\sin x+1-2\\sin^{2}x=2\\Rightarrow2\\sin^{2}x-3\\sin x+1=0\\Rightarrow(2\\sin x-1)(\\sin x-1)=0$."
+    },
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$\\sin x=\\frac12$：$x=n\\pi+(-1)^{n}\\frac{\\pi}{6}$；$\\sin x=1$：$x=2n\\pi+\\frac{\\pi}{2}$。",
+     "textEn": "$\\sin x=\\frac12$: $x=n\\pi+(-1)^{n}\\frac{\\pi}{6}$; $\\sin x=1$: $x=2n\\pi+\\frac{\\pi}{2}$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "令 $u=\\cos\\frac x2$：$2u^{2}+3u+1=0\\Rightarrow(2u+1)(u+1)=0$，得 $u=-\\frac12$ 或 $u=-1$。",
+     "textEn": "Let $u=\\cos\\frac x2$: $2u^{2}+3u+1=0\\Rightarrow(2u+1)(u+1)=0$, so $u=-\\frac12$ or $u=-1$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$\\cos\\frac x2=-1$：$\\frac x2=2n\\pi+\\pi\\Rightarrow x=4n\\pi+2\\pi$；$\\cos\\frac x2=-\\frac12$：$\\frac x2=2n\\pi\\pm\\frac{2\\pi}{3}\\Rightarrow x=4n\\pi\\pm\\frac{4\\pi}{3}$。",
+     "textEn": "$\\cos\\frac x2=-1$: $\\frac x2=2n\\pi+\\pi\\Rightarrow x=4n\\pi+2\\pi$; $\\cos\\frac x2=-\\frac12$: $\\frac x2=2n\\pi\\pm\\frac{2\\pi}{3}\\Rightarrow x=4n\\pi\\pm\\frac{4\\pi}{3}$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$1-\\left(1-2\\sin^{2}\\frac x2\\right)=2\\sin\\frac x2\\Rightarrow2\\sin^{2}\\frac x2-2\\sin\\frac x2=0\\Rightarrow2\\sin\\frac x2\\left(\\sin\\frac x2-1\\right)=0$。",
+     "textEn": "$1-\\left(1-2\\sin^{2}\\frac x2\\right)=2\\sin\\frac x2\\Rightarrow2\\sin^{2}\\frac x2-2\\sin\\frac x2=0\\Rightarrow2\\sin\\frac x2\\left(\\sin\\frac x2-1\\right)=0$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$\\sin\\frac x2=0$：$\\frac x2=n\\pi\\Rightarrow x=2n\\pi$；$\\sin\\frac x2=1$：$\\frac x2=n\\pi+(-1)^{n}\\frac{\\pi}{2}\\Rightarrow x=2n\\pi+(-1)^{n}\\pi$。",
+     "textEn": "$\\sin\\frac x2=0$: $\\frac x2=n\\pi\\Rightarrow x=2n\\pi$; $\\sin\\frac x2=1$: $\\frac x2=n\\pi+(-1)^{n}\\frac{\\pi}{2}\\Rightarrow x=2n\\pi+(-1)^{n}\\pi$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿的 (a)(c) 与这里完全一致；(b) 老师在 $x=4n\\pi\\pm\\frac{4\\pi}{3}$ 之后又补了 $x=4n\\pi\\pm\\frac{2}{3}\\pi$，是同一族答案的另一种写法。(b) 也可以先把整个式子看成关于 $\\cos\\frac x2$ 的二次式，不必设 $u$，思路一样。注意 (b) 的周期变成 $4\\pi$——因为半角的周期翻倍，这是最容易出错的地方。",
+     "textEn": "Parts (a) and (c) match the scan; in (b) the teacher also writes $x=4n\\pi\\pm\\frac{2}{3}\\pi$, the same family of answers. Setting $u$ is optional — reading the expression as a quadratic in $\\cos\\frac x2$ works too. Note the period in (b) becomes $4\\pi$, since halving the angle doubles the period — the usual trap."
+    }
+   ]
   }
  ]
 }
