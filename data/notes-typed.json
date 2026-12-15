@@ -16466,5 +16466,693 @@
    ],
    "ans": "D"
   }
+ ],
+ "10": [
+  {
+   "no": "1.1",
+   "date": "2025-08-13",
+   "page": 1,
+   "file": "2025-08-13-p01-1_1.webp",
+   "nq": "notes/q/ch10/2025-08-13-p01-1_1.webp",
+   "topicZh": "用正弦定理解三角形",
+   "topicEn": "Solving a triangle with the sine rule",
+   "zh": "在 $\\triangle ABC$ 中，$b=12$，$A=30^\\circ$，$B=120^\\circ$，求 $a$ 与 $c$。",
+   "en": "In $\\triangle ABC$, $b=12$, $A=30^\\circ$ and $B=120^\\circ$. Find $a$ and $c$.",
+   "hint": "已知两角一边，先把第三个角补出来；$b$ 是 $B$ 的对边，用 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$，一次解出一个未知边。",
+   "hintEn": "With two angles and one side, find the third angle first. Here $b$ is opposite $B$, so use $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$, one unknown at a time.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$C=180^\\circ-30^\\circ-120^\\circ=30^\\circ$。三个角都知道了，正弦定理的比值 $\\frac{b}{\\sin B}=\\frac{12}{\\sin120^\\circ}$ 也随之定下。",
+     "textEn": "$C=180^\\circ-30^\\circ-120^\\circ=30^\\circ$. All three angles are now known, so the sine-rule ratio $\\frac{b}{\\sin B}=\\frac{12}{\\sin120^\\circ}$ is fixed."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "求 $a$：$\\frac{a}{\\sin30^\\circ}=\\frac{12}{\\sin120^\\circ}$，即 $a=\\frac{12\\sin30^\\circ}{\\sin120^\\circ}=\\frac{12\\times0.5}{0.8660}=6.93$。",
+     "textEn": "For $a$: $\\frac{a}{\\sin30^\\circ}=\\frac{12}{\\sin120^\\circ}$, so $a=\\frac{12\\sin30^\\circ}{\\sin120^\\circ}=\\frac{12\\times0.5}{0.8660}=6.93$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "求 $c$：$A=C=30^\\circ$，等角对等边，直接得 $c=a=6.93$，不必再用一次正弦定理。",
+     "textEn": "For $c$: $A=C=30^\\circ$, and equal angles face equal sides, so $c=a=6.93$ at once — no second sine-rule step needed."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿是把 $\\frac{12}{\\sin120^\\circ}=\\frac{a}{\\sin30^\\circ}$ 交叉相乘写成 $a\\sin120^\\circ=12\\sin30^\\circ$ 再解，结果一样。$B=120^\\circ$ 是最大角，所以 $b=12$ 是最长边，$a$、$c$ 都比它小，可以用这一点粗检答案。",
+     "textEn": "The scan cross-multiplies $\\frac{12}{\\sin120^\\circ}=\\frac{a}{\\sin30^\\circ}$ into $a\\sin120^\\circ=12\\sin30^\\circ$ and solves from there — same result. Since $B=120^\\circ$ is the largest angle, $b=12$ is the longest side, so both $a$ and $c$ must be smaller than 12 — a quick sanity check."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-08-13",
+   "page": 1,
+   "file": "2025-08-13-p01-1_2.webp",
+   "nq": "notes/q/ch10/2025-08-13-p01-1_2.webp",
+   "topicZh": "正弦定理求解三角形（两解情形）",
+   "topicEn": "Sine rule: the ambiguous two-solution case",
+   "zh": "用正弦定理解下列三角形（求出 $a$、$b$、$c$、$A$、$B$、$C$ 中缺的量）：(a) $a=15$，$b=10$，$A=60^\\circ$；(b) $c=10$，$A=45^\\circ$，$C=30^\\circ$。",
+   "en": "Solve the following triangles with the sine rule (find the missing $a$, $b$, $c$, $A$, $B$, $C$): (a) $a=15$, $b=10$, $A=60^\\circ$; (b) $c=10$, $A=45^\\circ$, $C=30^\\circ$.",
+   "hint": "「两边一对角」用正弦定理先求另一角，但 $\\sin$ 有两解，必须用 $A+B<180^\\circ$ 检查「另一解」是否合法；「两角一边」则先补第三角，一路唯一。",
+   "hintEn": "For two sides and a non-included angle, the sine rule gives an angle — but $\\sin$ has two solutions, so test the second one against $A+B<180^\\circ$. For two angles and a side, find the third angle first and everything is unique.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "① 求 $B$：$\\frac{15}{\\sin60^\\circ}=\\frac{10}{\\sin B}$，得 $\\sin B=\\frac{10\\sin60^\\circ}{15}=0.5774$，所以 $B=35.26^\\circ$ 或 $144.74^\\circ$。\n② 检验：若 $B=144.74^\\circ$，则 $B+A=204.74^\\circ>180^\\circ$，舍去；故 $B=35.26^\\circ$。",
+     "textEn": "① For $B$: $\\frac{15}{\\sin60^\\circ}=\\frac{10}{\\sin B}$, so $\\sin B=\\frac{10\\sin60^\\circ}{15}=0.5774$, giving $B=35.26^\\circ$ or $144.74^\\circ$.\n② Test: $B=144.74^\\circ$ makes $B+A=204.74^\\circ>180^\\circ$, so it is rejected; hence $B=35.26^\\circ$."
+    },
+    {
+     "label": "(a) 续",
+     "labelEn": "(a) cont.",
+     "text": "③ $C=180^\\circ-60^\\circ-35.26^\\circ=84.74^\\circ$。\n④ 求 $c$：$\\frac{15}{\\sin60^\\circ}=\\frac{c}{\\sin84.74^\\circ}$，$c=\\frac{15\\sin84.74^\\circ}{\\sin60^\\circ}=17.24$ cm。",
+     "textEn": "③ $C=180^\\circ-60^\\circ-35.26^\\circ=84.74^\\circ$.\n④ For $c$: $\\frac{15}{\\sin60^\\circ}=\\frac{c}{\\sin84.74^\\circ}$, so $c=\\frac{15\\sin84.74^\\circ}{\\sin60^\\circ}=17.24$ cm."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$B=180^\\circ-45^\\circ-30^\\circ=105^\\circ$，三个角齐全。\n$a=BC=\\frac{10\\sin45^\\circ}{\\sin30^\\circ}=14.14$ cm；$b=AC=\\frac{10\\sin105^\\circ}{\\sin30^\\circ}=19.32$ cm。",
+     "textEn": "$B=180^\\circ-45^\\circ-30^\\circ=105^\\circ$, so all three angles are known.\n$a=BC=\\frac{10\\sin45^\\circ}{\\sin30^\\circ}=14.14$ cm; $b=AC=\\frac{10\\sin105^\\circ}{\\sin30^\\circ}=19.32$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(a) 是标准的「两解陷阱」：只写 $B=35.26^\\circ$ 而不检验，考试里会被扣分，原稿专门写了 rejected。(b) 里 $105^\\circ$ 不是特殊角，但 $\\sin105^\\circ=\\sin75^\\circ$，查表或用 $\\sin(60^\\circ+45^\\circ)$ 都能得 $0.9659$。",
+     "textEn": "(a) is the classic two-solution trap: writing $B=35.26^\\circ$ without testing loses marks, and the scan explicitly marks the other one rejected. In (b) the angle $105^\\circ$ is not standard, but $\\sin105^\\circ=\\sin75^\\circ$, obtained from a table or from $\\sin(60^\\circ+45^\\circ)$, giving $0.9659$."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-08-13",
+   "page": 2,
+   "file": "2025-08-13-p02-1_3.webp",
+   "nq": "notes/q/ch10/2025-08-13-p02-1_3.webp",
+   "topicZh": "用余弦定理解三角形",
+   "topicEn": "Solving a triangle with the cosine rule",
+   "zh": "用余弦定理解下列三角形：(a) $a=41$，$c=59$，$B=85^\\circ$；(b) $a=2$，$b=\\sqrt2$，$c=\\sqrt3+1$。",
+   "en": "Solve the following triangles with the cosine rule: (a) $a=41$, $c=59$, $B=85^\\circ$; (b) $a=2$, $b=\\sqrt2$, $c=\\sqrt3+1$.",
+   "hint": "(a) 已知「两边夹一角」，先用余弦定理求第三边，再回到正弦定理求角，注意角有两解要检验；(b) 三边全给，余弦定理直接给出每个角的 $\\cos$，不必先求角。",
+   "hintEn": "(a) Two sides with the included angle: get the third side from the cosine rule, then a sine-rule step for an angle — and test the second solution. (b) All three sides are known, so the cosine rule hands you each $\\cos$ directly, with no angle needed first.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "① 求 $b$：$b^2=a^2+c^2-2ac\\cos B=41^2+59^2-2(41)(59)\\cos85^\\circ=1681+3481-421.8=4740$，故 $b=68.85$。",
+     "textEn": "① For $b$: $b^2=a^2+c^2-2ac\\cos B=41^2+59^2-2(41)(59)\\cos85^\\circ=1681+3481-421.8=4740$, so $b=68.85$."
+    },
+    {
+     "label": "(a) 续",
+     "labelEn": "(a) cont.",
+     "text": "② 求 $A$（用正弦定理）：$\\frac{68.85}{\\sin85^\\circ}=\\frac{41}{\\sin A}$，$\\sin A=\\frac{41\\sin85^\\circ}{68.85}=0.5935$，$A=36.39^\\circ$（$143.61^\\circ$ 因 $B+A>180^\\circ$ 舍）。\n③ $C=180^\\circ-85^\\circ-36.39^\\circ=58.61^\\circ$。",
+     "textEn": "② For $A$ (sine rule): $\\frac{68.85}{\\sin85^\\circ}=\\frac{41}{\\sin A}$, $\\sin A=\\frac{41\\sin85^\\circ}{68.85}=0.5935$, $A=36.39^\\circ$ (the value $143.61^\\circ$ is rejected because $B+A>180^\\circ$).\n③ $C=180^\\circ-85^\\circ-36.39^\\circ=58.61^\\circ$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$c=\\sqrt3+1$，先算 $c^2=4+2\\sqrt3$。\n$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{2+(4+2\\sqrt3)-4}{2\\sqrt2(\\sqrt3+1)}=\\frac{2(1+\\sqrt3)}{2\\sqrt2(1+\\sqrt3)}=\\frac{1}{\\sqrt2}$，故 $A=45^\\circ$。",
+     "textEn": "$c=\\sqrt3+1$, so $c^2=4+2\\sqrt3$.\n$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{2+(4+2\\sqrt3)-4}{2\\sqrt2(\\sqrt3+1)}=\\frac{2(1+\\sqrt3)}{2\\sqrt2(1+\\sqrt3)}=\\frac{1}{\\sqrt2}$, so $A=45^\\circ$."
+    },
+    {
+     "label": "(b) 续",
+     "labelEn": "(b) cont.",
+     "text": "$\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac{4+(4+2\\sqrt3)-2}{2(2)(\\sqrt3+1)}=\\frac{2(3+\\sqrt3)}{4(\\sqrt3+1)}=\\frac{\\sqrt3}{2}$，故 $B=30^\\circ$；于是 $C=180^\\circ-45^\\circ-30^\\circ=105^\\circ$。",
+     "textEn": "$\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac{4+(4+2\\sqrt3)-2}{2(2)(\\sqrt3+1)}=\\frac{2(3+\\sqrt3)}{4(\\sqrt3+1)}=\\frac{\\sqrt3}{2}$, so $B=30^\\circ$; hence $C=180^\\circ-45^\\circ-30^\\circ=105^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(b) 的化简是关键一步：$(\\sqrt3+1)^2=4+2\\sqrt3$，分子分母同时出现 $(1+\\sqrt3)$ 才约得掉，否则会被一堆根号吓住。(a) 里 $\\cos85^\\circ$ 很小，$2ac\\cos B$ 只吃掉约 421，所以 $b$ 比 $\\sqrt{41^2+59^2}=71.8$ 略小。",
+     "textEn": "The simplification is the crux of (b): $(\\sqrt3+1)^2=4+2\\sqrt3$, and the factor $(1+\\sqrt3)$ appears in both numerator and denominator, so it cancels — otherwise the surds look hopeless. In (a), $\\cos85^\\circ$ is small, so $2ac\\cos B$ removes only about 421 and $b$ comes out slightly below $\\sqrt{41^2+59^2}=71.8$."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-08-13",
+   "page": 3,
+   "file": "2025-08-13-p03-1_4.webp",
+   "nq": "notes/q/ch10/2025-08-13-p03-1_4.webp",
+   "topicZh": "由角比求边比",
+   "topicEn": "From an angle ratio to a side ratio",
+   "zh": "在 $\\triangle ABC$ 中，$A:B:C=1:2:3$，求三边的比 $a:b:c$。",
+   "en": "In $\\triangle ABC$, $A:B:C=1:2:3$. Find the ratio of the sides $a:b:c$.",
+   "hint": "先按比例分配 $180^\\circ$ 得到三个角的度数，再用「边比 = 对角正弦比」，最后把 $\\sin$ 值乘上公分母化成整数比。",
+   "hintEn": "Split $180^\\circ$ in the given ratio to get the three angles, then use \"side ratio = ratio of sines of the opposite angles\", and finally clear the fractions to get a ratio of integers.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$x+2x+3x=6x=180^\\circ$，所以 $x=30^\\circ$，即 $A=30^\\circ$，$B=60^\\circ$，$C=90^\\circ$。",
+     "textEn": "$x+2x+3x=6x=180^\\circ$, so $x=30^\\circ$, i.e. $A=30^\\circ$, $B=60^\\circ$, $C=90^\\circ$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$a:b:c=\\sin A:\\sin B:\\sin C=\\sin30^\\circ:\\sin60^\\circ:\\sin90^\\circ=\\frac12:\\frac{\\sqrt3}{2}:1$。",
+     "textEn": "$a:b:c=\\sin A:\\sin B:\\sin C=\\sin30^\\circ:\\sin60^\\circ:\\sin90^\\circ=\\frac12:\\frac{\\sqrt3}{2}:1$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "同乘 2：$a:b:c=1:\\sqrt3:2$。这与 30°–60°–90° 三角形「短直角边 : 长直角边 : 斜边」的结论一致。",
+     "textEn": "Multiply by 2: $a:b:c=1:\\sqrt3:2$. This matches the familiar 30°–60°–90° triangle, short leg : long leg : hypotenuse."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "题目只问「比」，所以不用设任何实际边长；若要具体长度，任给一边再用正弦定理即可。$C=90^\\circ$ 时 $c$ 是斜边，必为最大项，可用来检查顺序有没有排错。",
+     "textEn": "The question asks only for a ratio, so no actual side length is needed; if lengths were required, pick one side and use the sine rule. With $C=90^\\circ$, the side $c$ is the hypotenuse and must be the largest entry — a check that the order is right."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-08-13",
+   "page": 3,
+   "file": "2025-08-13-p03-1_5.webp",
+   "nq": "notes/q/ch10/2025-08-13-p03-1_5.webp",
+   "topicZh": "周长与角比求三边及外接圆半径",
+   "topicEn": "Perimeter and angle ratio: the sides and the circumradius",
+   "zh": "已知 $\\triangle ABC$ 的周长为 40 cm，且 $A:B:C=1:2:6$，求 $a$、$b$、$c$ 及 $\\triangle ABC$ 外接圆的半径。",
+   "en": "The perimeter of $\\triangle ABC$ is 40 cm and $A:B:C=1:2:6$. Find $a$, $b$, $c$ and the radius of the circumcircle of $\\triangle ABC$.",
+   "hint": "角比先化成度数；把 $a,b,c$ 都写成 $2R\\sin A$、$2R\\sin B$、$2R\\sin C$，周长就是 $2R(\\sin A+\\sin B+\\sin C)$，一次解出 $R$，三边随之得出。",
+   "hintEn": "Turn the angle ratio into degrees. Write $a,b,c$ as $2R\\sin A$, $2R\\sin B$, $2R\\sin C$; then the perimeter equals $2R(\\sin A+\\sin B+\\sin C)$, which gives $R$ in one step and the three sides with it.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$x+2x+6x=9x=180^\\circ$，$x=20^\\circ$，故 $A=20^\\circ$，$B=40^\\circ$，$C=120^\\circ$。",
+     "textEn": "$x+2x+6x=9x=180^\\circ$, $x=20^\\circ$, so $A=20^\\circ$, $B=40^\\circ$, $C=120^\\circ$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "设外接圆半径为 $R$，则 $a=2R\\sin20^\\circ$，$b=2R\\sin40^\\circ$，$c=2R\\sin120^\\circ$。周长 $40=2R(0.3420+0.6428+0.8660)=2R(1.8508)$，得 $2R=21.61$，$R=10.8$ cm。",
+     "textEn": "Let the circumradius be $R$; then $a=2R\\sin20^\\circ$, $b=2R\\sin40^\\circ$, $c=2R\\sin120^\\circ$. The perimeter gives $40=2R(0.3420+0.6428+0.8660)=2R(1.8508)$, so $2R=21.61$ and $R=10.8$ cm."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "代回三边：$a=21.61\\times0.3420=7.39$ cm，$b=21.61\\times0.6428=13.89$ cm，$c=21.61\\times0.8660=18.72$ cm。",
+     "textEn": "Substitute back: $a=21.61\\times0.3420=7.39$ cm, $b=21.61\\times0.6428=13.89$ cm, $c=21.61\\times0.8660=18.72$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "验算：$7.39+13.89+18.72=40.00$ ✓。原稿是另一条路——先写 $a:b:c=\\sin20^\\circ:\\sin40^\\circ:\\sin120^\\circ$，再用周长定出比例常数；两种做法同一结果。$2R$ 也可以最后用 $\\frac{a}{\\sin A}$ 单独复核，三条算出来都应是 21.6。",
+     "textEn": "Check: $7.39+13.89+18.72=40.00$ ✓. The scan takes another route — first $a:b:c=\\sin20^\\circ:\\sin40^\\circ:\\sin120^\\circ$, then fixes the scale factor from the perimeter; same answer. As a final check, $2R$ can be recomputed from $\\frac{a}{\\sin A}$ with any one side — all three should give 21.6."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-08-13",
+   "page": 3,
+   "file": "2025-08-13-p03-1_6.webp",
+   "nq": "notes/q/ch10/2025-08-13-p03-1_6.webp",
+   "topicZh": "由角比与最短边求最长边",
+   "topicEn": "Angle ratio and shortest side: the longest side",
+   "zh": "三角形三个角的比为 $5:10:21$，最短边长 35.6 cm，求最长边的长。",
+   "en": "The ratio of the three angles of a triangle is $5:10:21$ and the shortest side is 35.6 cm. Find the length of the longest side.",
+   "hint": "角比化成度数后，「最短边」一定对「最小角」、「最长边」对「最大角」；用正弦定理把这对边角连起来。",
+   "hintEn": "Convert the angle ratio to degrees. The shortest side faces the smallest angle and the longest side faces the largest angle; link the two pairs with the sine rule.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$5+10+21=36$，$180^\\circ\\div36=5^\\circ$，故三角为 $25^\\circ$、$50^\\circ$、$105^\\circ$。最小角 $25^\\circ$，最大角 $105^\\circ$。",
+     "textEn": "$5+10+21=36$ and $180^\\circ\\div36=5^\\circ$, so the angles are $25^\\circ$, $50^\\circ$, $105^\\circ$. The smallest is $25^\\circ$ and the largest $105^\\circ$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "最短边 35.6 cm 对 $25^\\circ$，最长边 $x$ 对 $105^\\circ$，正弦定理：$\\frac{35.6}{\\sin25^\\circ}=\\frac{x}{\\sin105^\\circ}$。",
+     "textEn": "The shortest side 35.6 cm faces $25^\\circ$ and the longest side $x$ faces $105^\\circ$, so $\\frac{35.6}{\\sin25^\\circ}=\\frac{x}{\\sin105^\\circ}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$x=\\frac{35.6\\sin105^\\circ}{\\sin25^\\circ}=\\frac{35.6\\times0.9659}{0.4226}=81.37$ cm。",
+     "textEn": "$x=\\frac{35.6\\sin105^\\circ}{\\sin25^\\circ}=\\frac{35.6\\times0.9659}{0.4226}=81.37$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "比例 $5:10:21$ 之和 36 能整除 180，所以三角都是整度数——遇到除不尽的比，度数带小数也一样做。$105^\\circ$ 是钝角，它的对边最长，答案 81.37 cm 超过两倍最短边，合理。",
+     "textEn": "The ratio sums to 36, which divides 180 exactly, so the angles are whole degrees — if it did not divide exactly, the same method works with decimal angles. Since $105^\\circ$ is obtuse, its opposite side is the longest; 81.37 cm is more than twice the shortest side, which is reasonable."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-08-13",
+   "page": 3,
+   "file": "2025-08-13-p03-1_7.webp",
+   "nq": "notes/q/ch10/2025-08-13-p03-1_7.webp",
+   "topicZh": "已知三边求最大角",
+   "topicEn": "The largest angle from three sides",
+   "zh": "已知三角形的三边为 24 cm、18 cm、12 cm，求它的最大角。",
+   "en": "The sides of a triangle are 24 cm, 18 cm and 12 cm. Find its largest angle.",
+   "hint": "最大角对最长边，所以三边代入余弦定理时，「被求的角」必须夹住另外两边、正对 24；算出的 $\\cos$ 若为负，说明是钝角。",
+   "hintEn": "The largest angle faces the longest side, so when using the cosine rule the angle asked for must be the one between the other two sides and opposite 24. A negative cosine means an obtuse angle.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "最长边是 24 cm，设它对的角为 $A$，则 $A$ 是最大角，且 $A$ 夹住 18 与 12 两边。",
+     "textEn": "The longest side is 24 cm; let $A$ be the angle opposite it. Then $A$ is the largest angle, and it lies between the sides 18 and 12."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\cos A=\\frac{18^2+12^2-24^2}{2(18)(12)}=\\frac{324+144-576}{432}=-\\frac14$。",
+     "textEn": "$\\cos A=\\frac{18^2+12^2-24^2}{2(18)(12)}=\\frac{324+144-576}{432}=-\\frac14$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$A=\\cos^{-1}(-0.25)=104.48^\\circ$。余弦为负，角在第二象限，是钝角。",
+     "textEn": "$A=\\cos^{-1}(-0.25)=104.48^\\circ$. The cosine is negative, so the angle lies in the second quadrant and is obtuse."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "12+18=30>24，三边确实能成三角形（若最长边 ≥ 另两边之和就无解，余弦会小于 $-1$）。另外两个角约为 $48.19^\\circ$ 与 $27.33^\\circ$，加起来正好 $180^\\circ$，可当校验。",
+     "textEn": "Since $12+18=30>24$ the three sides do form a triangle (if the longest side were at least the sum of the other two there would be no triangle, and the cosine would fall below $-1$). The other two angles are about $48.19^\\circ$ and $27.33^\\circ$, summing with $A$ to exactly $180^\\circ$ — a useful check."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-08-13",
+   "page": 3,
+   "file": "2025-08-13-p03-1_8.webp",
+   "nq": "notes/q/ch10/2025-08-13-p03-1_8.webp",
+   "topicZh": "由边比求最小角",
+   "topicEn": "The smallest angle from a side ratio",
+   "zh": "在 $\\triangle ABC$ 中，$a:b:c=2:3:4$，求它的最小角。",
+   "en": "In $\\triangle ABC$, $a:b:c=2:3:4$. Find its smallest angle.",
+   "hint": "比例可以整体放大缩小而不改变角，所以直接把 2、3、4 当三边用；最小角对最短边 2。",
+   "hintEn": "Scaling all sides by the same factor leaves the angles unchanged, so simply take 2, 3, 4 as the sides. The smallest angle faces the shortest side, 2.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "取 $a=2$、$b=3$、$c=4$（同乘任何正数都不影响角）。最小角是 $A$，它夹住 3 与 4 两边、正对 2。",
+     "textEn": "Take $a=2$, $b=3$, $c=4$ (multiplying all sides by a positive number does not change the angles). The smallest angle is $A$, between 3 and 4 and opposite 2."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{9+16-4}{2(3)(4)}=\\frac{21}{24}=\\frac78$。",
+     "textEn": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{9+16-4}{2(3)(4)}=\\frac{21}{24}=\\frac78$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$A=\\cos^{-1}0.875\\approx28.96^\\circ$。",
+     "textEn": "$A=\\cos^{-1}0.875\\approx28.96^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\cos$ 接近 1，说明角很小，符合「最小角」的预期。反过来最大的角对 4，$\\cos C=\\frac{4+9-16}{12}=-\\frac14$ 是钝角，所以这个三角形是钝角三角形——2、3、4 不能构成锐角三角形。",
+     "textEn": "A cosine close to 1 confirms a small angle, as expected for the smallest one. Conversely the largest angle faces 4 with $\\cos C=\\frac{4+9-16}{12}=-\\frac14$, which is obtuse — so a 2:3:4 triangle is obtuse, not acute."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-08-13",
+   "page": 4,
+   "file": "2025-08-13-p04-1_9.webp",
+   "nq": "notes/q/ch10/2025-08-13-p04-1_9.webp",
+   "topicZh": "平行四边形：由短对角线求长对角线",
+   "topicEn": "A parallelogram: from the shorter diagonal to the longer one",
+   "zh": "平行四边形的两边分别为 60 cm 与 45 cm，较短的对角线为 30 cm，求较长对角线的长。",
+   "en": "Two sides of a parallelogram are 60 cm and 45 cm, and the shorter diagonal is 30 cm. Find the longer diagonal.",
+   "hint": "两条对角线要用「两个互补的角」：短对角线所在的那个三角形给出一个角，长对角线要用它的补角，所以第二步里 $\\cos$ 变号。",
+   "hintEn": "The two diagonals use two supplementary angles: the triangle containing the shorter diagonal gives one angle, and the longer diagonal uses its supplement — that is why the cosine flips sign in the second step.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "在 $\\triangle ABC$ 中（$AB=60$、$BC=45$、短对角线 $AC=30$）：$\\cos\\angle ABC=\\frac{60^2+45^2-30^2}{2(60)(45)}=\\frac{4725}{5400}=0.875$，故 $\\angle ABC=28.96^\\circ$。",
+     "textEn": "In $\\triangle ABC$ (with $AB=60$, $BC=45$ and the short diagonal $AC=30$): $\\cos\\angle ABC=\\frac{60^2+45^2-30^2}{2(60)(45)}=\\frac{4725}{5400}=0.875$, so $\\angle ABC=28.96^\\circ$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "邻角互补：$\\angle BCD=180^\\circ-28.96^\\circ=151.04^\\circ$。长对角线 $BD$ 在 $\\triangle BCD$ 中，夹住 $BC=45$ 与 $CD=60$。",
+     "textEn": "Adjacent angles are supplementary: $\\angle BCD=180^\\circ-28.96^\\circ=151.04^\\circ$. The long diagonal $BD$ lies in $\\triangle BCD$, between $BC=45$ and $CD=60$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$BD^2=45^2+60^2-2(45)(60)\\cos151.04^\\circ=2025+3600+4725=10350$，$BD=101.73$ cm。",
+     "textEn": "$BD^2=45^2+60^2-2(45)(60)\\cos151.04^\\circ=2025+3600+4725=10350$, so $BD=101.73$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\cos151.04^\\circ=-0.875$ 是负数，所以 $BD^2$ 里那一项由「减」变成「加」，$10350=60^2+45^2+2(60)(45)(0.875)$。平行四边形恒等式 $AC^2+BD^2=2(60^2+45^2)=11250$ 可验算：$900+10350=11250$ ✓。",
+     "textEn": "Because $\\cos151.04^\\circ=-0.875$ is negative, the last term turns from a subtraction into an addition: $10350=60^2+45^2+2(60)(45)(0.875)$. The parallelogram identity $AC^2+BD^2=2(60^2+45^2)=11250$ verifies it: $900+10350=11250$ ✓."
+    }
+   ],
+   "figs": [
+    {
+     "src": "notes/q/ch10/2025-08-13-1_9.svg",
+     "alt": "平行四边形 ABCD，AB=CD=60，AD=BC=45，短对角线 AC=30，长对角线 BD 待求",
+     "caption": "平行四边形 $ABCD$：$AB=CD=60$，$AD=BC=45$，$AC=30$，求 $BD$",
+     "captionEn": "Parallelogram $ABCD$: $AB=CD=60$, $AD=BC=45$, $AC=30$; find $BD$"
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-08-13",
+   "page": 4,
+   "file": "2025-08-13-p04-2_1.webp",
+   "nq": "notes/q/ch10/2025-08-13-p04-2_1.webp",
+   "topicZh": "两边一角（含参数）求第三边与最小角",
+   "topicEn": "Two sides with a parameter: the third side and the smallest angle",
+   "zh": "在 $\\triangle ABC$ 中，$a=2x$，$b=3x$，$B=95^\\circ$，求 $c$ 的值与最小的角。",
+   "en": "In $\\triangle ABC$, $a=2x$, $b=3x$ and $B=95^\\circ$. Find the value of $c$ and the smallest angle.",
+   "hint": "$B$ 是已知角，先正弦定理求 $A$（注意 $B$ 已是钝角，$A$ 不可能也取钝角）；$c$ 再回正弦定理，$x$ 会在比值里约掉。",
+   "hintEn": "$B$ is the known angle, so use the sine rule for $A$ — and since $B$ is already obtuse, $A$ cannot be obtuse. Then get $c$ from the sine rule again; the $x$ cancels in the ratios.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "正弦定理：$\\frac{2x}{\\sin A}=\\frac{3x}{\\sin95^\\circ}$，$\\sin A=\\frac{2\\sin95^\\circ}{3}=0.6641$。因 $B=95^\\circ$ 已是钝角，$A$ 只能取锐角，故 $A=41.62^\\circ$。",
+     "textEn": "Sine rule: $\\frac{2x}{\\sin A}=\\frac{3x}{\\sin95^\\circ}$, so $\\sin A=\\frac{2\\sin95^\\circ}{3}=0.6641$. Since $B=95^\\circ$ is already obtuse, $A$ must be acute, so $A=41.62^\\circ$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$C=180^\\circ-95^\\circ-41.62^\\circ=43.38^\\circ$。",
+     "textEn": "$C=180^\\circ-95^\\circ-41.62^\\circ=43.38^\\circ$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "求 $c$：$\\frac{c}{\\sin43.38^\\circ}=\\frac{3x}{\\sin95^\\circ}$，$c=\\frac{3x\\sin43.38^\\circ}{\\sin95^\\circ}=2.07x$。",
+     "textEn": "For $c$: $\\frac{c}{\\sin43.38^\\circ}=\\frac{3x}{\\sin95^\\circ}$, so $c=\\frac{3x\\sin43.38^\\circ}{\\sin95^\\circ}=2.07x$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "比较三角：$A=41.62^\\circ<C=43.38^\\circ<B=95^\\circ$，最小角是 $A=41.62^\\circ$。",
+     "textEn": "Compare the angles: $A=41.62^\\circ<C=43.38^\\circ<B=95^\\circ$, so the smallest angle is $A=41.62^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$x$ 全程约掉，答案与 $x$ 无关（只要 $x>0$）。$A$ 与 $C$ 只差 $1.76^\\circ$，很容易把 $C$ 误当最小角，最好把三个角按大小排一行再回答。",
+     "textEn": "The $x$ cancels throughout, so the answer does not depend on $x$ (only $x>0$ matters). $A$ and $C$ differ by just $1.76^\\circ$, so $C$ is easily mistaken for the smallest angle — line up all three angles in order before answering."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-08-13",
+   "page": 4,
+   "file": "2025-08-13-p04-2_2.webp",
+   "nq": "notes/q/ch10/2025-08-13-p04-2_2.webp",
+   "topicZh": "正弦定理与余弦定理的两步应用",
+   "topicEn": "Two-step use of the sine and cosine rules",
+   "zh": "如图，$A$、$B$、$P$ 在同一直线上，$\\angle QAB=45^\\circ$，$\\angle QBP=105^\\circ$，$BC=20$ cm，$C$ 在 $AQ$ 上且 $CQ=12$ cm，求 $AQ$ 与 $BQ$ 的长。",
+   "en": "As shown, $A$, $B$, $P$ are collinear, $\\angle QAB=45^\\circ$, $\\angle QBP=105^\\circ$, $BC=20$ cm, and $C$ lies on $AQ$ with $CQ=12$ cm. Find the lengths of $AQ$ and $BQ$.",
+   "hint": "$AQ$ 拆成 $AC+CQ$：先在 $\\triangle ABC$ 里求 $AC$，再在 $\\triangle QCB$ 里用余弦定理求 $BQ$；两段之间靠「$A$、$C$、$Q$ 共线」把角接起来。",
+   "hintEn": "Split $AQ$ into $AC+CQ$: get $AC$ from $\\triangle ABC$, then get $BQ$ from the cosine rule in $\\triangle QCB$. The two steps are joined by the fact that $A$, $C$, $Q$ are collinear.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "先看 $\\triangle ABC$：$\\angle A=45^\\circ$，用外角 $\\angle ABC=180^\\circ-105^\\circ=75^\\circ$，于是 $\\angle ACB=180^\\circ-45^\\circ-75^\\circ=60^\\circ$。",
+     "textEn": "Start with $\\triangle ABC$: $\\angle A=45^\\circ$, and the exterior angle gives $\\angle ABC=180^\\circ-105^\\circ=75^\\circ$, hence $\\angle ACB=180^\\circ-45^\\circ-75^\\circ=60^\\circ$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$20$ cm 是 $\\angle A$ 的对边，故 $\\frac{20}{\\sin45^\\circ}=\\frac{AC}{\\sin75^\\circ}$，$AC=\\frac{20\\sin75^\\circ}{\\sin45^\\circ}=27.32$ cm。",
+     "textEn": "The side 20 cm faces $\\angle A$, so $\\frac{20}{\\sin45^\\circ}=\\frac{AC}{\\sin75^\\circ}$, giving $AC=\\frac{20\\sin75^\\circ}{\\sin45^\\circ}=27.32$ cm."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$A$、$C$、$Q$ 共线，所以 $\\angle QCB=180^\\circ-60^\\circ=120^\\circ$。在 $\\triangle QCB$ 中用余弦定理：$BQ^2=12^2+20^2-2(12)(20)\\cos120^\\circ=544+240=784$，$BQ=28$ cm。",
+     "textEn": "Since $A$, $C$, $Q$ are collinear, $\\angle QCB=180^\\circ-60^\\circ=120^\\circ$. The cosine rule in $\\triangle QCB$ gives $BQ^2=12^2+20^2-2(12)(20)\\cos120^\\circ=544+240=784$, so $BQ=28$ cm."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$AQ=AC+CQ=27.32+12=39.32$ cm。",
+     "textEn": "$AQ=AC+CQ=27.32+12=39.32$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿这一步写「$\\angle ABC=180^\\circ-105^\\circ=75^\\circ$」，其实 $180^\\circ-105^\\circ$ 是 $\\angle ABQ$；把 $75^\\circ$ 记给 $\\angle ABC$，等于默认 $C$ 落在 $BQ$ 上，而图上 $C$ 在 $AQ$ 上。按原稿四个数（20、12、45°、$C$ 在 $AQ$ 上）反推得 $AB\\approx24.5$ cm、$\\angle QBP\\approx83.2^\\circ$，可见原稿标的 $105^\\circ$ 与其余数据不符（抄题时可能看错）。老师给出的 27.32 / 28 / 39.32 三者彼此自洽，所以仍按这组答案呈现。",
+     "textEn": "The scan writes \"$\\angle ABC=180^\\circ-105^\\circ=75^\\circ$\", but $180^\\circ-105^\\circ$ is actually $\\angle ABQ$; assigning $75^\\circ$ to $\\angle ABC$ amounts to assuming $C$ lies on $BQ$, whereas in the diagram $C$ lies on $AQ$. Working backwards from the other data (20, 12, $45^\\circ$, $C$ on $AQ$) gives $AB\\approx24.5$ cm and $\\angle QBP\\approx83.2^\\circ$, so the marked $105^\\circ$ does not fit; the angles were probably miscopied. The three numbers 27.32 / 28 / 39.32 are mutually consistent, so they are kept as the answer."
+    }
+   ],
+   "figs": [
+    {
+     "src": "notes/q/ch10/2025-08-13-2_2.svg",
+     "alt": "A、B、P 共线，Q 在上方，C 在 AQ 上，BC=20，CQ=12，∠QAB=45°，∠QBP=105°",
+     "caption": "$A$、$B$、$P$ 共线，$C$ 在 $AQ$ 上；$BC=20$ cm，$CQ=12$ cm",
+     "captionEn": "$A$, $B$, $P$ collinear and $C$ on $AQ$; $BC=20$ cm, $CQ=12$ cm"
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-08-13",
+   "page": 4,
+   "file": "2025-08-13-p04-2_3.webp",
+   "nq": "notes/q/ch10/2025-08-13-p04-2_3.webp",
+   "topicZh": "由三边两两之和的比求角",
+   "topicEn": "An angle from ratios of pairwise sums of sides",
+   "zh": "在 $\\triangle ABC$ 中，$(b+c):(c+a):(a+b)=4:5:6$，求 $\\angle A$。",
+   "en": "In $\\triangle ABC$, $(b+c):(c+a):(a+b)=4:5:6$. Find $\\angle A$.",
+   "hint": "设三式为 $4k$、$5k$、$6k$，三式相加得 $2(a+b+c)=15k$，再逐条减回去就得到 $a$、$b$、$c$ 各自的 $k$ 倍。",
+   "hintEn": "Set the three expressions equal to $4k$, $5k$, $6k$. Adding them gives $2(a+b+c)=15k$; subtracting each one back out yields $a$, $b$, $c$ as multiples of $k$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "设 $b+c=4k$，$c+a=5k$，$a+b=6k$。三式相加：$2(a+b+c)=15k$，故 $a+b+c=7.5k$。",
+     "textEn": "Let $b+c=4k$, $c+a=5k$, $a+b=6k$. Adding: $2(a+b+c)=15k$, so $a+b+c=7.5k$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "逐条相减：$a=7.5k-4k=3.5k$，$b=7.5k-5k=2.5k$，$c=7.5k-6k=1.5k$。",
+     "textEn": "Subtract each: $a=7.5k-4k=3.5k$, $b=7.5k-5k=2.5k$, $c=7.5k-6k=1.5k$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{6.25+2.25-12.25}{2(2.5)(1.5)}=\\frac{-3.75}{7.5}=-\\frac12$，故 $A=120^\\circ$。",
+     "textEn": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{6.25+2.25-12.25}{2(2.5)(1.5)}=\\frac{-3.75}{7.5}=-\\frac12$, so $A=120^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这类「两两之和的比」只有一个套路：先加出总和的一半，再逐条减。$k$ 最后约掉，所以可以取 $k=2$ 让边长变成整数 $7,5,3$ 来算，$\\cos A$ 仍是 $-1/2$。",
+     "textEn": "For ratios of pairwise sums there is one routine: add to get half the total, then subtract each back. Since $k$ cancels, one may take $k=2$ so the sides become the integers $7,5,3$ — the value $\\cos A=-1/2$ is unchanged."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-08-13",
+   "page": 5,
+   "file": "2025-08-13-p05-2_4.webp",
+   "nq": "notes/q/ch10/2025-08-13-p05-2_4.webp",
+   "topicZh": "由正弦比求余弦",
+   "topicEn": "A cosine from a sine ratio",
+   "zh": "在 $\\triangle ABC$ 中，$\\sin A:\\sin B:\\sin C=2:3:4$，求 $\\cos A$。",
+   "en": "In $\\triangle ABC$, $\\sin A:\\sin B:\\sin C=2:3:4$. Find $\\cos A$.",
+   "hint": "正弦比就是边比：直接把 2、3、4 当 $a$、$b$、$c$，再套余弦定理；题目只要 $\\cos A$，不必化成角度。",
+   "hintEn": "A sine ratio is a side ratio: take 2, 3, 4 as $a$, $b$, $c$ and apply the cosine rule. The question wants $\\cos A$ itself, so no angle is needed.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "由正弦定理，$a:b:c=\\sin A:\\sin B:\\sin C=2:3:4$，取 $a=2k$、$b=3k$、$c=4k$。",
+     "textEn": "By the sine rule, $a:b:c=\\sin A:\\sin B:\\sin C=2:3:4$; take $a=2k$, $b=3k$, $c=4k$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{9k^2+16k^2-4k^2}{2(3k)(4k)}=\\frac{21}{24}=\\frac78$。",
+     "textEn": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{9k^2+16k^2-4k^2}{2(3k)(4k)}=\\frac{21}{24}=\\frac78$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "若换成角度，$A\\approx28.96^\\circ$。$2:3:4$ 与 2.4、2.5 两题几乎同型，只差「求 $\\cos A$」还是「求三个 $\\cos$ 的比」，做法完全一样。",
+     "textEn": "In degrees this is $A\\approx28.96^\\circ$. This question and 2.5 share the same setup; the only difference is whether one $\\cos$ or the ratio of three cosines is required, and the method is identical."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-08-13",
+   "page": 5,
+   "file": "2025-08-13-p05-2_5.webp",
+   "nq": "notes/q/ch10/2025-08-13-p05-2_5.webp",
+   "topicZh": "由正弦比求三个余弦之比",
+   "topicEn": "The ratio of three cosines from a sine ratio",
+   "zh": "在 $\\triangle ABC$ 中，$\\sin A:\\sin B:\\sin C=4:5:6$，求 $\\cos A:\\cos B:\\cos C$。",
+   "en": "In $\\triangle ABC$, $\\sin A:\\sin B:\\sin C=4:5:6$. Find $\\cos A:\\cos B:\\cos C$.",
+   "hint": "三个角各算一次余弦定理，得到三个分数，再通分成同分母就是比；不必求角度，也不必求公共的 $k$。",
+   "hintEn": "Apply the cosine rule three times to get three fractions; put them over a common denominator and read off the ratio. No angles and no $k$ are needed.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "取 $a=4$、$b=5$、$c=6$（$k$ 会约掉）。",
+     "textEn": "Take $a=4$, $b=5$, $c=6$; the common $k$ cancels."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\cos A=\\frac{5^2+6^2-4^2}{2(5)(6)}=\\frac{45}{60}=\\frac34$；$\\cos B=\\frac{4^2+6^2-5^2}{2(4)(6)}=\\frac{27}{48}=\\frac{9}{16}$；$\\cos C=\\frac{4^2+5^2-6^2}{2(4)(5)}=\\frac{5}{40}=\\frac18$。",
+     "textEn": "$\\cos A=\\frac{5^2+6^2-4^2}{2(5)(6)}=\\frac{45}{60}=\\frac34$; $\\cos B=\\frac{4^2+6^2-5^2}{2(4)(6)}=\\frac{27}{48}=\\frac{9}{16}$; $\\cos C=\\frac{4^2+5^2-6^2}{2(4)(5)}=\\frac{5}{40}=\\frac18$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "通分到 16：$\\frac{12}{16}:\\frac{9}{16}:\\frac{2}{16}$，故 $\\cos A:\\cos B:\\cos C=12:9:2$。",
+     "textEn": "Over the denominator 16: $\\frac{12}{16}:\\frac{9}{16}:\\frac{2}{16}$, so $\\cos A:\\cos B:\\cos C=12:9:2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿这题只写了「自己来!!!」，没有作答，答案是上面算出的 $12:9:2$。检查：$\\cos C=\\frac18$ 最小，说明 $C$ 最大，与 $c=6$ 最长一致；$\\cos A=\\frac34$ 最大，$A$ 最小，与 $a=4$ 最短一致。",
+     "textEn": "The scan leaves this one as homework, marked \"do it yourself!\", with no working — the answer above is $12:9:2$. Check: $\\cos C=\\frac18$ is the smallest, so $C$ is the largest angle, matching the longest side $c=6$; $\\cos A=\\frac34$ is the largest, so $A$ is smallest, matching $a=4$."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-08-13",
+   "page": 5,
+   "file": "2025-08-13-p05-2_6.webp",
+   "nq": "notes/q/ch10/2025-08-13-p05-2_6.webp",
+   "topicZh": "三角形面积（两组数据）",
+   "topicEn": "Area of a triangle, two data sets",
+   "zh": "如图，求三角形的面积：(a) 三边为 8 cm、5 cm、7 cm；(b) $\\angle A=130^\\circ$，$AB=6.0$ cm，$BC=10.5$ cm。",
+   "en": "As shown, find the area of the triangle: (a) sides 8 cm, 5 cm, 7 cm; (b) $\\angle A=130^\\circ$, $AB=6.0$ cm, $BC=10.5$ cm.",
+   "hint": "(a) 先用余弦定理求出 8 与 5 的夹角，再用 $\\frac12 ab\\sin C$；同一题也可用海龙公式，两种算法应当互相印证。(b) 已知的是 $A$ 与它的对边 $BC$，先用正弦定理求一个角，补出第三个角再算面积。",
+   "hintEn": "(a) Use the cosine rule to get the angle between 8 and 5, then $\\frac12 ab\\sin C$; Heron's formula also works and the two must agree. (b) What is given is $A$ and its opposite side $BC$, so find another angle by the sine rule, complete the third angle, then compute the area.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$8$ 与 $5$ 的夹角设为 $A$（正对 7）：$\\cos A=\\frac{8^2+5^2-7^2}{2(8)(5)}=\\frac{40}{80}=\\frac12$，$A=60^\\circ$。\n$\\Delta=\\frac12(8)(5)\\sin60^\\circ=20\\times0.8660=17.32$ cm$^2$。",
+     "textEn": "Let $A$ be the angle between 8 and 5, opposite 7: $\\cos A=\\frac{8^2+5^2-7^2}{2(8)(5)}=\\frac{40}{80}=\\frac12$, so $A=60^\\circ$.\n$\\Delta=\\frac12(8)(5)\\sin60^\\circ=20\\times0.8660=17.32$ cm$^2$."
+    },
+    {
+     "label": "(a) 另解",
+     "labelEn": "(a) Another way",
+     "text": "海龙公式：$s=\\frac{8+5+7}{2}=10$，$\\Delta=\\sqrt{10(10-8)(10-5)(10-7)}=\\sqrt{10\\times2\\times5\\times3}=\\sqrt{300}=17.32$ cm$^2$，与上面一致。",
+     "textEn": "Heron: $s=\\frac{8+5+7}{2}=10$, so $\\Delta=\\sqrt{10(10-8)(10-5)(10-7)}=\\sqrt{10\\times2\\times5\\times3}=\\sqrt{300}=17.32$ cm$^2$ — the same value."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$10.5$ cm（$BC$）是 $130^\\circ$ 的对边，$6.0$ cm（$AB$）正对 $C$：$\\frac{10.5}{\\sin130^\\circ}=\\frac{6.0}{\\sin C}$，$\\sin C=\\frac{6.0\\sin130^\\circ}{10.5}=0.4377$，$C=25.96^\\circ$。",
+     "textEn": "The side $10.5$ cm ($BC$) faces $130^\\circ$ and $6.0$ cm ($AB$) faces $C$: $\\frac{10.5}{\\sin130^\\circ}=\\frac{6.0}{\\sin C}$, so $\\sin C=\\frac{6.0\\sin130^\\circ}{10.5}=0.4377$ and $C=25.96^\\circ$."
+    },
+    {
+     "label": "(b) 续",
+     "labelEn": "(b) cont.",
+     "text": "$B=180^\\circ-130^\\circ-25.96^\\circ=24.04^\\circ$。\n$\\Delta=\\frac12(6.0)(10.5)\\sin24.04^\\circ=31.5\\times0.4074=12.83$ cm$^2$。",
+     "textEn": "$B=180^\\circ-130^\\circ-25.96^\\circ=24.04^\\circ$.\n$\\Delta=\\frac12(6.0)(10.5)\\sin24.04^\\circ=31.5\\times0.4074=12.83$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(a) 的 $60^\\circ$ 是「夹 8 与 5 的角」，不要错拿 7 当夹边。(b) 用 $\\frac12(6.0)(10.5)\\sin B$ 时，夹住的两边必须是 $AB$ 与 $BC$、夹角是 $B$；若改用 $\\frac12(6.0)(AC)\\sin130^\\circ$，要先求出 $AC=5.58$ cm，结果同为 12.8 cm$^2$，可以互检。",
+     "textEn": "In (a) the $60^\\circ$ is the angle between the sides 8 and 5 — do not treat 7 as an included side. In (b), using $\\frac12(6.0)(10.5)\\sin B$ requires $AB$ and $BC$ to be the two sides and $B$ their included angle; alternatively $\\frac12(6.0)(AC)\\sin130^\\circ$ with $AC=5.58$ cm gives the same 12.8 cm$^2$, which serves as a check."
+    }
+   ],
+   "figs": [
+    {
+     "src": "notes/q/ch10/2025-08-13-2_6.svg",
+     "alt": "两幅三角形：(a) 三边 8、5、7 cm；(b) ∠A=130°，AB=6.0 cm，BC=10.5 cm",
+     "caption": "(a) 三边 $8$、$5$、$7$ cm；(b) $\\angle A=130^\\circ$，$AB=6.0$ cm，$BC=10.5$ cm",
+     "captionEn": "(a) sides $8$, $5$, $7$ cm; (b) $\\angle A=130^\\circ$, $AB=6.0$ cm, $BC=10.5$ cm"
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-08-13",
+   "page": 5,
+   "file": "2025-08-13-p05-2_7.webp",
+   "nq": "notes/q/ch10/2025-08-13-p05-2_7.webp",
+   "topicZh": "梯形中求三角形面积",
+   "topicEn": "The area of a triangle inside a trapezoid",
+   "zh": "如图，梯形 $ABCD$ 中 $DC=5$ cm，$CB=8$ cm，$AB=10$ cm，$\\angle DCB=135^\\circ$，$\\angle DAB=25^\\circ$，求 $\\triangle ABC$ 的面积。",
+   "en": "In the trapezoid $ABCD$ shown, $DC=5$ cm, $CB=8$ cm, $AB=10$ cm, $\\angle DCB=135^\\circ$ and $\\angle DAB=25^\\circ$. Find the area of $\\triangle ABC$.",
+   "hint": "关键是 $\\angle ABC$：$AB\\parallel DC$，所以 $\\angle DCB$ 与 $\\angle ABC$ 是同旁内角，互补即得；有了 $\\angle ABC$，$\\triangle ABC$ 的两边一角就已齐全。",
+   "hintEn": "The key is $\\angle ABC$: since $AB\\parallel DC$, the angles $\\angle DCB$ and $\\angle ABC$ are interior angles on the same side and hence supplementary. With $\\angle ABC$ known, $\\triangle ABC$ has two sides and the included angle.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "先求 $BD$（$\\triangle BCD$ 中夹住 5 与 8 的是 $135^\\circ$）：$BD^2=5^2+8^2-2(5)(8)\\cos135^\\circ=89+56.57=145.57$，$BD=12.07$ cm。",
+     "textEn": "First find $BD$ (in $\\triangle BCD$ the $135^\\circ$ is between 5 and 8): $BD^2=5^2+8^2-2(5)(8)\\cos135^\\circ=89+56.57=145.57$, so $BD=12.07$ cm."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\frac{8}{\\sin\\angle CDB}=\\frac{12.07}{\\sin135^\\circ}$，$\\sin\\angle CDB=\\frac{8\\sin135^\\circ}{12.07}=0.4687$，$\\angle CDB=27.96^\\circ$；于是 $\\angle CBD=180^\\circ-135^\\circ-27.96^\\circ=17.04^\\circ$。",
+     "textEn": "$\\frac{8}{\\sin\\angle CDB}=\\frac{12.07}{\\sin135^\\circ}$, so $\\sin\\angle CDB=\\frac{8\\sin135^\\circ}{12.07}=0.4687$ and $\\angle CDB=27.96^\\circ$; then $\\angle CBD=180^\\circ-135^\\circ-27.96^\\circ=17.04^\\circ$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$AB\\parallel DC$，内错角相等：$\\angle DBA=\\angle CDB=27.96^\\circ$。故 $\\angle ABC=\\angle ABD+\\angle DBC=27.96^\\circ+17.04^\\circ=45.00^\\circ$。",
+     "textEn": "$AB\\parallel DC$ gives equal alternate angles: $\\angle DBA=\\angle CDB=27.96^\\circ$. Hence $\\angle ABC=\\angle ABD+\\angle DBC=27.96^\\circ+17.04^\\circ=45.00^\\circ$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\Delta_{ABC}=\\frac12(AB)(BC)\\sin\\angle ABC=\\frac12(10)(8)\\sin45^\\circ=40\\times0.7071=28.28$ cm$^2$。",
+     "textEn": "$\\Delta_{ABC}=\\frac12(AB)(BC)\\sin\\angle ABC=\\frac12(10)(8)\\sin45^\\circ=40\\times0.7071=28.28$ cm$^2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "完全不用 $BD$：$AB\\parallel DC$，把 $CB$ 延长看同旁内角，$\\angle ABC=180^\\circ-\\angle DCB=180^\\circ-135^\\circ=45^\\circ$。于是 $\\Delta_{ABC}=\\frac12(10)(8)\\sin45^\\circ=28.28$ cm$^2$，一步到位。",
+     "textEn": "Skip $BD$ entirely: since $AB\\parallel DC$, interior angles on the same side are supplementary, so $\\angle ABC=180^\\circ-\\angle DCB=45^\\circ$ directly. Then $\\Delta_{ABC}=\\frac12(10)(8)\\sin45^\\circ=28.28$ cm$^2$ in a single step."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $\\angle CDB$ 当成 $25^\\circ$（把 $A$ 处的 $\\angle DAB$ 当内错角搬过来了，但 $AD$ 与 $BC$ 并不平行），因此 $\\angle ABC$ 算成 $15.32^\\circ+25^\\circ=40.32^\\circ$、面积得 $25.88$ cm$^2$，这个数是错的，正确答案是 $28.28$ cm$^2$。另外，若真要求 $\\angle DAB=25^\\circ$，$5$、$8$、$10$ 这组数据其实给出 $\\angle DAB\\approx28.0^\\circ$（$AD$ 与 $AB$ 的夹角），原题数据本身有约 $3^\\circ$ 的出入——不影响 $\\triangle ABC$ 的面积。",
+     "textEn": "The scan takes $\\angle CDB=25^\\circ$, borrowing $\\angle DAB$ from vertex $A$ as an alternate angle, but $AD$ is not parallel to $BC$. That gives $\\angle ABC=15.32^\\circ+25^\\circ=40.32^\\circ$ and an area of $25.88$ cm$^2$, which is wrong; the correct area is $28.28$ cm$^2$. Note also that if $\\angle DAB=25^\\circ$ is really required, the data $5$, $8$, $10$ actually produce $\\angle DAB\\approx28.0^\\circ$, so the printed data are about $3^\\circ$ off — which does not affect the area of $\\triangle ABC$."
+    }
+   ],
+   "figs": [
+    {
+     "src": "notes/q/ch10/2025-08-13-2_7.svg",
+     "alt": "梯形 ABCD，DC=5、CB=8、AB=10，∠DCB=135°，∠DAB=25°，求 △ABC 面积",
+     "caption": "梯形 $ABCD$：$DC=5$，$CB=8$，$AB=10$，$\\angle DCB=135^\\circ$，$\\angle DAB=25^\\circ$",
+     "captionEn": "Trapezoid $ABCD$: $DC=5$, $CB=8$, $AB=10$, $\\angle DCB=135^\\circ$, $\\angle DAB=25^\\circ$"
+    }
+   ]
+  }
  ]
 }
