@@ -21020,6 +21020,579 @@
      "textEn": "The scan first extracts powers ($\\log_{4}5=\\dfrac12\\log_{2}5$, $\\log_{7}8=3\\log_{7}2$) and then cancels, reaching the same $\\dfrac32$. Either way works; bachanging every base to 10 is quicker."
     }
    ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-09-10",
+   "page": 1,
+   "file": "2025-09-10-p01-2_1.webp",
+   "nq": "notes/q/ch12/2025-09-10-p01-2_1.webp",
+   "topicZh": "同底合并后再用 $\\log_{2}5\\cdot\\log_{5}2=1$",
+   "topicEn": "Merge on one base, then use $\\log_{2}5\\cdot\\log_{5}2=1$",
+   "zh": "化简 $\\left(\\log_{2}5+\\log_{4}\\dfrac13\\right)\\left(\\log_{3}2+\\log_{25}\\dfrac12\\right)$。",
+   "en": "Simplify $\\left(\\log_{2}5+\\log_{4}\\dfrac13\\right)\\left(\\log_{3}2+\\log_{25}\\dfrac12\\right)$.",
+   "hint": "先把两个「$4$ 底」和「$25$ 底」都降成 $2$ 底、$5$ 底的一半指数，括号内就能并成一条对数；最后只剩 $\\log_{2}5$ 与 $\\log_{5}2$ 这对倒数相乘。",
+   "hintEn": "Halve the exponents to turn base 4 into base 2 and base 25 into base 5, merge each bracket into a single log, and finish with the reciprocal pair $\\log_{2}5\\cdot\\log_{5}2$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{4}\\dfrac13=\\dfrac12\\log_{2}\\dfrac13=-\\dfrac12\\log_{2}3$，$\\log_{25}\\dfrac12=\\dfrac12\\log_{5}\\dfrac12=-\\dfrac12\\log_{5}2$。",
+     "textEn": "$\\log_{4}\\dfrac13=\\dfrac12\\log_{2}\\dfrac13=-\\dfrac12\\log_{2}3$ and $\\log_{25}\\dfrac12=\\dfrac12\\log_{5}\\dfrac12=-\\dfrac12\\log_{5}2$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "若题面的真数分别是 $\\dfrac15$ 与底 $5$（即 $\\left(\\log_{2}5+\\log_{4}\\dfrac15\\right)\\left(\\log_{5}2+\\log_{25}\\dfrac12\\right)$），则两括号各为 $\\dfrac12\\log_{2}5$ 与 $\\dfrac12\\log_{5}2$，乘积 $=\\dfrac14\\log_{2}5\\cdot\\log_{5}2=\\dfrac14$——与原稿答案一致。",
+     "textEn": "If the arguments are $\\dfrac15$ and the base is 5, i.e. $\\left(\\log_{2}5+\\log_{4}\\dfrac15\\right)\\left(\\log_{5}2+\\log_{25}\\dfrac12\\right)$, the brackets become $\\dfrac12\\log_{2}5$ and $\\dfrac12\\log_{5}2$, whose product is $\\dfrac14\\log_{2}5\\cdot\\log_{5}2=\\dfrac14$ — matching the scan."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "但按原题面（$\\dfrac13$ 与 $\\log_{3}2$）算，设 $t=\\log_{3}5$，则乘积 $=t+\\dfrac{1}{4t}-1$，随 $t$ 变化（$t\\approx0.6826$ 时约 $0.329$），不是定值 $\\dfrac14$。",
+     "textEn": "With the printed arguments ($\\dfrac13$ and $\\log_{3}2$), writing $t=\\log_{3}5$ gives the product $t+\\dfrac{1}{4t}-1$, which varies with $t$ (about $0.329$ when $t\\approx0.6826$) — not the constant $\\dfrac14$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿中间把两项并成 $\\log_{2}\\left(5\\sqrt{\\frac13}\\right)\\cdot\\log_{5}\\left(2\\sqrt{\\frac12}\\right)$，随后直接按 $\\log_{2}5\\cdot\\log_{5}2=1$ 收尾（同页也写了这条等式），等于把两个根号因子丢掉。所以这题判为「抄题时真数与底数写错」，标准版应是 $\\left(\\log_{2}5+\\log_{4}\\frac15\\right)\\left(\\log_{5}2+\\log_{25}\\frac12\\right)=\\frac14$。",
+     "textEn": "The scan merges the brackets into $\\log_{2}\\left(5\\sqrt{\\frac13}\\right)\\cdot\\log_{5}\\left(2\\sqrt{\\frac12}\\right)$ and then closes with $\\log_{2}5\\cdot\\log_{5}2=1$ (also written on the page), effectively dropping the two surd factors. The question is therefore taken to be mis-copied; the standard version is $\\left(\\log_{2}5+\\log_{4}\\frac15\\right)\\left(\\log_{5}2+\\log_{25}\\frac12\\right)=\\frac14$."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-09-10",
+   "page": 1,
+   "file": "2025-09-10-p01-2_5.webp",
+   "nq": "notes/q/ch12/2025-09-10-p01-2_5.webp",
+   "topicZh": "把 $\\dfrac{1}{\\log}$ 翻成以 $x$ 为底",
+   "topicEn": "Flip each $\\dfrac{1}{\\log}$ into base $x$",
+   "zh": "已知 $b^{2}=ac$，证明 $\\dfrac{1}{\\log_{a}x}+\\dfrac{1}{\\log_{c}x}=\\dfrac{2}{\\log_{b}x}$。",
+   "en": "Given $b^{2}=ac$, prove that $\\dfrac{1}{\\log_{a}x}+\\dfrac{1}{\\log_{c}x}=\\dfrac{2}{\\log_{b}x}$.",
+   "hint": "关键一条：$\\dfrac{1}{\\log_{a}x}=\\log_{x}a$。翻过来之后左边就是对数的和，合并成 $\\log_{x}(ac)$，再把 $ac=b^{2}$ 代进去，指数 2 提到前面即得。",
+   "hintEn": "The key identity is $\\dfrac{1}{\\log_{a}x}=\\log_{x}a$. After flipping, the left side is a sum of logs, which merges into $\\log_{x}(ac)$; substituting $ac=b^{2}$ brings down the exponent 2.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "左边 $=\\log_{x}a+\\log_{x}c=\\log_{x}(ac)$。",
+     "textEn": "LHS $=\\log_{x}a+\\log_{x}c=\\log_{x}(ac)$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "由 $b^{2}=ac$ 得 $\\log_{x}(ac)=\\log_{x}b^{2}=2\\log_{x}b$。",
+     "textEn": "Since $b^{2}=ac$, $\\log_{x}(ac)=\\log_{x}b^{2}=2\\log_{x}b$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "而 $2\\log_{x}b=\\dfrac{2}{\\log_{b}x}$，故左边等于右边，证毕。",
+     "textEn": "But $2\\log_{x}b=\\dfrac{2}{\\log_{b}x}$, so the left side equals the right, as required."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把这条翻身公式单独圈出来写成 $\\dfrac{1}{\\log_{a}b}=\\log_{b}a$，是这类题的唯一钥匙。要留意 $a,b,c,x$ 都必须为正且不等于 1，否则对数本身无意义。",
+     "textEn": "The scan boxes the flip identity $\\dfrac{1}{\\log_{a}b}=\\log_{b}a$ — the single key to this family. All of $a,b,c,x$ must be positive and not 1, otherwise the logs are undefined."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-09-10",
+   "page": 1,
+   "file": "2025-09-10-p01-2_6.webp",
+   "nq": "notes/q/ch12/2025-09-10-p01-2_6.webp",
+   "topicZh": "两条对数相加，凑出 $\\log_{x}1=0$",
+   "topicEn": "Add the two logs to reach $\\log_{x}1=0$",
+   "zh": "已知 $a^{2}=b^{2}+1$，证明 $\\log_{a+b}x=-\\log_{a-b}x$。",
+   "en": "Given $a^{2}=b^{2}+1$, prove that $\\log_{a+b}x=-\\log_{a-b}x$.",
+   "hint": "要证 $\\log_{a+b}x+\\log_{a-b}x=0$。两条对数底不同不便相乘，先全翻成以 $x$ 为底的两个分式，通分后分子是 $\\log_{x}\\left(a^{2}-b^{2}\\right)=\\log_{x}1=0$。",
+   "hintEn": "It is enough to show $\\log_{a+b}x+\\log_{a-b}x=0$. Because the bases differ, flip both into base $x$; after a common denominator the numerator is $\\log_{x}\\left(a^{2}-b^{2}\\right)=\\log_{x}1=0$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{a+b}x=\\dfrac{1}{\\log_{x}(a+b)}$，$\\log_{a-b}x=\\dfrac{1}{\\log_{x}(a-b)}$，故和为 $\\dfrac{\\log_{x}(a-b)+\\log_{x}(a+b)}{\\log_{x}(a+b)\\cdot\\log_{x}(a-b)}$。",
+     "textEn": "$\\log_{a+b}x=\\dfrac{1}{\\log_{x}(a+b)}$ and $\\log_{a-b}x=\\dfrac{1}{\\log_{x}(a-b)}$, so the sum is $\\dfrac{\\log_{x}(a-b)+\\log_{x}(a+b)}{\\log_{x}(a+b)\\cdot\\log_{x}(a-b)}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "分子 $=\\log_{x}\\left[(a-b)(a+b)\\right]=\\log_{x}\\left(a^{2}-b^{2}\\right)=\\log_{x}1=0$。",
+     "textEn": "The numerator is $\\log_{x}\\left(a^{2}-b^{2}\\right)=\\log_{x}1=0$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "故 $\\log_{a+b}x+\\log_{a-b}x=0$，即 $\\log_{a+b}x=-\\log_{a-b}x$，证毕。",
+     "textEn": "Hence $\\log_{a+b}x+\\log_{a-b}x=0$, i.e. $\\log_{a+b}x=-\\log_{a-b}x$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在右侧还讨论了 $a=-b$、$a+b=0$ 的情形（标了「same」），因为那时 $\\log_{a+b}x$ 无意义，等式不成立——这一步讨论是严谨性的加分项。$\\log_{x}1=0$ 也被单独圈出，是全题唯一「归零」的地方。",
+     "textEn": "The scan also discusses $a=-b$, i.e. $a+b=0$ (marked \"same\"), where $\\log_{a+b}x$ is undefined and the identity fails — a good rigour point. It also boxes $\\log_{x}1=0$, the only place the expression collapses."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-09-10",
+   "page": 2,
+   "file": "2025-09-10-p02-2_7.webp",
+   "nq": "notes/q/ch12/2025-09-10-p02-2_7.webp",
+   "topicZh": "三项之和通分，逼出 $x=abc$",
+   "topicEn": "Common denominator on three terms forces $x=abc$",
+   "zh": "已知 $\\log_{a}x\\cdot\\log_{b}x+\\log_{b}x\\cdot\\log_{c}x+\\log_{c}x\\cdot\\log_{a}x=\\log_{a}x\\cdot\\log_{b}x\\cdot\\log_{c}x$，证明 $x=abc$。",
+   "en": "Given $\\log_{a}x\\cdot\\log_{b}x+\\log_{b}x\\cdot\\log_{c}x+\\log_{c}x\\cdot\\log_{a}x=\\log_{a}x\\cdot\\log_{b}x\\cdot\\log_{c}x$, prove that $x=abc$.",
+   "hint": "不要去通分原始等式。先把三个底 $a,b,c$ 全部换成 $x$：$\\log_a x=\\frac{1}{\\log_x a}$，这样一来每个乘积项都变成「两个倒数之积的倒数」，右边变成一个分式，通分后直接对齐分子。",
+   "hintEn": "Do not clear denominators on the given equation. First move every base onto $x$ with $\\log_a x=\\frac{1}{\\log_x a}$: each product becomes a reciprocal of two logarithms, the right side becomes a single fraction, and after one common denominator the numerators align.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "三个乘积项两两配对，正好对应 $\\dfrac{1}{\\log_{x}a\\log_{x}b}$ 这一类形状：由 $\\log_{a}x=\\dfrac{1}{\\log_{x}a}$ 得 $\\log_{a}x\\log_{b}x=\\dfrac{1}{\\log_{x}a\\log_{x}b}$，同理另两项。",
+     "textEn": "Each product pairs up with a reciprocal shape: from $\\log_{a}x=\\dfrac{1}{\\log_{x}a}$, $\\log_{a}x\\log_{b}x=\\dfrac{1}{\\log_{x}a\\log_{x}b}$, and likewise for the other two terms."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "右边同样改写：$\\log_{a}x\\log_{b}x\\log_{c}x=\\dfrac{1}{\\log_{x}a\\log_{x}b\\log_{x}c}$。等式于是变成三个倒数项之和等于一个分式。",
+     "textEn": "The right side rewrites the same way: $\\log_{a}x\\log_{b}x\\log_{c}x=\\dfrac{1}{\\log_{x}a\\log_{x}b\\log_{x}c}$. The equation is now a sum of three reciprocals equal to one fraction."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "左边通分，公分母正是 $\\log_{x}a\\log_{x}b\\log_{x}c$：得 $\\dfrac{\\log_{x}c+\\log_{x}a+\\log_{x}b}{\\log_{x}a\\log_{x}b\\log_{x}c}$，与右边同分母，故分子相等。",
+     "textEn": "Put the left side over the common denominator $\\log_{x}a\\log_{x}b\\log_{x}c$: it becomes $\\dfrac{\\log_{x}c+\\log_{x}a+\\log_{x}b}{\\log_{x}a\\log_{x}b\\log_{x}c}$; same denominator as the right, so the numerators match."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\log_{x}a+\\log_{x}b+\\log_{x}c=\\log_{x}(abc)=1$。",
+     "textEn": "$\\log_{x}a+\\log_{x}b+\\log_{x}c=\\log_{x}(abc)=1$."
+    },
+    {
+     "label": "⑤",
+     "labelEn": "5",
+     "text": "$\\log_{x}(abc)=1\\Rightarrow abc=x^{1}=x$，即 $x=abc$，证毕。",
+     "textEn": "$\\log_{x}(abc)=1$ gives $abc=x^{1}=x$, i.e. $x=abc$, as required."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿就在右边那个分子 $1$ 上画了个灰框，提醒「右边通分后分子是 1」，再与左边分子对齐，落下 $\\log_{x}abc=1$、$abc=x^{1}$、$abc=x$ 三连。这题的关键不是通分技巧，而是先把 $a,b,c$ 三个底全部翻到 $x$ 上——底统一了，等式才只剩一个分数。",
+     "textEn": "The scan grey-boxes the numerator $1$ on the right to stress \"after the common denominator the right numerator is 1\", then aligns it with the left and writes $\\log_{x}abc=1$, $abc=x^{1}$, $abc=x$. The trick is not the algebra but flipping all three bases onto $x$: once every log is in base $x$, only one fraction is left."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-09-10",
+   "page": 2,
+   "file": "2025-09-10-p02-2_8.webp",
+   "nq": "notes/q/ch12/2025-09-10-p02-2_8.webp",
+   "topicZh": "把已知式翻成 $\\log_{y}$，再换底收尾",
+   "topicEn": "Flip the given into base $y$, then finish by change of base",
+   "zh": "已知 $\\log_{x}y=\\dfrac{1}{1-\\log_{x}a}$，证明 $\\dfrac{\\log_{a}y}{\\log_{a}x}=\\log_{a}\\dfrac{y}{x}$。",
+   "en": "Given $\\log_{x}y=\\dfrac{1}{1-\\log_{x}a}$, prove that $\\dfrac{\\log_{a}y}{\\log_{a}x}=\\log_{a}\\dfrac{y}{x}$.",
+   "hint": "已知式先取倒数：$1-\\log_{x}a=\\dfrac{1}{\\log_{x}y}=\\log_{y}x$。于是 $\\log_{x}a=1-\\log_{y}x=\\log_{y}\\dfrac{y}{x}$，再把 $\\log_{x}a=\\dfrac{1}{\\log_{a}x}$ 代回去，左右两边只差一步换底。",
+   "hintEn": "Take reciprocals first: $1-\\log_{x}a=\\log_{y}x$, so $\\log_{x}a=1-\\log_{y}x=\\log_{y}\\dfrac{y}{x}$. Then substitute $\\log_{x}a=\\dfrac{1}{\\log_{a}x}$; only one change of base remains.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "由已知 $1-\\log_{x}a=\\dfrac{1}{\\log_{x}y}=\\log_{y}x$，故 $\\log_{x}a=\\log_{y}y-\\log_{y}x=\\log_{y}\\dfrac{y}{x}$。",
+     "textEn": "From the given, $1-\\log_{x}a=\\log_{y}x$, hence $\\log_{x}a=\\log_{y}y-\\log_{y}x=\\log_{y}\\dfrac{y}{x}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "又 $\\log_{x}a=\\dfrac{1}{\\log_{a}x}$，故 $\\dfrac{1}{\\log_{a}x}=\\log_{y}\\dfrac{y}{x}$。",
+     "textEn": "Also $\\log_{x}a=\\dfrac{1}{\\log_{a}x}$, so $\\dfrac{1}{\\log_{a}x}=\\log_{y}\\dfrac{y}{x}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "两边乘 $\\log_{a}y$：$\\dfrac{\\log_{a}y}{\\log_{a}x}=\\log_{a}y\\cdot\\log_{y}\\dfrac{y}{x}$，用换底 $\\log_{a}y\\cdot\\log_{y}w=\\log_{a}w$ 得 $=\\log_{a}\\dfrac{y}{x}$，证毕。",
+     "textEn": "Multiplying by $\\log_{a}y$: $\\dfrac{\\log_{a}y}{\\log_{a}x}=\\log_{a}y\\cdot\\log_{y}\\dfrac{y}{x}=\\log_{a}\\dfrac{y}{x}$ by the chain rule, as required."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧方框写了 $\\log_{x}y=\\dfrac15$、$\\log_{y}x=5$ 的具体例子，用来验证「取倒数」这一步。末行把 $\\dfrac{\\log_{a}y}{\\log_{a}x}$ 与 $\\log_{a}\\dfrac{y}{x}$ 并列，正是本题要证的目标式。",
+     "textEn": "The scan boxes the numeric pair $\\log_{x}y=\\dfrac15$, $\\log_{y}x=5$ to illustrate the reciprocal step, and ends by placing $\\dfrac{\\log_{a}y}{\\log_{a}x}$ beside $\\log_{a}\\dfrac{y}{x}$ — exactly the target identity."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-09-10",
+   "page": 2,
+   "file": "2025-09-10-p02-3_1.webp",
+   "nq": "notes/q/ch12/2025-09-10-p02-3_1.webp",
+   "topicZh": "两侧取对数 / 指数为零",
+   "topicEn": "Take logs on both sides, or force the exponent to zero",
+   "zh": "解下列方程式：<br>(a) $3^{2x+1}=7$；<br>(b) $\\left(\\dfrac23\\right)^{\\frac{x}{2-x}}=1$。",
+   "en": "Solve:<br>(a) $3^{2x+1}=7$;<br>(b) $\\left(\\dfrac23\\right)^{\\frac{x}{2-x}}=1$.",
+   "hint": "(a) 底数 3 与 7 凑不成同底，直接两边取 $\\log_{3}$，把指数搬下来。(b) 任何正数（≠1）的 0 次方等于 1，所以只需指数为 0 —— 千万别拿 $\\log$ 硬算。",
+   "hintEn": "(a) 3 and 7 share no base, so take $\\log_{3}$ of both sides and bring the exponent down. (b) Anything positive (other than 1) to the power 0 is 1, so just set the exponent to 0.",
+   "sol": [
+    {
+     "label": "(a)①",
+     "labelEn": "(a)1",
+     "text": "$3^{2x+1}=7\\Rightarrow 2x+1=\\log_{3}7$。",
+     "textEn": "$3^{2x+1}=7\\Rightarrow 2x+1=\\log_{3}7$."
+    },
+    {
+     "label": "(a)②",
+     "labelEn": "(a)2",
+     "text": "$x=\\dfrac{\\log_{3}7-1}{2}=\\dfrac{1.7712-1}{2}\\approx0.3856$。",
+     "textEn": "$x=\\dfrac{\\log_{3}7-1}{2}=\\dfrac{1.7712-1}{2}\\approx0.3856$."
+    },
+    {
+     "label": "(b)①",
+     "labelEn": "(b)1",
+     "text": "$\\left(\\dfrac23\\right)^{\\frac{x}{2-x}}=1$，因 $\\dfrac23\\ne1$，只能 $\\dfrac{x}{2-x}=0$，故 $x=0$。",
+     "textEn": "$\\left(\\dfrac23\\right)^{\\frac{x}{2-x}}=1$ forces $\\dfrac{x}{2-x}=0$ (as $\\dfrac23\\ne1$), so $x=0$."
+    },
+    {
+     "label": "(b)②",
+     "labelEn": "(b)2",
+     "text": "原稿另给了两边取 $\\log_{\\frac23}$ 的解法：$\\dfrac{x}{2-x}=\\log_{\\frac23}1=0$，同样得 $x=0$。要注明 $x\\ne2$（否则分母为 0）。",
+     "textEn": "The scan also takes $\\log_{\\frac23}$ of both sides: $\\dfrac{x}{2-x}=\\log_{\\frac23}1=0$, again $x=0$. Note $x\\ne2$ since the denominator would vanish."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿旁边写了 $2^{3}=8$ ✓ 与 $3=\\log_{2}8$ ✓、$\\log_{3}7=\\lg7\\div\\lg3=1.77124$，是先把「指数式 ↔ 对数式」互换练了一遍再动笔。$(\\ )^{0}=1$ 也被圈出来提醒 (b) 的关键。",
+     "textEn": "The scan first rehearses the exponential–log switch ($2^{3}=8$ ✓, $3=\\log_{2}8$ ✓, $\\log_{3}7=1.77124$) and circles $(\\ )^{0}=1$ as the key to (b)."
+    }
+   ]
+  },
+  {
+   "no": "14",
+   "date": "2025-09-10",
+   "page": 5,
+   "file": "2025-09-10-p05-14.webp",
+   "nq": "notes/q/ch12/2025-09-10-p05-14.webp",
+   "topicZh": "提最低次幂",
+   "topicEn": "Factor out the smallest power",
+   "zh": "解 $7^{x}-7^{x-1}=6$。",
+   "en": "Solve $7^{x}-7^{x-1}=6$.",
+   "hint": "两项底相同，把低的 $7^{x-1}$ 提出来：$7^{x}=7\\cdot7^{x-1}$，括号里剩下 $7-1=6$，正好与右边约掉。",
+   "hintEn": "Factor out the smaller power: $7^{x}=7\\cdot7^{x-1}$, leaving $7-1=6$ in the bracket, which cancels the right side.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$7^{x-1}(7-1)=6$，即 $6\\cdot7^{x-1}=6$。",
+     "textEn": "$7^{x-1}(7-1)=6$, i.e. $6\\cdot7^{x-1}=6$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$7^{x-1}=1\\Rightarrow x-1=0\\Rightarrow x=1$。",
+     "textEn": "$7^{x-1}=1$ gives $x-1=0$, so $x=1$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "验算：$7^{1}-7^{0}=7-1=6$ ✓。",
+     "textEn": "Check: $7^{1}-7^{0}=7-1=6$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这一题在「解下列各方程式（14 至 23）」的题单上，原稿只抄了题面、没写解答（同页 15、16、17 也是），本卡的三步是本站补的。这类「同底相减」一律提最低次幂，别两边取对数。",
+     "textEn": "This belongs to the worksheet \"solve equations 14 to 23\", where the scan only copies the statements (15, 16, 17 likewise); the three steps here are supplied by us. Same-base differences should always be handled by factoring out the smallest power."
+    }
+   ]
+  },
+  {
+   "no": "15",
+   "date": "2025-09-10",
+   "page": 5,
+   "file": "2025-09-10-p05-15.webp",
+   "nq": "notes/q/ch12/2025-09-10-p05-15.webp",
+   "topicZh": "化成关于 $3^{x}$ 的二次式",
+   "topicEn": "Turn it into a quadratic in $3^{x}$",
+   "zh": "解 $3^{2x+1}=10\\left(3^{x}\\right)-3$。",
+   "en": "Solve $3^{2x+1}=10\\left(3^{x}\\right)-3$.",
+   "hint": "$3^{2x+1}=3\\cdot\\left(3^{x}\\right)^{2}$，令 $t=3^{x}>0$ 就得 $3t^{2}-10t+3=0$，两根都是正数，都要留。",
+   "hintEn": "Since $3^{2x+1}=3\\left(3^{x}\\right)^{2}$, put $t=3^{x}>0$ to get $3t^{2}-10t+3=0$; both roots are positive, so keep both.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $t=3^{x}>0$：$3t^{2}=10t-3$，即 $3t^{2}-10t+3=0$。",
+     "textEn": "Let $t=3^{x}>0$: $3t^{2}=10t-3$, i.e. $3t^{2}-10t+3=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$(3t-1)(t-3)=0\\Rightarrow t=\\dfrac13$ 或 $t=3$。",
+     "textEn": "$(3t-1)(t-3)=0$, so $t=\\dfrac13$ or $t=3$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$3^{x}=\\dfrac13\\Rightarrow x=-1$；$3^{x}=3\\Rightarrow x=1$。",
+     "textEn": "$3^{x}=\\dfrac13$ gives $x=-1$; $3^{x}=3$ gives $x=1$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "验算：$x=1$ 时左边 $3^{3}=27$，右边 $30-3=27$ ✓；$x=-1$ 时左边 $3^{-1}=\\dfrac13$，右边 $\\dfrac{10}{3}-3=\\dfrac13$ ✓。",
+     "textEn": "Check: at $x=1$, $3^{3}=27=30-3$ ✓; at $x=-1$, $3^{-1}=\\dfrac13=\\dfrac{10}{3}-3$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿同样只抄题面；同页 14、16、17 也都是题单上的作业题，解答由本站补。注意这里两根都合法，因为 $3^{x}$ 能取遍所有正数——不像 $2^{x}+2^{-x}$ 那种要舍掉小于 2 的根。",
+     "textEn": "Again the scan only lists the statement. Both roots are valid because $3^{x}$ covers all positive values — unlike $2^{x}+2^{-x}$, where roots below 2 must be rejected."
+    }
+   ]
+  },
+  {
+   "no": "16",
+   "date": "2025-09-10",
+   "page": 5,
+   "file": "2025-09-10-p05-14.webp",
+   "nq": "notes/q/ch12/2025-09-10-p05-14.webp",
+   "topicZh": "两项互为倒数，乘 $2^{x}$ 消分母",
+   "topicEn": "Reciprocal pair: multiply by $2^{x}$",
+   "zh": "解 $2^{x+3}=2^{-x}-7$。",
+   "en": "Solve $2^{x+3}=2^{-x}-7$.",
+   "hint": "$2^{x+3}=8\\cdot2^{x}$，而 $2^{-x}=\\dfrac{1}{2^{x}}$，令 $u=2^{x}>0$ 后两边乘 $u$ 就变成二次式。",
+   "hintEn": "$2^{x+3}=8\\cdot2^{x}$ while $2^{-x}=\\dfrac{1}{2^{x}}$; put $u=2^{x}>0$ and multiply through by $u$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $u=2^{x}>0$：$8u=\\dfrac{1}{u}-7$，两边乘 $u$ 得 $8u^{2}+7u-1=0$。",
+     "textEn": "Let $u=2^{x}>0$: $8u=\\dfrac{1}{u}-7$, so $8u^{2}+7u-1=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$(8u-1)(u+1)=0\\Rightarrow u=\\dfrac18$ 或 $u=-1$；因 $u>0$，舍去 $-1$。",
+     "textEn": "$(8u-1)(u+1)=0$ gives $u=\\dfrac18$ or $u=-1$; since $u>0$, discard $-1$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$2^{x}=\\dfrac18=2^{-3}\\Rightarrow x=-3$。",
+     "textEn": "$2^{x}=\\dfrac18=2^{-3}$, so $x=-3$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "验算：$x=-3$ 时左边 $2^{0}=1$，右边 $2^{3}-7=8-7=1$ ✓。",
+     "textEn": "Check: at $x=-3$, left $=2^{0}=1$ and right $=2^{3}-7=1$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只抄了题面（题单第 16 题），解答由本站补。负根 $-1$ 必须明确舍掉并写出理由（$u=2^{x}>0$），这是评分点。",
+     "textEn": "The scan only copies the statement; the solution is supplied here. The negative root must be rejected with the reason $u=2^{x}>0$ stated — that is where marks lie."
+    }
+   ],
+   "files": [
+    "2025-09-10-p05-16.webp"
+   ]
+  },
+  {
+   "no": "17",
+   "date": "2025-09-10",
+   "page": 5,
+   "file": "2025-09-10-p05-15.webp",
+   "nq": "notes/q/ch12/2025-09-10-p05-15.webp",
+   "topicZh": "同除 $4^{x}$ 化成 $\\left(\\dfrac32\\right)^{x}$ 的二次式",
+   "topicEn": "Divide by $4^{x}$ to get a quadratic in $\\left(\\dfrac32\\right)^{x}$",
+   "zh": "解 $4\\left(9^{x}\\right)-9\\left(4^{x}\\right)=5\\left(6^{x}\\right)$。",
+   "en": "Solve $4\\left(9^{x}\\right)-9\\left(4^{x}\\right)=5\\left(6^{x}\\right)$.",
+   "hint": "三项分别是 $9^{x}$、$4^{x}$、$6^{x}$，同除 $4^{x}$ 后得到 $\\left(\\dfrac32\\right)^{2x}=\\left[\\left(\\dfrac32\\right)^{x}\\right]^{2}$ 与 $\\left(\\dfrac32\\right)^{x}$，正好二次。",
+   "hintEn": "The three terms are $9^{x}$, $4^{x}$, $6^{x}$; dividing by $4^{x}$ produces $\\left[\\left(\\dfrac32\\right)^{x}\\right]^{2}$ and $\\left(\\dfrac32\\right)^{x}$ — a quadratic.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "两边除以 $4^{x}$：$4\\left(\\dfrac32\\right)^{2x}-9=5\\left(\\dfrac32\\right)^{x}$。",
+     "textEn": "Divide by $4^{x}$: $4\\left(\\dfrac32\\right)^{2x}-9=5\\left(\\dfrac32\\right)^{x}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "令 $u=\\left(\\dfrac32\\right)^{x}>0$：$4u^{2}-5u-9=0$，$(4u-9)(u+1)=0$，得 $u=\\dfrac94$（$u=-1$ 舍）。",
+     "textEn": "Let $u=\\left(\\dfrac32\\right)^{x}>0$: $4u^{2}-5u-9=0$, so $(4u-9)(u+1)=0$ and $u=\\dfrac94$ (discard $-1$)."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\left(\\dfrac32\\right)^{x}=\\dfrac94=\\left(\\dfrac32\\right)^{2}\\Rightarrow x=2$。",
+     "textEn": "$\\left(\\dfrac32\\right)^{x}=\\dfrac94=\\left(\\dfrac32\\right)^{2}$, so $x=2$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "验算：$x=2$ 时 $4\\cdot81-9\\cdot16=324-144=180$，右边 $5\\cdot36=180$ ✓。",
+     "textEn": "Check: at $x=2$, $324-144=180=5\\cdot36$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把第 17 题框起来，是这一组里最难的一条（题单上只给题面）。若改除 $9^{x}$ 则得到 $\\left(\\dfrac23\\right)^{x}$ 的二次式，同样可解，但除 $4^{x}$ 后根号更干净。",
+     "textEn": "The scan boxes question 17 — the hardest of the set, given only as a statement. Dividing by $9^{x}$ instead also works but gives a quadratic in $\\left(\\dfrac23\\right)^{x}$ with messier numbers."
+    }
+   ],
+   "files": [
+    "2025-09-10-p05-17.webp"
+   ]
+  },
+  {
+   "no": "j",
+   "date": "2025-09-10",
+   "page": 5,
+   "file": "2025-09-10-p05-17j.webp",
+   "nq": "notes/q/ch12/2025-09-10-p05-17j.webp",
+   "topicZh": "换元 $3^{x}+3^{-x}=y$，$9^{x}+9^{-x}=y^{2}-2$",
+   "topicEn": "Substitute $y=3^{x}+3^{-x}$, so $9^{x}+9^{-x}=y^{2}-2$",
+   "zh": "解 $3\\left(9^{x}+9^{-x}\\right)-16\\left(3^{x}+3^{-x}\\right)+26=0$。",
+   "en": "Solve $3\\left(9^{x}+9^{-x}\\right)-16\\left(3^{x}+3^{-x}\\right)+26=0$.",
+   "hint": "两类项并非独立：把 $3^{x}+3^{-x}$ 记作 $y$，则 $y^{2}=9^{x}+2+9^{-x}$，所以 $9^{x}+9^{-x}=y^{2}-2$。整个方程就只剩 $y$。",
+   "hintEn": "The two kinds of terms are not independent: with $y=3^{x}+3^{-x}$, $y^{2}=9^{x}+2+9^{-x}$, hence $9^{x}+9^{-x}=y^{2}-2$, and the equation depends on $y$ alone.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $y=3^{x}+3^{-x}$，则 $9^{x}+9^{-x}=y^{2}-2$。方程化为 $3\\left(y^{2}-2\\right)-16y+26=0$，即 $3y^{2}-16y+20=0$。",
+     "textEn": "Put $y=3^{x}+3^{-x}$, so $9^{x}+9^{-x}=y^{2}-2$. The equation becomes $3(y^{2}-2)-16y+26=0$, i.e. $3y^{2}-16y+20=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$(3y-10)(y-2)=0\\Rightarrow y=\\dfrac{10}{3}$ 或 $y=2$。",
+     "textEn": "$(3y-10)(y-2)=0$, so $y=\\dfrac{10}{3}$ or $y=2$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "情形 $y=\\dfrac{10}{3}$：令 $t=3^{x}>0$，$t+\\dfrac1t=\\dfrac{10}{3}$，得 $3t^{2}-10t+3=0$，$t=3$ 或 $\\dfrac13$，故 $x=1$ 或 $x=-1$。",
+     "textEn": "Case $y=\\dfrac{10}{3}$: with $t=3^{x}>0$, $t+\\dfrac1t=\\dfrac{10}{3}$, giving $3t^{2}-10t+3=0$, $t=3$ or $\\dfrac13$, so $x=1$ or $x=-1$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "情形 $y=2$：$t+\\dfrac1t=2\\Rightarrow t^{2}-2t+1=0\\Rightarrow t=1$，故 $x=0$。",
+     "textEn": "Case $y=2$: $t^{2}-2t+1=0$ gives $t=1$, so $x=0$."
+    },
+    {
+     "label": "⑤",
+     "labelEn": "5",
+     "text": "解集 $x\\in\\{-1,0,1\\}$。验算 $x=0$：$3(1+1)-16(1+1)+26=6-32+26=0$ ✓。",
+     "textEn": "Solution set $x\\in\\{-1,0,1\\}$. Check $x=0$: $6-32+26=0$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在同一块右边还顺手推了 $27^{x}+27^{-x}=y^{3}-3y$：由 $\\left(3^{x}+3^{-x}\\right)^{3}=27^{x}+3\\cdot3^{x}+3\\cdot3^{-x}+27^{-x}=y^{3}$，即 $27^{x}+27^{-x}+3y=y^{3}$。这个「三次和 = $y^{3}-3y$」的递推与二次的 $y^{2}-2$ 是一对，遇到更高次直接套。",
+     "textEn": "The scan also derives $27^{x}+27^{-x}=y^{3}-3y$ from $left(3^{x}+3^{-x}\\right)^{3}=y^{3}$, since the cross terms contribute $3y$. This pairs with $y^{2}-2$ and generalises to higher powers."
+    }
+   ],
+   "files": [
+    "2025-09-10-p05-17.webp"
+   ]
+  },
+  {
+   "no": "k",
+   "date": "2025-09-10",
+   "page": 5,
+   "file": "2025-09-10-p05-17k.webp",
+   "nq": "notes/q/ch12/2025-09-10-p05-17k.webp",
+   "topicZh": "换元后一元二次，负根要舍",
+   "topicEn": "Substitute, solve the quadratic, reject the impossible root",
+   "zh": "解 $2\\left(4^{x}+4^{-x}\\right)-3\\left(2^{x}+2^{-x}\\right)=1$。",
+   "en": "Solve $2\\left(4^{x}+4^{-x}\\right)-3\\left(2^{x}+2^{-x}\\right)=1$.",
+   "hint": "与上一题同一套路：$y=2^{x}+2^{-x}$ 时 $4^{x}+4^{-x}=y^{2}-2$。解出 $y$ 后要记住 $y\\ge2$（因为 $t+\\frac1t\\ge2$），凡是小于 2 的 $y$ 一律无解。",
+   "hintEn": "Same pattern as the previous question: with $y=2^{x}+2^{-x}$, $4^{x}+4^{-x}=y^{2}-2$. Remember $y\\ge2$ since $t+\\frac1t\\ge2$, so any $y<2$ yields no solution.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $y=2^{x}+2^{-x}$，$4^{x}+4^{-x}=y^{2}-2$：$2\\left(y^{2}-2\\right)-3y=1$，即 $2y^{2}-3y-5=0$。",
+     "textEn": "Let $y=2^{x}+2^{-x}$ and $4^{x}+4^{-x}=y^{2}-2$: $2(y^{2}-2)-3y=1$, i.e. $2y^{2}-3y-5=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$(y+1)(2y-5)=0\\Rightarrow y=-1$ 或 $y=\\dfrac52$。因 $y\\ge2$，舍去 $y=-1$。",
+     "textEn": "$(y+1)(2y-5)=0$ gives $y=-1$ or $y=\\dfrac52$; since $y\\ge2$, discard $y=-1$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$y=\\dfrac52$：令 $t=2^{x}>0$，$t+\\dfrac1t=\\dfrac52\\Rightarrow 2t^{2}-5t+2=0\\Rightarrow t=2$ 或 $\\dfrac12$。",
+     "textEn": "For $y=\\dfrac52$: with $t=2^{x}>0$, $2t^{2}-5t+2=0$, so $t=2$ or $\\dfrac12$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$2^{x}=2\\Rightarrow x=1$；$2^{x}=\\dfrac12\\Rightarrow x=-1$。解集 $x=\\pm1$。",
+     "textEn": "$2^{x}=2$ gives $x=1$; $2^{x}=\\dfrac12$ gives $x=-1$. Solution set $x=\\pm1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在 $y=-1$ 旁标注「$2^{x}>0$」并写「No real roots」，这个理由写得比「$y\\ge2$」更细：$2^{x}+2^{-x}$ 恒正且最小值为 2，所以 $-1$ 与 $1$ 这类根都不可能。验算 $x=1$：$2(4+\\tfrac14)-3\\left(2+\\tfrac12\\right)=8.5-7.5=1$ ✓。",
+     "textEn": "The scan marks $2^{x}>0$ beside $y=-1$ and writes \"No real roots\" — a finer reason than $y\\ge2$: $2^{x}+2^{-x}$ is always at least 2, so roots like $-1$ or $1$ are impossible. Check $x=1$: $8.5-7.5=1$ ✓."
+    }
+   ],
+   "files": [
+    "2025-09-10-p05-17.webp"
+   ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-09-10",
+   "page": 6,
+   "file": "2025-09-10-p05-3_2.webp",
+   "nq": "notes/q/ch12/2025-09-10-p05-3_2.webp",
+   "topicZh": "$\\log_a(\\ )=0$ 即真数为 1",
+   "topicEn": "$\\log_a(\\ )=0$ means the argument equals 1",
+   "zh": "解方程式 $\\log_{a}\\dfrac{x^{2}-x+2}{x+1}=0$。",
+   "en": "Solve $\\log_{a}\\dfrac{x^{2}-x+2}{x+1}=0$.",
+   "hint": "任何底的对数等于 0，当且仅当真数为 1。于是化成 $\\dfrac{x^{2}-x+2}{x+1}=1$，交叉相乘得一完全平方。",
+   "hintEn": "A logarithm is 0 exactly when its argument is 1. So set $\\dfrac{x^{2}-x+2}{x+1}=1$ and cross-multiply to reach a perfect square.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\dfrac{x^{2}-x+2}{x+1}=a^{0}=1$，即 $x^{2}-x+2=x+1$。",
+     "textEn": "$\\dfrac{x^{2}-x+2}{x+1}=a^{0}=1$, i.e. $x^{2}-x+2=x+1$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$x^{2}-2x+1=0\\Rightarrow(x-1)^{2}=0\\Rightarrow x=1$。",
+     "textEn": "$x^{2}-2x+1=0$ gives $(x-1)^{2}=0$, so $x=1$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "检验：$x\\ne-1$（分母），且真数 $=\\dfrac{1-1+2}{2}=1>0$ ✓，故 $x=1$ 有效。",
+     "textEn": "Check: $x\\ne-1$ (denominator) and the argument $=\\dfrac{1-1+2}{2}=1>0$ ✓, so $x=1$ is valid."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧专门写了「总结 Checking」三条：$\\frac{1}{x+1}=0$ 无解、$\\sqrt{x-2}=0$、$\\log x+2=0$ ——提醒解完必须回代检验定义域。这一题恰好真数与分母都安全，但步骤不能省。",
+     "textEn": "The scan writes a \"Checking\" summary ($\\frac{1}{x+1}=0$ has no solution, $\\sqrt{x-2}=0$, $\\log x+2=0$) as a reminder to substitute back into the domain. Here both argument and denominator happen to be safe, yet the check must still be shown."
+    }
+   ]
   }
  ]
 }
