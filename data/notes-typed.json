@@ -22723,6 +22723,558 @@
      "textEn": "The margin first runs a toy inverse $y=2x-1\\Rightarrow x=\\frac{y+1}{2}$, then applies the same moves to the logistic function — a warm-up for the swap. The printed Ans, $a-\\frac1k\\ln\\frac{A-x}{x}$, matches."
     }
    ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-09-24",
+   "page": 1,
+   "file": "2025-09-24-p01-1_9.webp",
+   "nq": "notes/q/ch12/2025-09-24-p01-1_9.webp",
+   "topicZh": "齐次型：三项都是 $4^{x},5^{x}$ 的二次式",
+   "topicEn": "Homogeneous type: all three terms are quadratic in $4^{x},5^{x}$",
+   "zh": "解方程式 $4^{2x+1}+3\\cdot20^{x}-10\\cdot25^{x}=0$。",
+   "en": "Solve the equation $4^{2x+1}+3\\cdot20^{x}-10\\cdot25^{x}=0$.",
+   "hint": "三项都对得上 $4^{x}$ 与 $5^{x}$：$4^{2x+1}=4\\cdot(4^{x})^{2}$，$25^{x}=(5^{x})^{2}$，中间的 $20^{x}$ 正好是 $(4\\cdot5)^{x}=4^{x}\\cdot5^{x}$。于是把 $4^{x}$ 记成 $u$、$5^{x}$ 记成 $v$，整式化成齐二次式 $4u^{2}+3uv-10v^{2}=0$，它能分解成两个一次式，各自落到 $\\left(\\dfrac45\\right)^{x}$ 上。第二支右边会是负数，直接判无解。",
+   "hintEn": "Every term is built from $4^{x}$ and $5^{x}$: $4^{2x+1}=4\\cdot(4^{x})^{2}$, $25^{x}=(5^{x})^{2}$, and the middle one is $(4\\cdot5)^{x}=4^{x}\\cdot5^{x}$. Writing $u=4^{x}$, $v=5^{x}$ turns the equation into the homogeneous quadratic $4u^{2}+3uv-10v^{2}=0$, which factors into two linear factors, each giving an equation in $\\left(\\dfrac45\\right)^{x}$. The second branch ends with a negative right-hand side, so it has no solution.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $u=4^{x}$、$v=5^{x}$，则 $4^{2x+1}=4u^{2}$，$20^{x}=uv$，$25^{x}=v^{2}$，原式即为 $4u^{2}+3uv-10v^{2}=0$。",
+     "textEn": "Put $u=4^{x}$, $v=5^{x}$; then $4^{2x+1}=4u^{2}$, $20^{x}=uv$, $25^{x}=v^{2}$, so the equation becomes $4u^{2}+3uv-10v^{2}=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "十字相乘分解：$(4u-5v)(u+2v)=0$，得 $4u=5v$ 或 $u=-2v$。",
+     "textEn": "Factor by cross-multiplication: $(4u-5v)(u+2v)=0$, giving $4u=5v$ or $u=-2v$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "第一支：$4\\cdot4^{x}=5\\cdot5^{x}\\Rightarrow\\left(\\dfrac45\\right)^{x}=\\dfrac54=\\left(\\dfrac45\\right)^{-1}\\Rightarrow x=-1$。",
+     "textEn": "First branch: $4\\cdot4^{x}=5\\cdot5^{x}$ gives $\\left(\\dfrac45\\right)^{x}=\\dfrac54=\\left(\\dfrac45\\right)^{-1}$, so $x=-1$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "第二支：$4^{x}=-2\\cdot5^{x}\\Rightarrow\\left(\\dfrac45\\right)^{x}=-2$；指数函数恒为正，无解。故 $x=-1$。",
+     "textEn": "Second branch: $4^{x}=-2\\cdot5^{x}$ gives $\\left(\\dfrac45\\right)^{x}=-2$, impossible since an exponential is always positive. Hence $x=-1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "检验：$x=-1$ 时 $4^{-1}+3\\cdot20^{-1}-10\\cdot25^{-1}=0.25+0.15-0.4=0$ ✓。原稿把首项写成 $4\\cdot16^{x}$、末项写成 $5^{2x}$，与 $4u^{2}$、$v^{2}$ 是同一个写法。",
+     "textEn": "Check: at $x=-1$, $4^{-1}+3\\cdot20^{-1}-10\\cdot25^{-1}=0.25+0.15-0.4=0$ ✓. The manuscript writes $4\\cdot16^{x}$ and $5^{2x}$ for the outer terms, which is the same as $4u^{2}$ and $v^{2}$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-09-24",
+   "page": 1,
+   "file": "2025-09-24-p01-2_1.webp",
+   "nq": "notes/q/ch12/2025-09-24-p01-2_1.webp",
+   "topicZh": "齐次型：$12X^{2}-35XY+18Y^{2}=0$",
+   "topicEn": "Homogeneous type: $12X^{2}-35XY+18Y^{2}=0$",
+   "zh": "解方程式 $3\\left(4^{x+1}\\right)-35\\left(6^{x}\\right)+2\\left(9^{x+1}\\right)=0$。",
+   "en": "Solve the equation $3\\left(4^{x+1}\\right)-35\\left(6^{x}\\right)+2\\left(9^{x+1}\\right)=0$.",
+   "hint": "先把系数吸进底里：$3\\cdot4^{x+1}=12\\cdot4^{x}$，$2\\cdot9^{x+1}=18\\cdot9^{x}$，而 $6^{x}=2^{x}3^{x}$。于是令 $X=2^{x}$、$Y=3^{x}$，得到 $12X^{2}-35XY+18Y^{2}=0$。这题系数比上一题大，十字相乘要试几次：$12\\times18$ 拆成 $4\\times9$ 与 $3\\times2$ 时交叉项刚好凑出 $-35$。",
+   "hintEn": "First pull the coefficients into the powers: $3\\cdot4^{x+1}=12\\cdot4^{x}$, $2\\cdot9^{x+1}=18\\cdot9^{x}$, and $6^{x}=2^{x}3^{x}$. Then with $X=2^{x}$, $Y=3^{x}$ the equation is $12X^{2}-35XY+18Y^{2}=0$. The coefficients are larger than in the previous item, so the cross-multiplication takes a little searching: splitting $12\\times18$ as $4\\times9$ and $3\\times2$ makes the cross terms add up to $-35$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$3\\cdot4^{x+1}=12\\cdot4^{x}=12X^{2}$，$6^{x}=XY$，$2\\cdot9^{x+1}=18\\cdot9^{x}=18Y^{2}$，原式为 $12X^{2}-35XY+18Y^{2}=0$。",
+     "textEn": "$3\\cdot4^{x+1}=12\\cdot4^{x}=12X^{2}$, $6^{x}=XY$, $2\\cdot9^{x+1}=18\\cdot9^{x}=18Y^{2}$, so the equation is $12X^{2}-35XY+18Y^{2}=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "分解：$(4X-9Y)(3X-2Y)=0$，即 $4X=9Y$ 或 $3X=2Y$。",
+     "textEn": "Factor: $(4X-9Y)(3X-2Y)=0$, i.e. $4X=9Y$ or $3X=2Y$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "第一支：$4\\cdot2^{x}=9\\cdot3^{x}\\Rightarrow\\left(\\dfrac23\\right)^{x}=\\dfrac94=\\left(\\dfrac23\\right)^{-2}\\Rightarrow x=-2$。",
+     "textEn": "First branch: $4\\cdot2^{x}=9\\cdot3^{x}$ gives $\\left(\\dfrac23\\right)^{x}=\\dfrac94=\\left(\\dfrac23\\right)^{-2}$, so $x=-2$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "第二支：$3\\cdot2^{x}=2\\cdot3^{x}\\Rightarrow\\left(\\dfrac23\\right)^{x}=\\dfrac23\\Rightarrow x=1$。故 $x=-2$ 或 $1$。",
+     "textEn": "Second branch: $3\\cdot2^{x}=2\\cdot3^{x}$ gives $\\left(\\dfrac23\\right)^{x}=\\dfrac23$, so $x=1$. Hence $x=-2$ or $1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "检验：$x=-2$ 时 $12\\cdot\\dfrac1{16}-35\\cdot\\dfrac1{36}+18\\cdot\\dfrac1{81}=0.75-0.9722+0.2222=0$ ✓；$x=1$ 时 $48-210+162=0$ ✓。",
+     "textEn": "Check: at $x=-2$, $12\\cdot\\dfrac1{16}-35\\cdot\\dfrac1{36}+18\\cdot\\dfrac1{81}=0.75-0.9722+0.2222=0$ ✓; at $x=1$, $48-210+162=0$ ✓."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-09-24",
+   "page": 1,
+   "file": "2025-09-24-p01-2_2.webp",
+   "nq": "notes/q/ch12/2025-09-24-p01-2_2.webp",
+   "topicZh": "指数不等式：换元后解二次",
+   "topicEn": "Exponential inequality: substitute, then solve the quadratic",
+   "zh": "解不等式 $84\\left(3^{x}\\right)-243\\ge3^{2x}$。",
+   "en": "Solve the inequality $84\\left(3^{x}\\right)-243\\ge3^{2x}$.",
+   "hint": "把右边搬到左边，令 $y=3^{x}>0$，得 $y^{2}-84y+243\\le0$。$243=3^{5}$，两个根是 $3$ 和 $81$，都是 $3$ 的幂，所以 $y$ 的范围很容易落回 $x$：$3\\le3^{x}\\le81$。底 $3>1$，不等号方向不变。",
+   "hintEn": "Move the right side over, put $y=3^{x}>0$ and get $y^{2}-84y+243\\le0$. Since $243=3^{5}$, the two roots are $3$ and $81$, both powers of $3$, so the range of $y$ converts easily: $3\\le3^{x}\\le81$. The base $3>1$, so the inequality keeps its direction.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $y=3^{x}>0$：$y^{2}-84y+243\\le0$。",
+     "textEn": "Let $y=3^{x}>0$: $y^{2}-84y+243\\le0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$(y-3)(y-81)\\le0\\Rightarrow3\\le y\\le81$。",
+     "textEn": "$(y-3)(y-81)\\le0$ gives $3\\le y\\le81$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "代回：$3\\le3^{x}\\le3^{4}\\Rightarrow1\\le x\\le4$。",
+     "textEn": "Back-substitute: $3\\le3^{x}\\le3^{4}$, so $1\\le x\\le4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "因为 $y=3^{x}$ 递增，区间端点可以直接比对指数；若底小于 $1$，$y$ 的区间就要反过来写。检验：$x=1$ 时 $252-243=9=3^{2}$ 取等，$x=4$ 时 $6804-243=6561=3^{8}$ 取等，两端都在解内。",
+     "textEn": "Because $y=3^{x}$ is increasing, the endpoints can be matched exponent for exponent; with a base below $1$ the interval for $y$ would have to be reversed. Check: at $x=1$, $252-243=9=3^{2}$ (equality), at $x=4$, $6804-243=6561=3^{8}$ (equality), so both ends are included."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-09-24",
+   "page": 2,
+   "file": "2025-09-24-p02-2_3.webp",
+   "nq": "notes/q/ch12/2025-09-24-p02-2_3.webp",
+   "files": [
+    "2025-09-24-p02-2_3_2.webp"
+   ],
+   "topicZh": "底数带 $x$ 的幂方程：两种取对数法",
+   "topicEn": "Power equation with $x$ in the base: two ways of taking logs",
+   "zh": "解方程式 $x^{\\log x-1}=100$（$\\log$ 为常用对数）。",
+   "en": "Solve the equation $x^{\\log x-1}=100$ (with $\\log$ the common logarithm).",
+   "hint": "两边取对数都能把它压成二次方程，只是取的底不同。取常用对数最直接：$(\\log x-1)\\log x=\\log100=2$。取 $\\log_{x}$ 也行，但要先把 $\\log_{x}100$ 换成 $\\dfrac{1}{\\log_{100}x}=\\dfrac{2}{\\log x}$，否则得不到只含一个未知量的式子。原稿两页正好各写一种，答案相同。",
+   "hintEn": "Taking logarithms of both sides flattens this into a quadratic, and the choice of base is free. Common logarithms are the most direct: $(\\log x-1)\\log x=\\log100=2$. Taking $\\log_{x}$ also works, but $\\log_{x}100$ must first be rewritten as $\\dfrac{1}{\\log_{100}x}=\\dfrac{2}{\\log x}$, otherwise a second unknown stays in the equation. The two manuscript pages do exactly these two routes and reach the same answer.",
+   "sol": [
+    {
+     "label": "法一",
+     "labelEn": "Method 1",
+     "text": "两边取 $\\log$：$(\\log x-1)\\log x=2$。令 $y=\\log x$：$y^{2}-y-2=0\\Rightarrow(y-2)(y+1)=0\\Rightarrow y=2$ 或 $-1$。",
+     "textEn": "Take $\\log$ of both sides: $(\\log x-1)\\log x=2$. With $y=\\log x$: $y^{2}-y-2=0$, so $(y-2)(y+1)=0$ and $y=2$ or $-1$."
+    },
+    {
+     "label": "法二",
+     "labelEn": "Method 2",
+     "text": "两边取 $\\log_{x}$：$\\log x-1=\\log_{x}100=\\dfrac{1}{\\log_{100}x}=\\dfrac{2}{\\log x}$。令 $y=\\log x$：$y-1=\\dfrac2y\\Rightarrow y^{2}-y-2=0$，同解。",
+     "textEn": "Take $\\log_{x}$ of both sides: $\\log x-1=\\log_{x}100=\\dfrac{1}{\\log_{100}x}=\\dfrac{2}{\\log x}$. With $y=\\log x$: $y-1=\\dfrac2y$, i.e. $y^{2}-y-2=0$ — the same quadratic."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$y=2\\Rightarrow x=10^{2}=100$；$y=-1\\Rightarrow x=10^{-1}=\\dfrac1{10}$。两根都使 $x>0$，且 $\\log_{x}$ 要求 $x\\ne1$，两值都不是 $1$，故 $x=100$ 或 $\\dfrac1{10}$。",
+     "textEn": "$y=2$ gives $x=10^{2}=100$; $y=-1$ gives $x=10^{-1}=\\dfrac1{10}$. Both are positive, and neither equals $1$ (needed for $\\log_{x}$), so $x=100$ or $\\dfrac1{10}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "检验：$x=100$ 时 $\\log x=2$，$100^{2-1}=100$ ✓；$x=\\dfrac1{10}$ 时 $\\log x=-1$，$\\left(\\dfrac1{10}\\right)^{-2}=100$ ✓。法二的坑是把 $\\log_{x}100$ 当成 $\\dfrac{1}{\\log x}$——换底应是 $\\dfrac{\\log100}{\\log x}=\\dfrac{2}{\\log x}$，差一个因子 $2$。",
+     "textEn": "Check: for $x=100$, $\\log x=2$ and $100^{2-1}=100$ ✓; for $x=\\dfrac1{10}$, $\\log x=-1$ and $\\left(\\dfrac1{10}\\right)^{-2}=100$ ✓. The trap in Method 2 is writing $\\log_{x}100$ as $\\dfrac{1}{\\log x}$; the change of base gives $\\dfrac{\\log100}{\\log x}=\\dfrac{2}{\\log x}$, off by a factor of $2$."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-09-24",
+   "page": 2,
+   "file": "2025-09-24-p02-2_4.webp",
+   "nq": "notes/q/ch12/2025-09-24-p02-2_4.webp",
+   "topicZh": "换底化同底：$\\log_{8}x=\\frac13\\log_{2}x$",
+   "topicEn": "Same base via change of base: $\\log_{8}x=\\frac13\\log_{2}x$",
+   "zh": "解方程式 $\\log_{2}x+\\log_{8}x=2\\log_{2}x\\cdot\\log_{8}x$。",
+   "en": "Solve the equation $\\log_{2}x+\\log_{8}x=2\\log_{2}x\\cdot\\log_{8}x$.",
+   "hint": "式子里的 $8$ 是 $2^{3}$，所以 $\\log_{8}x=\\dfrac13\\log_{2}x$，全部化成 $\\log_{2}x$ 就只剩一个未知量。令 $y=\\log_{2}x$，方程变成 $y+\\dfrac y3=\\dfrac{2y^{2}}{3}$，是一个缺常数项的二次方程——**千万不要两边先约掉 $y$**，那样会丢掉 $y=0$ 这一支。",
+   "hintEn": "Since $8=2^{3}$, $\\log_{8}x=\\dfrac13\\log_{2}x$, so everything becomes $\\log_{2}x$ and only one unknown remains. With $y=\\log_{2}x$ the equation is $y+\\dfrac y3=\\dfrac{2y^{2}}{3}$, a quadratic with no constant term — **do not cancel $y$** from both sides, or the branch $y=0$ disappears.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{8}x=\\dfrac{\\log_{2}x}{\\log_{2}8}=\\dfrac13\\log_{2}x$。令 $y=\\log_{2}x$（$x>0$）：$y+\\dfrac y3=2y\\cdot\\dfrac y3$。",
+     "textEn": "$\\log_{8}x=\\dfrac{\\log_{2}x}{\\log_{2}8}=\\dfrac13\\log_{2}x$. Let $y=\\log_{2}x$ ($x>0$): $y+\\dfrac y3=2y\\cdot\\dfrac y3$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "两边乘 $3$：$4y=2y^{2}\\Rightarrow2y(y-2)=0\\Rightarrow y=0$ 或 $y=2$。",
+     "textEn": "Multiply by $3$: $4y=2y^{2}$, so $2y(y-2)=0$ and $y=0$ or $y=2$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$y=0\\Rightarrow\\log_{2}x=0\\Rightarrow x=1$；$y=2\\Rightarrow x=2^{2}=4$。故 $x=1$ 或 $4$。",
+     "textEn": "$y=0$ gives $\\log_{2}x=0$, i.e. $x=1$; $y=2$ gives $x=2^{2}=4$. Hence $x=1$ or $4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "检验：$x=1$ 时两边都是 $0$ ✓；$x=4$ 时左边 $2+\\dfrac23=\\dfrac83$，右边 $2\\cdot2\\cdot\\dfrac23=\\dfrac83$ ✓。原稿这一行写得很省，中间「$y+\\frac13y=\\frac23y^{2}$」是把 $\\log_8x$ 一次换到底的结果。",
+     "textEn": "Check: at $x=1$ both sides are $0$ ✓; at $x=4$ the left side is $2+\\dfrac23=\\dfrac83$ and the right side is $2\\cdot2\\cdot\\dfrac23=\\dfrac83$ ✓. The manuscript line $y+\\frac13y=\\frac23y^{2}$ is just $\\log_8 x$ converted once at the start."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-09-24",
+   "page": 3,
+   "file": "2025-09-24-p03-2_5.webp",
+   "nq": "notes/q/ch12/2025-09-24-p03-2_5.webp",
+   "files": [
+    "2025-09-24-p03-2_5_2.webp"
+   ],
+   "topicZh": "化同底后令 $y=3^{x/2}$",
+   "topicEn": "Same base, then put $y=3^{x/2}$",
+   "zh": "解方程式 $\\log_{3}\\left(3^{x}+8\\right)=\\dfrac x2+1+\\log_{3}2$。",
+   "en": "Solve the equation $\\log_{3}\\left(3^{x}+8\\right)=\\dfrac x2+1+\\log_{3}2$.",
+   "hint": "右边那个 $\\log_{3}2$ 是「多余的一块」，把它挪到左边合并，或者把 $1$ 写成 $\\log_{3}3$ 一起并进右边，两种整理都会得到 $\\log_{3}\\dfrac{3^{x}+8}{2}=\\dfrac x2+1$，再去掉对数得 $3^{x}+8=2\\cdot3^{\\frac x2+1}=6\\cdot3^{\\frac x2}$。此时 $3^{x}=\\left(3^{\\frac x2}\\right)^{2}$，令 $y=3^{\\frac x2}$ 就是普通二次方程。",
+   "hintEn": "The stray $\\log_{3}2$ on the right is the piece to deal with: either move it left and combine, or write $1=\\log_{3}3$ and merge everything on the right. Both tidies give $\\log_{3}\\dfrac{3^{x}+8}{2}=\\dfrac x2+1$, and dropping the logarithm gives $3^{x}+8=2\\cdot3^{\\frac x2+1}=6\\cdot3^{\\frac x2}$. Since $3^{x}=\\left(3^{\\frac x2}\\right)^{2}$, putting $y=3^{\\frac x2}$ leaves an ordinary quadratic.",
+   "sol": [
+    {
+     "label": "法一",
+     "labelEn": "Method 1",
+     "text": "移项：$\\log_{3}\\left(3^{x}+8\\right)-\\log_{3}2=\\dfrac x2+1\\Rightarrow\\log_{3}\\dfrac{3^{x}+8}{2}=\\dfrac x2+1$。",
+     "textEn": "Rearrange: $\\log_{3}\\left(3^{x}+8\\right)-\\log_{3}2=\\dfrac x2+1$, i.e. $\\log_{3}\\dfrac{3^{x}+8}{2}=\\dfrac x2+1$."
+    },
+    {
+     "label": "法二",
+     "labelEn": "Method 2",
+     "text": "右边合并：$\\dfrac x2+1+\\log_{3}2=\\log_{3}3^{\\frac x2+1}+\\log_{3}2=\\log_{3}\\left(2\\cdot3^{\\frac x2+1}\\right)$，两边同为 $\\log_{3}$ 的单调函数，故 $3^{x}+8=2\\cdot3^{\\frac x2+1}$。",
+     "textEn": "Merge the right side: $\\dfrac x2+1+\\log_{3}2=\\log_{3}3^{\\frac x2+1}+\\log_{3}2=\\log_{3}\\left(2\\cdot3^{\\frac x2+1}\\right)$; both sides are $\\log_{3}$ of something, hence $3^{x}+8=2\\cdot3^{\\frac x2+1}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$2\\cdot3^{\\frac x2+1}=2\\cdot3\\cdot3^{\\frac x2}=6\\cdot3^{\\frac x2}$。令 $y=3^{\\frac x2}>0$，则 $3^{x}=y^{2}$：$y^{2}+8=6y\\Rightarrow y^{2}-6y+8=0\\Rightarrow y=2$ 或 $4$。",
+     "textEn": "$2\\cdot3^{\\frac x2+1}=2\\cdot3\\cdot3^{\\frac x2}=6\\cdot3^{\\frac x2}$. Put $y=3^{\\frac x2}>0$, so $3^{x}=y^{2}$: $y^{2}+8=6y$, i.e. $y^{2}-6y+8=0$, giving $y=2$ or $4$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$3^{\\frac x2}=2\\Rightarrow\\dfrac x2=\\log_{3}2\\Rightarrow x=2\\log_{3}2$；$3^{\\frac x2}=4\\Rightarrow x=2\\log_{3}4$。",
+     "textEn": "$3^{\\frac x2}=2$ gives $\\dfrac x2=\\log_{3}2$, so $x=2\\log_{3}2$; $3^{\\frac x2}=4$ gives $x=2\\log_{3}4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "检验：$x=2\\log_{3}2$ 时 $3^{x}=4$、$3^{\\frac x2}=2$，左边 $\\log_{3}12$，右边 $\\log_{3}2+\\log_{3}3+\\log_{3}2=\\log_{3}12$ ✓；$x=2\\log_{3}4$ 时 $3^{x}=16$、$3^{\\frac x2}=4$，左边 $\\log_{3}24$，右边 $\\log_{3}4+\\log_{3}3+\\log_{3}2=\\log_{3}24$ ✓。原稿写「$x=\\log_{3}2^{2}$ 与 $\\log_{3}4$」，其实就是 $2\\log_{3}2$ 与 $2\\log_{3}4$；后者也等于 $4\\log_{3}2$。",
+     "textEn": "Check: at $x=2\\log_{3}2$, $3^{x}=4$ and $3^{\\frac x2}=2$, so the left side is $\\log_{3}12$ and the right side is $\\log_{3}2+\\log_{3}3+\\log_{3}2=\\log_{3}12$ ✓; at $x=2\\log_{3}4$, $3^{x}=16$ and $3^{\\frac x2}=4$, left $\\log_{3}24$, right $\\log_{3}4+\\log_{3}3+\\log_{3}2=\\log_{3}24$ ✓. The manuscript's “$x=\\log_{3}2^{2}$ and $\\log_{3}4$” are exactly $2\\log_{3}2$ and $2\\log_{3}4$; the second equals $4\\log_{3}2$."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-09-24",
+   "page": 3,
+   "file": "2025-09-24-p03-2_6.webp",
+   "nq": "notes/q/ch12/2025-09-24-p03-2_6.webp",
+   "topicZh": "四项同底：$\\frac14=4^{-1}$、$0.25=4^{-1}$",
+   "topicEn": "Four terms on one base: $\\frac14=4^{-1}$ and $0.25=4^{-1}$",
+   "zh": "解方程式 $\\log_{4}(3-x)+\\log_{\\frac14}(3+x)=\\log_{4}(1-x)+\\log_{0.25}(2x+1)$。",
+   "en": "Solve the equation $\\log_{4}(3-x)+\\log_{\\frac14}(3+x)=\\log_{4}(1-x)+\\log_{0.25}(2x+1)$.",
+   "hint": "底 $4$、$\\dfrac14$、$4$、$0.25$ 其实是两种：$\\dfrac14=0.25=4^{-1}$。把带 $\\dfrac14$ 的两项都翻成 $-\\log_{4}$，全式只剩 $\\log_{4}$，再用 $\\log A-\\log B=\\log\\dfrac AB$ 左右各压成一项，同底同值即可去掉对数，交叉相乘解二次。**从对数里出来以后必须把每个真数代回查 >0**，这题正是靠这一步删掉一根。",
+   "hintEn": "The bases $4$, $\\dfrac14$, $4$, $0.25$ are really only two: $\\dfrac14=0.25=4^{-1}$. Flip both $\\dfrac14$ terms into $-\\log_{4}$, so only $\\log_{4}$ remains; then compress each side with $\\log A-\\log B=\\log\\dfrac AB$. Equal logs of equal base mean equal arguments, so cross-multiply and solve the quadratic. **Every argument must be checked to be positive after the logarithms are dropped** — that is exactly what removes one root here.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{\\frac14}(3+x)=-\\log_{4}(3+x)$，$\\log_{0.25}(2x+1)=-\\log_{4}(2x+1)$，原式化为 $\\log_{4}(3-x)-\\log_{4}(3+x)=\\log_{4}(1-x)-\\log_{4}(2x+1)$。",
+     "textEn": "$\\log_{\\frac14}(3+x)=-\\log_{4}(3+x)$ and $\\log_{0.25}(2x+1)=-\\log_{4}(2x+1)$, so the equation becomes $\\log_{4}(3-x)-\\log_{4}(3+x)=\\log_{4}(1-x)-\\log_{4}(2x+1)$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "各边并成一项：$\\log_{4}\\dfrac{3-x}{3+x}=\\log_{4}\\dfrac{1-x}{2x+1}\\Rightarrow\\dfrac{3-x}{3+x}=\\dfrac{1-x}{2x+1}$。",
+     "textEn": "Combine each side: $\\log_{4}\\dfrac{3-x}{3+x}=\\log_{4}\\dfrac{1-x}{2x+1}$, hence $\\dfrac{3-x}{3+x}=\\dfrac{1-x}{2x+1}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "交叉相乘：$(3-x)(2x+1)=(1-x)(3+x)$，展开得 $-2x^{2}+5x+3=-x^{2}-2x+3$，即 $x^{2}-7x=0$，$x(x-7)=0$，$x=0$ 或 $7$。",
+     "textEn": "Cross-multiply: $(3-x)(2x+1)=(1-x)(3+x)$, that is $-2x^{2}+5x+3=-x^{2}-2x+3$, so $x^{2}-7x=0$ and $x(x-7)=0$, giving $x=0$ or $7$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "查真数：$x=7$ 时 $3-x=-4<0$，$\\log_{4}(3-x)$ 无意义，舍；$x=0$ 时四个真数为 $3,3,1,1$ 全为正。故 $x=0$。",
+     "textEn": "Check the arguments: at $x=7$, $3-x=-4<0$ and $\\log_{4}(3-x)$ is undefined, so discard it; at $x=0$ the four arguments are $3,3,1,1$, all positive. Hence $x=0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "检验：$x=0$ 时左边 $\\log_{4}3+\\log_{\\frac14}3=\\log_{4}3-\\log_{4}3=0$，右边 $\\log_{4}1+\\log_{0.25}1=0$ ✓。原卷这一题的下标印得含混（第一项像 $\\frac14$、第二项像 $4^{2}$），但原稿解题时是按 $\\log_{4}(3-x)$ 与 $\\log_{\\frac14}(3+x)$ 处理的，且只有这个读法能让 $x=0$ 代回成立，故本站按此认定。",
+     "textEn": "Check: at $x=0$ the left side is $\\log_{4}3+\\log_{\\frac14}3=\\log_{4}3-\\log_{4}3=0$ and the right side is $\\log_{4}1+\\log_{0.25}1=0$ ✓. The subscripts in the printed item are blurred (the first looks like $\\frac14$, the second like $4^{2}$), but the handwritten solution treats them as $\\log_{4}(3-x)$ and $\\log_{\\frac14}(3+x)$, and only that reading makes $x=0$ check out, so the card follows it."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-09-24",
+   "page": 4,
+   "file": "2025-09-24-p04-2_7.webp",
+   "nq": "notes/q/ch12/2025-09-24-p04-2_7.webp",
+   "topicZh": "根号套对数求定义域 $D_f$",
+   "topicEn": "Domain $D_f$ of a square root over a logarithm",
+   "zh": "已知 $f(x)=\\sqrt{\\log_{2}\\left(x^{2}+8x+8\\right)}$，求 $D_f$。",
+   "en": "Given $f(x)=\\sqrt{\\log_{2}\\left(x^{2}+8x+8\\right)}$, find $D_f$.",
+   "hint": "两层限制叠在一起：外层根号要求 $\\log_{2}(\\cdots)\\ge0$，内层对数要求真数 $>0$。前者用 $\\log_{2}t\\ge0\\Leftrightarrow t\\ge1$，正好把内层条件「包住」——因为 $t\\ge1$ 已经保证 $t>0$，所以真正起作用的是 $x^{2}+8x+8\\ge1$。但两个条件的临界点位置不同，要画在同一条数轴上取交集：$-7$ 与 $-1$ 是外侧的两个端点，$-4\\pm2\\sqrt2$ 落在里面。",
+   "hintEn": "Two restrictions stack up: the outer root needs $\\log_{2}(\\cdots)\\ge0$, the logarithm needs its argument $>0$. The first is $\\log_{2}t\\ge0\\Leftrightarrow t\\ge1$, which already implies $t>0$, so the condition that actually binds is $x^{2}+8x+8\\ge1$. The two conditions have different critical points, so put them on one number line and intersect: $-7$ and $-1$ are the outer endpoints, $-4\\pm2\\sqrt2$ lie inside them.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "根号条件：$\\log_{2}\\left(x^{2}+8x+8\\right)\\ge0\\Rightarrow x^{2}+8x+8\\ge1\\Rightarrow x^{2}+8x+7\\ge0\\Rightarrow(x+1)(x+7)\\ge0\\Rightarrow x\\le-7$ 或 $x\\ge-1$。",
+     "textEn": "Root condition: $\\log_{2}\\left(x^{2}+8x+8\\right)\\ge0$ gives $x^{2}+8x+8\\ge1$, i.e. $x^{2}+8x+7\\ge0$, so $(x+1)(x+7)\\ge0$ and $x\\le-7$ or $x\\ge-1$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "真数条件：$x^{2}+8x+8>0$，两根为 $\\dfrac{-8\\pm\\sqrt{32}}{2}=-4\\pm2\\sqrt2$，故 $x<-4-2\\sqrt2$ 或 $x>-4+2\\sqrt2$（约 $x<-6.83$ 或 $x>-1.17$）。",
+     "textEn": "Argument condition: $x^{2}+8x+8>0$ with roots $\\dfrac{-8\\pm\\sqrt{32}}{2}=-4\\pm2\\sqrt2$, so $x<-4-2\\sqrt2$ or $x>-4+2\\sqrt2$ (about $x<-6.83$ or $x>-1.17$)."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "取交集：因 $-7<-4-2\\sqrt2$ 且 $-1>-4+2\\sqrt2$，条件 ① 的区间完全落在条件 ② 内，故 $D_f=\\left\\{x\\,\\middle|\\,x\\le-7\\ \\text{或}\\ x\\ge-1,\\ x\\in R\\right\\}$。",
+     "textEn": "Intersect: since $-7<-4-2\\sqrt2$ and $-1>-4+2\\sqrt2$, condition ① lies wholly inside condition ②, so $D_f=\\left\\{x\\,\\middle|\\,x\\le-7\\ \\text{or}\\ x\\ge-1,\\ x\\in R\\right\\}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右上角还抄了三条换底/定义笔记：底与真数都要 $>0$、分母 $\\ne0$、$\\log_{a}b>0$ 当 $a>0,a\\ne1$。这题最容易漏的是条件 ②，虽然最后没影响答案，但写出来才能说明两个集合确实包含关系。",
+     "textEn": "The upper right corner of the page also records three conditions: base and argument both $>0$, denominator $\\ne0$, and $\\log_{a}b>0$ requires $a>0,a\\ne1$. The condition most often dropped here is ②; even though it does not change the answer, writing it is what justifies that ① sits inside ②."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-09-24",
+   "page": 4,
+   "file": "2025-09-24-p04-2_8.webp",
+   "nq": "notes/q/ch12/2025-09-24-p04-2_8.webp",
+   "topicZh": "求反函数：$y=(0.2)^{-x}+1$",
+   "topicEn": "Inverse function of $y=(0.2)^{-x}+1$",
+   "zh": "已知 $y=(0.2)^{-x}+1$，求 $f^{-1}$。",
+   "en": "Given $y=(0.2)^{-x}+1$, find $f^{-1}$.",
+   "hint": "反函数就是「把 $x$ 解出来、再把 $x,y$ 换名」。这里 $(0.2)^{-x}=\\left(\\dfrac15\\right)^{-x}=5^{x}$，所以其实 $y=5^{x}+1$，取 $\\log_{5}$ 就出来。原稿特意走 $\\log_{0.2}$ 再换底：$x=-\\log_{0.2}(y-1)=\\log_{5}(y-1)$，两条路殊途同归。别忘了写值域条件 $x>1$。",
+   "hintEn": "An inverse function means solving for $x$ and then swapping the names. Here $(0.2)^{-x}=\\left(\\dfrac15\\right)^{-x}=5^{x}$, so in fact $y=5^{x}+1$ and $\\log_{5}$ finishes it. The manuscript deliberately goes through $\\log_{0.2}$ and changes base: $x=-\\log_{0.2}(y-1)=\\log_{5}(y-1)$ — both routes agree. Do not forget the condition $x>1$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$y-1=(0.2)^{-x}$，两边取 $\\log_{0.2}$：$\\log_{0.2}(y-1)=-x\\Rightarrow x=-\\log_{0.2}(y-1)$。",
+     "textEn": "$y-1=(0.2)^{-x}$; take $\\log_{0.2}$ of both sides: $\\log_{0.2}(y-1)=-x$, so $x=-\\log_{0.2}(y-1)$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "换底：$-\\log_{0.2}u=\\log_{\\frac15^{-1}}u=\\log_{5}u$，故 $x=\\log_{5}(y-1)$。",
+     "textEn": "Change of base: $-\\log_{0.2}u=\\log_{5}u$ (since $0.2=5^{-1}$), so $x=\\log_{5}(y-1)$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "交换 $x,y$：$f^{-1}(x)=\\log_{5}(x-1)$，由真数 $>0$ 得 $x>1$。",
+     "textEn": "Swap $x$ and $y$: $f^{-1}(x)=\\log_{5}(x-1)$, with $x>1$ from the positive argument."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "另解（更直接）：$(0.2)^{-x}=\\left(\\dfrac15\\right)^{-x}=5^{x}$，故 $y=5^{x}+1\\Rightarrow5^{x}=y-1\\Rightarrow x=\\log_{5}(y-1)$，一步到位，不必绕换底。检验：$f(0)=2$，$f^{-1}(2)=\\log_{5}1=0$ ✓；$f(1)=6$，$f^{-1}(6)=\\log_{5}5=1$ ✓。",
+     "textEn": "Alternative (more direct): $(0.2)^{-x}=\\left(\\dfrac15\\right)^{-x}=5^{x}$, so $y=5^{x}+1$, $5^{x}=y-1$ and $x=\\log_{5}(y-1)$ in one step, with no change of base needed. Check: $f(0)=2$ and $f^{-1}(2)=\\log_{5}1=0$ ✓; $f(1)=6$ and $f^{-1}(6)=\\log_{5}5=1$ ✓."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-09-24",
+   "page": 4,
+   "file": "2025-09-24-p04-2_9.webp",
+   "nq": "notes/q/ch12/2025-09-24-p04-2_9.webp",
+   "topicZh": "定义域与值域：$f:x\\mapsto\\log(9-x^{2})$",
+   "topicEn": "Domain and range of $f:x\\mapsto\\log(9-x^{2})$",
+   "zh": "已知 $f:x\\mapsto\\log\\left(9-x^{2}\\right)$，求 $D_f$、$R_f$。",
+   "en": "Given $f:x\\mapsto\\log\\left(9-x^{2}\\right)$, find $D_f$ and $R_f$.",
+   "hint": "定义域只看真数 $9-x^{2}>0$。值域要看真数能取到哪些值：$x^{2}\\ge0$ 所以 $9-x^{2}\\le9$，又真数 $>0$，于是 $0<9-x^{2}\\le9$。常用对数 $\\log$ 在 $(0,9]$ 上递增，最大值 $\\log9$，而当真数趋近 $0^{+}$ 时对数趋向 $-\\infty$，所以值域是 $(-\\infty,\\log9]$——上端取得到、下端取不到。",
+   "hintEn": "The domain only needs the argument positive: $9-x^{2}>0$. For the range, ask what values the argument can take: $x^{2}\\ge0$ gives $9-x^{2}\\le9$, and the argument is positive, so $0<9-x^{2}\\le9$. On $(0,9]$ the common logarithm is increasing with maximum $\\log9$, while as the argument approaches $0^{+}$ the logarithm tends to $-\\infty$; the range is therefore $(-\\infty,\\log9]$ — top included, bottom not.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$9-x^{2}>0\\Rightarrow x^{2}-9<0\\Rightarrow(x+3)(x-3)<0\\Rightarrow-3<x<3$，故 $D_f=\\left\\{x\\,\\middle|\\,x\\in R,\\ -3<x<3\\right\\}$。",
+     "textEn": "$9-x^{2}>0$ gives $x^{2}-9<0$, i.e. $(x+3)(x-3)<0$, so $-3<x<3$ and $D_f=\\left\\{x\\,\\middle|\\,x\\in R,\\ -3<x<3\\right\\}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$x^{2}\\ge0\\Rightarrow-x^{2}\\le0\\Rightarrow0<9-x^{2}\\le9$。",
+     "textEn": "$x^{2}\\ge0$, so $-x^{2}\\le0$ and $0<9-x^{2}\\le9$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\log$ 在 $(0,+\\infty)$ 递增，故 $\\log\\left(9-x^{2}\\right)\\le\\log9$，且可趋近 $-\\infty$：$R_f=\\left\\{y\\,\\middle|\\,y\\in R,\\ y\\le\\log9\\right\\}$。",
+     "textEn": "As $\\log$ increases on $(0,+\\infty)$, $\\log\\left(9-x^{2}\\right)\\le\\log9$ and can approach $-\\infty$: $R_f=\\left\\{y\\,\\middle|\\,y\\in R,\\ y\\le\\log9\\right\\}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧画了 $y=\\log(9-x^{2})$ 的草图：中间隆起、两侧对称地掉向 $-\\infty$，并在 $x=\\pm3$ 处画虚竖线表示无定义，标注 $\\log9$ 与 $-\\infty$ 两个界限——这张图正是「上端取到、下端取不到」的直观依据。若题目改成 $\\log_{a}$ 且 $0<a<1$，值域要变成 $[\\log_{a}9,+\\infty)$。",
+     "textEn": "The sketch on the right is $y=\\log(9-x^{2})$: a hump in the middle falling to $-\\infty$ symmetrically, with dashed vertical lines at $x=\\pm3$ marking where it is undefined, and the two levels $\\log9$ and $-\\infty$ labelled — that picture is exactly why the top is attained and the bottom is not. If the base were $a$ with $0<a<1$, the range would become $[\\log_{a}9,+\\infty)$."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-09-24",
+   "page": 5,
+   "file": "2025-09-24-p05-3_1b.webp",
+   "nq": "notes/q/ch12/2025-09-24-p05-3_1b.webp",
+   "files": [
+    "2025-09-24-p05-3_1.webp"
+   ],
+   "topicZh": "底 $0<a<1$ 的对数不等式（含真数条件）",
+   "topicEn": "Logarithmic inequality with $0<a<1$ (arguments included)",
+   "zh": "解不等式 $\\log_{a}\\left(2x^{2}-8\\right)>\\log_{a}\\left(x^{2}-3x+2\\right)$，其中 $0<a<1$。",
+   "en": "Solve the inequality $\\log_{a}\\left(2x^{2}-8\\right)>\\log_{a}\\left(x^{2}-3x+2\\right)$, where $0<a<1$.",
+   "hint": "底 $a$ 在 $0$ 与 $1$ 之间，$\\log_{a}$ 是递减函数，所以去掉对数时**不等号要反过来**：$2x^{2}-8<x^{2}-3x+2$。但只做这一步是不够的——两个真数都必须为正，这是对数不等式最常丢的一步。真数条件给 $x<-2$ 或 $x>2$，与二次不等式的解取交集后，答案会明显缩小。",
+   "hintEn": "The base $a$ lies between $0$ and $1$, so $\\log_{a}$ is decreasing and **the inequality sign flips** when the logarithms are removed: $2x^{2}-8<x^{2}-3x+2$. That alone is not enough — both arguments must be positive, which is the step most often lost in logarithmic inequalities. The arguments give $x<-2$ or $x>2$, and intersecting with the quadratic solution shrinks the answer considerably.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "真数条件：$2x^{2}-8>0\\Rightarrow x<-2$ 或 $x>2$；$x^{2}-3x+2>0\\Rightarrow(x-1)(x-2)>0\\Rightarrow x<1$ 或 $x>2$。两者取交：$x<-2$ 或 $x>2$。",
+     "textEn": "Argument conditions: $2x^{2}-8>0$ gives $x<-2$ or $x>2$; $x^{2}-3x+2>0$ gives $(x-1)(x-2)>0$, i.e. $x<1$ or $x>2$. Intersecting: $x<-2$ or $x>2$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "因 $0<a<1$，$\\log_{a}$ 递减，故 $2x^{2}-8<x^{2}-3x+2\\Rightarrow x^{2}+3x-10<0\\Rightarrow(x+5)(x-2)<0\\Rightarrow-5<x<2$。",
+     "textEn": "Since $0<a<1$, $\\log_{a}$ is decreasing, so $2x^{2}-8<x^{2}-3x+2$, that is $x^{2}+3x-10<0$ and $(x+5)(x-2)<0$, giving $-5<x<2$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "与 ① 取交：$-5<x<-2$。",
+     "textEn": "Intersect with the argument condition above: $-5<x<-2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只做到 $x^{2}+3x-10<0$ 得 $-5<x<2$ 就收笔，漏了真数 $>0$ 这一步；正确答案是 $(-5,-2)$。本站按完整解法呈现，原稿那段照录在图上。这类题在考试里丢分极多，写完一定要回代检查两个真数。",
+     "textEn": "The manuscript stops at $x^{2}+3x-10<0$, i.e. $-5<x<2$, and omits the positivity of the arguments; the correct answer is $(-5,-2)$. The card gives the complete solution while the shorter handwritten version remains visible in the image. This is a very common place to lose marks, so always substitute back and check both arguments."
+    }
+   ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-09-24",
+   "page": 6,
+   "file": "2025-09-24-p06-3_2.webp",
+   "nq": "notes/q/ch12/2025-09-24-p06-3_2.webp",
+   "topicZh": "指数联立方程：化同底后线性",
+   "topicEn": "Simultaneous exponential equations: same base, then linear",
+   "zh": "解联立方程 $\\begin{cases}9^{x}-27^{y}=0\\\\ 4^{x}\\cdot8^{y}=\\dfrac1{16}\\end{cases}$。",
+   "en": "Solve the simultaneous equations $\\begin{cases}9^{x}-27^{y}=0\\\\ 4^{x}\\cdot8^{y}=\\dfrac1{16}\\end{cases}$.",
+   "hint": "两个方程都只有三个底 $3,2$ 的势力：$9=3^{2}$、$27=3^{3}$、$4=2^{2}$、$8=2^{3}$、$\\dfrac1{16}=2^{-4}$。全部化成同底后，方程就变成 $x,y$ 的一次方程——这是「指数方程线性化」的标准套路。第一式给 $2x=3y$，第二式给 $2x+3y=-4$，直接代入即可。",
+   "hintEn": "Both equations are built from the bases $3$ and $2$: $9=3^{2}$, $27=3^{3}$, $4=2^{2}$, $8=2^{3}$, $\\dfrac1{16}=2^{-4}$. Converting everything to a common base turns the system into linear equations in $x,y$ — the standard way to linearise exponential systems. The first gives $2x=3y$, the second gives $2x+3y=-4$, and substitution finishes it.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "第一式：$3^{2x}=3^{3y}\\Rightarrow2x=3y$。",
+     "textEn": "First equation: $3^{2x}=3^{3y}$, so $2x=3y$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "第二式：$2^{2x}\\cdot2^{3y}=2^{-4}\\Rightarrow2x+3y=-4$。",
+     "textEn": "Second equation: $2^{2x}\\cdot2^{3y}=2^{-4}$, so $2x+3y=-4$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "把 $2x=3y$ 代入：$3y+3y=-4\\Rightarrow y=-\\dfrac23$；再回代 $2x=3\\left(-\\dfrac23\\right)=-2\\Rightarrow x=-1$。",
+     "textEn": "Substitute $2x=3y$: $3y+3y=-4$, so $y=-\\dfrac23$; then $2x=3\\left(-\\dfrac23\\right)=-2$, so $x=-1$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "故 $\\begin{cases}x=-1\\\\ y=-\\dfrac23\\end{cases}$。",
+     "textEn": "Hence $\\begin{cases}x=-1\\\\ y=-\\dfrac23\\end{cases}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "检验：$9^{-1}=27^{-\\frac23}=\\dfrac19$ ✓；$4^{-1}\\cdot8^{-\\frac23}=\\dfrac14\\cdot\\dfrac14=\\dfrac1{16}$ ✓。",
+     "textEn": "Check: $9^{-1}=27^{-\\frac23}=\\dfrac19$ ✓; $4^{-1}\\cdot8^{-\\frac23}=\\dfrac14\\cdot\\dfrac14=\\dfrac1{16}$ ✓."
+    }
+   ]
+  },
+  {
+   "no": "3.3",
+   "date": "2025-09-24",
+   "page": 6,
+   "file": "2025-09-24-p06-3_3.webp",
+   "nq": "notes/q/ch12/2025-09-24-p06-3_3.webp",
+   "topicZh": "指数联立方程：换元 $a=3^{x},b=5^{y}$",
+   "topicEn": "Simultaneous exponential equations: put $a=3^{x},b=5^{y}$",
+   "zh": "解联立方程 $\\begin{cases}3^{x}-5^{y+1}=8\\\\ 3^{x-1}+5^{y+2}=8\\end{cases}$。",
+   "en": "Solve the simultaneous equations $\\begin{cases}3^{x}-5^{y+1}=8\\\\ 3^{x-1}+5^{y+2}=8\\end{cases}$.",
+   "hint": "两式都出现 $3^{x}$ 与 $5^{y}$ 的变形：$5^{y+1}=5\\cdot5^{y}$、$3^{x-1}=\\dfrac{3^{x}}{3}$、$5^{y+2}=25\\cdot5^{y}$。令 $a=3^{x}$、$b=5^{y}$ 后就是 $a,b$ 的二元一次方程组。系数 $5$ 与 $25$ 不成比例，所以要先把第二式乘以 $3$ 清掉分母，再两式相减消 $a$。",
+   "hintEn": "Both equations contain reshaped copies of $3^{x}$ and $5^{y}$: $5^{y+1}=5\\cdot5^{y}$, $3^{x-1}=\\dfrac{3^{x}}{3}$, $5^{y+2}=25\\cdot5^{y}$. With $a=3^{x}$ and $b=5^{y}$ this becomes a linear system in $a,b$. The coefficients $5$ and $25$ are not proportional, so first multiply the second equation by $3$ to clear the denominator, then subtract to eliminate $a$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "整理：$3^{x}-5\\cdot5^{y}=8$ 记为 ①；$\\dfrac{3^{x}}{3}+25\\cdot5^{y}=8$ 记为 ②。令 $a=3^{x}$、$b=5^{y}$：① 为 $a-5b=8$，② 为 $\\dfrac a3+25b=8$。",
+     "textEn": "Rewrite: $3^{x}-5\\cdot5^{y}=8$ is ① and $\\dfrac{3^{x}}{3}+25\\cdot5^{y}=8$ is ②. Put $a=3^{x}$, $b=5^{y}$: ① is $a-5b=8$, ② is $\\dfrac a3+25b=8$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "② $\\times3$：$a+75b=24$，记为 ③。",
+     "textEn": "Multiply ② by $3$: $a+75b=24$, call it ③."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "③ $-$ ①：$80b=16\\Rightarrow b=\\dfrac15$，即 $5^{y}=\\dfrac15\\Rightarrow y=-1$。",
+     "textEn": "③ $-$ ①: $80b=16$, so $b=\\dfrac15$, i.e. $5^{y}=\\dfrac15$ and $y=-1$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "回代 ①：$a-5\\cdot\\dfrac15=8\\Rightarrow a=9\\Rightarrow3^{x}=9\\Rightarrow x=2$。故 $\\begin{cases}x=2\\\\ y=-1\\end{cases}$。",
+     "textEn": "Back into ①: $a-5\\cdot\\dfrac15=8$, so $a=9$, $3^{x}=9$ and $x=2$. Hence $\\begin{cases}x=2\\\\ y=-1\\end{cases}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "检验：$9-5^{0}=8$ ✓；$3^{1}+5^{1}=3+5=8$ ✓。原稿写「③ − ①」，其实是 ③ 与 ① 相减消掉 $a$；注意原稿把 ③ 写成 $a+75b=24$ 时 ① 的右端 $8$ 也要跟着乘 $3$——这一步漏乘是这类题最常见的错。",
+     "textEn": "Check: $9-5^{0}=8$ ✓; $3^{1}+5^{1}=3+5=8$ ✓. The manuscript writes ③ $-$ ①, subtracting to eliminate $a$; note that when ② is multiplied by $3$ the right-hand side $8$ must be tripled as well — forgetting that is the usual slip in this type."
+    }
+   ]
   }
  ]
 }
