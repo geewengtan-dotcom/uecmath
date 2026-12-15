@@ -1031,7 +1031,7 @@ const mixCropHtml = () => {
         })
         .join("");
       return `<div class="notefile">
-      <div class="nfhd"><b>${esc(date)}</b><span class="nft" data-zh="跨章选择题综合卷" data-en="Cross-chapter MCQ paper">跨章选择题综合卷</span><span class="nfc">${arr.length} <span data-zh="题" data-en="questions">题</span> · ${pages} <span data-zh="页" data-en="pages">页</span></span></div>
+      <div class="nfhd"><b>${esc(date)}</b><span class="nft" data-zh="跨章综合卷" data-en="Cross-chapter paper">跨章综合卷</span><span class="nfc">${arr.length} <span data-zh="题" data-en="questions">题</span> · ${pages} <span data-zh="页" data-en="pages">页</span></span></div>
       <div class="nqgrid">${cards}</div>
     </div>`;
     })
