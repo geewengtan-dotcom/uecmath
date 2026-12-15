@@ -18384,6 +18384,579 @@
     }
    ],
    "ans": "D"
+  },
+  {
+   "no": "2.4",
+   "date": "2025-08-27",
+   "page": 1,
+   "file": "2025-08-27-p01-2_1_2_4.webp",
+   "nq": "notes/q/ch10/2025-08-27-p01-2_1_2_4.webp",
+   "topicZh": "三项成积的展开：求角",
+   "topicEn": "An angle from a product of three sums",
+   "zh": "在 $\\triangle ABC$ 中，$(a+b+c)(b+c-a)=(\\sqrt2+2)bc$，求 $\\angle A$。",
+   "en": "In $\\triangle ABC$, $(a+b+c)(b+c-a)=(\\sqrt2+2)bc$. Find $\\angle A$.",
+   "hint": "把后面两个括号先配对：$(b+c+a)(b+c-a)=(b+c)^2-a^2$。展开后与右端 $(\\sqrt2+2)bc$ 合并同类项，就能凑出 $b^2+c^2-a^2$。",
+   "hintEn": "Pair the last two brackets first: $(b+c+a)(b+c-a)=(b+c)^2-a^2$. Expanding and combining with $(\\sqrt2+2)bc$ produces exactly $b^2+c^2-a^2$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$(b+c)^2-a^2=(\\sqrt2+2)bc$，即 $b^2+2bc+c^2-a^2=\\sqrt2 bc+2bc$。",
+     "textEn": "$(b+c)^2-a^2=(\\sqrt2+2)bc$, i.e. $b^2+2bc+c^2-a^2=\\sqrt2 bc+2bc$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "两边减去 $2bc$：$b^2+c^2-a^2=\\sqrt2 bc$。",
+     "textEn": "Subtract $2bc$ from both sides: $b^2+c^2-a^2=\\sqrt2 bc$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{\\sqrt2 bc}{2bc}=\\frac{\\sqrt2}{2}$，故 $A=45^\\circ$。",
+     "textEn": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{\\sqrt2 bc}{2bc}=\\frac{\\sqrt2}{2}$, so $A=45^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "同一张切图的上面还印着 2.1「$(a+b+c)(a+b-c)=3ab$，求 $\\angle C$」，那题与 2025-08-20 的 2.1 是同一道（答案 $C=60^\\circ$），此处不重复建卡。两题只差括号里换了哪一条边：配 $a+b$ 得 $\\angle C$，配 $b+c$ 得 $\\angle A$——规律是「被减掉的那条边的对角」。",
+     "textEn": "The same crop also carries question 2.1, \"$(a+b+c)(a+b-c)=3ab$, find $\\angle C$\", identical to question 2.1 of 2025-08-20 (answer $C=60^\\circ$), so it is not carded twice. The only difference is which side is subtracted: pairing $a+b$ produces $\\angle C$, pairing $b+c$ produces $\\angle A$ — the angle opposite the subtracted side."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-08-27",
+   "page": 1,
+   "file": "2025-08-27-p01-2_9.webp",
+   "nq": "notes/q/ch10/2025-08-27-p01-2_9.webp",
+   "topicZh": "对角互补的四边形：用两条余弦定理求角",
+   "topicEn": "A quadrilateral with supplementary opposite angles",
+   "zh": "如图，四边形 $ABCD$ 中 $AB=5$ cm，$BC=8$ cm，$CD=7$ cm，$AD=5$ cm，$\\angle ADC=\\alpha$，$\\angle ABC=\\beta$，且 $\\alpha+\\beta=180^\\circ$，求 $\\alpha$。",
+   "en": "As shown, in quadrilateral $ABCD$, $AB=5$ cm, $BC=8$ cm, $CD=7$ cm, $AD=5$ cm, with $\\angle ADC=\\alpha$, $\\angle ABC=\\beta$ and $\\alpha+\\beta=180^\\circ$. Find $\\alpha$.",
+   "hint": "同一条对角线 $AC$ 在两个三角形里各写一次余弦定理，左边相等；再用 $\\alpha+\\beta=180^\\circ$ 把 $\\cos\\beta$ 换成 $-\\cos\\alpha$，方程里就只剩一个未知数。",
+   "hintEn": "Write the cosine rule for the shared diagonal $AC$ once in each triangle and equate the two expressions; then use $\\alpha+\\beta=180^\\circ$ to replace $\\cos\\beta$ by $-\\cos\\alpha$, leaving a single unknown.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\triangle ADC$：$AC^2=5^2+7^2-2(5)(7)\\cos\\alpha=74-70\\cos\\alpha$。",
+     "textEn": "In $\\triangle ADC$: $AC^2=5^2+7^2-2(5)(7)\\cos\\alpha=74-70\\cos\\alpha$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\triangle ABC$：$AC^2=5^2+8^2-2(5)(8)\\cos\\beta=89-80\\cos\\beta$。因 $\\beta=180^\\circ-\\alpha$，$\\cos\\beta=-\\cos\\alpha$，故 $AC^2=89+80\\cos\\alpha$。",
+     "textEn": "In $\\triangle ABC$: $AC^2=5^2+8^2-2(5)(8)\\cos\\beta=89-80\\cos\\beta$. Since $\\beta=180^\\circ-\\alpha$, $\\cos\\beta=-\\cos\\alpha$, so $AC^2=89+80\\cos\\alpha$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "令两式相等：$74-70\\cos\\alpha=89+80\\cos\\alpha$，得 $-15=150\\cos\\alpha$，$\\cos\\alpha=-\\frac{1}{10}$。",
+     "textEn": "Equating: $74-70\\cos\\alpha=89+80\\cos\\alpha$, so $-15=150\\cos\\alpha$ and $\\cos\\alpha=-\\frac{1}{10}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\alpha=\\cos^{-1}(-0.1)=95.74^\\circ$，于是 $\\beta=84.26^\\circ$。",
+     "textEn": "$\\alpha=\\cos^{-1}(-0.1)=95.74^\\circ$, hence $\\beta=84.26^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\alpha+\\beta=180^\\circ$ 就是「对角互补」，等价于 $ABCD$ 内接于圆——这也解释了为什么 $\\cos\\beta$ 恰好是 $\\cos\\alpha$ 的相反数。$\\alpha$ 略大于 $90^\\circ$，所以 $\\cos$ 是小负数，答案在 $96^\\circ$ 附近是合理的。",
+     "textEn": "The condition $\\alpha+\\beta=180^\\circ$ is exactly \"opposite angles supplementary\", equivalent to $ABCD$ being cyclic — which is why $\\cos\\beta$ is the negative of $\\cos\\alpha$. The angle comes out just above $90^\\circ$, so a small negative cosine and an answer near $96^\\circ$ are both reasonable."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-08-27",
+   "page": 1,
+   "file": "2025-08-27-p01-3_1.webp",
+   "nq": "notes/q/ch10/2025-08-27-p01-3_1.webp",
+   "topicZh": "分式等式化简求角",
+   "topicEn": "An angle from a fractional identity",
+   "zh": "在 $\\triangle ABC$ 中，$\\dfrac{1}{a+b}+\\dfrac{1}{a+c}=\\dfrac{3}{a+b+c}$，求 $\\angle C$ 的值。",
+   "en": "In $\\triangle ABC$, $\\dfrac{1}{a+b}+\\dfrac{1}{a+c}=\\dfrac{3}{a+b+c}$. Find the value of $\\angle C$.",
+   "hint": "左边先通分，再交叉相乘去分母，得到一条整式；展开后把 $ab$、$ac$、$bc$ 的同类项合并，剩下的形状正好是余弦定理的分子。",
+   "hintEn": "Combine the left side over one denominator, cross-multiply to clear fractions, then expand and collect like terms in $ab$, $ac$, $bc$; what survives has the shape of a cosine-rule numerator.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "左边通分：$\\frac{1}{a+b}+\\frac{1}{a+c}=\\frac{(a+c)+(a+b)}{(a+b)(a+c)}=\\frac{2a+b+c}{(a+b)(a+c)}$。",
+     "textEn": "Combine: $\\frac{1}{a+b}+\\frac{1}{a+c}=\\frac{(a+c)+(a+b)}{(a+b)(a+c)}=\\frac{2a+b+c}{(a+b)(a+c)}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "交叉相乘：$(2a+b+c)(a+b+c)=3(a+b)(a+c)$。左边展开得 $2a^2+3ab+3ac+b^2+2bc+c^2$，右边得 $3a^2+3ab+3ac+3bc$。",
+     "textEn": "Cross-multiply: $(2a+b+c)(a+b+c)=3(a+b)(a+c)$. The left expands to $2a^2+3ab+3ac+b^2+2bc+c^2$ and the right to $3a^2+3ab+3ac+3bc$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "两边消去 $3ab+3ac$ 并整理：$b^2+c^2-bc=a^2$。",
+     "textEn": "Cancel $3ab+3ac$ and rearrange: $b^2+c^2-bc=a^2$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{bc}{2bc}=\\frac12$，故 $\\angle A=60^\\circ$。",
+     "textEn": "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{bc}{2bc}=\\frac12$, so $\\angle A=60^\\circ$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "按题面算出的是固定的 $\\angle A=60^\\circ$；原式把 $b$、$c$ 互换后完全不变，所以 $\\angle C$ 并不唯一（例如 $a=1,b=1,c=1$ 得 $C=60^\\circ$，$a=\\sqrt3,b=1,c=2$ 得 $C=90^\\circ$，两者都满足条件）。题干写「求 $\\angle C$」应是笔误，常见版本作「求 $\\angle A$」，答案 $60^\\circ$。",
+     "textEn": "What the identity fixes is $\\angle A=60^\\circ$; the equation is unchanged when $b$ and $c$ are swapped, so $\\angle C$ is not determined (with $a=1,b=1,c=1$ one gets $C=60^\\circ$, while $a=\\sqrt3,b=1,c=2$ gives $C=90^\\circ$, and both satisfy the condition). The printed \"$\\angle C$\" is presumably a slip for \"$\\angle A$\"; the answer is $60^\\circ$."
+    }
+   ]
+  },
+  {
+   "no": "3.3",
+   "date": "2025-08-27",
+   "page": 1,
+   "file": "2025-08-27-p01-3_3.webp",
+   "nq": "notes/q/ch10/2025-08-27-p01-3_3.webp",
+   "topicZh": "证明中线定理",
+   "topicEn": "Proving the median (Apollonius) theorem",
+   "zh": "在 $\\triangle ABC$ 中，$M$ 是边 $BC$ 的中点，$AM=m$。证明 $2(b^2+c^2)=a^2+4m^2$。",
+   "en": "In $\\triangle ABC$, $M$ is the midpoint of $BC$ and $AM=m$. Prove that $2(b^2+c^2)=a^2+4m^2$.",
+   "hint": "把中线两侧的两个小三角形各写一次余弦定理；$\\angle AMB$ 与 $\\angle AMC$ 互补，其余弦互为相反数，于是两式相加时那一项正好抵消。",
+   "hintEn": "Write the cosine rule in each of the two small triangles. The angles $\\angle AMB$ and $\\angle AMC$ are supplementary, so their cosines are opposites and that term cancels when the two equations are added.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$BM=MC=\\frac{a}{2}$。在 $\\triangle ABM$ 中：$c^2=m^2+\\left(\\frac a2\\right)^2-2m\\cdot\\frac a2\\cos\\angle AMB$。",
+     "textEn": "$BM=MC=\\frac{a}{2}$. In $\\triangle ABM$: $c^2=m^2+\\left(\\frac a2\\right)^2-2m\\cdot\\frac a2\\cos\\angle AMB$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "在 $\\triangle ACM$ 中：$b^2=m^2+\\left(\\frac a2\\right)^2-2m\\cdot\\frac a2\\cos\\angle AMC$。因两角互补，$\\cos\\angle AMC=-\\cos\\angle AMB$。",
+     "textEn": "In $\\triangle ACM$: $b^2=m^2+\\left(\\frac a2\\right)^2-2m\\cdot\\frac a2\\cos\\angle AMC$. The angles are supplementary, so $\\cos\\angle AMC=-\\cos\\angle AMB$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "两式相加，含 $\\cos$ 的两项一正一负抵消：$b^2+c^2=2m^2+\\frac{a^2}{2}$。",
+     "textEn": "Adding, the two cosine terms cancel: $b^2+c^2=2m^2+\\frac{a^2}{2}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "两边乘 2：$2(b^2+c^2)=4m^2+a^2$。证毕。",
+     "textEn": "Multiply by 2: $2(b^2+c^2)=4m^2+a^2$. QED."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这就是「中线定理」（阿波罗尼斯定理）：$AB^2+AC^2=2(AM^2+BM^2)$。原稿是把两个 $\\cos$ 写成同一个记号再令两式相等，本质相同；记住它可以直接反推中线长 $m=\\frac12\\sqrt{2b^2+2c^2-a^2}$。",
+     "textEn": "This is the median (Apollonius) theorem: $AB^2+AC^2=2(AM^2+BM^2)$. The scan writes both cosines with one symbol and equates the two expressions — the same argument. Handy form: $m=\\frac12\\sqrt{2b^2+2c^2-a^2}$."
+    }
+   ]
+  },
+  {
+   "no": "3.4",
+   "date": "2025-08-27",
+   "page": 1,
+   "file": "2025-08-27-p01-3_4.webp",
+   "nq": "notes/q/ch10/2025-08-27-p01-3_4.webp",
+   "topicZh": "四点共线：由两段视线求总长",
+   "topicEn": "Four collinear points: a total length from two sight lines",
+   "zh": "如图，$AB=BC=CD$，$\\angle BPC=90^\\circ$，$AP=8$ cm，$PD=6$ cm，求 $AD$ 的长。",
+   "en": "As shown, $AB=BC=CD$, $\\angle BPC=90^\\circ$, $AP=8$ cm and $PD=6$ cm. Find $AD$.",
+   "hint": "设每段为 $x$，把 $A$、$B$、$C$、$D$ 的坐标写成 $-x$、$0$、$x$、$2x$，$P=(u,v)$。$\\angle BPC=90^\\circ$ 给一条关系，$AP$、$PD$ 各给一条，三条式子联立即可解出 $x$。",
+   "hintEn": "Let each segment be $x$ and place $A$, $B$, $C$, $D$ at $-x$, $0$, $x$, $2x$ with $P=(u,v)$. The right angle at $P$ gives one relation and $AP$, $PD$ give two more; the three together determine $x$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\angle BPC=90^\\circ$ 即 $\\overrightarrow{PB}\\cdot\\overrightarrow{PC}=0$：$(-u)(x-u)+v^2=0$，故 $v^2=ux-u^2$。",
+     "textEn": "The right angle at $P$ means $\\overrightarrow{PB}\\cdot\\overrightarrow{PC}=0$: $(-u)(x-u)+v^2=0$, so $v^2=ux-u^2$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$AP^2=(u+x)^2+v^2=64$，$PD^2=(u-2x)^2+v^2=36$。两式相减：$(u+x)^2-(u-2x)^2=28$，即 $6ux-3x^2=28$。",
+     "textEn": "$AP^2=(u+x)^2+v^2=64$ and $PD^2=(u-2x)^2+v^2=36$. Subtracting: $(u+x)^2-(u-2x)^2=28$, i.e. $6ux-3x^2=28$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "把 $v^2=ux-u^2$ 代回 $PD^2$：$u^2-4ux+4x^2+ux-u^2=36$，得 $4x^2-3ux=36$，即 $3ux=4x^2-36$。",
+     "textEn": "Substituting $v^2=ux-u^2$ into $PD^2$: $u^2-4ux+4x^2+ux-u^2=36$, so $4x^2-3ux=36$, i.e. $3ux=4x^2-36$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "代入 $6ux-3x^2=28$：$2(4x^2-36)-3x^2=28$，即 $5x^2=100$，$x=2\\sqrt5$。故 $AD=3x=6\\sqrt5\\approx13.42$ cm。",
+     "textEn": "Substituting into $6ux-3x^2=28$: $2(4x^2-36)-3x^2=28$, i.e. $5x^2=100$ and $x=2\\sqrt5$. Hence $AD=3x=6\\sqrt5\\approx13.42$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿列了两条 $\\cos A$ 的等式再相减（用的是 $\\angle PAB$ 与 $\\angle PDC$ 的余弦），与这里的坐标法等价，都归结为 $5x^2=100$。要点是 $AD$ 由三段等长拼成，求出 $x$ 后别忘了乘 3。",
+     "textEn": "The scan writes two cosine expressions and subtracts them (using $\\angle PAB$ and $\\angle PDC$), which is equivalent to the coordinate approach here and again reduces to $5x^2=100$. The point is that $AD$ consists of three equal parts — do not forget the factor 3."
+    }
+   ]
+  },
+  {
+   "no": "3.5",
+   "date": "2025-08-27",
+   "page": 2,
+   "file": "2025-08-27-p02-3_5.webp",
+   "nq": "notes/q/ch10/2025-08-27-p02-3_5.webp",
+   "topicZh": "韦达定理配合余弦定理",
+   "topicEn": "Vieta plus the cosine rule",
+   "zh": "在 $\\triangle ABC$ 中，$\\angle A=60^\\circ$，$b$ 与 $c$ 是方程 $x^2-7x+11=0$ 的两个实根，求 $a$ 的值。",
+   "en": "In $\\triangle ABC$, $\\angle A=60^\\circ$ and $b$, $c$ are the two real roots of $x^2-7x+11=0$. Find $a$.",
+   "hint": "不必真的解出 $b$、$c$：韦达定理给 $b+c=7$、$bc=11$，而余弦定理里出现的正好是 $b^2+c^2$ 与 $bc$，用 $(b+c)^2-2bc$ 就能整体代入。",
+   "hintEn": "There is no need to solve for $b$ and $c$ individually: Vieta gives $b+c=7$ and $bc=11$, while the cosine rule needs only $b^2+c^2$ and $bc$ — and $b^2+c^2=(b+c)^2-2bc$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "由韦达定理：$b+c=7$，$bc=11$。",
+     "textEn": "By Vieta: $b+c=7$ and $bc=11$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$b^2+c^2=(b+c)^2-2bc=49-22=27$。",
+     "textEn": "$b^2+c^2=(b+c)^2-2bc=49-22=27$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$a^2=b^2+c^2-2bc\\cos60^\\circ=27-2(11)\\left(\\frac12\\right)=27-11=16$，故 $a=4$。",
+     "textEn": "$a^2=b^2+c^2-2bc\\cos60^\\circ=27-2(11)\\left(\\frac12\\right)=27-11=16$, so $a=4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿左侧另起一列写了 $b+c=-\\frac{-7}{1}=7$、$bc=\\frac{11}{1}=11$ 与 $b^2+c^2=(b+c)^2-2bc$，正是同一套。$x^2-7x+11=0$ 的两根是 $\\frac{7\\pm\\sqrt5}{2}$（约 4.62 与 2.38），代回去验算也满足 $a=4$。",
+     "textEn": "The scan's side column $b+c=-\\frac{-7}{1}=7$, $bc=11$ and $b^2+c^2=(b+c)^2-2bc$ is the same routine. The roots are $\\frac{7\\pm\\sqrt5}{2}$ (about 4.62 and 2.38), and substituting them confirms $a=4$."
+    }
+   ]
+  },
+  {
+   "no": "3.8",
+   "date": "2025-08-27",
+   "page": 3,
+   "file": "2025-08-27-p03-3_8.webp",
+   "nq": "notes/q/ch10/2025-08-27-p03-3_8.webp",
+   "topicZh": "证明：由面积拆分得到的分式恒等式",
+   "topicEn": "Proof: a fractional identity from splitting an area",
+   "zh": "如图，$O$ 为公共端点，$OA=a$，$OB=b$，$OC=c$，且 $\\angle AOC=\\angle COB=\\theta$。证明 $\\dfrac{1}{a}+\\dfrac{1}{b}=\\dfrac{2\\cos\\theta}{c}$。",
+   "en": "As shown, $OA=a$, $OB=b$, $OC=c$ from a common point $O$, with $\\angle AOC=\\angle COB=\\theta$. Prove that $\\dfrac{1}{a}+\\dfrac{1}{b}=\\dfrac{2\\cos\\theta}{c}$.",
+   "hint": "面积是可加的：$\\triangle AOB$ 被 $OC$ 切成两块，于是 $S_{\\triangle AOB}=S_{\\triangle AOC}+S_{\\triangle BOC}$。三块都用 $\\frac12$ 两边乘夹角正弦写出来，$\\sin2\\theta=2\\sin\\theta\\cos\\theta$ 一化简就得到目标式。",
+   "hintEn": "Areas add: $OC$ splits $\\triangle AOB$ into two pieces, so $S_{\\triangle AOB}=S_{\\triangle AOC}+S_{\\triangle BOC}$. Write all three with $\\frac12\\times$ two sides $\\times$ sine of the included angle; the identity $\\sin2\\theta=2\\sin\\theta\\cos\\theta$ finishes it.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$S_{\\triangle AOB}=S_{\\triangle AOC}+S_{\\triangle BOC}$，即 $\\frac12 ab\\sin2\\theta=\\frac12 ac\\sin\\theta+\\frac12 bc\\sin\\theta$。",
+     "textEn": "$S_{\\triangle AOB}=S_{\\triangle AOC}+S_{\\triangle BOC}$, i.e. $\\frac12 ab\\sin2\\theta=\\frac12 ac\\sin\\theta+\\frac12 bc\\sin\\theta$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "两边乘 2：$ab\\sin2\\theta=c\\sin\\theta(a+b)$；用 $\\sin2\\theta=2\\sin\\theta\\cos\\theta$ 得 $2ab\\sin\\theta\\cos\\theta=c\\sin\\theta(a+b)$。",
+     "textEn": "Multiply by 2: $ab\\sin2\\theta=c\\sin\\theta(a+b)$; using $\\sin2\\theta=2\\sin\\theta\\cos\\theta$, $2ab\\sin\\theta\\cos\\theta=c\\sin\\theta(a+b)$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\theta\\in(0^\\circ,90^\\circ)$ 时 $\\sin\\theta\\neq0$，约去得 $2ab\\cos\\theta=c(a+b)$。",
+     "textEn": "Since $\\sin\\theta\\neq0$ for $\\theta\\in(0^\\circ,90^\\circ)$, cancel it: $2ab\\cos\\theta=c(a+b)$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "两边除以 $abc$：$\\frac{2\\cos\\theta}{c}=\\frac{a+b}{ab}=\\frac1b+\\frac1a$。证毕。",
+     "textEn": "Divide by $abc$: $\\frac{2\\cos\\theta}{c}=\\frac{a+b}{ab}=\\frac1b+\\frac1a$. QED."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写的是「左右同除 $abc$」，与这里第 ④ 步一致——这一步是全题的转折点，把乘积关系变成倒数之和。$\\theta=90^\\circ$ 时右边为 0，等式退化，所以题设隐含 $\\theta$ 为锐角。",
+     "textEn": "The scan notes \"divide both sides by $abc$\", exactly step ④ — the turning point that converts a product relation into a sum of reciprocals. At $\\theta=90^\\circ$ the right side vanishes and the identity degenerates, so $\\theta$ is implicitly acute."
+    }
+   ]
+  },
+  {
+   "no": "4.2",
+   "date": "2025-08-27",
+   "page": 3,
+   "file": "2025-08-27-p03-4_2.webp",
+   "nq": "notes/q/ch10/2025-08-27-p03-4_2.webp",
+   "topicZh": "同侧四点：倍角仰角与高度",
+   "topicEn": "Four points on one line: multiple-angle elevations",
+   "zh": "如图，$B$、$C$、$D$ 依次在同一条水平线上，$A$ 在 $O$ 的正上方，$BC=30$ m，$CD=10\\sqrt3$ m。从 $B$ 看 $A$ 的仰角为 $\\theta$，从 $C$ 看为 $2\\theta$，从 $D$ 看为 $4\\theta$，求 $AO$。",
+   "en": "As shown, $B$, $C$, $D$ lie in that order on level ground and $A$ is directly above $O$; $BC=30$ m and $CD=10\\sqrt3$ m. The angles of elevation of $A$ from $B$, $C$, $D$ are $\\theta$, $2\\theta$, $4\\theta$ respectively. Find $AO$.",
+   "hint": "设 $AO=h$，三个直角三角形分别给出 $BO=h\\cot\\theta$、$CO=h\\cot2\\theta$、$DO=h\\cot4\\theta$；两段水平距离就是两个「$\\cot$ 之差」。两式相除后，用 $\\cot x-\\cot2x=\\frac{1}{\\sin2x}$ 立刻化出 $\\cos2\\theta$。",
+   "hintEn": "Let $AO=h$; the three right triangles give $BO=h\\cot\\theta$, $CO=h\\cot2\\theta$, $DO=h\\cot4\\theta$, so the two horizontal gaps are differences of cotangents. Dividing the two equations and using $\\cot x-\\cot2x=\\frac{1}{\\sin2x}$ leaves $\\cos2\\theta$ immediately.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$BO=h\\cot\\theta$，$CO=h\\cot2\\theta$，$DO=h\\cot4\\theta$。故 $BC=h(\\cot\\theta-\\cot2\\theta)=30$，$CD=h(\\cot2\\theta-\\cot4\\theta)=10\\sqrt3$。",
+     "textEn": "$BO=h\\cot\\theta$, $CO=h\\cot2\\theta$, $DO=h\\cot4\\theta$; hence $BC=h(\\cot\\theta-\\cot2\\theta)=30$ and $CD=h(\\cot2\\theta-\\cot4\\theta)=10\\sqrt3$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "用恒等式 $\\cot x-\\cot2x=\\frac{\\cos x}{\\sin x}-\\frac{\\cos2x}{\\sin2x}=\\frac{\\sin(2x-x)}{\\sin x\\sin2x}=\\frac{1}{\\sin2x}$，两式变成 $\\frac{h}{\\sin2\\theta}=30$、$\\frac{h}{\\sin4\\theta}=10\\sqrt3$。",
+     "textEn": "With $\\cot x-\\cot2x=\\frac{\\cos x}{\\sin x}-\\frac{\\cos2x}{\\sin2x}=\\frac{\\sin(2x-x)}{\\sin x\\sin2x}=\\frac{1}{\\sin2x}$, the two equations become $\\frac{h}{\\sin2\\theta}=30$ and $\\frac{h}{\\sin4\\theta}=10\\sqrt3$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "两式相除：$\\frac{\\sin4\\theta}{\\sin2\\theta}=\\frac{30}{10\\sqrt3}=\\sqrt3$，即 $2\\cos2\\theta=\\sqrt3$，$\\cos2\\theta=\\frac{\\sqrt3}{2}$，故 $2\\theta=30^\\circ$，$\\theta=15^\\circ$。",
+     "textEn": "Dividing: $\\frac{\\sin4\\theta}{\\sin2\\theta}=\\frac{30}{10\\sqrt3}=\\sqrt3$, i.e. $2\\cos2\\theta=\\sqrt3$ and $\\cos2\\theta=\\frac{\\sqrt3}{2}$, so $2\\theta=30^\\circ$ and $\\theta=15^\\circ$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$h=\\sin2\\theta\\times30=\\sin30^\\circ\\times30=15$ m，即 $AO=15$ m。",
+     "textEn": "$h=\\sin2\\theta\\times30=\\sin30^\\circ\\times30=15$ m, so $AO=15$ m."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "校验：$\\theta=15^\\circ$ 时 $CO=15\\cot30^\\circ=25.98$、$DO=15\\cot60^\\circ=8.66$，差 $17.32=10\\sqrt3$ ✓；$BO=15\\cot15^\\circ=55.98$，$BC=55.98-25.98=30$ ✓。原稿绕道正弦定理去求 $\\theta$，中间把 $\\theta$ 与 $2\\theta$ 混写了，最后凭 $\\sin60^\\circ$ 得 15 虽对，但过程不严；用 $\\cot$ 之差最干净。",
+     "textEn": "Check: with $\\theta=15^\\circ$, $CO=15\\cot30^\\circ=25.98$ and $DO=15\\cot60^\\circ=8.66$, differing by $17.32=10\\sqrt3$ ✓; also $BO=15\\cot15^\\circ=55.98$ and $BC=55.98-25.98=30$ ✓. The scan detours through the sine rule, mixes $\\theta$ with $2\\theta$ on the way, and reaches 15 from $\\sin60^\\circ$ — the value is right but the reasoning is loose; differences of cotangents are cleanest."
+    }
+   ]
+  },
+  {
+   "no": "4.3",
+   "date": "2025-08-27",
+   "page": 3,
+   "file": "2025-08-27-p03-4_3.webp",
+   "nq": "notes/q/ch10/2025-08-27-p03-4_3.webp",
+   "topicZh": "旗杆与外接圆：三步求角与边",
+   "topicEn": "Flagpole and circumcircle: an angle and a side in three steps",
+   "zh": "如图，$PO$ 是旗杆，$OP=30$ m，$A$、$B$、$C$ 三点在以 $O$ 为圆心的圆上，$BC=31$ m，$AB=AC$，$\\angle PAO=40^\\circ$。(a) 求 $AO$；(b) 求 $\\angle BAC$；(c) 求 $AB$。",
+   "en": "As shown, $PO$ is a flagpole with $OP=30$ m; the points $A$, $B$, $C$ lie on a circle centred at $O$ with $BC=31$ m and $AB=AC$, and $\\angle PAO=40^\\circ$. (a) Find $AO$; (b) find $\\angle BAC$; (c) find $AB$.",
+   "hint": "(a) 直角三角形 $PAO$ 里用 $\\tan40^\\circ$。(b) 因为 $A$、$B$、$C$ 都在以 $O$ 为心的圆上，$AO$ 就是 $\\triangle ABC$ 外接圆的半径，于是 $\\frac{BC}{\\sin\\angle BAC}=2R$。(c) 等腰三角形 $AB=AC$ 给出 $\\angle C$，再用一次正弦定理。",
+   "hintEn": "(a) Use $\\tan40^\\circ$ in the right triangle $PAO$. (b) Since $A$, $B$, $C$ lie on the circle centred at $O$, $AO$ is the circumradius of $\\triangle ABC$, so $\\frac{BC}{\\sin\\angle BAC}=2R$. (c) The isosceles condition $AB=AC$ gives $\\angle C$; one more sine-rule step gives $AB$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "Rt$\\triangle PAO$ 中 $\\tan40^\\circ=\\frac{OP}{AO}=\\frac{30}{AO}$，故 $AO=\\frac{30}{\\tan40^\\circ}=\\frac{30}{0.8391}=35.75$ m。",
+     "textEn": "In the right triangle $PAO$, $\\tan40^\\circ=\\frac{OP}{AO}=\\frac{30}{AO}$, so $AO=\\frac{30}{\\tan40^\\circ}=\\frac{30}{0.8391}=35.75$ m."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "$A$、$B$、$C$ 在以 $O$ 为心的圆上，故 $R=AO=35.75$ m。$\\frac{BC}{\\sin\\angle BAC}=2R$：$\\sin\\angle BAC=\\frac{31}{2(35.75)}=0.4336$，$\\angle BAC=25.69^\\circ$（$154.31^\\circ$ 因 $AB=AC$ 舍去）。",
+     "textEn": "Since $A$, $B$, $C$ lie on the circle centred at $O$, $R=AO=35.75$ m. From $\\frac{BC}{\\sin\\angle BAC}=2R$: $\\sin\\angle BAC=\\frac{31}{2(35.75)}=0.4336$, so $\\angle BAC=25.69^\\circ$ (the value $154.31^\\circ$ is rejected because $AB=AC$)."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$AB=AC$ 故 $\\angle C=\\frac{180^\\circ-25.69^\\circ}{2}=77.15^\\circ$。$\\frac{AB}{\\sin77.15^\\circ}=\\frac{31}{\\sin25.69^\\circ}$，$AB=\\frac{31\\times0.9749}{0.4336}=69.72$ m。",
+     "textEn": "Since $AB=AC$, $\\angle C=\\frac{180^\\circ-25.69^\\circ}{2}=77.15^\\circ$. From $\\frac{AB}{\\sin77.15^\\circ}=\\frac{31}{\\sin25.69^\\circ}$, $AB=\\frac{31\\times0.9749}{0.4336}=69.72$ m."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "(b) 的关键是认出「$AO$ 就是外接圆半径」——图上那圈虚线圆正是这个意思，若不知道 $R$，$31$ 与 $25.69^\\circ$ 之间就无从联系。$\\angle BAC$ 之所以不能取 $154.31^\\circ$，是因为等腰三角形的顶角不可能那么大（底角会是 $12.8^\\circ$，但 $\\angle C$ 必须对 $AB=69.72$ 这条最长边，与 $\\angle B=77.15^\\circ$ 矛盾）。",
+     "textEn": "The key in (b) is recognising that $AO$ is the circumradius — that is what the dashed circle in the figure means; without $R$ there is no bridge between 31 and $25.69^\\circ$. The value $154.31^\\circ$ is rejected because an isosceles triangle cannot have such an apex angle: it would force a base angle of $12.8^\\circ$, contradicting $\\angle B=77.15^\\circ$ opposite the longest side $AB=69.72$."
+    }
+   ]
+  },
+  {
+   "no": "4.4",
+   "date": "2025-08-27",
+   "page": 3,
+   "file": "2025-08-27-p03-4_4.webp",
+   "nq": "notes/q/ch10/2025-08-27-p03-4_4.webp",
+   "topicZh": "直角三角形（3-4-5）的外接圆半径",
+   "topicEn": "The circumradius of a 3-4-5 triangle",
+   "zh": "已知 $\\triangle ABC$ 的三边分别为 3、4、5，求它外接圆的半径。",
+   "en": "The sides of $\\triangle ABC$ are 3, 4 and 5. Find the radius of its circumcircle.",
+   "hint": "$3^2+4^2=5^2$，所以这是直角三角形、斜边为 5；斜边正是外接圆的直径，$R=\\frac52$。也可以用 $\\frac{c}{\\sin C}=2R$ 走一遍，$\\sin90^\\circ=1$。",
+   "hintEn": "Since $3^2+4^2=5^2$ the triangle is right-angled with hypotenuse 5; the hypotenuse is a diameter of the circumcircle, so $R=\\frac52$. The same follows from $\\frac{c}{\\sin C}=2R$ with $\\sin90^\\circ=1$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$3^2+4^2=9+16=25=5^2$，故 $\\triangle ABC$ 是直角三角形，$\\angle C=90^\\circ$，斜边 $c=5$。",
+     "textEn": "$3^2+4^2=9+16=25=5^2$, so $\\triangle ABC$ is right-angled with $\\angle C=90^\\circ$ and hypotenuse $c=5$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "正弦定理：$\\frac{c}{\\sin C}=2R$，即 $\\frac{5}{\\sin90^\\circ}=2R=5$。",
+     "textEn": "Sine rule: $\\frac{c}{\\sin C}=2R$, i.e. $\\frac{5}{\\sin90^\\circ}=2R=5$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$R=2.5$。",
+     "textEn": "$R=2.5$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿还补了一条：先用余弦定理求 $\\cos A=\\frac{4^2+3^2-5^2}{2(4)(3)}=0$、得 $A=36.87^\\circ$ 的反角 $90^\\circ$，再走 $\\frac{3}{\\sin36.87^\\circ}=2R$ 同样得 $2.5$。结论：直角三角形的外接圆半径恒等于斜边的一半。",
+     "textEn": "The scan also checks the long way: the cosine rule gives $\\cos A=\\frac{4^2+3^2-5^2}{2(4)(3)}=0$, so with $A=36.87^\\circ$ complementary to $90^\\circ$, $\\frac{3}{\\sin36.87^\\circ}=2R$ again gives $2.5$. Conclusion: for a right triangle the circumradius is always half the hypotenuse."
+    }
+   ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-08-27",
+   "page": 4,
+   "file": "2025-08-27-p04-3_2.webp",
+   "nq": "notes/q/ch10/2025-08-27-p04-3_2.webp",
+   "topicZh": "证明：余弦和的分式恒等式与不等式",
+   "topicEn": "Proof: a cosine-sum identity and an inequality",
+   "zh": "在 $\\triangle ABC$ 中，(1) 证明 $\\dfrac{b+c}{a}=\\dfrac{\\cos B+\\cos C}{1-\\cos A}$；(2) 证明 $\\cos A+\\cos B+\\cos C>1$。",
+   "en": "In $\\triangle ABC$, (1) prove that $\\dfrac{b+c}{a}=\\dfrac{\\cos B+\\cos C}{1-\\cos A}$; (2) prove that $\\cos A+\\cos B+\\cos C>1$.",
+   "hint": "(1) 把三个 $\\cos$ 全换成余弦定理的分式，只留 $a,b,c$，通分后分子分母都能提出 $(b+c)$ 与 $a^2-(b-c)^2$，约掉即得。(2) 用和差化积：$\\cos A+\\cos B=2\\sin\\frac C2\\cos\\frac{A-B}{2}$，再用 $1-\\cos C=2\\sin^2\\frac C2$ 提取公因式。",
+   "hintEn": "(1) Replace all three cosines by cosine-rule fractions so only $a,b,c$ remain; after clearing denominators both numerator and denominator contain a factor $(b+c)$ and $a^2-(b-c)^2$, which cancel. (2) Use sum-to-product: $\\cos A+\\cos B=2\\sin\\frac C2\\cos\\frac{A-B}{2}$ and $1-\\cos C=2\\sin^2\\frac C2$.",
+   "sol": [
+    {
+     "label": "(1) ①",
+     "labelEn": "(1) 1",
+     "text": "分子：$\\cos B+\\cos C=\\frac{a^2+c^2-b^2}{2ac}+\\frac{a^2+b^2-c^2}{2ab}=\\frac{b(a^2+c^2-b^2)+c(a^2+b^2-c^2)}{2abc}$。",
+     "textEn": "Numerator: $\\cos B+\\cos C=\\frac{a^2+c^2-b^2}{2ac}+\\frac{a^2+b^2-c^2}{2ab}=\\frac{b(a^2+c^2-b^2)+c(a^2+b^2-c^2)}{2abc}$."
+    },
+    {
+     "label": "(1) ②",
+     "labelEn": "(1) 2",
+     "text": "分母：$1-\\cos A=1-\\frac{b^2+c^2-a^2}{2bc}=\\frac{2bc-b^2-c^2+a^2}{2bc}=\\frac{a^2-(b-c)^2}{2bc}$。",
+     "textEn": "Denominator: $1-\\cos A=1-\\frac{b^2+c^2-a^2}{2bc}=\\frac{2bc-b^2-c^2+a^2}{2bc}=\\frac{a^2-(b-c)^2}{2bc}$."
+    },
+    {
+     "label": "(1) ③",
+     "labelEn": "(1) 3",
+     "text": "分子分解：$b(a^2+c^2-b^2)+c(a^2+b^2-c^2)=(b+c)\\,[a^2+2bc-b^2-c^2]=(b+c)\\,[a^2-(b-c)^2]$。",
+     "textEn": "Factor the numerator: $b(a^2+c^2-b^2)+c(a^2+b^2-c^2)=(b+c)\\,[a^2+2bc-b^2-c^2]=(b+c)\\,[a^2-(b-c)^2]$."
+    },
+    {
+     "label": "(1) ④",
+     "labelEn": "(1) 4",
+     "text": "相除：$\\frac{\\frac{(b+c)[a^2-(b-c)^2]}{2abc}}{\\frac{a^2-(b-c)^2}{2bc}}=\\frac{b+c}{a}$。证毕。",
+     "textEn": "Divide: $\\frac{\\frac{(b+c)[a^2-(b-c)^2]}{2abc}}{\\frac{a^2-(b-c)^2}{2bc}}=\\frac{b+c}{a}$. QED."
+    },
+    {
+     "label": "(2) ①",
+     "labelEn": "(2) 1",
+     "text": "$\\cos A+\\cos B=2\\cos\\frac{A+B}{2}\\cos\\frac{A-B}{2}=2\\sin\\frac C2\\cos\\frac{A-B}{2}$（因 $\\cos\\frac{A+B}{2}=\\cos\\left(90^\\circ-\\frac C2\\right)$）。",
+     "textEn": "$\\cos A+\\cos B=2\\cos\\frac{A+B}{2}\\cos\\frac{A-B}{2}=2\\sin\\frac C2\\cos\\frac{A-B}{2}$, since $\\cos\\frac{A+B}{2}=\\cos\\left(90^\\circ-\\frac C2\\right)$."
+    },
+    {
+     "label": "(2) ②",
+     "labelEn": "(2) 2",
+     "text": "再加上 $\\cos C=1-2\\sin^2\\frac C2$：$\\cos A+\\cos B+\\cos C=1+2\\sin\\frac C2\\left[\\cos\\frac{A-B}{2}-\\sin\\frac C2\\right]$。",
+     "textEn": "Adding $\\cos C=1-2\\sin^2\\frac C2$: $\\cos A+\\cos B+\\cos C=1+2\\sin\\frac C2\\left[\\cos\\frac{A-B}{2}-\\sin\\frac C2\\right]$."
+    },
+    {
+     "label": "(2) ③",
+     "labelEn": "(2) 3",
+     "text": "又 $\\sin\\frac C2=\\cos\\frac{A+B}{2}$，故 $\\cos\\frac{A-B}{2}-\\cos\\frac{A+B}{2}=2\\sin\\frac A2\\sin\\frac B2$，于是 $\\cos A+\\cos B+\\cos C=1+4\\sin\\frac A2\\sin\\frac B2\\sin\\frac C2$。",
+     "textEn": "Also $\\sin\\frac C2=\\cos\\frac{A+B}{2}$, so $\\cos\\frac{A-B}{2}-\\cos\\frac{A+B}{2}=2\\sin\\frac A2\\sin\\frac B2$; hence $\\cos A+\\cos B+\\cos C=1+4\\sin\\frac A2\\sin\\frac B2\\sin\\frac C2$."
+    },
+    {
+     "label": "(2) ④",
+     "labelEn": "(2) 4",
+     "text": "三角形内角的一半都在 $(0^\\circ,90^\\circ)$，三个正弦全正，故附加项 $>0$，即 $\\cos A+\\cos B+\\cos C>1$。证毕。",
+     "textEn": "Each half-angle lies in $(0^\\circ,90^\\circ)$, so all three sines are positive and the extra term is $>0$; hence $\\cos A+\\cos B+\\cos C>1$. QED."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 (1) 的通分写到「$=\\frac{(b+c)(\\quad)}{a(\\quad)}$」就停笔了，缺的正是上面第 ③ 步的因式分解——只要认出 $a^2+2bc-b^2-c^2=a^2-(b-c)^2$，分子分母同时约掉，右边立刻变成 $\\frac{b+c}{a}$。(2) 的结论 $\\cos A+\\cos B+\\cos C=1+\\frac{r}{R}$ 是常用结论，这里用 $4\\sin\\frac A2\\sin\\frac B2\\sin\\frac C2=\\frac{r}{R}$ 与之等价。",
+     "textEn": "The scan stops at (1) with \"$=\\frac{(b+c)(\\quad)}{a(\\quad)}$\", missing exactly the factorisation in step ③: once $a^2+2bc-b^2-c^2=a^2-(b-c)^2$ is recognised, the common factor cancels and the right side collapses to $\\frac{b+c}{a}$. The result in (2), $\\cos A+\\cos B+\\cos C=1+\\frac rR$, is a standard identity, equivalent here to $4\\sin\\frac A2\\sin\\frac B2\\sin\\frac C2=\\frac rR$."
+    }
+   ]
+  },
+  {
+   "no": "4.8",
+   "date": "2025-08-27",
+   "page": 4,
+   "file": "2025-08-27-p04-4_8.webp",
+   "nq": "notes/q/ch10/2025-08-27-p04-4_8.webp",
+   "topicZh": "两角与外接圆半径求面积",
+   "topicEn": "Area from two angles and the circumradius",
+   "zh": "已知 $\\triangle ABC$ 中 $\\angle A=45^\\circ$，$\\angle B=60^\\circ$，外接圆半径为 3 cm，求 $\\triangle ABC$ 的面积。",
+   "en": "In $\\triangle ABC$, $\\angle A=45^\\circ$, $\\angle B=60^\\circ$ and the circumradius is 3 cm. Find the area of $\\triangle ABC$.",
+   "hint": "外接圆半径给出的是「$2R=6$」这把尺子：任何一条边都等于 $2R$ 乘上它对角的正弦。先算出 $C=75^\\circ$，再用 $a=6\\sin45^\\circ$、$b=6\\sin60^\\circ$ 得到夹住 $C$ 的两边，最后 $S=\\frac12ab\\sin C$。",
+   "hintEn": "The circumradius provides the scale $2R=6$: every side equals $2R$ times the sine of its opposite angle. Get the two sides $a$, $b$ adjacent to the $60^\\circ$ and $45^\\circ$, then use $\\frac12ab\\sin C$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$2R=6$，故 $a=BC=6\\sin45^\\circ=3\\sqrt2$，$b=CA=6\\sin60^\\circ=3\\sqrt3$。",
+     "textEn": "$2R=6$, so $a=BC=6\\sin45^\\circ=3\\sqrt2$ and $b=CA=6\\sin60^\\circ=3\\sqrt3$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$C=180^\\circ-45^\\circ-60^\\circ=75^\\circ$。",
+     "textEn": "$C=180^\\circ-45^\\circ-60^\\circ=75^\\circ$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "面积 $=\\frac12 ab\\sin C=\\frac12(3\\sqrt2)(3\\sqrt3)\\sin75^\\circ=12.73\\times0.9659=10.65$ cm$^2$。",
+     "textEn": "Area $=\\frac12 ab\\sin C=\\frac12(3\\sqrt2)(3\\sqrt3)\\sin75^\\circ=12.73\\times0.9659=10.65$ cm$^2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\frac12(3\\sqrt2)(3\\sqrt3)=\\frac{9\\sqrt6}{2}=11.02$，乘 $\\sin75^\\circ$ 得 $10.65$。夹 $C=75^\\circ$ 的两边是 $a=BC$ 与 $b=CA$，若错拿 $c=AB=6\\sin75^\\circ=5.80$ 去配 $a$，则须改用 $\\angle B$ 作夹角，结果相同，可互检。",
+     "textEn": "Here $\\frac12(3\\sqrt2)(3\\sqrt3)=\\frac{9\\sqrt6}{2}=11.02$, and multiplying by $\\sin75^\\circ$ gives $10.65$. The sides including $C=75^\\circ$ are $a=BC$ and $b=CA$; pairing $c=AB=6\\sin75^\\circ=5.80$ with $a$ instead requires the included angle $\\angle B$, and the same area results — a useful cross-check."
+    }
+   ]
+  },
+  {
+   "no": "4.9",
+   "date": "2025-08-27",
+   "page": 4,
+   "file": "2025-08-27-p04-4_9.webp",
+   "nq": "notes/q/ch10/2025-08-27-p04-4_9.webp",
+   "topicZh": "由两边与外接圆半径求第三边",
+   "topicEn": "The third side from two sides and the circumradius",
+   "zh": "已知 $\\triangle ABC$ 中 $AB=2\\sqrt6$ cm，$AC=4$ cm，外接圆半径为 $2\\sqrt2$ cm，求 $BC$ 的长。",
+   "en": "In $\\triangle ABC$, $AB=2\\sqrt6$ cm, $AC=4$ cm and the circumradius is $2\\sqrt2$ cm. Find $BC$.",
+   "hint": "先用正弦定理的「边 ÷ 对角的正弦 $=2R=4\\sqrt2$」把两条已知边所对的角求出来，凑齐三个角；再对 $BC$ 用一次正弦定理即可。",
+   "hintEn": "First use $\\frac{\\text{side}}{\\sin\\text{opposite angle}}=2R=4\\sqrt2$ to get the angles opposite the two known sides, so that all three angles are known; then a final sine-rule step gives $BC$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$2R=4\\sqrt2$。$\\frac{AC}{\\sin B}=\\frac{4}{\\sin B}=4\\sqrt2$，故 $\\sin B=\\frac{1}{\\sqrt2}$，$B=45^\\circ$。",
+     "textEn": "$2R=4\\sqrt2$. From $\\frac{AC}{\\sin B}=\\frac{4}{\\sin B}=4\\sqrt2$, $\\sin B=\\frac{1}{\\sqrt2}$ and $B=45^\\circ$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\frac{AB}{\\sin C}=\\frac{2\\sqrt6}{\\sin C}=4\\sqrt2$，$\\sin C=\\frac{\\sqrt3}{2}$，$C=60^\\circ$。故 $A=180^\\circ-45^\\circ-60^\\circ=75^\\circ$。",
+     "textEn": "From $\\frac{AB}{\\sin C}=\\frac{2\\sqrt6}{\\sin C}=4\\sqrt2$, $\\sin C=\\frac{\\sqrt3}{2}$ and $C=60^\\circ$. Hence $A=180^\\circ-45^\\circ-60^\\circ=75^\\circ$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\frac{BC}{\\sin75^\\circ}=\\frac{4}{\\sin45^\\circ}$，$BC=\\frac{4\\sin75^\\circ}{\\sin45^\\circ}=\\frac{4\\times0.9659}{0.7071}=5.46$ cm。",
+     "textEn": "$\\frac{BC}{\\sin75^\\circ}=\\frac{4}{\\sin45^\\circ}$, so $BC=\\frac{4\\sin75^\\circ}{\\sin45^\\circ}=\\frac{4\\times0.9659}{0.7071}=5.46$ cm."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\sin C=\\frac{\\sqrt3}{2}$ 本来还有 $C=120^\\circ$ 的解，但 $B=45^\\circ$ 已定，$45^\\circ+120^\\circ=165^\\circ$ 虽仍小于 $180^\\circ$，那样 $A=15^\\circ$，$BC=\\frac{4\\sin15^\\circ}{\\sin45^\\circ}=1.46$ 也解得出——不过按图形 $C$ 为锐角，取 $60^\\circ$。另一条路是余弦定理：$BC^2=24+16-2(2\\sqrt6)(4)\\cos75^\\circ=40-9.80=30.2$，$BC=5.46$ ✓。",
+     "textEn": "The value $\\sin C=\\frac{\\sqrt3}{2}$ also allows $C=120^\\circ$; with $B=45^\\circ$ that would give $A=15^\\circ$ and $BC=\\frac{4\\sin15^\\circ}{\\sin45^\\circ}=1.46$, which also closes. The figure shows $C$ acute, so take $60^\\circ$. Alternatively the cosine rule gives $BC^2=24+16-2(2\\sqrt6)(4)\\cos75^\\circ=40-9.80=30.2$, i.e. $BC=5.46$ ✓."
+    }
+   ]
   }
  ]
 }
