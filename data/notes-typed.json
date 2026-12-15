@@ -326,8 +326,8 @@
    "topicEn": "Perpendicular and foot",
    "zh": "求过点 $A(5,2)$ 且垂直于直线 $l:y=3x-5$ 的直线方程，并求垂足的坐标。",
    "en": "Find the equation of the straight line that passes through $A(5,2)$ and is perpendicular to $l:y=3x-5$; then find the coordinates of the perpendicular foot.",
-   "hint": "先取 $3$ 的负倒数 $-\frac13$ 写方程，再把两条直线联立——交点就是垂足。",
-   "hintEn": "Take the negative reciprocal $-\frac13$ and write the line, then solve it together with $l$: the intersection is the foot.",
+   "hint": "先取 $3$ 的负倒数 $-\\frac13$ 写方程，再把两条直线联立——交点就是垂足。",
+   "hintEn": "Take the negative reciprocal $-\\frac13$ and write the line, then solve it together with $l$: the intersection is the foot.",
    "sol": [
     {
      "label": "方程",
@@ -21500,7 +21500,7 @@
      "label": "备注",
      "labelEn": "Note",
      "text": "原稿在同一块右边还顺手推了 $27^{x}+27^{-x}=y^{3}-3y$：由 $\\left(3^{x}+3^{-x}\\right)^{3}=27^{x}+3\\cdot3^{x}+3\\cdot3^{-x}+27^{-x}=y^{3}$，即 $27^{x}+27^{-x}+3y=y^{3}$。这个「三次和 = $y^{3}-3y$」的递推与二次的 $y^{2}-2$ 是一对，遇到更高次直接套。",
-     "textEn": "The scan also derives $27^{x}+27^{-x}=y^{3}-3y$ from $left(3^{x}+3^{-x}\\right)^{3}=y^{3}$, since the cross terms contribute $3y$. This pairs with $y^{2}-2$ and generalises to higher powers."
+     "textEn": "The scan also derives $27^{x}+27^{-x}=y^{3}-3y$ from $\\left(3^{x}+3^{-x}\\right)^{3}=y^{3}$, since the cross terms contribute $3y$. This pairs with $y^{2}-2$ and generalises to higher powers."
     }
    ],
    "files": [
@@ -21591,6 +21591,1136 @@
      "labelEn": "Note",
      "text": "原稿右侧专门写了「总结 Checking」三条：$\\frac{1}{x+1}=0$ 无解、$\\sqrt{x-2}=0$、$\\log x+2=0$ ——提醒解完必须回代检验定义域。这一题恰好真数与分母都安全，但步骤不能省。",
      "textEn": "The scan writes a \"Checking\" summary ($\\frac{1}{x+1}=0$ has no solution, $\\sqrt{x-2}=0$, $\\log x+2=0$) as a reminder to substitute back into the domain. Here both argument and denominator happen to be safe, yet the check must still be shown."
+    }
+   ]
+  },
+  {
+   "no": "1.1",
+   "date": "2025-09-17",
+   "page": 1,
+   "file": "2025-09-17-p01-1_1.webp",
+   "nq": "notes/q/ch12/2025-09-17-p01-1_1.webp",
+   "topicZh": "指数律：$b^{m+n}=b^{m}b^{n}$",
+   "topicEn": "Index law: $b^{m+n}=b^{m}b^{n}$",
+   "zh": "已知 $f(x)=b^{x}$，则 $f(m+n)=$ ____。",
+   "en": "Given $f(x)=b^{x}$, then $f(m+n)=$ ____.",
+   "hint": "把 $m+n$ 直接代进 $b^{x}$ 的指数位，再用同底相乘的指数律拆开，看拆出来的两块哪块是 $f(m)$、哪块是 $f(n)$。",
+   "hintEn": "Substitute $m+n$ into the exponent, then split it with the index law for the same base and see which piece is $f(m)$ and which is $f(n)$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$f(m+n)=b^{m+n}$，指数相加。",
+     "textEn": "$f(m+n)=b^{m+n}$ — the exponents add."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "由指数律 $b^{m+n}=b^{m}\\cdot b^{n}=f(m)\\cdot f(n)$。",
+     "textEn": "By the index law $b^{m+n}=b^{m}\\cdot b^{n}=f(m)\\cdot f(n)$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "对照选项，A 是 $\\left[f(n)\\right]^{m}=b^{mn}$、B 是 $\\left[f(m)\\right]^{n}=b^{mn}$，都把指数乘了起来；D 是 $b^{m}+b^{n}$。只有 C 对。",
+     "textEn": "Comparing: A is $\\left[f(n)\\right]^{m}=b^{mn}$ and B is $\\left[f(m)\\right]^{n}=b^{mn}$ (exponents multiplied); D is $b^{m}+b^{n}$. Only C works."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原卷在这题右边标了「[2003.5]」，是 2003 年高中统考的旧题。答案是 C，原稿在选项旁圈了个 C。",
+     "textEn": "The scan marks \"[2003.5]\" beside the item — a 2003 unified-exam question. The answer is C, circled in the margin."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$\\left[f(n)\\right]^{m}$",
+     "en": "$\\left[f(n)\\right]^{m}$"
+    },
+    {
+     "zh": "$\\left[f(m)\\right]^{n}$",
+     "en": "$\\left[f(m)\\right]^{n}$"
+    },
+    {
+     "zh": "$f(m)\\cdot f(n)$",
+     "en": "$f(m)\\cdot f(n)$"
+    },
+    {
+     "zh": "$f(m)+f(n)$",
+     "en": "$f(m)+f(n)$"
+    }
+   ],
+   "ans": "C"
+  },
+  {
+   "no": "1.2",
+   "date": "2025-09-17",
+   "page": 1,
+   "file": "2025-09-17-p01-1_2.webp",
+   "nq": "notes/q/ch12/2025-09-17-p01-1_2.webp",
+   "topicZh": "$x^{3}+1>0$ 的因式分解",
+   "topicEn": "Factorising $x^{3}+1>0$",
+   "zh": "已知 $f:x\\mapsto\\log\\left(x^{3}+1\\right)$，求 $D_{f}$ 与 $R_{f}$。",
+   "en": "Given $f:x\\mapsto\\log\\left(x^{3}+1\\right)$, find $D_{f}$ and $R_{f}$.",
+   "hint": "对数的真数必须为正，所以先解 $x^{3}+1>0$。立方和可以拆成 $(x+1)(x^{2}-x+1)$，其中二次的那个因子恒正——这一步决定了答案只剩一个不等式。",
+   "hintEn": "The argument of a log must be positive, so solve $x^{3}+1>0$. The sum of cubes factors as $(x+1)(x^{2}-x+1)$ and the quadratic factor is always positive — that is what leaves a single inequality.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "真数 $x^{3}+1>0$，拆成 $(x+1)\\left(x^{2}-x+1\\right)>0$。",
+     "textEn": "The argument $x^{3}+1>0$ factors as $(x+1)\\left(x^{2}-x+1\\right)>0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$x^{2}-x+1=\\left(x-\\tfrac12\\right)^{2}+\\tfrac34>0$ 对一切实数成立，所以不等号的方向只由 $x+1$ 决定。",
+     "textEn": "$x^{2}-x+1=\\left(x-\\tfrac12\\right)^{2}+\\tfrac34>0$ for all real $x$, so only $x+1$ decides the sign."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$x+1>0\\Rightarrow x>-1$，故 $D_{f}=\\{x\\mid x\\in\\mathbb{R},\\ x>-1\\}$。",
+     "textEn": "$x+1>0$ gives $x>-1$, so $D_{f}=\\{x\\mid x\\in\\mathbb{R},\\ x>-1\\}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "值域：$x$ 跑遍 $(-1,\\infty)$ 时 $x^{3}+1$ 跑遍 $(0,\\infty)$，$\\log$ 把 $(0,\\infty)$ 映满 $\\mathbb{R}$，故 $R_{f}=\\{y\\mid y\\in\\mathbb{R}\\}$。",
+     "textEn": "Range: as $x$ runs over $(-1,\\infty)$, $x^{3}+1$ runs over $(0,\\infty)$, and $\\log$ maps that onto $\\mathbb{R}$, so $R_{f}=\\{y\\mid y\\in\\mathbb{R}\\}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧还列了「找定义域的三条常客」：① 分母 $\\ne0$、② 根号内 $\\ge0$、③ 对数真数 $>0$ 且底 $a>0,a\\ne1$——这是老师当堂总结的检查表，后面几题（1.3、2.5、2.6）都靠它。",
+     "textEn": "The margin also lists the three domain checks: (1) denominator $\\ne0$, (2) radicand $\\ge0$, (3) log argument $>0$ with base $a>0$, $a\\ne1$. That checklist is what the next few items rely on."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-09-17",
+   "page": 2,
+   "file": "2025-09-17-p02-1_3.webp",
+   "nq": "notes/q/ch12/2025-09-17-p02-1_3.webp",
+   "topicZh": "根号内 $\\ge0$ 且对数真数 $>0$",
+   "topicEn": "Radicand $\\ge0$ and log argument $>0$",
+   "zh": "已知 $f(x)=\\sqrt{\\log(x+2)}$，求 $D_{f}$。",
+   "en": "Given $f(x)=\\sqrt{\\log(x+2)}$, find $D_{f}$.",
+   "hint": "两条约束叠在一起：根号里不能为负（$\\log(x+2)\\ge0$），同时对数的真数还要为正（$x+2>0$）。先把两条分别解出来，再取交集。",
+   "hintEn": "Two constraints stack: the radicand cannot be negative ($\\log(x+2)\\ge0$) and the log argument must be positive ($x+2>0$). Solve each, then intersect.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "根号内非负：$\\log(x+2)\\ge0$；真数为正：$x+2>0$，即 $x>-2$。",
+     "textEn": "Radicand non-negative: $\\log(x+2)\\ge0$; argument positive: $x+2>0$, i.e. $x>-2$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\log(x+2)\\ge0=\\log1$，底 $10>1$ 单调递增，故 $x+2\\ge1$，即 $x\\ge-1$。",
+     "textEn": "$\\log(x+2)\\ge0=\\log1$ and the base $10>1$ is increasing, so $x+2\\ge1$, i.e. $x\\ge-1$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "取交集：$x\\ge-1$ 已经满足 $x>-2$，故 $D_{f}=\\{x\\mid x\\in\\mathbb{R},\\ x\\ge-1\\}$。",
+     "textEn": "Intersecting: $x\\ge-1$ already implies $x>-2$, so $D_{f}=\\{x\\mid x\\in\\mathbb{R},\\ x\\ge-1\\}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在数轴上画了 $-2$ 的空心点与 $-1$ 的实心点，把两条解集叠在一根轴上取交集——这比在纸上写「且」更不容易漏。同页右侧又抄了一遍「三条常客」检查表。",
+     "textEn": "The scan marks an open dot at $-2$ and a solid dot at $-1$ on one number line and intersects there — safer than trusting an \"and\". The three domain checks are copied again at the right."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-09-17",
+   "page": 2,
+   "file": "2025-09-17-p02-1_4.webp",
+   "nq": "notes/q/ch12/2025-09-17-p02-1_4.webp",
+   "topicZh": "拆成 $\\log_{3}9-\\log_{3}4$",
+   "topicEn": "Split as $\\log_{3}9-\\log_{3}4$",
+   "zh": "已知 $\\log_{2}3=a$，用 $a$ 表示 $\\log_{3}\\dfrac{9}{4}$。",
+   "en": "Given $\\log_{2}3=a$, express $\\log_{3}\\dfrac{9}{4}$ with $a$.",
+   "hint": "先把商拆成两个对数之差，$\\log_{3}9$ 顺手就是 2；剩下的 $\\log_{3}4$ 底是 3、真数是 4，正好用换底公式换成以 2 为底，把 $a$ 请出来。",
+   "hintEn": "Split the quotient into a difference; $\\log_{3}9$ is just 2. The remaining $\\log_{3}4$ has base 3 and argument 4 — change base to 2 and $a$ appears.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{3}\\dfrac94=\\log_{3}9-\\log_{3}4=2-\\log_{3}4$。",
+     "textEn": "$\\log_{3}\\dfrac94=\\log_{3}9-\\log_{3}4=2-\\log_{3}4$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "换底：$\\log_{3}4=\\dfrac{\\log_{2}4}{\\log_{2}3}=\\dfrac{2}{a}$。",
+     "textEn": "Change base: $\\log_{3}4=\\dfrac{\\log_{2}4}{\\log_{2}3}=\\dfrac{2}{a}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "故 $\\log_{3}\\dfrac94=2-\\dfrac{2}{a}$。",
+     "textEn": "Hence $\\log_{3}\\dfrac94=2-\\dfrac{2}{a}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿左边还随手记了 $\\log_{2}16=4$、$\\log_{3}81=4$、$\\log_{5}125=3$ 三条「凑整」练习，是老师让学生先熟悉哪些真数能直接读成整数，做这类题才不必动笔换底。",
+     "textEn": "The margin drills $\\log_{2}16=4$, $\\log_{3}81=4$, $\\log_{5}125=3$ — practice in spotting arguments that read off as integers, so the change of base is only needed for the leftover."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-09-17",
+   "page": 2,
+   "file": "2025-09-17-p02-1_5.webp",
+   "nq": "notes/q/ch12/2025-09-17-p02-1_5.webp",
+   "topicZh": "底统一成 3：$3,2,7$ 三个数",
+   "topicEn": "Unify the base to 3: the numbers $3,2,7$",
+   "zh": "已知 $\\log_{2}3=m$，$\\log_{2}7=n$，用 $m,n$ 表示 $\\log_{21}14$。",
+   "en": "Given $\\log_{2}3=m$, $\\log_{2}7=n$, express $\\log_{21}14$ with $m,n$.",
+   "hint": "把 14 与 21 都拆成 2、3、7 的乘积：$14=2\\times7$、$21=3\\times7$。取以 2 为底换底，分子分母各自变成两个对数之和，$n$ 直接出现，而 $\\log_{2}3$ 就是 $m$。",
+   "hintEn": "Factor $14=2\\times7$ and $21=3\\times7$. Change to base 2: numerator and denominator each become a sum of two logs; $n$ appears directly and $\\log_{2}3$ is just $m$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{21}14=\\dfrac{\\log_{2}14}{\\log_{2}21}=\\dfrac{\\log_{2}2+\\log_{2}7}{\\log_{2}3+\\log_{2}7}$。",
+     "textEn": "$\\log_{21}14=\\dfrac{\\log_{2}14}{\\log_{2}21}=\\dfrac{\\log_{2}2+\\log_{2}7}{\\log_{2}3+\\log_{2}7}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "代入 $\\log_{2}3=m$、$\\log_{2}7=n$：得 $\\dfrac{1+n}{m+n}$。",
+     "textEn": "Substituting $\\log_{2}3=m$, $\\log_{2}7=n$ gives $\\dfrac{1+n}{m+n}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "数值核对：$m\\approx1.5850$、$n\\approx2.8074$，得 $\\dfrac{3.8074}{4.3924}\\approx0.8668$，与直接算 $\\log_{21}14\\approx0.8668$ 相符。",
+     "textEn": "Numerical check: $m\\approx1.5850$, $n\\approx2.8074$, so $\\dfrac{3.8074}{4.3924}\\approx0.8668$, matching $\\log_{21}14\\approx0.8668$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿第二行把 $\\log_{2}7$ 写成了 $\\log_{3}7=n$，于是算出 $\\dfrac{1+mn}{m+mn}$。那个式子在「已知 $\\log_{3}7=n$」的前提下是对的：把 $n$ 换成 $\\frac{n}{m}$ 就得到 $\\dfrac{1+n}{m+n}$，两式等价。但题面给的是 $\\log_{2}7=n$，混用底以后数值变成 $0.903$，与真值 $0.8668$ 不符——这里按题面写。",
+     "textEn": "The scan writes the second line as $\\log_{3}7=n$ and lands on $\\dfrac{1+mn}{m+mn}$. That form is right if the given were $\\log_{3}7=n$ — replacing $n$ by $\\frac{n}{m}$ returns $\\dfrac{1+n}{m+n}$. But the question gives $\\log_{2}7=n$; mixing bases turns the value into $0.903$ instead of $0.8668$. The card follows the question as printed."
+    }
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-09-17",
+   "page": 2,
+   "file": "2025-09-17-p02-1_6.webp",
+   "nq": "notes/q/ch12/2025-09-17-p02-1_6.webp",
+   "topicZh": "把 $5$ 写成 $\\dfrac{10}{2}$",
+   "topicEn": "Write $5$ as $\\dfrac{10}{2}$",
+   "zh": "已知 $\\log 2=a$，$\\log 3=b$，用 $a,b$ 表示 $\\log_{5}12$。",
+   "en": "Given $\\log 2=a$, $\\log 3=b$, express $\\log_{5}12$ with $a,b$.",
+   "hint": "常底对数（没有写底就是 10）里，$12=2^{2}\\times3$ 可以直接用 $a,b$；麻烦的是底 5——把它写成 $\\dfrac{10}{2}$，$\\log5=1-a$ 就出来了。",
+   "hintEn": "With common logs (base 10 when none is written), $12=2^{2}\\times3$ uses $a,b$ directly. The base 5 is the obstacle: write $5=\\dfrac{10}{2}$ so $\\log5=1-a$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "换底：$\\log_{5}12=\\dfrac{\\log12}{\\log5}$。",
+     "textEn": "Change base: $\\log_{5}12=\\dfrac{\\log12}{\\log5}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\log12=\\log\\left(2^{2}\\times3\\right)=2\\log2+\\log3=2a+b$。",
+     "textEn": "$\\log12=\\log\\left(2^{2}\\times3\\right)=2\\log2+\\log3=2a+b$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\log5=\\log\\dfrac{10}{2}=\\log10-\\log2=1-a$。",
+     "textEn": "$\\log5=\\log\\dfrac{10}{2}=\\log10-\\log2=1-a$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "故 $\\log_{5}12=\\dfrac{2a+b}{1-a}$。",
+     "textEn": "Hence $\\log_{5}12=\\dfrac{2a+b}{1-a}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写到 $\\dfrac{\\log\\left(2^{2}\\times3\\right)}{\\log\\frac{10}{2}}$ 就停笔（旁边画了框「2,3,10」提示用哪三个数），最后一步由本站补。数值核对：$a=0.3010$、$b=0.4771$ 时得 $\\dfrac{1.0792}{0.6990}\\approx1.5439$，与 $\\log_{5}12$ 相符。",
+     "textEn": "The scan stops at $\\dfrac{\\log\\left(2^{2}\\times3\\right)}{\\log\\frac{10}{2}}$ (boxing \"2,3,10\" as the numbers to use); the last step is supplied here. Check: with $a=0.3010$, $b=0.4771$ it gives $1.5439$, matching $\\log_{5}12$."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-09-17",
+   "page": 3,
+   "file": "2025-09-17-p03-1_7.webp",
+   "nq": "notes/q/ch12/2025-09-17-p03-1_7.webp",
+   "topicZh": "把 $\\log_{ab/c}y$ 翻成以 $y$ 为底",
+   "topicEn": "Flip $\\log_{ab/c}y$ onto base $y$",
+   "zh": "已知 $\\log_{y}a=2$，$\\log_{y}b=3$，$\\log_{y}c=7$，求 $\\log_{\\frac{ab}{c}}y$ 的值。",
+   "en": "Given $\\log_{y}a=2$, $\\log_{y}b=3$, $\\log_{y}c=7$, find the value of $\\log_{\\frac{ab}{c}}y$.",
+   "hint": "要算的是「以 $\\frac{ab}{c}$ 为底、$y$ 为真数」，三个已知全是「以 $y$ 为底」。把要求的那一坨取倒数翻过来，商的对数变成差，三个数一次带进去。",
+   "hintEn": "The target has base $\\frac{ab}{c}$ and argument $y$, while all three givens are in base $y$. Flip the target by taking a reciprocal; the log of a quotient becomes a difference, and the three numbers drop in.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{\\frac{ab}{c}}y=\\dfrac{1}{\\log_{y}\\frac{ab}{c}}$。",
+     "textEn": "$\\log_{\\frac{ab}{c}}y=\\dfrac{1}{\\log_{y}\\frac{ab}{c}}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\log_{y}\\dfrac{ab}{c}=\\log_{y}a+\\log_{y}b-\\log_{y}c=2+3-7=-2$。",
+     "textEn": "$\\log_{y}\\dfrac{ab}{c}=\\log_{y}a+\\log_{y}b-\\log_{y}c=2+3-7=-2$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "故 $\\log_{\\frac{ab}{c}}y=\\dfrac{1}{-2}=-\\dfrac12$。",
+     "textEn": "Hence $\\log_{\\frac{ab}{c}}y=\\dfrac{1}{-2}=-\\dfrac12$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿第一行就把「翻底」写在最上面，第二步才拆商——顺序很关键：先翻再拆，符号不容易乱。",
+     "textEn": "The scan puts the flip on the first line and only splits the quotient afterwards; flipping first keeps the signs straight."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-09-17",
+   "page": 3,
+   "file": "2025-09-17-p03-1_8.webp",
+   "nq": "notes/q/ch12/2025-09-17-p03-1_8.webp",
+   "topicZh": "先翻成 $\\log_{2}3=\\frac1a$",
+   "topicEn": "First flip to $\\log_{2}3=\\frac1a$",
+   "zh": "已知 $\\log_{3}2=a$，$\\log_{2}5=b$，用 $a,b$ 表示 $\\log_{6}2.5$。",
+   "en": "Given $\\log_{3}2=a$, $\\log_{2}5=b$, express $\\log_{6}2.5$ with $a,b$.",
+   "hint": "两个已知的底不一样，先统一到 2：$\\log_{3}2=a$ 翻过来就是 $\\log_{2}3=\\frac1a$。然后 $2.5=\\frac52$、$6=2\\times3$，分子分母各自拆开，全是 $b$ 与 $\\frac1a$。",
+   "hintEn": "The givens use different bases, so unify on 2: $\\log_{3}2=a$ flips to $\\log_{2}3=\\frac1a$. Then $2.5=\\frac52$ and $6=2\\times3$, so numerator and denominator expand into $b$ and $\\frac1a$ only.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{2}3=\\dfrac1a$，$\\log_{2}5=b$，而 $\\log_{2}2=1$。",
+     "textEn": "$\\log_{2}3=\\dfrac1a$, $\\log_{2}5=b$, and $\\log_{2}2=1$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\log_{6}2.5=\\dfrac{\\log_{2}2.5}{\\log_{2}6}=\\dfrac{\\log_{2}5-\\log_{2}2}{\\log_{2}2+\\log_{2}3}$。",
+     "textEn": "$\\log_{6}2.5=\\dfrac{\\log_{2}2.5}{\\log_{2}6}=\\dfrac{\\log_{2}5-\\log_{2}2}{\\log_{2}2+\\log_{2}3}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$=\\dfrac{b-1}{1+\\frac1a}$，分子分母同乘 $a$：$=\\dfrac{ab-a}{a+1}$。",
+     "textEn": "$=\\dfrac{b-1}{1+\\frac1a}$; multiplying through by $a$ gives $\\dfrac{ab-a}{a+1}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在左边圈了「2,3,5」三个数，提示把 $2.5$ 与 $6$ 都拆成这三个数的乘积与商。数值核对：$a=\\log_{3}2=0.6309$、$b=\\log_{2}5=2.3219$，得 $\\dfrac{1.4650}{1.6309}\\approx0.8983$，与 $\\log_{6}2.5$ 相符。",
+     "textEn": "The scan circles \"2,3,5\" as the three numbers to work with. Check: $a=0.6309$, $b=2.3219$ gives $0.8983$, matching $\\log_{6}2.5$."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-09-17",
+   "page": 3,
+   "file": "2025-09-17-p03-1_9.webp",
+   "nq": "notes/q/ch12/2025-09-17-p03-1_9.webp",
+   "topicZh": "令 $y=3^{x}$，$9^{x}=y^{2}$",
+   "topicEn": "Put $y=3^{x}$, so $9^{x}=y^{2}$",
+   "zh": "解方程式 $9^{x}-6\\left(3^{x}\\right)-27=0$。",
+   "en": "Solve the equation $9^{x}-6\\left(3^{x}\\right)-27=0$.",
+   "hint": "$9^{x}=\\left(3^{x}\\right)^{2}$，所以整条式子只含 $3^{x}$ 一种「料」。令 $y=3^{x}$ 就变成普通二次方程，但解出来的负数根要扔掉——指数函数取不到负值。",
+   "hintEn": "$9^{x}=\\left(3^{x}\\right)^{2}$, so the equation involves only $3^{x}$. Setting $y=3^{x}$ makes it quadratic; discard the negative root, since an exponential is never negative.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $y=3^{x}>0$，则 $9^{x}=y^{2}$，方程化为 $y^{2}-6y-27=0$。",
+     "textEn": "Let $y=3^{x}>0$; then $9^{x}=y^{2}$ and the equation becomes $y^{2}-6y-27=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$(y-9)(y+3)=0\\Rightarrow y=9$ 或 $y=-3$。因 $3^{x}>0$，舍去 $-3$。",
+     "textEn": "$(y-9)(y+3)=0$ gives $y=9$ or $y=-3$; since $3^{x}>0$, reject $-3$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$3^{x}=9=3^{2}\\Rightarrow x=2$。",
+     "textEn": "$3^{x}=9=3^{2}$ gives $x=2$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "验算：$9^{2}-6\\cdot3^{2}-27=81-54-27=0$ ✓。",
+     "textEn": "Check: $81-54-27=0$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧画了两张 $y=3^{x}$ 的草图，第二张专门标出「图像全在 $x$ 轴上方」，用来解释为什么 $y=-3$ 要写 No real root——比单纯写「$>0$」更有说服力。",
+     "textEn": "Two sketches of $y=3^{x}$ sit at the right; the second marks that the curve stays above the $x$-axis, justifying \"No real root\" for $y=-3$ instead of a bare $>0$."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-09-17",
+   "page": 3,
+   "file": "2025-09-17-p03-2_1.webp",
+   "nq": "notes/q/ch12/2025-09-17-p03-2_1.webp",
+   "topicZh": "同底合并后指数为 0",
+   "topicEn": "Merge to one base, then the exponent is 0",
+   "zh": "解方程式 $2^{x^{2}+3x}\\cdot4^{2x+3}=1$。",
+   "en": "Solve the equation $2^{x^{2}+3x}\\cdot4^{2x+3}=1$.",
+   "hint": "$4=2^{2}$，把第二个因子写成 $2^{2(2x+3)}$，两式同底相乘就把指数相加。右边 $1=2^{0}$，于是只剩一句话：指数等于 0。",
+   "hintEn": "Since $4=2^{2}$, the second factor is $2^{2(2x+3)}$; same-base factors multiply by adding exponents. With $1=2^{0}$, the whole equation says only: exponent $=0$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$2^{x^{2}+3x}\\cdot2^{2(2x+3)}=1$，即 $2^{x^{2}+3x+4x+6}=2^{0}$。",
+     "textEn": "$2^{x^{2}+3x}\\cdot2^{2(2x+3)}=1$, i.e. $2^{x^{2}+3x+4x+6}=2^{0}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "底相同且不为 1，指数必相等：$x^{2}+7x+6=0$。",
+     "textEn": "Same base other than 1 forces equal exponents: $x^{2}+7x+6=0$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$(x+1)(x+6)=0\\Rightarrow x=-1$ 或 $x=-6$。",
+     "textEn": "$(x+1)(x+6)=0$ gives $x=-1$ or $x=-6$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在 $2^{x^{2}+3x+4x+6}=1$ 这一步下面先写 $\\log_{2}1$ 再写 0，等于用对数把「$1=2^{0}$」这件事显式化；熟练后可以像上面那样直接写 0。",
+     "textEn": "Between the merged line and $=0$ the scan writes $\\log_{2}1$ — making \"$1=2^{0}$\" explicit. Once comfortable, the 0 can be written directly."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-09-17",
+   "page": 4,
+   "file": "2025-09-17-p04-2_2.webp",
+   "nq": "notes/q/ch12/2025-09-17-p04-2_2.webp",
+   "topicZh": "平方与立方先算 $\\sqrt{x}+\\frac1{\\sqrt{x}}$",
+   "topicEn": "Square and cube $\\sqrt{x}+\\frac1{\\sqrt{x}}$",
+   "zh": "已知 $\\sqrt{x}+\\dfrac{1}{\\sqrt{x}}=3$，求 (a) $x+\\dfrac1x$；(b) $x^{\\frac32}+x^{-\\frac32}$。",
+   "en": "Given $\\sqrt{x}+\\dfrac{1}{\\sqrt{x}}=3$, find (a) $x+\\dfrac1x$; (b) $x^{\\frac32}+x^{-\\frac32}$.",
+   "hint": "两问都是「把已知那条等式整体平方／立方」。平方时中间项 $2\\sqrt{x}\\cdot\\frac1{\\sqrt{x}}=2$ 是个常数；立方时中间项会留下一个 $3\\left(\\sqrt{x}+\\frac1{\\sqrt{x}}\\right)$，正好又能代回 3。",
+   "hintEn": "Both parts square or cube the given relation as a whole. Squaring leaves the constant middle term $2\\sqrt{x}\\cdot\\frac1{\\sqrt{x}}=2$; cubing leaves $3\\left(\\sqrt{x}+\\frac1{\\sqrt{x}}\\right)$, which substitutes back as 3.",
+   "sol": [
+    {
+     "label": "(a)①",
+     "labelEn": "a-1",
+     "text": "$\\left(\\sqrt{x}+\\dfrac1{\\sqrt{x}}\\right)^{2}=3^{2}$，即 $x+2\\cdot\\sqrt{x}\\cdot\\dfrac1{\\sqrt{x}}+\\dfrac1x=9$。",
+     "textEn": "$\\left(\\sqrt{x}+\\dfrac1{\\sqrt{x}}\\right)^{2}=3^{2}$, i.e. $x+2\\cdot\\sqrt{x}\\cdot\\dfrac1{\\sqrt{x}}+\\dfrac1x=9$."
+    },
+    {
+     "label": "(a)②",
+     "labelEn": "a-2",
+     "text": "中间项 $\\sqrt{x}\\cdot\\dfrac1{\\sqrt{x}}=1$，故 $x+\\dfrac1x=9-2=7$。",
+     "textEn": "The middle term is $\\sqrt{x}\\cdot\\dfrac1{\\sqrt{x}}=1$, so $x+\\dfrac1x=9-2=7$."
+    },
+    {
+     "label": "(b)①",
+     "labelEn": "b-1",
+     "text": "用 $(a+b)^{3}=a^{3}+3a^{2}b+3ab^{2}+b^{3}$：$\\left(\\sqrt{x}+\\dfrac1{\\sqrt{x}}\\right)^{3}=27$。",
+     "textEn": "Using $(a+b)^{3}=a^{3}+3a^{2}b+3ab^{2}+b^{3}$: $\\left(\\sqrt{x}+\\dfrac1{\\sqrt{x}}\\right)^{3}=27$."
+    },
+    {
+     "label": "(b)②",
+     "labelEn": "b-2",
+     "text": "展开得 $x^{\\frac32}+3\\cdot x\\cdot\\dfrac1{\\sqrt{x}}+3\\cdot\\sqrt{x}\\cdot\\dfrac1x+x^{-\\frac32}=27$，中间两项都等于 $\\sqrt{x}$、$\\dfrac1{\\sqrt{x}}$，合起来是 $3\\left(\\sqrt{x}+\\dfrac1{\\sqrt{x}}\\right)$。",
+     "textEn": "Expanding: $x^{\\frac32}+3\\cdot x\\cdot\\dfrac1{\\sqrt{x}}+3\\cdot\\sqrt{x}\\cdot\\dfrac1x+x^{-\\frac32}=27$; the two middle terms collapse into $3\\left(\\sqrt{x}+\\dfrac1{\\sqrt{x}}\\right)$."
+    },
+    {
+     "label": "(b)③",
+     "labelEn": "b-3",
+     "text": "故 $x^{\\frac32}+x^{-\\frac32}=27-3\\times3=18$。",
+     "textEn": "Hence $x^{\\frac32}+x^{-\\frac32}=27-3\\times3=18$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在右上角写了 $(a\\pm b)^{3}$ 的展开式当公式卡，再套进去。两问其实是同一个套路的两次练习：平方出 $x+\\frac1x$，立方出 $x^{3/2}+x^{-3/2}$，中间项都会被已知条件吃掉。",
+     "textEn": "The scan keeps $(a\\pm b)^{3}$ in the corner as a formula card, then substitutes. Both parts are the same move twice: squaring yields $x+\\frac1x$, cubing yields $x^{3/2}+x^{-3/2}$, and the cross terms are absorbed by the givens."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-09-17",
+   "page": 4,
+   "file": "2025-09-17-p04-2_3.webp",
+   "nq": "notes/q/ch12/2025-09-17-p04-2_3.webp",
+   "topicZh": "底 $\\frac13$ 要翻成 3 并**变号**",
+   "topicEn": "Base $\\frac13$ must flip to 3 — and the inequality sign turns",
+   "zh": "解不等式 $3^{x^{2}-2x+1}<\\left(\\dfrac13\\right)^{2x^{2}+x-5}$。",
+   "en": "Solve the inequality $3^{x^{2}-2x+1}<\\left(\\dfrac13\\right)^{2x^{2}+x-5}$.",
+   "hint": "右边底是 $\\frac13$，先写成 $3^{-(2x^{2}+x-5)}$ 把底统一。两边同底以后比较指数——但要注意底 $3>1$，函数递增，**不等号方向不变**；若底小于 1 才要反过来。",
+   "hintEn": "The right side has base $\\frac13$; rewrite it as $3^{-(2x^{2}+x-5)}$ to unify. Then compare exponents — the base $3>1$ is increasing, so the inequality **keeps its direction**; only a base below 1 would reverse it.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\left(\\dfrac13\\right)^{2x^{2}+x-5}=3^{-\\left(2x^{2}+x-5\\right)}=3^{-2x^{2}-x+5}$。",
+     "textEn": "$\\left(\\dfrac13\\right)^{2x^{2}+x-5}=3^{-\\left(2x^{2}+x-5\\right)}=3^{-2x^{2}-x+5}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "底 $3>1$，故 $x^{2}-2x+1<-2x^{2}-x+5$。",
+     "textEn": "Since $3>1$, $x^{2}-2x+1<-2x^{2}-x+5$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "移项：$3x^{2}-x-4<0$，因式分解 $(x+1)(3x-4)<0$。",
+     "textEn": "Rearranging: $3x^{2}-x-4<0$, i.e. $(x+1)(3x-4)<0$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "两根 $-1$ 与 $\\dfrac43$，抛物线开口向上，取两根之间：$-1<x<\\dfrac43$。",
+     "textEn": "Roots $-1$ and $\\dfrac43$; the parabola opens upward, so take between the roots: $-1<x<\\dfrac43$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧专门画了个小框讨论「$\\left(\\frac13\\right)^{x+1}<\\left(\\frac13\\right)^{2x+5}$」，写「底 $<1$，**变号**」，得到 $x+1>2x+5$。这是老师故意并排摆的对照：同一类题，底 $>1$ 不变号、底 $<1$ 要变号，混了就全错。",
+     "textEn": "The margin sets up a contrast case $\\left(\\frac13\\right)^{x+1}<\\left(\\frac13\\right)^{2x+5}$ with \"base $<1$, flip the sign\", giving $x+1>2x+5$. It is a deliberate side-by-side: same type of question, base $>1$ keeps the sign, base $<1$ turns it."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-09-17",
+   "page": 4,
+   "file": "2025-09-17-p04-2_4.webp",
+   "nq": "notes/q/ch12/2025-09-17-p04-2_4.webp",
+   "topicZh": "$2^{4x}$ 与 $4^{2x}$ 是同一个数",
+   "topicEn": "$2^{4x}$ and $4^{2x}$ are the same number",
+   "zh": "解方程式 $2^{4x}-3\\left(4^{x}\\right)+2=0$。",
+   "en": "Solve the equation $2^{4x}-3\\left(4^{x}\\right)+2=0$.",
+   "hint": "$2^{4x}=\\left(2^{4}\\right)^{x}=16^{x}$，而 $4^{2x}=\\left(4^{x}\\right)^{2}$——所以 $2^{4x}$ 其实就是 $\\left(4^{x}\\right)^{2}$，整条式子是 $4^{x}$ 的二次方程。",
+   "hintEn": "$2^{4x}=\\left(2^{4}\\right)^{x}=16^{x}$ and $4^{2x}=\\left(4^{x}\\right)^{2}$, so $2^{4x}$ is exactly $\\left(4^{x}\\right)^{2}$: the equation is quadratic in $4^{x}$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$2^{4x}=\\left(2^{2}\\right)^{2x}=4^{2x}=\\left(4^{x}\\right)^{2}$，令 $y=4^{x}>0$。",
+     "textEn": "$2^{4x}=\\left(2^{2}\\right)^{2x}=4^{2x}=\\left(4^{x}\\right)^{2}$; let $y=4^{x}>0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "方程化为 $y^{2}-3y+2=0$，即 $(y-1)(y-2)=0$，$y=1$ 或 $y=2$。",
+     "textEn": "This gives $y^{2}-3y+2=0$, i.e. $(y-1)(y-2)=0$, so $y=1$ or $y=2$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$4^{x}=1\\Rightarrow x=0$；$4^{x}=2\\Rightarrow x=\\log_{4}2=\\dfrac12$。",
+     "textEn": "$4^{x}=1$ gives $x=0$; $4^{x}=2$ gives $x=\\log_{4}2=\\dfrac12$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $4^{x}=y$ 与 $4^{2x}=y^{2}$ 并排写在换元处，先把「$2^{4x}=4^{2x}$」这层等价关系认下来，换元才合法。这一步认不出来，题目会卡在开头。",
+     "textEn": "The scan writes $4^{x}=y$ beside $4^{2x}=y^{2}$, pinning down \"$2^{4x}=4^{2x}$\" first; the substitution is only legal once that equivalence is seen. Miss it and the question stalls on line one."
+    }
+   ]
+  },
+  {
+   "no": "1.1b",
+   "date": "2025-09-17",
+   "page": 5,
+   "file": "2025-09-17-p05-1_1.webp",
+   "nq": "notes/q/ch12/2025-09-17-p05-1_1.webp",
+   "topicZh": "反解 $f(10^{x})$：令 $y=10^{x}$",
+   "topicEn": "Unwrap $f(10^{x})$: put $y=10^{x}$",
+   "zh": "已知 $f\\left(10^{x}\\right)=x$，则 $f(3)=$ ____。",
+   "en": "Given $f\\left(10^{x}\\right)=x$, then $f(3)=$ ____.",
+   "hint": "括号里塞着的是一整块 $10^{x}$，不是 $x$。令 $y=10^{x}$ 反解出 $x=\\log y$，就得到 $f(y)=\\log y$——即 $f$ 本身就是常用对数。",
+   "hintEn": "What sits in the bracket is the whole block $10^{x}$, not $x$. Put $y=10^{x}$ and solve $x=\\log y$, giving $f(y)=\\log y$ — the function itself is the common log.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $y=10^{x}$，则 $x=\\log y$。",
+     "textEn": "Let $y=10^{x}$; then $x=\\log y$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "代回已知：$f(y)=\\log y$，即 $f(x)=\\log x$。",
+     "textEn": "Substituting back: $f(y)=\\log y$, i.e. $f(x)=\\log x$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "求 $f(3)=\\log 3$，选 D。",
+     "textEn": "So $f(3)=\\log 3$, answer D."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧还留了一个同类示范 $f(x+2)=x^{2}-3$ 的换元（令 $x+2=y$ 得 $f(y)=(y-2)^{2}-3$），说明这类「括号里是一整块」的题统一用「令整块 $=y$」的套路。选 D 在原卷上被圈出。",
+     "textEn": "The margin keeps a parallel demo $f(x+2)=x^{2}-3$ (put $x+2=y$, get $f(y)=(y-2)^{2}-3$): whenever the bracket holds a whole block, let that block be $y$. D is circled on the sheet."
+    }
+   ],
+   "opts": [
+    {
+     "zh": "$3$",
+     "en": "$3$"
+    },
+    {
+     "zh": "$10^{3}$",
+     "en": "$10^{3}$"
+    },
+    {
+     "zh": "$3^{10}$",
+     "en": "$3^{10}$"
+    },
+    {
+     "zh": "$\\log 3$",
+     "en": "$\\log 3$"
+    }
+   ],
+   "ans": "D"
+  },
+  {
+   "no": "2.5",
+   "date": "2025-09-17",
+   "page": 5,
+   "file": "2025-09-17-p05-2_5.webp",
+   "nq": "notes/q/ch12/2025-09-17-p05-2_5.webp",
+   "topicZh": "$\\log_{x}8$ 与 $\\log_{8}x$ 互为倒数",
+   "topicEn": "$\\log_{x}8$ is the reciprocal of $\\log_{8}x$",
+   "zh": "解方程式 $9\\log_{8}x-2\\log_{x}8+3=0$。",
+   "en": "Solve the equation $9\\log_{8}x-2\\log_{x}8+3=0$.",
+   "hint": "两个对数的底与真数正好对调，必为倒数关系。令 $y=\\log_{8}x$，则 $\\log_{x}8=\\frac1y$，整条式子变成 $y$ 的分式方程，乘 $y$ 就成二次。",
+   "hintEn": "The two logs have base and argument swapped, so they are reciprocals. Put $y=\\log_{8}x$; then $\\log_{x}8=\\frac1y$ and the equation becomes a fractional equation in $y$ — multiply by $y$ for a quadratic.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $y=\\log_{8}x$（$x>0$，$x\\ne1$），则 $\\log_{x}8=\\dfrac1y$。",
+     "textEn": "Let $y=\\log_{8}x$ with $x>0$, $x\\ne1$; then $\\log_{x}8=\\dfrac1y$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "方程化为 $9y-\\dfrac2y+3=0$，两边乘 $y$：$9y^{2}+3y-2=0$。",
+     "textEn": "This gives $9y-\\dfrac2y+3=0$; multiplying by $y$: $9y^{2}+3y-2=0$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$(3y-1)(3y+2)=0\\Rightarrow y=\\dfrac13$ 或 $y=-\\dfrac23$。",
+     "textEn": "$(3y-1)(3y+2)=0$ gives $y=\\dfrac13$ or $y=-\\dfrac23$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\log_{8}x=\\dfrac13\\Rightarrow x=8^{\\frac13}=2$；$\\log_{8}x=-\\dfrac23\\Rightarrow x=8^{-\\frac23}=\\dfrac14$。",
+     "textEn": "$\\log_{8}x=\\dfrac13$ gives $x=8^{\\frac13}=2$; $\\log_{8}x=-\\dfrac23$ gives $x=8^{-\\frac23}=\\dfrac14$."
+    },
+    {
+     "label": "⑤",
+     "labelEn": "5",
+     "text": "验算 $x=2$：$9\\log_{8}2-2\\log_{2}8+3=9\\cdot\\dfrac13-2\\cdot3+3=0$ ✓；$x=\\dfrac14$ 同理成立。",
+     "textEn": "Check $x=2$: $9\\cdot\\dfrac13-2\\cdot3+3=0$ ✓; $x=\\dfrac14$ likewise."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右边另起一栏试了「令 $\\log_{x}8=y$」的走法，算出 $\\log_{x}8=-\\frac23$ 后卡在 $8=x^{-2/3}$、$x=\\sqrt[3]{\\frac{1}{8^{2}}}$，自己在旁边写「麻烦？！」——同一题换元方向选错，代数会陡增。这是老师留下的对照笔记。",
+     "textEn": "A side column tries $y=\\log_{x}8$, reaches $\\log_{x}8=-\\frac23$ and stalls at $8=x^{-2/3}$, $x=\\sqrt[3]{\\frac{1}{8^{2}}}$ with \"麻烦？!\" in the margin — pick the substitution the other way and the algebra balloons."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-09-17",
+   "page": 5,
+   "file": "2025-09-17-p05-2_6.webp",
+   "nq": "notes/q/ch12/2025-09-17-p05-2_6.webp",
+   "topicZh": "$\\log_{9}x=\\frac12\\log_{3}x$",
+   "topicEn": "$\\log_{9}x=\\frac12\\log_{3}x$",
+   "zh": "解方程式 $\\log_{3}x-\\log_{9}x=\\log_{3}x\\cdot\\log_{9}x$。",
+   "en": "Solve the equation $\\log_{3}x-\\log_{9}x=\\log_{3}x\\cdot\\log_{9}x$.",
+   "hint": "$9=3^{2}$，所以 $\\log_{9}x=\\frac12\\log_{3}x$，全式只剩 $\\log_{3}x$ 一种料。令 $y=\\log_{3}x$，左右两边都是 $y$ 的一次式，整理后是 $y=y^{2}$。",
+   "hintEn": "Since $9=3^{2}$, $\\log_{9}x=\\frac12\\log_{3}x$ and only $\\log_{3}x$ remains. Put $y=\\log_{3}x$; both sides are linear in $y$, and it collapses to $y=y^{2}$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{9}x=\\dfrac{\\log_{3}x}{\\log_{3}9}=\\dfrac12\\log_{3}x$。",
+     "textEn": "$\\log_{9}x=\\dfrac{\\log_{3}x}{\\log_{3}9}=\\dfrac12\\log_{3}x$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "令 $y=\\log_{3}x$：$y-\\dfrac12y=y\\cdot\\dfrac12y$，即 $\\dfrac12y=\\dfrac12y^{2}$。",
+     "textEn": "Let $y=\\log_{3}x$: $y-\\dfrac12y=y\\cdot\\dfrac12y$, i.e. $\\dfrac12y=\\dfrac12y^{2}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "两边乘 2：$y=y^{2}\\Rightarrow y(y-1)=0\\Rightarrow y=0$ 或 $y=1$。",
+     "textEn": "Multiplying by 2: $y=y^{2}$, so $y(y-1)=0$, giving $y=0$ or $y=1$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\log_{3}x=0\\Rightarrow x=3^{0}=1$；$\\log_{3}x=1\\Rightarrow x=3$。",
+     "textEn": "$\\log_{3}x=0$ gives $x=1$; $\\log_{3}x=1$ gives $x=3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在换元前先把 $\\log_{9}x$ 写成 $\\frac12\\log_{3}x$，并对两个根都写了 checking。这里 $x=1$ 时 $\\log_{9}1=\\log_{3}1=0$，两边都是 0，不算「真数为 1 的无意义」——因为真数是 $x$ 不是底。",
+     "textEn": "Before substituting, the scan rewrites $\\log_{9}x$ as $\\frac12\\log_{3}x$ and checks both roots. At $x=1$ both sides are 0 — no problem here, since 1 is the argument, not the base."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-09-17",
+   "page": 5,
+   "file": "2025-09-17-p05-2_7.webp",
+   "nq": "notes/q/ch12/2025-09-17-p05-2_7.webp",
+   "topicZh": "三项成 A.P.：中间项的 2 倍 = 两端之和",
+   "topicEn": "Three terms in A.P.: twice the middle equals the sum of the ends",
+   "zh": "已知 $\\log(x-3)$，$\\log(x+1)$，$\\log(4x-2)$ 成等差数列，求 $x$ 的值。",
+   "en": "Given that $\\log(x-3)$, $\\log(x+1)$, $\\log(4x-2)$ form an A.P., find the value of $x$.",
+   "hint": "等差数列的核心性质只有一条：中间项的两倍等于两端之和。对三个对数用这条，得 $2\\log(x+1)=\\log(x-3)+\\log(4x-2)$，再靠对数的加减把它还原成一次方程。",
+   "hintEn": "An A.P. has one defining property: twice the middle term equals the sum of the other two. Apply it, giving $2\\log(x+1)=\\log(x-3)+\\log(4x-2)$, then use log laws to turn it into an ordinary equation.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "A.P. 性质：$2\\log(x+1)=\\log(x-3)+\\log(4x-2)$。",
+     "textEn": "A.P. property: $2\\log(x+1)=\\log(x-3)+\\log(4x-2)$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "两边都收成一个对数：$\\log(x+1)^{2}=\\log\\left[(x-3)(4x-2)\\right]$，故 $(x+1)^{2}=(x-3)(4x-2)$。",
+     "textEn": "Collapse each side: $\\log(x+1)^{2}=\\log\\left[(x-3)(4x-2)\\right]$, so $(x+1)^{2}=(x-3)(4x-2)$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "展开：$x^{2}+2x+1=4x^{2}-14x+6$，整理得 $3x^{2}-16x+5=0$。",
+     "textEn": "Expanding: $x^{2}+2x+1=4x^{2}-14x+6$, i.e. $3x^{2}-16x+5=0$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$(3x-1)(x-5)=0\\Rightarrow x=\\dfrac13$ 或 $x=5$。",
+     "textEn": "$(3x-1)(x-5)=0$ gives $x=\\dfrac13$ or $x=5$."
+    },
+    {
+     "label": "⑤",
+     "labelEn": "5",
+     "text": "检验真数为正：$x=\\dfrac13$ 时 $x-3<0$，舍；$x=5$ 时三个真数为 $2,6,18$ 均正，保留。故 $x=5$。",
+     "textEn": "Check positivity: at $x=\\dfrac13$, $x-3<0$, reject; at $x=5$ the arguments are $2,6,18$, all positive. So $x=5$."
+    },
+    {
+     "label": "⑥",
+     "labelEn": "6",
+     "text": "验算：$\\log2,\\log6,\\log18$ 的公差 $=\\log6-\\log2=\\log3=\\log18-\\log6$ ✓。",
+     "textEn": "Check: the common difference is $\\log6-\\log2=\\log3=\\log18-\\log6$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在这题旁边写着「还没学！」——老师当时跳过没讲，所以卷面没有解答，上面的过程由本站补。补的时候多了一步检验真数，这题正是靠它把 $x=\\frac13$ 删掉的；只写「$x=\\frac13$ 或 5」会留下一个无意义的根。",
+     "textEn": "The scan says \"还没学!\" beside the item — skipped in class, so there is no worked solution and the one above is supplied here. The domain check is not optional: it is what removes $x=\\frac13$; stopping at \"$x=\\frac13$ or 5\" leaves a meaningless root."
+    }
+   ]
+  },
+  {
+   "no": "1.2b",
+   "date": "2025-09-17",
+   "page": 6,
+   "file": "2025-09-17-p06-1_2.webp",
+   "nq": "notes/q/ch12/2025-09-17-p06-1_2.webp",
+   "topicZh": "两根之积与和：$-\\frac32$ 与 $\\frac12$",
+   "topicEn": "Sum and product of roots: $-\\frac32$ and $\\frac12$",
+   "zh": "已知 $\\log a$、$\\log b$ 是 $2x^{2}+3x+1=0$ 的两个实根，求 $\\log_{a}b+\\log_{b}a$ 的值。",
+   "en": "Given that $\\log a$ and $\\log b$ are the two real roots of $2x^{2}+3x+1=0$, find the value of $\\log_{a}b+\\log_{b}a$.",
+   "hint": "把 $\\log a$、$\\log b$ 当成两个数，它们的和与积直接用韦达定理。要求的那一坨换成商的形式后，分子是平方和、分母是积——平方和再用 $(p+q)^{2}-2pq$ 拼出来。",
+   "hintEn": "Treat $\\log a$ and $\\log b$ as two numbers whose sum and product come from Vieta. Rewriting the target as quotients makes the numerator a sum of squares and the denominator a product; build the sum of squares with $(p+q)^{2}-2pq$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "设 $p=\\log a$，$q=\\log b$。由韦达：$p+q=-\\dfrac32$，$pq=\\dfrac12$。",
+     "textEn": "Let $p=\\log a$, $q=\\log b$. Vieta gives $p+q=-\\dfrac32$, $pq=\\dfrac12$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\log_{a}b+\\log_{b}a=\\dfrac{\\log b}{\\log a}+\\dfrac{\\log a}{\\log b}=\\dfrac{p^{2}+q^{2}}{pq}$。",
+     "textEn": "$\\log_{a}b+\\log_{b}a=\\dfrac{\\log b}{\\log a}+\\dfrac{\\log a}{\\log b}=\\dfrac{p^{2}+q^{2}}{pq}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$p^{2}+q^{2}=(p+q)^{2}-2pq=\\dfrac94-1=\\dfrac54$。",
+     "textEn": "$p^{2}+q^{2}=(p+q)^{2}-2pq=\\dfrac94-1=\\dfrac54$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "故原式 $=\\dfrac{5/4}{1/2}=\\dfrac52$。",
+     "textEn": "Hence the value is $\\dfrac{5/4}{1/2}=\\dfrac52$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在右边另起一小块写「$\\alpha+\\beta$、$\\alpha\\beta$ 同号」的讨论，其实是顺带说明两根都负（$-\\frac32<0$、$\\frac12>0$），所以 $\\log a$、$\\log b$ 都小于 0，对应的 $a,b$ 都落在 $(0,1)$——定义域上没问题。",
+     "textEn": "A side block notes that $\\alpha+\\beta$ and $\\alpha\\beta$ share a sign, so both roots are negative ($p+q<0$, $pq>0$); hence $\\log a,\\log b<0$ and $a,b\\in(0,1)$, which keeps the bases legal."
+    }
+   ]
+  },
+  {
+   "no": "1.3b",
+   "date": "2025-09-17",
+   "page": 6,
+   "file": "2025-09-17-p06-1_3.webp",
+   "nq": "notes/q/ch12/2025-09-17-p06-1_3.webp",
+   "topicZh": "两式相加凑出 $4\\left(\\log_{2}a+\\log_{2}b\\right)$",
+   "topicEn": "Add the two equations to build $4\\left(\\log_{2}a+\\log_{2}b\\right)$",
+   "zh": "已知 $\\log_{8}a+\\log_{4}b^{2}=5$，$\\log_{8}b+\\log_{4}a^{2}=7$，求 $\\log_{2}ab$ 的值。",
+   "en": "Given $\\log_{8}a+\\log_{4}b^{2}=5$ and $\\log_{8}b+\\log_{4}a^{2}=7$, find the value of $\\log_{2}ab$.",
+   "hint": "底 $8=2^{3}$、$4=2^{2}$，全部换成以 2 为底。$\\log_{4}b^{2}=2\\log_{4}b=\\log_{2}b$ 这一步能把系数吃掉。整理后两条式子的系数正好对称，相加就只剩 $\\log_{2}a+\\log_{2}b$。",
+   "hintEn": "Bases $8=2^{3}$ and $4=2^{2}$ all become base 2, and $\\log_{4}b^{2}=2\\log_{4}b=\\log_{2}b$ kills the coefficient. After tidying, the two equations have symmetric coefficients, so adding leaves only $\\log_{2}a+\\log_{2}b$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{8}a=\\dfrac13\\log_{2}a$，$\\log_{4}b^{2}=\\dfrac{2}{2}\\log_{2}b=\\log_{2}b$。",
+     "textEn": "$\\log_{8}a=\\dfrac13\\log_{2}a$ and $\\log_{4}b^{2}=\\dfrac{2}{2}\\log_{2}b=\\log_{2}b$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "第一式：$\\dfrac13\\log_{2}a+\\log_{2}b=5$，乘 3 得 $\\log_{2}a+3\\log_{2}b=15$ ——①",
+     "textEn": "First: $\\dfrac13\\log_{2}a+\\log_{2}b=5$; times 3 gives $\\log_{2}a+3\\log_{2}b=15$ — (1)."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "第二式同理：$3\\log_{2}a+\\log_{2}b=21$ ——②",
+     "textEn": "Likewise the second gives $3\\log_{2}a+\\log_{2}b=21$ — (2)."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "①+②：$4\\left(\\log_{2}a+\\log_{2}b\\right)=36$，故 $\\log_{2}ab=9$。",
+     "textEn": "(1)+(2): $4\\left(\\log_{2}a+\\log_{2}b\\right)=36$, so $\\log_{2}ab=9$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把两式先通分再相加，最后直接写 $4\\left(\\log_{2}a+\\log_{2}b\\right)=36$——这一步跳过了「系数相加」的说明，本站补成两根对称式相加的写法更清楚。原卷还在右上角写了「2、3、5」提示底与指数。",
+     "textEn": "The scan adds the two after clearing fractions and jumps straight to $4\\left(\\log_{2}a+\\log_{2}b\\right)=36$; the symmetric-coefficient step is spelled out here. The corner notes \"2,3,5\" for the bases involved."
+    }
+   ]
+  },
+  {
+   "no": "1.5b",
+   "date": "2025-09-17",
+   "page": 6,
+   "file": "2025-09-17-p06-1_5.webp",
+   "nq": "notes/q/ch12/2025-09-17-p06-1_5.webp",
+   "topicZh": "令三式同等于 $k$，再取倒数",
+   "topicEn": "Set all three equal to $k$, then take reciprocals",
+   "zh": "已知 $2^{p}=3^{q}=12^{r}$，用 $p,q$ 表示 $r$。",
+   "en": "Given $2^{p}=3^{q}=12^{r}$, express $r$ with $p,q$.",
+   "hint": "三个幂相等，就设它们同等于 $k$，于是 $p,q,r$ 都变成以 $k$ 为底的对数。取倒数后 $1/p$、$1/q$、$1/r$ 分别是 $\\log_{k}2$、$\\log_{k}3$、$\\log_{k}12$——而 $12=2^{2}\\times3$，一次加法就把三者连起来。",
+   "hintEn": "Equal powers: set all to $k$, so $p,q,r$ become logs in base $k$. Reciprocals give $\\log_{k}2,\\log_{k}3,\\log_{k}12$, and $12=2^{2}\\times3$ links them by one addition.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $2^{p}=3^{q}=12^{r}=k$，则 $p=\\log_{2}k$，$q=\\log_{3}k$，$r=\\log_{12}k$。",
+     "textEn": "Let $2^{p}=3^{q}=12^{r}=k$; then $p=\\log_{2}k$, $q=\\log_{3}k$, $r=\\log_{12}k$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "取倒数：$\\dfrac1p=\\log_{k}2$，$\\dfrac1q=\\log_{k}3$，$\\dfrac1r=\\log_{k}12$。",
+     "textEn": "Reciprocals: $\\dfrac1p=\\log_{k}2$, $\\dfrac1q=\\log_{k}3$, $\\dfrac1r=\\log_{k}12$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\dfrac1r=\\log_{k}12=\\log_{k}\\left(2^{2}\\times3\\right)=2\\log_{k}2+\\log_{k}3=\\dfrac2p+\\dfrac1q$。",
+     "textEn": "$\\dfrac1r=\\log_{k}12=\\log_{k}\\left(2^{2}\\times3\\right)=2\\log_{k}2+\\log_{k}3=\\dfrac2p+\\dfrac1q$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "右边通分：$\\dfrac1r=\\dfrac{2q+p}{pq}$，故 $r=\\dfrac{pq}{2q+p}$。",
+     "textEn": "Over a common denominator: $\\dfrac1r=\\dfrac{2q+p}{pq}$, so $r=\\dfrac{pq}{2q+p}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿的路径是「$p=\\log_{2}k$ → $\\frac1p=\\log_{k}2$」，用三条竖线把 $2^{p}=k$、$3^{q}=k$、$12^{r}=k$ 摆在一起，再在右边一路推 $\\frac1r=\\frac1p+\\frac1p+\\frac1q$，最后翻回 $r$。注意 $\\frac2p$ 拆成两个 $\\frac1p$ 是这里唯一的技巧。",
+     "textEn": "The scan lines up $2^{p}=k$, $3^{q}=k$, $12^{r}=k$ with vertical bars, walks to $\\frac1r=\\frac1p+\\frac1p+\\frac1q$, then flips back to $r$. Splitting $\\frac2p$ into $\\frac1p+\\frac1p$ is the only trick."
+    }
+   ]
+  },
+  {
+   "no": "1.4b",
+   "date": "2025-09-17",
+   "page": 7,
+   "file": "2025-09-17-p07-1_4.webp",
+   "nq": "notes/q/ch12/2025-09-17-p07-1_4.webp",
+   "topicZh": "$1/a$ 与 $1/b$ 都换成以 $m$ 为底",
+   "topicEn": "Turn $1/a$ and $1/b$ into base $m$",
+   "zh": "已知 $\\log_{4}m=a$，$\\log_{12}m=b$，用 $a,b$ 表示 $\\log_{48}3$。",
+   "en": "Given $\\log_{4}m=a$ and $\\log_{12}m=b$, express $\\log_{48}3$ with $a,b$.",
+   "hint": "两个已知的底是 4 和 12，要求的底是 48，真数是 3——三个底都不搭。但它们都能用 $m$ 串起来：先把 $\\frac1a$、$\\frac1b$ 读成 $\\log_{m}4$ 与 $\\log_{m}12$，而 $3=\\frac{12}{4}$、$48=12\\times4$。",
+   "hintEn": "The givens use bases 4 and 12, the target uses 48 with argument 3 — nothing matches. But $m$ links them: read $\\frac1a,\\frac1b$ as $\\log_{m}4$ and $\\log_{m}12$, while $3=\\frac{12}{4}$ and $48=12\\times4$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "翻底：$\\log_{m}4=\\dfrac1a$，$\\log_{m}12=\\dfrac1b$。",
+     "textEn": "Flipping: $\\log_{m}4=\\dfrac1a$, $\\log_{m}12=\\dfrac1b$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "换到以 $m$ 为底：$\\log_{48}3=\\dfrac{\\log_{m}3}{\\log_{m}48}$。",
+     "textEn": "Change to base $m$: $\\log_{48}3=\\dfrac{\\log_{m}3}{\\log_{m}48}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\log_{m}3=\\log_{m}\\dfrac{12}{4}=\\dfrac1b-\\dfrac1a$；$\\log_{m}48=\\log_{m}(12\\times4)=\\dfrac1b+\\dfrac1a$。",
+     "textEn": "$\\log_{m}3=\\log_{m}\\dfrac{12}{4}=\\dfrac1b-\\dfrac1a$ and $\\log_{m}48=\\log_{m}(12\\times4)=\\dfrac1b+\\dfrac1a$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "相除，分子分母同乘 $ab$：$\\log_{48}3=\\dfrac{a-b}{a+b}$。",
+     "textEn": "Dividing and multiplying through by $ab$: $\\log_{48}3=\\dfrac{a-b}{a+b}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "这份笔记里 1.4 出现了两次：第 6 页只抄了题面、空着；第 7 页才有完整过程，就是这个 $(a-b)/(a+b)$。两页的图都在原稿区可查，卡按第 7 页的解法写。数值核对：取 $m=2$，$a=0.5$、$b=0.2789$，得 $0.2839$，与 $\\log_{48}3$ 相符。",
+     "textEn": "Item 1.4 appears twice in this set: page 6 copies the question and leaves it blank, page 7 has the full working — this $(a-b)/(a+b)$. The card follows page 7. Check with $m=2$: $a=0.5$, $b=0.2789$ gives $0.2839$, matching $\\log_{48}3$."
+    }
+   ],
+   "files": [
+    "2025-09-17-p06-1_4.webp"
+   ]
+  },
+  {
+   "no": "1.6b",
+   "date": "2025-09-17",
+   "page": 7,
+   "file": "2025-09-17-p07-1_6.webp",
+   "nq": "notes/q/ch12/2025-09-17-p07-1_6.webp",
+   "topicZh": "$\\frac1x+\\frac1y$ 其实就是 $\\log_{k}15$",
+   "topicEn": "$\\frac1x+\\frac1y$ is $\\log_{k}15$",
+   "zh": "已知 $3^{x}=5^{y}=15^{z}$，用 $z$ 表示 $\\dfrac{2(x+y)}{xy}$。",
+   "en": "Given $3^{x}=5^{y}=15^{z}$, simplify $\\dfrac{2(x+y)}{xy}$ in terms of $z$.",
+   "hint": "先把要化简的式子拆开：$\\frac{x+y}{xy}=\\frac1x+\\frac1y$。三个幂相等，令同等于 $k$，则 $\\frac1x=\\log_{k}3$、$\\frac1y=\\log_{k}5$，加起来正好是 $\\log_{k}15=\\frac1z$。",
+   "hintEn": "First split: $\\frac{x+y}{xy}=\\frac1x+\\frac1y$. Set the three powers equal to $k$; then $\\frac1x=\\log_{k}3$ and $\\frac1y=\\log_{k}5$, whose sum is $\\log_{k}15=\\frac1z$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $3^{x}=5^{y}=15^{z}=k$，则 $\\dfrac1x=\\log_{k}3$，$\\dfrac1y=\\log_{k}5$，$\\dfrac1z=\\log_{k}15$。",
+     "textEn": "Let $3^{x}=5^{y}=15^{z}=k$; then $\\dfrac1x=\\log_{k}3$, $\\dfrac1y=\\log_{k}5$, $\\dfrac1z=\\log_{k}15$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\dfrac{x+y}{xy}=\\dfrac1x+\\dfrac1y=\\log_{k}3+\\log_{k}5=\\log_{k}15=\\dfrac1z$。",
+     "textEn": "$\\dfrac{x+y}{xy}=\\dfrac1x+\\dfrac1y=\\log_{k}3+\\log_{k}5=\\log_{k}15=\\dfrac1z$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "故 $\\dfrac{2(x+y)}{xy}=\\dfrac{2}{z}$。",
+     "textEn": "Hence $\\dfrac{2(x+y)}{xy}=\\dfrac{2}{z}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在左边把 $\\frac1x=\\log_{k}3$、$\\frac1y=\\log_{k}5$、$\\frac1z=\\log_{k}15$ 三个式子各画一个方框，再用箭头指到右边那条 $\\frac{2x+2y}{xy}=\\frac2y+\\frac2x$ 上——这种「先框住工具，再连线到战场」的板书写法，比一行写到底更好检查。",
+     "textEn": "The scan boxes $\\frac1x=\\log_{k}3$, $\\frac1y=\\log_{k}5$, $\\frac1z=\\log_{k}15$ separately and draws arrows to $\\frac{2x+2y}{xy}=\\frac2y+\\frac2x$: box the tools, then connect them — easier to audit than one long line."
+    }
+   ]
+  },
+  {
+   "no": "1.7b",
+   "date": "2025-09-17",
+   "page": 7,
+   "file": "2025-09-17-p07-1_7.webp",
+   "nq": "notes/q/ch12/2025-09-17-p07-1_7.webp",
+   "topicZh": "提出 $2^{x}$，令 $y=2^{x}$",
+   "topicEn": "Factor out $2^{x}$, put $y=2^{x}$",
+   "zh": "解方程式 $2^{x+1}+2^{-x}=3$。",
+   "en": "Solve the equation $2^{x+1}+2^{-x}=3$.",
+   "hint": "$2^{x+1}=2\\cdot2^{x}$，而 $2^{-x}=\\frac{1}{2^{x}}$——两块的「料」都是 $2^{x}$。令 $y=2^{x}$ 后整条式子变成 $2y+\\frac1y=3$，乘 $y$ 就是二次。",
+   "hintEn": "$2^{x+1}=2\\cdot2^{x}$ and $2^{-x}=\\frac{1}{2^{x}}$ — both pieces are $2^{x}$. With $y=2^{x}$ this becomes $2y+\\frac1y=3$, a quadratic after multiplying by $y$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$2^{x+1}=2\\cdot2^{x}$，$2^{-x}=\\dfrac{1}{2^{x}}$。令 $y=2^{x}>0$。",
+     "textEn": "$2^{x+1}=2\\cdot2^{x}$, $2^{-x}=\\dfrac{1}{2^{x}}$; let $y=2^{x}>0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "方程化为 $2y+\\dfrac1y=3$，两边乘 $y$：$2y^{2}-3y+1=0$。",
+     "textEn": "This gives $2y+\\dfrac1y=3$; multiplying by $y$: $2y^{2}-3y+1=0$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$(y-1)(2y-1)=0\\Rightarrow y=1$ 或 $y=\\dfrac12$，两根都正，都保留。",
+     "textEn": "$(y-1)(2y-1)=0$ gives $y=1$ or $y=\\dfrac12$; both positive, both kept."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$2^{x}=1\\Rightarrow x=0$；$2^{x}=\\dfrac12\\Rightarrow x=-1$。",
+     "textEn": "$2^{x}=1$ gives $x=0$; $2^{x}=\\dfrac12$ gives $x=-1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿左边写着 $\\frac12$ 与 $-1$ 两个小字，是把 $2^{x}=\\frac12$ 直接读成 $2^{-1}$ 的痕迹——这题两根都好读，不需要动对数。",
+     "textEn": "Two small marks $\\frac12$ and $-1$ sit at the left: reading $2^{x}=\\frac12$ straight off as $2^{-1}$. Both roots read off without logs."
+    }
+   ]
+  },
+  {
+   "no": "1.8b",
+   "date": "2025-09-17",
+   "page": 8,
+   "file": "2025-09-17-p08-1_8.webp",
+   "nq": "notes/q/ch12/2025-09-17-p08-1_8.webp",
+   "topicZh": "$e^{-x}=\\frac1{e^{x}}$，令 $y=e^{x}$",
+   "topicEn": "$e^{-x}=\\frac1{e^{x}}$; put $y=e^{x}$",
+   "zh": "解方程式 $2e^{x}+e^{-x}=3$。",
+   "en": "Solve the equation $2e^{x}+e^{-x}=3$.",
+   "hint": "结构和上一题一模一样，只是底换成 $e$。令 $y=e^{x}>0$ 得 $2y^{2}-3y+1=0$，两根都是正数。区别在于最后要落成对数：$e^{x}=1$ 给 0，$e^{x}=\\frac12$ 给 $\\ln\\frac12=-\\ln2$。",
+   "hintEn": "Same structure as the previous item, only the base is $e$. With $y=e^{x}>0$, $2y^{2}-3y+1=0$ and both roots are positive. The difference is the finish: $e^{x}=1$ gives 0, $e^{x}=\\frac12$ gives $\\ln\\frac12=-\\ln2$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "令 $y=e^{x}>0$，$e^{-x}=\\dfrac1y$：$2y+\\dfrac1y=3$，即 $2y^{2}-3y+1=0$。",
+     "textEn": "Let $y=e^{x}>0$ and $e^{-x}=\\dfrac1y$: $2y+\\dfrac1y=3$, i.e. $2y^{2}-3y+1=0$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$(y-1)(2y-1)=0\\Rightarrow y=1$ 或 $y=\\dfrac12$。",
+     "textEn": "$(y-1)(2y-1)=0$ gives $y=1$ or $y=\\dfrac12$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$e^{x}=1\\Rightarrow x=\\ln1=0$；$e^{x}=\\dfrac12\\Rightarrow x=\\ln\\dfrac12=-\\ln2$。",
+     "textEn": "$e^{x}=1$ gives $x=\\ln1=0$; $e^{x}=\\dfrac12$ gives $x=\\ln\\dfrac12=-\\ln2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿左侧顺手记了三条底：$\\log_{2}x$、$\\log_{10}x=\\log x$、$\\log_{e}x=\\ln x$——老师在这里第一次把 $\\ln$ 引进来，所以后面两个根故意留成 $\\ln\\frac12$ 而不化成小数。",
+     "textEn": "The margin lists three bases: $\\log_{2}x$, $\\log_{10}x=\\log x$, $\\log_{e}x=\\ln x$. This is where $\\ln$ is introduced, so the roots stay as $\\ln\\frac12$ rather than decimals."
+    }
+   ]
+  },
+  {
+   "no": "28",
+   "date": "2025-09-17",
+   "page": 8,
+   "file": "2025-09-17-p08-28.webp",
+   "nq": "notes/q/ch12/2025-09-17-p08-28.webp",
+   "topicZh": "逻辑函数求反函数：解出 $x$ 再换记号",
+   "topicEn": "Logistic inverse: solve for $x$, then relabel",
+   "zh": "在人工智能的应用中，有一种常用的函数叫做逻辑函数（logistic function）$f(x)=\\dfrac{A}{1+e^{-k(x-a)}}$，其中 $a$、$k$ 及 $A$ 为常数。求 $f^{-1}(x)$ 的表达式。",
+   "en": "In applications of artificial intelligence, a frequently used function is the logistic function $f(x)=\\dfrac{A}{1+e^{-k(x-a)}}$, where $a$, $k$ and $A$ are constants. Find an expression for $f^{-1}(x)$.",
+   "hint": "求反函数就是把 $y=f(x)$ 看成关于 $x$ 的方程，一步步把 $x$ 挖出来：先清分母、再移项、最后对 $e^{-k(x-a)}$ 取自然对数。注意 $\\ln$ 里那一坨要化简成 $\\frac{A-x}{x}$ 才好看。",
+   "hintEn": "Finding an inverse means treating $y=f(x)$ as an equation in $x$ and digging $x$ out: clear the denominator, transpose, then take natural logs of $e^{-k(x-a)}$. Tidy the argument of $\\ln$ into $\\frac{A-x}{x}$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "设 $y=\\dfrac{A}{1+e^{-k(x-a)}}$，则 $1+e^{-k(x-a)}=\\dfrac{A}{y}$。",
+     "textEn": "Let $y=\\dfrac{A}{1+e^{-k(x-a)}}$; then $1+e^{-k(x-a)}=\\dfrac{A}{y}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "移项：$e^{-k(x-a)}=\\dfrac{A}{y}-1=\\dfrac{A-y}{y}$。",
+     "textEn": "Transposing: $e^{-k(x-a)}=\\dfrac{A}{y}-1=\\dfrac{A-y}{y}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "两边取自然对数：$-k(x-a)=\\ln\\dfrac{A-y}{y}$，故 $x-a=-\\dfrac1k\\ln\\dfrac{A-y}{y}$。",
+     "textEn": "Taking natural logs: $-k(x-a)=\\ln\\dfrac{A-y}{y}$, so $x-a=-\\dfrac1k\\ln\\dfrac{A-y}{y}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$x=a-\\dfrac1k\\ln\\dfrac{A-y}{y}$，交换 $x,y$ 得 $f^{-1}(x)=a-\\dfrac1k\\ln\\dfrac{A-x}{x}$。",
+     "textEn": "$x=a-\\dfrac1k\\ln\\dfrac{A-y}{y}$; swapping $x$ and $y$ gives $f^{-1}(x)=a-\\dfrac1k\\ln\\dfrac{A-x}{x}$."
+    },
+    {
+     "label": "⑤",
+     "labelEn": "5",
+     "text": "定义域核对：$\\dfrac{A-x}{x}>0\\Rightarrow 0<x<A$（设 $A>0$），正好是逻辑函数的值域 $(0,A)$。",
+     "textEn": "Domain check: $\\dfrac{A-x}{x}>0$ requires $0<x<A$ (for $A>0$), exactly the range $(0,A)$ of the logistic function."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右侧先拿 $y=2x-1$ 做了一次「求反函数」的小示范（$x=\\frac{y+1}{2}$），再套到逻辑函数上——老师是用最简单的例子先把「交换 $x,y$」这个动作演示一遍。末尾的 Ans 写成 $a-\\frac1k\\ln\\frac{A-x}{x}$，与本站一致。",
+     "textEn": "The margin first runs a toy inverse $y=2x-1\\Rightarrow x=\\frac{y+1}{2}$, then applies the same moves to the logistic function — a warm-up for the swap. The printed Ans, $a-\\frac1k\\ln\\frac{A-x}{x}$, matches."
     }
    ]
   }
