@@ -23408,5 +23408,3501 @@
     }
    ]
   }
+ ],
+ "13": [
+  {
+   "no": "1.1",
+   "date": "2025-10-22",
+   "page": 2,
+   "file": "2025-10-22-p02-1_1.webp",
+   "nq": "notes/q/ch13/2025-10-22-p02-1_1.webp",
+   "topicZh": "数列通项：看符号、看比、看幂次",
+   "topicEn": "General term: read the sign pattern, the ratio, the powers",
+   "zh": "写出下列数列的通项 $a_{n}$：<br>(a) $4,\\ 8,\\ 16,\\ 32,\\ \\ldots$；<br>(b) $-\\dfrac14,\\ \\dfrac1{16},\\ -\\dfrac1{64},\\ \\dfrac1{256},\\ \\ldots$；<br>(c) $6,\\ 12,\\ 20,\\ 30,\\ \\ldots$；<br>(d) $\\dfrac23,\\ -\\dfrac49,\\ \\dfrac{6}{27},\\ -\\dfrac{8}{81},\\ \\ldots$。",
+   "en": "State the general term $a_{n}$ of the following sequences:<br>(a) $4,\\ 8,\\ 16,\\ 32,\\ \\ldots$;<br>(b) $-\\dfrac14,\\ \\dfrac1{16},\\ -\\dfrac1{64},\\ \\dfrac1{256},\\ \\ldots$;<br>(c) $6,\\ 12,\\ 20,\\ 30,\\ \\ldots$;<br>(d) $\\dfrac23,\\ -\\dfrac49,\\ \\dfrac{6}{27},\\ -\\dfrac{8}{81},\\ \\ldots$.",
+   "hint": "四小题各看一样东西：(a) 每个数能不能写成同一个底的幂；(b)(d) 符号有没有交替，再把绝对值单独看；(c) 相邻两项差依次为 $6,8,10$，差是等差数列，说明通项是二次式。(d) 的绝对值分子是偶数、分母是 $3$ 的幂，分开写再合。",
+   "hintEn": "Look at one feature per part: (a) express each term as a power of the same base; (b)(d) check whether signs alternate, then treat the absolute values on their own; (c) the differences are $6,8,10$ — an A.P., so the general term is quadratic. In (d) the numerators are even numbers and the denominators are powers of 3; handle them separately and then combine.",
+   "sol": [
+    {
+     "label": "(a)1",
+     "labelEn": "(a)1",
+     "text": "$4=2^{2}$，$8=2^{3}$，$16=2^{4}$，$32=2^{5}$，指数比项号大 $1$，故 $a_{n}=2^{n+1}$。",
+     "textEn": "$4=2^{2}$, $8=2^{3}$, $16=2^{4}$, $32=2^{5}$ — each exponent is one more than the term number, so $a_{n}=2^{n+1}$."
+    },
+    {
+     "label": "(a)2",
+     "labelEn": "(a)2",
+     "text": "验算：$a_{1}=2^{2}=4$，$a_{4}=2^{5}=32$，与题相符。",
+     "textEn": "Check: $a_{1}=2^{2}=4$ and $a_{4}=2^{5}=32$, which match the question."
+    },
+    {
+     "label": "(b)1",
+     "labelEn": "(b)1",
+     "text": "这是等比数列，相邻两项之比恒为 $-\\dfrac14$：$a_{1}=-\\dfrac14$，故 $a_{n}=\\left(-\\dfrac14\\right)^{n}$。",
+     "textEn": "This is geometric with constant ratio $-\\dfrac14$ and $a_{1}=-\\dfrac14$, so $a_{n}=\\left(-\\dfrac14\\right)^{n}$."
+    },
+    {
+     "label": "(b)2",
+     "labelEn": "(b)2",
+     "text": "验算：$a_{2}=\\left(-\\dfrac14\\right)^{2}=\\dfrac1{16}$，$a_{3}=-\\dfrac1{64}$，与题相符。",
+     "textEn": "Check: $a_{2}=\\left(-\\dfrac14\\right)^{2}=\\dfrac1{16}$ and $a_{3}=-\\dfrac1{64}$, which match."
+    },
+    {
+     "label": "(c)1",
+     "labelEn": "(c)1",
+     "text": "拆成两个相邻整数相乘：$6=2\\times3$，$12=3\\times4$，$20=4\\times5$，$30=5\\times6$，故 $a_{n}=(n+1)(n+2)$。",
+     "textEn": "Split each term into a product of consecutive integers: $6=2\\times3$, $12=3\\times4$, $20=4\\times5$, $30=5\\times6$, so $a_{n}=(n+1)(n+2)$."
+    },
+    {
+     "label": "(c)2",
+     "labelEn": "(c)2",
+     "text": "展开也可写成 $a_{n}=n^{2}+3n+2$；验算 $a_{4}=16+12+2=30$。",
+     "textEn": "Expanded, $a_{n}=n^{2}+3n+2$; check $a_{4}=16+12+2=30$."
+    },
+    {
+     "label": "(d)1",
+     "labelEn": "(d)1",
+     "text": "先看符号：$+,-,+,-$，第一项为正，故符号因子取 $(-1)^{n+1}$。",
+     "textEn": "Signs run $+,-,+,-$ starting with $+$, so the sign factor is $(-1)^{n+1}$."
+    },
+    {
+     "label": "(d)2",
+     "labelEn": "(d)2",
+     "text": "再看绝对值：分子 $2,4,6,8$ 是 $2n$；分母 $3,9,27,81$ 是 $3^{n}$。故 $a_{n}=(-1)^{n+1}\\dfrac{2n}{3^{n}}$。",
+     "textEn": "Absolute values: numerators $2,4,6,8$ are $2n$; denominators $3,9,27,81$ are $3^{n}$. Hence $a_{n}=(-1)^{n+1}\\dfrac{2n}{3^{n}}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿右侧写了两行符号规律作对照：「正负正负 $\\to(-1)^{n+1}$」与「正负负正 $\\to(-1)^{n}$」——正是提醒先定符号因子再定数值因子。(c) 那位老师还从差分 $6,8,10$ 反推，说明看到「差等差」就该猜二次通项。",
+     "textEn": "The manuscript keeps two sign patterns side by side as a reference: “$+,-,+,- \\to (-1)^{n+1}$” against “$+,-,-,+ \\to (-1)^{n}$” — settle the sign factor first, then the magnitude. For (c) the teacher also reasoned backwards from the differences $6,8,10$, i.e. equal second differences suggest a quadratic general term."
+    }
+   ],
+   "files": [
+    "2025-10-22-p03-1_2.webp"
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-10-22",
+   "page": 3,
+   "file": "2025-10-22-p03-1_2.webp",
+   "nq": "notes/q/ch13/2025-10-22-p03-1_2.webp",
+   "topicZh": "级数写成 Σ：先定通项，再定上下限",
+   "topicEn": "Series in sigma notation: find the general term, then the limits",
+   "zh": "把下列级数用 $\\Sigma$ 记号表示：<br>(a) $1+\\dfrac13+\\dfrac15+\\cdots+\\dfrac1{31}$；<br>(b) $4^{3}+5^{3}+6^{3}+\\cdots+27^{3}$。",
+   "en": "Rewrite the following series with $\\Sigma$ notation:<br>(a) $1+\\dfrac13+\\dfrac15+\\cdots+\\dfrac1{31}$;<br>(b) $4^{3}+5^{3}+6^{3}+\\cdots+27^{3}$.",
+   "hint": "写 $\\Sigma$ 就是回答两个问题：第 $k$ 项长什么样、$k$ 从几到几。(a) 分母是连续奇数，用 $2k-1$ 表示；(b) 底数从 $4$ 连续到 $27$，先看首末两项对应 $k$ 是多少。",
+   "hintEn": "Sigma notation answers two questions: what is the $k$-th term, and what range does $k$ run over. In (a) the denominators are consecutive odd numbers, written $2k-1$; in (b) the bases run from 4 to 27, so match the first and last terms to values of $k$.",
+   "sol": [
+    {
+     "label": "(a)1",
+     "labelEn": "(a)1",
+     "text": "通项是 $\\dfrac{1}{2k-1}$：$k=1$ 给 $1$，$k=2$ 给 $\\dfrac13$，$k=3$ 给 $\\dfrac15$。",
+     "textEn": "The $k$-th term is $\\dfrac{1}{2k-1}$: $k=1$ gives 1, $k=2$ gives $\\dfrac13$, $k=3$ gives $\\dfrac15$."
+    },
+    {
+     "label": "(a)2",
+     "labelEn": "(a)2",
+     "text": "末项 $\\dfrac1{31}$ 要求 $2k-1=31$，即 $k=16$。故原式 $=\\displaystyle\\sum_{k=1}^{16}\\dfrac{1}{2k-1}$。",
+     "textEn": "The last term $\\dfrac1{31}$ needs $2k-1=31$, i.e. $k=16$. Hence the series is $\\displaystyle\\sum_{k=1}^{16}\\dfrac{1}{2k-1}$."
+    },
+    {
+     "label": "(b)1",
+     "labelEn": "(b)1",
+     "text": "通项是 $k^{3}$，底数从 $4$ 到 $27$，故原式 $=\\displaystyle\\sum_{k=4}^{27}k^{3}$。",
+     "textEn": "The $k$-th term is $k^{3}$ and the bases run from 4 to 27, so the series is $\\displaystyle\\sum_{k=4}^{27}k^{3}$."
+    },
+    {
+     "label": "(b)2",
+     "labelEn": "(b)2",
+     "text": "验算：写成 $k=1$ 起也行，但要扣掉前面的项，$\\displaystyle\\sum_{k=1}^{27}k^{3}-\\sum_{k=1}^{3}k^{3}$，一般不必这样写。",
+     "textEn": "One could also start at $k=1$ and subtract, $\\displaystyle\\sum_{k=1}^{27}k^{3}-\\sum_{k=1}^{3}k^{3}$, but the direct form is cleaner."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿页边另抄了 $\\Sigma$ 的定义：$\\sum_{k=1}^{n}a_{k}=a_{1}+a_{2}+\\cdots+a_{n}$，并用 $\\sum_{k=1}^{5}k^{2}$、$\\prod_{k=1}^{10}k^{2}$ 两个例子区分「加」与「乘」。(b) 老师是先展开写成 $4^{3}+5^{3}+\\cdots+27^{3}$ 再收，说明「先看清首末项」比记公式可靠。",
+     "textEn": "The margin defines $\\sum_{k=1}^{n}a_{k}=a_{1}+a_{2}+\\cdots+a_{n}$ and contrasts sum and product with $\\sum_{k=1}^{5}k^{2}$ and $\\prod_{k=1}^{10}k^{2}$. For (b) the teacher expanded to $4^{3}+5^{3}+\\cdots+27^{3}$ before collapsing — reading the first and last terms is more reliable than recalling a formula."
+    }
+   ],
+   "files": [
+    "2025-10-22-p03-1_2_2.webp"
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-10-22",
+   "page": 2,
+   "file": "2025-10-22-p02-1_3.webp",
+   "nq": "notes/q/ch13/2025-10-22-p02-1_3.webp",
+   "topicZh": "等差数列：两项定公差，中项直接给中间项",
+   "topicEn": "A.P.: two terms fix the difference; the mean gives the middle term",
+   "zh": "一等差数列的第 3 项与第 7 项分别是 8 与 48。求第 13 项，并求值为 178 的项是第几项。",
+   "en": "The 3rd term and the 7th term of an arithmetic sequence are 8 and 48 respectively. Calculate the 13th term and find the term whose value is 178.",
+   "hint": "两项之间隔了 $7-3=4$ 步，$4d=48-8$，先拿公差。第 13 项不必先补首项：$13$ 正好是 $3$ 与 $7$ 的……不，先求 $a$ 更稳；也可以 $a_{13}=a_{7}+6d$。最后一项用 $a_{n}=a+(n-1)d=178$ 解 $n$。",
+   "hintEn": "The two terms are $7-3=4$ steps apart, so $4d=48-8$ gives the common difference. For the 13th term you can go straight from $a_{7}$ with $a_{13}=a_{7}+6d$. For the last part solve $a+(n-1)d=178$ for $n$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设首项 $a$、公差 $d$：$a+2d=8$ ……①，$a+6d=48$ ……②。",
+     "textEn": "Let the first term be $a$ and the common difference $d$: $a+2d=8$ (1) and $a+6d=48$ (2)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "② − ①：$4d=40$，$d=10$；代回①：$a+20=8$，$a=-12$。",
+     "textEn": "(2) − (1): $4d=40$, so $d=10$; substituting back, $a+20=8$, hence $a=-12$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$a_{13}=a+12d=-12+120=108$。",
+     "textEn": "$a_{13}=a+12d=-12+120=108$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "令 $a_{n}=-12+(n-1)\\times10=178$：$(n-1)\\times10=190$，$n-1=19$，$n=20$。",
+     "textEn": "Set $a_{n}=-12+(n-1)\\times10=178$: $(n-1)\\times10=190$, so $n-1=19$ and $n=20$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "第 13 项可以直接由第 7 项推：$a_{13}=a_{7}+6d=48+60=108$，省掉求 $a$ 那一步。同理 $178=a_{7}+(n-7)\\times10$ 给 $n-7=13$，$n=20$——从最近的一项出发，少算一次首项。",
+     "textEn": "Alternatively go from the 7th term: $a_{13}=a_{7}+6d=48+60=108$, skipping $a$ altogether. Likewise $178=a_{7}+(n-7)\\times10$ gives $n-7=13$, i.e. $n=20$ — starting from the nearest known term saves computing the first term."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在题面右侧另列了 $a_{10}=a+9d$、$a_{45}=a+44d$、$a_{39}=a+38d$ 三行，是把「第 $n$ 项 = 首项 + $(n-1)$ 个公差」写成模板反复套用。",
+     "textEn": "The margin lists $a_{10}=a+9d$, $a_{45}=a+44d$, $a_{39}=a+38d$ — the same template “$n$-th term = first term plus $(n-1)$ differences” applied repeatedly."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-10-22",
+   "page": 4,
+   "file": "2025-10-22-p04-1_4.webp",
+   "nq": "notes/q/ch13/2025-10-22-p04-1_4.webp",
+   "topicZh": "区间内倍数个数：先夹出首末项",
+   "topicEn": "Counting multiples in an interval: clamp the first and last terms",
+   "zh": "求 150 与 450 之间有多少个 7 的倍数。",
+   "en": "How many multiples of 7 are there between 150 and 450?",
+   "hint": "先把区间「夹」到 7 的倍数上：150 之后第一个是 $7\\times22=154$，450 之前最后一个是 $7\\times64=448$。剩下就是等差数列的项数问题。",
+   "hintEn": "Clamp the interval onto the multiples of 7: the first after 150 is $7\\times22=154$ and the last before 450 is $7\\times64=448$. What remains is a term-count question for an A.P.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设这些倍数成等差数列 $154,\\ 161,\\ \\ldots,\\ 448$，首项 $a=154$，公差 $d=7$，末项 $448$。",
+     "textEn": "The multiples form the A.P. $154,\\ 161,\\ \\ldots,\\ 448$ with $a=154$, $d=7$ and last term $448$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "由 $a_{n}=a+(n-1)d$：$448=154+(n-1)\\times7$，$294=7(n-1)$，$n-1=42$，$n=43$。",
+     "textEn": "From $a_{n}=a+(n-1)d$: $448=154+(n-1)\\times7$, so $294=7(n-1)$ and $n-1=42$, giving $n=43$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "直接数倍数：$448=7\\times64$，$154=7\\times22$，从第 22 个到第 64 个共 $64-22+1=43$ 个。",
+     "textEn": "Count the multipliers directly: $448=7\\times64$ and $154=7\\times22$, so the multiples run from the 22nd to the 64th, i.e. $64-22+1=43$ of them."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $294=7(n-1)$ 写成 $294=(n-1)\\times7$、再写 $42=n-1$，最后 $n=43$，与答案一致。原稿页边同时抄了 1.9 的「between 100 and 200、multiples of 5」作为同类练习对照。",
+     "textEn": "The manuscript solves $294=7(n-1)$, then $42=n-1$, then $n=43$ — the same answer. The margin also copies the “between 100 and 200, multiples of 5” variant as a parallel exercise."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-10-22",
+   "page": 4,
+   "file": "2025-10-22-p04-1_5.webp",
+   "nq": "notes/q/ch13/2025-10-22-p04-1_5.webp",
+   "topicZh": "已知两项求指定项：解二元一次组，或用等差中项",
+   "topicEn": "Two known terms: solve a 2×2 system, or use the arithmetic mean",
+   "zh": "一等差数列的第 5 项是 13，第 13 项是 $-19$。求第 2 项与第 9 项。",
+   "en": "The 5th term of an A.P. is 13 and the 13th term is $-19$. Find the 2nd and 9th terms.",
+   "hint": "两项相减可以立刻得公差：$13-5=8$ 步跨了 $13-(-19)=32$。第 9 项恰好是第 5 与第 13 项的中点，用等差中项一步就出来。",
+   "hintEn": "Subtracting the two terms gives the difference at once: 8 steps span $13-(-19)=32$. And the 9th term is exactly halfway between the 5th and the 13th, so the arithmetic mean gives it in one line.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a+4d=13$ ……①，$a+12d=-19$ ……②。",
+     "textEn": "$a+4d=13$ (1) and $a+12d=-19$ (2)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "② − ①：$8d=-32$，$d=-4$；代回①：$a-16=13$，$a=29$。",
+     "textEn": "(2) − (1): $8d=-32$, so $d=-4$; substituting, $a-16=13$, hence $a=29$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$a_{2}=a+d=29-4=25$，$a_{9}=a+8d=29-32=-3$。",
+     "textEn": "$a_{2}=a+d=29-4=25$ and $a_{9}=a+8d=29-32=-3$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "等差中项：$9=\\dfrac{5+13}{2}$，所以 $a_{9}=\\dfrac{a_{5}+a_{13}}{2}=\\dfrac{13-19}{2}=-3$，完全不必先求 $a$ 与 $d$。原稿就是这么做的。",
+     "textEn": "Arithmetic mean: since $9=\\dfrac{5+13}{2}$, $a_{9}=\\dfrac{a_{5}+a_{13}}{2}=\\dfrac{13-19}{2}=-3$ — no need for $a$ or $d$. This is the manuscript's route."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "同一片上老师还顺手做了两道同类小题：「求 3 与 15 的等差中项」答 $9$；「在 18 与 33 之间插入四个数使六个数成等差」答 $21,24,27,30$（$d=\\frac{33-18}{5}=3$）。它们共用同一个中项公式，未另立题号，故并入本卡备注。",
+     "textEn": "On the same page the teacher also did two quick drills: the arithmetic mean of 3 and 15 is $9$; inserting four numbers between 18 and 33 so that six terms form an A.P. gives $21,24,27,30$ (since $d=\\frac{33-18}{5}=3$). They share the same mean formula and carry no separate number, so they are noted here."
+    }
+   ],
+   "files": [
+    "2025-10-22-p05-1_6.webp"
+   ]
+  },
+  {
+   "no": "1.6",
+   "date": "2025-10-22",
+   "page": 5,
+   "file": "2025-10-22-p05-1_7.webp",
+   "nq": "notes/q/ch13/2025-10-22-p05-1_7.webp",
+   "topicZh": "两项定公差与首项的标准流程",
+   "topicEn": "The standard routine: two terms give d and a",
+   "zh": "一等差数列的第 4 项是 12，第 10 项是 30。求公差与首项。",
+   "en": "In an A.P. the 4th term is 12 and the 10th term is 30. Find the common difference and the first term.",
+   "hint": "照模板写两条：$a+3d=12$、$a+9d=30$，相减消掉 $a$。这类题永远是「先减、再代」。",
+   "hintEn": "Write the two equations $a+3d=12$ and $a+9d=30$, then subtract to eliminate $a$. The order is always subtract first, substitute second.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a+3d=12$ ……①，$a+9d=30$ ……②。",
+     "textEn": "$a+3d=12$ (1) and $a+9d=30$ (2)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "② − ①：$6d=18$，$d=3$。",
+     "textEn": "(2) − (1): $6d=18$, so $d=3$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代入①：$a+9=12$，$a=3$。故首项 $3$、公差 $3$，数列为 $3,6,9,12,\\ldots$。",
+     "textEn": "Substituting into (1): $a+9=12$, so $a=3$. The sequence is $3,6,9,12,\\ldots$ with first term 3 and difference 3."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "验算：$a_{10}=3+9\\times3=30$，与题相符。原稿把 $d$ 与 $a$ 分两行圈出，是刻意核对「所求是公差还是首项」。",
+     "textEn": "Check: $a_{10}=3+9\\times3=30$, which matches. The manuscript circles $d$ and $a$ separately, a deliberate check that both asked-for quantities are given."
+    }
+   ]
+  },
+  {
+   "no": "1.7",
+   "date": "2025-10-22",
+   "page": 6,
+   "file": "2025-10-22-p06-1_7.webp",
+   "nq": "notes/q/ch13/2025-10-22-p06-1_7.webp",
+   "topicZh": "首次变负：解不等式取最小整数",
+   "topicEn": "First negative term: solve the inequality, take the smallest integer",
+   "zh": "已知等差数列 $130,\\ 122,\\ 114,\\ 106,\\ \\ldots$，求第一个负数项。",
+   "en": "Given the A.P. $130,\\ 122,\\ 114,\\ 106,\\ \\ldots$, find the first negative term.",
+   "hint": "先读公差：$122-130=-8$，数列在往下掉。要「第一个负项」，就是求最小的 $n$ 使 $a_{n}<0$；解出 $n$ 的范围后一定往上取整。",
+   "hintEn": "Read the difference first: $122-130=-8$, so the sequence decreases. The first negative term is the smallest $n$ with $a_{n}<0$; after solving for $n$, always round up to the next integer.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "首项 $a=130$，公差 $d=-8$，故 $a_{n}=130+(n-1)(-8)=138-8n$。",
+     "textEn": "With $a=130$ and $d=-8$, $a_{n}=130+(n-1)(-8)=138-8n$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "令 $a_{n}<0$：$138-8n<0$，$8n>138$，$n>17.25$。",
+     "textEn": "Set $a_{n}<0$: $138-8n<0$, so $8n>138$ and $n>17.25$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$n$ 是正整数，取 $n=18$，$a_{18}=138-144=-6$。故第一个负项是第 18 项 $-6$。",
+     "textEn": "Since $n$ is a positive integer, $n=18$ and $a_{18}=138-144=-6$. The first negative term is the 18th, equal to $-6$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先试算 $a_{17}=130+16\\times(-8)=2>0$、$a_{18}=-6<0$，用两个相邻项夹住答案，再回头写不等式——「先试再证」的双保险写法。$n>17.25$ 取 18 也正是这一步的含义。",
+     "textEn": "The manuscript first tests $a_{17}=130+16\\times(-8)=2>0$ and $a_{18}=-6<0$, bracketing the answer between two neighbouring terms, then writes the inequality: try first, then justify. Taking $n=18$ from $n>17.25$ is exactly this step."
+    }
+   ]
+  },
+  {
+   "no": "1.8",
+   "date": "2025-10-22",
+   "page": 7,
+   "file": "2025-10-22-p07-1_8.webp",
+   "nq": "notes/q/ch13/2025-10-22-p07-1_8.webp",
+   "topicZh": "三数成等差：设 $a-d,\\ a,\\ a+d$ 最省力",
+   "topicEn": "Three terms in A.P.: setting $a-d,\\ a,\\ a+d$ is the cheapest choice",
+   "zh": "三个数成等差数列，和为 15，平方和为 83，求这三个数。",
+   "en": "Three numbers form an A.P.; their sum is 15 and the sum of their squares is 83. Find the three numbers.",
+   "hint": "对称设元是关键：设 $a-d,\\ a,\\ a+d$，和立刻变成 $3a$，$d$ 在平方和里只以 $d^{2}$ 出现，一次就解完。若设 $a,a+d,a+2d$，未知量会互相纠缠。",
+   "hintEn": "The trick is symmetric setting: write $a-d,\\ a,\\ a+d$ so the sum collapses to $3a$, and $d$ appears in the squares only as $d^{2}$. Setting $a,a+d,a+2d$ entangles the unknowns instead.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设三数为 $a-d,\\ a,\\ a+d$。",
+     "textEn": "Let the three numbers be $a-d,\\ a,\\ a+d$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "和：$(a-d)+a+(a+d)=3a=15$，得 $a=5$。",
+     "textEn": "Sum: $(a-d)+a+(a+d)=3a=15$, so $a=5$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "平方和：$(5-d)^{2}+5^{2}+(5+d)^{2}=83$，即 $(25-10d+d^{2})+25+(25+10d+d^{2})=83$，$2d^{2}+75=83$，$d^{2}=4$，$d=\\pm2$。",
+     "textEn": "Squares: $(5-d)^{2}+5^{2}+(5+d)^{2}=83$, i.e. $(25-10d+d^{2})+25+(25+10d+d^{2})=83$, so $2d^{2}+75=83$, $d^{2}=4$ and $d=\\pm2$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$d=2$ 给 $3,5,7$；$d=-2$ 给 $7,5,3$。两组只是顺序相反，答案 $3,5,7$。",
+     "textEn": "$d=2$ gives $3,5,7$; $d=-2$ gives $7,5,3$. The two differ only in order, so the answer is $3,5,7$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿并列了三种设法做对比：设 $x,y,z$ 再补 $y=\\frac{x+z}{2}$（打叉，三未知量太绕）；设 $a,a+d,a+2d$（打勾但未算完）；设 $a-d,a,a+d$（打勾并算完）。老师用勾叉标出「对称设法优先」，这正是解这类题的口诀。",
+     "textEn": "The manuscript compares three settings side by side: $x,y,z$ plus $y=\\frac{x+z}{2}$ (crossed out — three unknowns is clumsy); $a,a+d,a+2d$ (ticked but left unfinished); $a-d,a,a+d$ (ticked and finished). The ticks and crosses record the rule: prefer the symmetric setting."
+    },
+    {
+     "label": "旁注",
+     "labelEn": "旁注",
+     "text": "同一题在 `2025-11-05` 的页首又抄了一遍（只有题面，没有重解），旁边补了三只公式框：$a_{n}=a+(n-1)d$、$S_{n}=\\frac n2[2a+(n-1)d]$，以及「middle term：$2b=a+c$」。这是老师上课前复述上一节内容，题本身不重复建卡。",
+     "textEn": "The same question is copied again at the top of the 2025-11-05 sheet (statement only, no new solution), with three formula boxes beside it: $a_{n}=a+(n-1)d$, $S_{n}=\\frac n2[2a+(n-1)d]$ and “middle term: $2b=a+c$”. It is a recap of the previous lesson, so no duplicate card is made."
+    }
+   ],
+   "files": [
+    "2025-11-05-p01-1_8.webp"
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-10-22",
+   "page": 6,
+   "file": "2025-10-22-p06-2_5.webp",
+   "nq": "notes/q/ch13/2025-10-22-p06-2_5.webp",
+   "topicZh": "区间内倍数求和：注意首项别取错",
+   "topicEn": "Summing multiples in an interval: mind the first term",
+   "zh": "求 100 与 200 之间所有 6 的倍数之和。",
+   "en": "Find the sum of all multiples of 6 between 100 and 200.",
+   "hint": "先夹出首末项：100 之后第一个 6 的倍数是 102，200 之前最后一个是 198。然后用 $S_{n}=\\frac{n}{2}(a_{1}+a_{n})$。注意 6 的倍数在 100 以下还有 96，不能拿来当首项。",
+   "hintEn": "Clamp to the first and last multiples: 102 is the first after 100 and 198 the last before 200. Then use $S_{n}=\\frac{n}{2}(a_{1}+a_{n})$. Note that 96 is also a multiple of 6 but lies below 100, so it cannot serve as the first term.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "数列为 $102,\\ 108,\\ \\ldots,\\ 198$：$a=102$，$d=6$，$a_{n}=198$。",
+     "textEn": "The multiples form $102,\\ 108,\\ \\ldots,\\ 198$ with $a=102$, $d=6$ and $a_{n}=198$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$198=102+(n-1)\\times6$，$96=6(n-1)$，$n-1=16$，$n=17$。",
+     "textEn": "$198=102+(n-1)\\times6$, so $96=6(n-1)$, $n-1=16$ and $n=17$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_{17}=\\dfrac{17}{2}(102+198)=\\dfrac{17}{2}\\times300=2550$。",
+     "textEn": "$S_{17}=\\dfrac{17}{2}(102+198)=\\dfrac{17}{2}\\times300=2550$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把首项写成 $-96$，数列记作 $-96,-90,\\ldots,198$，得 $n=50$、$S_{50}=\\frac{50}{2}(-96+198)=2550$，结果竟与正确答案相同。原因是多补的 $-96$ 到 $96$ 这 33 项首尾成对抵消，和为零，并没有影响总和；但严格按「100 与 200 之间」应取首项 $102$、$n=17$。两处和都为 2550，答案不受影响，写法以 102 起为规范。",
+     "textEn": "The manuscript takes the first term as $-96$, writing the sequence as $-96,-90,\\ldots,198$, which gives $n=50$ and $S_{50}=\\frac{50}{2}(-96+198)=2550$ — coincidentally the same total. The extra 33 terms from $-96$ to $96$ cancel in pairs and contribute nothing; strictly, “between 100 and 200” means first term $102$ with $n=17$. Both routes give 2550, but starting at 102 is the correct form."
+    },
+    {
+     "label": "旁注",
+     "labelEn": "旁注",
+     "text": "同一片下方还有中文练习册的 level 2–4 综合题，属课后作业清单，未另建卡：level 2「1 到 1000 中所有不能被 7 整除的整数之和」（用 $\\sum_{1}^{1000}k$ 减 7 的倍数和）；level 3「150 到 300 能同时被 3 及 5 整除的所有整数之和」（15 的倍数，$150,165,\\ldots,300$，和 2250）；level 3 选择题「可同时被 12 及 15 整除的所有三位数之和」，选项 A 8100、B 8550、C 65550、D 165150，取 60 的倍数 $120,180,\\ldots,960$ 共 15 项，和 8100，答 A；level 4「100 与 200 之间能被 2 或 3 整除的所有整数之和」（2 的倍数和 + 3 的倍数和 − 6 的倍数和）；level 4「小于 300 的自然数中能被 6 整除但不能被 8 整除的所有自然数之和」（6 的倍数和 − 24 的倍数和）。",
+     "textEn": "The lower part of the same sheet holds Chinese workbook drills (levels 2–4), listed as homework rather than separate cards: level 2, the sum of integers from 1 to 1000 not divisible by 7 (subtract the multiples of 7 from $\\sum_{1}^{1000}k$); level 3, the sum from 150 to 300 of integers divisible by both 3 and 5 (multiples of 15, $150,165,\\ldots,300$, total 2250); a level 3 multiple-choice item on the sum of all three-digit numbers divisible by both 12 and 15 (options A 8100, B 8550, C 65550, D 165150; the multiples of 60 are $120,180,\\ldots,960$, 15 of them, total 8100, answer A); level 4, the sum between 100 and 200 of integers divisible by 2 or 3 (multiples of 2 plus multiples of 3 minus multiples of 6); and level 4, the sum of natural numbers below 300 divisible by 6 but not by 8 (multiples of 6 minus multiples of 24)."
+    }
+   ]
+  },
+  {
+   "no": "2.1",
+   "date": "2025-11-05",
+   "page": 1,
+   "file": "2025-11-05-p01-1_9.webp",
+   "nq": "notes/q/ch13/2025-11-05-p01-1_9.webp",
+   "topicZh": "已知和求项数：先化简二次方程再取正整数根",
+   "topicEn": "Given the sum, find the number of terms: solve the quadratic, keep the positive integer root",
+   "zh": "等差数列 $2,\\ 5,\\ 8,\\ \\ldots$ 要取多少项，其和才等于 610？",
+   "en": "How many terms of the A.P. $2,\\ 5,\\ 8,\\ \\ldots$ must be taken so that their sum is 610?",
+   "hint": "先读 $a=2$、$d=3$，写 $S_{n}=\\dfrac{n}{2}[2a+(n-1)d]$，把 $610$ 代进去会得到一条关于 $n$ 的二次方程；解出来的根要舍掉负数与非整数。",
+   "hintEn": "Read $a=2$ and $d=3$, then write $S_{n}=\\dfrac{n}{2}[2a+(n-1)d]$. Substituting 610 gives a quadratic in $n$; discard any root that is negative or not an integer.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_{n}=\\dfrac{n}{2}\\left[2(2)+(n-1)\\times3\\right]=\\dfrac{n}{2}(3n+1)=610$。",
+     "textEn": "$S_{n}=\\dfrac{n}{2}\\left[2(2)+(n-1)\\times3\\right]=\\dfrac{n}{2}(3n+1)=610$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "两边乘 2：$n(3n+1)=1220$，即 $3n^{2}+n-1220=0$，分解成 $(n-20)(3n+61)=0$。",
+     "textEn": "Multiply by 2: $n(3n+1)=1220$, i.e. $3n^{2}+n-1220=0$, which factors as $(n-20)(3n+61)=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$n=20$ 或 $n=-\\dfrac{61}{3}$，项数必须是正整数，故取 $n=20$。验算：$S_{20}=\\dfrac{20}{2}(61)=610$。",
+     "textEn": "$n=20$ or $n=-\\dfrac{61}{3}$; the number of terms must be a positive integer, so $n=20$. Check: $S_{20}=\\dfrac{20}{2}(61)=610$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把同一步写了两遍（先 $610=\\frac n2[2(2)+(n-1)3]$ 化简到 $1220=n(3n+1)$，再重写一遍展开成 $3n^{2}+n-1220=0$），并明确标出 $n=-\\frac{61}{3}$ 后写 (rejected)。答案 20 正确。",
+     "textEn": "The manuscript writes the same step twice (first $610=\\frac n2[2(2)+(n-1)3]$ down to $1220=n(3n+1)$, then expands again to $3n^{2}+n-1220=0$), and marks $n=-\\frac{61}{3}$ as (rejected). The answer 20 is correct."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-11-05",
+   "page": 1,
+   "file": "2025-11-05-p01-1_9.webp",
+   "nq": "notes/q/ch13/2025-11-05-p01-1_9.webp",
+   "topicZh": "两项定 $a,d$，再求和",
+   "topicEn": "Two terms give $a$ and $d$, then sum",
+   "zh": "一等差数列的第 4 项是 9，第 8 项是 $-7$。求前 10 项之和。",
+   "en": "In an A.P. the 4th term is 9 and the 8th term is $-7$. Find the sum of the first 10 terms.",
+   "hint": "老套路：两条式子相减得公差，代回得首项，再套 $S_{10}$。注意公差是负数，代入时符号容易错。",
+   "hintEn": "The usual routine: subtract the two equations for $d$, substitute back for $a$, then apply $S_{10}$. The difference is negative here, so watch the signs.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a+3d=9$ ……①，$a+7d=-7$ ……②。",
+     "textEn": "$a+3d=9$ (1) and $a+7d=-7$ (2)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "② − ①：$4d=-16$，$d=-4$；代回①：$a-12=9$，$a=21$。",
+     "textEn": "(2) − (1): $4d=-16$, so $d=-4$; substituting, $a-12=9$ and $a=21$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_{10}=\\dfrac{10}{2}\\left[2(21)+9(-4)\\right]=5(42-36)=5\\times6=30$。",
+     "textEn": "$S_{10}=\\dfrac{10}{2}\\left[2(21)+9(-4)\\right]=5(42-36)=5\\times6=30$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $S_{10}$ 的式子先整条写下再算，中间没有跳步；答案 30 与验算 $S_{10}=10\\times21+\\frac{10\\cdot9}{2}(-4)=210-180=30$ 一致。",
+     "textEn": "The manuscript writes the whole $S_{10}$ expression before evaluating, with no skipped steps; 30 agrees with the check $S_{10}=10\\times21+\\frac{10\\cdot9}{2}(-4)=210-180=30$."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-11-05",
+   "page": 2,
+   "file": "2025-11-05-p02-1_10.webp",
+   "nq": "notes/q/ch13/2025-11-05-p02-1_10.webp",
+   "topicZh": "$S_8$、$S_{16}$ 给两项条件，反求第 12 项",
+   "topicEn": "Two sum conditions, recover the 12th term",
+   "zh": "一等差数列前 8 项之和为 8，前 16 项之和为 144。求第 12 项。",
+   "en": "The sum of the first 8 terms of an A.P. is 8 and the sum of the first 16 terms is 144. Find the 12th term.",
+   "hint": "两个和条件本质上给的是两条关于 $a,d$ 的方程，先把系数 $\\frac n2$ 除干净，剩下 $2a+7d$ 与 $2a+15d$，相减就只剩 $d$。",
+   "hintEn": "The two sums are really two equations in $a$ and $d$. Clear the factor $\\frac n2$ first, leaving $2a+7d$ and $2a+15d$; their difference isolates $d$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac82[2a+7d]=8$，即 $2a+7d=2$ ……①；$\\dfrac{16}{2}[2a+15d]=144$，即 $2a+15d=18$ ……②。",
+     "textEn": "$\\dfrac82[2a+7d]=8$ gives $2a+7d=2$ (1); $\\dfrac{16}{2}[2a+15d]=144$ gives $2a+15d=18$ (2)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "② − ①：$8d=16$，$d=2$；代回①：$2a+14=2$，$a=-6$。",
+     "textEn": "(2) − (1): $8d=16$, so $d=2$; substituting, $2a+14=2$ and $a=-6$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$a_{12}=a+11d=-6+22=16$。",
+     "textEn": "$a_{12}=a+11d=-6+22=16$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "也可以直接由两个和相减求 $d$：$S_{16}-S_{8}=a_9+\\cdots+a_{16}=8a+92d=136$，与 $8a+28d=8$ 相减得 $64d=128$，同样 $d=2$；原稿走的是先除系数那条路。",
+     "textEn": "Alternatively subtract the sums: $S_{16}-S_{8}=a_9+\\cdots+a_{16}=8a+92d=136$, and subtracting $8a+28d=8$ gives $64d=128$, again $d=2$. The manuscript clears the coefficients instead."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-11-05",
+   "page": 2,
+   "file": "2025-11-05-p02-1_10.webp",
+   "nq": "notes/q/ch13/2025-11-05-p02-1_10.webp",
+   "topicZh": "$S_7$ 只依赖中间项 $a_4$",
+   "topicEn": "$S_7$ depends only on the middle term $a_4$",
+   "zh": "一等差数列的第 4 项是 12，求前 7 项之和。",
+   "en": "In an A.P. the 4th term is 12. Find the sum of the first 7 terms.",
+   "hint": "7 是奇数，$S_7=\\dfrac72[2a+6d]=7(a+3d)$，而 $a+3d$ 正是第 4 项。所以这题根本不用求 $a$ 与 $d$。",
+   "hintEn": "Seven is odd: $S_7=\\dfrac72[2a+6d]=7(a+3d)$, and $a+3d$ is exactly the 4th term. So neither $a$ nor $d$ is needed.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_4=a+3d=12$。",
+     "textEn": "$a_4=a+3d=12$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_7=\\dfrac72\\left[2a+(7-1)d\\right]=\\dfrac72(2a+6d)=7(a+3d)$。",
+     "textEn": "$S_7=\\dfrac72\\left[2a+(7-1)d\\right]=\\dfrac72(2a+6d)=7(a+3d)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故 $S_7=7\\times12=84$。",
+     "textEn": "Hence $S_7=7\\times12=84$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿画了 $a_1$ 到 $a_7$ 七项的配对图：$a_1+a_7=a_2+a_6=a_3+a_5=2a_4$，所以 $S_7=3\\times2a_4+a_4=7a_4$，接着又写 $S_7=2(12)+2(12)+2(12)+12=84$。这条「奇数项和 = 项数 × 中间项」的直观解释比公式更好记。",
+     "textEn": "The manuscript draws the pairing $a_1+a_7=a_2+a_6=a_3+a_5=2a_4$, hence $S_7=3\\times2a_4+a_4=7a_4$, then evaluates $2(12)+2(12)+2(12)+12=84$. The picture “odd number of terms ⇒ sum = count × middle term” is easier to remember than the formula."
+    }
+   ]
+  },
+  {
+   "no": "2.5",
+   "date": "2025-11-05",
+   "page": 2,
+   "file": "2025-11-05-p02-1_11.webp",
+   "nq": "notes/q/ch13/2025-11-05-p02-1_11.webp",
+   "topicZh": "后十项之和：用 $S_{20}-S_{10}$ 或逐项差",
+   "topicEn": "Sum of the next ten terms: use $S_{20}-S_{10}$ or differences term by term",
+   "zh": "一等差数列前 10 项之和为 30，接着的 10 项之和为 230。求首项与公差。",
+   "en": "The sum of the first ten terms of an A.P. is 30 and the sum of the following ten terms is 230. Find the first term and the common difference.",
+   "hint": "「接着的十项之和」不是 $S_{10}$ 的倍数关系，而是 $S_{20}-S_{10}=230$。先转成 $S_{20}=260$，两条 $S_n$ 式子相减，$d$ 就出来了。",
+   "hintEn": "The “following ten terms” means $S_{20}-S_{10}=230$, i.e. $S_{20}=260$. Subtract the two sum equations and $d$ falls out.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_{10}=\\dfrac{10}{2}[2a+9d]=30$，即 $2a+9d=6$ ……①。",
+     "textEn": "$S_{10}=\\dfrac{10}{2}[2a+9d]=30$ gives $2a+9d=6$ (1)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_{20}=30+230=260$，$\\dfrac{20}{2}[2a+19d]=260$，即 $2a+19d=26$ ……②。",
+     "textEn": "$S_{20}=30+230=260$, so $\\dfrac{20}{2}[2a+19d]=260$, i.e. $2a+19d=26$ (2)."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "② − ①：$10d=20$，$d=2$；代回①：$2a+18=6$，$a=-6$。",
+     "textEn": "(2) − (1): $10d=20$, so $d=2$; substituting, $2a+18=6$ and $a=-6$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "后十项逐项比前十项对应项多 $10d$，共 10 对：$(a_{11}-a_1)+\\cdots+(a_{20}-a_{10})=10\\times10d=100d=230-30=200$，故 $d=2$，再由 $S_{10}=30$ 得 $a=-6$。原稿两种写法都做了。",
+     "textEn": "Each of the next ten terms exceeds its counterpart by $10d$, so over ten pairs $(a_{11}-a_1)+\\cdots+(a_{20}-a_{10})=10\\times10d=100d=230-30=200$, giving $d=2$ and then $a=-6$ from $S_{10}=30$. The manuscript does both routes."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在页边写了 $a_8-a_2=6d$、$a_{30}-a_{20}=10d$ 两条对照，是提醒「项差 = 步数 × 公差」，正是另解的依据。",
+     "textEn": "The margin notes $a_8-a_2=6d$ and $a_{30}-a_{20}=10d$ as a reminder that a difference of terms equals steps times $d$ — the basis of the alternative route."
+    }
+   ]
+  },
+  {
+   "no": "2.6",
+   "date": "2025-11-05",
+   "page": 3,
+   "file": "2025-11-05-p03-1_12.webp",
+   "nq": "notes/q/ch13/2025-11-05-p03-1_12.webp",
+   "topicZh": "$S_8$ = 后四项和：两边都要展开",
+   "topicEn": "First eight terms equal the next four: expand both sides",
+   "zh": "一等差数列的首项为 5，且前 8 项之和等于接着 4 项之和。求公差。",
+   "en": "The first term of an A.P. is 5 and the sum of the first eight terms equals the sum of the following four terms. Find the common difference.",
+   "hint": "左边用 $S_8=\\frac82[2a+7d]$，右边是 $a_9+a_{10}+a_{11}+a_{12}$ 要逐项写成 $a+kd$ 再合，不能当成 $S_{12}-S_8$ 直接套（也可以，但要小心下标）。",
+   "hintEn": "Expand the left as $S_8=\\frac82[2a+7d]$; the right is $a_9+a_{10}+a_{11}+a_{12}$, which must be written term by term as $a+kd$. Using $S_{12}-S_8$ also works but watch the indices.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_8=\\dfrac82[2a+7d]=8a+28d$。",
+     "textEn": "$S_8=\\dfrac82[2a+7d]=8a+28d$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "后四项：$a_9+a_{10}+a_{11}+a_{12}=(a+8d)+(a+9d)+(a+10d)+(a+11d)=4a+38d$。",
+     "textEn": "The next four terms: $a_9+a_{10}+a_{11}+a_{12}=(a+8d)+(a+9d)+(a+10d)+(a+11d)=4a+38d$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "相等：$8a+28d=4a+38d$，$4a=10d$；代入 $a=5$：$20=10d$，$d=2$。",
+     "textEn": "Equating: $8a+28d=4a+38d$, so $4a=10d$; with $a=5$, $20=10d$ and $d=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿第二行把「后四项之和」直接写成 $S_8=a_9+a_{10}+a_{11}+a_{12}$，等号左边是 $S_8$、右边是后四项，属于板书时的符号混用；往下展开成 $8a+28d=4a+38d$ 后就正确了，答案 $d=2$ 不受影响。验算：$S_8=8(5)+28(2)=96$，后四项 $=4(5)+38(2)=96$。",
+     "textEn": "On its second line the manuscript writes $S_8=a_9+a_{10}+a_{11}+a_{12}$, mixing the symbol for the first-eight sum with the next-four sum; from the expansion $8a+28d=4a+38d$ onward it is correct and $d=2$ stands. Check: $S_8=8(5)+28(2)=96$ and the next four sum to $4(5)+38(2)=96$."
+    }
+   ]
+  },
+  {
+   "no": "2.7",
+   "date": "2025-11-05",
+   "page": 3,
+   "file": "2025-11-05-p03-1_12.webp",
+   "nq": "notes/q/ch13/2025-11-05-p03-1_12.webp",
+   "topicZh": "只给 $S_n$ 求各项：用 $a_n=S_n-S_{n-1}$",
+   "topicEn": "Given only $S_n$: use $a_n=S_n-S_{n-1}$",
+   "zh": "一等差数列满足 $S_{n}=\\dfrac{n(n+1)}{4}$。求 (i) 首项 $a_{1}$；(ii) 公差 $d$；(iii) 通项 $a_{n}$；(iv) 从 $a_{5}$ 到 $a_{22}$ 的和。",
+   "en": "In an A.P. $S_{n}=\\dfrac{n(n+1)}{4}$. Find (i) the first term $a_{1}$; (ii) the common difference $d$; (iii) the general term $a_{n}$; (iv) the sum from $a_{5}$ to $a_{22}$.",
+   "hint": "手里只有 $S_n$，第一项直接令 $n=1$；公差要借 $a_2=S_2-S_1$；通项用 $a_n=S_n-S_{n-1}$。(iv) 是「一段」的和，用 $S_{22}-S_{4}$，注意减的是 $S_4$ 不是 $S_5$。",
+   "hintEn": "Only $S_n$ is given: set $n=1$ for the first term, get $d$ from $a_2=S_2-S_1$, and use $a_n=S_n-S_{n-1}$ for the general term. Part (iv) is a block sum, so use $S_{22}-S_{4}$ — subtract $S_4$, not $S_5$.",
+   "sol": [
+    {
+     "label": "(i)",
+     "labelEn": "(i)",
+     "text": "$a_{1}=S_{1}=\\dfrac{1\\times2}{4}=\\dfrac12$。",
+     "textEn": "$a_{1}=S_{1}=\\dfrac{1\\times2}{4}=\\dfrac12$."
+    },
+    {
+     "label": "(ii)",
+     "labelEn": "(ii)",
+     "text": "$S_{2}=\\dfrac{2\\times3}{4}=\\dfrac32$，故 $a_{2}=S_{2}-S_{1}=\\dfrac32-\\dfrac12=1$，$d=a_{2}-a_{1}=1-\\dfrac12=\\dfrac12$。",
+     "textEn": "$S_{2}=\\dfrac{2\\times3}{4}=\\dfrac32$, so $a_{2}=S_{2}-S_{1}=\\dfrac32-\\dfrac12=1$ and $d=a_{2}-a_{1}=1-\\dfrac12=\\dfrac12$."
+    },
+    {
+     "label": "(iii)",
+     "labelEn": "(iii)",
+     "text": "$a_{n}=a_{1}+(n-1)d=\\dfrac12+(n-1)\\dfrac12=\\dfrac{n}{2}$。也可验：$a_{n}=S_{n}-S_{n-1}=\\dfrac{n(n+1)}{4}-\\dfrac{(n-1)n}{4}=\\dfrac{n}{2}$。",
+     "textEn": "$a_{n}=a_{1}+(n-1)d=\\dfrac12+(n-1)\\dfrac12=\\dfrac{n}{2}$. Check by $a_{n}=S_{n}-S_{n-1}=\\dfrac{n(n+1)}{4}-\\dfrac{(n-1)n}{4}=\\dfrac{n}{2}$."
+    },
+    {
+     "label": "(iv)",
+     "labelEn": "(iv)",
+     "text": "$a_{5}+\\cdots+a_{22}=S_{22}-S_{4}=\\dfrac{22\\times23}{4}-\\dfrac{4\\times5}{4}=\\dfrac{506}{4}-\\dfrac{20}{4}=126.5-5=121.5$。",
+     "textEn": "$a_{5}+\\cdots+a_{22}=S_{22}-S_{4}=\\dfrac{22\\times23}{4}-\\dfrac{4\\times5}{4}=\\dfrac{506}{4}-\\dfrac{20}{4}=126.5-5=121.5$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿右侧另做了两道同型练习：$a_{10}=S_{10}-S_{9}=\\frac{10\\cdot11}{4}-\\frac{9\\cdot10}{4}=5$；以及 $a_{50}+\\cdots+a_{85}=S_{85}-S_{49}$、$a_{12}+\\cdots+a_{26}=S_{26}-S_{11}$，都是在练「区间和 = 末项和 − 前一项和」，下标差一位就错，故老师把框起来的 $a_n=S_n-S_{n-1}$ 写在最显眼处。",
+     "textEn": "The margin adds two drills of the same type: $a_{10}=S_{10}-S_{9}=\\frac{10\\cdot11}{4}-\\frac{9\\cdot10}{4}=5$, and $a_{50}+\\cdots+a_{85}=S_{85}-S_{49}$, $a_{12}+\\cdots+a_{26}=S_{26}-S_{11}$ — all practising “block sum = last prefix minus the prefix before it”, where being off by one index ruins it, hence the boxed $a_n=S_n-S_{n-1}$ in the corner."
+    }
+   ]
+  },
+  {
+   "no": "2.8",
+   "date": "2025-11-05",
+   "page": 3,
+   "file": "2025-11-05-p03-1_13.webp",
+   "nq": "notes/q/ch13/2025-11-05-p03-1_13.webp",
+   "topicZh": "两个和条件配比例：$S_{10}$ 与 $9S_3=4S_6$",
+   "topicEn": "A sum plus a ratio condition: $S_{10}$ together with $9S_3=4S_6$",
+   "zh": "一等差数列中 $S_{10}=465$，$9S_{3}=4S_{6}$。求 $S_{5}$ 与 $a_{5}$。",
+   "en": "In an A.P., $S_{10}=465$ and $9S_{3}=4S_{6}$. Find $S_{5}$ and $a_{5}$.",
+   "hint": "$9S_3=4S_6$ 把 $\\frac n2$ 全部带进来会很乱，先展开再约：两边都含 $a$ 与 $d$ 的一次式，能约出一个很干净的关系（$a=11d$），再回代 $S_{10}$。",
+   "hintEn": "For $9S_3=4S_6$ do not keep the $\\frac n2$ factors — expand and divide. Both sides are linear in $a$ and $d$ and collapse to a clean relation ($a=11d$), which then feeds into $S_{10}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_{10}=\\dfrac{10}{2}[2a+9d]=465$，即 $2a+9d=93$ ……①。",
+     "textEn": "$S_{10}=\\dfrac{10}{2}[2a+9d]=465$ gives $2a+9d=93$ (1)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$9S_{3}=4S_{6}$：$9\\cdot\\dfrac32(2a+2d)=4\\cdot\\dfrac62(2a+5d)$，两边约去 3：$\\dfrac{27}{2}(2a+2d)=12(2a+5d)$，即 $27(a+d)=12(2a+5d)$，$27a+27d=24a+60d$，$3a=33d$，$a=11d$ ……②。",
+     "textEn": "$9S_{3}=4S_{6}$: $9\\cdot\\dfrac32(2a+2d)=4\\cdot\\dfrac62(2a+5d)$. Dividing by 3, $\\dfrac{27}{2}(2a+2d)=12(2a+5d)$, i.e. $27(a+d)=12(2a+5d)$, so $27a+27d=24a+60d$ and $3a=33d$, giving $a=11d$ (2)."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "②代入①：$22d+9d=93$，$31d=93$，$d=3$，$a=33$。",
+     "textEn": "Substituting (2) into (1): $22d+9d=93$, so $31d=93$, $d=3$ and $a=33$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$S_{5}=\\dfrac52[2(33)+4(3)]=\\dfrac52(78)=195$；$a_{5}=33+4(3)=45$。",
+     "textEn": "$S_{5}=\\dfrac52[2(33)+4(3)]=\\dfrac52(78)=195$ and $a_{5}=33+4(3)=45$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "$S_5$ 与 $a_5$ 有个漂亮的关系：$S_5=5a_3$、$a_5$ 是第 5 项，而 $S_5=\\frac52(a_1+a_5)$；原稿末尾写 $S_5=\\frac52[66+12]=195$、$a_5=33+4(3)=45$，两处下标都对。验算：数列 $33,36,39,42,45,\\ldots$，$S_5=33+36+39+42+45=195$。",
+     "textEn": "Note $S_5=\\frac52(a_1+a_5)$; the manuscript ends with $S_5=\\frac52[66+12]=195$ and $a_5=33+4(3)=45$, both indices correct. Check: the sequence is $33,36,39,42,45,\\ldots$ and $S_5=33+36+39+42+45=195$."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-11-05",
+   "page": 3,
+   "file": "2025-11-05-p03-1_13.webp",
+   "nq": "notes/q/ch13/2025-11-05-p03-1_13.webp",
+   "topicZh": "多边形内角成等差：外角和 360° 更快",
+   "topicEn": "Polygon angles in A.P.: the exterior-angle sum of 360° is faster",
+   "zh": "一凸多边形的各内角成等差数列，公差为 $6^{\\circ}$，最大内角为 $135^{\\circ}$。求这个多边形的边数。",
+   "en": "The interior angles of a convex polygon form an A.P. with common difference $6^{\\circ}$ and the largest angle $135^{\\circ}$. Find the number of sides.",
+   "hint": "内角和是 $180(n-2)$，可以直接列；但更省的是转成外角：外角也成等差、公差仍是 $6^{\\circ}$、首项 $180-135=45^{\\circ}$，而外角和恒为 $360^{\\circ}$，方程立刻降成二次。",
+   "hintEn": "The interior sum is $180(n-2)$ and can be used directly, but exterior angles are cheaper: they also form an A.P. with difference $6^{\\circ}$, the first is $180-135=45^{\\circ}$, and their sum is always $360^{\\circ}$ — the equation becomes a simple quadratic.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "用外角：外角 $=180^{\\circ}-$ 内角，故外角成等差，首项 $a=180-135=45$，公差 $d=6$，和为 $360$。",
+     "textEn": "Using exterior angles: exterior $=180^{\\circ}-$ interior, so they form an A.P. with $a=180-135=45$, $d=6$ and total $360$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\dfrac n2[2(45)+(n-1)\\times6]=360$，即 $n(90+6n-6)=720$，$6n^{2}+84n-720=0$，$n^{2}+14n-120=0$。",
+     "textEn": "$\\dfrac n2[2(45)+(n-1)\\times6]=360$, i.e. $n(90+6n-6)=720$, $6n^{2}+84n-720=0$, $n^{2}+14n-120=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$(n+20)(n-6)=0$，$n=6$（$n=-20$ 舍）。",
+     "textEn": "$(n+20)(n-6)=0$, so $n=6$ (reject $n=-20$)."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "六边形内角为 $135,129,123,117,111,105$，和 $=720=180(6-2)$ ✓；每个内角都小于 $180^{\\circ}$，符合凸多边形。",
+     "textEn": "The six interior angles are $135,129,123,117,111,105$ with sum $720=180(6-2)$ ✓, and each is below $180^{\\circ}$, as a convex polygon requires."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿两条都写：先用内角「$a=135$、$d=-6$、$S_n=180(n-2)$」算，又在旁边改成外角「$45,51,57,\\ldots$、$S_n=360$」，并画了六边形与不规则图形标注「内角和 $S=(n-2)\\times180$」。外角法省掉 $180(n-2)$ 这一项，是这类题的标准捷径。",
+     "textEn": "The manuscript writes both routes: first with interior angles ($a=135$, $d=-6$, $S_n=180(n-2)$), then switches in the margin to exterior angles ($45,51,57,\\ldots$, $S_n=360$), sketching a hexagon annotated $S=(n-2)\\times180$. The exterior route drops the $180(n-2)$ term and is the standard shortcut."
+    }
+   ]
+  },
+  {
+   "no": "3.1",
+   "date": "2025-11-05",
+   "page": 4,
+   "file": "2025-11-05-p04-1_14.webp",
+   "nq": "notes/q/ch13/2025-11-05-p04-1_14.webp",
+   "topicZh": "平方差化成等差：$18^2-17^2+\\cdots$",
+   "topicEn": "Difference of squares becomes an A.P.",
+   "zh": "求 $18^{2}-17^{2}+16^{2}-15^{2}+14^{2}-13^{2}+\\cdots+2^{2}-1^{2}$ 的值。",
+   "en": "Find the value of $18^{2}-17^{2}+16^{2}-15^{2}+14^{2}-13^{2}+\\cdots+2^{2}-1^{2}$.",
+   "hint": "每两项配一对，用 $x^{2}-y^{2}=(x-y)(x+y)$：$18^2-17^2=35$、$16^2-15^2=31$……差每次掉 4，于是变成等差数列求和。",
+   "hintEn": "Pair the terms and use $x^{2}-y^{2}=(x-y)(x+y)$: $18^2-17^2=35$, $16^2-15^2=31$, and so on. The values drop by 4 each time, so the problem becomes an A.P. sum.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "配对：$18^{2}-17^{2}=(18+17)(18-17)=35$，$16^{2}-15^{2}=(16+15)(16-15)=31$，$\\ldots$，$2^{2}-1^{2}=3$。",
+     "textEn": "Pairing: $18^{2}-17^{2}=(18+17)(18-17)=35$, $16^{2}-15^{2}=(16+15)(16-15)=31$, …, $2^{2}-1^{2}=3$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "得到等差 $35,31,27,\\ldots,3$：$a=35$，$d=-4$。由 $3=35+(n-1)(-4)$：$(n-1)\\times4=32$，$n=9$。",
+     "textEn": "This gives the A.P. $35,31,27,\\ldots,3$ with $a=35$, $d=-4$. From $3=35+(n-1)(-4)$: $(n-1)\\times4=32$, so $n=9$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_{9}=\\dfrac92[2(35)+8(-4)]=\\dfrac92(70-32)=\\dfrac92\\times38=171$。",
+     "textEn": "$S_{9}=\\dfrac92[2(35)+8(-4)]=\\dfrac92(70-32)=\\dfrac92\\times38=171$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把每对的因式都写在下面（$1\\times35$、$1\\times31$、$1\\times27$……）确认差恒为 $-4$，最后 $S_9$ 直接代公式得 171。另可注意到这里共有 9 对、共 18 个数，$n$ 指的是「对数」不是「项数」，别写成 18。",
+     "textEn": "The manuscript lists the factorisations ($1\\times35$, $1\\times31$, $1\\times27$, …) to confirm the constant $-4$, then substitutes into $S_9$ to get 171. Note $n=9$ counts the pairs, not the 18 individual squares."
+    }
+   ]
+  },
+  {
+   "no": "3.2",
+   "date": "2025-11-05",
+   "page": 4,
+   "file": "2025-11-05-p04-1_14.webp",
+   "nq": "notes/q/ch13/2025-11-05-p04-1_14.webp",
+   "topicZh": "扇形角成等差：总和 360°",
+   "topicEn": "Sector angles in A.P.: total 360°",
+   "zh": "一圆被分成 $n$ 个扇形，各扇形圆心角成等差数列。若最小角为 $12^{\\circ}$、最大角为 $60^{\\circ}$，求 $n$。",
+   "en": "A circle is divided into $n$ sectors whose angles form an A.P. If the smallest angle is $12^{\\circ}$ and the largest $60^{\\circ}$, find $n$.",
+   "hint": "扇形角围成一圈，总和必然是 $360^{\\circ}$；首项 $12$、末项 $60$，用 $S_n=\\dfrac n2(a_1+a_n)$ 不必先求公差。",
+   "hintEn": "The sectors close up a full circle, so the angles total $360^{\\circ}$. With first term 12 and last term 60, use $S_n=\\dfrac n2(a_1+a_n)$ without finding $d$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_{n}=360$，且 $a_{1}=12$、$a_{n}=60$。",
+     "textEn": "$S_{n}=360$ with $a_{1}=12$ and $a_{n}=60$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$360=\\dfrac n2(12+60)=36n$，故 $n=10$。",
+     "textEn": "$360=\\dfrac n2(12+60)=36n$, so $n=10$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "先求公差：$60=12+(n-1)d$；再用 $360=\\dfrac n2\\left[2(12)+(n-1)d\\right]=\\dfrac n2(24+48)=36n$，一样得 $n=10$。原稿两条并列，用来互证。",
+     "textEn": "Find $d$ first from $60=12+(n-1)d$, then $360=\\dfrac n2[2(12)+(n-1)d]=\\dfrac n2(24+48)=36n$, again $n=10$. The manuscript runs both routes as a cross-check."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "验算：$d=\\frac{60-12}{9}=5.33^{\\circ}$，十个角 $12,17.33,\\ldots,60$ 平均 $36$，和 $360$ ✓。原稿在圆图上标了「最大 60°」与「最小 12°」，并写 $S_n=\\frac n2(a+a_n)$ 提醒用首末项。",
+     "textEn": "Check: $d=\\frac{60-12}{9}=5.33^{\\circ}$; the ten angles $12,17.33,\\ldots,60$ average 36, summing to 360 ✓. The sketch marks the largest $60^{\\circ}$ and smallest $12^{\\circ}$ sectors and notes $S_n=\\frac n2(a+a_n)$."
+    }
+   ]
+  },
+  {
+   "no": "3.3",
+   "date": "2025-11-05",
+   "page": 4,
+   "file": "2025-11-05-p04-1_15.webp",
+   "nq": "notes/q/ch13/2025-11-05-p04-1_15.webp",
+   "topicZh": "等比：两项定 $a,r$，两个公比都要讨论",
+   "topicEn": "G.P.: two terms fix $a$ and $r$ — discuss both ratios",
+   "zh": "一等比数列的第 3 项是 4，第 7 项是 64。求首项、公比与前 8 项之和。",
+   "en": "In a G.P. the 3rd term is 4 and the 7th term is 64. Find the first term, the common ratio and the sum of the first 8 terms.",
+   "hint": "相除消掉 $a$：$\\dfrac{ar^{6}}{ar^{2}}=r^{4}=16$，得 $r=\\pm2$ 两支，两个都要算 $S_8$——等比题的答案常常是两套，只写一支会丢分。",
+   "hintEn": "Divide to eliminate $a$: $\\dfrac{ar^{6}}{ar^{2}}=r^{4}=16$, so $r=\\pm2$. Both branches need their own $S_8$ — G.P. answers often come in pairs, and dropping one loses marks.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$ar^{2}=4$ ……①，$ar^{6}=64$ ……②。",
+     "textEn": "$ar^{2}=4$ (1) and $ar^{6}=64$ (2)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "②÷①：$r^{4}=16$，$r=\\pm2$。",
+     "textEn": "(2) ÷ (1): $r^{4}=16$, so $r=\\pm2$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$r=2$：$a\\times4=4$，$a=1$；$S_{8}=\\dfrac{1(2^{8}-1)}{2-1}=255$。",
+     "textEn": "$r=2$: $4a=4$, so $a=1$ and $S_{8}=\\dfrac{1(2^{8}-1)}{2-1}=255$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$r=-2$：$a\\times4=4$，$a=1$；$S_{8}=\\dfrac{1\\left[1-(-2)^{8}\\right]}{1-(-2)}=\\dfrac{1-256}{3}=-85$。",
+     "textEn": "$r=-2$: $4a=4$, so $a=1$ and $S_{8}=\\dfrac{1[1-(-2)^{8}]}{1-(-2)}=\\dfrac{1-256}{3}=-85$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $S_n=\\dfrac{a(1-r^{n})}{1-r}$ 与 $a_n=ar^{n-1}$ 并列写在框里，然后明确分成「when $r=2$」「when $r=-2$」两栏，各写一组 $a$ 与 $S_8$。注意 $S_n$ 用 $\\frac{a(1-r^n)}{1-r}$ 时 $r=-2$ 的分子是 $1-(-2)^8=1-256=-255$，符号最容易错。",
+     "textEn": "The manuscript boxes $S_n=\\dfrac{a(1-r^{n})}{1-r}$ beside $a_n=ar^{n-1}$, then splits into “when $r=2$” and “when $r=-2$” columns with a pair of answers each. With $\\frac{a(1-r^n)}{1-r}$ the $r=-2$ case has numerator $1-(-2)^8=1-256=-255$ — the usual place to slip."
+    }
+   ]
+  },
+  {
+   "no": "3.4",
+   "date": "2025-11-05",
+   "page": 5,
+   "file": "2025-11-05-p05-1_16.webp",
+   "nq": "notes/q/ch13/2025-11-05-p05-1_16.webp",
+   "topicZh": "三数成等比求参数：中项平方 = 两端之积",
+   "topicEn": "Three terms in G.P.: square of the middle equals the product",
+   "zh": "$m$、$m+4$、$2m+2$ 是一等比数列的三个连续项。<br>(a) 求使三项都为正的 $m$ 值；<br>(b) 若 $m$ 是第二项，求第 7 项。",
+   "en": "$m$, $m+4$, $2m+2$ are three consecutive terms of a G.P.<br>(a) Find the value of $m$ such that all the terms are positive;<br>(b) If $m$ is the second term, find the 7th term.",
+   "hint": "(a) 用等比中项：中间项的平方等于左右两项之积，得一条二次方程；解出两个 $m$ 后要代回去检查「三项都为正」。(b) 注意 $m$ 是第二项，所以 $a_2=m$、$a_3=m+4$，公比是 $a_3/a_2$，而首项要由 $a_1=a_2/r$ 倒推。",
+   "hintEn": "(a) Use the geometric mean: the middle term squared equals the product of its neighbours, giving a quadratic. Both roots must be tested against “all terms positive”. (b) Since $m$ is the second term, $a_2=m$ and $a_3=m+4$, so the ratio is $a_3/a_2$ and the first term must be recovered from $a_1=a_2/r$.",
+   "sol": [
+    {
+     "label": "(a)1",
+     "labelEn": "(a)1",
+     "text": "等比中项：$(m+4)^{2}=m(2m+2)$，展开 $m^{2}+8m+16=2m^{2}+2m$，整理 $m^{2}-6m-16=0$。",
+     "textEn": "Geometric mean: $(m+4)^{2}=m(2m+2)$, i.e. $m^{2}+8m+16=2m^{2}+2m$, so $m^{2}-6m-16=0$."
+    },
+    {
+     "label": "(a)2",
+     "labelEn": "(a)2",
+     "text": "$(m-8)(m+2)=0$，$m=8$ 或 $m=-2$。$m=-2$ 时三项为 $-2,2,-2$，不全为正，舍去；故 $m=8$，三项为 $8,12,18$。",
+     "textEn": "$(m-8)(m+2)=0$, so $m=8$ or $m=-2$. With $m=-2$ the terms are $-2,2,-2$, not all positive, so reject it; hence $m=8$ and the terms are $8,12,18$."
+    },
+    {
+     "label": "(b)1",
+     "labelEn": "(b)1",
+     "text": "$m$ 是第二项：$a_{2}=8$，$a_{3}=12$，公比 $r=\\dfrac{12}{8}=\\dfrac32$。",
+     "textEn": "With $m$ the second term: $a_{2}=8$, $a_{3}=12$, so $r=\\dfrac{12}{8}=\\dfrac32$."
+    },
+    {
+     "label": "(b)2",
+     "labelEn": "(b)2",
+     "text": "首项 $a_{1}=\\dfrac{a_{2}}{r}=\\dfrac{8}{3/2}=\\dfrac{16}{3}$。",
+     "textEn": "The first term is $a_{1}=\\dfrac{a_{2}}{r}=\\dfrac{8}{3/2}=\\dfrac{16}{3}$."
+    },
+    {
+     "label": "(b)3",
+     "labelEn": "(b)3",
+     "text": "$a_{7}=a_{1}r^{6}=\\dfrac{16}{3}\\left(\\dfrac32\\right)^{6}=\\dfrac{16}{3}\\cdot\\dfrac{729}{64}=\\dfrac{243}{4}=60.75$。",
+     "textEn": "$a_{7}=a_{1}r^{6}=\\dfrac{16}{3}\\left(\\dfrac32\\right)^{6}=\\dfrac{16}{3}\\cdot\\dfrac{729}{64}=\\dfrac{243}{4}=60.75$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿用另一种等价写法：$a_{7}=a_{2}r^{5}=8\\left(\\frac32\\right)^{5}=8\\cdot\\frac{243}{32}=\\frac{243}{4}$，省掉求首项那一步，更短。页边同时并列了 A.P. 的中项 $2b=a+c$ 与 G.P. 的中项 $b^{2}=ac$，是这一类题的两个对照公式。",
+     "textEn": "The manuscript takes a shorter equivalent route: $a_{7}=a_{2}r^{5}=8\\left(\\frac32\\right)^{5}=8\\cdot\\frac{243}{32}=\\frac{243}{4}$, skipping $a_1$. The margin puts $2b=a+c$ (A.P. mean) beside $b^{2}=ac$ (G.P. mean) as the two contrasting tools."
+    }
+   ]
+  },
+  {
+   "no": "3.5",
+   "date": "2025-11-09",
+   "page": 1,
+   "file": "2025-11-09-p01-3_5.webp",
+   "nq": "notes/q/ch13/2025-11-09-p01-3_5.webp",
+   "topicZh": "等比数列首个超过某值的项：取对数解指数不等式",
+   "topicEn": "First G.P. term above a bound: take logs of an exponential inequality",
+   "zh": "求等比数列 $3,\\ 5,\\ 8\\dfrac13,\\ \\ldots$ 中第一个大于 100 的项。",
+   "en": "Find the first term of the G.P. $3,\\ 5,\\ 8\\dfrac13,\\ \\ldots$ that exceeds 100.",
+   "hint": "先认公比：$5\\div3=\\dfrac53$，再看 $8\\dfrac13=\\dfrac{25}{3}=5\\times\\dfrac53$ 是否吻合。要 $a_{n}>100$，写成 $3\\left(\\dfrac53\\right)^{n-1}>100$ 后两边取对数，解出的 $n-1$ 要往大取整。",
+   "hintEn": "Identify the ratio: $5\\div3=\\dfrac53$, and $8\\dfrac13=\\dfrac{25}{3}=5\\times\\dfrac53$ confirms it. To get $a_{n}>100$ write $3\\left(\\dfrac53\\right)^{n-1}>100$, take logarithms of both sides, and round $n-1$ up to the next integer.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a=3$，$r=\\dfrac53$，$a_{n}=3\\left(\\dfrac53\\right)^{n-1}$。",
+     "textEn": "$a=3$, $r=\\dfrac53$, so $a_{n}=3\\left(\\dfrac53\\right)^{n-1}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "令 $3\\left(\\dfrac53\\right)^{n-1}>100$：$\\left(\\dfrac53\\right)^{n-1}>\\dfrac{100}{3}$，取对数 $(n-1)\\log\\dfrac53>\\log\\dfrac{100}{3}$。",
+     "textEn": "Set $3\\left(\\dfrac53\\right)^{n-1}>100$: $\\left(\\dfrac53\\right)^{n-1}>\\dfrac{100}{3}$, hence $(n-1)\\log\\dfrac53>\\log\\dfrac{100}{3}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$(n-1)>\\dfrac{\\log 33.333}{\\log 1.667}=\\dfrac{1.5229}{0.2218}=6.86$，故 $n-1=7$，$n=8$。",
+     "textEn": "$(n-1)>\\dfrac{\\log 33.333}{\\log 1.667}=\\dfrac{1.5229}{0.2218}=6.86$, so $n-1=7$ and $n=8$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$a_{8}=3\\left(\\dfrac53\\right)^{7}=3\\times\\dfrac{78125}{2187}=\\dfrac{78125}{729}\\approx107.16$。",
+     "textEn": "$a_{8}=3\\left(\\dfrac53\\right)^{7}=3\\times\\dfrac{78125}{2187}=\\dfrac{78125}{729}\\approx107.16$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在页边用两条办法互证：$3^{x}=20$ 与 $\\frac52{}^{x}>20$ 之类换底比较，并写 $\\log_{1.6667}33.3$ 得 $x>6.86$；结论 $n=8$、$a_8=107.2$ 一致。注意 $n-1=6.86$ 不能直接取 6，取 6 时 $a_7\\approx64.3$ 还没超过 100。",
+     "textEn": "The margin cross-checks by comparing with $\\log_{1.6667}33.3$, again giving $x>6.86$. The answer $n=8$, $a_8\\approx107.2$ stands. Do not round $6.86$ down to 6: with $n=7$ the term is only about $64.3$."
+    }
+   ]
+  },
+  {
+   "no": "3.6",
+   "date": "2025-11-09",
+   "page": 1,
+   "file": "2025-11-09-p01-3_6_1_8.webp",
+   "nq": "notes/q/ch13/2025-11-09-p01-3_6_1_8.webp",
+   "topicZh": "三数成等比且给和与积：设 $\\dfrac ar,a,ar$",
+   "topicEn": "Three G.P. numbers with sum and product: set $\\dfrac ar,a,ar$",
+   "zh": "三个整数成等比数列，和为 42，积为 512。求这三个数。",
+   "en": "Three integers form a G.P.; their sum is 42 and their product is 512. Find the three numbers.",
+   "hint": "对称设元 $\\dfrac ar,\\ a,\\ ar$ 的好处是乘积直接等于 $a^{3}$，一步得到 $a=8$；再把和化成关于 $r$ 的二次。注意题目说「整数」，两个 $r$ 互为倒数，给的是同一组数。",
+   "hintEn": "Setting $\\dfrac ar,\\ a,\\ ar$ makes the product equal $a^{3}$, so $a=8$ at once; the sum then becomes a quadratic in $r$. The two reciprocal values of $r$ give the same triple, as “integers” suggests.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设三数为 $\\dfrac ar,\\ a,\\ ar$。积：$\\dfrac ar\\cdot a\\cdot ar=a^{3}=512$，$a=8$。",
+     "textEn": "Let the numbers be $\\dfrac ar,\\ a,\\ ar$. Product: $\\dfrac ar\\cdot a\\cdot ar=a^{3}=512$, so $a=8$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "和：$\\dfrac8r+8+8r=42$，即 $\\dfrac8r+8r=34$，乘 $r$：$8+8r^{2}=34r$，$4r^{2}-17r+4=0$。",
+     "textEn": "Sum: $\\dfrac8r+8+8r=42$, i.e. $\\dfrac8r+8r=34$. Multiplying by $r$: $8+8r^{2}=34r$, so $4r^{2}-17r+4=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$(4r-1)(r-4)=0$，$r=4$ 或 $r=\\dfrac14$。",
+     "textEn": "$(4r-1)(r-4)=0$, so $r=4$ or $r=\\dfrac14$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$r=4$ 给 $2,8,32$；$r=\\dfrac14$ 给 $32,8,2$——同一组数，答案 $2,8,32$。",
+     "textEn": "$r=4$ gives $2,8,32$; $r=\\dfrac14$ gives $32,8,2$ — the same triple, so the numbers are $2,8,32$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写的正是 $\\dfrac8r+8+8r=42$ 与 $a^{3}=512$，并注明 when $r=4$ 得 $2,8,32$、when $r=\\frac14$ 得 $32,8,2$。同一片上另抄了 1.8（三数和 15、平方和 83）作对照练习，属重复抄录，不另建卡。",
+     "textEn": "The manuscript works with $\\dfrac8r+8+8r=42$ and $a^{3}=512$, listing $2,8,32$ for $r=4$ and $32,8,2$ for $r=\\frac14$. The same sheet also recopies question 1.8 (sum 15, squares 83) as a parallel drill; it is a duplicate and gets no separate card."
+    }
+   ]
+  },
+  {
+   "no": "3.7",
+   "date": "2025-11-09",
+   "page": 1,
+   "file": "2025-11-09-p01-3_7.webp",
+   "nq": "notes/q/ch13/2025-11-09-p01-3_7.webp",
+   "topicZh": "已知 $S_n$ 与首两项反求 $n$：先定 $r$ 再解指数方程",
+   "topicEn": "Given $S_n$ and the first two terms, find $n$: fix $r$ then solve an exponential equation",
+   "zh": "一等比数列前 $n$ 项之和为 $15\\dfrac34$。若首项与第二项分别是 8 与 4，求 $n$。",
+   "en": "The sum of the first $n$ terms of a G.P. is $15\\dfrac34$. If the first term and the second term are 8 and 4 respectively, find the value of $n$.",
+   "hint": "由第二项求公比 $r=\\dfrac48=\\dfrac12$，代进 $S_n=\\dfrac{a(1-r^n)}{1-r}$，化简后右边会只剩 $\\left(\\dfrac12\\right)^{n}$，两边同取以 $\\dfrac12$ 为底的对数即可。",
+   "hintEn": "Get $r=\\dfrac48=\\dfrac12$ from the second term, substitute into $S_n=\\dfrac{a(1-r^n)}{1-r}$; after simplifying only $\\left(\\dfrac12\\right)^{n}$ is left, so take $\\log_{1/2}$ of both sides.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a=8$，$a_{2}=ar=4$，故 $r=\\dfrac12$。",
+     "textEn": "$a=8$ and $a_{2}=ar=4$, so $r=\\dfrac12$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_{n}=\\dfrac{8\\left[1-\\left(\\frac12\\right)^{n}\\right]}{1-\\frac12}=16\\left[1-\\left(\\dfrac12\\right)^{n}\\right]=\\dfrac{63}{4}$。",
+     "textEn": "$S_{n}=\\dfrac{8[1-(\\frac12)^{n}]}{1-\\frac12}=16\\left[1-\\left(\\dfrac12\\right)^{n}\\right]=\\dfrac{63}{4}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$1-\\left(\\dfrac12\\right)^{n}=\\dfrac{63}{64}$，$\\left(\\dfrac12\\right)^{n}=\\dfrac{1}{64}$。",
+     "textEn": "$1-\\left(\\dfrac12\\right)^{n}=\\dfrac{63}{64}$, hence $\\left(\\dfrac12\\right)^{n}=\\dfrac{1}{64}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$\\left(\\dfrac12\\right)^{n}=\\left(\\dfrac12\\right)^{6}$，故 $n=6$。验算：$8+4+2+1+\\dfrac12+\\dfrac14=15.75$ ✓。",
+     "textEn": "$\\left(\\dfrac12\\right)^{n}=\\left(\\dfrac12\\right)^{6}$, so $n=6$. Check: $8+4+2+1+\\dfrac12+\\dfrac14=15.75$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $15\\dfrac34$ 化成 $\\dfrac{63}{4}$ 后写 $\\dfrac{8(1-(\\frac12)^n)}{1/2}=\\dfrac{63}{4}$，再逐步化简到 $1-\\left(\\frac12\\right)^{n}=\\dfrac{63}{64}$、$n=\\log_{\\frac12}\\dfrac{1}{64}=6$。这一步用对数写比「凑成同底幂」更通用。",
+     "textEn": "The manuscript converts $15\\dfrac34$ to $\\dfrac{63}{4}$, writes $\\dfrac{8(1-(\\frac12)^n)}{1/2}=\\dfrac{63}{4}$, and reduces to $1-\\left(\\frac12\\right)^{n}=\\dfrac{63}{64}$, then $n=\\log_{\\frac12}\\dfrac{1}{64}=6$. Writing it as a logarithm is more general than spotting a common base."
+    }
+   ]
+  },
+  {
+   "no": "3.8",
+   "date": "2025-11-09",
+   "page": 2,
+   "file": "2025-11-09-p02-3_8.webp",
+   "nq": "notes/q/ch13/2025-11-09-p02-3_8.webp",
+   "topicZh": "传播型应用题：认清「每轮新增」还是「每轮总数」",
+   "topicEn": "Rumour-spreading problem: decide between new listeners and total listeners",
+   "zh": "上午 9 时，村里有 4 位村民开始传播一则谣言。在 15 分钟内，这 4 人各把谣言告诉另外 3 位村民；此后每 15 分钟，每个已听过谣言的村民又各告诉 3 位还没听过的人。求到上午 11 时为止，已听过这则谣言的人数。",
+   "en": "A rumour is started by four villagers at 9.00 a.m. Within 15 minutes each of the four tells another three villagers; for each of the following 15-minute periods, every villager who has heard the rumour tells another three people who have not yet heard it. Find the total number of villagers who have heard the rumour by 11.00 a.m.",
+   "hint": "先数区间：9:00 到 11:00 共 120 分钟，即 8 个 15 分钟。再决定用哪个量成等比——是「每轮新增人数」还是「每轮总人数」，两者差一个「传播者自己」。",
+   "hintEn": "Count the intervals first: 9:00 to 11:00 is 120 minutes, i.e. eight 15-minute periods. Then decide which quantity is geometric — the new listeners per round or the running total; they differ by counting the tellers themselves.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "9:00 已知 4 人。第一个 15 分钟内新增 $4\\times3=12$ 人，之后每轮新增都是上一轮的 3 倍：$12,\\ 36,\\ 108,\\ \\ldots$。",
+     "textEn": "At 9:00 four people know. In the first 15 minutes $4\\times3=12$ new people hear, and each later round adds three times the previous round: $12,\\ 36,\\ 108,\\ \\ldots$"
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "把 9:00 那 4 人视为首项、每轮乘 3：$4,\\ 12,\\ 36,\\ \\ldots$ 是等比数列，$a=4$，$r=3$。",
+     "textEn": "Treating the four at 9:00 as the first term and multiplying by 3 each round: $4,\\ 12,\\ 36,\\ \\ldots$ is geometric with $a=4$, $r=3$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "120 分钟共 8 个时点（9:00、9:15、…、10:45），$S_{8}=\\dfrac{4(3^{8}-1)}{3-1}=\\dfrac{4\\times6560}{2}=13120$。",
+     "textEn": "120 minutes give eight time points (9:00, 9:15, …, 10:45), so $S_{8}=\\dfrac{4(3^{8}-1)}{3-1}=\\dfrac{4\\times6560}{2}=13120$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "这题的关键分歧在「每轮总数」怎么算：若每个已听过的人各带 3 个新人，那么下一轮总数应是「原有 + 3×原有 = 4×原有」，公比是 4 而不是 3，到 11:00 的累计会大得多（末轮 $4\\cdot4^{8}$）。原稿取公比 3、8 项得 13120，相当于只统计「每轮新增」而没叠加传播者本人。两种口径都能在课上讲通，考试时须看题目对“another three”的界定；本卡按原稿算式呈现，答案沿原稿记 13120。",
+     "textEn": "The crux is how the running total grows: if every person who has heard it tells three new people, the next total is “old + 3×old = 4×old”, i.e. ratio 4 rather than 3, and the total by 11:00 would be far larger (last round $4\\cdot4^{8}$). The manuscript uses ratio 3 with eight terms and gets 13120, effectively summing only the new listeners each round without re-adding the tellers. Both readings can be defended in class; in an exam, check how “another three” is meant. This card follows the manuscript and keeps 13120."
+    }
+   ]
+  },
+  {
+   "no": "3.9",
+   "date": "2025-11-09",
+   "page": 2,
+   "file": "2025-11-09-p02-3_9.webp",
+   "nq": "notes/q/ch13/2025-11-09-p02-3_9.webp",
+   "topicZh": "无穷根式：设 $S$ 再平方，或拆成指数和",
+   "topicEn": "Infinite radical: call it $S$ and square, or sum the exponents",
+   "zh": "求 $\\sqrt{2\\sqrt{2\\sqrt{2\\sqrt{\\cdots}}}}$ 的值。",
+   "en": "Find the value of $\\sqrt{2\\sqrt{2\\sqrt{2\\sqrt{\\cdots}}}}$.",
+   "hint": "两种常规做法：设整个式子为 $S$，注意根号里又出现 $S$，于是 $S^{2}=2S$；或者把每层根号写成 $2^{\\frac12},2^{\\frac14},\\ldots$ 指数相加成等比级数。两种都要说明「为什么舍去 0」。",
+   "hintEn": "Two standard routes: call the whole thing $S$; since $S$ appears again inside, $S^{2}=2S$. Or write each layer as $2^{\\frac12},2^{\\frac14},\\ldots$ and sum the exponents as a geometric series. Both must explain why 0 is rejected.",
+   "sol": [
+    {
+     "label": "法一 1",
+     "labelEn": "法一 1",
+     "text": "设 $S=\\sqrt{2\\sqrt{2\\sqrt{\\cdots}}}$，两边平方：$S^{2}=2\\sqrt{2\\sqrt{\\cdots}}=2S$。",
+     "textEn": "Let $S=\\sqrt{2\\sqrt{2\\sqrt{\\cdots}}}$; squaring gives $S^{2}=2\\sqrt{2\\sqrt{\\cdots}}=2S$."
+    },
+    {
+     "label": "法一 2",
+     "labelEn": "法一 2",
+     "text": "$S^{2}-2S=0$，$S(S-2)=0$，$S=0$ 或 $S=2$；原式显然为正，舍 $S=0$，故 $S=2$。",
+     "textEn": "$S^{2}-2S=0$, so $S(S-2)=0$ and $S=0$ or $S=2$. The expression is clearly positive, so $S=0$ is rejected and $S=2$."
+    },
+    {
+     "label": "法二",
+     "labelEn": "法二",
+     "text": "逐层写指数：$\\sqrt2=2^{\\frac12}$，$\\sqrt{2\\sqrt2}=2^{\\frac12+\\frac14}$，$\\ldots$，指数和为 $\\dfrac12+\\dfrac14+\\dfrac18+\\cdots=\\dfrac{\\frac12}{1-\\frac12}=1$，故原式 $=2^{1}=2$。",
+     "textEn": "Layer by layer: $\\sqrt2=2^{\\frac12}$, $\\sqrt{2\\sqrt2}=2^{\\frac12+\\frac14}$, …, and the exponent sum is $\\dfrac12+\\dfrac14+\\dfrac18+\\cdots=\\dfrac{\\frac12}{1-\\frac12}=1$, so the value is $2^{1}=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿两种方法都完整写了：左边是设 $S$ 平方得 $S^{2}=2S$、$S=2$（并划掉 $S=0$）；右边是把根号拆成 $2^{\\frac12}\\cdot2^{\\frac14}\\cdot2^{\\frac18}\\cdots$ 再求和。页边还附了 $\\sqrt[4]{2^{3}}=2^{\\frac34}$、$\\sqrt[3]{3}=3^{\\frac13}$ 两条根式化指数的换算，正是法二的准备。",
+     "textEn": "The manuscript writes both: on the left $S^{2}=2S$ giving $S=2$ with $S=0$ crossed out; on the right the radical expands to $2^{\\frac12}\\cdot2^{\\frac14}\\cdot2^{\\frac18}\\cdots$. The margin adds $\\sqrt[4]{2^{3}}=2^{\\frac34}$ and $\\sqrt[3]{3}=3^{\\frac13}$, the conversions the second method relies on."
+    }
+   ]
+  },
+  {
+   "no": "4.1",
+   "date": "2025-11-09",
+   "page": 2,
+   "file": "2025-11-09-p02-4_1.webp",
+   "nq": "notes/q/ch13/2025-11-09-p02-4_1.webp",
+   "topicZh": "循环小数化分数：等比求和 vs 错位相减",
+   "topicEn": "Recurring decimal to fraction: geometric sum vs shifting and subtracting",
+   "zh": "把 $0.888\\ldots$ 化成最简分数。",
+   "en": "Express $0.888\\ldots$ as a fraction in its lowest terms.",
+   "hint": "两条路：一是把 $0.888\\ldots$ 看成 $0.8+0.08+0.008+\\cdots$，首项 $0.8$、公比 $0.1$ 的无穷等比求和；二是设 $S=0.888\\ldots$，乘 10 后错位相减。后者更快，且能推广到任意循环节。",
+   "hintEn": "Two ways: read $0.888\\ldots$ as $0.8+0.08+0.008+\\cdots$, an infinite geometric series with first term $0.8$ and ratio $0.1$; or set $S=0.888\\ldots$, multiply by 10 and subtract. The second is quicker and generalises to any repeating block.",
+   "sol": [
+    {
+     "label": "法一",
+     "labelEn": "法一",
+     "text": "$0.888\\ldots=0.8+0.08+0.008+\\cdots$，$a=0.8$、$r=0.1$（$|r|<1$），故 $S_{\\infty}=\\dfrac{a}{1-r}=\\dfrac{0.8}{1-0.1}=\\dfrac{0.8}{0.9}=\\dfrac89$。",
+     "textEn": "$0.888\\ldots=0.8+0.08+0.008+\\cdots$ with $a=0.8$, $r=0.1$ ($|r|<1$), so $S_{\\infty}=\\dfrac{a}{1-r}=\\dfrac{0.8}{1-0.1}=\\dfrac{0.8}{0.9}=\\dfrac89$."
+    },
+    {
+     "label": "法二",
+     "labelEn": "法二",
+     "text": "设 $S=0.888\\ldots$ ①，则 $10S=8.888\\ldots$ ②；② − ①：$9S=8$，$S=\\dfrac89$。",
+     "textEn": "Let $S=0.888\\ldots$ (1), so $10S=8.888\\ldots$ (2); (2) − (1) gives $9S=8$, hence $S=\\dfrac89$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $\\dfrac{0.8}{1-0.1}=\\dfrac{0.8}{0.9}=\\dfrac89$ 写在 Solution 1，Solution 2 用错位相减，两条并列。错位相减的要点是乘的数要刚好把循环节移过一位：这里循环节是 1 位，故乘 10。",
+     "textEn": "The manuscript puts $\\dfrac{0.8}{1-0.1}=\\dfrac{0.8}{0.9}=\\dfrac89$ under Solution 1 and the shifting method as Solution 2. The multiplier must shift exactly one repeating block: here the block has one digit, hence ×10."
+    }
+   ]
+  },
+  {
+   "no": "4.2",
+   "date": "2025-11-09",
+   "page": 3,
+   "file": "2025-11-09-p03-4_2.webp",
+   "nq": "notes/q/ch13/2025-11-09-p03-4_2.webp",
+   "topicZh": "两位循环节化分数：拆出整数部分或整体错位",
+   "topicEn": "Two-digit repeating block: split off the non-repeating part, or shift the whole number",
+   "zh": "将循环小数 $0.2\\dot{1}\\dot{3}$ 化成分数。",
+   "en": "Convert the recurring decimal $0.2\\dot{1}\\dot{3}$ into a fraction.",
+   "hint": "$0.2\\dot{1}\\dot{3}=0.2131313\\ldots$，循环节是「13」两位。可以拆成 $0.2+0.0131313\\ldots$ 分别处理，也可以整体设 $S$ 后乘 100 错位。注意乘 100 消掉的是两位循环节。",
+   "hintEn": "$0.2\\dot{1}\\dot{3}=0.2131313\\ldots$ has the two-digit block “13”. Either split it as $0.2+0.0131313\\ldots$, or set $S$ and multiply by 100 to shift the block. Multiplying by 100 removes a two-digit block.",
+   "sol": [
+    {
+     "label": "法一 1",
+     "labelEn": "法一 1",
+     "text": "$0.2\\dot{1}\\dot{3}=0.2+0.0131313\\ldots$，后者是首项 $0.013$、公比 $0.01$ 的无穷等比。",
+     "textEn": "$0.2\\dot{1}\\dot{3}=0.2+0.0131313\\ldots$, and the tail is geometric with first term $0.013$ and ratio $0.01$."
+    },
+    {
+     "label": "法一 2",
+     "labelEn": "法一 2",
+     "text": "$S_{\\infty}=\\dfrac{0.013}{1-0.01}=\\dfrac{0.013}{0.99}=\\dfrac{13}{990}$，故原数 $=\\dfrac{2}{10}+\\dfrac{13}{990}=\\dfrac{198+13}{990}=\\dfrac{211}{990}$。",
+     "textEn": "$S_{\\infty}=\\dfrac{0.013}{1-0.01}=\\dfrac{0.013}{0.99}=\\dfrac{13}{990}$, so the number equals $\\dfrac{2}{10}+\\dfrac{13}{990}=\\dfrac{198+13}{990}=\\dfrac{211}{990}$."
+    },
+    {
+     "label": "法二",
+     "labelEn": "法二",
+     "text": "设 $S=0.2131313\\ldots$ ①，$100S=21.31313\\ldots$ ②；② − ①：$99S=21.1$，$S=\\dfrac{21.1}{99}=\\dfrac{211}{990}$。",
+     "textEn": "Let $S=0.2131313\\ldots$ (1); $100S=21.31313\\ldots$ (2). Subtracting: $99S=21.1$, so $S=\\dfrac{21.1}{99}=\\dfrac{211}{990}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿两法并列，答案都是 $\\dfrac{211}{990}$（已是最简，因 211 为质数）。同一片底部还有「将下列各循环小数化为分数：(a) $0.\\dot{4}\\dot{5}$、(b) $2.1\\dot{3}1\\dot{4}$」两小题，只有题面没有解答，是留作练习，未另建卡；顺带给出答案供自查：$0.\\dot{4}\\dot{5}=\\frac{45}{99}=\\frac{5}{11}$，$2.1\\dot{3}1\\dot{4}=2+\\frac{1314-1}{9990}=2+\\frac{1313}{9990}=\\frac{2131}{9990}$。",
+     "textEn": "Both routes give $\\dfrac{211}{990}$ (already lowest, since 211 is prime). The bottom of the sheet adds “convert (a) $0.\\dot{4}\\dot{5}$, (b) $2.1\\dot{3}1\\dot{4}$”, statements only, left as practice and not carded; for self-checking: $0.\\dot{4}\\dot{5}=\\frac{45}{99}=\\frac{5}{11}$ and $2.1\\dot{3}1\\dot{4}=2+\\frac{1314-1}{9990}=2+\\frac{1313}{9990}=\\frac{2131}{9990}$."
+    }
+   ]
+  },
+  {
+   "no": "4.2b",
+   "date": "2025-11-09",
+   "page": 3,
+   "file": "2025-11-09-p03-4_3.webp",
+   "nq": "notes/q/ch13/2025-11-09-p03-4_3.webp",
+   "topicZh": "已知第二项与无穷和：合并成完全平方",
+   "topicEn": "Second term plus infinite sum: it collapses to a perfect square",
+   "zh": "一等比数列的第二项是 3，无穷级数之和为 12。求首项与公比。",
+   "en": "The second term of a G.P. is 3 and the sum to infinity is 12. Find the first term and the common ratio.",
+   "hint": "可收敛的无穷等比必须 $|r|<1$。由 $ar=3$ 与 $\\dfrac{a}{1-r}=12$ 消去 $a$，得到的二次方程恰是完全平方，说明公比唯一。",
+   "hintEn": "A convergent infinite G.P. needs $|r|<1$. Eliminating $a$ between $ar=3$ and $\\dfrac{a}{1-r}=12$ gives a quadratic that happens to be a perfect square, so the ratio is unique.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_{2}=ar=3$ ……①；$S_{\\infty}=\\dfrac{a}{1-r}=12$，即 $a=12(1-r)$ ……②。",
+     "textEn": "$a_{2}=ar=3$ (1); $S_{\\infty}=\\dfrac{a}{1-r}=12$, i.e. $a=12(1-r)$ (2)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "②代入①：$12(1-r)r=3$，$12r-12r^{2}=3$，$4r^{2}-4r+1=0$。",
+     "textEn": "Substituting (2) into (1): $12(1-r)r=3$, so $12r-12r^{2}=3$ and $4r^{2}-4r+1=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$(2r-1)^{2}=0$，$r=\\dfrac12$；代回②：$a=12\\left(1-\\dfrac12\\right)=6$。",
+     "textEn": "$(2r-1)^{2}=0$, so $r=\\dfrac12$; then $a=12\\left(1-\\dfrac12\\right)=6$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$|r|=\\frac12<1$，级数收敛；$6+3+1.5+\\cdots=\\dfrac{6}{1-\\frac12}=12$ ✓。",
+     "textEn": "$|r|=\\frac12<1$, so the series converges; $6+3+1.5+\\cdots=\\dfrac{6}{1-\\frac12}=12$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $12(1-r)r=3$、$12r^{2}-12r+3=0$、$(2r-1)^{2}=0$，与上面同一路径，答案 $r=\\frac12$、$a=6$。注意题号与前一卡的「循环小数 4.2」重号，本站按同一日出现两题，后一题记作 4.2b。",
+     "textEn": "The manuscript writes $12(1-r)r=3$, $12r^{2}-12r+3=0$ and $(2r-1)^{2}=0$ — the same path, with $r=\\frac12$ and $a=6$. The sheet numbers this 4.2 as well, duplicating the recurring-decimal item, so this card is tagged 4.2b."
+    }
+   ]
+  },
+  {
+   "no": "4.3",
+   "date": "2025-11-09",
+   "page": 3,
+   "file": "2025-11-09-p03-4_3.webp",
+   "nq": "notes/q/ch13/2025-11-09-p03-4_3.webp",
+   "topicZh": "复利累积值：季度复利要把年数乘 4",
+   "topicEn": "Compound interest: quarterly compounding multiplies the years by 4",
+   "zh": "把 RM80 000 存入一家年利率 5.5%、按季复利的金融公司。求 5 年后的累积值。",
+   "en": "Deposit RM80 000 in a finance company at an annual interest rate of 5.5% compounded quarterly. Find the accumulated value after 5 years.",
+   "hint": "复利公式 $A=P\\left(1+\\dfrac{r}{m}\\right)^{mt}$：年利率要除以每年复利次数 $m=4$，指数要乘 $mt=4\\times5$。这两处是本题唯一的陷阱。",
+   "hintEn": "Use $A=P\\left(1+\\dfrac{r}{m}\\right)^{mt}$: divide the annual rate by the four compoundings per year and multiply the exponent by $mt=4\\times5$. Those two adjustments are the only trap.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$P=80000$，$r=5.5\\%=0.055$，$m=4$（每季），$t=5$。",
+     "textEn": "$P=80000$, $r=5.5\\%=0.055$, $m=4$ (quarterly), $t=5$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$A=80000\\left(1+\\dfrac{0.055}{4}\\right)^{4\\times5}=80000(1.01375)^{20}$。",
+     "textEn": "$A=80000\\left(1+\\dfrac{0.055}{4}\\right)^{4\\times5}=80000(1.01375)^{20}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$(1.01375)^{20}\\approx1.31413$，故 $A\\approx80000\\times1.31413=105\\,130$，即约 RM105 131。",
+     "textEn": "$(1.01375)^{20}\\approx1.31413$, so $A\\approx80000\\times1.31413=105\\,130$, i.e. about RM105 131."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $80000\\times\\left(1+\\frac{5.5\\%}{4}\\right)^{5\\times4}=105\\,125$，式子完全正确，只是末尾取整略低（精确值约 105 131，差约 RM6，属查表/四舍五入）。页边同时抄了「简单利息 vs 复利」的对照：RM1000 按 5% 单利每年固定 +50；复利则 1000→1050→1102.5→1157.625…，正是解释「利滚利」的板书。",
+     "textEn": "The manuscript writes $80000\\times\\left(1+\\frac{5.5\\%}{4}\\right)^{5\\times4}=105\\,125$ — the formula is right, only the final rounding sits a little low (the exact value is about 105 131, a difference of some RM6 from tables/rounding). The margin contrasts simple and compound interest on RM1000 at 5%: fixed +50 a year versus 1000→1050→1102.5→1157.625…, the usual “interest on interest” board work."
+    }
+   ]
+  },
+  {
+   "no": "4.4",
+   "date": "2025-11-09",
+   "page": 4,
+   "file": "2025-11-09-p04-4_4.webp",
+   "nq": "notes/q/ch13/2025-11-09-p04-4_4.webp",
+   "topicZh": "复利翻十倍要几年：取对数",
+   "topicEn": "Years for compound growth to reach ten times: take logs",
+   "zh": "本金 RM20 000，年利率 6%，按年复利。要多少年累积值才会超过 RM200 000？",
+   "en": "Given a principal of RM20 000 and an annual interest rate of 6% compounded yearly, how many years will it take for the accumulated value to exceed RM200 000?",
+   "hint": "先写成 $20000(1.06)^{m}>200000$，两边除 20000 得 $1.06^{m}>10$——本金多少其实无关，翻十倍就是 $m>\\log_{1.06}10$。解出的 $m$ 要往上取整数年。",
+   "hintEn": "Write $20000(1.06)^{m}>200000$; dividing gives $1.06^{m}>10$. The principal is irrelevant: growing tenfold means $m>\\log_{1.06}10$. Round the answer up to whole years.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$20000(1.06)^{m}>200000$，即 $1.06^{m}>10$。",
+     "textEn": "$20000(1.06)^{m}>200000$, i.e. $1.06^{m}>10$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "取对数：$m\\log1.06>\\log10=1$，$m>\\dfrac{1}{0.025306}=39.52$。",
+     "textEn": "Taking logs: $m\\log1.06>\\log10=1$, so $m>\\dfrac{1}{0.025306}=39.52$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$m$ 取整数 $40$：$20000(1.06)^{40}\\approx20000\\times10.286=205\\,714>200\\,000$ ✓（39 年约 194 000，还差一点）。",
+     "textEn": "Taking $m=40$: $20000(1.06)^{40}\\approx20000\\times10.286=205\\,714>200\\,000$ ✓ (39 years gives about 194 000, still short)."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $20000\\left(1+\\frac{6}{100}\\right)^{m}>200000$、$1.06^{m}>10$、$m>\\log_{1.06}10$，得 $m>39.5$，故 $m=40$ years，与上面一致。页边标注「accumulated value = principal + interest」，提醒累积值含本金。",
+     "textEn": "The manuscript writes $20000\\left(1+\\frac{6}{100}\\right)^{m}>200000$, then $1.06^{m}>10$, then $m>\\log_{1.06}10$ giving $m>39.5$, hence 40 years. The margin notes “accumulated value = principal + interest”."
+    }
+   ]
+  },
+  {
+   "no": "4.5",
+   "date": "2025-11-09",
+   "page": 4,
+   "file": "2025-11-09-p04-4_5.webp",
+   "nq": "notes/q/ch13/2025-11-09-p04-4_5.webp",
+   "topicZh": "利息超过某额：先化成累积值再取对数",
+   "topicEn": "Interest above a target: convert to accumulated value first",
+   "zh": "本金 RM120 000，年利率 4.5%，按年复利。要多少年利息才会超过 RM50 652.07？",
+   "en": "Given a principal of RM120 000 and an annual interest rate of 4.5% compounded yearly, how many years will it take for the interest to exceed RM50 652.07?",
+   "hint": "题目问的是「利息」而不是累积值，先加本金：$120000(1.045)^{m}-120000>50652.07$，即累积值要超过 $170652.07$。之后照旧取对数。",
+   "hintEn": "The question asks about interest, not the accumulated value, so add the principal: $120000(1.045)^{m}-120000>50652.07$, i.e. the accumulated value must exceed $170652.07$. Then take logs as usual.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$120000(1.045)^{m}-120000>50652.07$，$120000(1.045)^{m}>170652.07$。",
+     "textEn": "$120000(1.045)^{m}-120000>50652.07$, so $120000(1.045)^{m}>170652.07$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$(1.045)^{m}>\\dfrac{170652.07}{120000}=1.42210$。",
+     "textEn": "$(1.045)^{m}>\\dfrac{170652.07}{120000}=1.42210$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$m>\\dfrac{\\log1.42210}{\\log1.045}=\\dfrac{0.15293}{0.019116}=7.999$，故 $m=8$。",
+     "textEn": "$m>\\dfrac{\\log1.42210}{\\log1.045}=\\dfrac{0.15293}{0.019116}=7.999$, so $m=8$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$120000(1.045)^{8}=120000\\times1.42210=170652.0$，利息 $=50652.0$，刚好略超 50652.07 的量级 ✓。",
+     "textEn": "$120000(1.045)^{8}=120000\\times1.42210=170652.0$, interest $=50652.0$, right at the required level ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $(1.045)^{m}>1.4218756$（与 1.42210 只是小数位取舍不同），$m>\\frac{\\log1.4218756}{\\log1.045}=7.99$，取 $m=8$，结论一致。注意这题若忘记加回本金，会算出 $m>\\frac{\\log0.422}{0.019}$ 无解。",
+     "textEn": "The manuscript uses $(1.045)^{m}>1.4218756$ (the same ratio to fewer decimals) and $m>\\frac{\\log1.4218756}{\\log1.045}=7.99$, again $m=8$. Forgetting to add the principal back would leave no solution at all."
+    }
+   ]
+  },
+  {
+   "no": "4.6",
+   "date": "2025-11-09",
+   "page": 4,
+   "file": "2025-11-09-p04-4_6.webp",
+   "nq": "notes/q/ch13/2025-11-09-p04-4_6.webp",
+   "topicZh": "期初年金终值：多乘一个 $(1+i)$",
+   "topicEn": "Annuity due, future value: one extra factor of $(1+i)$",
+   "zh": "某人每年年初存入 RM2500，年利率 4.5%，按年复利。求 15 年后的累积值。",
+   "en": "A person deposits RM2500 at the beginning of each year at an annual interest rate of 4.5% compounded yearly. Calculate the accumulated value after 15 years.",
+   "hint": "「年初存」意味着第一笔钱存满 15 年、最后一笔存满 1 年，所以每一项都至少乘过一次 $(1.045)$；把 15 笔列出来会看到公比 1.045、首项 $2500(1.045)$。",
+   "hintEn": "“Beginning of each year” means the first deposit earns 15 years and the last earns 1, so every term carries at least one factor of $(1.045)$. Listing the 15 deposits gives a G.P. with first term $2500(1.045)$ and ratio 1.045.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "15 笔存款在第 15 年末的值依次为 $2500(1.045)^{15},\\ 2500(1.045)^{14},\\ \\ldots,\\ 2500(1.045)^{1}$。",
+     "textEn": "The 15 deposits are worth $2500(1.045)^{15},\\ 2500(1.045)^{14},\\ \\ldots,\\ 2500(1.045)^{1}$ at the end of year 15."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "这是等比数列求和：首项 $2500(1.045)$，公比 $1.045$，项数 15。",
+     "textEn": "This is a geometric sum with first term $2500(1.045)$, ratio $1.045$ and 15 terms."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S=2500(1.045)\\cdot\\dfrac{(1.045)^{15}-1}{1.045-1}$。",
+     "textEn": "$S=2500(1.045)\\cdot\\dfrac{(1.045)^{15}-1}{1.045-1}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$(1.045)^{15}\\approx1.93335$，故 $S\\approx2612.5\\times\\dfrac{0.93335}{0.045}=2612.5\\times20.741=54\\,186$，约 RM54 186。",
+     "textEn": "$(1.045)^{15}\\approx1.93335$, so $S\\approx2612.5\\times\\dfrac{0.93335}{0.045}=2612.5\\times20.741=54\\,186$, about RM54 186."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 15 笔逐行列出（第 1 年 $2500(1.045)^{15}$……第 15 年 $2500(1.045)^{1}$），这一步完全正确；但收尾时写成 $2500\\times\\dfrac{1.045(1-1.045^{-15})}{1-1.045^{-1}}$，把分子整体缩小了 $(1.045)^{15}$ 倍，算出 29 321，只有正确值的一半左右。期初年金终值的标准式是 $2500\\cdot\\dfrac{(1.045)^{15}-1}{0.045}\\cdot1.045$，以本卡 54 186 为准。",
+     "textEn": "The manuscript lists the 15 deposits correctly but closes with $2500\\times\\dfrac{1.045(1-1.045^{-15})}{1-1.045^{-1}}$, which shrinks the numerator by a factor $(1.045)^{15}$ and gives 29 321 — about half the true value. The standard annuity-due form is $2500\\cdot\\dfrac{(1.045)^{15}-1}{0.045}\\cdot1.045$; this card keeps 54 186."
+    }
+   ]
+  },
+  {
+   "no": "4.7",
+   "date": "2025-11-09",
+   "page": 5,
+   "file": "2025-11-09-p05-4_7.webp",
+   "nq": "notes/q/ch13/2025-11-09-p05-4_7.webp",
+   "topicZh": "已知现值反求年金",
+   "topicEn": "Given the present value, recover the annuity",
+   "zh": "若现值为 RM15 443.46，年利率 5%，求连续 10 年的年金（每年末支付）。",
+   "en": "If the present value is RM15 443.46 and the annual interest rate is 5%, find the annuity for 10 consecutive years.",
+   "hint": "现值公式 $PV=A\\cdot\\dfrac{1-(1+r)^{-n}}{r}$，把 $PV$、$r$、$n$ 代进去只剩 $A$。先算括号里的系数，再除。",
+   "hintEn": "Use $PV=A\\cdot\\dfrac{1-(1+r)^{-n}}{r}$: substituting $PV$, $r$ and $n$ leaves only $A$. Evaluate the bracket first, then divide.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$PV=A\\cdot\\dfrac{1-(1.05)^{-10}}{0.05}$。",
+     "textEn": "$PV=A\\cdot\\dfrac{1-(1.05)^{-10}}{0.05}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$(1.05)^{10}\\approx1.628895$，$(1.05)^{-10}\\approx0.613913$，故 $1-0.613913=0.386087$，除以 $0.05$ 得 $7.7217$。",
+     "textEn": "$(1.05)^{10}\\approx1.628895$, so $(1.05)^{-10}\\approx0.613913$, giving $1-0.613913=0.386087$ and $7.7217$ after dividing by $0.05$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$A=\\dfrac{15443.46}{7.7217}=2000$，即每年 RM2 000。",
+     "textEn": "$A=\\dfrac{15443.46}{7.7217}=2000$, i.e. RM2 000 a year."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$2000\\times7.7217=15443.4$ ✓，与题目给的现值吻合到分。",
+     "textEn": "$2000\\times7.7217=15443.4$ ✓, matching the stated present value to the cent."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "把 10 笔年金逐项折现：第 $k$ 年末的 $A$ 值现价 $A(1.05)^{-k}$，这些现值成等比，首项 $A(1.05)^{-1}$、公比 $(1.05)^{-1}$、共 10 项，故 $PV=\\dfrac{A(1.05)^{-1}\\left[1-(1.05)^{-10}\\right]}{1-(1.05)^{-1}}=\\dfrac{A\\left[1-(1.05)^{-10}\\right]}{0.05}$——与公式同源。",
+     "textEn": "Discount the ten payments one by one: the payment $A$ at the end of year $k$ is worth $A(1.05)^{-k}$ today. These present values form a G.P. with first term $A(1.05)^{-1}$, ratio $(1.05)^{-1}$ and 10 terms, so $PV=\\dfrac{A(1.05)^{-1}\\left[1-(1.05)^{-10}\\right]}{1-(1.05)^{-1}}=\\dfrac{A\\left[1-(1.05)^{-10}\\right]}{0.05}$ — the same formula from first principles."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "11-09 页上只抄了公式 $\\dfrac{A}{r\\%}\\left[1-\\dfrac{1}{(1+r\\%)^{n}}\\right]$ 没有代入；11-12 页补出了完整代入：$15443.46=\\dfrac{A}{5\\%}\\left(1-\\dfrac1{1.05^{10}}\\right)$，解出 $A=2000$，并在页边用「各年现值成等比求和」把公式推了一遍。代入时 $r\\%=0.05$，不要写成 5。",
+     "textEn": "The 11-09 sheet copies only the formula $\\dfrac{A}{r\\%}\\left[1-\\dfrac{1}{(1+r\\%)^{n}}\\right]$ with no substitution; the 11-12 sheet completes it: $15443.46=\\dfrac{A}{5\\%}\\left(1-\\dfrac1{1.05^{10}}\\right)$, giving $A=2000$, and derives the formula in the margin by summing the discounted values as a G.P. Use $r\\%=0.05$, not 5."
+    }
+   ],
+   "files": [
+    "2025-11-12-p01-4_7.webp"
+   ]
+  },
+  {
+   "no": "1.1b",
+   "date": "2025-11-09",
+   "page": 5,
+   "file": "2025-11-09-p05-1_1.webp",
+   "nq": "notes/q/ch13/2025-11-09-p05-1_1.webp",
+   "topicZh": "只给 $S_n$ 求某一项：$a_n=S_n-S_{n-1}$",
+   "topicEn": "Only $S_n$ given: $a_n=S_n-S_{n-1}$",
+   "zh": "已知 $S_{n}=n^{2}+4n$，求第 9 项。",
+   "en": "Given $S_{n}=n^{2}+4n$, find the 9th term.",
+   "hint": "第 9 项就是「前 9 项和」减「前 8 项和」，不必先求通项；当然也可以先求 $a_n=2n+3$ 再代 $n=9$，两条路应当一致。",
+   "hintEn": "The 9th term is the first-nine sum minus the first-eight sum; no need for the general term. Or derive $a_n=2n+3$ and substitute $n=9$ — both must agree.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_{9}=S_{9}-S_{8}=\\left(9^{2}+4\\times9\\right)-\\left(8^{2}+4\\times8\\right)=117-96=21$。",
+     "textEn": "$a_{9}=S_{9}-S_{8}=\\left(9^{2}+4\\times9\\right)-\\left(8^{2}+4\\times8\\right)=117-96=21$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "验算：$a_{n}=S_{n}-S_{n-1}=2n+3$，$a_{9}=18+3=21$ ✓。",
+     "textEn": "Check: $a_{n}=S_{n}-S_{n-1}=2n+3$, so $a_{9}=18+3=21$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写「$a_9=S_9-S_8=9^2+4(9)-[8^2+4(8)]=31$」，算式正确但结果写成了 31（应为 117 − 96 = 21），属笔误；本站取 21。页边另抄了 2.7（$S_n=\\frac{n(n+1)}{4}$）的完整解答，是上一节的重复，不另建卡。",
+     "textEn": "The manuscript writes “$a_9=S_9-S_8=9^2+4(9)-[8^2+4(8)]=31$”: the expression is right but the value should be $117-96=21$ — a slip; this card keeps 21. The margin recopies the full solution of 2.7 ($S_n=\\frac{n(n+1)}{4}$), a repeat from the previous lesson, so no extra card."
+    }
+   ]
+  },
+  {
+   "no": "1.2b",
+   "date": "2025-11-09",
+   "page": 5,
+   "file": "2025-11-09-p05-1_2.webp",
+   "nq": "notes/q/ch13/2025-11-09-p05-1_2.webp",
+   "topicZh": "一段连续项的和：$S_8-S_4$",
+   "topicEn": "Sum of a block of terms: $S_8-S_4$",
+   "zh": "已知 $S_{n}=3n^{2}-4n$，求 $a_{5}+a_{6}+a_{7}+a_{8}$。",
+   "en": "Given $S_{n}=3n^{2}-4n$, find $a_{5}+a_{6}+a_{7}+a_{8}$.",
+   "hint": "这四项是第 5 到第 8 项，正好是「前 8 项和」减「前 4 项和」。别写成 $S_8-S_5$——那会多减掉 $a_5$。",
+   "hintEn": "These are terms 5 to 8, i.e. the first-eight sum minus the first-four sum. Do not write $S_8-S_5$, which would also remove $a_5$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_{5}+a_{6}+a_{7}+a_{8}=S_{8}-S_{4}$。",
+     "textEn": "$a_{5}+a_{6}+a_{7}+a_{8}=S_{8}-S_{4}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_{8}=3(8)^{2}-4(8)=192-32=160$，$S_{4}=3(4)^{2}-4(4)=48-16=32$。",
+     "textEn": "$S_{8}=3(8)^{2}-4(8)=192-32=160$ and $S_{4}=3(4)^{2}-4(4)=48-16=32$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故和为 $160-32=128$。",
+     "textEn": "Hence the sum is $160-32=128$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$a_{n}=S_{n}-S_{n-1}=6n-7$：$a_5=23$、$a_6=29$、$a_7=35$、$a_8=41$，和 $=128$ ✓。",
+     "textEn": "Check with $a_{n}=S_{n}-S_{n-1}=6n-7$: $a_5=23$, $a_6=29$, $a_7=35$, $a_8=41$, summing to 128 ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $S_8-S_4=3(8)^2-4(8)-\\left[3(4)^2-4(4)\\right]=128$，一步到位，答案正确。",
+     "textEn": "The manuscript computes $S_8-S_4=3(8)^2-4(8)-[3(4)^2-4(4)]=128$ in one line; correct."
+    }
+   ]
+  },
+  {
+   "no": "1.3b",
+   "date": "2025-11-09",
+   "page": 5,
+   "file": "2025-11-09-p05-1_3.webp",
+   "nq": "notes/q/ch13/2025-11-09-p05-1_3.webp",
+   "topicZh": "首末等距两项之和 = 中间项的两倍",
+   "topicEn": "Equally spaced pairs sum to twice the middle term",
+   "zh": "一等差数列的第 1 项与第 7 项之和为 26。求第 4 项。",
+   "en": "Given an A.P. whose sum of the first term and the 7th term is 26, find the value of the 4th term.",
+   "hint": "$1$ 与 $7$ 的中点是 $4$：$a_{1}+a_{7}=2a_{4}$，所以 $a_{4}=13$。这类「两端之和给中间项」的题一律用等差中项，不必求 $a$ 与 $d$。",
+   "hintEn": "The midpoint of 1 and 7 is 4, so $a_{1}+a_{7}=2a_{4}$ and $a_{4}=13$. Whenever a sum of two equally spaced terms is given, use the arithmetic mean rather than solving for $a$ and $d$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_{1}+a_{7}=(a)+(a+6d)=2a+6d=2(a+3d)=2a_{4}$。",
+     "textEn": "$a_{1}+a_{7}=(a)+(a+6d)=2a+6d=2(a+3d)=2a_{4}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$2a_{4}=26$，故 $a_{4}=13$。",
+     "textEn": "$2a_{4}=26$, so $a_{4}=13$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $a_1,a_4,a_7$ 三个下标写上并在 $a_4$ 上标 middle，再写 $2a_4=a_1+a_7$、$2a_4=26$，正是等差中项的用法。",
+     "textEn": "The manuscript labels $a_1,a_4,a_7$, marks $a_4$ as the middle, then writes $2a_4=a_1+a_7$ and $2a_4=26$ — the arithmetic-mean pattern."
+    }
+   ]
+  },
+  {
+   "no": "1.4b",
+   "date": "2025-11-09",
+   "page": 5,
+   "file": "2025-11-09-p05-1_4.webp",
+   "nq": "notes/q/ch13/2025-11-09-p05-1_4.webp",
+   "topicZh": "堆球问题：顶层 200 个，逐层多一个",
+   "topicEn": "Stacked balls: 200 on top, one more on each lower layer",
+   "zh": "如图所示，顶层有 200 个球，往下每层比上一层多 1 个。求球的总数。",
+   "en": "As shown in the diagram, there are 200 balls at the top level and each lower level has one more ball than the level above. Find the total number of balls.",
+   "hint": "数层数：上层 $3,4,5,\\ldots,200$，首项 3、末项 200、公差 1，项数要先算出来，再用 $S_n=\\dfrac n2(a_1+a_n)$。",
+   "hintEn": "Read the layers as $3,4,5,\\ldots,200$ with first term 3, last term 200 and difference 1. Count the terms first, then use $S_n=\\dfrac n2(a_1+a_n)$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "各层球数成等差：$3,\\ 4,\\ 5,\\ \\ldots,\\ 200$，$a=3$，$d=1$。",
+     "textEn": "The layer counts form the A.P. $3,\\ 4,\\ 5,\\ \\ldots,\\ 200$ with $a=3$, $d=1$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "由 $200=3+(n-1)\\times1$：$n-1=197$，$n=198$。",
+     "textEn": "From $200=3+(n-1)\\times1$: $n-1=197$, so $n=198$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_{198}=\\dfrac{198}{2}(3+200)=99\\times203=20\\,097$。",
+     "textEn": "$S_{198}=\\dfrac{198}{2}(3+200)=99\\times203=20\\,097$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $a=3$、$d=1$、$200=3+(n-1)$、$n=198$，再算 $S_{198}=\\frac{198}{2}[2(3)+(197)(1)]=20\\,097$，答案正确。图上画的是梯形堆球示意，顶端标 200（不是 3），老师按图形自上而下把最上一层记为 3 个、最下一层 200 个。",
+     "textEn": "The manuscript has $a=3$, $d=1$, $n=198$ and $S_{198}=\\frac{198}{2}[2(3)+197]=20\\,097$ — correct. The sketch shows a trapezoidal stack; the label 200 sits at the top edge, while the solution counts the visible top layer as 3 and the bottom as 200."
+    }
+   ]
+  },
+  {
+   "no": "4.8",
+   "date": "2025-11-12",
+   "page": 2,
+   "file": "2025-11-12-p02-4_8.webp",
+   "nq": "notes/q/ch13/2025-11-12-p02-4_8.webp",
+   "topicZh": "通项拆成 $3k^{2}+k$ 求和",
+   "topicEn": "Sum a product term by splitting it into $3k^{2}+k$",
+   "zh": "求 $1\\times4+2\\times7+3\\times10+\\cdots+n(3n+1)$ 之和。",
+   "en": "Find the sum of $1\\times4+2\\times7+3\\times10+\\cdots+n(3n+1)$.",
+   "hint": "第 $k$ 项是 $k(3k+1)=3k^{2}+k$，拆开后分别套 $\\sum k^{2}$ 与 $\\sum k$ 的公式，最后合并同类项。",
+   "hintEn": "The $k$-th term is $k(3k+1)=3k^{2}+k$; split it, apply the $\\sum k^{2}$ and $\\sum k$ formulas, then combine.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$k(3k+1)=3k^{2}+k$，所以 $S_n=3\\sum_{k=1}^{n}k^{2}+\\sum_{k=1}^{n}k$。",
+     "textEn": "$k(3k+1)=3k^{2}+k$, so $S_n=3\\sum_{k=1}^{n}k^{2}+\\sum_{k=1}^{n}k$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$=3\\cdot\\dfrac{n(n+1)(2n+1)}6+\\dfrac{n(n+1)}2=\\dfrac{n(n+1)(2n+1)}2+\\dfrac{n(n+1)}2$。",
+     "textEn": "$=3\\cdot\\dfrac{n(n+1)(2n+1)}6+\\dfrac{n(n+1)}2=\\dfrac{n(n+1)(2n+1)}2+\\dfrac{n(n+1)}2$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "提出 $\\dfrac{n(n+1)}2$：$=\\dfrac{n(n+1)}2\\big[(2n+1)+1\\big]=\\dfrac{n(n+1)}2\\cdot2(n+1)=n(n+1)^{2}$。",
+     "textEn": "Factor out $\\dfrac{n(n+1)}2$: $=\\dfrac{n(n+1)}2\\big[(2n+1)+1\\big]=\\dfrac{n(n+1)}2\\cdot2(n+1)=n(n+1)^{2}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "作答：$1\\times4+2\\times7+\\cdots+n(3n+1)=n(n+1)^{2}$。",
+     "textEn": "Hence $1\\times4+2\\times7+\\cdots+n(3n+1)=n(n+1)^{2}$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$n=1$：左边 $1\\times4=4$，右边 $1\\times2^{2}=4$ ✓；$n=2$：左边 $4+14=18$，右边 $2\\times9=18$ ✓。",
+     "textEn": "$n=1$: LHS $=4$, RHS $=1\\times2^{2}=4$ ✓; $n=2$: LHS $=4+14=18$, RHS $=2\\times9=18$ ✓."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "写成 $3k^{2}+k=3k(k+1)-2k$，用 $\\sum_{k=1}^{n}k(k+1)=\\dfrac{n(n+1)(n+2)}3$：$S_n=n(n+1)(n+2)-n(n+1)=n(n+1)(n+2-1)=n(n+1)^{2}$，省掉一次提公因式。",
+     "textEn": "Write $3k^{2}+k=3k(k+1)-2k$ and use $\\sum_{k=1}^{n}k(k+1)=\\dfrac{n(n+1)(n+2)}3$: $S_n=n(n+1)(n+2)-n(n+1)=n(n+1)^{2}$, skipping the factorisation step."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿拆成 $3k^{2}+k$ 后逐项套公式，得 $\\dfrac{n(n+1)(2n+1)}2+\\dfrac{n(n+1)}2$，再合并成 $n(n+1)^{2}$，与本站一致。这类「乘积型通项」的通法就是先乘开成幂的和。",
+     "textEn": "The manuscript splits $k(3k+1)$ as $3k^{2}+k$, applies the two power-sum formulas and combines to $n(n+1)^{2}$, the same result. For a product-type general term the standard move is to expand it into a sum of powers first."
+    }
+   ]
+  },
+  {
+   "no": "4.9",
+   "date": "2025-11-12",
+   "page": 2,
+   "file": "2025-11-12-p02-4_9.webp",
+   "nq": "notes/q/ch13/2025-11-12-p02-4_9.webp",
+   "topicZh": "奇数平方和：先定项数再展开",
+   "topicEn": "Sum of squares of odd numbers: fix the number of terms first",
+   "zh": "计算 $1^{2}+3^{2}+5^{2}+\\cdots+35^{2}$。",
+   "en": "Calculate $1^{2}+3^{2}+5^{2}+\\cdots+35^{2}$.",
+   "hint": "奇数写成 $2k-1$，由 $2k-1=35$ 定出 $k=18$（共 18 项）；展开 $(2k-1)^{2}=4k^{2}-4k+1$ 后套公式。",
+   "hintEn": "Write each odd number as $2k-1$; $2k-1=35$ gives $k=18$, so there are 18 terms. Expand $(2k-1)^{2}=4k^{2}-4k+1$ before applying the formulas.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$2k-1=35\\Rightarrow k=18$，原式 $=\\sum_{k=1}^{18}(2k-1)^{2}=\\sum_{k=1}^{18}(4k^{2}-4k+1)$。",
+     "textEn": "$2k-1=35\\Rightarrow k=18$, so the sum is $\\sum_{k=1}^{18}(2k-1)^{2}=\\sum_{k=1}^{18}(4k^{2}-4k+1)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$=4\\cdot\\dfrac{18\\cdot19\\cdot37}6-4\\cdot\\dfrac{18\\cdot19}2+18=4(2109)-4(171)+18$。",
+     "textEn": "$=4\\cdot\\dfrac{18\\cdot19\\cdot37}6-4\\cdot\\dfrac{18\\cdot19}2+18=4(2109)-4(171)+18$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$=8436-684+18=7770$。",
+     "textEn": "$=8436-684+18=7770$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "直接用奇数平方和公式 $\\sum_{k=1}^{n}(2k-1)^{2}=\\dfrac{n(4n^{2}-1)}3$，取 $n=18$：$\\dfrac{18(1296-1)}3=6\\times1295=7770$。该公式由 $4\\sum k^{2}-4\\sum k+n$ 化简即得，可省一次长算。",
+     "textEn": "Use the closed form $\\sum_{k=1}^{n}(2k-1)^{2}=\\dfrac{n(4n^{2}-1)}3$ with $n=18$: $\\dfrac{18(1296-1)}3=6\\times1295=7770$. It follows from simplifying $4\\sum k^{2}-4\\sum k+n$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先把末项写成 $2k-1=35$、$k=18$（项数判断正确），但下一行通项漏了平方，直接算 $1+3+5+\\cdots+35=2\\cdot\\dfrac{18\\cdot19}2-18=342-18=324$——那是 18 个奇数的和，不是平方和。按题面的 $35^{2}$，正确结果是 **7770**。",
+     "textEn": "The manuscript correctly gets $2k-1=35$, $k=18$, but the next line drops the square and evaluates $1+3+5+\\cdots+35=2\\cdot\\dfrac{18\\cdot19}2-18=324$ — the sum of the odd numbers, not of their squares. With $35^{2}$ as in the question the answer is **7770**."
+    }
+   ]
+  },
+  {
+   "no": "5.0",
+   "date": "2025-11-12",
+   "page": 2,
+   "file": "2025-11-12-p02-5_0.webp",
+   "nq": "notes/q/ch13/2025-11-12-p02-5_0.webp",
+   "topicZh": "连乘三项的通项：展开成 $n^{3}+3n^{2}+2n$",
+   "topicEn": "Product of three consecutive integers: expand to $n^{3}+3n^{2}+2n$",
+   "zh": "计算 $\\sum_{n=1}^{12}n(n+1)(n+2)$。",
+   "en": "Calculate $\\sum_{n=1}^{12}n(n+1)(n+2)$.",
+   "hint": "先乘开成 $n^{3}+3n^{2}+2n$，再分别用 $\\sum n^{3}, \\sum n^{2}, \\sum n$ 的公式；三个和的末项都是 12。",
+   "hintEn": "Expand to $n^{3}+3n^{2}+2n$, then use the $\\sum n^{3}$, $\\sum n^{2}$ and $\\sum n$ formulas, all with last term 12.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$n(n+1)(n+2)=n^{3}+3n^{2}+2n$。",
+     "textEn": "$n(n+1)(n+2)=n^{3}+3n^{2}+2n$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sum_{n=1}^{12}n^{3}=\\left[\\dfrac{12\\cdot13}2\\right]^{2}=78^{2}=6084$。",
+     "textEn": "$\\sum_{n=1}^{12}n^{3}=\\left[\\dfrac{12\\cdot13}2\\right]^{2}=78^{2}=6084$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$3\\sum_{n=1}^{12}n^{2}=3\\cdot\\dfrac{12\\cdot13\\cdot25}6=3\\times650=1950$；$2\\sum_{n=1}^{12}n=2\\times78=156$。",
+     "textEn": "$3\\sum_{n=1}^{12}n^{2}=3\\cdot\\dfrac{12\\cdot13\\cdot25}6=1950$; $2\\sum_{n=1}^{12}n=2\\times78=156$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$6084+1950+156=8190$。",
+     "textEn": "$6084+1950+156=8190$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "$n(n+1)(n+2)=6\\dbinom{n+2}{3}$，所以和 $=6\\dbinom{15}{4}=6\\times1365=8190$。用「 hockey-stick 」$\\sum_{k=1}^{12}\\binom{k+2}3=\\binom{15}4$ 一步到位，不必拆三个幂和。",
+     "textEn": "$n(n+1)(n+2)=6\\dbinom{n+2}{3}$, so the sum is $6\\dbinom{15}{4}=6\\times1365=8190$ by the hockey-stick identity $\\sum_{k=1}^{12}\\binom{k+2}3=\\binom{15}4$ — no need for three power sums."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $78^{2}+1950+156=8190$，与本站一致。$\\sum_{1}^{12}n^{3}$ 要先用 $\\left[\\frac{n(n+1)}2\\right]^2$ 算成 $78^{2}$，别直接当 $78$。",
+     "textEn": "The manuscript has $78^{2}+1950+156=8190$, agreeing with this card. Note $\\sum_{1}^{12}n^{3}$ must be computed as $\\left[\\frac{n(n+1)}2\\right]^2=78^{2}$, not as 78."
+    }
+   ]
+  },
+  {
+   "no": "5.1",
+   "date": "2025-11-12",
+   "page": 3,
+   "file": "2025-11-12-p03-5_1.webp",
+   "nq": "notes/q/ch13/2025-11-12-p03-5_1.webp",
+   "topicZh": "下界不为 1 的求和：前 13 项减前 6 项",
+   "topicEn": "Sums starting from $n=7$: first 13 minus first 6",
+   "zh": "计算 $\\sum_{n=7}^{13}n\\left(n+2-\\dfrac3n\\right)$。",
+   "en": "Calculate $\\sum_{n=7}^{13}n\\left(n+2-\\dfrac3n\\right)$.",
+   "hint": "括号先乘开成 $n^{2}+2n-3$；下界是 7，所以每一项都写成 $\\sum_{1}^{13}-\\sum_{1}^{6}$，常数项 $3$ 直接用「项数 $\\times3$」。",
+   "hintEn": "Multiply out the bracket to $n^{2}+2n-3$. Since the sum starts at 7, write each part as $\\sum_{1}^{13}-\\sum_{1}^{6}$, and handle the constant $3$ as (number of terms)$\\times3$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$n\\left(n+2-\\dfrac3n\\right)=n^{2}+2n-3$，故原式 $=\\sum_{n=7}^{13}n^{2}+2\\sum_{n=7}^{13}n-\\sum_{n=7}^{13}3$。",
+     "textEn": "$n\\left(n+2-\\dfrac3n\\right)=n^{2}+2n-3$, so the sum is $\\sum_{n=7}^{13}n^{2}+2\\sum_{n=7}^{13}n-\\sum_{n=7}^{13}3$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sum_{n=7}^{13}n^{2}=\\dfrac{13\\cdot14\\cdot27}6-\\dfrac{6\\cdot7\\cdot13}6=819-91=728$。",
+     "textEn": "$\\sum_{n=7}^{13}n^{2}=\\dfrac{13\\cdot14\\cdot27}6-\\dfrac{6\\cdot7\\cdot13}6=819-91=728$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$2\\sum_{n=7}^{13}n=2\\left(\\dfrac{13\\cdot14}2-\\dfrac{6\\cdot7}2\\right)=2(91-21)=140$。",
+     "textEn": "$2\\sum_{n=7}^{13}n=2\\left(\\dfrac{13\\cdot14}2-\\dfrac{6\\cdot7}2\\right)=2(91-21)=140$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$7$ 到 $13$ 共 $7$ 项，$\\sum_{n=7}^{13}3=21$。故和 $=728+140-21=847$。",
+     "textEn": "There are 7 terms from 7 to 13, so $\\sum_{n=7}^{13}3=21$ and the total is $728+140-21=847$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿第 5 行写成 $728+70-21=777$：括号里 $91-21=70$ 没算错，但外面那个因子 2 忘了乘，$70$ 应为 $140$；补回后得 **847**，原稿末行 777 是错的。",
+     "textEn": "Line 5 of the manuscript reads $728+70-21=777$: the bracket $91-21=70$ is right, but the factor 2 in front was dropped — it should be $140$, giving **847**. The manuscript's 777 is wrong."
+    }
+   ]
+  },
+  {
+   "no": "5.2",
+   "date": "2025-11-12",
+   "page": 3,
+   "file": "2025-11-12-p03-5_2.webp",
+   "nq": "notes/q/ch13/2025-11-12-p03-5_2.webp",
+   "topicZh": "$n^{2}(2n-3)$ 型求和：两次作差",
+   "topicEn": "Summing $n^{2}(2n-3)$: difference of two power sums",
+   "zh": "计算 $\\sum_{n=6}^{12}n^{2}(2n-3)$。",
+   "en": "Calculate $\\sum_{n=6}^{12}n^{2}(2n-3)$.",
+   "hint": "乘开成 $2n^{3}-3n^{2}$，再把 $\\sum_{6}^{12}$ 拆成 $\\sum_{1}^{12}-\\sum_{1}^{5}$，两个幂和分别算。",
+   "hintEn": "Expand to $2n^{3}-3n^{2}$, split $\\sum_{6}^{12}$ into $\\sum_{1}^{12}-\\sum_{1}^{5}$, and evaluate the two power sums.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\sum_{n=6}^{12}(2n^{3}-3n^{2})=2\\sum_{n=6}^{12}n^{3}-3\\sum_{n=6}^{12}n^{2}$。",
+     "textEn": "$\\sum_{n=6}^{12}(2n^{3}-3n^{2})=2\\sum_{n=6}^{12}n^{3}-3\\sum_{n=6}^{12}n^{2}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sum_{n=1}^{12}n^{3}=78^{2}=6084$，$\\sum_{n=1}^{5}n^{3}=15^{2}=225$，差 $5859$，乘 $2$ 得 $11718$。",
+     "textEn": "$\\sum_{n=1}^{12}n^{3}=78^{2}=6084$ and $\\sum_{n=1}^{5}n^{3}=15^{2}=225$ give $5859$, doubling to $11718$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\sum_{n=1}^{12}n^{2}=650$，$\\sum_{n=1}^{5}n^{2}=55$，差 $595$，乘 $3$ 得 $1785$。",
+     "textEn": "$\\sum_{n=1}^{12}n^{2}=650$ and $\\sum_{n=1}^{5}n^{2}=55$ give $595$, tripling to $1785$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$11718-1785=9933$。",
+     "textEn": "$11718-1785=9933$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $2\\left(\\dfrac{12^{2}\\cdot13^{2}}4-\\dfrac{5^{2}\\cdot6^{2}}4\\right)-3\\left(\\dfrac{12\\cdot13\\cdot25}6-\\dfrac{5\\cdot6\\cdot11}6\\right)=11718-1785=9933$，与本站一致。两次作差时要成套相减——幂和与幂和相减，不能拿 $2\\sum n^{3}$ 直接减 $S_5$。",
+     "textEn": "The manuscript computes $2\\left(\\dfrac{12^{2}\\cdot13^{2}}4-\\dfrac{5^{2}\\cdot6^{2}}4\\right)-3\\left(\\dfrac{12\\cdot13\\cdot25}6-\\dfrac{5\\cdot6\\cdot11}6\\right)=11718-1785=9933$, matching this card. Subtract like with like: power sum from power sum."
+    }
+   ]
+  },
+  {
+   "no": "1.5b",
+   "date": "2025-11-12",
+   "page": 3,
+   "file": "2025-11-12-p03-1_5.webp",
+   "nq": "notes/q/ch13/2025-11-12-p03-1_5.webp",
+   "topicZh": "三角形拼菱形：先求排数再乘 2",
+   "topicEn": "Triangles forming a diamond: find the rows, then double",
+   "zh": "如图，小三角形的边长为 2 cm。用若干个小三角形拼成一个菱形，已知菱形周长 192 cm，求所用小三角形的个数。",
+   "en": "As shown in the diagram, the side length of each small triangle is 2 cm. Such triangles are arranged to form a diamond of perimeter 192 cm. Find the number of small triangles used.",
+   "hint": "周长除以 4 得菱形边长，再除以 2 得「每边几个小三角形」——也就是排数；各排个数是 $1,3,5,\\ldots$，先算上半部再乘 2。",
+   "hintEn": "Divide the perimeter by 4 for the side of the diamond, then by 2 for the number of small triangles per side — that is the number of rows. Row sizes are $1,3,5,\\ldots$; sum one half, then double.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "菱形边长 $192\\div4=48$ cm；$48\\div2=24$，即每边排 24 个小三角形，共 24 排。",
+     "textEn": "Side of the diamond: $192\\div4=48$ cm; $48\\div2=24$, so each side holds 24 small triangles, i.e. 24 rows."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "上半部各排个数成 A.P.：$a=1$，$d=3-1=2$，$n=24$。",
+     "textEn": "The rows of the upper half form an A.P. with $a=1$, $d=3-1=2$, $n=24$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_{24}=\\dfrac{24}2\\big[2(1)+23(2)\\big]=12\\times48=576$。",
+     "textEn": "$S_{24}=\\dfrac{24}2\\big[2(1)+23(2)\\big]=12\\times48=576$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "菱形上下对称，总个数 $=576\\times2=1152$。",
+     "textEn": "The diamond is symmetric, so the total is $576\\times2=1152$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $a=1$、$d=3-1=2$、$n=24$、$S_{24}=576$，并在 $S_{24}$ 后标「上半部」，最后 $576\\times2=1152$，与本站一致。要点是 $n=24$ 是排数（每边 24 个），不是三角形总数；漏了乘 2 就只算了一半。同片的 5.2 卡底部又重抄了此题的上半部算式，属重复抄录。",
+     "textEn": "The manuscript has $a=1$, $d=3-1=2$, $n=24$, $S_{24}=576$ with the note “upper half”, then $576\\times2=1152$ — same as here. Note $n=24$ counts rows (24 triangles per side), not triangles; forgetting the factor 2 gives only half. The bottom of the 5.2 sheet recopies the upper-half working."
+    }
+   ],
+   "files": [
+    "2025-11-12-p03-5_2.webp"
+   ]
+  },
+  {
+   "no": "1.6b",
+   "date": "2025-11-12",
+   "page": 3,
+   "file": "2025-11-12-p03-1_6.webp",
+   "nq": "notes/q/ch13/2025-11-12-p03-1_6.webp",
+   "topicZh": "两段前十项之和：写成 $S_{20}-S_{10}$",
+   "topicEn": "Two blocks of ten terms: write the second as $S_{20}-S_{10}$",
+   "zh": "一等差数列前 10 项之和为 120，接下来的 10 项（第 11 至第 20 项）之和为 320。求首项、公差与第 15 项。",
+   "en": "In an A.P. the sum of the first 10 terms is 120 and the sum of the following 10 terms is 320. Find the first term, the common difference and the 15th term.",
+   "hint": "「接下来的 10 项」就是 $a_{11}+\\cdots+a_{20}=S_{20}-S_{10}$，先得 $S_{20}=440$；两条都化成 $2a+\\ldots d$ 再相减。",
+   "hintEn": "The “following 10 terms” are $a_{11}+\\cdots+a_{20}=S_{20}-S_{10}$, so $S_{20}=440$. Turn both conditions into $2a+\\ldots d$ and subtract.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_{10}=\\dfrac{10}2(2a+9d)=120\\Rightarrow 2a+9d=24$。",
+     "textEn": "$S_{10}=\\dfrac{10}2(2a+9d)=120\\Rightarrow 2a+9d=24$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$a_{11}+\\cdots+a_{20}=320\\Rightarrow S_{20}=120+320=440$，即 $\\dfrac{20}2(2a+19d)=440$，$2a+19d=44$。",
+     "textEn": "$a_{11}+\\cdots+a_{20}=320\\Rightarrow S_{20}=440$, i.e. $\\dfrac{20}2(2a+19d)=440$, so $2a+19d=44$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "两式相减：$10d=20$，$d=2$；代回 $2a=24-18=6$，$a=3$。",
+     "textEn": "Subtracting: $10d=20$, $d=2$; then $2a=24-18=6$, so $a=3$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$a_{15}=3+14(2)=31$。答案：$a=3$，$d=2$，$a_{15}=31$。",
+     "textEn": "$a_{15}=3+14(2)=31$. Answer: $a=3$, $d=2$, $a_{15}=31$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$S_{10}=\\frac{10}2(6+18)=120$ ✓；$S_{20}=\\frac{20}2(6+38)=440$ ✓，后十项 $440-120=320$ ✓。",
+     "textEn": "$S_{10}=\\frac{10}2(6+18)=120$ ✓; $S_{20}=\\frac{20}2(6+38)=440$ ✓, so the last ten terms total $320$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿只写到 $S_{10}=120$、$a_{11}+\\cdots+a_{20}=320$、$S_{20}=120+320=440$ 三行就停了，尚未解出 $a$ 与 $d$，属课堂留白，本站补完。同片右侧另抄一题「前十项和…、后十项和 230，求公差」（编号 2.5），那是另一题，已在 11-05 建卡，不并入本卡。",
+     "textEn": "The manuscript stops after $S_{10}=120$, $a_{11}+\\cdots+a_{20}=320$, $S_{20}=440$ without solving for $a$ and $d$ — left blank in class; completed here. The right margin recopies a different question (No. 2.5, first ten terms … following ten terms 230, find $d$), already carded on 11-05."
+    }
+   ]
+  },
+  {
+   "no": "1.7b",
+   "date": "2025-11-12",
+   "page": 4,
+   "file": "2025-11-12-p04-1_7.webp",
+   "nq": "notes/q/ch13/2025-11-12-p04-1_7.webp",
+   "topicZh": "$S_n$ 的最大值：找最后一个正项",
+   "topicEn": "Maximum $S_n$: the last positive term",
+   "zh": "一等差数列的第 8 项为 19，第 19 项为 $-3$。求 $S_n$ 的最大值。",
+   "en": "In an A.P. the 8th term is 19 and the 19th term is $-3$. Find the greatest value of $S_n$.",
+   "hint": "公差为负，和先增后减；先由两项求 $d$、$a$，再解 $a_n>0$ 找出最后一个正项的位置。",
+   "hintEn": "The difference is negative, so $S_n$ rises then falls. Find $d$ and $a$ from the two terms, then solve $a_n>0$ for the last positive term.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a+7d=19$，$a+18d=-3$；相减 $11d=-22$，$d=-2$。",
+     "textEn": "$a+7d=19$ and $a+18d=-3$; subtracting, $11d=-22$, so $d=-2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "代回 $a+7(-2)=19$，$a=33$。数列为 $33,31,29,\\ldots$。",
+     "textEn": "Back-substituting, $a+7(-2)=19$, $a=33$; the sequence is $33,31,29,\\ldots$"
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$a_n=33+(n-1)(-2)=35-2n>0\\Rightarrow n<17.5$，故前 $17$ 项为正，$n=17$。",
+     "textEn": "$a_n=33+(n-1)(-2)=35-2n>0\\Rightarrow n<17.5$, so the first 17 terms are positive and $n=17$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$S_{17}=\\dfrac{17}2\\big[2(33)+16(-2)\\big]=\\dfrac{17}2(66-32)=\\dfrac{17}2\\times34=289$。",
+     "textEn": "$S_{17}=\\dfrac{17}2\\big[2(33)+16(-2)\\big]=\\dfrac{17}2\\times34=289$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "$S_n=\\frac n2(35-2n+33)=\\frac n2(68-2n)=n(34-n)$，这是开口向下的二次式，顶点 $n=17$，$S_{17}=17\\times17=289$。求和不一定要套求和公式，化成 $n$ 的二次式看顶点更快。",
+     "textEn": "$S_n=\\frac n2(35-2n+33)=n(34-n)$, a downward parabola with vertex at $n=17$, so $S_{17}=17\\times17=289$. Writing $S_n$ as a quadratic in $n$ is quicker than the sum formula."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $a+7d=19$、$a+18d=-3$、$11d=-22$、$d=-2$、$a=33$，再由 $33+(n-1)(-2)>0$、$-2n+35>0$、$n<17.5$ 取 $n=17$，最后 $S_{17}=\\frac{17}2(66+16(-2))=289$，全程与本站一致。",
+     "textEn": "The manuscript gets $d=-2$, $a=33$, then $33+(n-1)(-2)>0\\Rightarrow n<17.5$ and $n=17$, finishing with $S_{17}=\\frac{17}2(66+16(-2))=289$ — identical to this card."
+    }
+   ],
+   "files": [
+    "2025-11-19-p01-1_7.webp"
+   ]
+  },
+  {
+   "no": "1.8b",
+   "date": "2025-11-12",
+   "page": 4,
+   "file": "2025-11-12-p04-1_7.webp",
+   "nq": "notes/q/ch13/2025-11-12-p04-1_7.webp",
+   "topicZh": "已知 $S_n,a_1,a_9$ 反求项数与末项",
+   "topicEn": "Given $S_n$, $a_1$ and $a_9$, recover $n$ and the last term",
+   "zh": "一等差数列中 $S_n=-8$，$a_1=-23$，$a_9=1$。求项数 $n$ 与末项。",
+   "en": "In an A.P. $S_n=-8$, $a_1=-23$ and $a_9=1$. Find the number of terms and the last term.",
+   "hint": "先用 $a_1,a_9$ 定公差（$a_9=a_1+8d$），再把 $d$ 代入 $S_n$ 的公式解 $n$；$n$ 必须是正整数，二次方程只取整数根。",
+   "hintEn": "Fix $d$ from $a_1$ and $a_9$ ($a_9=a_1+8d$), substitute into the $S_n$ formula and solve for $n$; keep only the positive integer root.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_9=a_1+8d$：$1=-23+8d$，$d=3$。",
+     "textEn": "$a_9=a_1+8d$: $1=-23+8d$, so $d=3$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_n=\\dfrac n2\\big[2a_1+(n-1)d\\big]=\\dfrac n2\\big[-46+(n-1)(3)\\big]=-8$。",
+     "textEn": "$S_n=\\dfrac n2\\big[2a_1+(n-1)d\\big]=\\dfrac n2\\big[-46+(n-1)(3)\\big]=-8$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "去分母：$n(3n-49)=-16$，$3n^{2}-49n+16=0$，$(n-16)(3n-1)=0$，取 $n=16$。",
+     "textEn": "Clearing denominators: $n(3n-49)=-16$, i.e. $3n^{2}-49n+16=0$, so $(n-16)(3n-1)=0$ and $n=16$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "末项 $a_{16}=-23+15(3)=22$。答案：$n=16$，末项 22。",
+     "textEn": "Last term $a_{16}=-23+15(3)=22$. Answer: $n=16$, last term 22."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$S_{16}=\\frac{16}2(-23+22)=8(-1)=-8$ ✓，与题给的 $S_n$ 吻合。",
+     "textEn": "$S_{16}=\\frac{16}2(-23+22)=8(-1)=-8$ ✓, matching the given $S_n$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $a_1+8d=1\\Rightarrow d=3$，再列 $\\frac n2[-46+(n-1)(3)]=-8$，下一行给出 $(n-16)(3n-1)=0$、$n=16$，与本站一致；末项原稿未写，本站补 $a_{16}=22$。注意题里给的 $a_9$ 不是末项，别把 9 当成 $n$。",
+     "textEn": "The manuscript gets $d=3$ from $a_1+8d=1$, writes $\\frac n2[-46+(n-1)(3)]=-8$, then $(n-16)(3n-1)=0$ and $n=16$ — same as here; it omits the last term, supplied here as $a_{16}=22$. Note $a_9$ is given, not the last term; do not take 9 as $n$."
+    }
+   ],
+   "files": [
+    "2025-11-12-p04-2_5.webp"
+   ]
+  },
+  {
+   "no": "1.9b",
+   "date": "2025-11-12",
+   "page": 4,
+   "file": "2025-11-12-p04-2_5.webp",
+   "nq": "notes/q/ch13/2025-11-12-p04-2_5.webp",
+   "topicZh": "三项成等比定 $a,d$ 之比，再求分式值",
+   "topicEn": "Three terms in G.P. fix the ratio $a:d$, then evaluate",
+   "zh": "在公差 $d\\ne0$ 的等差数列中，$a_1,a_4,a_{10}$ 成等比数列。求 $\\dfrac{a_1+a_4+a_7}{a_2+a_3+a_6}$。",
+   "en": "In an A.P. with $d\\ne0$ the terms $a_1,a_4,a_{10}$ form a G.P. Find $\\dfrac{a_1+a_4+a_7}{a_2+a_3+a_6}$.",
+   "hint": "等比条件给 $a_4^{2}=a_1a_{10}$，把三项都写成 $a+kd$ 后解出 $a$ 与 $d$ 的关系；再把所求分式的分子分母全部化成 $a,d$。",
+   "hintEn": "The G.P. condition gives $a_4^{2}=a_1a_{10}$. Write all three terms as $a+kd$ to relate $a$ and $d$, then express numerator and denominator in $a$ and $d$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_4=a+3d$，$a_{10}=a+9d$；条件 $(a+3d)^{2}=a(a+9d)$。",
+     "textEn": "$a_4=a+3d$, $a_{10}=a+9d$, so $(a+3d)^{2}=a(a+9d)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "展开 $a^{2}+6ad+9d^{2}=a^{2}+9ad\\Rightarrow 9d^{2}=3ad\\Rightarrow a=3d$（$d\\ne0$）。",
+     "textEn": "Expanding, $a^{2}+6ad+9d^{2}=a^{2}+9ad\\Rightarrow 9d^{2}=3ad\\Rightarrow a=3d$ since $d\\ne0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "分子 $a_1+a_4+a_7=a+(a+3d)+(a+6d)=3a+9d$；分母 $a_2+a_3+a_6=(a+d)+(a+2d)+(a+5d)=3a+8d$。",
+     "textEn": "Numerator $a_1+a_4+a_7=a+(a+3d)+(a+6d)=3a+9d$; denominator $a_2+a_3+a_6=(a+d)+(a+2d)+(a+5d)=3a+8d$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "代 $a=3d$：$\\dfrac{9d+9d}{9d+8d}=\\dfrac{18d}{17d}=\\dfrac{18}{17}$。",
+     "textEn": "With $a=3d$: $\\dfrac{9d+9d}{9d+8d}=\\dfrac{18d}{17d}=\\dfrac{18}{17}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "赋值检验：取 $d=1$、$a=3$，则 $a_1,\\ldots,a_7=3,4,5,6,7,8,9$，所求 $=\\dfrac{3+6+9}{4+5+8}=\\dfrac{18}{17}$，与代数结果一致，可用来快速验算。",
+     "textEn": "Numerical check: take $d=1$, $a=3$, so $a_1,\\ldots,a_7=3,4,5,6,7,8,9$ and the value is $\\dfrac{3+6+9}{4+5+8}=\\dfrac{18}{17}$ — a quick verification."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $a_4$ 展开成 $a+2d$（那是 $a_3$），于是得 $4d^{2}=5ad$、$a=\\frac45d$，最后化简成 $\\frac{19}{24}$。按题面的 $a_4=a+3d$ 应为 $a=3d$、值 $\\frac{18}{17}$；若原题本意是 $a_1,a_3,a_{10}$，则 $\\frac{19}{24}$ 才成立。两说并列，本站以题面文字为准。原稿末行 $\\frac{\\frac45d+3d}{\\frac45d+4d}=\\frac{4d+15d}{4d+20d}=\\frac{19}{24}$ 内部是自洽的，问题只出在第一步把 $a_4$ 抄成 $a+2d$。",
+     "textEn": "The manuscript expands $a_4$ as $a+2d$ (that is $a_3$), obtaining $4d^{2}=5ad$, $a=\\frac45d$ and finally $\\frac{19}{24}$. With $a_4=a+3d$ as printed, $a=3d$ and the value is $\\frac{18}{17}$; $\\frac{19}{24}$ would be right only if the question said $a_1,a_3,a_{10}$. Both readings are recorded; this card follows the printed text. The manuscript's last line is internally consistent — the slip is only the very first substitution."
+    }
+   ]
+  },
+  {
+   "no": "2.1b",
+   "date": "2025-11-12",
+   "page": 4,
+   "file": "2025-11-12-p04-2_5.webp",
+   "nq": "notes/q/ch13/2025-11-12-p04-2_5.webp",
+   "topicZh": "已知首末项与公比求项数",
+   "topicEn": "Number of terms from the first term, last term and ratio",
+   "zh": "一等比数列的首项为 1024，末项为 $\\dfrac14$，公比为 $\\dfrac12$。求项数。",
+   "en": "In a G.P. the first term is 1024, the last term is $\\dfrac14$ and the common ratio is $\\dfrac12$. Find the number of terms.",
+   "hint": "写 $a_n=ar^{n-1}$，把末项、首项、公比代进去；两边都化成 $\\left(\\frac12\\right)$ 的幂，指数直接相等。",
+   "hintEn": "Use $a_n=ar^{n-1}$ with the given last term, first term and ratio; write both sides as powers of $\\frac12$ and equate the exponents.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a=1024$，$r=\\dfrac12$，$a_n=ar^{n-1}=\\dfrac14$。",
+     "textEn": "$a=1024$, $r=\\dfrac12$, $a_n=ar^{n-1}=\\dfrac14$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\dfrac14=1024\\left(\\dfrac12\\right)^{n-1}\\Rightarrow\\left(\\dfrac12\\right)^{n-1}=\\dfrac1{4096}=\\left(\\dfrac12\\right)^{12}$。",
+     "textEn": "$\\dfrac14=1024\\left(\\dfrac12\\right)^{n-1}\\Rightarrow\\left(\\dfrac12\\right)^{n-1}=\\dfrac1{4096}=\\left(\\dfrac12\\right)^{12}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$n-1=12$，$n=13$。",
+     "textEn": "$n-1=12$, so $n=13$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$a_{13}=1024\\left(\\frac12\\right)^{12}=1024\\times\\frac1{4096}=\\frac14$ ✓。",
+     "textEn": "$a_{13}=1024\\left(\\frac12\\right)^{12}=\\frac14$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $a=1024$、$a_n=\\frac14$、$r=\\frac12$，列 $\\frac14=1024\\left(\\frac12\\right)^{n-1}$，然后 $n-1=12$；中间那一行被水印盖住，结论 $n=13$ 与本站一致。$4096=2^{12}$ 要背熟，这类题全靠它。",
+     "textEn": "The manuscript has $a=1024$, $a_n=\\frac14$, $r=\\frac12$, writes $\\frac14=1024\\left(\\frac12\\right)^{n-1}$ and $n-1=12$; one line is hidden by the watermark, but the answer $n=13$ agrees. Knowing $4096=2^{12}$ is what makes these quick."
+    }
+   ]
+  },
+  {
+   "no": "2.2b",
+   "date": "2025-11-12",
+   "page": 5,
+   "file": "2025-11-12-p05-2_5.webp",
+   "nq": "notes/q/ch13/2025-11-12-p05-2_5.webp",
+   "topicZh": "由 $S_\\infty$ 与首两项和求第 4 项：两组解",
+   "topicEn": "From $S_\\infty$ and the first-two-term sum to $a_4$: two cases",
+   "zh": "一等比数列的 $S_\\infty=9$，$a_1+a_2=5$。求 $a_4$。",
+   "en": "A G.P. has $S_\\infty=9$ and $a_1+a_2=5$. Find $a_4$.",
+   "hint": "$S_\\infty=\\frac a{1-r}=9$ 给 $a=9-9r$，代入 $a(1+r)=5$ 得 $9(1-r^{2})=5$；解出两个 $r$，声明的 $|r|<1$ 两个都合格，必须分两支算 $a_4$。",
+   "hintEn": "$S_\\infty=\\frac a{1-r}=9$ gives $a=9-9r$; substituting into $a(1+r)=5$ yields $9(1-r^{2})=5$. Both roots satisfy $|r|<1$, so evaluate $a_4$ in two cases.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_\\infty=\\dfrac a{1-r}=9\\Rightarrow a=9-9r$。",
+     "textEn": "$S_\\infty=\\dfrac a{1-r}=9\\Rightarrow a=9-9r$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$a_1+a_2=a(1+r)=5$，代入：$(9-9r)(1+r)=5\\Rightarrow 9(1-r^{2})=5\\Rightarrow r^{2}=\\dfrac49$，$r=\\pm\\dfrac23$。",
+     "textEn": "$a_1+a_2=a(1+r)=5$; substituting, $(9-9r)(1+r)=5\\Rightarrow 9(1-r^{2})=5\\Rightarrow r^{2}=\\dfrac49$, so $r=\\pm\\dfrac23$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$r=\\dfrac23$：$a=9-9\\left(\\dfrac23\\right)=3$，$a_4=3\\left(\\dfrac23\\right)^{3}=\\dfrac89$。",
+     "textEn": "$r=\\dfrac23$: $a=9-6=3$ and $a_4=3\\left(\\dfrac23\\right)^{3}=\\dfrac89$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$r=-\\dfrac23$：$a=9-9\\left(-\\dfrac23\\right)=15$，$a_4=15\\left(-\\dfrac23\\right)^{3}=15\\times\\left(-\\dfrac8{27}\\right)=-\\dfrac{40}9$。",
+     "textEn": "$r=-\\dfrac23$: $a=9+6=15$ and $a_4=15\\left(-\\dfrac23\\right)^{3}=15\\times\\left(-\\dfrac8{27}\\right)=-\\dfrac{40}9$."
+    },
+    {
+     "label": "答",
+     "labelEn": "答",
+     "text": "$a_4=\\dfrac89$ 或 $a_4=-\\dfrac{40}9$，两解都要写。",
+     "textEn": "$a_4=\\dfrac89$ or $a_4=-\\dfrac{40}9$; both must be stated."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先写 $S_\\infty=\\frac a{1-r}$（并在旁边标 $|r|<1$）、$a=9-9r$，再解 $9r^{2}=4$ 得 $r=\\pm\\frac23$，然后分两支把 $a$ 与 $a_4$ 都算全——$r=\\frac23$ 得 $a=3$、$a_4=\\frac89$；$r=-\\frac23$ 得 $a=15$、$a_4=-\\frac{40}9$，与本站一致。",
+     "textEn": "The manuscript derives $a=9-9r$ (noting $|r|<1$), solves $9r^{2}=4$ for $r=\\pm\\frac23$, then works both cases: $a=3$, $a_4=\\frac89$ for $r=\\frac23$; $a=15$, $a_4=-\\frac{40}9$ for $r=-\\frac23$ — same as here."
+    }
+   ]
+  },
+  {
+   "no": "2.3b",
+   "date": "2025-11-12",
+   "page": 5,
+   "file": "2025-11-12-p05-2_5.webp",
+   "nq": "notes/q/ch13/2025-11-12-p05-2_5.webp",
+   "topicZh": "等比和超过给定值：取对数定最小 $n$",
+   "topicEn": "Smallest $n$ with $S_n$ above a bound: take logs",
+   "zh": "在等比数列 $1,\\dfrac12,\\dfrac14,\\dfrac18,\\ldots$ 中，求使 $S_n$ 超过 1.999 的最小 $n$。",
+   "en": "In the G.P. $1,\\dfrac12,\\dfrac14,\\dfrac18,\\ldots$ find the smallest $n$ for which $S_n$ exceeds 1.999.",
+   "hint": "$S_n=\\frac{1-(1/2)^n}{1-1/2}$，化简成 $2\\left[1-\\left(\\frac12\\right)^n\\right]$；超过 1.999 就是 $\\left(\\frac12\\right)^n<0.0005$，取对数后 $n$ 要往大取整。",
+   "hintEn": "$S_n=\\frac{1-(1/2)^n}{1-1/2}=2\\left[1-\\left(\\frac12\\right)^n\\right]$. Exceeding 1.999 means $\\left(\\frac12\\right)^n<0.0005$; take logs and round $n$ up.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a=1$，$r=\\dfrac12$，$S_n=\\dfrac{1-\\left(\\frac12\\right)^{n}}{1-\\frac12}=2\\left[1-\\left(\\dfrac12\\right)^{n}\\right]$。",
+     "textEn": "$a=1$, $r=\\dfrac12$, $S_n=\\dfrac{1-\\left(\\frac12\\right)^{n}}{1-\\frac12}=2\\left[1-\\left(\\dfrac12\\right)^{n}\\right]$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$2\\left[1-\\left(\\dfrac12\\right)^{n}\\right]>1.999\\Rightarrow 1-\\left(\\dfrac12\\right)^{n}>0.9995\\Rightarrow\\left(\\dfrac12\\right)^{n}<0.0005$。",
+     "textEn": "$2\\left[1-\\left(\\dfrac12\\right)^{n}\\right]>1.999\\Rightarrow 1-\\left(\\dfrac12\\right)^{n}>0.9995\\Rightarrow\\left(\\dfrac12\\right)^{n}<0.0005$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "取对数：$n>\\dfrac{\\log 0.0005}{\\log 0.5}=\\dfrac{-3.3010}{-0.3010}=10.97$，故最小整数 $n=11$。",
+     "textEn": "Taking logs: $n>\\dfrac{\\log 0.0005}{\\log 0.5}=\\dfrac{-3.3010}{-0.3010}=10.97$, so the smallest integer is $n=11$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$S_{10}=2\\left(1-\\frac1{1024}\\right)=1.99805<1.999$，$S_{11}=2\\left(1-\\frac1{2048}\\right)=1.99902>1.999$ ✓。",
+     "textEn": "$S_{10}=2\\left(1-\\frac1{1024}\\right)=1.99805<1.999$ and $S_{11}=2\\left(1-\\frac1{2048}\\right)=1.99902>1.999$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $n>\\log_{\\frac12}0.0005$、$n>10.97$、$n=11$，与本站一致。注意底数小于 1，取对数时不等号方向要翻——这题因为两边同时乘了负数（$\\log\\frac12<0$）最终 $n>10.97$，别被符号绕住。",
+     "textEn": "The manuscript has $n>\\log_{\\frac12}0.0005$, $n>10.97$, $n=11$, agreeing here. Since the base is below 1, dividing by $\\log\\frac12<0$ flips the inequality — the arithmetic still lands on $n>10.97$."
+    }
+   ]
+  },
+  {
+   "no": "2.4b",
+   "date": "2025-11-12",
+   "page": 5,
+   "file": "2025-11-12-p05-2_5.webp",
+   "nq": "notes/q/ch13/2025-11-12-p05-2_5.webp",
+   "topicZh": "已知 $S_n$ 求某项与一段和：$S_{20}-S_5$",
+   "topicEn": "From $S_n$ to one term and a block sum: $S_{20}-S_5$",
+   "zh": "已知 $S_n=3n(n+1)$，求 $a_5$ 与 $\\sum_{k=6}^{20}a_k$。",
+   "en": "Given $S_n=3n(n+1)$, find $a_5$ and $\\sum_{k=6}^{20}a_k$.",
+   "hint": "$a_5$ 用 $S_5-S_4$；一段和 $\\sum_{k=6}^{20}a_k$ 是从第 6 项加到第 20 项，等于 $S_{20}-S_{5}$——减的是 $S_5$（前 5 项之和），不是 $a_5$。",
+   "hintEn": "$a_5=S_5-S_4$. The block $\\sum_{k=6}^{20}a_k$ runs from the 6th to the 20th term, so it equals $S_{20}-S_{5}$: you subtract $S_5$, not $a_5$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_5=S_5-S_4=3(5)(6)-3(4)(5)=90-60=30$。",
+     "textEn": "$a_5=S_5-S_4=3(5)(6)-3(4)(5)=90-60=30$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sum_{k=6}^{20}a_k=S_{20}-S_{5}=3(20)(21)-3(5)(6)=1260-90=1170$。",
+     "textEn": "$\\sum_{k=6}^{20}a_k=S_{20}-S_{5}=3(20)(21)-3(5)(6)=1260-90=1170$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "逐项核对前几项：$a_1=S_1=6$，$a_2=S_2-S_1=18-6=12$，故 $d=6$、$S_n$ 对应 A.P. $6,12,18,\\ldots$；$a_5=6+4(6)=30$ ✓，$\\sum_{6}^{20}=\\frac{15}2(a_6+a_{20})=\\frac{15}2(36+120)=1170$ ✓。",
+     "textEn": "Checking: $a_1=S_1=6$, $a_2=S_2-S_1=12$, so $d=6$ and the A.P. is $6,12,18,\\ldots$; $a_5=6+4(6)=30$ ✓ and $\\sum_{6}^{20}=\\frac{15}2(36+120)=1170$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $\\sum_{k=6}^{20}a_k=S_{20}-S_5$，下一行却算成 $3(20)(21)-30=1230$——把 $S_5=90$ 误减成 $a_5=30$。$a_5=30$ 本身是对的，但减的位置要用 $S_5$，正确结果 **1170**。",
+     "textEn": "The manuscript writes $\\sum_{k=6}^{20}a_k=S_{20}-S_5$ but then evaluates $3(20)(21)-30=1230$, subtracting $a_5=30$ instead of $S_5=90$. $a_5=30$ is right; the block sum should be **1170**."
+    }
+   ]
+  },
+  {
+   "no": "1.1c",
+   "date": "2025-11-12",
+   "page": 6,
+   "file": "2025-11-12-p06-1_1.webp",
+   "nq": "notes/q/ch13/2025-11-12-p06-1_1.webp",
+   "topicZh": "两个 A.P. 的和之比：单项比要凑 $S_{2k-1}$",
+   "topicEn": "Ratio of sums of two A.P.s: use $S_{2k-1}$ for one term",
+   "zh": "已知两个等差数列的前 $n$ 项和之比 $S_n:T_n=(7n+1):(4n+27)$，求它们的第 11 项之比。",
+   "en": "Two A.P.s have sums in the ratio $S_n:T_n=(7n+1):(4n+27)$. Find the ratio of their 11th terms.",
+   "hint": "$a_{11}$ 是前 21 项的中项，所以 $\\frac{a_{11}}{b_{11}}=\\frac{S_{21}}{T_{21}}$——把 $n=21$ 代入即可，不必先求 $a_1,d$。",
+   "hintEn": "$a_{11}$ is the middle term of the first 21 terms, so $\\frac{a_{11}}{b_{11}}=\\frac{S_{21}}{T_{21}}$; just put $n=21$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac{a_{11}}{b_{11}}=\\dfrac{\\frac{21}2(a_1+a_{21})}{\\frac{21}2(b_1+b_{21})}=\\dfrac{S_{21}}{T_{21}}$（$a_1,a_{11},a_{21}$ 与 $b_1,b_{11},b_{21}$ 各自成 A.P.）。",
+     "textEn": "$\\dfrac{a_{11}}{b_{11}}=\\dfrac{\\frac{21}2(a_1+a_{21})}{\\frac{21}2(b_1+b_{21})}=\\dfrac{S_{21}}{T_{21}}$, since $a_1,a_{11},a_{21}$ and $b_1,b_{11},b_{21}$ are A.P.s."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$n=21$：$\\dfrac{S_{21}}{T_{21}}=\\dfrac{7(21)+1}{4(21)+27}=\\dfrac{148}{111}$。",
+     "textEn": "With $n=21$: $\\dfrac{S_{21}}{T_{21}}=\\dfrac{7(21)+1}{4(21)+27}=\\dfrac{148}{111}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约分：$\\dfrac{148}{111}=\\dfrac43$。",
+     "textEn": "Simplifying: $\\dfrac{148}{111}=\\dfrac43$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "设 $S_n=kn(7n+1)$、$T_n=kn(4n+27)$（同一下标成比例，$k$ 可同取）：$a_{11}=S_{11}-S_{10}=k(11\\times78-10\\times71)=148k$，$b_{11}=T_{11}-T_{10}=k(11\\times71-10\\times67)=111k$，比仍为 $\\frac43$。此法不依赖「中项」的观察，但算量大。",
+     "textEn": "Let $S_n=kn(7n+1)$, $T_n=kn(4n+27)$: $a_{11}=S_{11}-S_{10}=k(11\\times78-10\\times71)=148k$ and $b_{11}=T_{11}-T_{10}=k(11\\times71-10\\times67)=111k$, again $\\frac43$. It avoids the “middle term” insight but needs more arithmetic."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿两种写法都做了：左栏用 $a_{11}=S_{11}-S_{10}=148k$、$b_{11}=T_{11}-T_{10}=111k$ 得 $\\frac{148}{111}=\\frac43$；右栏用 $\\frac{a_{11}}{b_{11}}=\\frac{S_{21}}{T_{21}}=\\frac{148}{111}=\\frac43$，并写出 $a_1,a_{11},a_{21}$ / $b_1,b_{11},b_{21}$ 说明为何取 21 项。",
+     "textEn": "The manuscript does both routes: $a_{11}=S_{11}-S_{10}=148k$, $b_{11}=T_{11}-T_{10}=111k$ giving $\\frac{148}{111}=\\frac43$, and $\\frac{a_{11}}{b_{11}}=\\frac{S_{21}}{T_{21}}=\\frac{148}{111}=\\frac43$ with the note that $a_1,a_{11},a_{21}$ and $b_1,b_{11},b_{21}$ are the relevant triples."
+    },
+    {
+     "label": "原稿旁注",
+     "labelEn": "原稿旁注",
+     "text": "同片还抄了两道中文补充练习（不另建卡）：①首项 13、第 3 项 29、首 $n$ 项和 910 求 $n$ —— $d=8$，$n(4n+9)=910$，$(n-14)(4n+65)=0$，$n=14$；②$-56,-50,-44,\\ldots$ 加到第几项其和才开始为正 —— $\\frac n2[-112+6(n-1)]>0\\Rightarrow n(3n-59)>0$，$n=20$（$S_{19}=-38$、$S_{20}=20$）。另有一处板书强调 $S_n=n^{2}$ 这类无常数项的二次式才对，$S_n=3n-3$ 被打了叉。",
+     "textEn": "Two extra drills sit on the same sheet (no separate card): ① first term 13, third term 29, first $n$ terms summing to 910 — $d=8$, $n(4n+9)=910$, $n=14$; ② $-56,-50,-44,\\ldots$, when does the running sum turn positive — $n(3n-59)>0$, $n=20$ ($S_{19}=-38$, $S_{20}=20$). A board note also stresses that only quadratics without a constant term, like $S_n=n^{2}$, can be sums of an A.P.; $S_n=3n-3$ is crossed out."
+    }
+   ]
+  },
+  {
+   "no": "1.2c",
+   "date": "2025-11-12",
+   "page": 6,
+   "file": "2025-11-12-p06-1_2.webp",
+   "nq": "notes/q/ch13/2025-11-12-p06-1_2.webp",
+   "topicZh": "和之比给第 8 项之比：取 $n=15$",
+   "topicEn": "Ratio of sums to ratio of 8th terms: use $n=15$",
+   "zh": "已知两个等差数列的前 $n$ 项和之比 $S_n:T_n=(2n+5):(3n-3)$，求它们的第 8 项之比。",
+   "en": "Two A.P.s have sums in the ratio $S_n:T_n=(2n+5):(3n-3)$. Find the ratio of their 8th terms.",
+   "hint": "同前题：第 8 项是前 15 项的中项，$\\frac{a_8}{b_8}=\\frac{S_{15}}{T_{15}}$，代入 $n=15$。",
+   "hintEn": "Same device: the 8th term is the middle term of the first 15, so $\\frac{a_8}{b_8}=\\frac{S_{15}}{T_{15}}$ with $n=15$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac{a_8}{b_8}=\\dfrac{\\frac{15}2(a_1+a_{15})}{\\frac{15}2(b_1+b_{15})}=\\dfrac{S_{15}}{T_{15}}$。",
+     "textEn": "$\\dfrac{a_8}{b_8}=\\dfrac{\\frac{15}2(a_1+a_{15})}{\\frac{15}2(b_1+b_{15})}=\\dfrac{S_{15}}{T_{15}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$n=15$：$\\dfrac{S_{15}}{T_{15}}=\\dfrac{2(15)+5}{3(15)-3}=\\dfrac{35}{42}$。",
+     "textEn": "With $n=15$: $\\dfrac{S_{15}}{T_{15}}=\\dfrac{2(15)+5}{3(15)-3}=\\dfrac{35}{42}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约分：$\\dfrac{35}{42}=\\dfrac56$。",
+     "textEn": "$\\dfrac{35}{42}=\\dfrac56$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿只写到 $\\frac{a_8}{b_8}=\\frac{15(a_1+a_{15})/2}{15(b_1+b_{15})/2}=\\frac{S_{15}}{T_{15}}=\\frac{2(15)+5}{\\ldots}$ 就被裁断，未算到底；补完为 $\\frac{35}{42}=\\frac56$。",
+     "textEn": "The manuscript stops at $\\frac{a_8}{b_8}=\\frac{15(a_1+a_{15})/2}{15(b_1+b_{15})/2}=\\frac{S_{15}}{T_{15}}=\\frac{2(15)+5}{\\ldots}$; completing it gives $\\frac{35}{42}=\\frac56$."
+    }
+   ]
+  },
+  {
+   "no": "1.3c",
+   "date": "2025-11-19",
+   "page": 1,
+   "file": "2025-11-19-p01-1_3.webp",
+   "nq": "notes/q/ch13/2025-11-19-p01-1_3.webp",
+   "topicZh": "两根之和：韦达定理直接读数",
+   "topicEn": "Sum of the roots straight from Vieta",
+   "zh": "已知 $a_1$ 与 $a_2$ 是方程 $2x^{2}-5x+1=0$ 的两个实根，求 $2(a_1+a_2)$ 的值。",
+   "en": "Given that $a_1$ and $a_2$ are the two real roots of $2x^{2}-5x+1=0$, find the value of $2(a_1+a_2)$.",
+   "hint": "只要两根之和，不要解方程：用 $a_1+a_2=-\\frac ba$，再乘 2。",
+   "hintEn": "Only the sum of the roots is needed: use $a_1+a_2=-\\frac ba$, then multiply by 2.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a=2$，$b=-5$，故 $a_1+a_2=-\\dfrac{-5}2=\\dfrac52$。",
+     "textEn": "With $a=2$, $b=-5$: $a_1+a_2=-\\dfrac{-5}2=\\dfrac52$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$2(a_1+a_2)=2\\times\\dfrac52=5$。",
+     "textEn": "$2(a_1+a_2)=2\\times\\dfrac52=5$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "硬解也行：$x=\\dfrac{5\\pm\\sqrt{25-8}}4=\\dfrac{5\\pm\\sqrt{17}}4$，两根之和 $=\\dfrac{10}4=\\dfrac52$，同为 5。$\\sqrt{17}$ 开不尽，所以本题用韦达明显更省。",
+     "textEn": "Brute force also works: $x=\\dfrac{5\\pm\\sqrt{17}}4$, summing to $\\dfrac52$ and again giving 5. Since $\\sqrt{17}$ does not simplify, Vieta is clearly cheaper here."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先写 $a_1+a_2=-\\frac{-5}2=\\frac52$（页边还有 $a_1a_2=\\frac12$），再 $2(a_1+a_2)=2(\\frac52)=5$ ✓。页边另试探了「若 $a_1,a_2,a_3$ 成 A.P. 求 $d$」（联立 $a_1+(a_1+3d)=\\frac52$ 与 $a_1(a_1+3d)=\\frac12$），自己标了「太复杂」放弃——那是附加设问，本题不要求。",
+     "textEn": "The manuscript writes $a_1+a_2=-\\frac{-5}2=\\frac52$ (with $a_1a_2=\\frac12$ in the margin), then $2(a_1+a_2)=5$ ✓. It also toys with “if $a_1,a_2,a_3$ are in A.P., find $d$” using $a_1+(a_1+3d)=\\frac52$ and $a_1(a_1+3d)=\\frac12$, marked “too messy” — an extra aside, not asked."
+    }
+   ]
+  },
+  {
+   "no": "1.3d",
+   "date": "2025-11-19",
+   "page": 1,
+   "file": "2025-11-19-p01-1_3.webp",
+   "nq": "notes/q/ch13/2025-11-19-p01-1_3.webp",
+   "topicZh": "下标和相等：把 $3a_5+a_7$ 凑成 $2(a_5+a_6)$",
+   "topicEn": "Equal index sums: reshape $3a_5+a_7$ into $2(a_5+a_6)$",
+   "zh": "在等差数列 $\\{a_n\\}$ 中，已知 $a_3+a_8=10$，求 $3a_5+a_7$ 的值。",
+   "en": "In an A.P. $\\{a_n\\}$ we have $a_3+a_8=10$. Find $3a_5+a_7$.",
+   "hint": "等差数列里下标和相等的两项和相等（$a_5+a_6=a_3+a_8$）；把 $3a_5+a_7$ 拆成 $2a_5+(a_5+a_7)$，其中 $a_5+a_7=2a_6$。",
+   "hintEn": "In an A.P. terms whose indices add to the same number have equal sums, so $a_5+a_6=a_3+a_8$. Split $3a_5+a_7=2a_5+(a_5+a_7)$ with $a_5+a_7=2a_6$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$3a_5+a_7=2a_5+(a_5+a_7)=2a_5+2a_6=2(a_5+a_6)$。",
+     "textEn": "$3a_5+a_7=2a_5+(a_5+a_7)=2a_5+2a_6=2(a_5+a_6)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$5+6=3+8=11$，故 $a_5+a_6=a_3+a_8=10$。",
+     "textEn": "Since $5+6=3+8=11$, $a_5+a_6=a_3+a_8=10$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$3a_5+a_7=2\\times10=20$。",
+     "textEn": "Therefore $3a_5+a_7=2\\times10=20$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿首行把条件抄成 $a_6+a_8=10$（笔误，应为 $a_3+a_8$），但紧接着的推演写对了：$3a_5+a_7=a_5+a_5+a_6+a_7=2a_5+2a_6=2(a_5+a_6)=2(a_3+a_8)=2(10)=20$，结果一致。",
+     "textEn": "The first line of the manuscript miscopies the condition as $a_6+a_8=10$ (it is $a_3+a_8$), but the working right after is correct: $3a_5+a_7=a_5+a_5+a_6+a_7=2(a_5+a_6)=2(a_3+a_8)=2(10)=20$, so the value stands."
+    }
+   ]
+  },
+  {
+   "no": "1.4c",
+   "date": "2025-11-19",
+   "page": 1,
+   "file": "2025-11-19-p01-1_4.webp",
+   "nq": "notes/q/ch13/2025-11-19-p01-1_4.webp",
+   "topicZh": "通项为一次式时 $S_n$ 的最小值",
+   "topicEn": "Minimum $S_n$ when the general term is linear",
+   "zh": "一等差数列的通项为 $a_n=3n-25$，求 $S_n$ 的最小值。",
+   "en": "An A.P. has general term $a_n=3n-25$. Find the smallest value of $S_n$.",
+   "hint": "项由负转正时和开始回升：先解 $a_n<0$ 找出最后一个负项，把和算到那一项为止。",
+   "hintEn": "The sum keeps falling while terms are negative: solve $a_n<0$ for the last negative term and sum up to it.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_n=3n-25<0\\Rightarrow n<\\dfrac{25}3=8.33$，故前 8 项为负：$-22,-19,-16,\\ldots,-1$，而 $a_9=2$。",
+     "textEn": "$a_n=3n-25<0\\Rightarrow n<\\dfrac{25}3=8.33$, so the first 8 terms are negative ($-22,-19,-16,\\ldots,-1$) and $a_9=2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_8=\\dfrac82\\big[2(-22)+7(3)\\big]=4(-44+21)=4(-23)=-92$。",
+     "textEn": "$S_8=\\dfrac82\\big[2(-22)+7(3)\\big]=4(-44+21)=-92$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "$S_n=\\dfrac n2(a_1+a_n)=\\dfrac n2(3n-47)=\\dfrac{3n^{2}-47n}2$，顶点在 $n=\\dfrac{47}6=7.83$，整数取 $n=8$：$S_8=\\dfrac{3(64)-47(8)}2=\\dfrac{192-376}2=-92$。把 $S_n$ 看成 $n$ 的二次函数看顶点，比逐项累加快。",
+     "textEn": "$S_n=\\dfrac n2(a_1+a_n)=\\dfrac{3n^{2}-47n}2$, a quadratic with vertex at $n=\\dfrac{47}6=7.83$, so take $n=8$: $S_8=\\dfrac{192-376}2=-92$. Reading $S_n$ as a quadratic is quicker than adding terms."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿列 $-22,-19,-16,\\ldots$、$a_8=-1$、$a_9=2$，由 $3n-25<0\\Rightarrow n<8.33$ 取 $n=8$，再 $S_8=\\frac82[2(-22)+7(3)]=-92$ ✓。注意 $S_n$ 的最小值不等于「所有负项之和」以外的任何东西，别把 $a_8=-1$ 误当最小值。",
+     "textEn": "The manuscript lists $-22,-19,-16,\\ldots$, $a_8=-1$, $a_9=2$, takes $n=8$ from $3n-25<0$ and computes $S_8=-92$ ✓. The minimum of $S_n$ is a sum, not the last negative term $-1$."
+    }
+   ]
+  },
+  {
+   "no": "1.5c",
+   "date": "2025-11-19",
+   "page": 2,
+   "file": "2025-11-19-p02-1_5.webp",
+   "nq": "notes/q/ch13/2025-11-19-p02-1_5.webp",
+   "topicZh": "分式串求和：分子是 $1+2+\\cdots+n$",
+   "topicEn": "A chain of fractions: the numerator is $1+2+\\cdots+n$",
+   "zh": "已知 $5<\\dfrac1n+\\dfrac2n+\\dfrac3n+\\cdots+\\dfrac nn<6$，求 $n$ 的值。",
+   "en": "Given $5<\\dfrac1n+\\dfrac2n+\\dfrac3n+\\cdots+\\dfrac nn<6$, find $n$.",
+   "hint": "分母都是 $n$，先把分子加成 $1+2+\\cdots+n=\\frac{n(n+1)}2$，整串就只剩 $\\frac{n+1}2$。",
+   "hintEn": "All denominators are $n$, so first add the numerators: $1+2+\\cdots+n=\\frac{n(n+1)}2$. The whole chain collapses to $\\frac{n+1}2$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac1n+\\dfrac2n+\\cdots+\\dfrac nn=\\dfrac{1+2+\\cdots+n}n=\\dfrac{\\frac{n(n+1)}2}{n}=\\dfrac{n+1}2$。",
+     "textEn": "$\\dfrac1n+\\dfrac2n+\\cdots+\\dfrac nn=\\dfrac{1+2+\\cdots+n}n=\\dfrac{\\frac{n(n+1)}2}{n}=\\dfrac{n+1}2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$5<\\dfrac{n+1}2<6\\Rightarrow 10<n+1<12$，$n+1$ 是整数，只能取 $11$，故 $n=10$。",
+     "textEn": "$5<\\dfrac{n+1}2<6\\Rightarrow 10<n+1<12$. Since $n+1$ is an integer it must be 11, so $n=10$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $5<\\frac{n(n+1)/2}{n}<6$、$5<\\frac{n+1}2<6$、$10<n+1<12$、$9<n<11$、$n=10$ ✓。页边另抄了 $\\sum k$、$\\sum k^{2}$、$\\sum k^{3}$ 三条公式备用。",
+     "textEn": "The manuscript goes $5<\\frac{n(n+1)/2}{n}<6$, $5<\\frac{n+1}2<6$, $10<n+1<12$, $9<n<11$, $n=10$ ✓. The three power-sum formulas are copied in the margin."
+    }
+   ]
+  },
+  {
+   "no": "1.6c",
+   "date": "2025-11-19",
+   "page": 3,
+   "file": "2025-11-19-p03-1_6.webp",
+   "nq": "notes/q/ch13/2025-11-19-p03-1_6.webp",
+   "topicZh": "首 5 项和＋末 5 项和＝$5(a_1+a_n)$",
+   "topicEn": "First five plus last five $=5(a_1+a_n)$",
+   "zh": "一等差数列前 5 项之和为 34，末 5 项之和为 146，全部项之和为 414。求项数 $n$。",
+   "en": "In an A.P. the first 5 terms sum to 34, the last 5 terms sum to 146, and all the terms sum to 414. Find $n$.",
+   "hint": "首 5 项与末 5 项按「首尾配对」相加：因为 $1+n=5+(n-4)$，两组配对加起来正好是 $5(a_1+a_n)$；有了 $a_1+a_n$ 就能用 $S_n=\\frac n2(a_1+a_n)$。",
+   "hintEn": "Pair the first five with the last five: since $1+n=5+(n-4)$, the two blocks add up to $5(a_1+a_n)$; then $S_n=\\frac n2(a_1+a_n)$ gives $n$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_5=\\dfrac52(a_1+a_5)=34\\Rightarrow a_1+a_5=13.6$。",
+     "textEn": "$S_5=\\dfrac52(a_1+a_5)=34\\Rightarrow a_1+a_5=13.6$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "末 5 项：$a_{n-4}+\\cdots+a_n=\\dfrac52(a_{n-4}+a_n)=146\\Rightarrow a_{n-4}+a_n=58.4$。",
+     "textEn": "Last five: $a_{n-4}+\\cdots+a_n=\\dfrac52(a_{n-4}+a_n)=146\\Rightarrow a_{n-4}+a_n=58.4$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "两式相加：$(a_1+a_5)+(a_{n-4}+a_n)=72$；又 $a_5+a_{n-4}=a_1+a_n$（下标和同为 $n+1$），故 $2(a_1+a_n)=72$，$a_1+a_n=36$。",
+     "textEn": "Adding: $(a_1+a_5)+(a_{n-4}+a_n)=72$. But $a_5+a_{n-4}=a_1+a_n$ (same index sum $n+1$), so $2(a_1+a_n)=72$ and $a_1+a_n=36$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$S_n=\\dfrac n2(a_1+a_n)=\\dfrac n2\\times36=414\\Rightarrow n=23$。",
+     "textEn": "$S_n=\\dfrac n2(a_1+a_n)=18n=414\\Rightarrow n=23$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$a_1+a_n=36$、$n=23$ 时 $S_{23}=18\\times23=414$ ✓；末 5 项和 $=S_{23}-S_{18}$，与 146 自洽（$S_{18}=9(a_1+a_{18})$ 落在同一数列上）。",
+     "textEn": "With $a_1+a_n=36$ and $n=23$, $S_{23}=18\\times23=414$ ✓, consistent with the stated totals."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把两组和直接相加：$a_1+a_n+a_2+a_{n-1}+a_3+a_{n-2}+a_4+a_{n-3}+a_5+a_{n-4}=65+1090$ 那类写法（本题是 $34+146$），得 $5(a_1+a_n)=180$、$a_1+a_n=36$，再 $\\frac n2(36)=414$、$n=23$ ✓。同片右侧另抄了「前十项和 30、后十项和 230，求首项与公差」一题（标号 2.5），那题在 11-05 已建卡（$d=2$、$a=-6$），不并入本卡。",
+     "textEn": "The manuscript adds the two blocks with the pairing $a_1+a_n+a_2+a_{n-1}+\\cdots+a_5+a_{n-4}$, getting $5(a_1+a_n)=180$, $a_1+a_n=36$, then $n=23$ ✓. The right margin recopies a different question (No. 2.5: first ten 30, following ten 230, find $a$ and $d$), already carded on 11-05."
+    }
+   ]
+  },
+  {
+   "no": "1.7c",
+   "date": "2025-11-19",
+   "page": 3,
+   "file": "2025-11-19-p03-1_7.webp",
+   "nq": "notes/q/ch13/2025-11-19-p03-1_7.webp",
+   "topicZh": "同一套路的另一组数：65 / 1090 / 5313",
+   "topicEn": "The same device with new numbers: 65 / 1090 / 5313",
+   "zh": "一等差数列前 5 项之和为 65，末 5 项之和为 1090，全部项之和为 5313。求项数 $n$。",
+   "en": "In an A.P. the first 5 terms sum to 65, the last 5 terms sum to 1090, and all terms sum to 5313. Find $n$.",
+   "hint": "与同页 1.6 完全同一套路：两组和加起来 $=5(a_1+a_n)$，再用 $S_n=\\frac n2(a_1+a_n)$。",
+   "hintEn": "Same device as 1.6 above: the two blocks add to $5(a_1+a_n)$, then use $S_n=\\frac n2(a_1+a_n)$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_1+\\cdots+a_5=65$，$a_{n-4}+\\cdots+a_n=1090$。",
+     "textEn": "$a_1+\\cdots+a_5=65$ and $a_{n-4}+\\cdots+a_n=1090$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "配对相加：$(a_1+a_n)+(a_2+a_{n-1})+\\cdots+(a_5+a_{n-4})=65+1090=1155$，即 $5(a_1+a_n)=1155$，$a_1+a_n=231$。",
+     "textEn": "Pairing: $(a_1+a_n)+(a_2+a_{n-1})+\\cdots+(a_5+a_{n-4})=1155$, i.e. $5(a_1+a_n)=1155$, so $a_1+a_n=231$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_n=\\dfrac n2\\times231=5313\\Rightarrow n=\\dfrac{10626}{231}=46$。",
+     "textEn": "$S_n=\\dfrac n2\\times231=5313\\Rightarrow n=\\dfrac{10626}{231}=46$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $a_1+\\cdots+a_5=65$（式①）、$a_{n-4}+\\cdots+a_n=1090$（式②），①+②得 $5(a_1+a_n)=1155$、$a_1+a_n=231$，再 $S_n=5313=\\frac n2(231)$、$n=46$ ✓。$n=46$ 为偶数，首尾配对刚好 5 对，不会剩中间项。",
+     "textEn": "The manuscript numbers the two conditions, adds them to $5(a_1+a_n)=1155$, gets $a_1+a_n=231$, then $5313=\\frac n2(231)$ and $n=46$ ✓. With $n=46$ the five pairs match exactly, leaving no middle term."
+    }
+   ]
+  },
+  {
+   "no": "1.8c",
+   "date": "2025-11-19",
+   "page": 4,
+   "file": "2025-11-19-p04-1_8.webp",
+   "nq": "notes/q/ch13/2025-11-19-p04-1_8.webp",
+   "topicZh": "四项成等比：后两项和＝$r^{2}\\times$ 前两项和",
+   "topicEn": "Four terms in G.P.: the last pair is $r^{2}$ times the first pair",
+   "zh": "$a,b,c,d$ 四个正数组成等比数列。若 $a+b=8$，$c+d=72$，求公比 $r$。",
+   "en": "The four positive numbers $a,b,c,d$ form a G.P. If $a+b=8$ and $c+d=72$, find the common ratio $r$.",
+   "hint": "设成 $a,ar,ar^{2},ar^{3}$：$c+d=r^{2}(a+b)$，两式一比就把 $a$ 消掉，只剩 $r^{2}$。",
+   "hintEn": "Write $a,ar,ar^{2},ar^{3}$; then $c+d=r^{2}(a+b)$, so dividing eliminates $a$ and leaves $r^{2}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设四数为 $a,\\ ar,\\ ar^{2},\\ ar^{3}$（$r>0$）。$a+b=a(1+r)=8$，$c+d=ar^{2}+ar^{3}=ar^{2}(1+r)=72$。",
+     "textEn": "Let the terms be $a,ar,ar^{2},ar^{3}$ with $r>0$. Then $a(1+r)=8$ and $ar^{2}(1+r)=72$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "两式相除：$r^{2}=\\dfrac{72}8=9$。因四数皆正，$r=3$（$r=-3$ 舍）。",
+     "textEn": "Dividing: $r^{2}=\\dfrac{72}8=9$. All terms are positive, so $r=3$ ($r=-3$ is rejected)."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "回代：$a(1+3)=8$，$a=2$，四数为 $2,6,18,54$。",
+     "textEn": "Back-substituting: $a(1+3)=8$, $a=2$, so the numbers are $2,6,18,54$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿设 $a,ar,ar^{2},ar^{3}$，写 $a+ar=8$、$ar^{2}+ar^{3}=72$、$r^{2}(a+ar)=72$、$r^{2}(8)=72$、$r^{2}=9$、$r=3$（旁边把 $-3$ 划掉标 rejected），再 $a+3a=8$、$a=2$ ✓。注意「正等比数列」这个条件就是用来排除 $r=-3$ 的。",
+     "textEn": "The manuscript sets $a,ar,ar^{2},ar^{3}$, writes $a+ar=8$, $ar^{2}+ar^{3}=72$, $r^{2}(a+ar)=72$, $r^{2}=9$, $r=3$ (crossing out $-3$ as rejected), then $a+3a=8$, $a=2$ ✓. The word “positive” is exactly what rules out $r=-3$."
+    }
+   ]
+  },
+  {
+   "no": "1.9c",
+   "date": "2025-11-19",
+   "page": 4,
+   "file": "2025-11-19-p04-2_5.webp",
+   "nq": "notes/q/ch13/2025-11-19-p04-2_5.webp",
+   "topicZh": "$a_n$ 本身是等比和，再求 $S_n$：两级求和",
+   "topicEn": "When $a_n$ is itself a G.P. sum: two levels of summation",
+   "zh": "已知 $a_n=3+3^{2}+\\cdots+3^{n}$，求 $S_n$。",
+   "en": "Given $a_n=3+3^{2}+\\cdots+3^{n}$, find $S_n$.",
+   "hint": "先用等比求和把 $a_n$ 化成 $\\frac{3^{n+1}-3}2$ 这种封闭式，再对 $k=1..n$ 求和——第二层里 $\\sum 3^{k+1}$ 仍是等比。",
+   "hintEn": "First collapse $a_n$ into the closed form $\\frac{3^{n+1}-3}2$ with the G.P. sum formula, then sum over $k=1..n$; the inner $\\sum 3^{k+1}$ is again a G.P.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_n=\\dfrac{3(3^{n}-1)}{3-1}=\\dfrac{3^{n+1}-3}2$。",
+     "textEn": "$a_n=\\dfrac{3(3^{n}-1)}{3-1}=\\dfrac{3^{n+1}-3}2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_n=\\sum_{k=1}^{n}a_k=\\dfrac12\\left(\\sum_{k=1}^{n}3^{k+1}-3n\\right)=\\dfrac12\\left(\\dfrac{9(3^{n}-1)}{2}-3n\\right)$。",
+     "textEn": "$S_n=\\sum_{k=1}^{n}a_k=\\dfrac12\\left(\\sum_{k=1}^{n}3^{k+1}-3n\\right)=\\dfrac12\\left(\\dfrac{9(3^{n}-1)}{2}-3n\\right)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$=\\dfrac{9(3^{n}-1)}4-\\dfrac{3n}2=\\dfrac94\\cdot3^{n}-\\dfrac94-\\dfrac{3n}2$。",
+     "textEn": "$=\\dfrac{9(3^{n}-1)}4-\\dfrac{3n}2=\\dfrac94\\cdot3^{n}-\\dfrac94-\\dfrac{3n}2$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$n=1$：$a_1=3$，$S_1=3$；公式 $\\frac94(3)-\\frac94-\\frac32=\\frac{27}4-\\frac94-\\frac64=\\frac{12}4=3$ ✓。",
+     "textEn": "$n=1$: $a_1=3$ and $S_1=3$; the formula gives $\\frac{27}4-\\frac94-\\frac64=3$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿第一行把分母抄成 $1-3$（应为 $3-1$），但紧接着写 $a_n=\\frac32(3^{n}-1)$，是正的、正确；随后 $S_n=\\sum\\frac32 3^{n}-\\sum\\frac32=\\frac32\\cdot\\frac{3(3^{n}-1)}2-\\frac32n$，化简得 $\\frac94\\cdot3^{n}-\\frac94-\\frac{3n}2$，与本站一致。同片另有一道 $\\sum(k^{2}-2^{k})$ 型的选择题（编号 4，选项为百万级），与本卡不同题，未建卡。",
+     "textEn": "The first line miscopies the denominator as $1-3$ (it is $3-1$), but the very next line $a_n=\\frac32(3^{n}-1)$ is correct and positive; then $S_n=\\frac32\\cdot\\frac{3(3^{n}-1)}2-\\frac32n$, which simplifies to $\\frac94\\cdot3^{n}-\\frac94-\\frac{3n}2$ — same as here. A multiple-choice item (No. 4) with million-sized options also appears on the sheet; different question, no card."
+    }
+   ]
+  },
+  {
+   "no": "2.1c",
+   "date": "2025-11-19",
+   "page": 5,
+   "file": "2025-11-19-p05-2_6.webp",
+   "nq": "notes/q/ch13/2025-11-19-p05-2_6.webp",
+   "topicZh": "无穷根式取对数：先定根式的值",
+   "topicEn": "A nested radical under a logarithm: fix the radical first",
+   "zh": "已知 $\\log_a\\sqrt{2\\sqrt{2\\sqrt{2\\cdots}}}=-\\dfrac12$，求 $a$ 的值。",
+   "en": "Given $\\log_a\\sqrt{2\\sqrt{2\\sqrt{2\\cdots}}}=-\\dfrac12$, find $a$.",
+   "hint": "无穷根式先求和的值：设整串为 $x$，平方后 $x^{2}=2x$；得到 $x=2$ 后再解 $\\log_a 2=-\\frac12$。",
+   "hintEn": "Find the radical's value first: set $x$ equal to the whole chain, then $x^{2}=2x$ gives $x=2$. Then solve $\\log_a 2=-\\frac12$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设 $x=\\sqrt{2\\sqrt{2\\sqrt{2\\cdots}}}$，两边平方：$x^{2}=2\\sqrt{2\\sqrt{2\\cdots}}=2x$，故 $x=2$（$x\\ne0$）。",
+     "textEn": "Let $x=\\sqrt{2\\sqrt{2\\sqrt{2\\cdots}}}$. Squaring, $x^{2}=2x$, so $x=2$ since $x\\ne0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\log_a 2=-\\dfrac12\\Rightarrow a^{-1/2}=2\\Rightarrow\\dfrac1{\\sqrt a}=2\\Rightarrow\\sqrt a=\\dfrac12\\Rightarrow a=\\dfrac14$。",
+     "textEn": "$\\log_a 2=-\\dfrac12\\Rightarrow a^{-1/2}=2\\Rightarrow\\dfrac1{\\sqrt a}=2\\Rightarrow\\sqrt a=\\dfrac12\\Rightarrow a=\\dfrac14$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "把根式写成 $2^{1/2}\\cdot2^{1/4}\\cdot2^{1/8}\\cdots=2^{\\frac12+\\frac14+\\cdots}$，指数是等比级数 $\\frac{1/2}{1-1/2}=1$，故整串 $=2^{1}=2$，比设 $x$ 更快。",
+     "textEn": "Write the chain as $2^{1/2}\\cdot2^{1/4}\\cdot2^{1/8}\\cdots=2^{\\frac12+\\frac14+\\cdots}$; the exponent is the G.P. sum $\\frac{1/2}{1-1/2}=1$, so the chain equals $2^{1}=2$ — quicker than setting $x$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿正是用指数和：$2^{\\frac12}\\cdot2^{\\frac14}\\cdot2^{\\frac18}\\cdots=2^{\\frac12+\\frac14+\\cdots}=2^{1}$，然后 $\\log_a 2=-\\frac12$、$a^{-1/2}=2$、$\\sqrt a=\\frac12$、$a=\\frac14$ ✓。注意 $a>0$ 且 $a\\ne1$，$\\frac14$ 合格。同片右侧抄了 3.9（$\\sqrt{2\\sqrt{2\\cdots}}$ 的求值）作对照，那题在 11-09 已建卡。",
+     "textEn": "The manuscript uses the exponent sum: $2^{\\frac12+\\frac14+\\cdots}=2^{1}$, then $\\log_a 2=-\\frac12$, $a^{-1/2}=2$, $\\sqrt a=\\frac12$, $a=\\frac14$ ✓. Note $a>0$, $a\\ne1$ — $\\frac14$ qualifies. Question 3.9 ($\\sqrt{2\\sqrt{2\\cdots}}$) is recopied beside it; already carded on 11-09."
+    }
+   ]
+  },
+  {
+   "no": "2.2c",
+   "date": "2025-11-19",
+   "page": 5,
+   "file": "2025-11-19-p05-2_6.webp",
+   "nq": "notes/q/ch13/2025-11-19-p05-2_6.webp",
+   "topicZh": "无穷根式：平方后自指",
+   "topicEn": "A nested radical that refers to itself after squaring",
+   "zh": "求 $\\sqrt{5\\sqrt{5\\sqrt{5\\cdots}}}$ 的值。",
+   "en": "Find the value of $\\sqrt{5\\sqrt{5\\sqrt{5\\cdots}}}$.",
+   "hint": "设整串为 $S$，平方后括号里出现的仍是 $S$：$S^{2}=5S$；解出后舍掉不合题意的根。",
+   "hintEn": "Let $S$ be the whole chain; squaring gives $S^{2}=5S$ because the inner part is again $S$. Reject the root that cannot be a radical's value.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设 $S=\\sqrt{5\\sqrt{5\\sqrt{5\\cdots}}}$，则 $S^{2}=5\\sqrt{5\\sqrt{5\\cdots}}=5S$。",
+     "textEn": "Let $S=\\sqrt{5\\sqrt{5\\sqrt{5\\cdots}}}$; then $S^{2}=5\\sqrt{5\\sqrt{5\\cdots}}=5S$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S^{2}-5S=0$，$S(S-5)=0$，$S=5$（$S=0$ 舍）。",
+     "textEn": "$S^{2}-5S=0$, $S(S-5)=0$, so $S=5$ ($S=0$ rejected)."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $S^{2}=5S$、$S^{2}-5S=0$，两个根里 $S=0$ 打叉、$S=5$ 打勾 ✓。$S=0$ 是平方时引入的伪根：根式恒为正，取 0 会把原式的 $5$ 变成 $0$。同片 2.1 也是无穷根式，方法可互借。",
+     "textEn": "The manuscript has $S^{2}=5S$, $S^{2}-5S=0$, crosses out $S=0$ and ticks $S=5$ ✓. $S=0$ is spurious: a radical is positive, and taking 0 would kill the 5 inside. Question 2.1 on the same sheet is the same kind of nested radical."
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2025-11-19",
+   "page": 2,
+   "file": "2025-11-19-p02-5.webp",
+   "nq": "notes/q/ch13/2025-11-19-p02-5.webp",
+   "topicZh": "等比对数求和：反推中项之积",
+   "topicEn": "Logs of a G.P.: recover the product of the middle pair",
+   "zh": "等比数列 $\\{a_n\\}$ 中 $a_1>0$。若 $\\log_3 a_1+\\log_3 a_2+\\cdots+\\log_3 a_{10}=20$，则 $a_5a_6$ 等于多少？",
+   "en": "In a G.P. $\\{a_n\\}$ with $a_1>0$, if $\\log_3 a_1+\\log_3 a_2+\\cdots+\\log_3 a_{10}=20$, what is $a_5a_6$?",
+   "hint": "同底对数相加＝真数相乘，先把 10 项之积求出来；再用「下标和相等的两项之积相等」，把这 10 项配成 5 对 $a_5a_6$。",
+   "hintEn": "Summing logs with the same base multiplies the arguments, giving the product of the ten terms; then pair terms with equal index sums, all pairs equal to $a_5a_6$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\log_3(a_1a_2\\cdots a_{10})=20\\Rightarrow a_1a_2\\cdots a_{10}=3^{20}$。",
+     "textEn": "$\\log_3(a_1a_2\\cdots a_{10})=20\\Rightarrow a_1a_2\\cdots a_{10}=3^{20}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "等比数列中下标和为 11 的两项之积相等：$a_1a_{10}=a_2a_9=\\cdots=a_5a_6$，共 5 对。",
+     "textEn": "Terms whose indices sum to 11 have equal products: $a_1a_{10}=a_2a_9=\\cdots=a_5a_6$, five pairs in all."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$(a_5a_6)^{5}=3^{20}\\Rightarrow a_5a_6=3^{4}=81$，选 C。",
+     "textEn": "$(a_5a_6)^{5}=3^{20}\\Rightarrow a_5a_6=3^{4}=81$; answer C."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $\\log_3(a_1a_2\\cdots a_{10})=20$、$a_1a_2\\cdots a_{10}=3^{20}$、$(a_5a_6)^{5}=3^{20}$、$a_5a_6=81$ ✓，并勾了 C。$a_1>0$ 保证公比为正、各项同号，对数才都有意义——这是题干为什么先声明 $a_1>0$。",
+     "textEn": "The manuscript writes $\\log_3(a_1a_2\\cdots a_{10})=20$, $a_1a_2\\cdots a_{10}=3^{20}$, $(a_5a_6)^{5}=3^{20}$, $a_5a_6=81$ ✓ and ticks C. The condition $a_1>0$ keeps every term positive so the logs are defined — that is why the stem states it."
+    }
+   ],
+   "opts": [
+    "$79$",
+    "$80$",
+    "$81$",
+    "$82$"
+   ],
+   "ans": "C"
+  },
+  {
+   "no": "3",
+   "date": "2025-11-19",
+   "page": 5,
+   "file": "2025-11-19-p05-2_6.webp",
+   "nq": "notes/q/ch13/2025-11-19-p05-2_6.webp",
+   "topicZh": "$\\sin\\theta+\\cos\\theta$ 给公比的等比级数",
+   "topicEn": "A G.P. whose ratio comes from $\\sin\\theta+\\cos\\theta$",
+   "zh": "已知 $\\sin\\theta+\\cos\\theta=\\dfrac34$，求 $\\dfrac12+\\dfrac12\\sin2\\theta+\\dfrac14\\sin^{2}2\\theta+\\cdots+\\dfrac1{2^{n}}\\sin^{n}2\\theta+\\cdots$ 的值。",
+   "en": "Given $\\sin\\theta+\\cos\\theta=\\dfrac34$, evaluate $\\dfrac12+\\dfrac12\\sin2\\theta+\\dfrac14\\sin^{2}2\\theta+\\cdots+\\dfrac1{2^{n}}\\sin^{n}2\\theta+\\cdots$",
+   "hint": "先把条件平方得 $\\sin2\\theta$（用到 $1+\\sin2\\theta$）；再看原式：第 $n$ 项是 $\\frac1{2^{n}}\\sin^{n}2\\theta$，公比 $q=\\frac12\\sin2\\theta$，无穷等比可求和。",
+   "hintEn": "Square the condition to get $\\sin2\\theta$ (via $1+\\sin2\\theta$). In the series the $n$-th term is $\\frac1{2^{n}}\\sin^{n}2\\theta$, so $q=\\frac12\\sin2\\theta$ and the infinite G.P. can be summed.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "平方：$(\\sin\\theta+\\cos\\theta)^{2}=\\dfrac9{16}$，即 $\\sin^{2}\\theta+2\\sin\\theta\\cos\\theta+\\cos^{2}\\theta=1+\\sin2\\theta=\\dfrac9{16}$，故 $\\sin2\\theta=-\\dfrac7{16}$。",
+     "textEn": "Squaring: $(\\sin\\theta+\\cos\\theta)^{2}=\\dfrac9{16}$, i.e. $1+\\sin2\\theta=\\dfrac9{16}$, so $\\sin2\\theta=-\\dfrac7{16}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "原式是等比级数：$a=\\dfrac12$，$q=\\dfrac12\\sin2\\theta=\\dfrac12\\times\\left(-\\dfrac7{16}\\right)=-\\dfrac7{32}$，且 $|q|<1$。",
+     "textEn": "The series is a G.P. with $a=\\dfrac12$ and $q=\\dfrac12\\sin2\\theta=-\\dfrac7{32}$, and $|q|<1$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_\\infty=\\dfrac{a}{1-q}=\\dfrac{\\frac12}{1+\\frac7{32}}=\\dfrac{\\frac12}{\\frac{39}{32}}=\\dfrac{16}{39}$，选 A。",
+     "textEn": "$S_\\infty=\\dfrac{a}{1-q}=\\dfrac{\\frac12}{\\frac{39}{32}}=\\dfrac{16}{39}$; answer A."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先平方得 $\\sin2\\theta=-\\frac7{16}$，再认出等比级数 $a=\\frac12$、$r=-\\frac7{32}$，写 $S_\\infty=\\frac12\\div\\frac{39}{32}=\\frac{16}{39}$ ✓ 并勾 A。易错处是公比的符号：$\\sin2\\theta$ 为负，$1-q=1+\\frac7{32}$ 而不是 $1-\\frac7{32}$。",
+     "textEn": "The manuscript squares to $\\sin2\\theta=-\\frac7{16}$, recognises the G.P. with $a=\\frac12$, $r=-\\frac7{32}$, and gets $\\frac12\\div\\frac{39}{32}=\\frac{16}{39}$ ✓, ticking A. The trap is the sign: $1-q=1+\\frac7{32}$, not $1-\\frac7{32}$."
+    }
+   ],
+   "opts": [
+    "$\\dfrac{16}{39}$",
+    "$\\dfrac{25}{78}$",
+    "$\\dfrac{31}{26}$",
+    "$\\dfrac{11}{50}$"
+   ],
+   "ans": "A"
+  },
+  {
+   "no": "10",
+   "date": "2025-11-19",
+   "page": 3,
+   "file": "2025-11-19-p03-1_6.webp",
+   "nq": "notes/q/ch13/2025-11-19-p03-1_6.webp",
+   "topicZh": "奇数项和减偶数项和＝中间项",
+   "topicEn": "Odd-index sum minus even-index sum equals the middle term",
+   "zh": "项数为奇数的等差数列中，奇数项之和为 44，偶数项之和为 33。求这个数列的中间项与项数。",
+   "en": "An A.P. with an odd number of terms has its odd-indexed terms summing to 44 and its even-indexed terms summing to 33. Find the middle term and the number of terms.",
+   "hint": "设项数 $2k+1$：把两块逐对相减，每对差 $-d$、共 $k$ 对，剩下一个 $a_{2k+1}$，合起来正好是中间项。项数则用「总和＝项数×中间项」。",
+   "hintEn": "With $2k+1$ terms, subtract the blocks pair by pair: each pair differs by $-d$ and there are $k$ pairs plus one leftover $a_{2k+1}$ — together the middle term. The count follows from the total being (number of terms)$\\times$(middle term).",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设项数 $n=2k+1$，中间项为 $a_{k+1}$。奇数项 $a_1+a_3+\\cdots+a_{2k+1}=44$，偶数项 $a_2+a_4+\\cdots+a_{2k}=33$。",
+     "textEn": "Let $n=2k+1$ with middle term $a_{k+1}$. The odd-indexed terms sum to 44 and the even-indexed ones to 33."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "逐对相减：$(a_1-a_2)+(a_3-a_4)+\\cdots+(a_{2k-1}-a_{2k})+a_{2k+1}=44-33=11$。每对为 $-d$，共 $k$ 对，故 $a_{2k+1}-kd=a_{k+1}=11$。",
+     "textEn": "Pairwise: $(a_1-a_2)+\\cdots+(a_{2k-1}-a_{2k})+a_{2k+1}=44-33=11$. Each pair contributes $-d$, there are $k$ of them, so $a_{2k+1}-kd=a_{k+1}=11$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "总和 $S_n=44+33=77$；又 $S_n=n\\cdot a_{k+1}=11n$，故 $n=7$。",
+     "textEn": "Total $S_n=44+33=77$; but $S_n=n\\,a_{k+1}=11n$, so $n=7$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "取 $a_{中}=11$、$n=7$、$d=2$：数列 $5,7,9,11,13,15,17$，奇数项 $5+9+13+17=44$ ✓，偶数项 $7+11+15=33$ ✓。",
+     "textEn": "With middle term 11, $n=7$, $d=2$: $5,7,9,11,13,15,17$ — odd terms sum to $44$ ✓, even terms to $33$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿只写到 $a_1+a_3+\\cdots=44$、$a_2+a_4+\\cdots=33$、$S_n=77$ 三行，并在页边记「odd: $2n+1$；even: $2n/2k$」的项数记号，答案未落笔；本站补完：中间项 11、共 7 项。记法上要小心 $2k$ 与 $2k+1$ 差一项，相减后才能剩下中间项。",
+     "textEn": "The manuscript stops at $a_1+a_3+\\cdots=44$, $a_2+a_4+\\cdots=33$, $S_n=77$, noting “odd: $2n+1$; even: $2n/2k$” in the margin, without an answer; completed here as middle term 11 with 7 terms. Mind the one-term gap between $2k$ and $2k+1$ — that leftover is the middle term."
+    }
+   ]
+  },
+  {
+   "no": "2.3c",
+   "date": "2025-11-26",
+   "page": 1,
+   "file": "2025-11-26-p01-2_3.webp",
+   "nq": "notes/q/ch13/2025-11-26-p01-2_3.webp",
+   "topicZh": "两个求和相减：中间全消，只剩 1",
+   "topicEn": "Subtracting two sums: everything cancels but 1",
+   "zh": "化简 $\\displaystyle\\sum_{k=1}^{n+1}k-\\sum_{k=1}^{n}(k+1)$。",
+   "en": "Simplify $\\displaystyle\\sum_{k=1}^{n+1}k-\\sum_{k=1}^{n}(k+1)$.",
+   "hint": "两个和的前 $n$ 项完全一样，只看各自多出来的那一项：前一个多 $n+1$，后一个多 $n$。",
+   "hintEn": "The first $n$ terms are identical; look only at what each sum has extra: the first has $n+1$, the second has $n$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\sum_{k=1}^{n+1}k=\\dfrac{(n+1)(n+2)}2$，$\\sum_{k=1}^{n}(k+1)=\\sum_{k=1}^{n}k+n=\\dfrac{n(n+1)}2+n$。",
+     "textEn": "$\\sum_{k=1}^{n+1}k=\\dfrac{(n+1)(n+2)}2$ and $\\sum_{k=1}^{n}(k+1)=\\dfrac{n(n+1)}2+n$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "相减：$\\dfrac{n^{2}+3n+2-(n^{2}+n)-2n}2=\\dfrac{2}2=1$。",
+     "textEn": "Subtracting: $\\dfrac{n^{2}+3n+2-(n^{2}+n)-2n}2=\\dfrac{2}2=1$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "不必展开：$\\sum_{1}^{n+1}k-\\sum_{1}^{n}(k+1)=\\left(\\sum_{1}^{n}k+(n+1)\\right)-\\left(\\sum_{1}^{n}k+n\\right)=1$。两个和共用 $\\sum_{1}^{n}k$，一减就没了。",
+     "textEn": "No expansion needed: $\\left(\\sum_{1}^{n}k+(n+1)\\right)-\\left(\\sum_{1}^{n}k+n\\right)=1$. The shared $\\sum_{1}^{n}k$ cancels at once."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿同一题写了两遍：p01 用 $\\frac{(n+1)(n+2)}2$ 与 $\\frac{n(n+1)}2+n$ 相减得 1；p02 那份逐项列成 $(1+2+\\cdots+n+n+1)-(1+2+\\cdots+n)-n=1$，正是上面另解的思路。两版结论一致。",
+     "textEn": "The manuscript writes the question twice: on p01 it subtracts $\\frac{(n+1)(n+2)}2$ and $\\frac{n(n+1)}2+n$ to get 1; on p02 it expands to $(1+2+\\cdots+n+n+1)-(1+2+\\cdots+n)-n=1$, the shortcut above. Both agree."
+    }
+   ],
+   "files": [
+    "2025-11-26-p01-2_3_2.webp"
+   ]
+  },
+  {
+   "no": "2.4c",
+   "date": "2025-11-26",
+   "page": 2,
+   "file": "2025-11-26-p02-2_4.webp",
+   "nq": "notes/q/ch13/2025-11-26-p02-2_4.webp",
+   "topicZh": "用 $\\sum k^{3}=(\\sum k)^{2}$ 定指数",
+   "topicEn": "Use $\\sum k^{3}=(\\sum k)^{2}$ to fix the exponent",
+   "zh": "已知 $1^{3}+2^{3}+3^{3}+\\cdots+100^{3}=(1+2+3+\\cdots+100)^{n}$，求 $n$ 的值。",
+   "en": "Given $1^{3}+2^{3}+3^{3}+\\cdots+100^{3}=(1+2+3+\\cdots+100)^{n}$, find $n$.",
+   "hint": "左边用 $\\sum k^{3}=\\left[\\frac{m(m+1)}2\\right]^{2}$，右边底数正是 $\\sum k=\\frac{m(m+1)}2$，两边一比就看出指数是 2。",
+   "hintEn": "The left side is $\\left[\\frac{m(m+1)}2\\right]^{2}$ and the base on the right is exactly $\\frac{m(m+1)}2$, so the exponent is 2.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\sum_{k=1}^{100}k^{3}=\\left[\\dfrac{100\\cdot101}2\\right]^{2}$，$\\sum_{k=1}^{100}k=\\dfrac{100\\cdot101}2$。",
+     "textEn": "$\\sum_{k=1}^{100}k^{3}=\\left[\\dfrac{100\\cdot101}2\\right]^{2}$ and $\\sum_{k=1}^{100}k=\\dfrac{100\\cdot101}2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "故 $\\left[\\dfrac{100\\cdot101}2\\right]^{2}=\\left[\\dfrac{100\\cdot101}2\\right]^{n}$，底数大于 1，指数相等：$n=2$。",
+     "textEn": "So $\\left[\\dfrac{100\\cdot101}2\\right]^{2}=\\left[\\dfrac{100\\cdot101}2\\right]^{n}$; the base exceeds 1, hence $n=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $\\left(\\frac{100(101)}2\\right)^2=\\left(\\frac{100(101)}2\\right)^n$、$2=n$、$n=2$ ✓。这条恒等式 $\\sum k^{3}=(\\sum k)^{2}$ 与 $100$ 无关，把 $100$ 换成任意 $m$，答案都是 $n=2$。",
+     "textEn": "The manuscript writes $\\left(\\frac{100(101)}2\\right)^2=\\left(\\frac{100(101)}2\\right)^n$ and $n=2$ ✓. The identity $\\sum k^{3}=(\\sum k)^{2}$ does not depend on 100; any $m$ gives $n=2$."
+    }
+   ]
+  },
+  {
+   "no": "33",
+   "date": "2025-11-26",
+   "page": 2,
+   "file": "2025-11-26-p02-2_4.webp",
+   "nq": "notes/q/ch13/2025-11-26-p02-2_4.webp",
+   "topicZh": "相邻三项之积：通项 $9k^{2}+3k-2$",
+   "topicEn": "Products of three consecutive terms: general term $9k^{2}+3k-2$",
+   "zh": "求级数 $2\\times5+5\\times8+8\\times11+11\\times14+\\cdots+(3n-1)(3n+2)$ 的首 $n$ 项之和。",
+   "en": "Find the sum of the first $n$ terms of $2\\times5+5\\times8+8\\times11+11\\times14+\\cdots+(3n-1)(3n+2)$.",
+   "hint": "第 $k$ 项是 $(3k-1)(3k+2)=9k^{2}+3k-2$，乘开后套三个公式，最后提出 $n$ 因式分解。",
+   "hintEn": "The $k$-th term is $(3k-1)(3k+2)=9k^{2}+3k-2$; expand, apply the three power-sum formulas, then factor out $n$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "通项 $(3k-1)(3k+2)=9k^{2}+3k-2$。",
+     "textEn": "The general term is $(3k-1)(3k+2)=9k^{2}+3k-2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_n=9\\cdot\\dfrac{n(n+1)(2n+1)}6+3\\cdot\\dfrac{n(n+1)}2-2n=\\dfrac{3n(n+1)(2n+1)}2+\\dfrac{3n(n+1)}2-2n$。",
+     "textEn": "$S_n=9\\cdot\\dfrac{n(n+1)(2n+1)}6+3\\cdot\\dfrac{n(n+1)}2-2n=\\dfrac{3n(n+1)(2n+1)}2+\\dfrac{3n(n+1)}2-2n$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "前两项合并：$\\dfrac{3n(n+1)\\big[(2n+1)+1\\big]}2=3n(n+1)^{2}$。",
+     "textEn": "Combining the first two: $\\dfrac{3n(n+1)\\big[(2n+1)+1\\big]}2=3n(n+1)^{2}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$S_n=3n(n+1)^{2}-2n=n\\big[3(n+1)^{2}-2\\big]=n(3n^{2}+6n+1)$。",
+     "textEn": "$S_n=3n(n+1)^{2}-2n=n\\big[3(n+1)^{2}-2\\big]=n(3n^{2}+6n+1)$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$n=1$：$2\\times5=10$，公式 $1(3+6+1)=10$ ✓；$n=2$：$10+5\\times8=50$，公式 $2(12+12+1)=50$ ✓。",
+     "textEn": "$n=1$: $10$ vs $3+6+1=10$ ✓; $n=2$: $50$ vs $2(12+12+1)=50$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿拆成 $9\\sum k^{2}+3\\sum k-2n$ 后通分成 $\\dfrac{6n^{3}+9n^{2}+3n+3n^{2}+3n-4n}2$，再提出 $n$ 得 $n(3n^{2}+6n+1)$ ✓。同片右侧另重出了 11-12 的 4.8（$1\\times4+2\\times7+\\cdots+n(3n+1)$），原稿把它的答案也写成 $n(3n^{2}+6n+1)$ 并划掉——那是把本题答案误套了过去。4.8 的正确结果是 $n(n+1)^{2}$，见 11-12 的 4.8 卡。",
+     "textEn": "The manuscript splits into $9\\sum k^{2}+3\\sum k-2n$, puts it over $2$ and factors out $n$ to reach $n(3n^{2}+6n+1)$ ✓. On the right it also recopies 4.8 from 11-12 ($1\\times4+2\\times7+\\cdots$), writes the same $n(3n^{2}+6n+1)$ and crosses it out — the answer of this question applied to the wrong one. 4.8 correctly gives $n(n+1)^{2}$; see the 11-12 card."
+    }
+   ]
+  },
+  {
+   "no": "2.5c",
+   "date": "2025-11-26",
+   "page": 2,
+   "file": "2025-11-26-p02-2_5.webp",
+   "nq": "notes/q/ch13/2025-11-26-p02-2_5.webp",
+   "topicZh": "$n(n+1)^{2}$ 型通项：三个幂和通分",
+   "topicEn": "General term $n(n+1)^{2}$: three power sums over a common denominator",
+   "zh": "求 $1\\times2^{2}+2\\times3^{2}+3\\times4^{2}+\\cdots+n(n+1)^{2}$ 的值。",
+   "en": "Find the value of $1\\times2^{2}+2\\times3^{2}+3\\times4^{2}+\\cdots+n(n+1)^{2}$.",
+   "hint": "$k(k+1)^{2}=k^{3}+2k^{2}+k$，三项分别求和后统一通分成 $12$，再把括号里的二次式因式分解。",
+   "hintEn": "$k(k+1)^{2}=k^{3}+2k^{2}+k$; sum the three parts, put everything over 12, then factor the quadratic bracket.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$k(k+1)^{2}=k^{3}+2k^{2}+k$。",
+     "textEn": "$k(k+1)^{2}=k^{3}+2k^{2}+k$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_n=\\dfrac{n^{2}(n+1)^{2}}4+2\\cdot\\dfrac{n(n+1)(2n+1)}6+\\dfrac{n(n+1)}2$。",
+     "textEn": "$S_n=\\dfrac{n^{2}(n+1)^{2}}4+2\\cdot\\dfrac{n(n+1)(2n+1)}6+\\dfrac{n(n+1)}2$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "通分成 $12$：$S_n=\\dfrac{3n^{2}(n+1)^{2}+4n(n+1)(2n+1)+6n(n+1)}{12}=\\dfrac{n(n+1)\\big[3n(n+1)+4(2n+1)+6\\big]}{12}$。",
+     "textEn": "Over 12: $S_n=\\dfrac{n(n+1)\\big[3n(n+1)+4(2n+1)+6\\big]}{12}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "括号 $=3n^{2}+3n+8n+4+6=3n^{2}+11n+10=(3n+5)(n+2)$，故 $S_n=\\dfrac{n(n+1)(n+2)(3n+5)}{12}$。",
+     "textEn": "The bracket is $3n^{2}+11n+10=(3n+5)(n+2)$, so $S_n=\\dfrac{n(n+1)(n+2)(3n+5)}{12}$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$n=1$：$1\\times4=4$，公式 $\\frac{1\\cdot2\\cdot3\\cdot8}{12}=4$ ✓；$n=2$：$4+18=22$，公式 $\\frac{2\\cdot3\\cdot4\\cdot11}{12}=22$ ✓。",
+     "textEn": "$n=1$: $4$ vs $\\frac{1\\cdot2\\cdot3\\cdot8}{12}=4$ ✓; $n=2$: $22$ vs $\\frac{2\\cdot3\\cdot4\\cdot11}{12}=22$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写 $\\frac{n(n+1)[3n(n+1)+4(2n+1)+6]}{12}$，再化简成 $\\frac{n(n+1)(3n^{2}+11n+10)}{12}$、$\\frac{n(n+1)(3n+5)(n+2)}{12}$ ✓，与本站一致。",
+     "textEn": "The manuscript writes $\\frac{n(n+1)[3n(n+1)+4(2n+1)+6]}{12}$, simplifies to $\\frac{n(n+1)(3n^{2}+11n+10)}{12}$ and factors as $\\frac{n(n+1)(3n+5)(n+2)}{12}$ ✓ — same as here."
+    }
+   ]
+  },
+  {
+   "no": "2.6d",
+   "date": "2025-11-26",
+   "page": 3,
+   "file": "2025-11-26-p03-2_6.webp",
+   "nq": "notes/q/ch13/2025-11-26-p03-2_6.webp",
+   "topicZh": "裂项相消的最基本模型",
+   "topicEn": "The simplest telescoping model",
+   "zh": "已知 $\\dfrac1{n(n+1)}=\\dfrac1n-\\dfrac1{n+1}$，求 $\\displaystyle\\sum_{k=1}^{n}\\dfrac1{k(k+1)}$。",
+   "en": "Given $\\dfrac1{n(n+1)}=\\dfrac1n-\\dfrac1{n+1}$, find $\\displaystyle\\sum_{k=1}^{n}\\dfrac1{k(k+1)}$.",
+   "hint": "把每一项都拆成 $\\frac1k-\\frac1{k+1}$ 后全部写出来，中间的 $-\\frac1k$ 与 $+\\frac1k$ 两两抵消，只剩头尾。",
+   "hintEn": "Split each term as $\\frac1k-\\frac1{k+1}$ and write them all out: the inner $-\\frac1k$ and $+\\frac1k$ cancel pairwise, leaving only the ends.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac1{k(k+1)}=\\dfrac1k-\\dfrac1{k+1}$，故原式 $=\\left(1-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+1}\\right)$。",
+     "textEn": "$\\dfrac1{k(k+1)}=\\dfrac1k-\\dfrac1{k+1}$, so the sum is $\\left(1-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+1}\\right)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "中间项两两抵消：$=1-\\dfrac1{n+1}=\\dfrac n{n+1}$。",
+     "textEn": "Everything in between cancels: $=1-\\dfrac1{n+1}=\\dfrac n{n+1}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先把 $\\frac1{k(k+1)}$ 拆成 $\\frac1k-\\frac1{k+1}$，再逐项列出 $(1-\\frac12)+(\\frac12-\\frac13)+\\cdots+(\\frac1n-\\frac1{n+1})$，中间全部抵消，得 $1-\\frac1{n+1}=\\frac n{n+1}$ ✓。这是裂项相消的原型，2.6 那题只是把间隔由 1 换成 2。",
+     "textEn": "The manuscript splits $\\frac1{k(k+1)}$ into $\\frac1k-\\frac1{k+1}$, lists $(1-\\frac12)+\\cdots+(\\frac1n-\\frac1{n+1})$, cancels everything and gets $1-\\frac1{n+1}=\\frac n{n+1}$ ✓. This is the prototype; question 2.6 only changes the gap from 1 to 2."
+    }
+   ]
+  },
+  {
+   "no": "2.6c",
+   "date": "2025-11-26",
+   "page": 3,
+   "file": "2025-11-26-p03-2_6.webp",
+   "nq": "notes/q/ch13/2025-11-26-p03-2_6.webp",
+   "topicZh": "间隔为 2 的裂项：首尾各剩两项",
+   "topicEn": "Telescoping with gap 2: two terms survive at each end",
+   "zh": "求 $\\dfrac1{1\\times3}+\\dfrac1{2\\times4}+\\cdots+\\dfrac1{n(n+2)}$ 的值。",
+   "en": "Find the value of $\\dfrac1{1\\times3}+\\dfrac1{2\\times4}+\\cdots+\\dfrac1{n(n+2)}$.",
+   "hint": "先做部分分式 $\\frac1{n(n+2)}=\\frac An+\\frac B{n+2}$（代 $n=0$、$n=-2$ 即得 $A=\\frac12,B=-\\frac12$），再裂项相消；间隔为 2 时首尾各剩两项。",
+   "hintEn": "Decompose $\\frac1{n(n+2)}=\\frac An+\\frac B{n+2}$ (put $n=0$, $n=-2$ to get $A=\\frac12$, $B=-\\frac12$), then telescope. With a gap of 2, two terms survive at each end.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac1{n(n+2)}=\\dfrac12\\left(\\dfrac1n-\\dfrac1{n+2}\\right)$。",
+     "textEn": "$\\dfrac1{n(n+2)}=\\dfrac12\\left(\\dfrac1n-\\dfrac1{n+2}\\right)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_n=\\dfrac12\\left[\\left(1-\\dfrac13\\right)+\\left(\\dfrac12-\\dfrac14\\right)+\\left(\\dfrac13-\\dfrac15\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+2}\\right)\\right]$。",
+     "textEn": "$S_n=\\dfrac12\\left[\\left(1-\\dfrac13\\right)+\\left(\\dfrac12-\\dfrac14\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+2}\\right)\\right]$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "相消后只剩 $1+\\dfrac12-\\dfrac1{n+1}-\\dfrac1{n+2}$，故 $S_n=\\dfrac12\\left(\\dfrac32-\\dfrac1{n+1}-\\dfrac1{n+2}\\right)=\\dfrac34-\\dfrac1{2(n+1)}-\\dfrac1{2(n+2)}$。",
+     "textEn": "After cancelling, $1+\\dfrac12-\\dfrac1{n+1}-\\dfrac1{n+2}$ remains, so $S_n=\\dfrac34-\\dfrac1{2(n+1)}-\\dfrac1{2(n+2)}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "通分：$S_n=\\dfrac{3(n+1)(n+2)-2(n+2)-2(n+1)}{4(n+1)(n+2)}=\\dfrac{3n^{2}+5n}{4(n+1)(n+2)}=\\dfrac{n(3n+5)}{4(n+1)(n+2)}$。",
+     "textEn": "Over a common denominator: $S_n=\\dfrac{3n^{2}+5n}{4(n+1)(n+2)}=\\dfrac{n(3n+5)}{4(n+1)(n+2)}$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$n=1$：$\\frac1{1\\times3}=\\frac13$，公式 $\\frac{1\\cdot8}{4\\cdot2\\cdot3}=\\frac13$ ✓。",
+     "textEn": "$n=1$: $\\frac13$ vs $\\frac{1\\cdot8}{4\\cdot2\\cdot3}=\\frac13$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在右侧用待定系数把 $\\frac1{n(n+2)}$ 拆成 $\\frac12\\left(\\frac1n-\\frac1{n+2}\\right)$ ✓，求和走到 $\\frac34-\\frac12\\left(\\frac1{n+1}+\\frac1{n+2}\\right)$ 也对；但最后一步把 $\\frac34$ 通分成 $\\frac{4n+3}4$ 是错的——$\\frac34$ 不含 $n$，通分后应是 $\\frac{3(n+1)(n+2)}{4(n+1)(n+2)}$。正确结果 $\\frac{n(3n+5)}{4(n+1)(n+2)}$。",
+     "textEn": "The manuscript decomposes $\\frac1{n(n+2)}=\\frac12\\left(\\frac1n-\\frac1{n+2}\\right)$ ✓ and reaches $\\frac34-\\frac12\\left(\\frac1{n+1}+\\frac1{n+2}\\right)$ — correct so far; but the last step turns $\\frac34$ into $\\frac{4n+3}4$, which is wrong because $\\frac34$ carries no $n$. Correct result: $\\frac{n(3n+5)}{4(n+1)(n+2)}$."
+    }
+   ],
+   "files": [
+    "2025-11-26-p04-2_7.webp"
+   ]
+  },
+  {
+   "no": "7",
+   "date": "2025-11-26",
+   "page": 3,
+   "file": "2025-11-26-p03-7_.webp",
+   "nq": "notes/q/ch13/2025-11-26-p03-7_.webp",
+   "topicZh": "三连乘裂项：系数 $\\frac1{18}$ 的由来",
+   "topicEn": "Telescoping triple products: where $\\frac1{18}$ comes from",
+   "zh": "已知 $\\dfrac1{(3n-2)(3n+1)(3n+4)}=\\dfrac1{18(3n-2)}-\\dfrac1{9(3n+1)}+\\dfrac1{18(3n+4)}$。求级数 $\\dfrac1{1\\times4\\times7}+\\dfrac1{4\\times7\\times10}+\\dfrac1{7\\times10\\times13}+\\cdots$ 的首 $n$ 项之和，并求此级数加至无穷项之和。",
+   "en": "Given $\\dfrac1{(3n-2)(3n+1)(3n+4)}=\\dfrac1{18(3n-2)}-\\dfrac1{9(3n+1)}+\\dfrac1{18(3n+4)}$, find the sum of the first $n$ terms of $\\dfrac1{1\\times4\\times7}+\\dfrac1{4\\times7\\times10}+\\cdots$ and the sum to infinity.",
+   "hint": "把 $\\frac1{18}\\left(\\frac1a-\\frac2b+\\frac1c\\right)$ 重组成两组「相邻相减」：$\\left(\\frac1{3k-2}-\\frac1{3k+1}\\right)$ 与 $\\left(\\frac1{3k+4}-\\frac1{3k+1}\\right)$，两组各自望远镜。",
+   "hintEn": "Regroup $\\frac1{18}\\left(\\frac1a-\\frac2b+\\frac1c\\right)$ into two telescoping pieces, $\\left(\\frac1{3k-2}-\\frac1{3k+1}\\right)$ and $\\left(\\frac1{3k+4}-\\frac1{3k+1}\\right)$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "每项 $=\\dfrac1{18}\\left[\\left(\\dfrac1{3k-2}-\\dfrac1{3k+1}\\right)+\\left(\\dfrac1{3k+4}-\\dfrac1{3k+1}\\right)\\right]$。",
+     "textEn": "Each term equals $\\dfrac1{18}\\left[\\left(\\dfrac1{3k-2}-\\dfrac1{3k+1}\\right)+\\left(\\dfrac1{3k+4}-\\dfrac1{3k+1}\\right)\\right]$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "第一串望远镜：$\\sum_{k=1}^{n}\\left(\\dfrac1{3k-2}-\\dfrac1{3k+1}\\right)=1-\\dfrac1{3n+1}$。",
+     "textEn": "First chain: $\\sum_{k=1}^{n}\\left(\\dfrac1{3k-2}-\\dfrac1{3k+1}\\right)=1-\\dfrac1{3n+1}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "第二串：$\\sum_{k=1}^{n}\\left(\\dfrac1{3k+4}-\\dfrac1{3k+1}\\right)=\\dfrac1{3n+4}-\\dfrac14$。",
+     "textEn": "Second chain: $\\sum_{k=1}^{n}\\left(\\dfrac1{3k+4}-\\dfrac1{3k+1}\\right)=\\dfrac1{3n+4}-\\dfrac14$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "相加：$S_n=\\dfrac1{18}\\left[\\dfrac34+\\dfrac1{3n+4}-\\dfrac1{3n+1}\\right]=\\dfrac1{18}\\left[\\dfrac34-\\dfrac3{(3n+1)(3n+4)}\\right]=\\dfrac1{24}-\\dfrac1{6(3n+1)(3n+4)}$。",
+     "textEn": "Adding: $S_n=\\dfrac1{18}\\left[\\dfrac34+\\dfrac1{3n+4}-\\dfrac1{3n+1}\\right]=\\dfrac1{24}-\\dfrac1{6(3n+1)(3n+4)}$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "$n\\to\\infty$ 时 $\\dfrac1{(3n+1)(3n+4)}\\to0$，故 $S_\\infty=\\dfrac1{24}$。",
+     "textEn": "As $n\\to\\infty$ the last fraction vanishes, so $S_\\infty=\\dfrac1{24}$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$n=1$：首项 $\\frac1{28}$；公式 $\\frac1{24}-\\frac1{6\\cdot4\\cdot7}=\\frac1{24}-\\frac1{168}=\\frac6{168}=\\frac1{28}$ ✓。",
+     "textEn": "$n=1$: the term is $\\frac1{28}$; the formula gives $\\frac1{24}-\\frac1{168}=\\frac1{28}$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿逐项展开后，把相邻括号拼成两组望远镜，得 $\\frac1{18}\\left[\\frac34+\\frac1{3n+4}-\\frac1{3n+1}\\right]$，再合并成 $\\frac1{24}-\\frac1{6(3n+1)(3n+4)}$；页边另写了「$n\\to\\infty$，$\\frac1n\\to0$」的说明，末行 $=\\frac1{18}\\left(\\frac34+0-0\\right)=\\frac1{24}$ ✓。系数 $\\frac1{18},-\\frac1{9},\\frac1{18}$ 的来历：间隔 3 时分子 $bc-2ac+ab=2\\cdot3^{2}=18$。",
+     "textEn": "The manuscript expands each term, groups neighbours into two telescoping chains, gets $\\frac1{18}\\left[\\frac34+\\frac1{3n+4}-\\frac1{3n+1}\\right]$, simplifies to $\\frac1{24}-\\frac1{6(3n+1)(3n+4)}$, notes $n\\to\\infty\\Rightarrow\\frac1n\\to0$ and finishes with $\\frac1{18}\\left(\\frac34\\right)=\\frac1{24}$ ✓. The coefficients come from $bc-2ac+ab=2\\cdot3^{2}=18$ for a gap of 3."
+    }
+   ]
+  },
+  {
+   "no": "35",
+   "date": "2025-11-26",
+   "page": 4,
+   "file": "2025-11-26-p04-2_7.webp",
+   "nq": "notes/q/ch13/2025-11-26-p04-2_7.webp",
+   "topicZh": "间隔为 5 的三连乘：无穷和为 $\\frac1{60}$",
+   "topicEn": "Triple products with gap 5: infinite sum $\\frac1{60}$",
+   "zh": "已知 $\\dfrac1{(5n-4)(5n+1)(5n+6)}=\\dfrac1{50(5n-4)}-\\dfrac1{25(5n+1)}+\\dfrac1{50(5n+6)}$。求无穷级数 $\\dfrac1{1\\times6\\times11}+\\dfrac1{6\\times11\\times16}+\\dfrac1{11\\times16\\times21}+\\cdots$ 之和。",
+   "en": "Given $\\dfrac1{(5n-4)(5n+1)(5n+6)}=\\dfrac1{50(5n-4)}-\\dfrac1{25(5n+1)}+\\dfrac1{50(5n+6)}$, find the sum to infinity of $\\dfrac1{1\\times6\\times11}+\\dfrac1{6\\times11\\times16}+\\cdots$",
+   "hint": "与 7 题同结构，只是间隔由 3 变 5；也可以直接写成 $\\frac1{10}\\left[\\frac1{(5k-4)(5k+1)}-\\frac1{(5k+1)(5k+6)}\\right]$，望远镜后让尾部趋于 0。",
+   "hintEn": "Same structure as question 7 with gap 5 instead of 3; equivalently write $\\frac1{10}\\left[\\frac1{(5k-4)(5k+1)}-\\frac1{(5k+1)(5k+6)}\\right]$ and let the tail vanish.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "三连乘的裂项：$\\dfrac1{(5k-4)(5k+1)(5k+6)}=\\dfrac1{10}\\left[\\dfrac1{(5k-4)(5k+1)}-\\dfrac1{(5k+1)(5k+6)}\\right]$（两项之差的分母差恰为 $10$）。",
+     "textEn": "$\\dfrac1{(5k-4)(5k+1)(5k+6)}=\\dfrac1{10}\\left[\\dfrac1{(5k-4)(5k+1)}-\\dfrac1{(5k+1)(5k+6)}\\right]$, since the two products differ by $10$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "望远镜：$S_n=\\dfrac1{10}\\left[\\dfrac1{1\\times6}-\\dfrac1{(5n+1)(5n+6)}\\right]$。",
+     "textEn": "Telescoping: $S_n=\\dfrac1{10}\\left[\\dfrac1{1\\cdot6}-\\dfrac1{(5n+1)(5n+6)}\\right]$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$n\\to\\infty$ 时尾部 $\\to0$，故 $S_\\infty=\\dfrac1{10}\\times\\dfrac16=\\dfrac1{60}$。",
+     "textEn": "As $n\\to\\infty$ the tail vanishes, so $S_\\infty=\\dfrac1{10}\\times\\dfrac16=\\dfrac1{60}$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "首项 $\\frac1{1\\cdot6\\cdot11}=\\frac1{66}$，比 $\\frac1{60}$ 小 $\\frac1{660}$，正好是省略的余项尺度。",
+     "textEn": "The first term is $\\frac1{66}$, which is $\\frac1{660}$ below $\\frac1{60}$ — the size of the discarded tail."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在答案框直接写 $\\frac1{60}$ ✓，与本站一致。用题给的三项分式也可以：$\\frac1{50}\\left(\\frac1a-\\frac2b+\\frac1c\\right)$ 重组成两组望远镜，结果相同；分母 $50,25,50$ 来自 $2\\cdot5^{2}=50$。",
+     "textEn": "The manuscript's answer box reads $\\frac1{60}$ ✓, matching. The given decomposition $\\frac1{50}\\left(\\frac1a-\\frac2b+\\frac1c\\right)$ regroups into the same two chains; the denominators $50,25,50$ come from $2\\cdot5^{2}=50$."
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "date": "2025-11-26",
+   "page": 4,
+   "file": "2025-11-26-p04-2_8.webp",
+   "nq": "notes/q/ch13/2025-11-26-p04-2_8.webp",
+   "topicZh": "根式分母有理化后望远镜",
+   "topicEn": "Rationalise the radicals, then telescope",
+   "zh": "求级数 $\\dfrac1{\\sqrt1+\\sqrt3}+\\dfrac1{\\sqrt3+\\sqrt5}+\\dfrac1{\\sqrt5+\\sqrt7}+\\cdots+\\dfrac1{\\sqrt{19}+\\sqrt{21}}$ 之和。",
+   "en": "Find the sum of $\\dfrac1{\\sqrt1+\\sqrt3}+\\dfrac1{\\sqrt3+\\sqrt5}+\\dfrac1{\\sqrt5+\\sqrt7}+\\cdots+\\dfrac1{\\sqrt{19}+\\sqrt{21}}$.",
+   "hint": "每项有理化：$\\frac1{\\sqrt a+\\sqrt b}=\\frac{\\sqrt b-\\sqrt a}{b-a}$，这里 $b-a=2$ 恒定；相邻项首尾相消。先数清末项是第几项。",
+   "hintEn": "Rationalise each term: $\\frac1{\\sqrt a+\\sqrt b}=\\frac{\\sqrt b-\\sqrt a}{b-a}$ with constant $b-a=2$. Neighbouring terms cancel. First count how many terms there are.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac1{\\sqrt{2k-1}+\\sqrt{2k+1}}=\\dfrac{\\sqrt{2k+1}-\\sqrt{2k-1}}2$；末项 $\\sqrt{19}+\\sqrt{21}$ 对应 $k=10$，共 10 项。",
+     "textEn": "$\\dfrac1{\\sqrt{2k-1}+\\sqrt{2k+1}}=\\dfrac{\\sqrt{2k+1}-\\sqrt{2k-1}}2$; the last term corresponds to $k=10$, so there are 10 terms."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S=\\dfrac12\\left[(\\sqrt3-1)+(\\sqrt5-\\sqrt3)+(\\sqrt7-\\sqrt5)+\\cdots+(\\sqrt{21}-\\sqrt{19})\\right]$。",
+     "textEn": "$S=\\dfrac12\\left[(\\sqrt3-1)+(\\sqrt5-\\sqrt3)+\\cdots+(\\sqrt{21}-\\sqrt{19})\\right]$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "中间全部抵消：$S=\\dfrac12(\\sqrt{21}-1)\\approx\\dfrac{4.5826-1}2=1.7913$。",
+     "textEn": "All inner terms cancel: $S=\\dfrac12(\\sqrt{21}-1)\\approx1.7913$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把每项写成 $-\\frac12(\\sqrt n-\\sqrt{n+2})$（等价于 $\\frac{\\sqrt{n+2}-\\sqrt n}2$）后逐项列出，但列的时候混进了偶数组的项（$\\frac1{\\sqrt2+\\sqrt4}$、$\\frac1{\\sqrt4+\\sqrt6}$ 一类），该消的没有全消；最后一行又把 $\\sqrt{20}$、$\\sqrt{21}$ 当成整数合并，得到 $-\\frac12(\\sqrt2-2\\sqrt{20}-10)$，这个结果不成立。按题面只有奇数组 10 项，正确答案 $\\frac{\\sqrt{21}-1}2$。",
+     "textEn": "The manuscript writes each term as $-\\frac12(\\sqrt n-\\sqrt{n+2})$ and lists them, but mixes in even-group terms ($\\frac1{\\sqrt2+\\sqrt4}$, $\\frac1{\\sqrt4+\\sqrt6}$, …), so the cancellation is incomplete; its last line then treats $\\sqrt{20}$, $\\sqrt{21}$ as integers and ends with $-\\frac12(\\sqrt2-2\\sqrt{20}-10)$, which is not valid. With only the odd group (10 terms) the sum is $\\frac{\\sqrt{21}-1}2$."
+    }
+   ]
+  },
+  {
+   "no": "22",
+   "date": "2025-11-26",
+   "page": 4,
+   "file": "2025-11-26-p04-2_8.webp",
+   "nq": "notes/q/ch13/2025-11-26-p04-2_8.webp",
+   "topicZh": "分母有理化的望远镜：结果 $\\sqrt{n+1}$",
+   "topicEn": "A rationalised telescoping: the sum is $\\sqrt{n+1}$",
+   "zh": "将 $\\dfrac1{\\sqrt{n+1}+\\sqrt n}$ 的分母有理化；据此化简 $\\dfrac11+\\dfrac1{\\sqrt2+1}+\\dfrac1{\\sqrt3+\\sqrt2}+\\cdots+\\dfrac1{\\sqrt{n+1}+\\sqrt n}$。",
+   "en": "Rationalise the denominator of $\\dfrac1{\\sqrt{n+1}+\\sqrt n}$ and use it to simplify $\\dfrac11+\\dfrac1{\\sqrt2+1}+\\dfrac1{\\sqrt3+\\sqrt2}+\\cdots+\\dfrac1{\\sqrt{n+1}+\\sqrt n}$.",
+   "hint": "乘共轭 $\\sqrt{n+1}-\\sqrt n$，分母变成 $(n+1)-n=1$；整串于是化为 $\\sqrt{k+1}-\\sqrt k$ 的望远镜和。",
+   "hintEn": "Multiply by the conjugate $\\sqrt{n+1}-\\sqrt n$; the denominator becomes $(n+1)-n=1$ and the chain turns into $\\sqrt{k+1}-\\sqrt k$, which telescopes.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac1{\\sqrt{n+1}+\\sqrt n}\\cdot\\dfrac{\\sqrt{n+1}-\\sqrt n}{\\sqrt{n+1}-\\sqrt n}=\\dfrac{\\sqrt{n+1}-\\sqrt n}{(n+1)-n}=\\sqrt{n+1}-\\sqrt n$。",
+     "textEn": "$\\dfrac1{\\sqrt{n+1}+\\sqrt n}=\\dfrac{\\sqrt{n+1}-\\sqrt n}{(n+1)-n}=\\sqrt{n+1}-\\sqrt n$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "原式 $=(1-0)+(\\sqrt2-1)+(\\sqrt3-\\sqrt2)+\\cdots+(\\sqrt{n+1}-\\sqrt n)=\\sqrt{n+1}$。",
+     "textEn": "The sum $=(1-0)+(\\sqrt2-1)+\\cdots+(\\sqrt{n+1}-\\sqrt n)=\\sqrt{n+1}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿只写到「分子分母同乘 $\\sqrt{n+1}-\\sqrt n$，分母得 $(n+1)-n$」这一步，后续被切图裁掉；补完为 $\\sqrt{n+1}-\\sqrt n$，累加得 $\\sqrt{n+1}$。注意首项 $\\frac11$ 相当于 $\\frac1{\\sqrt1+\\sqrt0}=1$，正是望远镜的起点。",
+     "textEn": "The manuscript stops at “multiply by $\\sqrt{n+1}-\\sqrt n$, the denominator becomes $(n+1)-n$”, the rest cut off; completing gives $\\sqrt{n+1}-\\sqrt n$ and a total of $\\sqrt{n+1}$. The leading $\\frac11$ plays the role of $\\frac1{\\sqrt1+\\sqrt0}$, the start of the chain."
+    }
+   ]
+  },
+  {
+   "no": "2.7c",
+   "date": "2025-11-26",
+   "page": 5,
+   "file": "2025-11-26-p05-2_9.webp",
+   "nq": "notes/q/ch13/2025-11-26-p05-2_9.webp",
+   "topicZh": "等差乘等比：错位相减",
+   "topicEn": "A.P. times G.P.: subtract the shifted sum",
+   "zh": "求级数 $\\dfrac12+\\dfrac34+\\dfrac58+\\dfrac7{16}+\\cdots+\\dfrac{2n-1}{2^{n}}$ 的和。",
+   "en": "Find the sum of the series $\\dfrac12+\\dfrac34+\\dfrac58+\\dfrac7{16}+\\cdots+\\dfrac{2n-1}{2^{n}}$.",
+   "hint": "通项是「等差 $\\times$ 等比」，用错位相减：写出 $S_n$，再写 $\\frac12S_n$ 并整体后移一项，两式相减后中间变成等比级数。",
+   "hintEn": "The general term is A.P. times G.P.; use the shifted subtraction: write $S_n$ and $\\frac12S_n$ one place over, subtract, and the middle becomes a G.P.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_n=\\dfrac1{2^{1}}+\\dfrac3{2^{2}}+\\dfrac5{2^{3}}+\\cdots+\\dfrac{2n-1}{2^{n}}$。",
+     "textEn": "$S_n=\\dfrac1{2^{1}}+\\dfrac3{2^{2}}+\\dfrac5{2^{3}}+\\cdots+\\dfrac{2n-1}{2^{n}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "两边乘 $\\dfrac12$：$\\dfrac12S_n=\\dfrac1{2^{2}}+\\dfrac3{2^{3}}+\\cdots+\\dfrac{2n-3}{2^{n}}+\\dfrac{2n-1}{2^{n+1}}$。",
+     "textEn": "Multiply by $\\dfrac12$: $\\dfrac12S_n=\\dfrac1{2^{2}}+\\dfrac3{2^{3}}+\\cdots+\\dfrac{2n-3}{2^{n}}+\\dfrac{2n-1}{2^{n+1}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "相减：$\\dfrac12S_n=\\dfrac12+\\dfrac2{2^{2}}+\\dfrac2{2^{3}}+\\cdots+\\dfrac2{2^{n}}-\\dfrac{2n-1}{2^{n+1}}$。",
+     "textEn": "Subtracting: $\\dfrac12S_n=\\dfrac12+\\dfrac2{2^{2}}+\\dfrac2{2^{3}}+\\cdots+\\dfrac2{2^{n}}-\\dfrac{2n-1}{2^{n+1}}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "中间等比：$\\dfrac2{2^{2}}+\\cdots+\\dfrac2{2^{n}}=2\\cdot\\dfrac{\\frac14\\left(1-\\left(\\frac12\\right)^{n-1}\\right)}{1-\\frac12}=1-\\dfrac1{2^{n-1}}$。",
+     "textEn": "Middle G.P.: $\\dfrac2{2^{2}}+\\cdots+\\dfrac2{2^{n}}=2\\cdot\\dfrac{\\frac14\\left(1-\\left(\\frac12\\right)^{n-1}\\right)}{\\frac12}=1-\\dfrac1{2^{n-1}}$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "$\\dfrac12S_n=\\dfrac12+1-\\dfrac1{2^{n-1}}-\\dfrac{2n-1}{2^{n+1}}=\\dfrac32-\\dfrac{4}{2^{n+1}}-\\dfrac{2n-1}{2^{n+1}}=\\dfrac32-\\dfrac{2n+3}{2^{n+1}}$，故 $S_n=3-\\dfrac{2n+3}{2^{n}}$。",
+     "textEn": "$\\dfrac12S_n=\\dfrac32-\\dfrac{4}{2^{n+1}}-\\dfrac{2n-1}{2^{n+1}}=\\dfrac32-\\dfrac{2n+3}{2^{n+1}}$, hence $S_n=3-\\dfrac{2n+3}{2^{n}}$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "验算",
+     "text": "$n=1$：$3-\\frac52=\\frac12$ ✓；$n=2$：$3-\\frac74=\\frac54=\\frac12+\\frac34$ ✓。",
+     "textEn": "$n=1$: $3-\\frac52=\\frac12$ ✓; $n=2$: $3-\\frac74=\\frac54$ ✓."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "通项可以拆成两项之差：$\\dfrac{2k-1}{2^{k}}=\\dfrac{2k+1}{2^{k-1}}-\\dfrac{2k+3}{2^{k}}$（右边通分即 $\\frac{2(2k+1)-(2k+3)}{2^{k}}=\\frac{2k-1}{2^{k}}$）。于是直接望远镜：$S_n=\\dfrac{3}{2^{0}}-\\dfrac{2n+3}{2^{n}}=3-\\dfrac{2n+3}{2^{n}}$，一步到位，不必写 $\\frac12S_n$。",
+     "textEn": "The general term splits as a difference: $\\dfrac{2k-1}{2^{k}}=\\dfrac{2k+1}{2^{k-1}}-\\dfrac{2k+3}{2^{k}}$ (the right side over a common denominator is $\\frac{2k-1}{2^{k}}$). Then $S_n=\\dfrac{3}{2^{0}}-\\dfrac{2n+3}{2^{n}}=3-\\dfrac{2n+3}{2^{n}}$ directly — no need for $\\frac12S_n$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿页边先演示了「A.P.×G.P. 混合」的通法（拿 $1\\times2+2\\times4+3\\times8+\\cdots+n\\cdot2^{n}$ 做示范，标 $r=2$、错位相减），再用同样手法算本题：列 ① $S$、② $2S$，②−① 后中间成等比，最后 $=3-\\frac{4+2n-1}{2^{n}}=3-\\frac{2n+3}{2^{n}}$ ✓。页边那道 $\\sum k2^{k}$ 是通法示范，不属于本题。",
+     "textEn": "The margin first demonstrates the general A.P.×G.P. method on $1\\times2+2\\times4+3\\times8+\\cdots+n2^{n}$ (labelled $r=2$), then applies it to this question: ① $S$, ② $2S$, ②−① leaves a G.P., ending at $=3-\\frac{2n+3}{2^{n}}$ ✓. That $\\sum k2^{k}$ is a demonstration, not part of the question."
+    }
+   ],
+   "files": [
+    "2025-11-26-p05-3_0.webp"
+   ]
+  }
  ]
 }
