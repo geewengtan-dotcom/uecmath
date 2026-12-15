@@ -1178,20 +1178,20 @@
     {
      "label": "代 x = 1",
      "labelEn": "Put x = 1",
-     "text": "$f'(1)=4+6+2a-b=0\\Rightarrow2a-b=-10$ … ①",
-     "textEn": "$f'(1)=4+6+2a-b=0$ gives $2a-b=-10$ … ①"
+     "text": "$f'(1)=4+6+2a-b=0\\Rightarrow2a-b=-10$ … (1)",
+     "textEn": "$f'(1)=4+6+2a-b=0$ gives $2a-b=-10$ … (1)"
     },
     {
      "label": "代 x = -2",
      "labelEn": "Put x = -2",
-     "text": "$f'(-2)=-32+24-4a-b=0\\Rightarrow-4a-b=8$ … ②",
-     "textEn": "$f'(-2)=-32+24-4a-b=0$ gives $-4a-b=8$ … ②"
+     "text": "$f'(-2)=-32+24-4a-b=0\\Rightarrow-4a-b=8$ … (2)",
+     "textEn": "$f'(-2)=-32+24-4a-b=0$ gives $-4a-b=8$ … (2)"
     },
     {
      "label": "联立",
      "labelEn": "Solve the system",
-     "text": "①$-$②：$6a=-18\\Rightarrow a=-3$；代回 ①：$-6-b=-10\\Rightarrow b=4$。",
-     "textEn": "①$-$② gives $6a=-18$, so $a=-3$; back in ①, $-6-b=-10$ gives $b=4$."
+     "text": "(1)$-$(2)：$6a=-18\\Rightarrow a=-3$；代回 (1)：$-6-b=-10\\Rightarrow b=4$。",
+     "textEn": "(1)$-$(2) gives $6a=-18$, so $a=-3$; back in (1), $-6-b=-10$ gives $b=4$."
     },
     {
      "label": "答案",
