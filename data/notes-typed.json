@@ -20554,5 +20554,472 @@
     }
    ]
   }
+ ],
+ "12": [
+  {
+   "no": "1.1",
+   "date": "2025-09-03",
+   "page": 1,
+   "file": "2025-09-03-p01-1_1.webp",
+   "nq": "notes/q/ch12/2025-09-03-p01-1_1.webp",
+   "topicZh": "指数运算律：同底相加，系数相乘",
+   "topicEn": "Index laws: add exponents on one base, multiply the coefficients",
+   "zh": "(a) 化简 $5a^{-2}b^{-3}\\div5^{-1}a^{2}b^{3}\\times5^{-2}ab^{4}c$；<br>(b) 化简 $4x^{\\frac14}\\left(-3x^{\\frac14}y^{-\\frac13}\\right)\\div\\left(-6x^{-\\frac12}y^{\\frac23}\\right)$；<br>(c) 化简 $\\dfrac{\\sqrt[4]{4}\\cdot\\sqrt8\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}}{\\sqrt[3]{\\sqrt2}}$；<br>(d) 化简 $\\sqrt[3]{a}\\cdot\\sqrt{\\sqrt[3]{a}}\\cdot\\sqrt[4]{a\\sqrt[3]{a}}\\cdot\\sqrt[3]{a^{2}\\sqrt a}$。",
+   "en": "(a) Simplify $5a^{-2}b^{-3}\\div5^{-1}a^{2}b^{3}\\times5^{-2}ab^{4}c$;<br>(b) simplify $4x^{\\frac14}\\left(-3x^{\\frac14}y^{-\\frac13}\\right)\\div\\left(-6x^{-\\frac12}y^{\\frac23}\\right)$;<br>(c) simplify $\\dfrac{\\sqrt[4]{4}\\cdot\\sqrt8\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}}{\\sqrt[3]{\\sqrt2}}$;<br>(d) simplify $\\sqrt[3]{a}\\cdot\\sqrt{\\sqrt[3]{a}}\\cdot\\sqrt[4]{a\\sqrt[3]{a}}\\cdot\\sqrt[3]{a^{2}\\sqrt a}$.",
+   "hint": "三条口诀够用：同底相乘指数相加、相除指数相减；系数与系数单独算。(b) 先把除法翻成乘倒数，一次把 $x$、$y$ 的指数各算清。(c)(d) 全部化成 2 的幂或 $a$ 的分数幂再合并。",
+   "hintEn": "Three rules suffice: same base multiplied adds exponents, divided subtracts; coefficients are handled separately. For (b) turn the division into a reciprocal product and settle the $x$ and $y$ exponents at once. For (c) and (d) convert everything to powers of 2 or fractional powers of $a$.",
+   "sol": [
+    {
+     "label": "(a)①",
+     "labelEn": "(a)1",
+     "text": "系数：$5\\div\\dfrac15\\times\\dfrac1{25}=5\\times5\\times\\dfrac1{25}=1$。",
+     "textEn": "Coefficients: $5\\div\\dfrac15\\times\\dfrac1{25}=1$."
+    },
+    {
+     "label": "(a)②",
+     "labelEn": "(a)2",
+     "text": "$a$ 的指数 $-2-2+1=-3$；$b$ 的指数 $-3-3+4=-2$。故原式 $=a^{-3}b^{-2}c=\\dfrac{c}{a^{3}b^{2}}$。",
+     "textEn": "Exponent of $a$: $-2-2+1=-3$; of $b$: $-3-3+4=-2$. So the expression is $a^{-3}b^{-2}c=\\dfrac{c}{a^{3}b^{2}}$."
+    },
+    {
+     "label": "(b)①",
+     "labelEn": "(b)1",
+     "text": "系数 $\\dfrac{4\\times(-3)}{-6}=2$；$x$ 的指数 $\\dfrac14+\\dfrac14-\\left(-\\dfrac12\\right)=1$；$y$ 的指数 $-\\dfrac13-\\dfrac23=-1$。",
+     "textEn": "Coefficient $\\dfrac{4\\times(-3)}{-6}=2$; exponent of $x$: $\\dfrac14+\\dfrac14+\\dfrac12=1$; of $y$: $-\\dfrac13-\\dfrac23=-1$."
+    },
+    {
+     "label": "(b)②",
+     "labelEn": "(b)2",
+     "text": "故原式 $=2xy^{-1}=\\dfrac{2x}{y}$。",
+     "textEn": "Hence the expression is $2xy^{-1}=\\dfrac{2x}{y}$."
+    },
+    {
+     "label": "(c)①",
+     "labelEn": "(c)1",
+     "text": "全部化成 2 的幂：$\\sqrt[4]{4}=2^{\\frac12}$，$\\sqrt8=2^{\\frac32}$，$\\sqrt[3]{\\sqrt[4]{4}}=\\left(2^{\\frac12}\\right)^{\\frac13}=2^{\\frac16}$，故 $\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}=2^{\\frac13}$；分母 $\\sqrt[3]{\\sqrt2}=2^{\\frac16}$。",
+     "textEn": "Convert to powers of 2: $\\sqrt[4]{4}=2^{\\frac12}$, $\\sqrt8=2^{\\frac32}$, $\\sqrt[3]{\\sqrt[4]{4}}=2^{\\frac16}$ so $\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}=2^{\\frac13}$; the denominator is $\\sqrt[3]{\\sqrt2}=2^{\\frac16}$."
+    },
+    {
+     "label": "(c)②",
+     "labelEn": "(c)2",
+     "text": "指数合并：$\\dfrac12+\\dfrac32+\\dfrac13-\\dfrac16=\\dfrac{13}{6}$，故原式 $=2^{\\frac{13}{6}}=4\\sqrt[6]{2}\\approx4.49$。",
+     "textEn": "Add the exponents: $\\dfrac12+\\dfrac32+\\dfrac13-\\dfrac16=\\dfrac{13}{6}$, so the expression is $2^{\\frac{13}{6}}=4\\sqrt[6]{2}\\approx4.49$."
+    },
+    {
+     "label": "(c)备注",
+     "labelEn": "(c)Note",
+     "text": "原稿这一题得 $4$：图上中间一行把第三因子记成 $2^{\\frac16}$（没有平方），于是指数和为 $2$。若题面确实是 $\\left(\\sqrt[3]{\\sqrt[4]{4}}\\right)^{2}$，就应是 $2^{\\frac{13}{6}}$；两者只差一个 $2^{\\frac16}$ 因子，属于「平方是否漏算」，不是方法错。",
+     "textEn": "The scan answers 4: its middle line records the third factor as $2^{\\frac16}$ without squaring, making the total exponent 2. If the printed question really has the square, the answer is $2^{\\frac{13}{6}}$; the two differ by exactly one factor $2^{\\frac16}$ — a dropped square, not a wrong method."
+    },
+    {
+     "label": "(d)①",
+     "labelEn": "(d)1",
+     "text": "逐项化成分数幂：$\\sqrt[3]{a}=a^{\\frac13}$，$\\sqrt{\\sqrt[3]{a}}=a^{\\frac16}$，$\\sqrt[4]{a\\sqrt[3]{a}}=\\left(a^{\\frac43}\\right)^{\\frac14}=a^{\\frac13}$，$\\sqrt[3]{a^{2}\\sqrt a}=\\left(a^{\\frac52}\\right)^{\\frac13}=a^{\\frac56}$。",
+     "textEn": "Term by term: $\\sqrt[3]{a}=a^{\\frac13}$, $\\sqrt{\\sqrt[3]{a}}=a^{\\frac16}$, $\\sqrt[4]{a\\sqrt[3]{a}}=a^{\\frac13}$, $\\sqrt[3]{a^{2}\\sqrt a}=a^{\\frac56}$."
+    },
+    {
+     "label": "(d)②",
+     "labelEn": "(d)2",
+     "text": "指数相加：$\\dfrac13+\\dfrac16+\\dfrac13+\\dfrac56=\\dfrac{10}{6}=\\dfrac53$，故原式 $=a^{\\frac53}$。",
+     "textEn": "Adding: $\\dfrac13+\\dfrac16+\\dfrac13+\\dfrac56=\\dfrac{10}{6}=\\dfrac53$, so the expression is $a^{\\frac53}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿同页抄了一张幂律速查表，值得记：$a^{m}a^{n}=a^{m+n}$、$\\left(a^{m}\\right)^{n}=a^{mn}$、$\\dfrac{1}{a^{n}}=a^{-n}$、$\\sqrt[n]{a^{m}}=a^{\\frac{m}{n}}$；还特意写了 $a^{2}+a^{3}\\ne a^{5}$ 作反例——加法不并指数，这是最常错的一条。",
+     "textEn": "The same page has a quick-reference table: $a^{m}a^{n}=a^{m+n}$, $\\left(a^{m}\\right)^{n}=a^{mn}$, $\\dfrac{1}{a^{n}}=a^{-n}$, $\\sqrt[n]{a^{m}}=a^{\\frac{m}{n}}$, plus the counterexample $a^{2}+a^{3}\\ne a^{5}$ — addition never merges exponents."
+    }
+   ]
+  },
+  {
+   "no": "1.2",
+   "date": "2025-09-03",
+   "page": 4,
+   "file": "2025-09-03-p04-1_2.webp",
+   "nq": "notes/q/ch12/2025-09-03-p04-1_2.webp",
+   "topicZh": "立方和公式造 $a^{3x}$",
+   "topicEn": "Use the sum of cubes to build $a^{3x}$",
+   "zh": "已知 $a^{2x}=\\sqrt2+1$，求 $\\dfrac{a^{3x}+a^{-3x}}{a^{x}+a^{-x}}$ 的值。",
+   "en": "Given $a^{2x}=\\sqrt2+1$, find $\\dfrac{a^{3x}+a^{-3x}}{a^{x}+a^{-x}}$.",
+   "hint": "把 $a^{3x}$ 看成 $\\left(a^{x}\\right)^{3}$、$a^{-3x}$ 看成 $\\left(a^{-x}\\right)^{3}$，用立方和 $x^{3}+y^{3}=(x+y)\\left(x^{2}-xy+y^{2}\\right)$，分母正好是 $x+y$，直接约掉。",
+   "hintEn": "Read $a^{3x}$ as $\\left(a^{x}\\right)^{3}$ and $a^{-3x}$ as $\\left(a^{-x}\\right)^{3}$, then use $x^{3}+y^{3}=(x+y)\\left(x^{2}-xy+y^{2}\\right)$ — the denominator is exactly $x+y$, so it cancels.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\dfrac{a^{3x}+a^{-3x}}{a^{x}+a^{-x}}=\\dfrac{\\left(a^{x}+a^{-x}\\right)\\left(a^{2x}-1+a^{-2x}\\right)}{a^{x}+a^{-x}}=a^{2x}-1+a^{-2x}$。",
+     "textEn": "$\\dfrac{a^{3x}+a^{-3x}}{a^{x}+a^{-x}}=\\dfrac{\\left(a^{x}+a^{-x}\\right)\\left(a^{2x}-1+a^{-2x}\\right)}{a^{x}+a^{-x}}=a^{2x}-1+a^{-2x}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$a^{2x}=\\sqrt2+1$，故 $a^{-2x}=\\dfrac{1}{\\sqrt2+1}=\\sqrt2-1$（分母有理化）。",
+     "textEn": "With $a^{2x}=\\sqrt2+1$ we get $a^{-2x}=\\dfrac{1}{\\sqrt2+1}=\\sqrt2-1$ after rationalising."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "原式 $=\\left(\\sqrt2+1\\right)-1+\\left(\\sqrt2-1\\right)=2\\sqrt2-1$。",
+     "textEn": "The expression is $\\left(\\sqrt2+1\\right)-1+\\left(\\sqrt2-1\\right)=2\\sqrt2-1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $a^{-2x}$ 用 $\\dfrac{\\sqrt2-1}{\\left(\\sqrt2+1\\right)\\left(\\sqrt2-1\\right)}=\\sqrt2-1$ 显式写出了有理化，比直接记结论稳。另外 $a^{2x}a^{-2x}=a^{0}=1$、$a^{x}a^{-x}=1$ 两式在右上角专门标了，是这类题的通用起点。",
+     "textEn": "The scan rationalises $a^{-2x}$ explicitly as $\\dfrac{\\sqrt2-1}{\\left(\\sqrt2+1\\right)\\left(\\sqrt2-1\\right)}=\\sqrt2-1$, safer than quoting the result. It also notes $a^{2x}a^{-2x}=1$ and $a^{x}a^{-x}=1$ in the corner — the usual starting point for this family."
+    }
+   ]
+  },
+  {
+   "no": "1.3",
+   "date": "2025-09-03",
+   "page": 4,
+   "file": "2025-09-03-p04-1_3.webp",
+   "nq": "notes/q/ch12/2025-09-03-p04-1_3.webp",
+   "topicZh": "换底 + 拆真数：$54=3^{2}\\times6$",
+   "topicEn": "Change of base, then split the argument as $54=3^{2}\\times6$",
+   "zh": "若 $\\log_{5}3=a$，$\\log_{5}6=b$，证明 $\\log_{25}54=a+\\dfrac12b$。",
+   "en": "If $\\log_{5}3=a$ and $\\log_{5}6=b$, prove that $\\log_{25}54=a+\\dfrac12b$.",
+   "hint": "底数 $25=5^{2}$ 先换底到 5；真数别拆成 $27\\times2$，拆成 $54=3^{2}\\times6$ 更省——$3$ 和 $6$ 正好是已知的两条。",
+   "hintEn": "The base $25=5^{2}$ should be changed to base 5 first. Do not split 54 as $27\\times2$; split it as $54=3^{2}\\times6$, which uses exactly the two given logs.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{25}54=\\dfrac{\\log_{5}54}{\\log_{5}25}=\\dfrac{\\log_{5}54}{2}$。",
+     "textEn": "$\\log_{25}54=\\dfrac{\\log_{5}54}{\\log_{5}25}=\\dfrac{\\log_{5}54}{2}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "拆真数：$54=3^{2}\\times6$，故 $\\log_{5}54=2\\log_{5}3+\\log_{5}6=2a+b$。",
+     "textEn": "Split the argument: $54=3^{2}\\times6$, so $\\log_{5}54=2\\log_{5}3+\\log_{5}6=2a+b$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "代回：$\\log_{25}54=\\dfrac{2a+b}{2}=a+\\dfrac12b$，证毕。",
+     "textEn": "Substituting: $\\log_{25}54=\\dfrac{2a+b}{2}=a+\\dfrac12b$, as required."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "同一题也能走 $54=3^{3}\\times2$：$\\log_{5}54=3a+\\log_{5}2=3a+(b-a)=2a+b$，结果相同，但要多一步 $\\log_{5}2=b-a$。原稿走的是后者（图上标了「5,3,6」提示用 $3^{2}\\times6$，中间却按 $3^{3}\\times2$ 写），两种都对，直接拆 $3^{2}\\times6$ 更快。",
+     "textEn": "The route $54=3^{3}\\times2$ also works: $\\log_{5}54=3a+\\log_{5}2=3a+(b-a)=2a+b$, needing the extra step $\\log_{5}2=b-a$. The scan writes the hint \"5,3,6\" (use $3^{2}\\times6$) but works the longer way; both are correct, the $3^{2}\\times6$ split is one step shorter."
+    }
+   ]
+  },
+  {
+   "no": "2.3",
+   "date": "2025-09-03",
+   "page": 4,
+   "file": "2025-09-03-p04-2_3.webp",
+   "nq": "notes/q/ch12/2025-09-03-p04-2_3.webp",
+   "topicZh": "换底到 2，真数拆成幂",
+   "topicEn": "Change of base to 2 and split the argument into powers",
+   "zh": "若 $\\log_{2}3=m$，$\\log_{2}7=n$，证明 $\\log_{42}56=\\dfrac{mn+3}{mn+m+1}$。",
+   "en": "If $\\log_{2}3=m$ and $\\log_{2}7=n$, prove that $\\log_{42}56=\\dfrac{mn+3}{mn+m+1}$.",
+   "hint": "换底到 2：$56=2^{3}\\times7$、$42=2\\times3\\times7$，于是 $\\log_{42}56=\\dfrac{3+n}{1+m+n}$。注意 $56$ 的幂次拆法只有 $8\\times7$ 一种省事的。",
+   "hintEn": "Change to base 2: $56=2^{3}\\times7$ and $42=2\\times3\\times7$, so $\\log_{42}56=\\dfrac{3+n}{1+m+n}$. Splitting 56 as $8\\times7$ is the only convenient one.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{42}56=\\dfrac{\\log_{2}56}{\\log_{2}42}=\\dfrac{\\log_{2}\\left(2^{3}\\times7\\right)}{\\log_{2}\\left(2\\times3\\times7\\right)}=\\dfrac{3+n}{1+m+n}$。",
+     "textEn": "$\\log_{42}56=\\dfrac{\\log_{2}56}{\\log_{2}42}=\\dfrac{\\log_{2}\\left(2^{3}\\times7\\right)}{\\log_{2}\\left(2\\times3\\times7\\right)}=\\dfrac{3+n}{1+m+n}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "数值核对：$m=1.5850$、$n=2.8074$ 时 $\\dfrac{3+n}{1+m+n}=\\dfrac{5.8074}{5.3924}\\approx1.0770$，而 $\\log_{42}56=\\dfrac{\\lg56}{\\lg42}\\approx1.0770$ ✓。",
+     "textEn": "Numerical check: with $m=1.5850$, $n=2.8074$, $\\dfrac{3+n}{1+m+n}\\approx1.0770$, matching $\\log_{42}56=\\dfrac{\\lg56}{\\lg42}\\approx1.0770$ ✓."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "题面给的 $\\dfrac{mn+3}{mn+m+1}\\approx1.0590$，与真值 $1.0770$ 不等，说明印刷的答案式与「$m=\\log_2 3$、$n=\\log_2 7$」这组定义对不上（若把分子分母同乘 $m$，应得 $\\dfrac{3m+mn}{m+m^{2}+mn}$，不是 $\\dfrac{mn+3}{mn+m+1}$）。",
+     "textEn": "The printed form $\\dfrac{mn+3}{mn+m+1}\\approx1.0590$ does not equal the true $1.0770$, so the printed answer is inconsistent with the stated definitions (multiplying through by $m$ would give $\\dfrac{3m+mn}{m+m^{2}+mn}$, not $\\dfrac{mn+3}{mn+m+1}$)."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "本站按可核验的结果写：$\\log_{42}56=\\dfrac{n+3}{m+n+1}$。原题大概率漏了一个幂次（例如真数本应是能凑出 $mn$ 的形如 $3^{n}$ 的拆法），但手写题面只给到这一步，故照原卷呈现、备注保留比对。",
+     "textEn": "We record the verifiable result $\\log_{42}56=\\dfrac{n+3}{m+n+1}$. The printed question most likely dropped a power somewhere, but the scan only shows this much, so the card keeps the original statement with the comparison noted."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2025-09-03",
+   "page": 5,
+   "file": "2025-09-03-p05-2.webp",
+   "nq": "notes/q/ch12/2025-09-03-p05-2.webp",
+   "topicZh": "把 $3.75$ 写成分数再拆",
+   "topicEn": "Write 3.75 as a fraction before splitting",
+   "zh": "已知 $\\log_{3}2=a$，$\\log_{3}5=b$，以 $a$ 与 $b$ 表示 $\\log_{3}3.75$。",
+   "en": "Given $\\log_{3}2=a$ and $\\log_{3}5=b$, express $\\log_{3}3.75$ in terms of $a$ and $b$.",
+   "hint": "计算器提示「改成 分数」：$3.75=\\dfrac{15}{4}=\\dfrac{3\\times5}{2\\times2}$，三个因子都能用 $\\log_{3}3=1$、$b$、$a$ 处理。",
+   "hintEn": "The calculator hint \"turn it into a fraction\" says it: $3.75=\\dfrac{15}{4}=\\dfrac{3\\times5}{2\\times2}$, and all three factors are covered by $\\log_{3}3=1$, $b$ and $a$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$3.75=\\dfrac{15}{4}$，故 $\\log_{3}3.75=\\log_{3}15-\\log_{3}4$。",
+     "textEn": "$3.75=\\dfrac{15}{4}$, so $\\log_{3}3.75=\\log_{3}15-\\log_{3}4$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\log_{3}15=\\log_{3}(3\\times5)=1+b$；$\\log_{3}4=\\log_{3}\\left(2^{2}\\right)=2a$。",
+     "textEn": "$\\log_{3}15=\\log_{3}(3\\times5)=1+b$; $\\log_{3}4=\\log_{3}\\left(2^{2}\\right)=2a$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\log_{3}3.75=1+b-2a$。",
+     "textEn": "$\\log_{3}3.75=1+b-2a$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "验算：$a=\\log_{3}2=0.6309$、$b=\\log_{3}5=1.4650$，$1+b-2a=1+1.4650-1.2619=1.2031$，而 $\\log_{3}3.75=\\dfrac{\\ln3.75}{\\ln3}=1.2031$ ✓。原稿化到 $\\log_{3}(3\\times5)-\\log_{3}(2\\times2)$ 就停笔（三个点），最后一步是这里补的。",
+     "textEn": "Check: $a=0.6309$, $b=1.4650$, $1+b-2a=1.2031$ and $\\log_{3}3.75=1.2031$ ✓. The scan stops at $\\log_{3}(3\\times5)-\\log_{3}(2\\times2)$; the last step is finished here."
+    }
+   ]
+  },
+  {
+   "no": "2.4",
+   "date": "2025-09-03",
+   "page": 5,
+   "file": "2025-09-03-p05-2_4.webp",
+   "nq": "notes/q/ch12/2025-09-03-p05-2_4.webp",
+   "topicZh": "两个方程解 $\\lg2$、$\\lg3$ 再回代",
+   "topicEn": "Solve for $\\lg2$ and $\\lg3$ first, then substitute",
+   "zh": "已知 $\\log24=a$，$\\log18=b$。以 $a$ 与 $b$ 表示 $\\log162$ 及 $\\log1.35$。",
+   "en": "Given $\\log24=a$ and $\\log18=b$, express $\\log162$ and $\\log1.35$ in terms of $a$ and $b$.",
+   "hint": "这题的关键是把 $\\log2$、$\\log3$ 当成两个未知数：$24=2^{3}\\times3$、$18=2\\times3^{2}$ 给出两条方程，消元即可。之后 $162=2\\times3^{4}$、$1.35=\\dfrac{27}{20}$ 直接代。",
+   "hintEn": "Treat $\\log2$ and $\\log3$ as two unknowns: $24=2^{3}\\times3$ and $18=2\\times3^{2}$ give two equations; eliminate. Then substitute into $162=2\\times3^{4}$ and $1.35=\\dfrac{27}{20}$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log24=\\log\\left(2^{3}\\times3\\right)=3\\log2+\\log3=a$；$\\log18=\\log\\left(2\\times3^{2}\\right)=\\log2+2\\log3=b$。",
+     "textEn": "$\\log24=\\log\\left(2^{3}\\times3\\right)=3\\log2+\\log3=a$ and $\\log18=\\log\\left(2\\times3^{2}\\right)=\\log2+2\\log3=b$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "第一式乘 2 减去第二式：$5\\log2=2a-b$，故 $\\log2=\\dfrac{2a-b}{5}$。回代得 $\\log3=a-3\\log2=\\dfrac{3b-a}{5}$。",
+     "textEn": "Twice the first minus the second: $5\\log2=2a-b$, so $\\log2=\\dfrac{2a-b}{5}$; back-substituting gives $\\log3=\\dfrac{3b-a}{5}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "$\\log162=\\log\\left(2\\times3^{4}\\right)=\\log2+4\\log3=\\dfrac{2a-b+12b-4a}{5}=\\dfrac{11b-2a}{5}$。",
+     "textEn": "$\\log162=\\log\\left(2\\times3^{4}\\right)=\\log2+4\\log3=\\dfrac{11b-2a}{5}$."
+    },
+    {
+     "label": "④",
+     "labelEn": "4",
+     "text": "$\\log1.35=\\log\\dfrac{27}{20}=\\log27-\\left(\\log2+\\log10\\right)=3\\cdot\\dfrac{3b-a}{5}-\\dfrac{2a-b}{5}-1=2b-a-1$。",
+     "textEn": "$\\log1.35=\\log\\dfrac{27}{20}=3\\log3-\\log2-1=2b-a-1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "验算取 $a=\\log24=1.3802$、$b=\\log18=1.2553$：$\\log2=(2.7604-1.2553)/5=0.3010$ ✓，$\\log3=(3.7659-1.3802)/5=0.4771$ ✓；$\\log162=(13.8083-2.7604)/5=2.2096$ 与 $\\lg162=2.2095$ ✓；$2b-a-1=0.1304$ 与 $\\lg1.35=0.1303$ ✓。$1.35$ 拆成 $\\dfrac{27}{20}$ 比 $\\dfrac{135}{100}$ 好算，因为 $27=3^{3}$、$20=2^{2}\\times5$ 都用得上 $\\log10=1$。",
+     "textEn": "Check with $a=1.3802$, $b=1.2553$: $\\log2=0.3010$ ✓, $\\log3=0.4771$ ✓, $\\log162=2.2096$ ✓ and $2b-a-1=0.1304$ ✓. Writing $1.35=\\dfrac{27}{20}$ beats $\\dfrac{135}{100}$ because $27=3^{3}$ and $20=2^{2}\\times5$ both feed off $\\log10=1$."
+    }
+   ]
+  },
+  {
+   "no": "2.9",
+   "date": "2025-09-03",
+   "page": 5,
+   "file": "2025-09-03-p05-2_9.webp",
+   "nq": "notes/q/ch12/2025-09-03-p05-2_9.webp",
+   "topicZh": "三个底数统一到 3",
+   "topicEn": "Bring all three bases back to 3",
+   "zh": "已知 $\\log_{2}3=a$，$\\log_{3}7=b$。以 $a$、$b$ 表示 $\\log_{42}14$。",
+   "en": "Given $\\log_{2}3=a$ and $\\log_{3}7=b$, express $\\log_{42}14$ in terms of $a$ and $b$.",
+   "hint": "两个已知量的底数不同（2 与 3），统一到 3 最省：$\\log_{3}2=\\dfrac1a$、$\\log_{3}7=b$，然后 $14=2\\times7$、$42=2\\times3\\times7$。",
+   "hintEn": "The two givens have different bases (2 and 3), so unify on 3: $\\log_{3}2=\\dfrac1a$, $\\log_{3}7=b$, then use $14=2\\times7$ and $42=2\\times3\\times7$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "由 $\\log_{2}3=a$ 得 $\\log_{3}2=\\dfrac1a$；又 $\\log_{3}7=b$，$\\log_{3}3=1$。",
+     "textEn": "From $\\log_{2}3=a$ we get $\\log_{3}2=\\dfrac1a$; also $\\log_{3}7=b$ and $\\log_{3}3=1$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\log_{42}14=\\dfrac{\\log_{3}14}{\\log_{3}42}=\\dfrac{\\log_{3}2+\\log_{3}7}{\\log_{3}2+\\log_{3}3+\\log_{3}7}=\\dfrac{\\frac1a+b}{\\frac1a+1+b}$。",
+     "textEn": "$\\log_{42}14=\\dfrac{\\log_{3}14}{\\log_{3}42}=\\dfrac{\\frac1a+b}{\\frac1a+1+b}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "分子分母同乘 $a$：$\\log_{42}14=\\dfrac{1+ab}{1+a+ab}$。",
+     "textEn": "Multiply numerator and denominator by $a$: $\\log_{42}14=\\dfrac{1+ab}{1+a+ab}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "验算：$a=1.5850$、$b=1.7712$，$\\dfrac{1+2.8074}{1+1.5850+2.8074}=\\dfrac{3.8074}{5.3924}=0.7061$，而 $\\log_{42}14=\\dfrac{\\lg14}{\\lg42}=0.7061$ ✓。这类「底数不一致」的题一律先统一到底数较大的那条已知上，避免反复换底。",
+     "textEn": "Check: $a=1.5850$, $b=1.7712$, giving $0.7061$, matching $\\log_{42}14=0.7061$ ✓. Whenever the givens sit on different bases, unify onto one of them first instead of switching back and forth."
+    }
+   ]
+  },
+  {
+   "no": "1.4",
+   "date": "2025-09-03",
+   "page": 6,
+   "file": "2025-09-03-p06-1_4.webp",
+   "nq": "notes/q/ch12/2025-09-03-p06-1_4.webp",
+   "topicZh": "把 14 换成 16 凑完全平方",
+   "topicEn": "Replace 14 by 16 to complete the square",
+   "zh": "若 $a^{2}+b^{2}=14ab$，证明 $\\log\\dfrac{a+b}{4}=\\dfrac12(\\log a+\\log b)$。",
+   "en": "If $a^{2}+b^{2}=14ab$, prove that $\\log\\dfrac{a+b}{4}=\\dfrac12(\\log a+\\log b)$.",
+   "hint": "右边是 $\\log\\sqrt{ab}$，所以只要证 $\\dfrac{a+b}{4}=\\sqrt{ab}$，即 $(a+b)^{2}=16ab$。而 $(a+b)^{2}=a^{2}+2ab+b^{2}$，把 $a^{2}+b^{2}$ 换成 $14ab$ 正好得 $16ab$。",
+   "hintEn": "The right side is $\\log\\sqrt{ab}$, so it suffices to show $\\dfrac{a+b}{4}=\\sqrt{ab}$, i.e. $(a+b)^{2}=16ab$. But $(a+b)^{2}=a^{2}+2ab+b^{2}$, and replacing $a^{2}+b^{2}$ by $14ab$ gives exactly $16ab$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "因 $a,b>0$，$\\dfrac12(\\log a+\\log b)=\\log\\sqrt{ab}$，故只需证 $\\dfrac{a+b}{4}=\\sqrt{ab}$。",
+     "textEn": "Since $a,b>0$, $\\dfrac12(\\log a+\\log b)=\\log\\sqrt{ab}$, so it suffices to prove $\\dfrac{a+b}{4}=\\sqrt{ab}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$(a+b)^{2}=a^{2}+2ab+b^{2}=14ab+2ab=16ab$，故 $a+b=4\\sqrt{ab}$，即 $\\dfrac{a+b}{4}=\\sqrt{ab}$。",
+     "textEn": "$(a+b)^{2}=a^{2}+2ab+b^{2}=14ab+2ab=16ab$, hence $a+b=4\\sqrt{ab}$ and $\\dfrac{a+b}{4}=\\sqrt{ab}$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "两边取对数：$\\log\\dfrac{a+b}{4}=\\log\\sqrt{ab}=\\dfrac12\\log(ab)=\\dfrac12(\\log a+\\log b)$，证毕。",
+     "textEn": "Taking logs: $\\log\\dfrac{a+b}{4}=\\dfrac12\\log(ab)=\\dfrac12(\\log a+\\log b)$, as required."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把这条链正着写了一遍又倒着写了一遍（$\\dfrac{a+b}{4}=\\sqrt{ab}$ 与 $(a+b)^{2}=16ab$ 互推），逻辑上只要单向即可。要注意取平方根时 $a+b>0$ 才敢取正，题目给「$a,b$ 正数」（第 25 题题面明写）正是为这一步服务的。",
+     "textEn": "The scan writes the chain forwards and backwards; one direction suffices. Note $a+b>0$ is what allows the positive square root — that is exactly why such questions state $a,b>0$."
+    }
+   ]
+  },
+  {
+   "no": "1.5",
+   "date": "2025-09-03",
+   "page": 6,
+   "file": "2025-09-03-p06-1_5.webp",
+   "nq": "notes/q/ch12/2025-09-03-p06-1_5.webp",
+   "topicZh": "望远镜积：中间项全约掉",
+   "topicEn": "Telescoping product: the middle terms cancel",
+   "zh": "证明 $\\log2+\\log\\dfrac32+\\log\\dfrac43+\\cdots+\\log\\dfrac{n}{n-1}=\\log n$。",
+   "en": "Prove that $\\log2+\\log\\dfrac32+\\log\\dfrac43+\\cdots+\\log\\dfrac{n}{n-1}=\\log n$.",
+   "hint": "对数相加等于真数相乘，于是左边变成 $2\\times\\dfrac32\\times\\dfrac43\\times\\cdots\\times\\dfrac{n}{n-1}$，前一项的分子与后一项的分母逐对消掉——典型的望远镜积。",
+   "hintEn": "A sum of logs is the log of a product, so the left side becomes $2\\times\\dfrac32\\times\\dfrac43\\times\\cdots\\times\\dfrac{n}{n-1}$; each numerator cancels the next denominator — a telescoping product.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "左边 $=\\log\\left(2\\times\\dfrac32\\times\\dfrac43\\times\\cdots\\times\\dfrac{n}{n-1}\\right)$。",
+     "textEn": "Left side $=\\log\\left(2\\times\\dfrac32\\times\\dfrac43\\times\\cdots\\times\\dfrac{n}{n-1}\\right)$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "约分：$\\dfrac{2}{1}\\cdot\\dfrac{3}{2}\\cdot\\dfrac{4}{3}\\cdots\\dfrac{n}{n-1}=\\dfrac{n}{1}=n$（分子 $3,4,\\dots,n-1$ 与分母 $2,3,\\dots,n-2$ 一一消去）。",
+     "textEn": "Cancelling: $\\dfrac{2}{1}\\cdot\\dfrac{3}{2}\\cdot\\dfrac{4}{3}\\cdots\\dfrac{n}{n-1}=n$ — numerators $3,\\dots,n-1$ cancel denominators $2,\\dots,n-2$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "故左边 $=\\log n$，证毕。",
+     "textEn": "Hence the left side is $\\log n$, as required."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿第一项直接写成 $\\log2=\\log\\dfrac21$ 再代进去，这样「首项分子 2、末项分母 $n-1$」的对应关系才看得清。取 $n=4$ 验证：$\\log2+\\log\\dfrac32+\\log\\dfrac43=\\log\\left(2\\cdot\\dfrac32\\cdot\\dfrac43\\right)=\\log4$ ✓。",
+     "textEn": "The scan writes $\\log2=\\log\\dfrac21$ first so the \"first numerator 2, last denominator $n-1$\" pattern is visible. Test $n=4$: $\\log2+\\log\\dfrac32+\\log\\dfrac43=\\log4$ ✓."
+    }
+   ]
+  },
+  {
+   "no": "1.9",
+   "date": "2025-09-03",
+   "page": 6,
+   "file": "2025-09-03-p06-1_9.webp",
+   "nq": "notes/q/ch12/2025-09-03-p06-1_9.webp",
+   "topicZh": "三个负指数先提出来",
+   "topicEn": "Pull out the three negative exponents first",
+   "zh": "化简 $\\log_{2}\\dfrac{1}{25}\\cdot\\log_{3}\\dfrac{1}{8}\\cdot\\log_{5}\\dfrac{1}{9}$。",
+   "en": "Simplify $\\log_{2}\\dfrac{1}{25}\\cdot\\log_{3}\\dfrac{1}{8}\\cdot\\log_{5}\\dfrac{1}{9}$.",
+   "hint": "三个真数都是倒数，先各提一个 $-1$：$\\dfrac1{25}=5^{-2}$、$\\dfrac18=2^{-3}$、$\\dfrac19=3^{-2}$。提完就变成三个底与真数首尾相接的链，换底一乘全约掉。",
+   "hintEn": "All three arguments are reciprocals: $\\dfrac1{25}=5^{-2}$, $\\dfrac18=2^{-3}$, $\\dfrac19=3^{-2}$. After pulling out the exponents the bases and arguments chain up, and change of base cancels everything.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "$\\log_{2}\\dfrac{1}{25}=\\log_{2}5^{-2}=-2\\log_{2}5$；$\\log_{3}\\dfrac18=-3\\log_{3}2$；$\\log_{5}\\dfrac19=-2\\log_{5}3$。",
+     "textEn": "$\\log_{2}\\dfrac{1}{25}=-2\\log_{2}5$, $\\log_{3}\\dfrac18=-3\\log_{3}2$, $\\log_{5}\\dfrac19=-2\\log_{5}3$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "系数相乘：$(-2)(-3)(-2)=-12$。",
+     "textEn": "Multiplying the coefficients: $(-2)(-3)(-2)=-12$."
+    },
+    {
+     "label": "③",
+     "labelEn": "3",
+     "text": "换底：$\\log_{2}5\\cdot\\log_{3}2\\cdot\\log_{5}3=\\dfrac{\\lg5}{\\lg2}\\cdot\\dfrac{\\lg2}{\\lg3}\\cdot\\dfrac{\\lg3}{\\lg5}=1$。故原式 $=-12$。",
+     "textEn": "Change of base: $\\log_{2}5\\cdot\\log_{3}2\\cdot\\log_{5}3=1$. Hence the value is $-12$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "符号千万别只看「三个负号相乘得负」就写 $-12$ 收工——中间的换底链要确实等于 1 才行。若把三个底打乱成 $\\log_{2}3\\cdot\\log_{3}5\\cdot\\log_{5}2$ 仍是 1，这类「首尾相接」的乘积一律为 1。",
+     "textEn": "Do not stop at \"three negatives make a negative\": the change-of-base chain must genuinely equal 1. Any cyclic arrangement such as $\\log_{2}3\\cdot\\log_{3}5\\cdot\\log_{5}2$ also gives 1."
+    }
+   ]
+  },
+  {
+   "no": "2.2",
+   "date": "2025-09-03",
+   "page": 6,
+   "file": "2025-09-03-p06-2_2.webp",
+   "nq": "notes/q/ch12/2025-09-03-p06-2_2.webp",
+   "topicZh": "链式换底一步到底",
+   "topicEn": "One chain of changes of base",
+   "zh": "化简 $\\log_{4}5\\cdot\\log_{5}6\\cdot\\log_{6}7\\cdot\\log_{7}8$。",
+   "en": "Simplify $\\log_{4}5\\cdot\\log_{5}6\\cdot\\log_{6}7\\cdot\\log_{7}8$.",
+   "hint": "首尾相接：中间的 $\\log 5$、$\\log 6$、$\\log 7$ 全部消掉，只剩 $\\dfrac{\\lg8}{\\lg4}$。再把 $8=2^{3}$、$4=2^{2}$ 化开即得。",
+   "hintEn": "Chain them: the middle $\\lg5$, $\\lg6$, $\\lg7$ all cancel, leaving $\\dfrac{\\lg8}{\\lg4}$; then use $8=2^{3}$ and $4=2^{2}$.",
+   "sol": [
+    {
+     "label": "①",
+     "labelEn": "1",
+     "text": "全部换到常用对数：$\\dfrac{\\lg5}{\\lg4}\\cdot\\dfrac{\\lg6}{\\lg5}\\cdot\\dfrac{\\lg7}{\\lg6}\\cdot\\dfrac{\\lg8}{\\lg7}=\\dfrac{\\lg8}{\\lg4}$。",
+     "textEn": "Convert to common logs: $\\dfrac{\\lg5}{\\lg4}\\cdot\\dfrac{\\lg6}{\\lg5}\\cdot\\dfrac{\\lg7}{\\lg6}\\cdot\\dfrac{\\lg8}{\\lg7}=\\dfrac{\\lg8}{\\lg4}$."
+    },
+    {
+     "label": "②",
+     "labelEn": "2",
+     "text": "$\\dfrac{\\lg8}{\\lg4}=\\dfrac{3\\lg2}{2\\lg2}=\\dfrac32$。",
+     "textEn": "$\\dfrac{\\lg8}{\\lg4}=\\dfrac{3\\lg2}{2\\lg2}=\\dfrac32$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿的写法是先各自提指数：$\\log_{4}5=\\dfrac12\\log_{2}5$、$\\log_{7}8=\\log_{7}2^{3}=3\\log_{7}2$，再链式约分，得 $\\dfrac32$，与这里同值。两种写法都行，直接把所有底换成 10 更快。",
+     "textEn": "The scan first extracts powers ($\\log_{4}5=\\dfrac12\\log_{2}5$, $\\log_{7}8=3\\log_{7}2$) and then cancels, reaching the same $\\dfrac32$. Either way works; bachanging every base to 10 is quicker."
+    }
+   ]
+  }
  ]
 }
