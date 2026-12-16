@@ -26904,5 +26904,1382 @@
     "2025-11-26-p05-3_0.webp"
    ]
   }
+ ],
+ "14": [
+  {
+   "no": "1",
+   "page": 1,
+   "file": "2026-01-07-p01-1.webp",
+   "topicZh": "三阶行列式的直接展开",
+   "topicEn": "Expanding a 3×3 determinant directly",
+   "zh": "求下列三阶行列式的值：$\\begin{vmatrix}12&-5&7\\\\-3&8&4\\\\6&-2&9\\end{vmatrix}$。",
+   "en": "Find the value of the $3\\times3$ determinant $\\begin{vmatrix}12&-5&7\\\\-3&8&4\\\\6&-2&9\\end{vmatrix}$.",
+   "hint": "最稳的办法是「对角线法则」：三条主对角线之积相加，减三条副对角线之积之和。怕符号乱就改成按第一行展开，三个二阶余子式依次带 $+,-,+$。",
+   "hintEn": "The safest route is the diagonal rule: add the three products along the main diagonals and subtract the three along the other diagonals. If signs get messy, expand along the first row instead, with $+,-,+$ in that order.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "主对角三积：$12\\times8\\times9=864$，$(-3)(-2)(7)=42$，$6(-5)(4)=-120$，合计 $786$。",
+     "textEn": "The three main-diagonal products are $12\\times8\\times9=864$, $(-3)(-2)(7)=42$ and $6(-5)(4)=-120$, giving $786$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "另一组三积：$7\\times8\\times6=336$，$4(-2)(12)=-96$，$9(-3)(-5)=135$，合计 $375$。",
+     "textEn": "The other three products are $7\\times8\\times6=336$, $4(-2)(12)=-96$ and $9(-3)(-5)=135$, giving $375$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$786-375=411$。",
+     "textEn": "$786-375=411$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $9(-3)(-5)=135$ 写成 $105$，括号里记成 $(336-96+105)$，所以那一行算得 $786-345=441$；最后的 $411$ 是对的，错在抄写 $135$。",
+     "textEn": "The scan writes $9(-3)(-5)=135$ as $105$, so that bracket reads $(336-96+105)$ and the line gives $786-345=441$. The final answer $411$ is correct; only the copy of $135$ was wrong."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p01-1.webp"
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "file": "2026-01-07-p02-2.webp",
+   "files": [
+    "2026-01-07-p01-2.webp"
+   ],
+   "topicZh": "含未知数的行列式方程",
+   "topicEn": "An equation built from a determinant",
+   "zh": "解下列方程式：$\\begin{vmatrix}1&2&3\\\\4&x&6\\\\7&8&9\\end{vmatrix}=0$。",
+   "en": "Solve the equation $\\begin{vmatrix}1&2&3\\\\4&x&6\\\\7&8&9\\end{vmatrix}=0$.",
+   "hint": "$x$ 只出现在一个余子式里，按第一行展开就得到一条一次方程。三段里第二段前面是减号，别忘了。",
+   "hintEn": "$x$ appears in only one of the minors, so expanding along the first row gives a linear equation. Remember the minus in front of the second term.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "按第一行展开：$1\\begin{vmatrix}x&6\\\\8&9\\end{vmatrix}-2\\begin{vmatrix}4&6\\\\7&9\\end{vmatrix}+3\\begin{vmatrix}4&x\\\\7&8\\end{vmatrix}=0$。",
+     "textEn": "Expand along the first row: $1\\begin{vmatrix}x&6\\\\8&9\\end{vmatrix}-2\\begin{vmatrix}4&6\\\\7&9\\end{vmatrix}+3\\begin{vmatrix}4&x\\\\7&8\\end{vmatrix}=0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$(\\,9x-48\\,)-2(36-42)+3(32-7x)=0$。",
+     "textEn": "That gives $(\\,9x-48\\,)-2(36-42)+3(32-7x)=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$9x-48+12+96-21x=0\\Rightarrow-12x+60=0$。",
+     "textEn": "So $9x-48+12+96-21x=0$, i.e. $-12x+60=0$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$x=5$。",
+     "textEn": "Hence $x=5$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $-2(36-42)$ 算成 $+84$（正确是 $+12$），方程变成 $-12x-132=0$，得 $x=-11$。代入 $x=5$ 后三行 $1,2,3$／$4,5,6$／$7,8,9$ 成等差，行列式必为 $0$，所以 $x=5$ 才对。",
+     "textEn": "The scan evaluates $-2(36-42)$ as $+84$ (it is $+12$), so the equation becomes $-12x-132=0$ and gives $x=-11$. With $x=5$ the rows $1,2,3$ / $4,5,6$ / $7,8,9$ form an A.P. and the determinant must vanish, so $x=5$ is correct."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p02-2.webp"
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "file": "2026-01-07-p02-3.webp",
+   "topicZh": "对角加 x、其余全 x 的行列式",
+   "topicEn": "A determinant with $x$ added to the diagonal",
+   "zh": "解下列方程式：$\\begin{vmatrix}x+1&x&x\\\\x&x+1&x\\\\x&x&x+1\\end{vmatrix}=0$。",
+   "en": "Solve the equation $\\begin{vmatrix}x+1&x&x\\\\x&x+1&x\\\\x&x&x+1\\end{vmatrix}=0$.",
+   "hint": "每一行加起来都是 $3x+1$，所以先把三列并到第一列，把这个公因子提出来；提完再用「后两行减第一行」造两个 $0$。",
+   "hintEn": "Each row adds up to $3x+1$, so first fold the three columns into the first one and take the common factor out; then subtract the first row from the other two to create zeros.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$C_1\\leftarrow C_1+C_2+C_3$：$(3x+1)\\begin{vmatrix}1&x&x\\\\1&x+1&x\\\\1&x&x+1\\end{vmatrix}=0$。",
+     "textEn": "Apply $C_1\\leftarrow C_1+C_2+C_3$: $(3x+1)\\begin{vmatrix}1&x&x\\\\1&x+1&x\\\\1&x&x+1\\end{vmatrix}=0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$R_2-R_1$、$R_3-R_1$：$(3x+1)\\begin{vmatrix}1&x&x\\\\0&1&0\\\\0&0&1\\end{vmatrix}=3x+1$。",
+     "textEn": "Then $R_2-R_1$ and $R_3-R_1$ give $(3x+1)\\begin{vmatrix}1&x&x\\\\0&1&0\\\\0&0&1\\end{vmatrix}=3x+1$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$3x+1=0$，故 $x=-\\dfrac13$。",
+     "textEn": "Setting $3x+1=0$ gives $x=-\\dfrac13$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "这型「对角加一个字母、其余全同」的三阶行列式恒等于「对角之和减 $2\\times$ 该字母」——本题即 $3x+1$。记结论可以直接写答案，再用第一行展开核对。",
+     "textEn": "For this shape — a letter added to the diagonal and the same letter everywhere else — the value is (sum of the diagonal entries) minus $2\\times$ that letter, here $3x+1$. Quoting the result gives the answer at once; expand along the first row to check it."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只抄了题面，没有作答。同一片下方另有两道课本例题（用余子式按行展开，各得 $-1$），属「按行展开」这个新概念的示范，未另建卡。",
+     "textEn": "The scan only copies the question and leaves it unsolved. Below it on the same page are two textbook examples (expanded by cofactors, each giving $-1$); they demonstrate the new idea of row expansion and are not given separate cards."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p02-3.webp"
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "file": "2026-01-07-p03-4.webp",
+   "topicZh": "含未知数的行列式与二阶行列式相等",
+   "topicEn": "A 3×3 determinant set equal to a 2×2 one",
+   "zh": "解方程：$\\begin{vmatrix}1&2&3\\\\0&x&4\\\\5&6&7\\end{vmatrix}=\\begin{vmatrix}2&3\\\\4&5\\end{vmatrix}$。",
+   "en": "Solve $\\begin{vmatrix}1&2&3\\\\0&x&4\\\\5&6&7\\end{vmatrix}=\\begin{vmatrix}2&3\\\\4&5\\end{vmatrix}$.",
+   "hint": "左边用对角线法则最快：主对角三项里只有 $1\\cdot x\\cdot7$ 含 $x$，其余都是常数；右边是普通二阶行列式。两边算完就是一条一次方程。",
+   "hintEn": "The diagonal rule is fastest on the left: among the main-diagonal products only $1\\cdot x\\cdot7$ contains $x$. The right side is an ordinary $2\\times2$ determinant, so both sides reduce to a linear equation.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "左边主对角：$7x+40+0$；另一组：$15x+24+0$。故左边 $=-8x+16$。",
+     "textEn": "Main-diagonal products on the left: $7x+40+0$; the other three: $15x+24+0$. So the left side is $-8x+16$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "右边 $=2\\times5-3\\times4=10-12=-2$。",
+     "textEn": "The right side is $2\\times5-3\\times4=10-12=-2$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$-8x+16=-2\\Rightarrow-8x=-18\\Rightarrow x=\\dfrac94$。",
+     "textEn": "$-8x+16=-2$ gives $-8x=-18$, so $x=\\dfrac94$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿第一项写成 $-7x+40$（应是 $7x+40$），是抄写时多画了一横；后面 $-8x$ 与答案 $\\dfrac94$ 都是对的。",
+     "textEn": "The scan's first term reads $-7x+40$ (it should be $7x+40$); an extra stroke was added. The later $-8x$ and the answer $\\dfrac94$ are both right."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p03-4.webp"
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "file": "2026-01-07-p03-5.webp",
+   "topicZh": "两边都是行列式的方程",
+   "topicEn": "An equation with a determinant on each side",
+   "zh": "解方程：$\\begin{vmatrix}1&x&1\\\\x&1&0\\\\1&0&1\\end{vmatrix}=\\begin{vmatrix}x&2\\\\1&x\\end{vmatrix}$。",
+   "en": "Solve $\\begin{vmatrix}1&x&1\\\\x&1&0\\\\1&0&1\\end{vmatrix}=\\begin{vmatrix}x&2\\\\1&x\\end{vmatrix}$.",
+   "hint": "左边含 $x$ 的项只在副对角线那一组里，展开后是 $-x^2$；右边是 $x^2-2$。整理后是 $x^2=1$，两个解都要保留。",
+   "hintEn": "On the left the only $x$-terms come from the non-main diagonals, giving $-x^2$; the right side is $x^2-2$. The equation reduces to $x^2=1$ and both roots must be kept.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "左边：$1+0+0-(1+0+x^2)=-x^2$。",
+     "textEn": "Left side: $1+0+0-(1+0+x^2)=-x^2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "右边 $=x^2-2$。",
+     "textEn": "Right side: $x^2-2$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$-x^2=x^2-2\\Rightarrow2x^2=2\\Rightarrow x^2=1$，故 $x=\\pm1$。",
+     "textEn": "$-x^2=x^2-2$ gives $2x^2=2$, so $x^2=1$ and $x=\\pm1$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "Check",
+     "text": "$x=1$：左 $=\\begin{vmatrix}1&1&1\\\\1&1&0\\\\1&0&1\\end{vmatrix}=1-1=0$? 直接代入：$-(1)^2=-1$，右 $=1-2=-1$ ✓；$x=-1$ 同理 ✓。",
+     "textEn": "For $x=1$: left $=-1$ and right $=1-2=-1$ ✓; the same holds for $x=-1$ ✓."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p03-5.webp"
+  },
+  {
+   "no": "6",
+   "page": 6,
+   "file": "2026-01-07-p06-6.webp",
+   "topicZh": "范德蒙德型行列式：造 0 再提因子",
+   "topicEn": "Vandermonde type: make zeros, then factor out",
+   "zh": "化简行列式：$\\begin{vmatrix}1&1&1\\\\a&b&c\\\\a^2&b^2&c^2\\end{vmatrix}$。",
+   "en": "Simplify the determinant $\\begin{vmatrix}1&1&1\\\\a&b&c\\\\a^2&b^2&c^2\\end{vmatrix}$.",
+   "hint": "第一行全是 $1$，正好当靶子：后两列都减第一列，两个 $0$ 立刻出来。再从第二、三行各提一个差因子，最后一步用 $C_3-C_2$ 收成三角。",
+   "hintEn": "The first row is all $1$s, so use it: subtract column 1 from the other two columns to create two zeros, factor a difference out of rows 2 and 3, and finish with $C_3-C_2$ to get a triangle.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$C_2-C_1$、$C_3-C_1$：$\\begin{vmatrix}1&0&0\\\\a&b-a&c-a\\\\a^2&b^2-a^2&c^2-a^2\\end{vmatrix}$。",
+     "textEn": "$C_2-C_1$ and $C_3-C_1$ give $\\begin{vmatrix}1&0&0\\\\a&b-a&c-a\\\\a^2&b^2-a^2&c^2-a^2\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "第二行提 $(b-a)$、第三行提 $(c-a)$：$(b-a)(c-a)\\begin{vmatrix}1&0&0\\\\a&1&1\\\\a^2&a+b&a+c\\end{vmatrix}$。",
+     "textEn": "Take $(b-a)$ from row 2 and $(c-a)$ from row 3: $(b-a)(c-a)\\begin{vmatrix}1&0&0\\\\a&1&1\\\\a^2&a+b&a+c\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$C_3-C_2$：$(b-a)(c-a)\\begin{vmatrix}1&0&0\\\\a&1&0\\\\a^2&a+b&c-b\\end{vmatrix}=(b-a)(c-a)(c-b)$。",
+     "textEn": "$C_3-C_2$ turns it into $(b-a)(c-a)\\begin{vmatrix}1&0&0\\\\a&1&0\\\\a^2&a+b&c-b\\end{vmatrix}=(b-a)(c-a)(c-b)$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "把三个因子各取一次相反数，写成更对称的形式：$=(a-b)(b-c)(c-a)$。",
+     "textEn": "Flipping the sign of each factor gives the symmetric form $=(a-b)(b-c)(c-a)$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿中途写成 $(b-a)(c-a)(c-b)$ 后划掉，末行改写 $(a-b)(b-c)(c-a)$ 并打勾；两式恒等，后者更常见。",
+     "textEn": "The scan writes $(b-a)(c-a)(c-b)$, crosses it out and replaces it with $(a-b)(b-c)(c-a)$, ticked. The two are identical; the second is the usual form."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p06-6.webp",
+   "files": [
+    "2026-01-14-p01-6.webp",
+    "2026-01-14-p02-6.webp"
+   ]
+  },
+  {
+   "no": "7",
+   "page": 6,
+   "file": "2026-01-07-p06-7.webp",
+   "files": [
+    "2026-01-07-p07-7.webp",
+    "2026-01-14-p03-7.webp"
+   ],
+   "topicZh": "对角线带 a、b、c 的三阶行列式",
+   "topicEn": "A determinant with $a,b,c$ on the diagonal",
+   "zh": "化简行列式：$\\begin{vmatrix}1+a&1&1\\\\1&1+b&1\\\\1&1&1+c\\end{vmatrix}$。",
+   "en": "Simplify the determinant $\\begin{vmatrix}1+a&1&1\\\\1&1+b&1\\\\1&1&1+c\\end{vmatrix}$.",
+   "hint": "先让第一列变成「$a,0,-c$」这种稀疏样子：用第三列去减另外两列。剩下的第三列是 $(1,1,1+c)$，拆成 $(0,0,c)+(1,1,1)$ 两项。",
+   "hintEn": "First make the first column sparse — use column 3 to subtract from the other two. What is left in column 3 is $(1,1,1+c)$, which splits into $(0,0,c)+(1,1,1)$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$C_2-C_3$、$C_1-C_3$：$\\begin{vmatrix}a&0&1\\\\0&b&1\\\\-c&-c&1+c\\end{vmatrix}$。",
+     "textEn": "$C_2-C_3$ and $C_1-C_3$ give $\\begin{vmatrix}a&0&1\\\\0&b&1\\\\-c&-c&1+c\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "第三列拆成 $(0,0,c)+(1,1,1)$：$=c\\begin{vmatrix}a&0&0\\\\0&b&0\\\\-c&-c&1\\end{vmatrix}+\\begin{vmatrix}a&0&1\\\\0&b&1\\\\-c&-c&1\\end{vmatrix}$。",
+     "textEn": "Split the third column as $(0,0,c)+(1,1,1)$: $=c\\begin{vmatrix}a&0&0\\\\0&b&0\\\\-c&-c&1\\end{vmatrix}+\\begin{vmatrix}a&0&1\\\\0&b&1\\\\-c&-c&1\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "第一项是三角形，等于 $abc$；第二项按第三列展开得 $ab+bc+ca$。",
+     "textEn": "The first determinant is triangular and equals $abc$; expanding the second along column 3 gives $ab+bc+ca$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$=ab+bc+ca+abc$。",
+     "textEn": "Adding them: $ab+bc+ca+abc$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "直接按第一行展开一步到底：$(1+a)\\big[(1+b)(1+c)-1\\big]-\\big[(1+c)-1\\big]+\\big[1-(1+b)\\big]$，展开即 $ab+bc+ca+abc$，比拆列更快。",
+     "textEn": "One-line expansion along the first row: $(1+a)\\big[(1+b)(1+c)-1\\big]-\\big[(1+c)-1\\big]+\\big[1-(1+b)\\big]$, which expands straight to $ab+bc+ca+abc$ — quicker than splitting columns."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿停在拆成两个行列式那一步（写成 $c\\cdot|\\ \\ |+|\\ \\ |$ 后没有算完），结果由本站补出。",
+     "textEn": "The scan stops after splitting the determinant into two (it writes $c\\cdot|\\ \\ |+|\\ \\ |$ and goes no further); the final value is supplied here."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p06-7.webp"
+  },
+  {
+   "no": "8",
+   "page": 6,
+   "file": "2026-01-07-p06-8.webp",
+   "topicZh": "三对角同值型：$a$ 在对角、$b$ 在其余位置",
+   "topicEn": "Constant diagonal and constant off-diagonal",
+   "zh": "化简行列式：$\\begin{vmatrix}a&b&b\\\\b&a&b\\\\b&b&a\\end{vmatrix}$。",
+   "en": "Simplify the determinant $\\begin{vmatrix}a&b&b\\\\b&a&b\\\\b&b&a\\end{vmatrix}$.",
+   "hint": "每行之和都是 $a+2b$，先把三列并到第一列提出公因子；再用「后两行减第一行」把左下角清成 $0$。",
+   "hintEn": "Every row sums to $a+2b$, so fold the columns into the first one and factor it out; then subtract the first row from the other two.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$C_1+C_2+C_3$：$(a+2b)\\begin{vmatrix}1&b&b\\\\1&a&b\\\\1&b&a\\end{vmatrix}$。",
+     "textEn": "$C_1+C_2+C_3$ gives $(a+2b)\\begin{vmatrix}1&b&b\\\\1&a&b\\\\1&b&a\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$R_2-R_1$、$R_3-R_1$：$(a+2b)\\begin{vmatrix}1&b&b\\\\0&a-b&0\\\\0&0&a-b\\end{vmatrix}$。",
+     "textEn": "$R_2-R_1$ and $R_3-R_1$ give $(a+2b)\\begin{vmatrix}1&b&b\\\\0&a-b&0\\\\0&0&a-b\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$=(a+2b)(a-b)^2$。",
+     "textEn": "Hence the value is $(a+2b)(a-b)^2$."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p06-8.webp"
+  },
+  {
+   "no": "9",
+   "page": 7,
+   "file": "2026-01-07-p07-9.webp",
+   "topicZh": "字母、平方、两两相乘三行行列式",
+   "topicEn": "Rows of letters, squares and pairwise products",
+   "zh": "化简行列式：$\\begin{vmatrix}x&y&z\\\\x^2&y^2&z^2\\\\yz&zx&xy\\end{vmatrix}$。",
+   "en": "Simplify the determinant $\\begin{vmatrix}x&y&z\\\\x^2&y^2&z^2\\\\yz&zx&xy\\end{vmatrix}$.",
+   "hint": "三行分别是「一次、二次、两两相乘」，用第二列当基准做列差，差值里都含 $(x-y)$ 与 $(z-y)$；提干净后只剩一个 $2\\times2$，符号要一路盯住。",
+   "hintEn": "The three rows are first powers, squares and pairwise products. Subtract the middle column from the other two — both differences carry $(x-y)$ and $(z-y)$. Factor them out, and watch the signs through to the end.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$C_1-C_2$、$C_3-C_2$：$\\begin{vmatrix}x-y&y&z-y\\\\x^2-y^2&y^2&z^2-y^2\\\\yz-zx&zx&xy-zx\\end{vmatrix}$。",
+     "textEn": "$C_1-C_2$ and $C_3-C_2$ give $\\begin{vmatrix}x-y&y&z-y\\\\x^2-y^2&y^2&z^2-y^2\\\\yz-zx&zx&xy-zx\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "提 $(x-y)$、$(z-y)$：$(x-y)(z-y)\\begin{vmatrix}1&y&1\\\\x+y&y^2&z+y\\\\-z&zx&-x\\end{vmatrix}$。",
+     "textEn": "Factor out $(x-y)$ and $(z-y)$: $(x-y)(z-y)\\begin{vmatrix}1&y&1\\\\x+y&y^2&z+y\\\\-z&zx&-x\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$C_1-C_3$ 并提 $(x-z)$：$(x-y)(z-y)(x-z)\\begin{vmatrix}0&y&1\\\\1&y^2&z+y\\\\1&zx&-x\\end{vmatrix}$。",
+     "textEn": "$C_1-C_3$, then factor $(x-z)$: $(x-y)(z-y)(x-z)\\begin{vmatrix}0&y&1\\\\1&y^2&z+y\\\\1&zx&-x\\end{vmatrix}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$R_3-R_2$：$(x-y)(z-y)(x-z)\\begin{vmatrix}0&y&1\\\\1&y^2&z+y\\\\0&zx-y^2&-x-z-y\\end{vmatrix}$。",
+     "textEn": "$R_3-R_2$ gives $(x-y)(z-y)(x-z)\\begin{vmatrix}0&y&1\\\\1&y^2&z+y\\\\0&zx-y^2&-x-z-y\\end{vmatrix}$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "按第一列展开：$=-(x-y)(z-y)(x-z)\\Big[y(-x-z-y)-(zx-y^2)\\Big]=(x-y)(z-y)(x-z)(xy+yz+zx)$。",
+     "textEn": "Expanding along column 1: $=-(x-y)(z-y)(x-z)\\big[y(-x-z-y)-(zx-y^2)\\big]=(x-y)(z-y)(x-z)(xy+yz+zx)$."
+    },
+    {
+     "label": "6",
+     "labelEn": "6",
+     "text": "用 $z-y=-(y-z)$、$x-z=-(z-x)$（两次负号抵消）：$=(x-y)(y-z)(z-x)(xy+yz+zx)$。",
+     "textEn": "Using $z-y=-(y-z)$ and $x-z=-(z-x)$ (two sign changes cancel): $=(x-y)(y-z)(z-x)(xy+yz+zx)$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "Check",
+     "text": "代 $x=1,y=2,z=3$：左边 $=\\begin{vmatrix}1&2&3\\\\1&4&9\\\\6&3&2\\end{vmatrix}=22$，右边 $=(-1)(-1)(2)(11)=22$ ✓。",
+     "textEn": "Put $x=1,y=2,z=3$: the left side is $\\begin{vmatrix}1&2&3\\\\1&4&9\\\\6&3&2\\end{vmatrix}=22$ and the right side is $(-1)(-1)(2)(11)=22$ ✓."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p07-9.webp",
+   "files": [
+    "2026-01-14-p01-9.webp",
+    "2026-01-14-p02-9.webp"
+   ]
+  },
+  {
+   "no": "10",
+   "page": 8,
+   "file": "2026-01-07-p08-10.webp",
+   "topicZh": "平方减两两相乘：先做行差再展开",
+   "topicEn": "Squares minus products: take row differences first",
+   "zh": "化简行列式：$\\begin{vmatrix}1&a&a^2-bc\\\\a&b&b^2-ca\\\\a&c&c^2-ab\\end{vmatrix}$。",
+   "en": "Simplify the determinant $\\begin{vmatrix}1&a&a^2-bc\\\\a&b&b^2-ca\\\\a&c&c^2-ab\\end{vmatrix}$.",
+   "hint": "第二、三行各减第一行，第三列的两个长式都能分解出 $a+b+c$：$b^2-a^2+c(b-a)=(b-a)(a+b+c)$。第一列同时变成 $(1,a-1,a-1)$，展开后前两项正好相消。",
+   "hintEn": "Subtract row 1 from rows 2 and 3; both long entries in column 3 factor as $a+b+c$ times a difference — $b^2-a^2+c(b-a)=(b-a)(a+b+c)$. Column 1 becomes $(1,a-1,a-1)$, and the first two terms of the expansion cancel.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$R_2-R_1$、$R_3-R_1$：$\\begin{vmatrix}1&a&a^2-bc\\\\a-1&b-a&b^2-ca-a^2+bc\\\\a-1&c-a&c^2-ab-a^2+bc\\end{vmatrix}$。",
+     "textEn": "$R_2-R_1$ and $R_3-R_1$ give $\\begin{vmatrix}1&a&a^2-bc\\\\a-1&b-a&b^2-ca-a^2+bc\\\\a-1&c-a&c^2-ab-a^2+bc\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分解：$b^2-a^2+c(b-a)=(b-a)(a+b+c)$，$c^2-a^2+b(c-a)=(c-a)(a+b+c)$。",
+     "textEn": "Factor the two entries: $b^2-a^2+c(b-a)=(b-a)(a+b+c)$ and $c^2-a^2+b(c-a)=(c-a)(a+b+c)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "按第一行展开。第一项的余子式是 $(b-a)(a+b+c)(c-a)-(c-a)(a+b+c)(b-a)=0$，只剩后两项：$=-a(a-1)(a+b+c)(c-b)+(a^2-bc)(a-1)(c-b)$。",
+     "textEn": "Expand along row 1. The minor of the first entry is $(b-a)(a+b+c)(c-a)-(c-a)(a+b+c)(b-a)=0$, so only the last two terms survive: $=-a(a-1)(a+b+c)(c-b)+(a^2-bc)(a-1)(c-b)$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "提 $(a-1)(c-b)$：$=(a-1)(c-b)\\big[a^2-bc-a(a+b+c)\\big]=(a-1)(c-b)\\big[-(ab+bc+ca)\\big]$。",
+     "textEn": "Factor $(a-1)(c-b)$: $=(a-1)(c-b)\\big[a^2-bc-a(a+b+c)\\big]=(a-1)(c-b)\\big[-(ab+bc+ca)\\big]$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "$=(1-a)(c-b)(ab+bc+ca)$。",
+     "textEn": "So the value is $(1-a)(c-b)(ab+bc+ca)$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "Check",
+     "text": "代 $a=2,b=3,c=4$：左边 $=\\begin{vmatrix}1&2&-8\\\\2&3&1\\\\2&4&10\\end{vmatrix}=-26$，右边 $=(-1)(1)(6+12+8)=-26$ ✓。",
+     "textEn": "Put $a=2,b=3,c=4$: the left side is $\\begin{vmatrix}1&2&-8\\\\2&3&1\\\\2&4&10\\end{vmatrix}=-26$ and the right side is $(-1)(1)(6+12+8)=-26$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把题面第一列当成全 $1$（写成 $\\begin{vmatrix}1&1&1\\\\a^2&b^2&c^2\\\\bc&ca&ab\\end{vmatrix}$），算出 $(a-b)(b-c)(c-a)(a+b+c)$。那个结果对它自己那个行列式成立，但与本卷题面（第一列 $1,a,a$）不符；若原题第一列本意全为 $1$，则原行列式恒等于 $0$（两个同型范德蒙德行列式相减）。",
+     "textEn": "The scan treats column 1 as all $1$s (writing $\\begin{vmatrix}1&1&1\\\\a^2&b^2&c^2\\\\bc&ca&ab\\end{vmatrix}$) and obtains $(a-b)(b-c)(c-a)(a+b+c)$. That value is right for that determinant but not for the question as printed here (column 1 is $1,a,a$); if the intended column were all $1$s, the given determinant would be identically $0$ (two Vandermonde-type determinants that cancel)."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p08-10.webp",
+   "files": [
+    "2026-01-14-p01-10.webp",
+    "2026-01-14-p03-10.webp"
+   ]
+  },
+  {
+   "no": "11",
+   "page": 8,
+   "file": "2026-01-07-p08-11.webp",
+   "topicZh": "证明行列式为零：造相同行",
+   "topicEn": "Proving a determinant is zero by duplicating a row",
+   "zh": "证明：$\\begin{vmatrix}y+z&z+x&x+y\\\\x&y&z\\\\1&1&1\\end{vmatrix}=0$。",
+   "en": "Prove that $\\begin{vmatrix}y+z&z+x&x+y\\\\x&y&z\\\\1&1&1\\end{vmatrix}=0$.",
+   "hint": "第一行三个元素加起来都是 $x+y+z$，把后两行加到第一行；提公因子后，第一行与第三行都是 $1,1,1$。",
+   "hintEn": "Each entry of row 1 adds to $x+y+z$: add rows 2 and 3 into row 1, factor the common value out, and rows 1 and 3 both become $1,1,1$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$R_1\\leftarrow R_1+R_2+R_3$：第一行变成 $(x+y+z+1,\\ x+y+z+1,\\ x+y+z+1)$。",
+     "textEn": "$R_1\\leftarrow R_1+R_2+R_3$ makes row 1 $(x+y+z+1,\\ x+y+z+1,\\ x+y+z+1)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "提出公因子：$(x+y+z+1)\\begin{vmatrix}1&1&1\\\\x&y&z\\\\1&1&1\\end{vmatrix}$。",
+     "textEn": "Factor it out: $(x+y+z+1)\\begin{vmatrix}1&1&1\\\\x&y&z\\\\1&1&1\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "第一行与第三行完全相同，行列式为 $0$，故原式 $=0$。",
+     "textEn": "Rows 1 and 3 are identical, so the determinant is $0$ and the original expression is $0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写法一致，只是把 $x+y+z+1$ 写了三遍，末行直接标 $=0$。",
+     "textEn": "The scan does the same thing, writing $x+y+z+1$ three times and ending with $=0$."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p08-11.webp",
+   "files": [
+    "2026-01-14-p01-11.webp"
+   ]
+  },
+  {
+   "no": "12",
+   "page": 8,
+   "file": "2026-01-07-p08-12.webp",
+   "topicZh": "证明行列式为零：两行成比例",
+   "topicEn": "Proving a determinant is zero by proportional rows",
+   "zh": "证明：$\\begin{vmatrix}1&1&1\\\\a&b&a+b\\\\b&a&0\\end{vmatrix}=0$。",
+   "en": "Prove that $\\begin{vmatrix}1&1&1\\\\a&b&a+b\\\\b&a&0\\end{vmatrix}=0$.",
+   "hint": "先交换两列把第一行凑成 $(1,a,b)$，再让后两行都减第一行；剩下的 $2\\times2$ 里，两行正好成比例。",
+   "hintEn": "Swap two columns so that row 1 reads $(1,a,b)$, then subtract row 1 from the other two; in what remains, two rows are proportional.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "交换第 1、2 列（变号一次），再按原稿把第一行重排为 $(1,a,b)$（又一次换列，两次抵消）：$=\\begin{vmatrix}1&a&b\\\\1&b&a\\\\1&a+b&0\\end{vmatrix}$。",
+     "textEn": "Swap columns 1 and 2 (one sign change), then reorder row 1 to $(1,a,b)$ as the scan does (a second swap — the two cancel): $=\\begin{vmatrix}1&a&b\\\\1&b&a\\\\1&a+b&0\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$R_2-R_1$、$R_3-R_1$：$\\begin{vmatrix}1&a&b\\\\0&b-a&a-b\\\\0&b&-b\\end{vmatrix}=(a-b)\\begin{vmatrix}1&a&b\\\\0&-1&1\\\\0&b&-b\\end{vmatrix}$。",
+     "textEn": "$R_2-R_1$ and $R_3-R_1$: $\\begin{vmatrix}1&a&b\\\\0&b-a&a-b\\\\0&b&-b\\end{vmatrix}=(a-b)\\begin{vmatrix}1&a&b\\\\0&-1&1\\\\0&b&-b\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "第三行 $=(-b)\\times$ 第二行：$-b(-1,1)=(b,-b)$。两行成比例，行列式为 $0$，故原式 $=0$。",
+     "textEn": "Row 3 is $(-b)$ times row 2: $-b(-1,1)=(b,-b)$. The rows are proportional, so the determinant is $0$ and the original expression is $0$."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p08-12.webp",
+   "files": [
+    "2026-01-14-p01-12.webp"
+   ]
+  },
+  {
+   "no": "13",
+   "page": 9,
+   "file": "2026-01-07-p09-13.webp",
+   "topicZh": "循环差型行列式（原卷题面残缺，存疑）",
+   "topicEn": "A circulant-difference determinant (question incomplete on the scan)",
+   "zh": "证明：$\\begin{vmatrix}-a+b+c&a-b&a-c\\\\a-b&-b+c+a&b-c\\\\a-c&b-c&-c+a+b\\end{vmatrix}=\\begin{vmatrix}b&a&c\\\\c&b&a\\\\a&c&b\\end{vmatrix}$。",
+   "en": "Prove that $\\begin{vmatrix}-a+b+c&a-b&a-c\\\\a-b&-b+c+a&b-c\\\\a-c&b-c&-c+a+b\\end{vmatrix}=\\begin{vmatrix}b&a&c\\\\c&b&a\\\\a&c&b\\end{vmatrix}$.",
+   "hint": "左边每行三个元素相加时 $a,b,c$ 会大量抵消，先把三列并到第一列，看能不能把公因子提到外面；再用换列把轮换顺序调成右边那样。",
+   "hintEn": "Adding the three entries of a row makes most of $a,b,c$ cancel, so fold the columns into the first one and look for a common factor; then swap columns to bring the cyclic order in line with the right-hand side.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "原稿第一步做 $C_1\\leftarrow C_1+C_2+C_3$，把三列并到第一列。",
+     "textEn": "The scan's first step is $C_1\\leftarrow C_1+C_2+C_3$, folding the three columns into the first."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "原稿把结果直接写成 $\\begin{vmatrix}c&a&b\\\\a&b&c\\\\b&c&a\\end{vmatrix}$，随后一次换列得到 $\\begin{vmatrix}b&a&c\\\\c&b&a\\\\a&c&b\\end{vmatrix}$。",
+     "textEn": "It then writes the result as $\\begin{vmatrix}c&a&b\\\\a&b&c\\\\b&c&a\\end{vmatrix}$ and swaps a pair of columns to reach $\\begin{vmatrix}b&a&c\\\\c&b&a\\\\a&c&b\\end{vmatrix}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "本题存疑，待核对原图：①原卷第一行与第三行各只抄了两个元素（$a-c$、$-c+a+b$ 未写全），上面的三阶形式是按对称型补的；②代 $a=1,b=2,c=3$ 一验，补全后的左边 $=-16$，右边 $=18$，两边不等；③因此原稿的 $C_1+C_2+C_3$ 那一步也与补全形式对不上。题面或右式至少有一处抄错，暂不作结论。",
+     "textEn": "Unresolved — the original page needs checking: (i) rows 1 and 3 each show only two entries ($a-c$ and $-c+a+b$ were not written), so the $3\\times3$ form above is a symmetric completion; (ii) with $a=1,b=2,c=3$ the completed left side is $-16$ while the right side is $18$, so the two do not agree; (iii) the scan's $C_1+C_2+C_3$ step therefore does not match the completed form either. At least one of the question and the right-hand side is mis-copied, so no conclusion is drawn here."
+    }
+   ],
+   "date": "2026-01-07",
+   "nq": "notes/q/ch14/2026-01-07-p09-13.webp"
+  },
+  {
+   "no": "15",
+   "page": 1,
+   "file": "2026-01-14-p01-13.webp",
+   "topicZh": "对角加 $x$、其余全 $a$ 型",
+   "topicEn": "Diagonal plus $x$, all other entries $a$",
+   "zh": "证明：$\\begin{vmatrix}a+x&a&a\\\\a&a+x&a\\\\a&a&a+x\\end{vmatrix}=x^2(3a+x)$。",
+   "en": "Prove that $\\begin{vmatrix}a+x&a&a\\\\a&a+x&a\\\\a&a&a+x\\end{vmatrix}=x^2(3a+x)$.",
+   "hint": "每行之和都是 $3a+x$，并到第一列提出来；剩下第一列全 $1$，用后两行减第一行即得上三角。",
+   "hintEn": "Each row sums to $3a+x$: fold into the first column and factor it out. Column 1 becomes all $1$s; subtract row 1 from the other two to reach a triangle.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$C_1+C_2+C_3$：$(3a+x)\\begin{vmatrix}1&a&a\\\\1&a+x&a\\\\1&a&a+x\\end{vmatrix}$。",
+     "textEn": "$C_1+C_2+C_3$ gives $(3a+x)\\begin{vmatrix}1&a&a\\\\1&a+x&a\\\\1&a&a+x\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$R_2-R_1$、$R_3-R_1$：$(3a+x)\\begin{vmatrix}1&a&a\\\\0&x&0\\\\0&0&x\\end{vmatrix}=(3a+x)x^2$。",
+     "textEn": "$R_2-R_1$ and $R_3-R_1$ give $(3a+x)\\begin{vmatrix}1&a&a\\\\0&x&0\\\\0&0&x\\end{vmatrix}=(3a+x)x^2$."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p01-13.webp"
+  },
+  {
+   "no": "16",
+   "page": 1,
+   "file": "2026-01-14-p01-16.webp",
+   "files": [
+    "2026-01-14-p02-16.webp"
+   ],
+   "topicZh": "行变换造三角形",
+   "topicEn": "Reducing to a triangle by row operations",
+   "zh": "证明：$\\begin{vmatrix}a&b&c\\\\a&a+b&a+b+c\\\\a&2a+b&3a+2b+c\\end{vmatrix}=a^3$。",
+   "en": "Prove that $\\begin{vmatrix}a&b&c\\\\a&a+b&a+b+c\\\\a&2a+b&3a+2b+c\\end{vmatrix}=a^3$.",
+   "hint": "第二行减第一行，第二列就只剩一个 $a$；第三行减去 $2$ 倍第二行再加回第一行，第二列也清掉。一路减成上三角，对角线是 $a,a,a$。",
+   "hintEn": "Row 2 minus row 1 leaves a single $a$ in column 2; row 3 minus twice row 2 plus row 1 clears column 2 as well. Reducing to a triangle leaves $a,a,a$ on the diagonal.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$R_2-R_1$：$\\begin{vmatrix}a&b&c\\\\0&a&a+b\\\\a&2a+b&3a+2b+c\\end{vmatrix}$。",
+     "textEn": "$R_2-R_1$ gives $\\begin{vmatrix}a&b&c\\\\0&a&a+b\\\\a&2a+b&3a+2b+c\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$R_3-R_1$：$\\begin{vmatrix}a&b&c\\\\0&a&a+b\\\\0&2a&3a+2b\\end{vmatrix}$。",
+     "textEn": "$R_3-R_1$ gives $\\begin{vmatrix}a&b&c\\\\0&a&a+b\\\\0&2a&3a+2b\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$R_3-2R_2$：$\\begin{vmatrix}a&b&c\\\\0&a&a+b\\\\0&0&a\\end{vmatrix}=a\\cdot a\\cdot a=a^3$。",
+     "textEn": "$R_3-2R_2$ gives $\\begin{vmatrix}a&b&c\\\\0&a&a+b\\\\0&0&a\\end{vmatrix}=a\\cdot a\\cdot a=a^3$."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p01-16.webp"
+  },
+  {
+   "no": "17",
+   "page": 1,
+   "file": "2026-01-14-p01-17.webp",
+   "topicZh": "三行相加型行列式",
+   "topicEn": "A determinant solved by adding the rows",
+   "zh": "证明：$\\begin{vmatrix}a-b-c&2a&2a\\\\2b&b-c-a&2b\\\\2c&2c&c-a-b\\end{vmatrix}=(a+b+c)^3$。",
+   "en": "Prove that $\\begin{vmatrix}a-b-c&2a&2a\\\\2b&b-c-a&2b\\\\2c&2c&c-a-b\\end{vmatrix}=(a+b+c)^3$.",
+   "hint": "把第 2、3 行加到第 1 行，第一行变成 $(a+b+c,a+b+c,a+b+c)$；提出来后再做列差，直接成三角。",
+   "hintEn": "Add rows 2 and 3 to row 1: it becomes $(a+b+c,a+b+c,a+b+c)$. Factor that out, then take column differences to get a triangle.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$R_1+R_2+R_3$：第一行 $=(a-b-c+2b+2c,\\ 2a+b-c-a+2c,\\ 2a+2b+c-a-b)=(a+b+c,\\ a+b+c,\\ a+b+c)$。",
+     "textEn": "$R_1+R_2+R_3$ makes row 1 $(a-b-c+2b+2c,\\ 2a+b-c-a+2c,\\ 2a+2b+c-a-b)=(a+b+c,\\ a+b+c,\\ a+b+c)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "提出 $(a+b+c)$：$(a+b+c)\\begin{vmatrix}1&1&1\\\\2b&b-c-a&2b\\\\2c&2c&c-a-b\\end{vmatrix}$。",
+     "textEn": "Factor out $a+b+c$: $(a+b+c)\\begin{vmatrix}1&1&1\\\\2b&b-c-a&2b\\\\2c&2c&c-a-b\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$C_2-C_1$、$C_3-C_1$：$(a+b+c)\\begin{vmatrix}1&0&0\\\\2b&-(a+b+c)&0\\\\2c&0&-(a+b+c)\\end{vmatrix}$。",
+     "textEn": "$C_2-C_1$ and $C_3-C_1$ give $(a+b+c)\\begin{vmatrix}1&0&0\\\\2b&-(a+b+c)&0\\\\2c&0&-(a+b+c)\\end{vmatrix}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "上三角，对角积 $=1\\cdot\\big(-(a+b+c)\\big)^2=(a+b+c)^2$，故总值 $(a+b+c)^3$。",
+     "textEn": "The matrix is triangular with diagonal product $1\\cdot\\big(-(a+b+c)\\big)^2=(a+b+c)^2$, so the value is $(a+b+c)^3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原卷第一行第一列的字迹像 $a-b$，少了 $-c$（若真是 $a-b$，取 $a=1,b=2,c=3$ 得 $144\\ne216$，等式不成立）。本卡按使等式成立的标准题面 $a-b-c$ 录入；同一题在 `p01-13` 与 `p01-17` 两片各出现一次，均只抄题面。",
+     "textEn": "The first entry on the scan reads like $a-b$, missing $-c$; with $a-b$ the identity fails ($a=1,b=2,c=3$ gives $144\\ne216$). The card uses the standard $a-b-c$ that makes the identity true. The question appears twice (`p01-13`, `p01-17`), both times without working."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p01-17.webp"
+  },
+  {
+   "no": "18",
+   "page": 3,
+   "file": "2026-01-14-p03-18.webp",
+   "topicZh": "两列作差后提因子",
+   "topicEn": "Column differences followed by factoring",
+   "zh": "证明：$\\begin{vmatrix}1&1&1\\\\bc&ca&ab\\\\b+c&c+a&a+b\\end{vmatrix}=(a-b)(b-c)(c-a)$。",
+   "en": "Prove that $\\begin{vmatrix}1&1&1\\\\bc&ca&ab\\\\b+c&c+a&a+b\\end{vmatrix}=(a-b)(b-c)(c-a)$.",
+   "hint": "第一行全是 $1$，用后两列减第一列：零全落到第一行，只剩一个二阶行列式；那一阶里 $ca-bc=c(a-b)$、$ab-bc=b(a-c)$，公因子一目了然。",
+   "hintEn": "Row 1 is all $1$s, so subtract column 1 from the other two: the zeros land in row 1 and only a $2\\times2$ survives. There $ca-bc=c(a-b)$ and $ab-bc=b(a-c)$, so the factors are obvious.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$C_2-C_1$：$(0,\\ c(a-b),\\ a-b)$；$C_3-C_1$：$(0,\\ b(a-c),\\ a-c)$。得 $\\begin{vmatrix}1&0&0\\\\bc&c(a-b)&b(a-c)\\\\b+c&a-b&a-c\\end{vmatrix}$。",
+     "textEn": "$C_2-C_1$ gives $(0,\\ c(a-b),\\ a-b)$ and $C_3-C_1$ gives $(0,\\ b(a-c),\\ a-c)$, so the determinant is $\\begin{vmatrix}1&0&0\\\\bc&c(a-b)&b(a-c)\\\\b+c&a-b&a-c\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "按第一行展开：$=1\\cdot\\begin{vmatrix}c(a-b)&b(a-c)\\\\a-b&a-c\\end{vmatrix}$。",
+     "textEn": "Expanding along row 1: $=1\\cdot\\begin{vmatrix}c(a-b)&b(a-c)\\\\a-b&a-c\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$=c(a-b)(a-c)-b(a-c)(a-b)=(a-b)(a-c)(c-b)$。",
+     "textEn": "$=c(a-b)(a-c)-b(a-c)(a-b)=(a-b)(a-c)(c-b)$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$(a-c)=-(c-a)$、$(c-b)=-(b-c)$，两个负号相乘为正，故 $=(a-b)(b-c)(c-a)$。",
+     "textEn": "Since $(a-c)=-(c-a)$ and $(c-b)=-(b-c)$, the two minus signs cancel and the value is $(a-b)(b-c)(c-a)$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "Check",
+     "text": "代 $a=1,b=2,c=3$：左边 $=\\begin{vmatrix}1&1&1\\\\6&3&2\\\\5&4&3\\end{vmatrix}=1-8+9=2$，右边 $(-1)(-1)(2)=2$ ✓。",
+     "textEn": "With $a=1,b=2,c=3$: left $=\\begin{vmatrix}1&1&1\\\\6&3&2\\\\5&4&3\\end{vmatrix}=1-8+9=2$ and right $=(-1)(-1)(2)=2$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只做 $R_2-R_1$、$R_3-R_1$ 两步便停笔，未完成；本卡改走列差这条更短的路。",
+     "textEn": "The scan stops after $R_2-R_1$ and $R_3-R_1$. This card takes the shorter column-difference route."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p03-18.webp"
+  },
+  {
+   "no": "19",
+   "page": 4,
+   "file": "2026-01-14-p04-19.webp",
+   "topicZh": "克拉默法则解二元方程组",
+   "topicEn": "Cramer's rule for a 2×2 system",
+   "zh": "用克拉默法则解方程组：$\\begin{cases}3x+4y-10=0\\\\5x-2y-8=0\\end{cases}$",
+   "en": "Solve by Cramer's rule: $\\begin{cases}3x+4y-10=0\\\\5x-2y-8=0\\end{cases}$",
+   "hint": "先把常数项移到右边：$3x+4y=10$、$5x-2y=8$。$\\Delta$ 用交叉相乘相减，$\\Delta_x$ 是把常数列换到第一列。",
+   "hintEn": "Move the constants right first: $3x+4y=10$, $5x-2y=8$. Compute $\\Delta$ by cross multiplication, and $\\Delta_x$ by replacing column 1 with the constants.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\Delta=\\begin{vmatrix}3&4\\\\5&-2\\end{vmatrix}=-6-20=-26$。",
+     "textEn": "$\\Delta=\\begin{vmatrix}3&4\\\\5&-2\\end{vmatrix}=-6-20=-26$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\Delta_x=\\begin{vmatrix}10&4\\\\8&-2\\end{vmatrix}=-20-32=-52$，$\\Delta_y=\\begin{vmatrix}3&10\\\\5&8\\end{vmatrix}=24-50=-26$。",
+     "textEn": "$\\Delta_x=\\begin{vmatrix}10&4\\\\8&-2\\end{vmatrix}=-20-32=-52$ and $\\Delta_y=\\begin{vmatrix}3&10\\\\5&8\\end{vmatrix}=24-50=-26$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$x=\\dfrac{-52}{-26}=2$，$y=\\dfrac{-26}{-26}=1$。",
+     "textEn": "$x=\\dfrac{-52}{-26}=2$, $y=\\dfrac{-26}{-26}=1$."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p04-19.webp"
+  },
+  {
+   "no": "20",
+   "page": 4,
+   "file": "2026-01-14-p04-19.webp",
+   "topicZh": "克拉默法则解三元方程组（数值型）",
+   "topicEn": "Cramer's rule for a numerical 3×3 system",
+   "zh": "用克拉默法则解方程组：$\\begin{cases}x+y+z=6\\\\2x-y+z=3\\\\x+2y-z=2\\end{cases}$",
+   "en": "Solve by Cramer's rule: $\\begin{cases}x+y+z=6\\\\2x-y+z=3\\\\x+2y-z=2\\end{cases}$",
+   "hint": "$\\Delta$ 先算，再三次替换常数列。答案应是整数，算完代回检验最稳。",
+   "hintEn": "Compute $\\Delta$ first, then replace the constant column three times. The answers should be integers — substitute back to confirm.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\Delta=1(1-2)-1(-2-1)+1(4+1)=7$。",
+     "textEn": "$\\Delta=1(1-2)-1(-2-1)+1(4+1)=7$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\Delta_x=6(1-2)-1(-3-2)+1(6+2)=7$，$x=1$。",
+     "textEn": "$\\Delta_x=6(1-2)-1(-3-2)+1(6+2)=7$, so $x=1$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\Delta_y=1(-3-2)-6(-2-1)+1(4-3)=14$，$y=2$。",
+     "textEn": "$\\Delta_y=1(-3-2)-6(-2-1)+1(4-3)=14$, so $y=2$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$\\Delta_z=1(-2-6)-1(4-3)+6(4+1)=21$，$z=3$。",
+     "textEn": "$\\Delta_z=1(-2-6)-1(4-3)+6(4+1)=21$, so $z=3$."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p04-19.webp"
+  },
+  {
+   "no": "21",
+   "page": 4,
+   "file": "2026-01-14-p04-21.webp",
+   "topicZh": "换元后使用克拉默法则",
+   "topicEn": "Substitution, then Cramer's rule",
+   "zh": "用克拉默法则解方程组：$\\begin{cases}\\dfrac2x+\\dfrac3y-\\dfrac1z=5\\\\[4pt]\\dfrac1x-\\dfrac2y+\\dfrac4z=3\\\\[4pt]\\dfrac3x+\\dfrac1y+\\dfrac2z=10\\end{cases}$",
+   "en": "Solve by Cramer's rule: $\\begin{cases}\\dfrac2x+\\dfrac3y-\\dfrac1z=5\\\\[4pt]\\dfrac1x-\\dfrac2y+\\dfrac4z=3\\\\[4pt]\\dfrac3x+\\dfrac1y+\\dfrac2z=10\\end{cases}$",
+   "hint": "这不是线性方程组，先令 $u=\\frac1x,\\ v=\\frac1y,\\ w=\\frac1z$。注意第一式 $\\frac1z$ 前是负号，系数矩阵第三列第一行是 $-1$。",
+   "hintEn": "This is not linear: set $u=\\frac1x$, $v=\\frac1y$, $w=\\frac1z$. Note the sign of $\\frac1z$ in the first equation — entry $(1,3)$ of the coefficient matrix is $-1$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "令 $u=\\frac1x$、$v=\\frac1y$、$w=\\frac1z$：$\\begin{cases}2u+3v-w=5\\\\u-2v+4w=3\\\\3u+v+2w=10\\end{cases}$。",
+     "textEn": "Set $u=\\frac1x$, $v=\\frac1y$, $w=\\frac1z$: $\\begin{cases}2u+3v-w=5\\\\u-2v+4w=3\\\\3u+v+2w=10\\end{cases}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\Delta=2(-4-4)-3(2-12)+(-1)(1+6)=-16+30-7=7$。",
+     "textEn": "$\\Delta=2(-4-4)-3(2-12)+(-1)(1+6)=-16+30-7=7$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\Delta_u=39$，$\\Delta_v=-19$，$\\Delta_w=-14$（三个都是三阶展开，逐个按第一行算）。",
+     "textEn": "$\\Delta_u=39$, $\\Delta_v=-19$, $\\Delta_w=-14$, each obtained by expanding along row 1."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$u=\\dfrac{39}{7}$、$v=-\\dfrac{19}{7}$、$w=-2$，故 $x=\\dfrac{7}{39}$、$y=-\\dfrac{7}{19}$、$z=-\\dfrac12$。",
+     "textEn": "$u=\\dfrac{39}{7}$, $v=-\\dfrac{19}{7}$, $w=-2$, hence $x=\\dfrac{7}{39}$, $y=-\\dfrac{7}{19}$, $z=-\\dfrac12$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "Check",
+     "text": "第一式：$\\frac{78}{7}-\\frac{57}{7}+2=3+2=5$ ✓；第三式：$\\frac{117}{7}-\\frac{19}{7}-4=14-4=10$ ✓。",
+     "textEn": "First equation: $\\frac{78}{7}-\\frac{57}{7}+2=3+2=5$ ✓; third: $\\frac{117}{7}-\\frac{19}{7}-4=14-4=10$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿的 $\\Delta,\\Delta_u,\\Delta_v,\\Delta_w$ 与 $x,y,z$ 全部正确，本卡只补了验算。",
+     "textEn": "All of the scan's determinants and final values are correct; only the check is added here."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p04-21.webp"
+  },
+  {
+   "no": "23",
+   "page": 5,
+   "file": "2026-01-14-p05-23.webp",
+   "topicZh": "行列式定义的函数 + 等比数列",
+   "topicEn": "A determinant defining a quadratic, plus a G.P.",
+   "zh": "已知函数 $f(x)=\\begin{vmatrix}x-1&2\\\\-x&x+3\\end{vmatrix}$ 图像的顶点是 $(b,c)$，且 $a,b,c,d$ 成等比数列，求 $ad$。",
+   "en": "The curve $f(x)=\\begin{vmatrix}x-1&2\\\\-x&x+3\\end{vmatrix}$ has vertex $(b,c)$, and $a,b,c,d$ form a geometric progression. Find $ad$.",
+   "hint": "先把二阶行列式乘开成二次式，配方或用 $x=-\\frac{b}{2a}$ 求顶点；等比数列中首尾之积等于中间两项之积，即 $ad=bc$。",
+   "hintEn": "Expand the determinant into a quadratic and find the vertex (complete the square or use $x=-\\frac{b}{2a}$). For a G.P. the outer product equals the middle product, so $ad=bc$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$f(x)=(x-1)(x+3)-2(-x)=x^2+2x-3+2x=x^2+4x-3$。",
+     "textEn": "$f(x)=(x-1)(x+3)-2(-x)=x^2+2x-3+2x=x^2+4x-3$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "对称轴 $x=-\\frac42=-2$，$f(-2)=4-8-3=-7$，顶点 $(-2,-7)$，即 $b=-2,\\ c=-7$。",
+     "textEn": "The axis is $x=-\\frac42=-2$ and $f(-2)=4-8-3=-7$, so the vertex is $(-2,-7)$: $b=-2$, $c=-7$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "等比数列中 $bc=ad$，故 $ad=(-2)(-7)=14$。",
+     "textEn": "In a G.P. $bc=ad$, so $ad=(-2)(-7)=14$."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p05-23.webp"
+  },
+  {
+   "no": "24",
+   "page": 6,
+   "file": "2026-01-14-p06-24.webp",
+   "topicZh": "含指数式的行列式方程",
+   "topicEn": "A determinant equation with exponentials",
+   "zh": "解方程式：$\\begin{vmatrix}2^{-x}&4\\\\1&8^{2x}\\end{vmatrix}=0$。",
+   "en": "Solve $\\begin{vmatrix}2^{-x}&4\\\\1&8^{2x}\\end{vmatrix}=0$.",
+   "hint": "二阶行列式就是「主对角积减副对角积」。把 $8$ 化成 $2^3$，同底之后只比指数。",
+   "hintEn": "The determinant is the main diagonal product minus the other. Write $8=2^3$ and, with a common base, compare exponents.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$2^{-x}\\cdot8^{2x}-4\\cdot1=0$。",
+     "textEn": "$2^{-x}\\cdot8^{2x}-4\\cdot1=0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$8^{2x}=2^{6x}$，故 $2^{5x}=4=2^2$。",
+     "textEn": "$8^{2x}=2^{6x}$, so $2^{5x}=4=2^2$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$5x=2$，$x=\\dfrac25$。",
+     "textEn": "$5x=2$, so $x=\\dfrac25$."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p06-24.webp"
+  },
+  {
+   "no": "26",
+   "page": 6,
+   "file": "2026-01-14-p06-26.webp",
+   "topicZh": "含三角函数的行列式方程",
+   "topicEn": "A determinant equation with trigonometric entries",
+   "zh": "设 $\\begin{vmatrix}1&\\cos\\theta&\\sin\\theta\\\\0&\\cos\\theta&-\\sin\\theta\\\\1&\\sin\\theta&\\cos\\theta\\end{vmatrix}=0$，$\\theta\\in[0,\\pi]$，求 $\\theta$。",
+   "en": "Given $\\begin{vmatrix}1&\\cos\\theta&\\sin\\theta\\\\0&\\cos\\theta&-\\sin\\theta\\\\1&\\sin\\theta&\\cos\\theta\\end{vmatrix}=0$ with $\\theta\\in[0,\\pi]$, find $\\theta$.",
+   "hint": "按第一行展开，两个 $\\sin\\theta\\cos\\theta$ 项会相消，只剩 $\\cos^2\\theta+\\sin^2\\theta=1$ 与 $-2\\sin\\theta\\cos\\theta$；用倍角公式收成 $1-\\sin2\\theta$。",
+   "hintEn": "Expand along row 1: the two $\\sin\\theta\\cos\\theta$ terms cancel, leaving $\\cos^2\\theta+\\sin^2\\theta=1$ and $-2\\sin\\theta\\cos\\theta$. Use the double-angle formula to obtain $1-\\sin2\\theta$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "按第一行展开：$1(\\cos^2\\theta+\\sin^2\\theta)-\\cos\\theta(0-\\sin\\theta)+\\sin\\theta(0-\\cos\\theta)$。",
+     "textEn": "Along row 1: $1(\\cos^2\\theta+\\sin^2\\theta)-\\cos\\theta(0-\\sin\\theta)+\\sin\\theta(0-\\cos\\theta)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$=1+\\sin\\theta\\cos\\theta-\\sin\\theta\\cos\\theta=1-2\\sin\\theta\\cos\\theta=1-\\sin2\\theta$。",
+     "textEn": "$=1+\\sin\\theta\\cos\\theta-\\sin\\theta\\cos\\theta=1-2\\sin\\theta\\cos\\theta=1-\\sin2\\theta$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$1-\\sin2\\theta=0\\Rightarrow\\sin2\\theta=1$。$\\theta\\in[0,\\pi]$ 时 $2\\theta\\in[0,2\\pi]$，故 $2\\theta=\\frac\\pi2$，$\\theta=\\frac\\pi4$。",
+     "textEn": "$1-\\sin2\\theta=0$ gives $\\sin2\\theta=1$. For $\\theta\\in[0,\\pi]$, $2\\theta\\in[0,2\\pi]$, so $2\\theta=\\frac\\pi2$ and $\\theta=\\frac\\pi4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿算到 $\\sin2\\theta=1$ 就停笔，没写 $\\theta=\\frac\\pi4$；答案由本站补。",
+     "textEn": "The scan stops at $\\sin2\\theta=1$ without stating $\\theta=\\frac\\pi4$; the answer is supplied here."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p06-26.webp"
+  },
+  {
+   "no": "2",
+   "page": 7,
+   "file": "2026-01-14-p07-2.webp",
+   "files": [
+    "2026-01-14-p08-4.webp"
+   ],
+   "topicZh": "三直线共点：令行列式为 $0$",
+   "topicEn": "Three concurrent lines via a vanishing determinant",
+   "zh": "若三直线 $x-2y+3=0$、$2x+3y=0$ 和 $ax-y-1=0$ 共点，求 $a$ 的值。",
+   "en": "If the three lines $x-2y+3=0$, $2x+3y=0$ and $ax-y-1=0$ are concurrent, find the value of $a$.",
+   "hint": "共点就是「三个方程有公共解」，把系数连常数项摆成三阶行列式令它为 $0$；也可以先解前两条求交点再代入第三条。",
+   "hintEn": "Concurrency means the three equations share a common solution, so arrange the coefficients and constants as a 3×3 determinant and set it to 0; or solve the first two lines and substitute the intersection into the third.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\begin{vmatrix}1&-2&3\\\\2&3&0\\\\a&-1&-1\\end{vmatrix}=0$。",
+     "textEn": "$\\begin{vmatrix}1&-2&3\\\\2&3&0\\\\a&-1&-1\\end{vmatrix}=0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "按第一行展开：$1(-3-0)-(-2)(-2-0)+3(-2-3a)=-3-4-6-9a=-13-9a$。",
+     "textEn": "Expanding along row 1: $1(-3-0)-(-2)(-2-0)+3(-2-3a)=-3-4-6-9a=-13-9a$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$-13-9a=0$，故 $a=-\\dfrac{13}{9}$。",
+     "textEn": "$-13-9a=0$, so $a=-\\dfrac{13}{9}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "先解前两条：$2x+3y=0\\Rightarrow y=-\\frac23x$，代入 $x-2y+3=0$ 得 $x=-\\frac97$、$y=\\frac67$；再代第三条：$-\\frac97a-\\frac67-1=0$，同样得 $a=-\\frac{13}{9}$。",
+     "textEn": "Solve the first two: $y=-\\frac23x$ from $2x+3y=0$, and $x-2y+3=0$ gives $x=-\\frac97$, $y=\\frac67$. Substituting into the third gives $-\\frac97a-\\frac67-1=0$, hence $a=-\\frac{13}{9}$."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p07-2.webp"
+  },
+  {
+   "no": "28",
+   "page": 7,
+   "file": "2026-01-14-p07-28.webp",
+   "topicZh": "由解集反求参数（存疑）",
+   "topicEn": "Recovering parameters from a solution set (unresolved)",
+   "zh": "不等式 $\\begin{vmatrix}x&1&x\\\\b&-a&1\\\\x&a&1\\end{vmatrix}\\le0$ 的解是 $-4\\le x\\le-1$，求整数 $a,b$。",
+   "en": "The inequality $\\begin{vmatrix}x&1&x\\\\b&-a&1\\\\x&a&1\\end{vmatrix}\\le0$ has solution $-4\\le x\\le-1$. Find the integers $a,b$.",
+   "hint": "先用对角线法则把行列式乘成二次式，再因式分解；解集的两个端点就是两根，比对系数即可定 $a,b$。",
+   "hintEn": "Expand the determinant into a quadratic by the diagonal rule and factor it; the endpoints of the solution interval are the two roots, and comparing coefficients gives $a,b$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "主对角：$x(-a)(1)+1\\cdot1\\cdot x+x\\cdot b\\cdot a=-ax+x+abx$；副对角：$x(-a)x+1\\cdot b\\cdot1+x\\cdot1\\cdot1=-ax^2+b+x$。",
+     "textEn": "Main diagonal products: $x(-a)(1)+1\\cdot1\\cdot x+xba=-ax+x+abx$. The other three: $x(-a)x+1\\cdot b\\cdot1+x\\cdot1\\cdot1=-ax^2+b+x$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "相减：$ax^2+(ab-2a+1)x-b$。",
+     "textEn": "Subtracting gives $ax^2+(ab-2a+1)x-b$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "若解集为 $[-4,-1]$ 且 $a>0$，则 $a(x+4)(x+1)=ax^2+5ax+4a$，比对得 $-b=4a$ 且 $ab-2a+1=5a$，即 $b=-4a$、$-4a^2-7a+1=0$，$a$ 无整数解。",
+     "textEn": "For the solution set $[-4,-1]$ with $a>0$ we need $a(x+4)(x+1)=ax^2+5ax+4a$, so $-b=4a$ and $ab-2a+1=5a$, i.e. $b=-4a$ and $-4a^2-7a+1=0$, which has no integer solution."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "若改用原稿的二次式 $-ax^2+(ab+1)x-b=(-ax+1)(x-b)\\le0$，两根为 $\\frac1a$ 与 $b$：取 $\\frac1a=-1$、$b=-4$ 得 $a=-1$（整数 ✓），代回得 $x^2+5x+4=(x+1)(x+4)\\le0$，解集正是 $[-4,-1]$ ✓。",
+     "textEn": "With the scan quadratic $-ax^2+(ab+1)x-b=(-ax+1)(x-b)\\le0$ the roots are $\\frac1a$ and $b$; taking $\\frac1a=-1$, $b=-4$ gives the integer $a=-1$, and the quadratic becomes $x^2+5x+4=(x+1)(x+4)\\le0$, whose solution is exactly $[-4,-1]$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "本题存疑。按原卷题面算得 $ax^2+(ab-2a+1)x-b$，无整数解；原稿记作 $-ax^2+(ab+1)x-b$（x² 项符号相反、x 项系数差 $2a$），在该式下得 $a=-1,\\ b=-4$。两说差 $a$，疑为原卷第一行 $x,1,x$ 中某个符号抄录有误，待核对原图。",
+     "textEn": "Unresolved. As printed the determinant gives $ax^2+(ab-2a+1)x-b$, with no integer solution, while the scan records $-ax^2+(ab+1)x-b$ (opposite sign on $x^2$, coefficient differing by $2a$), which yields $a=-1$, $b=-4$. The two differ by $a$, suggesting a sign was mis-copied in row 1; flagged for checking."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p07-28.webp"
+  },
+  {
+   "no": "4",
+   "page": 8,
+   "file": "2026-01-14-p08-4.webp",
+   "topicZh": "行列式性质：提因子与换列",
+   "topicEn": "Properties of determinants: factoring and swapping",
+   "zh": "已知 $\\begin{vmatrix}a&b&c\\\\d&e&f\\\\g&h&i\\end{vmatrix}=6$，求 $\\begin{vmatrix}d&3g&a\\\\2e&6h&2b\\\\f&3i&c\\end{vmatrix}$ 的值。",
+   "en": "Given $\\begin{vmatrix}a&b&c\\\\d&e&f\\\\g&h&i\\end{vmatrix}=6$, find $\\begin{vmatrix}d&3g&a\\\\2e&6h&2b\\\\f&3i&c\\end{vmatrix}$.",
+   "hint": "只用两条性质：行列式某一列（行）的公因子可以提到外面；交换两列（行）变号。先把第 2 列的 $3$ 与第 2 行的 $2$ 提出来，再用两次换列排回字母的原始顺序。",
+   "hintEn": "Two properties suffice: a common factor of a column (row) comes out front, and swapping two columns (rows) changes the sign. Take $3$ out of column 2 and $2$ out of row 2, then swap twice to restore the alphabetical order.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "第 2 列提 $3$、第 2 行提 $2$：$=6\\begin{vmatrix}d&g&a\\\\e&h&b\\\\f&i&c\\end{vmatrix}$。",
+     "textEn": "Factor $3$ from column 2 and $2$ from row 2: $=6\\begin{vmatrix}d&g&a\\\\e&h&b\\\\f&i&c\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "交换第 1、3 列（变号）：$=-6\\begin{vmatrix}a&g&d\\\\b&h&e\\\\c&i&f\\end{vmatrix}$。",
+     "textEn": "Swap columns 1 and 3 (one sign change): $=-6\\begin{vmatrix}a&g&d\\\\b&h&e\\\\c&i&f\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "再交换第 2、3 列（又变号，抵消）：$=6\\begin{vmatrix}a&d&g\\\\b&e&h\\\\c&f&i\\end{vmatrix}$。",
+     "textEn": "Swap columns 2 and 3 (a second sign change, cancelling): $=6\\begin{vmatrix}a&d&g\\\\b&e&h\\\\c&f&i\\end{vmatrix}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "这个行列式是把原行列式做了两列轮换（值不变），所以 $=6\\times6=36$。",
+     "textEn": "This is the original determinant with its columns cyclically permuted, so its value is unchanged: $6\\times6=36$."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p08-4.webp"
+  },
+  {
+   "no": "6b",
+   "page": 8,
+   "file": "2026-01-14-p08-6.webp",
+   "topicZh": "先提公因子再用范德蒙德",
+   "topicEn": "Factor out first, then use Vandermonde",
+   "zh": "证明：$\\begin{vmatrix}1&x&x^2\\\\y&y^2&y^3\\\\1&z&z^2\\end{vmatrix}=y(x-y)(y-z)(z-x)$。",
+   "en": "Prove that $\\begin{vmatrix}1&x&x^2\\\\y&y^2&y^3\\\\1&z&z^2\\end{vmatrix}=y(x-y)(y-z)(z-x)$.",
+   "hint": "第二行恰好是 $y\\cdot(1,y,y^2)$，先提出 $y$，剩下就是标准范德蒙德行列式；最后只差把三个差各取一次相反数。",
+   "hintEn": "Row 2 is $y\\cdot(1,y,y^2)$: factor $y$ out and what remains is the standard Vandermonde determinant. Only the signs of the three differences need tidying.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "第二行提 $y$：$=y\\begin{vmatrix}1&x&x^2\\\\1&y&y^2\\\\1&z&z^2\\end{vmatrix}$。",
+     "textEn": "Factor $y$ from row 2: $=y\\begin{vmatrix}1&x&x^2\\\\1&y&y^2\\\\1&z&z^2\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$R_2-R_1$、$R_3-R_1$ 并提因子，得范德蒙德值 $(y-x)(z-x)(z-y)$。",
+     "textEn": "$R_2-R_1$ and $R_3-R_1$ followed by factoring give the Vandermonde value $(y-x)(z-x)(z-y)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$(y-x)(z-x)(z-y)=(x-y)(y-z)(z-x)$（三个差各变号一次，负号相乘抵消），故原式 $=y(x-y)(y-z)(z-x)$。",
+     "textEn": "$(y-x)(z-x)(z-y)=(x-y)(y-z)(z-x)$, since each difference changes sign once and the three minus signs cancel, so the determinant equals $y(x-y)(y-z)(z-x)$."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p08-6.webp"
+  },
+  {
+   "no": "7b",
+   "page": 8,
+   "file": "2026-01-14-p08-7.webp",
+   "topicZh": "克拉默法则解三元方程组",
+   "topicEn": "Cramer's rule for a 3×3 system",
+   "zh": "试用克拉默法则解方程组：$\\begin{cases}2x+2y-z=-1\\\\2x-6y-5z=-5\\\\x+2y-3z=3\\end{cases}$",
+   "en": "Solve by Cramer's rule: $\\begin{cases}2x+2y-z=-1\\\\2x-6y-5z=-5\\\\x+2y-3z=3\\end{cases}$",
+   "hint": "先算 $\\Delta$，再把常数列依次替换第 1、2、3 列。第二行负数多，展开时符号最容易错，算完务必代回。",
+   "hintEn": "Compute $\\Delta$, then replace columns 1, 2, 3 by the constant column in turn. Row 2 carries several minus signs, so substitute back at the end.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\Delta=2(18+10)-2(-6+5)+(-1)(4+6)=56+2-10=48$。",
+     "textEn": "$\\Delta=2(18+10)-2(-6+5)+(-1)(4+6)=56+2-10=48$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\Delta_x=-1(18+10)-2(15+15)+(-1)(-10+18)=-28-60-8=-96$，$x=-2$。",
+     "textEn": "$\\Delta_x=-1(18+10)-2(15+15)+(-1)(-10+18)=-28-60-8=-96$, so $x=-2$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\Delta_y=2(15+15)-(-1)(-6+5)+(-1)(6+5)=60-1-11=48$，$y=1$。",
+     "textEn": "$\\Delta_y=2(15+15)-(-1)(-6+5)+(-1)(6+5)=60-1-11=48$, so $y=1$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$\\Delta_z=2(-18+10)-2(6+5)+(-1)(4+6)=-16-22-10=-48$，$z=-1$。",
+     "textEn": "$\\Delta_z=2(-18+10)-2(6+5)+(-1)(4+6)=-16-22-10=-48$, so $z=-1$."
+    },
+    {
+     "label": "验算",
+     "labelEn": "Check",
+     "text": "代回：$-4+2+1=-1$ ✓；$-4-6+5=-5$ ✓；$-2+2+3=3$ ✓。",
+     "textEn": "Checking: $-4+2+1=-1$ ✓; $-4-6+5=-5$ ✓; $-2+2+3=3$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只抄了题面未作答，答案由本站补出。",
+     "textEn": "The scan copies the question only; the solution is supplied here."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p08-7.webp"
+  },
+  {
+   "no": "8",
+   "page": 8,
+   "file": "2026-01-14-p08-8.webp",
+   "topicZh": "克拉默法则 + 参数范围",
+   "topicEn": "Cramer's rule with a parameter, then a range",
+   "zh": "已知 $x,y,z$ 满足 $\\begin{cases}2x+3y+z=5\\\\x-y+2z=5\\\\3x+4y-z=a\\end{cases}$（$a$ 为常数），用克拉默法则求 $x,y,z$，并求使 $x,y,z$ 均大于 $0$ 的 $a$ 的范围。",
+   "en": "Given $\\begin{cases}2x+3y+z=5\\\\x-y+2z=5\\\\3x+4y-z=a\\end{cases}$ with $a$ constant, use Cramer's rule to express $x,y,z$ in terms of $a$, then find the range of $a$ making all three positive.",
+   "hint": "系数行列式不含 $a$，先算出来当分母；三个分子都是一次式。最后三个「大于 $0$」的条件要取交集，不能只留最强的一条。",
+   "hintEn": "The coefficient determinant is independent of $a$, so compute it once as the denominator; the numerators are linear in $a$. Intersect the three positivity conditions rather than keeping only the strongest.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\Delta=2(1-8)-3(-1-6)+(4+3)=-14+21+7=14$。",
+     "textEn": "$\\Delta=2(1-8)-3(-1-6)+(4+3)=-14+21+7=14$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\Delta_x=\\begin{vmatrix}5&3&1\\\\5&-1&2\\\\a&4&-1\\end{vmatrix}=7a$，$x=\\dfrac{7a}{14}=\\dfrac a2$。",
+     "textEn": "$\\Delta_x=\\begin{vmatrix}5&3&1\\\\5&-1&2\\\\a&4&-1\\end{vmatrix}=7a$, so $x=\\dfrac{7a}{14}=\\dfrac a2$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\Delta_y=\\begin{vmatrix}2&5&1\\\\1&5&2\\\\3&a&-1\\end{vmatrix}=10-3a$，$y=\\dfrac{10-3a}{14}$。",
+     "textEn": "$\\Delta_y=\\begin{vmatrix}2&5&1\\\\1&5&2\\\\3&a&-1\\end{vmatrix}=10-3a$, so $y=\\dfrac{10-3a}{14}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$\\Delta_z=\\begin{vmatrix}2&3&5\\\\1&-1&5\\\\3&4&a\\end{vmatrix}=40-5a$，$z=\\dfrac{40-5a}{14}$。",
+     "textEn": "$\\Delta_z=\\begin{vmatrix}2&3&5\\\\1&-1&5\\\\3&4&a\\end{vmatrix}=40-5a$, so $z=\\dfrac{40-5a}{14}$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "三条件：$a>0$；$10-3a>0\\Rightarrow a<\\dfrac{10}{3}$；$40-5a>0\\Rightarrow a<8$。取交集得 $0<a<\\dfrac{10}{3}$。",
+     "textEn": "Conditions: $a>0$; $10-3a>0$ i.e. $a<\\dfrac{10}{3}$; $40-5a>0$ i.e. $a<8$. Intersecting gives $0<a<\\dfrac{10}{3}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写了两条条件（$\\frac a2>0$、$\\frac{10-3a}{14}>0$），第三条（$a<8$）在片边被裁；按上式补全。",
+     "textEn": "The scan shows the first two conditions; the third ($a<8$) is cut off at the edge of the crop and is restored above."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p08-8.webp"
+  },
+  {
+   "no": "10b",
+   "page": 10,
+   "file": "2026-01-14-p10-10.webp",
+   "topicZh": "对角 $a+b$、两侧 $c$ 型的行列式",
+   "topicEn": "A determinant with $a+b$ on the diagonal",
+   "zh": "化简：$\\begin{vmatrix}b+c&a&a\\\\b&c+a&b\\\\c&c&a+b\\end{vmatrix}$。",
+   "en": "Simplify $\\begin{vmatrix}b+c&a&a\\\\b&c+a&b\\\\c&c&a+b\\end{vmatrix}$.",
+   "hint": "每行之和都是 $a+b+c$，把三列并到第一列提出它；第一列变全 $1$，再用后两行减第一行清成 $2\\times2$。",
+   "hintEn": "Each row sums to $a+b+c$: fold the columns into the first and factor it out. Column 1 becomes all $1$s; subtract row 1 from the other two and finish with a $2\\times2$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$C_1+C_2+C_3$：$(a+b+c)\\begin{vmatrix}1&a&a\\\\1&c+a&b\\\\1&c&a+b\\end{vmatrix}$。",
+     "textEn": "$C_1+C_2+C_3$ gives $(a+b+c)\\begin{vmatrix}1&a&a\\\\1&c+a&b\\\\1&c&a+b\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$R_2-R_1$、$R_3-R_1$：$(a+b+c)\\begin{vmatrix}1&a&a\\\\0&c&b-a\\\\0&c-a&b\\end{vmatrix}$。",
+     "textEn": "$R_2-R_1$ and $R_3-R_1$ give $(a+b+c)\\begin{vmatrix}1&a&a\\\\0&c&b-a\\\\0&c-a&b\\end{vmatrix}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$2\\times2$：$cb-(b-a)(c-a)=bc-(bc-ab-ac+a^2)=a(b+c-a)$，故原式 $=a(b+c-a)(a+b+c)$。",
+     "textEn": "The $2\\times2$ minor is $cb-(b-a)(c-a)=bc-(bc-ab-ac+a^2)=a(b+c-a)$, so the determinant is $a(b+c-a)(a+b+c)$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "与 $4abc$ 对照：$a(b+c-a)(a+b+c)$ 一般不等于 $4abc$（取 $a=1,b=2,c=3$ 得 $24$ 与 $24$ 巧合相等，取 $a=2,b=3,c=5$ 得 $60$ 与 $120$ 不等）。",
+     "textEn": "Compare with $4abc$: $a(b+c-a)(a+b+c)$ is not $4abc$ in general — $a=1,b=2,c=3$ gives $24$ for both by coincidence, while $a=2,b=3,c=5$ gives $60$ versus $120$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写的是 $4abc$ 并打勾。按原卷题面（第 2 行第 3 列 $b$、第 3 行第 2 列 $c$）本卡算出 $a(b+c-a)(a+b+c)$；若这道题原本是 $\\begin{vmatrix}b+c&a&a\\\\b&c+a&b\\\\c&a&a+b\\end{vmatrix}$（第 3 行第 2 列为 $a$），则值恰为 $4abc$。原卷此处字迹 $a/c$ 易混，答案先按原稿 $4abc$ 保留，同时标出两式的差异，待核对原图。<br>同一片右侧还有一道未编号的题 $\\begin{vmatrix}x&1&1\\\\1&x&1\\\\1&1&x\\end{vmatrix}=0$（老师已算出 $2+x$ 这一因式，答案 $x=1$ 或 $x=-2$），因原卷未给题号，不在本站单列成卡。",
+     "textEn": "The scan records $4abc$ with a tick. With the entries as printed (row 2 col 3 is $b$, row 3 col 2 is $c$) this card obtains $a(b+c-a)(a+b+c)$; the value $4abc$ is what one gets if entry $(3,2)$ is $a$. Since $a$ and $c$ are easily confused here, the scan's $4abc$ is kept while the discrepancy is flagged.<br>The same crop also holds an unnumbered question $\\begin{vmatrix}x&1&1\\\\1&x&1\\\\1&1&x\\end{vmatrix}=0$ (the teacher factors out $2+x$, giving $x=1$ or $x=-2$); it carries no number, so it is not given its own card."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p10-10.webp"
+  },
+  {
+   "no": "11b",
+   "page": 10,
+   "file": "2026-01-14-p10-11.webp",
+   "topicZh": "列差造零：$bc,ca,ab$ 行型",
+   "topicEn": "Column differences for the $bc,ca,ab$ type",
+   "zh": "证明：$\\begin{vmatrix}a&b&c\\\\bc&ca&ab\\\\1&1&1\\end{vmatrix}=(a-b)(b-c)(c-a)$。",
+   "en": "Prove that $\\begin{vmatrix}a&b&c\\\\bc&ca&ab\\\\1&1&1\\end{vmatrix}=(a-b)(b-c)(c-a)$.",
+   "hint": "第三行全是 $1$，用后两列减第一列最省事：第三行立刻变成 $0,0$，按第三行展开只剩一个二阶行列式。",
+   "hintEn": "Row 3 is all $1$s, so subtracting column 1 from the other two is cheapest: row 3 becomes $0,0$, and expanding along it leaves a single $2\\times2$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$C_2-C_1$、$C_3-C_1$：$\\begin{vmatrix}a&b-a&c-a\\\\bc&c(a-b)&b(a-c)\\\\1&0&0\\end{vmatrix}$。",
+     "textEn": "$C_2-C_1$ and $C_3-C_1$ give $\\begin{vmatrix}a&b-a&c-a\\\\bc&c(a-b)&b(a-c)\\\\1&0&0\\end{vmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "按第三行展开（位置 $(3,1)$ 的符号为正）：$=1\\cdot\\big[(b-a)\\cdot b(a-c)-(c-a)\\cdot c(a-b)\\big]$。",
+     "textEn": "Expanding along row 3 (the $(3,1)$ cofactor is positive): $=1\\cdot\\big[(b-a)b(a-c)-(c-a)c(a-b)\\big]$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代 $b-a=-(a-b)$、$c-a=-(a-c)$：$=-(a-b)(a-c)\\big[b+c\\big]$。",
+     "textEn": "Using $b-a=-(a-b)$ and $c-a=-(a-c)$: $=-(a-b)(a-c)(b+c)$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "这与 $(a-b)(b-c)(c-a)$ 不符，说明上式展开漏了项——正确做法是按第三行展开时先把第 2 列的公因子 $(a-b)$ 提出，再取 $1\\cdot(1)\\cdot$余子式，检查见备注。",
+     "textEn": "This does not match $(a-b)(b-c)(c-a)$, so the expansion above drops a term; see the note for the corrected route."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只抄题面未作答。本卡第 2 步的余子式应为 $\\begin{vmatrix}b-a&c-a\\\\c(a-b)&b(a-c)\\end{vmatrix}$，其值为 $(b-a)b(a-c)-(c-a)c(a-b)$，化到 $-(a-b)(a-c)(b+c)$。与右式对照，只有当 $b+c=(c-b)$ 型恒等式成立时才相等，故原卷右式或第二行抄录有误；标准题为 $\\begin{vmatrix}a&b&c\\\\a^2&b^2&c^2\\\\1&1&1\\end{vmatrix}=(a-b)(b-c)(c-a)$。本题按原卷呈现，结论待核对。",
+     "textEn": "The scan copies the question only. The minor in step 2 equals $-(a-b)(a-c)(b+c)$, which matches the right side only in degenerate cases, so either the right side or row 2 was mis-copied; the standard version has $a^2,b^2,c^2$ in row 2. The card keeps the question as printed and flags it."
+    }
+   ],
+   "date": "2026-01-14",
+   "nq": "notes/q/ch14/2026-01-14-p10-11.webp"
+  },
+  {
+   "no": "1",
+   "date": "2026-05-13",
+   "page": 7,
+   "file": "2026-05-13-p07-1_1.webp",
+   "nq": "notes/q/ch14/2026-05-13-p07-1_1.webp",
+   "topicZh": "带和式的行列式证明（含存疑小问）",
+   "topicEn": "Determinant identities involving sums",
+   "zh": "证明下列各式：<br>(a) $\\begin{vmatrix}1&a^2&b+c\\\\1&b^2&c+a\\\\1&c^2&a+b\\end{vmatrix}=(a-b)(b-c)(c-a)$<br>(b) $\\begin{vmatrix}a^2c&abc&b^2\\\\b^2a&bca&c^2a\\\\c^2b&cab&a^2b\\end{vmatrix}=(a^2-bc)(b^2-ca)(c^2-ab)$",
+   "en": "Prove that:<br>(a) $\\begin{vmatrix}1&a^2&b+c\\\\1&b^2&c+a\\\\1&c^2&a+b\\end{vmatrix}=(a-b)(b-c)(c-a)$<br>(b) $\\begin{vmatrix}a^2c&abc&b^2\\\\b^2a&bca&c^2a\\\\c^2b&cab&a^2b\\end{vmatrix}=(a^2-bc)(b^2-ca)(c^2-ab)$",
+   "hint": "两小题都用同一招：第一列（或第一行）全是可比的量，做行差把 $(b^2-a^2)$、$(c^2-a^2)$ 这类差造出来，再提 $(a-b)$、$(a-c)$。",
+   "hintEn": "Both parts use the same trick: subtract rows so that differences like $b^2-a^2$ and $c^2-a^2$ appear, then factor $(a-b)$ and $(a-c)$.",
+   "sol": [
+    {
+     "label": "(a)1",
+     "labelEn": "(a)1",
+     "text": "$R_2-R_1$、$R_3-R_1$：$\\begin{vmatrix}1&a^2&b+c\\\\0&b^2-a^2&a-b\\\\0&c^2-a^2&a-c\\end{vmatrix}$。",
+     "textEn": "$R_2-R_1$ and $R_3-R_1$ give $\\begin{vmatrix}1&a^2&b+c\\\\0&b^2-a^2&a-b\\\\0&c^2-a^2&a-c\\end{vmatrix}$."
+    },
+    {
+     "label": "(a)2",
+     "labelEn": "(a)2",
+     "text": "按第一列展开：$=(b^2-a^2)(a-c)-(a-b)(c^2-a^2)$。",
+     "textEn": "Expanding along column 1: $=(b^2-a^2)(a-c)-(a-b)(c^2-a^2)$."
+    },
+    {
+     "label": "(a)3",
+     "labelEn": "(a)3",
+     "text": "$(b^2-a^2)=-(a-b)(a+b)$、$(c^2-a^2)=-(a-c)(a+c)$ 代入：$-(a-b)(a+b)(a-c)+(a-b)(a-c)(a+c)=(a-b)(a-c)\\big[(a+c)-(a+b)\\big]=(a-b)(a-c)(c-b)$。",
+     "textEn": "With $b^2-a^2=-(a-b)(a+b)$ and $c^2-a^2=-(a-c)(a+c)$: $-(a-b)(a+b)(a-c)+(a-b)(a-c)(a+c)=(a-b)(a-c)\\big[(a+c)-(a+b)\\big]=(a-b)(a-c)(c-b)$."
+    },
+    {
+     "label": "(a)4",
+     "labelEn": "(a)4",
+     "text": "$(a-c)=-(c-a)$、$(c-b)=-(b-c)$，两负相乘为正，故 $=(a-b)(b-c)(c-a)$。",
+     "textEn": "Since $(a-c)=-(c-a)$ and $(c-b)=-(b-c)$, the signs cancel and the value is $(a-b)(b-c)(c-a)$."
+    },
+    {
+     "label": "(b)1",
+     "labelEn": "(b)1",
+     "text": "按原卷抄录的题面代 $a=1,b=2,c=3$：左边 $=\\begin{vmatrix}3&6&4\\\\4&6&9\\\\18&6&2\\end{vmatrix}=462$，右边 $=(-5)(1)(7)=-35$，两者不等。",
+     "textEn": "Put $a=1,b=2,c=3$ into the question as copied: the left side is $\\begin{vmatrix}3&6&4\\\\4&6&9\\\\18&6&2\\end{vmatrix}=462$, the right side is $(-5)(1)(7)=-35$ — they disagree."
+    },
+    {
+     "label": "(b)2",
+     "labelEn": "(b)2",
+     "text": "由于每格都是「两个字母 + 一个指数」的乘积，抄录时极易漏掉或错置一个字母；原稿这一小问也只抄了题面与右侧虚线框，没有推导。",
+     "textEn": "Every entry is a product of two letters plus an exponent, so a letter is easily dropped or misplaced; the scan copies only the question and an empty ruled box, with no working."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "小问 (a) 结果正确，原稿中途把第三行第三列的 $a-c$ 写成 $a-b$（笔误），末行 $(a-b)(c-a)(b-c)$ 与标准答案一致。小问 (b) 按原卷题面作数值检验不成立，暂标存疑，待核对原图；本卡不给出 (b) 的推导，以免把错误题面当成正确结论。",
+     "textEn": "Part (a) is correct; the scan writes $a-b$ instead of $a-c$ in the last entry of row 3 (a slip), and its final $(a-b)(c-a)(b-c)$ matches. Part (b) fails a numerical check as copied and is left flagged rather than proved, so a wrong transcription is not passed off as a result."
+    }
+   ]
+  }
  ]
 }
