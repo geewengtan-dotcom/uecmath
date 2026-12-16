@@ -9096,6 +9096,46 @@
      "textEn": "With only two unknowns, substitution is quicker: $x-y=1$ gives $x=y+1$, and substituting into $3x+2y=8$ gives $3(y+1)+2y=8$, so $5y=5$, $y=1$ and $x=2$. Gaussian elimination pays off from three unknowns upward, or when the steps must be written as code."
     }
    ]
+  },
+  {
+   "no": "14",
+   "date": "2026-05-13",
+   "page": 7,
+   "file": "2026-05-13-p07-12.webp",
+   "nq": "notes/q/ch15/2026-05-13-p07-12.webp",
+   "topicZh": "由逆矩阵的元素反求原矩阵未知数",
+   "topicEn": "Recovering an unknown entry from one entry of the inverse",
+   "zh": "已知矩阵 $A=\\begin{pmatrix}1&2&a\\\\2&b&3\\\\c&0&8\\end{pmatrix}$ 的逆矩阵是 $\\begin{pmatrix}-40&u&x\\\\13&v&y\\\\5&w&z\\end{pmatrix}$，则 $b$ 的值为",
+   "en": "The inverse of $A=\\begin{pmatrix}1&2&a\\\\2&b&3\\\\c&0&8\\end{pmatrix}$ is $\\begin{pmatrix}-40&u&x\\\\13&v&y\\\\5&w&z\\end{pmatrix}$. The value of $b$ is",
+   "hint": "不必整条求逆。$AA^{-1}=I$，只要挑 $b$ 出现的那一格列出方程即可：第 2 行乘第 1 列。",
+   "hintEn": "There is no need to invert the whole matrix. Since $AA^{-1}=I$, take the single entry where $b$ appears: row 2 times column 1.",
+   "opts": [
+    "$-5$",
+    "$-1$",
+    "$1$",
+    "$5$"
+   ],
+   "ans": "D",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$AA^{-1}$ 的第 2 行第 1 列是 $2(-40)+b(13)+3(5)$，而 $I$ 的该位置为 $0$。",
+     "textEn": "Entry $(2,1)$ of $AA^{-1}$ is $2(-40)+b(13)+3(5)$, while the same position in $I$ is $0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$-80+13b+15=0\\Rightarrow 13b=65\\Rightarrow b=5$，选 D。",
+     "textEn": "$-80+13b+15=0\\Rightarrow 13b=65\\Rightarrow b=5$, so D."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "本题只需一格方程即可定 $b$，其余未知数 $a,c,u,\\dots$ 都不必求——原稿正是只取 $(2,1)$ 这一格。同片下方是行列式证明题（$\\begin{vmatrix}1&a^{2}&b+c\\end{vmatrix}$ 一类），属第 14 章，另有卡，不在此重复。",
+     "textEn": "One entry equation already pins down $b$; the other unknowns $a,c,u,\\dots$ are not needed, and the scan likewise uses only entry $(2,1)$. Below the same crop lies a determinant identity question belonging to Chapter 14, which has its own card."
+    }
+   ]
   }
  ],
  "26": [
@@ -27354,6 +27394,276 @@
    ],
    "files": [
     "2025-11-26-p05-3_0.webp"
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2026-05-13",
+   "page": 3,
+   "file": "2026-05-13-p03-5.webp",
+   "nq": "notes/q/ch13/2026-05-13-p03-5.webp",
+   "topicZh": "等差乘等比型级数求和",
+   "topicEn": "Summing a series of the form (arithmetic) x (geometric)",
+   "zh": "求级数 $\\sum_{n=1}^{\\infty}\\dfrac{n}{2^{n}}$ 的和。",
+   "en": "Find the sum of the series $\\sum_{n=1}^{\\infty}\\dfrac{n}{2^{n}}$.",
+   "hint": "通项是 $n\\cdot\\left(\\dfrac12\\right)^{n}$，等差数列乘等比数列。写出 $S$ 与 $2S$ 后错位相减，剩下的尾巴正好是等比级数。",
+   "hintEn": "The general term is $n\\cdot\\left(\\dfrac12\\right)^{n}$, an arithmetic factor times a geometric one. Write $S$ and $2S$, then subtract to leave a geometric tail.",
+   "sol": [
+    {
+     "label": "写出 $S$ 与 $2S$",
+     "labelEn": "Write $S$ and $2S$",
+     "text": "$S=\\dfrac{1}{2^{1}}+\\dfrac{2}{2^{2}}+\\dfrac{3}{2^{3}}+\\dfrac{4}{2^{4}}+\\cdots$，两边乘 $2$ 得 $2S=1+\\dfrac{2}{2^{1}}+\\dfrac{3}{2^{2}}+\\dfrac{4}{2^{3}}+\\cdots$。",
+     "textEn": "$S=\\dfrac{1}{2^{1}}+\\dfrac{2}{2^{2}}+\\dfrac{3}{2^{3}}+\\dfrac{4}{2^{4}}+\\cdots$; multiplying by $2$ gives $2S=1+\\dfrac{2}{2^{1}}+\\dfrac{3}{2^{2}}+\\dfrac{4}{2^{3}}+\\cdots$."
+    },
+    {
+     "label": "错位相减",
+     "labelEn": "Subtract after shifting one place",
+     "text": "两式逐列相减，每列是 $\\dfrac{k}{2^{k-1}}-\\dfrac{k}{2^{k}}=\\dfrac{1}{2^{k}}$，所以 $2S-S=1+\\dfrac{1}{2}+\\dfrac{1}{2^{2}}+\\dfrac{1}{2^{3}}+\\cdots$，即 $S=1+\\dfrac{1}{2}+\\dfrac{1}{2^{2}}+\\cdots$。",
+     "textEn": "Subtracting column by column gives $\\dfrac{k}{2^{k-1}}-\\dfrac{k}{2^{k}}=\\dfrac{1}{2^{k}}$ in every column, so $2S-S=1+\\dfrac{1}{2}+\\dfrac{1}{2^{2}}+\\dfrac{1}{2^{3}}+\\cdots$, that is $S=1+\\dfrac{1}{2}+\\dfrac{1}{2^{2}}+\\cdots$."
+    },
+    {
+     "label": "求和",
+     "labelEn": "Evaluate",
+     "text": "首项 $1$、公比 $\\dfrac12$，故 $S=\\dfrac{1}{1-\\frac12}=2$。",
+     "textEn": "First term $1$, ratio $\\dfrac12$, so $S=\\dfrac{1}{1-\\frac12}=2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "用公式 $\\sum_{n=1}^{\\infty}nx^{n}=\\dfrac{x}{(1-x)^{2}}$（$|x|<1$）直接代入 $x=\\dfrac12$：$S=\\dfrac{\\frac12}{\\left(1-\\frac12\\right)^{2}}=\\dfrac{\\frac12}{\\frac14}=2$。",
+     "textEn": "Use $\\sum_{n=1}^{\\infty}nx^{n}=\\dfrac{x}{(1-x)^{2}}$ for $|x|<1$ with $x=\\dfrac12$: $S=\\dfrac{\\frac12}{\\left(1-\\frac12\\right)^{2}}=\\dfrac{\\frac12}{\\frac14}=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在通项旁圈了「AP」与「GP」，就是提醒这种「等差 × 等比」要用乘公比再错位相减；原稿把 $2S-S$ 写成「②−①」，方向与本站相反但结果一样。",
+     "textEn": "The scan circles AP and GP beside the general term, flagging the multiply-then-shift trick. It writes the subtraction as (2)-(1) rather than (1)-(2); the result is unchanged."
+    }
+   ]
+  },
+  {
+   "no": "19",
+   "date": "2026-05-13",
+   "page": 5,
+   "file": "2026-05-13-p05-19.webp",
+   "nq": "notes/q/ch13/2026-05-13-p05-19.webp",
+   "topicZh": "由前 n 项和求通项并证等差",
+   "topicEn": "From the partial sum to the general term, then proving an AP",
+   "zh": "已知一数列的前 $n$ 项和为 $S_{n}=\\dfrac{n(3n+5)}{4}$。<br>(a) 求数列的首项 $a_{1}$；<br>(b) 求数列的通项公式 $a_{n}$；<br>(c) 证明 $\\{a_{n}\\}$ 是等差数列；<br>(d) 求数列从第 8 项加到第 22 项的和。",
+   "en": "The sum of the first $n$ terms of a sequence is $S_{n}=\\dfrac{n(3n+5)}{4}$.<br>(a) Find the first term $a_{1}$.<br>(b) Find the general term $a_{n}$.<br>(c) Prove that $\\{a_{n}\\}$ is an arithmetic sequence.<br>(d) Find the sum from the 8th term to the 22nd term.",
+   "hint": "前 $n$ 项和与通项的关系是 $a_{n}=S_{n}-S_{n-1}$（$n\\ge 2$），$a_{1}$ 单独用 $S_{1}$ 求。(d) 不是逐项加，而是 $S_{22}-S_{7}$。",
+   "hintEn": "Use $a_{n}=S_{n}-S_{n-1}$ for $n\\ge 2$, and get $a_{1}$ separately from $S_{1}$. For (d) do not add term by term; use $S_{22}-S_{7}$.",
+   "sol": [
+    {
+     "label": "(a)",
+     "labelEn": "(a)",
+     "text": "$a_{1}=S_{1}=\\dfrac{1\\times 8}{4}=2$。",
+     "textEn": "$a_{1}=S_{1}=\\dfrac{1\\times 8}{4}=2$."
+    },
+    {
+     "label": "(b)",
+     "labelEn": "(b)",
+     "text": "当 $n\\ge 2$ 时，$a_{n}=S_{n}-S_{n-1}=\\dfrac{n(3n+5)-(n-1)(3n+2)}{4}=\\dfrac{3n^{2}+5n-(3n^{2}-n-2)}{4}=\\dfrac{6n+2}{4}=\\dfrac{3n+1}{2}$。又 $n=1$ 时 $\\dfrac{3+1}{2}=2=a_{1}$，故对一切 $n\\ge 1$，$a_{n}=\\dfrac{3n+1}{2}$。",
+     "textEn": "For $n\\ge 2$, $a_{n}=S_{n}-S_{n-1}=\\dfrac{n(3n+5)-(n-1)(3n+2)}{4}=\\dfrac{3n^{2}+5n-(3n^{2}-n-2)}{4}=\\dfrac{6n+2}{4}=\\dfrac{3n+1}{2}$. At $n=1$ this gives $\\dfrac{3+1}{2}=2=a_{1}$ as well, so $a_{n}=\\dfrac{3n+1}{2}$ for all $n\\ge 1$."
+    },
+    {
+     "label": "(c)",
+     "labelEn": "(c)",
+     "text": "$a_{n}-a_{n-1}=\\dfrac{3n+1}{2}-\\dfrac{3(n-1)+1}{2}=\\dfrac{3}{2}$，是与 $n$ 无关的常数，故 $\\{a_{n}\\}$ 是首项 $2$、公差 $\\dfrac32$ 的等差数列。",
+     "textEn": "$a_{n}-a_{n-1}=\\dfrac{3n+1}{2}-\\dfrac{3(n-1)+1}{2}=\\dfrac{3}{2}$, a constant independent of $n$, so $\\{a_{n}\\}$ is arithmetic with first term $2$ and common difference $\\dfrac32$."
+    },
+    {
+     "label": "(d)",
+     "labelEn": "(d)",
+     "text": "从第 8 项加到第 22 项即 $a_{8}+a_{9}+\\cdots+a_{22}=S_{22}-S_{7}=\\dfrac{22(66+5)}{4}-\\dfrac{7(21+5)}{4}=\\dfrac{1562}{4}-\\dfrac{182}{4}=390.5-45.5=345$。",
+     "textEn": "The sum from the 8th to the 22nd term is $a_{8}+a_{9}+\\cdots+a_{22}=S_{22}-S_{7}=\\dfrac{22(66+5)}{4}-\\dfrac{7(21+5)}{4}=\\dfrac{1562}{4}-\\dfrac{182}{4}=390.5-45.5=345$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "(d) 也可按等差求和：共 $22-8+1=15$ 项，首项 $a_{8}=\\dfrac{25}{2}$、末项 $a_{22}=\\dfrac{67}{2}$，和 $=\\dfrac{15}{2}\\left(\\dfrac{25}{2}+\\dfrac{67}{2}\\right)=\\dfrac{15}{2}\\times 46=345$。",
+     "textEn": "For (d) one may also sum the AP directly: there are $22-8+1=15$ terms, from $a_{8}=\\dfrac{25}{2}$ to $a_{22}=\\dfrac{67}{2}$, so the sum is $\\dfrac{15}{2}\\left(\\dfrac{25}{2}+\\dfrac{67}{2}\\right)=\\dfrac{15}{2}\\times 46=345$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (d) 只写到 $S_{22}-S_{7}$ 便停笔，数值由本站补完；原稿 (b) 化简时把 $(n-1)(3n+2)$ 展开成 $3n^{2}-n-2$，中间一步 $3n^{2}-n-2$ 是负号易错处，此处已核过无误。",
+     "textEn": "The scan stops at $S_{22}-S_{7}$ in (d); the numerical value is supplied here. In (b) the expansion $(n-1)(3n+2)=3n^{2}-n-2$ is the sign-sensitive step; it has been rechecked and is correct."
+    }
+   ]
+  },
+  {
+   "no": "20",
+   "date": "2026-05-13",
+   "page": 5,
+   "file": "2026-05-13-p05-20.webp",
+   "nq": "notes/q/ch13/2026-05-13-p05-20.webp",
+   "topicZh": "由前 n 项和求某一项",
+   "topicEn": "A single term from the partial sum",
+   "zh": "等差数列的前 $n$ 项和为 $S_{n}=3n^{2}+5n$，求第 10 项。",
+   "en": "The sum of the first $n$ terms of an arithmetic sequence is $S_{n}=3n^{2}+5n$. Find the 10th term.",
+   "hint": "第 10 项是「前 10 项和」比「前 9 项和」多出来的那一项：$a_{10}=S_{10}-S_{9}$。题目已说等差，也可先取 $a_{n}=S_{n}-S_{n-1}$ 再代 $n=10$。",
+   "hintEn": "The 10th term is exactly what the sum of the first 10 terms has beyond the first 9: $a_{10}=S_{10}-S_{9}$. Since the sequence is arithmetic, you may also read off $a_{n}=S_{n}-S_{n-1}$ and put $n=10$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$S_{10}=3(100)+5(10)=350$，$S_{9}=3(81)+5(9)=243+45=288$。",
+     "textEn": "$S_{10}=3(100)+5(10)=350$ and $S_{9}=3(81)+5(9)=243+45=288$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$a_{10}=S_{10}-S_{9}=350-288=62$。",
+     "textEn": "$a_{10}=S_{10}-S_{9}=350-288=62$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "先求通项：$S_{n}-S_{n-1}=3n^{2}+5n-\\left[3(n-1)^{2}+5(n-1)\\right]=6n+2$，故 $a_{n}=6n+2$，$a_{10}=62$。顺带可验 $a_{1}=8=S_{1}$，与题设一致。",
+     "textEn": "Find the general term first: $S_{n}-S_{n-1}=3n^{2}+5n-\\left[3(n-1)^{2}+5(n-1)\\right]=6n+2$, so $a_{n}=6n+2$ and $a_{10}=62$. As a check $a_{1}=8=S_{1}$, consistent with the given sum."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只写下 $a_{10}=S_{10}-S_{9}$ 就停笔，数值由本站补完。",
+     "textEn": "The scan stops at $a_{10}=S_{10}-S_{9}$; the numerical value is supplied here."
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "date": "2026-05-13",
+   "page": 6,
+   "file": "2026-05-13-p06-14.webp",
+   "nq": "notes/q/ch13/2026-05-13-p06-14.webp",
+   "topicZh": "区间内同时被两数整除的整数和",
+   "topicEn": "Sum of integers divisible by both of two numbers",
+   "zh": "求 200 到 400 之间所有能同时被 4 和 6 整除的整数之和。",
+   "en": "Find the sum of all integers from 200 to 400 that are divisible by both 4 and 6.",
+   "hint": "「同时被 4 和 6 整除」就是被它们的最小公倍数 $12$ 整除。先把首项、末项找出来，再数项数，最后用等差求和。",
+   "hintEn": "\"Divisible by both 4 and 6\" means divisible by their LCM, $12$. Locate the first and last multiples inside the range, count the terms, then sum the arithmetic progression.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\mathrm{lcm}(4,6)=12$，区间内最小的是 $204$，最大的是 $396$，公差 $d=12$。",
+     "textEn": "$\\mathrm{lcm}(4,6)=12$; inside the range the smallest is $204$ and the largest is $396$, with $d=12$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "项数：$204+(n-1)\\cdot 12=396\\Rightarrow n-1=16\\Rightarrow n=17$。",
+     "textEn": "Number of terms: $204+(n-1)\\cdot 12=396\\Rightarrow n-1=16\\Rightarrow n=17$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_{17}=\\dfrac{17}{2}(204+396)=\\dfrac{17}{2}\\times 600=5100$。",
+     "textEn": "$S_{17}=\\dfrac{17}{2}(204+396)=\\dfrac{17}{2}\\times 600=5100$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "若题目改成「被 4 **或** 6 整除」，就要容斥：4 的倍数共 $\\dfrac{400-200}{4}+1=51$ 个、和 $\\dfrac{51}{2}(200+400)=15300$；6 的倍数共 $\\dfrac{396-204}{6}+1=33$ 个、和 $\\dfrac{33}{2}(204+396)=9900$；重复算的 12 的倍数和即本题的 $5100$。故答案为 $15300+9900-5100=20100$。",
+     "textEn": "If the wording were \"divisible by 4 **or** 6\", inclusion-exclusion applies: the 51 multiples of 4 sum to $\\dfrac{51}{2}(200+400)=15300$; the 33 multiples of 6 sum to $\\dfrac{33}{2}(204+396)=9900$; the doubly counted multiples of 12 sum to $5100$. The answer would then be $15300+9900-5100=20100$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "题面是 both（同时整除），答案 $5100$；原稿右侧另写「$4$ or $6$：Sum of $4$ + Sum of $6$ − Sum of $12$」，那是把题目读成「或」时的容斥做法，对应 $20100$，两者不可混用。原稿写到 $204+(n-1)\\times 12$ 便停笔，$n=17$ 与总和由本站补完。",
+     "textEn": "The wording is \"both\", giving $5100$. The note on the right of the scan - \"$4$ or $6$: Sum of $4$ + Sum of $6$ - Sum of $12$\" - is the inclusion-exclusion route for an \"or\" reading, which yields $20100$; the two must not be mixed. The scan stops at $204+(n-1)\\times 12$; $n=17$ and the total are completed here."
+    }
+   ]
+  },
+  {
+   "no": "14",
+   "date": "2026-05-13",
+   "page": 6,
+   "file": "2026-05-13-p06-12.webp",
+   "nq": "notes/q/ch13/2026-05-13-p06-12.webp",
+   "topicZh": "前 n 项和首次为负",
+   "topicEn": "First negative partial sum",
+   "zh": "已知一等差数列的第 3 项是 8，第 6 项是 4。这数列由第一项起，需加到第几项，和才开始为负？",
+   "en": "In an arithmetic sequence the 3rd term is 8 and the 6th term is 4. Starting from the first term, how many terms must be added before the sum becomes negative?",
+   "hint": "先由两项之差定公差、再定首项，写出 $S_{n}$。题目问的是「和开始为负」，所以解的是 $S_{n}<0$，不是 $a_{n}<0$；$S_{n}=0$ 那一项仍不算负。",
+   "hintEn": "Get the common difference from the two given terms, then the first term, and write $S_{n}$. The question asks when the sum turns negative, so solve $S_{n}<0$, not $a_{n}<0$; the term with $S_{n}=0$ is still not negative.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$3d=a_{6}-a_{3}=4-8=-4$，故 $d=-\\dfrac43$；$a_{1}=a_{3}-2d=8+\\dfrac83=\\dfrac{32}{3}$。",
+     "textEn": "$3d=a_{6}-a_{3}=4-8=-4$, so $d=-\\dfrac43$; then $a_{1}=a_{3}-2d=8+\\dfrac83=\\dfrac{32}{3}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$S_{n}=\\dfrac{n}{2}\\left[2\\cdot\\dfrac{32}{3}+(n-1)\\left(-\\dfrac43\\right)\\right]=\\dfrac{n(68-4n)}{6}=\\dfrac{2n(17-n)}{3}$。",
+     "textEn": "$S_{n}=\\dfrac{n}{2}\\left[2\\cdot\\dfrac{32}{3}+(n-1)\\left(-\\dfrac43\\right)\\right]=\\dfrac{n(68-4n)}{6}=\\dfrac{2n(17-n)}{3}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_{n}<0\\iff 17-n<0\\iff n>17$，故加到第 18 项时和才首次为负。验：$S_{17}=0$，$S_{18}=\\dfrac{2(18)(-1)}{3}=-12$。",
+     "textEn": "$S_{n}<0\\iff 17-n<0\\iff n>17$, so the sum first turns negative at the 18th term. Check: $S_{17}=0$ and $S_{18}=\\dfrac{2(18)(-1)}{3}=-12$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "$S_{n}=-\\dfrac23 n^{2}+\\dfrac{34}{3}n$ 是开口向下的二次式，顶点在 $n=\\dfrac{17}{2}=8.5$，顶点之后单调递减；又 $S_{17}=0$，故紧接的 $S_{18}$ 就是第一个负值。",
+     "textEn": "$S_{n}=-\\dfrac23 n^{2}+\\dfrac{34}{3}n$ is a downward parabola with vertex at $n=\\dfrac{17}{2}=8.5$, decreasing after that; since $S_{17}=0$, the very next value $S_{18}$ is the first negative one."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在这一题下写的是 $S_{n}<0$（不是 $a_{n}<0$），与题面「需加到第几项，和才开始为负」一致；若误按 $a_{n}<0$ 求解会得第 10 项，那是「项开始为负」，不是本题。同片右侧是第 15 题（首项 15、公差 $-4$，求前 $n$ 项和最大值），已另立卡。",
+     "textEn": "The scan writes $S_{n}<0$ under this question, not $a_{n}<0$, matching the wording \"how many terms before the sum becomes negative\". Solving $a_{n}<0$ by mistake gives the 10th term, which answers a different question. The right side of the same crop is Q15 (first term $15$, difference $-4$, maximum partial sum), which has its own card."
+    }
+   ]
+  },
+  {
+   "no": "15",
+   "date": "2026-05-13",
+   "page": 6,
+   "file": "2026-05-13-p06-18.webp",
+   "nq": "notes/q/ch13/2026-05-13-p06-18.webp",
+   "topicZh": "前 n 项和的最大值",
+   "topicEn": "Maximum of the partial sum of an AP",
+   "zh": "已知等差数列的首项是 15，公差是 $-4$，求前 $n$ 项和的最大值及取得最大值时的项数 $n$。",
+   "en": "In an arithmetic sequence the first term is 15 and the common difference is $-4$. Find the maximum value of the sum of the first $n$ terms, and the number of terms $n$ at which it occurs.",
+   "hint": "公差为负，项越加越小；只要还在加正数，和就继续变大。所以最大值出现在「最后一个正项」处，条件写成 $a_{n}>0$、$a_{n+1}<0$。",
+   "hintEn": "With a negative difference the terms shrink; the sum keeps rising while positive terms are still being added. So the maximum comes at the last positive term, described by $a_{n}>0$ and $a_{n+1}<0$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$a_{n}=15-4(n-1)=19-4n$。",
+     "textEn": "$a_{n}=15-4(n-1)=19-4n$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$a_{4}=3>0$，$a_{5}=-1<0$，故加到第 4 项为止和最大，从第 5 项起每加一项和反而变小。",
+     "textEn": "$a_{4}=3>0$ but $a_{5}=-1<0$, so the sum is largest after 4 terms; from the 5th term on each new term lowers it."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$S_{4}=\\dfrac{4}{2}\\left[2(15)+3(-4)\\right]=2(30-12)=36$。最大值 $36$，此时 $n=4$。",
+     "textEn": "$S_{4}=\\dfrac{4}{2}\\left[2(15)+3(-4)\\right]=2(30-12)=36$. The maximum is $36$, attained at $n=4$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Alternative",
+     "text": "$S_{n}=\\dfrac{n}{2}\\left[30-4(n-1)\\right]=-2n^{2}+17n$，这是开口向下的二次函数，顶点在 $n=\\dfrac{17}{4}=4.25$，离它最近的整数是 $4$，故 $S_{4}=36$；顺带 $S_{5}=35$，可见确为最大。",
+     "textEn": "$S_{n}=\\dfrac{n}{2}\\left[30-4(n-1)\\right]=-2n^{2}+17n$, a downward parabola with vertex at $n=\\dfrac{17}{4}=4.25$; the nearest integer is $4$, giving $S_{4}=36$. Indeed $S_{5}=35$, confirming the maximum."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "同片上方还有两题：第 12 题（$a_{4}=10$、$a_{10}=-8$，故 $d=-3$、$a_{1}=19$，$a_{n}=22-3n$，第 8 项起为负）；第 18 题（三数 $x^{2}-6x+8,\\ x,\\ x^{2}-2x-8$ 成等差，由 $2x=(x^{2}-6x+8)+(x^{2}-2x-8)$ 得 $x=0$ 或 $5$，取公差为正的 $x=5$，数列为 $3,5,7$，$S_{10}=120$）。两题不另立卡。",
+     "textEn": "Two more items sit above in the same crop: Q12 ($a_{4}=10$, $a_{10}=-8$, hence $d=-3$, $a_{1}=19$, $a_{n}=22-3n$, negative from the 8th term) and Q18 (the three numbers $x^{2}-6x+8,\\ x,\\ x^{2}-2x-8$ in AP; from $2x=(x^{2}-6x+8)+(x^{2}-2x-8)$ we get $x=0$ or $5$, and taking the positive difference $x=5$ gives $3,5,7$ with $S_{10}=120$). Neither has a separate card."
+    }
    ]
   }
  ],
