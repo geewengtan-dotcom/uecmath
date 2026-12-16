@@ -35487,5 +35487,332 @@
         }
       ]
     }
+  ],
+  "17": [
+    {
+      "no": "26",
+      "date": "2026-09-09",
+      "page": 1,
+      "file": "2026-09-09-p01-26.webp",
+      "files": [
+        "2026-09-09-p01-26.webp"
+      ],
+      "nq": "notes/q/ch17/2026-09-09-p01-26.webp",
+      "topicZh": "17.3 · 正方形中的向量分解",
+      "topicEn": "17.3 · resolving a vector in a square",
+      "zh": "如图，正方形 $ABCD$ 中，$M$、$N$ 分别是 $BC$、$CD$ 的中点。若 $\\vec{AC}=\\lambda\\vec{AM}+\\mu\\vec{BN}$，求 $\\lambda+\\mu$。",
+      "en": "As shown, $M$ and $N$ are the midpoints of $BC$ and $CD$ in the square $ABCD$. If $\\vec{AC}=\\lambda\\vec{AM}+\\mu\\vec{BN}$, find $\\lambda+\\mu$.",
+      "hint": "把 $\\vec{AC}$ 拆成绕一圈的路径 $A\\to M\\to B\\to N\\to C$，再把每个小段换成 $\\vec{AB}$、$\\vec{AC}$，就能把右边凑成只剩 $\\vec{AM}$、$\\vec{BN}$、$\\vec{AC}$ 三项。",
+      "hintEn": "Break $\\vec{AC}$ into the walk $A\\to M\\to B\\to N\\to C$, then convert each piece into $\\vec{AB}$ and $\\vec{AC}$ so that the right side contains only $\\vec{AM}$, $\\vec{BN}$ and $\\vec{AC}$.",
+      "sol": [
+        {
+          "label": "老师的拆法",
+          "labelEn": "The teacher's route",
+          "text": "$\\vec{AC}=\\vec{AM}+\\vec{MB}+\\vec{BN}+\\vec{NC}$\n<br>$=\\vec{AM}+\\dfrac12\\vec{CB}+\\vec{BN}+\\dfrac12\\vec{DC}$\n<br>$=\\vec{AM}+\\dfrac12(\\vec{AB}-\\vec{AC})+\\vec{BN}+\\dfrac12\\vec{AB}$\n<br>$=\\vec{AM}+\\vec{AB}-\\dfrac12\\vec{AC}+\\vec{BN}$",
+          "textEn": "$\\vec{AC}=\\vec{AM}+\\vec{MB}+\\vec{BN}+\\vec{NC}$\n<br>$=\\vec{AM}+\\dfrac12\\vec{CB}+\\vec{BN}+\\dfrac12\\vec{DC}$\n<br>$=\\vec{AM}+\\dfrac12(\\vec{AB}-\\vec{AC})+\\vec{BN}+\\dfrac12\\vec{AB}$\n<br>$=\\vec{AM}+\\vec{AB}-\\dfrac12\\vec{AC}+\\vec{BN}$"
+        },
+        {
+          "label": "用中点消去 $\\vec{AB}$",
+          "labelEn": "Eliminating $\\vec{AB}$ with the midpoint",
+          "text": "$M$ 是 $BC$ 的中点，在 $\\triangle ABC$ 中有 $\\vec{AB}+\\vec{AC}=2\\vec{AM}$，即 $\\vec{AB}=2\\vec{AM}-\\vec{AC}$。代回：\n<br>$\\vec{AC}=3\\vec{AM}-\\dfrac32\\vec{AC}+\\vec{BN}$\n<br>$\\dfrac52\\vec{AC}=3\\vec{AM}+\\vec{BN}$\n<br>$\\vec{AC}=\\dfrac65\\vec{AM}+\\dfrac25\\vec{BN}$，故 $\\lambda+\\mu=\\dfrac65+\\dfrac25=\\dfrac85$。",
+          "textEn": "Since $M$ is the midpoint of $BC$, in $\\triangle ABC$ we have $\\vec{AB}+\\vec{AC}=2\\vec{AM}$, that is $\\vec{AB}=2\\vec{AM}-\\vec{AC}$. Substitute back:\n<br>$\\vec{AC}=3\\vec{AM}-\\dfrac32\\vec{AC}+\\vec{BN}$\n<br>$\\dfrac52\\vec{AC}=3\\vec{AM}+\\vec{BN}$\n<br>$\\vec{AC}=\\dfrac65\\vec{AM}+\\dfrac25\\vec{BN}$, so $\\lambda+\\mu=\\dfrac65+\\dfrac25=\\dfrac85$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "设正方形边长为 $2$，取 $A(0,0)$、$B(2,0)$、$C(2,2)$、$D(0,2)$，则 $M(2,1)$、$N(1,2)$，于是 $\\vec{AC}=(2,2)$、$\\vec{AM}=(2,1)$、$\\vec{BN}=(-1,2)$。\n<br>解 $\\lambda(2,1)+\\mu(-1,2)=(2,2)$，即 $2\\lambda-\\mu=2$、$\\lambda+2\\mu=2$，得 $\\lambda=\\dfrac65$、$\\mu=\\dfrac25$，$\\lambda+\\mu=\\dfrac85$。",
+          "textEn": "Take the square of side $2$ with $A(0,0)$, $B(2,0)$, $C(2,2)$, $D(0,2)$; then $M(2,1)$, $N(1,2)$, so $\\vec{AC}=(2,2)$, $\\vec{AM}=(2,1)$, $\\vec{BN}=(-1,2)$.\n<br>Solve $\\lambda(2,1)+\\mu(-1,2)=(2,2)$, i.e. $2\\lambda-\\mu=2$ and $\\lambda+2\\mu=2$, giving $\\lambda=\\dfrac65$, $\\mu=\\dfrac25$ and $\\lambda+\\mu=\\dfrac85$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿在图上标出 $1/2$ 与「减法定理 $\\vec{MN}=\\vec{ON}-\\vec{OM}$」，最后一行写 $\\lambda+\\mu=\\dfrac65+\\dfrac25=\\dfrac85$，与本站一致。",
+          "textEn": "The manuscript marks $1/2$ on the figure and notes the subtraction rule $\\vec{MN}=\\vec{ON}-\\vec{OM}$, ending with $\\lambda+\\mu=\\dfrac65+\\dfrac25=\\dfrac85$, matching this site."
+        }
+      ]
+    },
+    {
+      "no": "27",
+      "date": "2026-09-09",
+      "page": 1,
+      "file": "2026-09-09-p01-27.webp",
+      "files": [
+        "2026-09-09-p01-27.webp"
+      ],
+      "nq": "notes/q/ch17/2026-09-09-p01-27.webp",
+      "topicZh": "17.2 · 由平行条件定参数",
+      "topicEn": "17.2 · a parallel condition fixing a parameter",
+      "zh": "已知向量 $\\mathbf a=\\begin{pmatrix}1\\\\2\\end{pmatrix}$，$\\mathbf b=\\begin{pmatrix}1\\\\0\\end{pmatrix}$，$\\mathbf c=\\begin{pmatrix}3\\\\4\\end{pmatrix}$。若 $(\\mathbf a+\\lambda\\mathbf b)\\parallel\\mathbf c$，求 $\\lambda$。",
+      "en": "Given $\\mathbf a=\\begin{pmatrix}1\\\\2\\end{pmatrix}$, $\\mathbf b=\\begin{pmatrix}1\\\\0\\end{pmatrix}$ and $\\mathbf c=\\begin{pmatrix}3\\\\4\\end{pmatrix}$, if $(\\mathbf a+\\lambda\\mathbf b)\\parallel\\mathbf c$, find $\\lambda$.",
+      "hint": "平行就是「一个是另一个的倍数」：写成 $\\mathbf a+\\lambda\\mathbf b=k\\mathbf c$，两个分量各给一个方程。",
+      "hintEn": "Parallel means one is a multiple of the other: write $\\mathbf a+\\lambda\\mathbf b=k\\mathbf c$ and read one equation off each component.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "$\\mathbf a+\\lambda\\mathbf b=\\begin{pmatrix}1+\\lambda\\\\2\\end{pmatrix}$。设 $\\begin{pmatrix}1+\\lambda\\\\2\\end{pmatrix}=k\\begin{pmatrix}3\\\\4\\end{pmatrix}$，则 $3k=1+\\lambda$、$4k=2$，得 $k=\\dfrac12$，故 $1+\\lambda=\\dfrac32$，$\\lambda=\\dfrac12$。",
+          "textEn": "$\\mathbf a+\\lambda\\mathbf b=\\begin{pmatrix}1+\\lambda\\\\2\\end{pmatrix}$. Put $\\begin{pmatrix}1+\\lambda\\\\2\\end{pmatrix}=k\\begin{pmatrix}3\\\\4\\end{pmatrix}$; then $3k=1+\\lambda$ and $4k=2$, so $k=\\dfrac12$, hence $1+\\lambda=\\dfrac32$ and $\\lambda=\\dfrac12$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "只用「分量成比例」：$\\dfrac{1+\\lambda}{3}=\\dfrac{2}{4}$，交叉相乘得 $2(1+\\lambda)=3$，即 $\\lambda=\\dfrac12$，比设 $k$ 更快。",
+          "textEn": "Use proportionality of components only: $\\dfrac{1+\\lambda}{3}=\\dfrac{2}{4}$, so $2(1+\\lambda)=3$ and $\\lambda=\\dfrac12$, quicker than introducing $k$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿先写下判据 $\\mathbf a\\parallel\\mathbf b\\Leftrightarrow\\mathbf a=k\\mathbf b$，再列 $\\begin{pmatrix}1\\\\2\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\0\\end{pmatrix}=k\\begin{pmatrix}3\\\\4\\end{pmatrix}$，解出 $\\lambda=\\dfrac12$、$k=\\dfrac12$。",
+          "textEn": "The manuscript first writes the criterion $\\mathbf a\\parallel\\mathbf b\\Leftrightarrow\\mathbf a=k\\mathbf b$, then sets up $\\begin{pmatrix}1\\\\2\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\0\\end{pmatrix}=k\\begin{pmatrix}3\\\\4\\end{pmatrix}$ and gets $\\lambda=\\dfrac12$, $k=\\dfrac12$."
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "date": "2026-09-09",
+      "page": 1,
+      "file": "2026-09-09-p01-28.webp",
+      "files": [
+        "2026-09-09-p01-28.webp"
+      ],
+      "nq": "notes/q/ch17/2026-09-09-p01-28.webp",
+      "topicZh": "17.2 · 共线条件与含根号的分量",
+      "topicEn": "17.2 · collinearity with surd components",
+      "zh": "已知向量 $\\mathbf a=\\begin{pmatrix}\\sqrt3\\\\1\\end{pmatrix}$，$\\mathbf b=\\begin{pmatrix}0\\\\-1\\end{pmatrix}$，$\\mathbf c=\\begin{pmatrix}k\\\\\\sqrt3\\end{pmatrix}$。若 $(\\mathbf a-2\\mathbf b)$ 与 $\\mathbf c$ 共线，求 $k$。",
+      "en": "Given $\\mathbf a=\\begin{pmatrix}\\sqrt3\\\\1\\end{pmatrix}$, $\\mathbf b=\\begin{pmatrix}0\\\\-1\\end{pmatrix}$ and $\\mathbf c=\\begin{pmatrix}k\\\\\\sqrt3\\end{pmatrix}$, if $\\mathbf a-2\\mathbf b$ and $\\mathbf c$ are collinear, find $k$.",
+      "hint": "先老老实实把 $\\mathbf a-2\\mathbf b$ 算出来，再对两个向量用「交叉相乘相等」。",
+      "hintEn": "Work out $\\mathbf a-2\\mathbf b$ first, then apply the cross-product test for collinearity.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "$\\mathbf a-2\\mathbf b=\\begin{pmatrix}\\sqrt3\\\\1+2\\end{pmatrix}=\\begin{pmatrix}\\sqrt3\\\\3\\end{pmatrix}$。\n<br>共线条件：$\\sqrt3\\cdot\\sqrt3-3\\cdot k=0$，即 $3=3k$，故 $k=1$。",
+          "textEn": "$\\mathbf a-2\\mathbf b=\\begin{pmatrix}\\sqrt3\\\\1+2\\end{pmatrix}=\\begin{pmatrix}\\sqrt3\\\\3\\end{pmatrix}$.\n<br>Collinearity gives $\\sqrt3\\cdot\\sqrt3-3\\cdot k=0$, i.e. $3=3k$, so $k=1$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "设 $\\mathbf a-2\\mathbf b=m\\mathbf c$：由第二分量 $3=m\\sqrt3$ 得 $m=\\sqrt3$；再由第一分量 $\\sqrt3=mk=\\sqrt3k$ 得 $k=1$。先用整数分量定 $m$，比交叉相乘更不容易算错。",
+          "textEn": "Put $\\mathbf a-2\\mathbf b=m\\mathbf c$: the second component gives $3=m\\sqrt3$, so $m=\\sqrt3$; the first then gives $\\sqrt3=mk=\\sqrt3k$, hence $k=1$. Fixing $m$ from the integer component is safer than cross-multiplying."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿写 $\\mathbf a-2\\mathbf b=m\\mathbf c$，列 $\\begin{cases}\\sqrt3=mk\\\\1+2=\\sqrt3m\\end{cases}$，得 $k=1$、$m=\\sqrt3$。",
+          "textEn": "The manuscript writes $\\mathbf a-2\\mathbf b=m\\mathbf c$ and solves $\\begin{cases}\\sqrt3=mk\\\\1+2=\\sqrt3m\\end{cases}$, obtaining $k=1$, $m=\\sqrt3$."
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "date": "2026-09-09",
+      "page": 1,
+      "file": "2026-09-09-p01-29.webp",
+      "files": [
+        "2026-09-09-p01-29.webp"
+      ],
+      "nq": "notes/q/ch17/2026-09-09-p01-29.webp",
+      "topicZh": "17.2 · 用平行条件解三角方程",
+      "topicEn": "17.2 · a parallel condition turned into a trigonometric equation",
+      "zh": "已知向量 $\\mathbf a=\\begin{pmatrix}\\sin2\\theta\\\\\\cos\\theta\\end{pmatrix}$，$\\mathbf b=\\begin{pmatrix}\\cos\\theta\\\\1\\end{pmatrix}$，$0<\\theta<\\dfrac{\\pi}{2}$。若 $\\mathbf a\\parallel\\mathbf b$，求 $\\tan\\theta$。",
+      "en": "Given $\\mathbf a=\\begin{pmatrix}\\sin2\\theta\\\\\\cos\\theta\\end{pmatrix}$ and $\\mathbf b=\\begin{pmatrix}\\cos\\theta\\\\1\\end{pmatrix}$ with $0<\\theta<\\dfrac{\\pi}{2}$, if $\\mathbf a\\parallel\\mathbf b$, find $\\tan\\theta$.",
+      "hint": "共线给一个方程，接着全是三角：先把 $\\sin2\\theta$ 拆成 $2\\sin\\theta\\cos\\theta$，再判断哪个因子不可能为零，才能放心约掉。",
+      "hintEn": "Collinearity gives one equation and the rest is trigonometry: expand $\\sin2\\theta$ as $2\\sin\\theta\\cos\\theta$, then check which factor cannot vanish before dividing by it.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "共线：$\\sin2\\theta\\cdot1-\\cos\\theta\\cdot\\cos\\theta=0$，即 $2\\sin\\theta\\cos\\theta=\\cos^{2}\\theta$。\n<br>因 $0<\\theta<\\dfrac{\\pi}{2}$，$\\cos\\theta\\ne0$，两边同除 $\\cos^{2}\\theta$ 得 $2\\tan\\theta=1$，故 $\\tan\\theta=\\dfrac12$。",
+          "textEn": "Collinearity: $\\sin2\\theta\\cdot1-\\cos\\theta\\cdot\\cos\\theta=0$, i.e. $2\\sin\\theta\\cos\\theta=\\cos^{2}\\theta$.\n<br>Since $0<\\theta<\\dfrac{\\pi}{2}$ we have $\\cos\\theta\\ne0$; dividing by $\\cos^{2}\\theta$ gives $2\\tan\\theta=1$, so $\\tan\\theta=\\dfrac12$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "按老师设比例的办法：$\\mathbf a=k\\mathbf b$ 给出 $\\sin2\\theta=k\\cos\\theta$ 与 $\\cos\\theta=k\\cdot1$。第二式说明 $k=\\cos\\theta$，代回第一式即 $2\\sin\\theta\\cos\\theta=\\cos^{2}\\theta$，同样得 $\\tan\\theta=\\dfrac12$。好处是 $\\cos\\theta\\ne0$ 这一步自动显现。",
+          "textEn": "Follow the teacher's ratio route: $\\mathbf a=k\\mathbf b$ gives $\\sin2\\theta=k\\cos\\theta$ and $\\cos\\theta=k$. The second equation says $k=\\cos\\theta$, and substituting gives $2\\sin\\theta\\cos\\theta=\\cos^{2}\\theta$, again $\\tan\\theta=\\dfrac12$; this also makes the step $\\cos\\theta\\ne0$ explicit."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿正是这条路：写 $\\sin2\\theta=k\\cos\\theta$ ①、$\\cos\\theta=k$ ②，并特意标出 $(\\cos\\theta\\ne0)$，最后 $\\cos\\theta=2\\sin\\theta$、$\\tan\\theta=\\dfrac12$，与本站一致。",
+          "textEn": "The manuscript takes exactly this route: $\\sin2\\theta=k\\cos\\theta$ (1) and $\\cos\\theta=k$ (2), with the remark $(\\cos\\theta\\ne0)$, ending at $\\cos\\theta=2\\sin\\theta$, $\\tan\\theta=\\dfrac12$, agreeing with this site."
+        }
+      ]
+    },
+    {
+      "no": "30",
+      "date": "2026-09-09",
+      "page": 2,
+      "file": "2026-09-09-p02-30.webp",
+      "files": [
+        "2026-09-09-p02-30.webp"
+      ],
+      "nq": "notes/q/ch17/2026-09-09-p02-30.webp",
+      "topicZh": "17.2 · 三点共线求坐标中的参数",
+      "topicEn": "17.2 · three collinear points fixing a parameter",
+      "zh": "若 $\\vec{OA}=\\begin{pmatrix}k\\\\12\\end{pmatrix}$，$\\vec{OB}=\\begin{pmatrix}4\\\\5\\end{pmatrix}$，$\\vec{OC}=\\begin{pmatrix}-k\\\\10\\end{pmatrix}$，且 $A$、$B$、$C$ 三点共线，求 $k$。",
+      "en": "If $\\vec{OA}=\\begin{pmatrix}k\\\\12\\end{pmatrix}$, $\\vec{OB}=\\begin{pmatrix}4\\\\5\\end{pmatrix}$ and $\\vec{OC}=\\begin{pmatrix}-k\\\\10\\end{pmatrix}$ with $A$, $B$, $C$ collinear, find $k$.",
+      "hint": "三点共线要换成「两个向量共线」，最好都从同一个点出发：算出 $\\vec{AB}$ 与 $\\vec{AC}$，再令一个是另一个的倍数。",
+      "hintEn": "Turn three collinear points into two collinear vectors from a common origin: compute $\\vec{AB}$ and $\\vec{AC}$ and make one a multiple of the other.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "$\\vec{AB}=\\vec{OB}-\\vec{OA}=\\begin{pmatrix}4-k\\\\-7\\end{pmatrix}$，$\\vec{AC}=\\vec{OC}-\\vec{OA}=\\begin{pmatrix}-2k\\\\-2\\end{pmatrix}$。\n<br>设 $\\vec{AB}=t\\,\\vec{AC}$：第二分量 $-7=-2t$ 给 $t=\\dfrac72$；第一分量 $4-k=t(-2k)=-7k$，即 $4=-6k$，故 $k=-\\dfrac23$。",
+          "textEn": "$\\vec{AB}=\\vec{OB}-\\vec{OA}=\\begin{pmatrix}4-k\\\\-7\\end{pmatrix}$ and $\\vec{AC}=\\vec{OC}-\\vec{OA}=\\begin{pmatrix}-2k\\\\-2\\end{pmatrix}$.\n<br>Put $\\vec{AB}=t\\,\\vec{AC}$: the second component gives $-7=-2t$, so $t=\\dfrac72$; the first gives $4-k=t(-2k)=-7k$, i.e. $4=-6k$, hence $k=-\\dfrac23$."
+        },
+        {
+          "label": "验算",
+          "labelEn": "Check",
+          "text": "取 $k=-\\dfrac23$：$\\vec{AB}=\\left(\\dfrac{14}3,-7\\right)$、$\\vec{AC}=\\left(\\dfrac43,-2\\right)$，两分量之比都是 $\\dfrac72$，确实共线。",
+          "textEn": "With $k=-\\dfrac23$: $\\vec{AB}=\\left(\\dfrac{14}3,-7\\right)$ and $\\vec{AC}=\\left(\\dfrac43,-2\\right)$; both component ratios equal $\\dfrac72$, so the points are indeed collinear."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "用交叉相乘避开 $t$：$(4-k)(-2)-(-7)(-2k)=0$，即 $-8+2k-14k=0$，$-12k=8$，$k=-\\dfrac23$。",
+          "textEn": "Cross-multiply to avoid $t$: $(4-k)(-2)-(-7)(-2k)=0$, i.e. $-8+2k-14k=0$, so $-12k=8$ and $k=-\\dfrac23$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿列到 $\\begin{cases}4-k=t(-2k)\\\\-7=-2t\\end{cases}$、算出 $t=\\dfrac72$ 就停笔，$k$ 那一格空着；本站补完得 $k=-\\dfrac23$。",
+          "textEn": "The manuscript stops after $\\begin{cases}4-k=t(-2k)\\\\-7=-2t\\end{cases}$ and $t=\\dfrac72$, leaving the value of $k$ blank; this site completes it as $k=-\\dfrac23$."
+        }
+      ]
+    },
+    {
+      "no": "1",
+      "date": "2026-09-09",
+      "page": 2,
+      "file": "2026-09-09-p02-1.webp",
+      "files": [
+        "2026-09-09-p02-1.webp"
+      ],
+      "nq": "notes/q/ch17/2026-09-09-p02-1.webp",
+      "topicZh": "17.2 · 共线条件的填空表达",
+      "topicEn": "17.2 · writing the collinearity condition as a fill-in",
+      "zh": "已知 $\\vec{PQ}=\\begin{pmatrix}3\\\\-2\\end{pmatrix}$ 及 $\\vec{QR}=\\begin{pmatrix}a\\\\b\\end{pmatrix}$。若 $P$、$Q$、$R$ 共线，则 ______。",
+      "en": "Given $\\vec{PQ}=\\begin{pmatrix}3\\\\-2\\end{pmatrix}$ and $\\vec{QR}=\\begin{pmatrix}a\\\\b\\end{pmatrix}$, if the points $P$, $Q$, $R$ are collinear, then ______.",
+      "hint": "两个向量首尾相接、起点相同，共线意味着它们只差一个倍数，交叉相乘必定为零。",
+      "hintEn": "The two vectors share the point $Q$, so collinearity means one is a multiple of the other, and the cross product must vanish.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "$\\vec{PQ}$ 与 $\\vec{QR}$ 共线：$3b-(-2)a=0$，即 $2a+3b=0$，也就是 $b=-\\dfrac23a$。\n<br>所以横线处填 $2a+3b=0$（或 $b=-\\dfrac23a$）。",
+          "textEn": "$\\vec{PQ}$ and $\\vec{QR}$ are collinear: $3b-(-2)a=0$, i.e. $2a+3b=0$, equivalently $b=-\\dfrac23a$.\n<br>So the blank takes $2a+3b=0$ (or $b=-\\dfrac23a$)."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "写成倍数式：$\\begin{pmatrix}a\\\\b\\end{pmatrix}=k\\begin{pmatrix}3\\\\-2\\end{pmatrix}$，于是 $a=3k$、$b=-2k$，消去 $k$ 得 $b=-\\dfrac23a$，与上面的关系式相同。",
+          "textEn": "Write it as a multiple: $\\begin{pmatrix}a\\\\b\\end{pmatrix}=k\\begin{pmatrix}3\\\\-2\\end{pmatrix}$, so $a=3k$ and $b=-2k$; eliminating $k$ gives $b=-\\dfrac23a$, the same relation as above."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷是填空题、横线留空，本站给出关系式 $2a+3b=0$；若题目要求写成 $b$ 关于 $a$ 的式子，则答 $b=-\\dfrac23a$ 亦可。",
+          "textEn": "The original leaves a blank; this site gives the relation $2a+3b=0$. If the answer is expected as $b$ in terms of $a$, then $b=-\\dfrac23a$ is equally acceptable."
+        }
+      ],
+      "opts": [
+        {
+          "zh": "$2a+3b=0$",
+          "en": "$2a+3b=0$"
+        },
+        {
+          "zh": "$3a+2b=0$",
+          "en": "$3a+2b=0$"
+        },
+        {
+          "zh": "$2a-3b=0$",
+          "en": "$2a-3b=0$"
+        },
+        {
+          "zh": "$3a-2b=0$",
+          "en": "$3a-2b=0$"
+        }
+      ],
+      "ans": "A"
+    },
+    {
+      "no": "2",
+      "date": "2026-09-09",
+      "page": 2,
+      "file": "2026-09-09-p02-2.webp",
+      "files": [
+        "2026-09-09-p02-2.webp"
+      ],
+      "nq": "notes/q/ch17/2026-09-09-p02-2.webp",
+      "topicZh": "17.2 · 由向量关系反求点坐标",
+      "topicEn": "17.2 · recovering a point from a vector relation",
+      "zh": "已知 $\\vec{AB}=2\\vec{PQ}$，且 $A$、$B$、$P$ 的坐标分别为 $(-2,3)$、$(4,5)$、$(3,7)$。试求 $Q$ 点的坐标。",
+      "en": "Given $\\vec{AB}=2\\vec{PQ}$ and the coordinates $A(-2,3)$, $B(4,5)$, $P(3,7)$, find the coordinates of $Q$.",
+      "hint": "先把 $\\vec{AB}$ 算出来，除 $2$ 得 $\\vec{PQ}$，再从 $P$ 走出去就到 $Q$。",
+      "hintEn": "Compute $\\vec{AB}$, halve it to get $\\vec{PQ}$, then step from $P$ to reach $Q$.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "$\\vec{AB}=(4-(-2),\\,5-3)=(6,2)$，故 $\\vec{PQ}=\\dfrac12\\vec{AB}=(3,1)$。\n<br>设 $Q(x,y)$，则 $(x-3,\\,y-7)=(3,1)$，得 $x=6$、$y=8$，即 $Q(6,8)$。",
+          "textEn": "$\\vec{AB}=(4-(-2),\\,5-3)=(6,2)$, so $\\vec{PQ}=\\dfrac12\\vec{AB}=(3,1)$.\n<br>With $Q(x,y)$ we get $(x-3,\\,y-7)=(3,1)$, hence $x=6$, $y=8$, i.e. $Q(6,8)$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "直接用 $\\vec{PQ}=\\vec{OQ}-\\vec{OP}$：$\\vec{OQ}=\\vec{OP}+\\dfrac12(\\vec{OB}-\\vec{OA})=(3,7)+(3,1)=(6,8)$，一步到位。",
+          "textEn": "Use $\\vec{PQ}=\\vec{OQ}-\\vec{OP}$ directly: $\\vec{OQ}=\\vec{OP}+\\dfrac12(\\vec{OB}-\\vec{OA})=(3,7)+(3,1)=(6,8)$ in one step."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷为填空题，未留演算；本站按 $\\vec{AB}=2\\vec{PQ}$ 的方向关系求解，答案 $Q(6,8)$。",
+          "textEn": "The original is a fill-in with no working; this site solves it from the direction relation $\\vec{AB}=2\\vec{PQ}$, giving $Q(6,8)$."
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "date": "2026-09-09",
+      "page": 2,
+      "file": "2026-09-09-p02-3.webp",
+      "files": [
+        "2026-09-09-p02-3.webp"
+      ],
+      "nq": "notes/q/ch17/2026-09-09-p02-3.webp",
+      "topicZh": "17.1 · 由向量的模求参数（两解）",
+      "topicEn": "17.1 · a modulus condition giving two values",
+      "zh": "已知向量 $\\mathbf a=4\\mathbf i+2\\mathbf j$ 及 $\\mathbf b=p\\mathbf i-3\\mathbf j$。若 $|\\mathbf a-2\\mathbf b|=10$，求 $p$ 的值。",
+      "en": "Given the vectors $\\mathbf a=4\\mathbf i+2\\mathbf j$ and $\\mathbf b=p\\mathbf i-3\\mathbf j$, if $|\\mathbf a-2\\mathbf b|=10$, find the value of $p$.",
+      "hint": "先把 $\\mathbf a-2\\mathbf b$ 合成一个坐标向量，再用「模的平方 = 两分量平方和」；开方时别忘了正负两支。",
+      "hintEn": "Combine $\\mathbf a-2\\mathbf b$ into one coordinate vector, then use modulus squared equals the sum of squared components; when taking the square root keep both signs.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "$\\mathbf a-2\\mathbf b=(4-2p,\\,2+6)=(4-2p,\\,8)$。\n<br>$|\\mathbf a-2\\mathbf b|^{2}=(4-2p)^{2}+8^{2}=100$，故 $(4-2p)^{2}=36$，$4-2p=\\pm6$。\n<br>得 $p=-1$ 或 $p=5$，两个值都要保留。",
+          "textEn": "$\\mathbf a-2\\mathbf b=(4-2p,\\,2+6)=(4-2p,\\,8)$.\n<br>$|\\mathbf a-2\\mathbf b|^{2}=(4-2p)^{2}+8^{2}=100$, so $(4-2p)^{2}=36$ and $4-2p=\\pm6$.\n<br>Hence $p=-1$ or $p=5$; both values stand."
+        },
+        {
+          "label": "验算",
+          "labelEn": "Check",
+          "text": "$p=-1$：$\\mathbf a-2\\mathbf b=(6,8)$，模 $=\\sqrt{36+64}=10$ ✓；$p=5$：$\\mathbf a-2\\mathbf b=(-6,8)$，模同样是 $10$ ✓。",
+          "textEn": "$p=-1$: $\\mathbf a-2\\mathbf b=(6,8)$, modulus $=\\sqrt{36+64}=10$ ✓; $p=5$: $\\mathbf a-2\\mathbf b=(-6,8)$, modulus again $10$ ✓."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "几何看法：$\\mathbf a-2\\mathbf b$ 的 $y$ 分量固定为 $8$，模要等于 $10$，$x$ 分量只能是 $\\pm6$；于是 $4-2p=6$ 或 $-6$，同样得 $p=-1$ 或 $5$。",
+          "textEn": "Geometric view: the $y$-component of $\\mathbf a-2\\mathbf b$ is fixed at $8$, so a modulus of $10$ forces the $x$-component to be $\\pm6$; thus $4-2p=6$ or $-6$, again $p=-1$ or $5$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷只在题干下留一个空，但方程 $(4-2p)^{2}=36$ 给出两支；本站两个答案都写出，并注明缺失一支是常见失分点。",
+          "textEn": "The original leaves a single blank, but $(4-2p)^{2}=36$ has two branches; this site lists both answers and notes that dropping one is a common loss of marks."
+        }
+      ]
+    }
   ]
 }
