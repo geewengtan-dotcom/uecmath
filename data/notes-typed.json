@@ -22493,8 +22493,8 @@
     {
      "label": "备注",
      "labelEn": "Note",
-     "text": "原稿把 (1) 的通分写到「$=\\frac{(b+c)(\\quad)}{a(\\quad)}$」就停笔了，缺的正是上面第 (3) 步的因式分解——只要认出 $a^2+2bc-b^2-c^2=a^2-(b-c)^2$，分子分母同时约掉，右边立刻变成 $\\frac{b+c}{a}$。(2) 的结论 $\\cos A+\\cos B+\\cos C=1+\\frac{r}{R}$ 是常用结论，这里用 $4\\sin\\frac A2\\sin\\frac B2\\sin\\frac C2=\\frac{r}{R}$ 与之等价。",
-     "textEn": "The scan stops at (1) with \"$=\\frac{(b+c)(\\quad)}{a(\\quad)}$\", missing exactly the factorisation in step (3): once $a^2+2bc-b^2-c^2=a^2-(b-c)^2$ is recognised, the common factor cancels and the right side collapses to $\\frac{b+c}{a}$. The result in (2), $\\cos A+\\cos B+\\cos C=1+\\frac rR$, is a standard identity, equivalent here to $4\\sin\\frac A2\\sin\\frac B2\\sin\\frac C2=\\frac rR$."
+     "text": "原稿把 (1) 的通分写到「$=\\frac{(b+c)(\\quad )}{a(\\quad )}$」就停笔了，缺的正是上面第 (3) 步的因式分解——只要认出 $a^2+2bc-b^2-c^2=a^2-(b-c)^2$，分子分母同时约掉，右边立刻变成 $\\frac{b+c}{a}$。(2) 的结论 $\\cos A+\\cos B+\\cos C=1+\\frac{r}{R}$ 是常用结论，这里用 $4\\sin\\frac A2\\sin\\frac B2\\sin\\frac C2=\\frac{r}{R}$ 与之等价。",
+     "textEn": "The scan stops at (1) with \"$=\\frac{(b+c)(\\quad )}{a(\\quad )}$\", missing exactly the factorisation in step (3): once $a^2+2bc-b^2-c^2=a^2-(b-c)^2$ is recognised, the common factor cancels and the right side collapses to $\\frac{b+c}{a}$. The result in (2), $\\cos A+\\cos B+\\cos C=1+\\frac rR$, is a standard identity, equivalent here to $4\\sin\\frac A2\\sin\\frac B2\\sin\\frac C2=\\frac rR$."
     }
    ]
   },
@@ -43479,6 +43479,2434 @@
      "labelEn": "备注",
      "text": "老师在页上把 $\\dfrac{1-x}{1-x^{4}}$ 与 $(1-x)(1+x^{4}+x^{8}+x^{12}+\\cdots)$ 连起来，并画箭头标出 $-x^{13}$ 与 $x^{17}$，没写最终答案。按题干问的 $x^{13}$ 与 $x^{16}$，系数分别为 $-1$ 与 $1$；若改问 $x^{17}$，则为 $-1$。题干写 $|x|\\le1$，严格应为 $|x|<1$。",
      "textEn": "The teacher links $\\dfrac{1-x}{1-x^{4}}$ to $(1-x)(1+x^{4}+x^{8}+x^{12}+\\cdots)$ and arrows $-x^{13}$ and $x^{17}$, without writing the answer. For the asked $x^{13}$ and $x^{16}$ the coefficients are $-1$ and $1$; asked for $x^{17}$ instead, it would be $-1$. The statement says $|x|\\le1$ where strictly $|x|<1$ is needed."
+    }
+   ]
+  }
+ ],
+ "21": [
+  {
+   "no": "1",
+   "date": "2026-02-25",
+   "page": 4,
+   "file": "2026-02-25-p04-1.webp",
+   "nq": "notes/q/ch21/2026-02-25-p04-1.webp",
+   "topicZh": "数列极限·次数比较",
+   "topicEn": "Limits of sequences by comparing degrees",
+   "zh": "求下列极限：<br>(a) $\\displaystyle\\lim_{n\\to\\infty}\\frac{5n^{2}+2n-1}{3n^{3}+n^{2}+4}$　(b) $\\displaystyle\\lim_{n\\to\\infty}\\frac{n^{4}+3n}{2n^{3}-5}$　(c) $\\displaystyle\\lim_{n\\to\\infty}\\left(\\frac{n+2}{n^{2}}-\\frac{1}{n^{2}}\\right)$　(d) $\\displaystyle\\lim_{n\\to\\infty}\\frac{\\sqrt{n^{2}+1}}{n}$",
+   "en": "Find the following limits:<br>(a) $\\displaystyle\\lim_{n\\to\\infty}\\frac{5n^{2}+2n-1}{3n^{3}+n^{2}+4}$ (b) $\\displaystyle\\lim_{n\\to\\infty}\\frac{n^{4}+3n}{2n^{3}-5}$ (c) $\\displaystyle\\lim_{n\\to\\infty}\\left(\\frac{n+2}{n^{2}}-\\frac{1}{n^{2}}\\right)$ (d) $\\displaystyle\\lim_{n\\to\\infty}\\frac{\\sqrt{n^{2}+1}}{n}$",
+   "hint": "无穷远的题先看分子分母各是几次：分子次数低极限为 $0$，次数高则发散，同次才比首项系数。做法一律是上下同除最高次幂。",
+   "hintEn": "At infinity compare the degrees first: a lower-degree numerator gives $0$, a higher-degree one diverges, and only equal degrees give a ratio of leading coefficients. Always divide top and bottom by the highest power.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "(a) 上下同除 $n^{3}$：$\\displaystyle\\lim_{n\\to\\infty}\\frac{\\frac5n+\\frac{2}{n^{2}}-\\frac{1}{n^{3}}}{3+\\frac1n+\\frac{4}{n^{3}}}=\\frac{0}{3}=0$。分子是 2 次、分母 3 次，所以是 $0$ 而不是系数比 $5/3$。",
+     "textEn": "(a) Divide top and bottom by $n^{3}$: $\\displaystyle\\lim_{n\\to\\infty}\\frac{\\frac5n+\\frac{2}{n^{2}}-\\frac{1}{n^{3}}}{3+\\frac1n+\\frac{4}{n^{3}}}=\\frac{0}{3}=0$. The numerator is degree 2 and the denominator degree 3, so the answer is $0$, not the ratio $5/3$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "(b) 分子 4 次高于分母 3 次，同除 $n^{3}$ 后得 $\\displaystyle\\lim_{n\\to\\infty}\\frac{n+\\frac{3}{n^{2}}}{2-\\frac{5}{n^{3}}}$，分子无界，极限不存在（记作 $+\\infty$）。",
+     "textEn": "(b) The numerator has degree 4 against degree 3 below; dividing by $n^{3}$ gives $\\displaystyle\\lim_{n\\to\\infty}\\frac{n+\\frac{3}{n^{2}}}{2-\\frac{5}{n^{3}}}$, whose numerator is unbounded, so the limit does not exist (written $+\\infty$)."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "(c) 先并成一项：$\\dfrac{n+2-1}{n^{2}}=\\dfrac{n+1}{n^{2}}=\\dfrac1n+\\dfrac{1}{n^{2}}\\to0$。",
+     "textEn": "(c) Combine first: $\\dfrac{n+2-1}{n^{2}}=\\dfrac{n+1}{n^{2}}=\\dfrac1n+\\dfrac{1}{n^{2}}\\to0$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "(d) 上下同除 $n$：$\\dfrac{\\sqrt{n^{2}+1}}{n}=\\sqrt{1+\\dfrac{1}{n^{2}}}\\to1$。",
+     "textEn": "(d) Divide top and bottom by $n$: $\\dfrac{\\sqrt{n^{2}+1}}{n}=\\sqrt{1+\\dfrac{1}{n^{2}}}\\to1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿 (a) 写成 (5+0−0)/(3+0+0)=5/3：这里把分子除以 $n^{3}$ 后剩下的 $\\frac5n$ 当成了常数 $5$，是笔误，正确为 $0$。(b) 抄完题干就空着，本站补上。(c) 老师下面另起重算，把第二项改写成 $\\frac{n}{n^{3}}$ 再并成 $\\frac{2}{n^{3}}$，中间式不严谨（正确通分是 $\\frac{n+1}{n^{2}}$），但结论 $0$ 对。(d) 老师用「次数相同」判据直接写 $1$，再用同除法验了一遍。右侧另有无题号的示范：$\\lim_{x\\to2}\\frac{x-1}{x+2}=\\frac14$（直接代入）与 $\\lim_{x\\to\\infty}\\frac{x-1}{x+2}$（旁注「上下同除以最高次」），正是这两种标准路线的对照。",
+     "textEn": "In (a) the page reads (5+0-0)/(3+0+0)=5/3: after dividing by $n^{3}$ the leftover $\\frac5n$ was treated as the constant $5$, so the correct value is $0$. In (b) the statement is copied and left blank, and is completed here. In (c) the teacher restarts below, rewrites the second term as $\\frac{n}{n^{3}}$ and merges to $\\frac{2}{n^{3}}$; that intermediate line is loose (the correct combination is $\\frac{n+1}{n^{2}}$) although $0$ is right. In (d) the \"same degree\" rule is quoted for $1$ and then checked by division. To the right, two unnumbered demos sit side by side: $\\lim_{x\\to2}\\frac{x-1}{x+2}=\\frac14$ by direct substitution, and $\\lim_{x\\to\\infty}\\frac{x-1}{x+2}$ with the marginal note \"divide top and bottom by the highest power\"."
+    }
+   ]
+  },
+  {
+   "no": "7",
+   "date": "2026-02-25",
+   "page": 6,
+   "file": "2026-02-25-p06-7.webp",
+   "nq": "notes/q/ch21/2026-02-25-p06-7.webp",
+   "topicZh": "直接代入型",
+   "topicEn": "Direct substitution",
+   "zh": "求 $\\displaystyle\\lim_{x\\to2}\\frac{x^{2}+2}{x-5}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to2}\\frac{x^{2}+2}{x-5}$.",
+   "hint": "分母在 $x=2$ 处不为零，直接代入即可，不必因式分解。",
+   "hintEn": "The denominator is not zero at $x=2$, so substitute directly; no factorising needed.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入 $x=2$：分子 $2^{2}+2=6$，分母 $2-5=-3$。",
+     "textEn": "Substituting $x=2$: numerator $2^{2}+2=6$, denominator $2-5=-3$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\displaystyle\\lim_{x\\to2}\\frac{x^{2}+2}{x-5}=\\frac{6}{-3}=-2$。",
+     "textEn": "$\\displaystyle\\lim_{x\\to2}\\frac{x^{2}+2}{x-5}=\\frac{6}{-3}=-2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在页首圈出「Sub」表示这一题走直接代入，没有出现 $0/0$ 或 $\\infty/\\infty$，所以不需要任何变形。同页右上另一小问 e) $\\lim_{x\\to2}\\frac{x^{2}-4}{x^{3}-8}$ 是 $0/0$ 型，用立方差 $x^{3}-8=(x-2)(x^{2}+2x+4)$ 与平方差约去 $x-2$，得 $\\frac{4}{12}=\\frac13$；该小题在卷上是独立小问、没单独编号，一并记在这里。",
+     "textEn": "The circled \"Sub\" at the top of the page marks this one as direct substitution: nothing of the form $0/0$ or $\\infty/\\infty$ appears, so no manipulation is needed. The same page carries a part e) $\\lim_{x\\to2}\\frac{x^{2}-4}{x^{3}-8}$, which is of the $0/0$ type; using the difference of cubes $x^{3}-8=(x-2)(x^{2}+2x+4)$ together with the difference of squares cancels $x-2$ and gives $\\frac{4}{12}=\\frac13$. That part is unnumbered on the sheet, so it is recorded here."
+    }
+   ]
+  },
+  {
+   "no": "14",
+   "date": "2026-02-25",
+   "page": 6,
+   "file": "2026-02-25-p06-14.webp",
+   "nq": "notes/q/ch21/2026-02-25-p06-14.webp",
+   "topicZh": "零比零型·提公因式",
+   "topicEn": "The $0/0$ form by common factors",
+   "zh": "求 $\\displaystyle\\lim_{x\\to0}\\frac{2x^{3}+3x}{x^{2}+2x}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to0}\\frac{2x^{3}+3x}{x^{2}+2x}$.",
+   "hint": "代入是 $0/0$，上下都提一个 $x$，约掉之后再代入。",
+   "hintEn": "Substitution gives $0/0$; take out a common factor $x$ from both and cancel before substituting again.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入 $x=0$ 得 $\\dfrac00$，属不定式。",
+     "textEn": "Substituting $x=0$ gives $\\dfrac00$, an indeterminate form."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "提公因式：$\\dfrac{x(2x^{2}+3)}{x(x+2)}$，约去 $x$ 得 $\\dfrac{2x^{2}+3}{x+2}$（$x\\ne0$）。",
+     "textEn": "Factor: $\\dfrac{x(2x^{2}+3)}{x(x+2)}$, and cancelling $x$ leaves $\\dfrac{2x^{2}+3}{x+2}$ for $x\\ne0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "再代入：$\\dfrac{0+3}{0+2}=\\dfrac32$。",
+     "textEn": "Substitute again: $\\dfrac{0+3}{0+2}=\\dfrac32$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在题号旁先标了 $\\frac00$ 提醒这是不定式，再写 $\\lim_{x\\to0}\\frac{x(2x^{2}+3)}{x(x+2)}$，约分后逐项代入，最后得 $\\frac32$。这类「$0/0$ 先约公因式」是本章处理分式极限的第一招。",
+     "textEn": "Beside the number the teacher marks $\\frac00$ to flag the indeterminate form, writes $\\lim_{x\\to0}\\frac{x(2x^{2}+3)}{x(x+2)}$, cancels, substitutes term by term and reaches $\\frac32$. Cancelling the common factor after spotting $0/0$ is the first device of the chapter for rational limits."
+    }
+   ]
+  },
+  {
+   "no": "23",
+   "date": "2026-02-25",
+   "page": 5,
+   "file": "2026-02-25-p05-23.webp",
+   "nq": "notes/q/ch21/2026-02-25-p05-23.webp",
+   "topicZh": "分式相减·通分约去",
+   "topicEn": "Difference of fractions removed by a common denominator",
+   "zh": "求 $\\displaystyle\\lim_{x\\to1}\\left(\\frac{x+3}{x^{2}-1}-\\frac{x+1}{x^{2}-x}\\right)$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to1}\\left(\\frac{x+3}{x^{2}-1}-\\frac{x+1}{x^{2}-x}\\right)$.",
+   "hint": "两个分母都能提出 $x-1$，先通分再约，最后代入。",
+   "hintEn": "Both denominators contain a factor $x-1$; combine over one denominator, cancel, then substitute.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "分母分解：$x^{2}-1=(x-1)(x+1)$，$x^{2}-x=x(x-1)$，公分母 $x(x-1)(x+1)$。",
+     "textEn": "Factor the denominators: $x^{2}-1=(x-1)(x+1)$ and $x^{2}-x=x(x-1)$, so the common denominator is $x(x-1)(x+1)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "通分：$\\dfrac{x(x+3)-(x+1)^{2}}{x(x-1)(x+1)}=\\dfrac{x^{2}+3x-x^{2}-2x-1}{x(x-1)(x+1)}=\\dfrac{x-1}{x(x-1)(x+1)}$。",
+     "textEn": "Combine: $\\dfrac{x(x+3)-(x+1)^{2}}{x(x-1)(x+1)}=\\dfrac{x^{2}+3x-x^{2}-2x-1}{x(x-1)(x+1)}=\\dfrac{x-1}{x(x-1)(x+1)}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约去 $x-1$：$\\dfrac{1}{x(x+1)}$，代入 $x=1$ 得 $\\dfrac{1}{1\\cdot2}=\\dfrac12$。",
+     "textEn": "Cancel $x-1$: $\\dfrac{1}{x(x+1)}$, and at $x=1$ this is $\\dfrac{1}{1\\cdot2}=\\dfrac12$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "这一题原稿只抄了题干，没有演算，解法与答案是本站补的。通分后分子恰剩一个 $x-1$，与分母的 $x-1$ 相消，正是本类题的设题点。",
+     "textEn": "The page carries only the statement with no working, so the solution and answer are supplied here. After combining, the numerator is exactly one factor $x-1$, which cancels the $x-1$ below; that cancellation is the point of the exercise."
+    }
+   ]
+  },
+  {
+   "no": "25",
+   "date": "2026-02-25",
+   "page": 5,
+   "file": "2026-02-25-p05-25.webp",
+   "nq": "notes/q/ch21/2026-02-25-p05-25.webp",
+   "topicZh": "次数比较·分子低次",
+   "topicEn": "Degree comparison with a lower-degree numerator",
+   "zh": "求 $\\displaystyle\\lim_{x\\to\\infty}\\frac{3x^{2}-2x+1}{2x^{3}+x^{2}-5}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to\\infty}\\frac{3x^{2}-2x+1}{2x^{3}+x^{2}-5}$.",
+   "hint": "先数次数：分子 2 次、分母 3 次，分子低一次，极限为 $0$。",
+   "hintEn": "Count the degrees first: numerator 2, denominator 3, so the numerator is one degree lower and the limit is $0$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "分子最高次 $3x^{2}$（2 次），分母最高次 $2x^{3}$（3 次）。",
+     "textEn": "The leading term above is $3x^{2}$ (degree 2); below it is $2x^{3}$ (degree 3)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "上下同除 $x^{3}$：$\\dfrac{\\frac3x-\\frac{2}{x^{2}}+\\frac{1}{x^{3}}}{2+\\frac1x-\\frac{5}{x^{3}}}\\to\\dfrac{0}{2}=0$。",
+     "textEn": "Divide top and bottom by $x^{3}$: $\\dfrac{\\frac3x-\\frac{2}{x^{2}}+\\frac{1}{x^{3}}}{2+\\frac1x-\\frac{5}{x^{3}}}\\to\\dfrac{0}{2}=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故 $\\displaystyle\\lim_{x\\to\\infty}\\frac{3x^{2}-2x+1}{2x^{3}+x^{2}-5}=0$。",
+     "textEn": "Hence $\\displaystyle\\lim_{x\\to\\infty}\\frac{3x^{2}-2x+1}{2x^{3}+x^{2}-5}=0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在题号后直接写 $=\\frac32$，并在 $3x^{2}$ 与分母首项上各画一个圈，按「分子分母同次取系数比」处理——但分母首项是 $2x^{3}$（其后已另有 $+x^{2}$，首项不可能是 2 次），分子 2 次低于分母 3 次，正确结果是 $0$，不是 $\\frac32$。同页题 27（分子 4 次、分母 5 次）老师自己判成「小/大 $=0$」，与本题应是同一判据，可作为对照。",
+     "textEn": "The page jumps straight to $=\\frac32$ and circles $3x^{2}$ and the leading denominator term, applying the equal-degree ratio rule. But the denominator starts with $2x^{3}$ (a separate $+x^{2}$ already follows, so the leading term cannot be of degree 2), and a degree-2 numerator over a degree-3 denominator gives $0$, not $\\frac32$. Question 27 on the same page, degree 4 over degree 5, is judged \"small over large $=0$\" by the same rule and serves as the check."
+    }
+   ]
+  },
+  {
+   "no": "27",
+   "date": "2026-02-25",
+   "page": 5,
+   "file": "2026-02-25-p05-27.webp",
+   "nq": "notes/q/ch21/2026-02-25-p05-27.webp",
+   "topicZh": "次数比较·分子低次",
+   "topicEn": "Degree comparison with a lower-degree numerator",
+   "zh": "求 $\\displaystyle\\lim_{x\\to\\infty}\\frac{x^{4}+2x^{3}-x^{2}+1}{x^{5}+x^{3}-2}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to\\infty}\\frac{x^{4}+2x^{3}-x^{2}+1}{x^{5}+x^{3}-2}$.",
+   "hint": "分子 4 次、分母 5 次，分子低一次，极限 $0$。",
+   "hintEn": "Degree 4 above, degree 5 below: the numerator is one degree lower, so the limit is $0$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "分子 4 次、分母 5 次，属「小除以大」。",
+     "textEn": "The numerator has degree 4 and the denominator degree 5, the \"small over large\" case."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "上下同除 $x^{5}$：$\\dfrac{\\frac1x+\\frac{2}{x^{2}}-\\frac{1}{x^{3}}+\\frac{1}{x^{5}}}{1+\\frac{1}{x^{2}}-\\frac{2}{x^{5}}}\\to\\dfrac{0}{1}=0$。",
+     "textEn": "Divide by $x^{5}$: $\\dfrac{\\frac1x+\\frac{2}{x^{2}}-\\frac{1}{x^{3}}+\\frac{1}{x^{5}}}{1+\\frac{1}{x^{2}}-\\frac{2}{x^{5}}}\\to\\dfrac{0}{1}=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "所以极限为 $0$。",
+     "textEn": "So the limit is $0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在题号上画方框，分子旁标「小」、分母旁标「大」，右侧写 $=0$。这套「小/大」「大/小」「同次」的三分法在页上反复出现（题 26、31 同），是同页题 25 那处笔误的对照。",
+     "textEn": "The number is boxed, the numerator tagged \"small\" and the denominator \"large\", with $=0$ on the right. This three-way split, small over large, large over small, and equal degree, recurs across the page (questions 26 and 31 as well) and is the reference that exposes the slip in question 25."
+    }
+   ]
+  },
+  {
+   "no": "29",
+   "date": "2026-02-25",
+   "page": 5,
+   "file": "2026-02-25-p05-29.webp",
+   "nq": "notes/q/ch21/2026-02-25-p05-29.webp",
+   "topicZh": "指数函数·无界发散",
+   "topicEn": "An exponential diverging without bound",
+   "zh": "求 $\\displaystyle\\lim_{x\\to\\infty}2^{x}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to\\infty}2^{x}$.",
+   "hint": "底数大于 $1$ 的指数函数随 $x$ 增大无限增长，没有上界。",
+   "hintEn": "An exponential with base greater than $1$ grows without bound as $x$ increases.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$2^{x}$ 随 $x$ 增大单调递增：$2,4,8,16,\\dots$。",
+     "textEn": "$2^{x}$ increases monotonically: $2,4,8,16,\\dots$"
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "任给 $M>0$，取 $x>\\log_{2}M$ 就有 $2^{x}>M$，故 $\\displaystyle\\lim_{x\\to\\infty}2^{x}=+\\infty$（即极限不存在，函数无界）。",
+     "textEn": "For any $M>0$, taking $x>\\log_{2}M$ gives $2^{x}>M$, so $\\displaystyle\\lim_{x\\to\\infty}2^{x}=+\\infty$; the limit does not exist as a real number because the function is unbounded."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿只抄了题干，没有演算，结论由本站补。若把 $x\\to\\infty$ 改成 $x\\to-\\infty$，则 $2^{x}\\to0$；同页题 31 的 $\\infty$ 与本题同属「值无界」而非「收敛到某数」，答题时写 $+\\infty$ 或「不存在」都可，但要说明是无界。",
+     "textEn": "The statement is copied with no working, so the conclusion is supplied here. Replacing $x\\to\\infty$ by $x\\to-\\infty$ would give $2^{x}\\to0$. Together with question 31 on the same page this is the unbounded type rather than convergence to a number; writing $+\\infty$ or \"does not exist\" is fine provided the unboundedness is stated."
+    }
+   ]
+  },
+  {
+   "no": "31",
+   "date": "2026-02-25",
+   "page": 5,
+   "file": "2026-02-25-p05-31.webp",
+   "nq": "notes/q/ch21/2026-02-25-p05-31.webp",
+   "topicZh": "次数比较·分子高次",
+   "topicEn": "Degree comparison with a higher-degree numerator",
+   "zh": "求 $\\displaystyle\\lim_{x\\to\\infty}\\frac{x^{3}-3x+1}{2x^{2}+x+1}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to\\infty}\\frac{x^{3}-3x+1}{2x^{2}+x+1}$.",
+   "hint": "分子 3 次、分母 2 次，属「大除以小」，上下同除 $x^{3}$ 后分母趋于 $0^{+}$，值无界。",
+   "hintEn": "Degree 3 over degree 2 is the \"large over small\" case; dividing by $x^{3}$ leaves a denominator tending to $0^{+}$, so the value is unbounded.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "上下同除 $x^{3}$：$\\dfrac{1-\\frac{3}{x^{2}}+\\frac{1}{x^{3}}}{\\frac2x+\\frac{1}{x^{2}}+\\frac{1}{x^{3}}}$。",
+     "textEn": "Divide by $x^{3}$: $\\dfrac{1-\\frac{3}{x^{2}}+\\frac{1}{x^{3}}}{\\frac2x+\\frac{1}{x^{2}}+\\frac{1}{x^{3}}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分子 $\\to1$，分母 $\\to0^{+}$，故原式 $\\to+\\infty$。",
+     "textEn": "The numerator tends to $1$ and the denominator to $0^{+}$, so the expression tends to $+\\infty$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "即 $\\displaystyle\\lim_{x\\to\\infty}\\frac{x^{3}-3x+1}{2x^{2}+x+1}$ 不存在（记作 $+\\infty$）。",
+     "textEn": "Hence $\\displaystyle\\lim_{x\\to\\infty}\\frac{x^{3}-3x+1}{2x^{2}+x+1}$ does not exist (written $+\\infty$)."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在题号上画方框，标「大/小」，写「$=\\infty$」并补一句 Not exist，两种写法并列。旁页另用 $\\frac{1-0+0}{0+0+0}$ 演示「分子非零、分母趋零」得 $\\infty$——注意这是形式判断，严格说法是分母趋向 $0^{+}$ 时整体无界。",
+     "textEn": "The number is boxed and tagged \"large over small\", with $=\\infty$ written and Not exist added beside it. Nearby, $\\frac{1-0+0}{0+0+0}$ illustrates a nonzero numerator over a vanishing denominator giving $\\infty$; that is formal shorthand, and the rigorous statement is that the quotient is unbounded as the denominator tends to $0^{+}$."
+    }
+   ]
+  },
+  {
+   "no": "1f",
+   "date": "2026-03-04",
+   "page": 1,
+   "file": "2026-03-04-p01-f.webp",
+   "nq": "notes/q/ch21/2026-03-04-p01-f.webp",
+   "topicZh": "根式有理化·零比零型",
+   "topicEn": "Rationalising a surd in a $0/0$ limit",
+   "zh": "求 $\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{x+9}-3}{x}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{x+9}-3}{x}$.",
+   "hint": "代入得 $0/0$，把分子看成 $\\sqrt{x+9}-\\sqrt 9$，上下同乘共轭 $\\sqrt{x+9}+3$。",
+   "hintEn": "Substitution gives $0/0$; read the numerator as $\\sqrt{x+9}-\\sqrt 9$ and multiply top and bottom by the conjugate $\\sqrt{x+9}+3$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$x=0$ 时分子 $3-3=0$、分母 $0$，得 $\\dfrac00$。",
+     "textEn": "At $x=0$ the numerator is $3-3=0$ and the denominator $0$, giving $\\dfrac00$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分子有理化：$\\dfrac{(\\sqrt{x+9}-3)(\\sqrt{x+9}+3)}{x(\\sqrt{x+9}+3)}=\\dfrac{(x+9)-9}{x(\\sqrt{x+9}+3)}=\\dfrac{x}{x(\\sqrt{x+9}+3)}$。",
+     "textEn": "Rationalise the numerator: $\\dfrac{(\\sqrt{x+9}-3)(\\sqrt{x+9}+3)}{x(\\sqrt{x+9}+3)}=\\dfrac{(x+9)-9}{x(\\sqrt{x+9}+3)}=\\dfrac{x}{x(\\sqrt{x+9}+3)}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约去 $x$：$\\dfrac{1}{\\sqrt{x+9}+3}$，代入得 $\\dfrac{1}{3+3}=\\dfrac16$。",
+     "textEn": "Cancel $x$: $\\dfrac{1}{\\sqrt{x+9}+3}$, which at $x=0$ is $\\dfrac{1}{3+3}=\\dfrac16$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在括号外圈了 Sub，表示化到 $\\frac{1}{\\sqrt{x+9}+3}$ 这一步以后才代入。右侧另画了 $\\lim\\frac{\\sqrt\\Box+\\Box}{\\sqrt\\Box-\\Box}$ 的示意并注「有理化」，是这一类题的通用提示。同组上一问（页首未编号）$\\lim_{x\\to1}\\frac{2-\\sqrt{x+3}}{x^{2}-1}$ 也是同一手法，上下同乘 $2+\\sqrt{x+3}$，得 $\\frac{(1-x)}{(x-1)(x+1)(2+\\sqrt{x+3})}=-\\frac{1}{(x+1)(2+\\sqrt{x+3})}\\to-\\frac18$，一并记在这里。",
+     "textEn": "The circled Sub marks that substitution comes only after reaching $\\frac{1}{\\sqrt{x+9}+3}$. To the right a sketch of $\\lim\\frac{\\sqrt\\Box+\\Box}{\\sqrt\\Box-\\Box}$ is annotated \"rationalise\" as the general cue. The unnumbered part at the top of the same group, $\\lim_{x\\to1}\\frac{2-\\sqrt{x+3}}{x^{2}-1}$, uses the same device: multiplying by $2+\\sqrt{x+3}$ gives $\\frac{(1-x)}{(x-1)(x+1)(2+\\sqrt{x+3})}=-\\frac{1}{(x+1)(2+\\sqrt{x+3})}\\to-\\frac18$, recorded here."
+    }
+   ]
+  },
+  {
+   "no": "1g",
+   "date": "2026-03-04",
+   "page": 1,
+   "file": "2026-03-04-p01-g.webp",
+   "nq": "notes/q/ch21/2026-03-04-p01-g.webp",
+   "topicZh": "根式有理化·零比零型",
+   "topicEn": "Rationalising a surd in a $0/0$ limit",
+   "zh": "求 $\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{4x+1}-1}{x}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{4x+1}-1}{x}$.",
+   "hint": "同样是 $0/0$，乘共轭 $\\sqrt{4x+1}+1$，分子会剩下 $4x$。",
+   "hintEn": "Again $0/0$; multiply by the conjugate $\\sqrt{4x+1}+1$ and the numerator reduces to $4x$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac{(\\sqrt{4x+1}-1)(\\sqrt{4x+1}+1)}{x(\\sqrt{4x+1}+1)}=\\dfrac{(4x+1)-1}{x(\\sqrt{4x+1}+1)}=\\dfrac{4x}{x(\\sqrt{4x+1}+1)}$。",
+     "textEn": "$\\dfrac{(\\sqrt{4x+1}-1)(\\sqrt{4x+1}+1)}{x(\\sqrt{4x+1}+1)}=\\dfrac{(4x+1)-1}{x(\\sqrt{4x+1}+1)}=\\dfrac{4x}{x(\\sqrt{4x+1}+1)}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "约去 $x$ 得 $\\dfrac{4}{\\sqrt{4x+1}+1}$。",
+     "textEn": "Cancelling $x$ leaves $\\dfrac{4}{\\sqrt{4x+1}+1}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代入 $x=0$：$\\dfrac{4}{1+1}=2$。",
+     "textEn": "At $x=0$: $\\dfrac{4}{1+1}=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "页首与页中老师把这一题写了两遍：上面一遍从 $\\frac{\\sqrt{4x+1}-1}{x}$ 一步步做到 $2$，中间一遍先标 $\\frac00$ 再重做，最后在 $=2$ 下方写了「不一样」并圈住，指的是与上一问（$1/6$）结果不同、不可套用。另：同页页底另有一道 $\\lim_{x\\to2}\\frac{\\sqrt[3]{3x-2}-\\sqrt{x+2}}{x-2}$，立方根与平方根同时出现，需分别有理化（乘 $\\sqrt[3]{(3x-2)^{2}}+\\sqrt[3]{3x-2}\\sqrt{x+2}+\\sqrt{(x+2)^{2}}$ 一类的组合因子），得 $\\frac12$；该题在卷上编号被水印遮住，未单独建卡，答案记在这里。",
+     "textEn": "The page works this question twice: once straight through from $\\frac{\\sqrt{4x+1}-1}{x}$ to $2$, and once more from a flagged $\\frac00$. Under $=2$ the words \"not the same\" are written and circled, meaning the answer differs from the previous part ($1/6$) and no shortcut carries over. At the foot of the page sits $\\lim_{x\\to2}\\frac{\\sqrt[3]{3x-2}-\\sqrt{x+2}}{x-2}$, where a cube root and a square root occur together and each needs its own rationalising factor; the value is $\\frac12$. Its number is hidden by a watermark, so no separate card is made and the answer is recorded here."
+    }
+   ]
+  },
+  {
+   "no": "1a",
+   "date": "2026-03-04",
+   "page": 2,
+   "file": "2026-03-04-p02-a.webp",
+   "nq": "notes/q/ch21/2026-03-04-p02-a.webp",
+   "topicZh": "数列极限·次数比较",
+   "topicEn": "Limits of sequences by comparing degrees",
+   "zh": "求 $\\displaystyle\\lim_{n\\to\\infty}\\frac{5n^{2}+2n-1}{3n^{3}+n^{2}+4}$。",
+   "en": "Find $\\displaystyle\\lim_{n\\to\\infty}\\frac{5n^{2}+2n-1}{3n^{3}+n^{2}+4}$.",
+   "hint": "分子 2 次、分母 3 次，上下同除分母的最高次 $n^{3}$，分子整体趋于 $0$。",
+   "hintEn": "Degree 2 above, degree 3 below; divide by the highest power $n^{3}$ and the numerator collapses to $0$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "上下同除 $n^{3}$：$\\dfrac{\\frac5n+\\frac{2}{n^{2}}-\\frac{1}{n^{3}}}{3+\\frac1n+\\frac{4}{n^{3}}}$。",
+     "textEn": "Divide by $n^{3}$: $\\dfrac{\\frac5n+\\frac{2}{n^{2}}-\\frac{1}{n^{3}}}{3+\\frac1n+\\frac{4}{n^{3}}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\frac1n\\to0$、$\\frac{1}{n^{2}}\\to0$、$\\frac{1}{n^{3}}\\to0$，故极限 $=\\dfrac{0}{3}=0$。",
+     "textEn": "Since $\\frac1n\\to0$, $\\frac{1}{n^{2}}\\to0$ and $\\frac{1}{n^{3}}\\to0$, the limit is $\\dfrac{0}{3}=0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在这里只写「上下同除分母次方」并在右侧列出 $\\frac1n\\to0$、$\\frac{1}{n^{2}}\\to0$ 两条，用箭头从题号旁〔一样〕指向它，表示与前面 02-25 那节课讲过的同一道题同一做法（那里原稿把结果误写成 $5/3$，本站答案是 $0$）。",
+     "textEn": "Here the teacher only writes \"divide top and bottom by the degree of the denominator\", lists $\\frac1n\\to0$ and $\\frac{1}{n^{2}}\\to0$ at the right, and arrows from the number with the note \"same as before\", pointing back to the identical question of the 02-25 lesson (where the original page miscarried the value as $5/3$; the answer kept here is $0$)."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2026-03-04",
+   "page": 2,
+   "file": "2026-03-04-p02-2.webp",
+   "nq": "notes/q/ch21/2026-03-04-p02-2.webp",
+   "topicZh": "无穷远·根式比",
+   "topicEn": "A ratio of surds at infinity",
+   "zh": "计算极限：$\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{2x+1}-\\sqrt{x+1}}{\\sqrt{3x+4}-\\sqrt{2x+4}}$。",
+   "en": "Evaluate the limit: $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{2x+1}-\\sqrt{x+1}}{\\sqrt{3x+4}-\\sqrt{2x+4}}$.",
+   "hint": "四个根号都是 $\\sqrt x$ 量级，上下同除 $\\sqrt x$，常数项归零后只剩首项系数；结果再有理化分母。",
+   "hintEn": "All four roots are of order $\\sqrt x$; divide top and bottom by $\\sqrt x$ so the constants vanish and only the leading coefficients survive, then rationalise the denominator.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "上下同除 $\\sqrt x$：$\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{2+\\frac1x}-\\sqrt{1+\\frac1x}}{\\sqrt{3+\\frac4x}-\\sqrt{2+\\frac4x}}$。",
+     "textEn": "Divide by $\\sqrt x$: $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{2+\\frac1x}-\\sqrt{1+\\frac1x}}{\\sqrt{3+\\frac4x}-\\sqrt{2+\\frac4x}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "令 $x\\to\\infty$ 得 $\\dfrac{\\sqrt2-1}{\\sqrt3-\\sqrt2}$。",
+     "textEn": "Letting $x\\to\\infty$ gives $\\dfrac{\\sqrt2-1}{\\sqrt3-\\sqrt2}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "分母有理化：$\\dfrac{(\\sqrt2-1)(\\sqrt3+\\sqrt2)}{(\\sqrt3-\\sqrt2)(\\sqrt3+\\sqrt2)}=\\dfrac{(\\sqrt2-1)(\\sqrt3+\\sqrt2)}{3-2}$。",
+     "textEn": "Rationalise: $\\dfrac{(\\sqrt2-1)(\\sqrt3+\\sqrt2)}{(\\sqrt3-\\sqrt2)(\\sqrt3+\\sqrt2)}=\\dfrac{(\\sqrt2-1)(\\sqrt3+\\sqrt2)}{3-2}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$=\\sqrt6+2-\\sqrt3-\\sqrt2$（约 $1.303$）。",
+     "textEn": "$=\\sqrt6+2-\\sqrt3-\\sqrt2$, roughly $1.303$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师的算式里把每一步的 $\\sqrt{x}$ 都写出来再逐项取极限，中间一行写成 $\\frac{\\sqrt2+0-\\sqrt1+0}{\\sqrt3+0-\\sqrt2+0}$，随后直接把分母当作 $1$ 处理并写出 $\\sqrt6+2-\\sqrt3-\\sqrt2$。这一步用到了 $(\\sqrt3-\\sqrt2)(\\sqrt3+\\sqrt2)=1$ 才成立，中间没有写出来，卡内补上。",
+     "textEn": "The page writes every $\\sqrt x$ explicitly before taking the limit, producing $\\frac{\\sqrt2+0-\\sqrt1+0}{\\sqrt3+0-\\sqrt2+0}$, then treats the denominator as $1$ and writes $\\sqrt6+2-\\sqrt3-\\sqrt2$. That shortcut is only valid because $(\\sqrt3-\\sqrt2)(\\sqrt3+\\sqrt2)=1$, a step not shown on the page and supplied here."
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "date": "2026-03-04",
+   "page": 2,
+   "file": "2026-03-04-p02-4.webp",
+   "nq": "notes/q/ch21/2026-03-04-p02-4.webp",
+   "topicZh": "无穷减无穷·有理化",
+   "topicEn": "An $\\infty-\\infty$ limit by rationalising",
+   "zh": "计算极限：$\\displaystyle\\lim_{x\\to\\infty}\\left(\\sqrt{4x^{2}+3x}-2x\\right)$。",
+   "en": "Evaluate the limit: $\\displaystyle\\lim_{x\\to\\infty}\\left(\\sqrt{4x^{2}+3x}-2x\\right)$.",
+   "hint": "这是 $\\infty-\\infty$，把 $2x$ 看成 $\\sqrt{4x^{2}}$，整体乘共轭 $\\sqrt{4x^{2}+3x}+2x$。",
+   "hintEn": "This is $\\infty-\\infty$; read $2x$ as $\\sqrt{4x^{2}}$ and multiply the whole by the conjugate $\\sqrt{4x^{2}+3x}+2x$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "乘共轭并除以同一因子：$\\displaystyle\\lim_{x\\to\\infty}\\frac{\\left(\\sqrt{4x^{2}+3x}-2x\\right)\\left(\\sqrt{4x^{2}+3x}+2x\\right)}{\\sqrt{4x^{2}+3x}+2x}$。",
+     "textEn": "Multiply by the conjugate over itself: $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\left(\\sqrt{4x^{2}+3x}-2x\\right)\\left(\\sqrt{4x^{2}+3x}+2x\\right)}{\\sqrt{4x^{2}+3x}+2x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分子 $=(4x^{2}+3x)-(2x)^{2}=3x$。",
+     "textEn": "The numerator is $(4x^{2}+3x)-(2x)^{2}=3x$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "上下同除 $x$：$\\displaystyle\\lim_{x\\to\\infty}\\frac{3}{\\sqrt{4+\\frac3x}+2}=\\frac{3}{2+2}=\\frac34$。",
+     "textEn": "Divide by $x$: $\\displaystyle\\lim_{x\\to\\infty}\\frac{3}{\\sqrt{4+\\frac3x}+2}=\\frac{3}{2+2}=\\frac34$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $a-b$ 写成 $a+b$ 的乘除形式，分子算到 $4x^{2}+3x-(2x)^{2}$ 时漏写了平方再补上，最终 $=\\frac34$ 与本站一致。页上还写了 $(a-b)(a+b)=a^{2}-b^{2}$ 作为提示。",
+     "textEn": "The page sets up $a-b$ multiplied and divided by $a+b$, and reaches $4x^{2}+3x-(2x)^{2}$ with the square written in late; the final $=\\frac34$ agrees. The identity $(a-b)(a+b)=a^{2}-b^{2}$ is noted as the cue."
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "date": "2026-03-04",
+   "page": 3,
+   "file": "2026-03-04-p03-3.webp",
+   "nq": "notes/q/ch21/2026-03-04-p03-3.webp",
+   "topicZh": "双重有理化",
+   "topicEn": "Rationalising both parts",
+   "zh": "计算极限：$\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{x+2}-\\sqrt{x}}{\\sqrt{x+3}-\\sqrt{x}}$。",
+   "en": "Evaluate the limit: $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{x+2}-\\sqrt{x}}{\\sqrt{x+3}-\\sqrt{x}}$.",
+   "hint": "分子分母各自有理化，两个差都变成「常数除以根式和」，比值立刻可算。",
+   "hintEn": "Rationalise the numerator and the denominator separately: each difference becomes a constant over a sum of roots, and the ratio follows at once.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "分子有理化：$\\dfrac{\\sqrt{x+2}-\\sqrt x}{1}\\cdot\\dfrac{\\sqrt{x+2}+\\sqrt x}{\\sqrt{x+2}+\\sqrt x}=\\dfrac{2}{\\sqrt{x+2}+\\sqrt x}$。",
+     "textEn": "Rationalise the numerator: $\\dfrac{\\sqrt{x+2}-\\sqrt x}{1}\\cdot\\dfrac{\\sqrt{x+2}+\\sqrt x}{\\sqrt{x+2}+\\sqrt x}=\\dfrac{2}{\\sqrt{x+2}+\\sqrt x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分母同理：$\\dfrac{(\\sqrt{x+3}-\\sqrt x)(\\sqrt{x+3}+\\sqrt x)}{\\sqrt{x+3}+\\sqrt x}=\\dfrac{3}{\\sqrt{x+3}+\\sqrt x}$。",
+     "textEn": "Likewise below: $\\dfrac{(\\sqrt{x+3}-\\sqrt x)(\\sqrt{x+3}+\\sqrt x)}{\\sqrt{x+3}+\\sqrt x}=\\dfrac{3}{\\sqrt{x+3}+\\sqrt x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "相除得 $\\dfrac23\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{x+3}+\\sqrt x}{\\sqrt{x+2}+\\sqrt x}$，上下同除 $\\sqrt x$ 后为 $\\dfrac23\\cdot\\dfrac{1+1}{1+1}=\\dfrac23$。",
+     "textEn": "Dividing gives $\\dfrac23\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{x+3}+\\sqrt x}{\\sqrt{x+2}+\\sqrt x}$; dividing by $\\sqrt x$ turns this into $\\dfrac23\\cdot\\dfrac{1+1}{1+1}=\\dfrac23$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿最后一步写成 $\\frac23\\times\\frac{\\sqrt1+1}{\\sqrt1+1}=\\frac23$，把 $\\sqrt{1+\\frac3x}$ 在 $x\\to\\infty$ 时直接记作 $\\sqrt1$，是标准的省略写法。同页题 5 是另一道「有理化」的 $\\infty-\\infty$：$\\lim_{x\\to\\infty}(\\sqrt{9x^{2}+5x}-3x)=\\frac56$（旁批「有理化!!」），题 6 是 $\\lim_{x\\to\\infty}\\sqrt x(\\sqrt{x+4}-\\sqrt{x-2})=3$，两题未单独建卡，答案记在这里。",
+     "textEn": "The last line is written $\\frac23\\times\\frac{\\sqrt1+1}{\\sqrt1+1}=\\frac23$, taking $\\sqrt{1+\\frac3x}$ as $\\sqrt1$ at infinity, a standard abbreviation. Question 5 on the same page is another rationalised $\\infty-\\infty$: $\\lim_{x\\to\\infty}(\\sqrt{9x^{2}+5x}-3x)=\\frac56$, marked \"rationalise!!\". Question 6 is $\\lim_{x\\to\\infty}\\sqrt x(\\sqrt{x+4}-\\sqrt{x-2})=3$. Neither has its own card; both answers are recorded here."
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "date": "2026-03-04",
+   "page": 3,
+   "file": "2026-03-04-p03-6.webp",
+   "nq": "notes/q/ch21/2026-03-04-p03-6.webp",
+   "topicZh": "根式差·有理化后同除",
+   "topicEn": "A difference of surds divided through",
+   "zh": "计算极限：$\\displaystyle\\lim_{x\\to\\infty}\\sqrt x\\left(\\sqrt{x+4}-\\sqrt{x-2}\\right)$。",
+   "en": "Evaluate the limit: $\\displaystyle\\lim_{x\\to\\infty}\\sqrt x\\left(\\sqrt{x+4}-\\sqrt{x-2}\\right)$.",
+   "hint": "括号里是有理化的标准型，先乘共轭把差变成 $6$，再与外面的 $\\sqrt x$ 一起同除 $\\sqrt x$。",
+   "hintEn": "The bracket is a textbook $\\infty-\\infty$; multiply by the conjugate to turn the difference into $6$, then divide the whole by $\\sqrt x$ together with the outer factor.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "括号内有理化：$\\sqrt{x+4}-\\sqrt{x-2}=\\dfrac{(x+4)-(x-2)}{\\sqrt{x+4}+\\sqrt{x-2}}=\\dfrac{6}{\\sqrt{x+4}+\\sqrt{x-2}}$。",
+     "textEn": "Rationalise inside: $\\sqrt{x+4}-\\sqrt{x-2}=\\dfrac{(x+4)-(x-2)}{\\sqrt{x+4}+\\sqrt{x-2}}=\\dfrac{6}{\\sqrt{x+4}+\\sqrt{x-2}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "原式 $=\\displaystyle\\lim_{x\\to\\infty}\\frac{6\\sqrt x}{\\sqrt{x+4}+\\sqrt{x-2}}$。",
+     "textEn": "The expression becomes $\\displaystyle\\lim_{x\\to\\infty}\\frac{6\\sqrt x}{\\sqrt{x+4}+\\sqrt{x-2}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "上下同除 $\\sqrt x$：$\\dfrac{6}{\\sqrt{1+\\frac4x}+\\sqrt{1-\\frac2x}}\\to\\dfrac{6}{1+1}=3$。",
+     "textEn": "Divide by $\\sqrt x$: $\\dfrac{6}{\\sqrt{1+\\frac4x}+\\sqrt{1-\\frac2x}}\\to\\dfrac{6}{1+1}=3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师先把外面的 $\\sqrt x$ 一起写进分式，再单独标「上下同除 $\\sqrt x$」，最后一行写 $\\frac{6}{\\sqrt{1+0}+\\sqrt{1-0}}=3$，与本站一致。",
+     "textEn": "The page folds the outer $\\sqrt x$ into the fraction, marks \"divide top and bottom by $\\sqrt x$\" and closes with $\\frac{6}{\\sqrt{1+0}+\\sqrt{1-0}}=3$, in agreement with the answer above."
+    }
+   ]
+  },
+  {
+   "no": "11",
+   "date": "2026-03-04",
+   "page": 3,
+   "file": "2026-03-04-p03-11.webp",
+   "nq": "notes/q/ch21/2026-03-04-p03-11.webp",
+   "topicZh": "读图·极限与连续",
+   "topicEn": "Reading limits and continuity off a graph",
+   "zh": "如图是函数 $f(x)$ 的图像。<br>(a) 求 $f(-1)$　(b) 求 $f(0)$　(i) $\\displaystyle\\lim_{x\\to-2}f(x)$　(ii) $\\displaystyle\\lim_{x\\to0^{-}}f(x)$　(iii) $\\displaystyle\\lim_{x\\to0^{+}}f(x)$<br>(c) 判断下列极限是否存在，并说明理由：(i) $\\displaystyle\\lim_{x\\to3}f(x)$　(ii) $\\displaystyle\\lim_{x\\to-1}f(x)$　(iii) $\\displaystyle\\lim_{x\\to0}f(x)$<br>(d) 判断下列点处是否连续：(i) $x=-2$　(ii) $x=-1$　(iii) $x=0$　(iv) $x=1$",
+   "en": "The figure shows the graph of $f(x)$.<br>(a) Find $f(-1)$ (b) Find $f(0)$ (i) $\\displaystyle\\lim_{x\\to-2}f(x)$ (ii) $\\displaystyle\\lim_{x\\to0^{-}}f(x)$ (iii) $\\displaystyle\\lim_{x\\to0^{+}}f(x)$<br>(c) Decide whether each limit exists, giving a reason: (i) $\\displaystyle\\lim_{x\\to3}f(x)$ (ii) $\\displaystyle\\lim_{x\\to-1}f(x)$ (iii) $\\displaystyle\\lim_{x\\to0}f(x)$<br>(d) Decide whether $f$ is continuous at each point: (i) $x=-2$ (ii) $x=-1$ (iii) $x=0$ (iv) $x=1$",
+   "hint": "读图题分三件事：点上有没有实心点（函数值）、左右两侧曲线各自奔向哪个高度（单侧极限）、两侧是否相等且等于函数值（连续）。",
+   "hintEn": "Read a graph in three layers: is there a filled dot at the point (the value), what height does the curve approach from each side (one-sided limits), and do the two sides agree and match the value (continuity).",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "(a) 曲线经过 $x=-1$ 处高度为 $-1$ 的点，故 $f(-1)=-1$。",
+     "textEn": "(a) At $x=-1$ the curve passes through the point at height $-1$, so $f(-1)=-1$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "(b) $y$ 轴上的对应点高度为 $0$，故 $f(0)=0$。",
+     "textEn": "(b) The point on the $y$-axis sits at height $0$, so $f(0)=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "(b)(i) 在 $x=-2$ 附近（该点是空洞）曲线两侧都趋近高度 $0$，故 $\\displaystyle\\lim_{x\\to-2}f(x)=0$。",
+     "textEn": "(b)(i) Near $x=-2$, where the curve has a hole, both sides approach height $0$, so $\\displaystyle\\lim_{x\\to-2}f(x)=0$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "(b)(ii) 从左侧靠近 $x=0$，曲线下降趋近 $-1$，故 $\\displaystyle\\lim_{x\\to0^{-}}f(x)=-1$。",
+     "textEn": "(b)(ii) Approaching $x=0$ from the left the curve falls towards $-1$, so $\\displaystyle\\lim_{x\\to0^{-}}f(x)=-1$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "(b)(iii) 从右侧靠近 $x=0$，曲线在高度 $1$ 处，故 $\\displaystyle\\lim_{x\\to0^{+}}f(x)=1$。",
+     "textEn": "(b)(iii) From the right the curve lies at height $1$, so $\\displaystyle\\lim_{x\\to0^{+}}f(x)=1$."
+    },
+    {
+     "label": "6",
+     "labelEn": "6",
+     "text": "(c)(i) 在 $x=3$ 左右两侧曲线同趋高度 $0$，左右极限相等，所以存在且为 $0$。",
+     "textEn": "(c)(i) Around $x=3$ the curve approaches height $0$ from both sides; the one-sided limits agree, so the limit exists and equals $0$."
+    },
+    {
+     "label": "7",
+     "labelEn": "7",
+     "text": "(c)(ii) 在 $x=-1$ 处曲线连续穿过，两侧同趋 $-1$，极限存在且为 $-1$。",
+     "textEn": "(c)(ii) At $x=-1$ the curve passes through continuously with both sides tending to $-1$, so the limit exists and equals $-1$."
+    },
+    {
+     "label": "8",
+     "labelEn": "8",
+     "text": "(c)(iii) 在 $x=0$ 处左极限 $-1$、右极限 $1$，两者不等，故极限不存在（跳跃间断）。",
+     "textEn": "(c)(iii) At $x=0$ the left limit is $-1$ and the right limit $1$; they differ, so the limit does not exist. This is a jump discontinuity."
+    },
+    {
+     "label": "9",
+     "labelEn": "9",
+     "text": "(d)(i) $x=-2$ 处极限虽为 $0$，但该点是空洞、$f(-2)$ 无定义，故不连续。(ii) $x=-1$ 处极限 $=-1=f(-1)$，连续。(iii) $x=0$ 处左右极限不等，不连续。(iv) $x=1$ 处极限等于函数值，连续。",
+     "textEn": "(d)(i) At $x=-2$ the limit is $0$ but the point is a hole where $f(-2)$ is undefined, so it is not continuous. (ii) At $x=-1$ the limit equals $f(-1)=-1$, so it is continuous. (iii) At $x=0$ the one-sided limits disagree, so it is not continuous. (iv) At $x=1$ the limit equals the value, so it is continuous."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在题号与小问上分别圈了 (i) 的 $x\\to-2$、(ii) 与 (iii) 的 $x\\to0$、(c) 的「存在」与 (d) 的「连续」等关键字，答案分别写 $0$、$-1$、$1$、Exist $=0$、Exist $=-1$、Not exist，连续与否用「$\\\\checkmark$／Not」标在编号后。右侧另画了一张局部图，标出 $x=3$ 附近取 $2.999\\\\cdots$ 与 $3$ 两侧的点，用来演示「左＝右」这一判断，与 (c)(i) 对应。",
+     "textEn": "The page circles the key terms, $x\\to-2$ in (i), $x\\to0$ in (ii) and (iii), the word \"exists\" in (c) and \"continuous\" in (d), and writes the answers $0$, $-1$, $1$, Exist $=0$, Exist $=-1$, Not exist, tagging continuity with a tick or \"Not\". On the right a local sketch marks points just below and just above $x=3$ to show the left-equals-right test behind (c)(i)."
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "date": "2026-03-04",
+   "page": 4,
+   "file": "2026-03-04-p04-12.webp",
+   "nq": "notes/q/ch21/2026-03-04-p04-12.webp",
+   "topicZh": "读图·极限与连续",
+   "topicEn": "Reading limits and continuity off a graph",
+   "zh": "如图是函数 $f(x)$ 的图像。<br>(a) 求 $f(1)$　(b) 求 $f(0)$　(i) $\\displaystyle\\lim_{x\\to-1}f(x)$　(ii) $\\displaystyle\\lim_{x\\to1^{-}}f(x)$　(iii) $\\displaystyle\\lim_{x\\to1^{+}}f(x)$<br>(c) 判断下列极限是否存在：(i) $\\displaystyle\\lim_{x\\to0}f(x)$　(ii) $\\displaystyle\\lim_{x\\to2}f(x)$<br>(d) 判断下列点处是否连续：(i) $x=0$　(ii) $x=1$",
+   "en": "The figure shows the graph of $f(x)$.<br>(a) Find $f(1)$ (b) Find $f(0)$ (i) $\\displaystyle\\lim_{x\\to-1}f(x)$ (ii) $\\displaystyle\\lim_{x\\to1^{-}}f(x)$ (iii) $\\displaystyle\\lim_{x\\to1^{+}}f(x)$<br>(c) Decide whether each limit exists: (i) $\\displaystyle\\lim_{x\\to0}f(x)$ (ii) $\\displaystyle\\lim_{x\\to2}f(x)$<br>(d) Decide whether $f$ is continuous at each point: (i) $x=0$ (ii) $x=1$",
+   "hint": "和上一题同一套读法：先找实心点定函数值，再看左右两侧曲线的高度，最后三者对齐判连续。",
+   "hintEn": "Same reading as the previous question: locate the filled dots for the values, read the heights approached from each side, and compare the three to judge continuity.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "(a) $x=1$ 处的实心点在 $x$ 轴上，故 $f(1)=0$。",
+     "textEn": "(a) The filled dot at $x=1$ lies on the axis, so $f(1)=0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "(b) $y$ 轴上高度 $1$ 处有实心点，故 $f(0)=1$。",
+     "textEn": "(b) A filled dot sits at height $1$ on the $y$-axis, so $f(0)=1$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "(b)(i) 在 $x=-1$ 处曲线以空洞收于高度 $0$，两侧同趋 $0$，故极限为 $0$。",
+     "textEn": "(b)(i) At $x=-1$ the curve ends in a hole at height $0$ from both sides, so the limit is $0$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "(b)(ii) 从左侧靠近 $x=1$，曲线趋近 $-1$，故 $\\displaystyle\\lim_{x\\to1^{-}}f(x)=-1$。",
+     "textEn": "(b)(ii) Approaching $x=1$ from the left the curve heads to $-1$, so $\\displaystyle\\lim_{x\\to1^{-}}f(x)=-1$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "(b)(iii) 从右侧靠近 $x=1$，曲线回到高度 $0$，故 $\\displaystyle\\lim_{x\\to1^{+}}f(x)=0$。",
+     "textEn": "(b)(iii) From the right the curve returns to height $0$, so $\\displaystyle\\lim_{x\\to1^{+}}f(x)=0$."
+    },
+    {
+     "label": "6",
+     "labelEn": "6",
+     "text": "(c)(i) 在 $x=0$ 处左右两侧曲线都趋近 $0$，极限存在且为 $0$。",
+     "textEn": "(c)(i) At $x=0$ both sides approach $0$, so the limit exists and equals $0$."
+    },
+    {
+     "label": "7",
+     "labelEn": "7",
+     "text": "(c)(ii) 在 $x=2$ 处左右两侧趋向不同高度，故极限不存在。",
+     "textEn": "(c)(ii) At $x=2$ the two sides head to different heights, so the limit does not exist."
+    },
+    {
+     "label": "8",
+     "labelEn": "8",
+     "text": "(d)(i) $x=0$ 处极限为 $0$ 而 $f(0)=1$，两者不等，故不连续。(ii) $x=1$ 处左极限 $-1$、右极限 $0$ 不等，故不连续。",
+     "textEn": "(d)(i) At $x=0$ the limit is $0$ while $f(0)=1$, so the function is not continuous there. (ii) At $x=1$ the left limit is $-1$ and the right limit $0$, so it is not continuous there either."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在 (a)(b)(i)(ii)(iii) 后分别写 $0$、$1$、$0$、$-1$、$0$，(c) 处给 (i) 打勾写 $=0$、(ii) 写 Not exist，(d) 两处都写 Not。注意 (d)(i) 与 (c)(i) 的对照：极限存在但函数值「跳」到 $1$，所以不连续；这类「有极限却不连续」正是老师在本页要学生分清的情形。",
+     "textEn": "The page answers (a) (b) (i) (ii) (iii) with $0$, $1$, $0$, $-1$, $0$, marks (c)(i) with a tick and $=0$, writes Not exist for (c)(ii), and Not for both parts of (d). Note the pairing of (d)(i) with (c)(i): the limit exists while the value jumps to $1$, so continuity fails. This \"limit exists but continuity fails\" case is exactly what the page asks students to separate."
+    }
+   ]
+  },
+  {
+   "no": "8",
+   "date": "2026-03-04",
+   "page": 4,
+   "file": "2026-03-04-p04-8.webp",
+   "nq": "notes/q/ch21/2026-03-04-p04-8.webp",
+   "topicZh": "分段函数·连续性判定",
+   "topicEn": "Continuity of a piecewise function",
+   "zh": "判断函数 $f(x)=\\begin{cases}\\dfrac{x^{2}-4}{x-2}, & x\\ne2\\\\[4pt] 4, & x=2\\end{cases}$ 在 $x_{0}=2$ 处是否连续。",
+   "en": "Determine whether $f(x)=\\begin{cases}\\dfrac{x^{2}-4}{x-2}, & x\\ne2\\\\[4pt] 4, & x=2\\end{cases}$ is continuous at $x_{0}=2$.",
+   "hint": "连续要三件事同时成立：$f(2)$ 有定义、极限存在、两者相等。先约分求极限。",
+   "hintEn": "Continuity needs three things at once: $f(2)$ is defined, the limit exists, and the two agree. Start by simplifying to get the limit.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$f(2)=4$ 有定义。",
+     "textEn": "$f(2)=4$ is defined."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "求极限：$\\displaystyle\\lim_{x\\to2}\\frac{x^{2}-4}{x-2}=\\lim_{x\\to2}\\frac{(x-2)(x+2)}{x-2}=\\lim_{x\\to2}(x+2)=4$。",
+     "textEn": "The limit: $\\displaystyle\\lim_{x\\to2}\\frac{x^{2}-4}{x-2}=\\lim_{x\\to2}\\frac{(x-2)(x+2)}{x-2}=\\lim_{x\\to2}(x+2)=4$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "因为 $\\displaystyle\\lim_{x\\to2}f(x)=4=f(2)$，函数在 $x_{0}=2$ 处连续。",
+     "textEn": "Since $\\displaystyle\\lim_{x\\to2}f(x)=4=f(2)$, the function is continuous at $x_{0}=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在式子上把「$x\\ne2$」「$x=2$」两行分别框出并注「$y=4$」，再按「左／右／中」三栏对齐：左侧写 $\\lim_{x\\to2}f(x)=\\lim\\frac{x^{2}-4}{x-2}=\\lim\\frac{(x-2)(x+2)}{x-2}=2+2=4$，中栏写 $f(2)=4$，右栏写 $f(x)=f(2)$，最后结论 continuous。同页右下题 9 是反例：$f(x)=\\{2x+1,\\ x<1;\\ 2,\\ x=1;\\ x^{2},\\ x>1\\}$，左极限 $3$、$f(1)=2$、右极限 $1$，三者不等，故 Not continuous；该题未单独切片，一并记在这里。",
+     "textEn": "The two cases are boxed and labelled $y=4$, then aligned in three columns: $\\lim_{x\\to2}f(x)=\\lim\\frac{x^{2}-4}{x-2}=\\lim\\frac{(x-2)(x+2)}{x-2}=2+2=4$ on the left, $f(2)=4$ in the middle, $f(x)=f(2)$ on the right, with the verdict continuous. Question 9 at the lower right is the counterexample, $f(x)=\\{2x+1,\\ x<1;\\ 2,\\ x=1;\\ x^{2},\\ x>1\\}$, where the left limit is $3$, $f(1)=2$ and the right limit $1$; the three disagree, so it is Not continuous. That question has no separate crop and is recorded here."
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "date": "2026-03-04",
+   "page": 5,
+   "file": "2026-03-04-p05-10.webp",
+   "nq": "notes/q/ch21/2026-03-04-p05-10.webp",
+   "topicZh": "分段函数·连续性判定",
+   "topicEn": "Continuity of a piecewise function",
+   "zh": "判断函数 $f(x)=\\begin{cases}\\dfrac{\\sqrt{x+2}-\\sqrt2}{x}, & x\\ne0\\\\[4pt] \\dfrac{1}{2\\sqrt2}, & x=0\\end{cases}$ 在 $x_{0}=0$ 处是否连续。",
+   "en": "Determine whether $f(x)=\\begin{cases}\\dfrac{\\sqrt{x+2}-\\sqrt2}{x}, & x\\ne0\\\\[4pt] \\dfrac{1}{2\\sqrt2}, & x=0\\end{cases}$ is continuous at $x_{0}=0$.",
+   "hint": "$x=0$ 处是 $0/0$，用分子有理化求极限，再与给定的 $f(0)$ 比对。",
+   "hintEn": "The piece at $x=0$ gives $0/0$; rationalise the numerator for the limit, then compare with the given $f(0)$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{x+2}-\\sqrt2}{x}$，代入得 $\\dfrac00$。",
+     "textEn": "$\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{x+2}-\\sqrt2}{x}$ gives $\\dfrac00$ on substitution."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "有理化：$\\dfrac{(\\sqrt{x+2}-\\sqrt2)(\\sqrt{x+2}+\\sqrt2)}{x(\\sqrt{x+2}+\\sqrt2)}=\\dfrac{(x+2)-2}{x(\\sqrt{x+2}+\\sqrt2)}=\\dfrac{x}{x(\\sqrt{x+2}+\\sqrt2)}$。",
+     "textEn": "Rationalise: $\\dfrac{(\\sqrt{x+2}-\\sqrt2)(\\sqrt{x+2}+\\sqrt2)}{x(\\sqrt{x+2}+\\sqrt2)}=\\dfrac{(x+2)-2}{x(\\sqrt{x+2}+\\sqrt2)}=\\dfrac{x}{x(\\sqrt{x+2}+\\sqrt2)}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约去 $x$ 后取极限：$\\dfrac{1}{\\sqrt2+\\sqrt2}=\\dfrac{1}{2\\sqrt2}$。",
+     "textEn": "Cancelling $x$ and taking the limit: $\\dfrac{1}{\\sqrt2+\\sqrt2}=\\dfrac{1}{2\\sqrt2}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "而题给 $f(0)=\\dfrac{1}{2\\sqrt2}$，两者相等，故函数在 $x_{0}=0$ 处连续。",
+     "textEn": "The given value is $f(0)=\\dfrac{1}{2\\sqrt2}$, which matches, so the function is continuous at $x_{0}=0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师按「左／右／中」三栏排：左边求出 $\\lim_{x\\to0}f(x)=\\frac{1}{2\\sqrt2}$，中栏写 $f(0)=\\frac{1}{2\\sqrt2}$，右边写 $\\lim_{x\\to0}f(x)=f(0)$，结论 continuous at $x_{0}=0$。页右上另画了一张示意曲线，标注了 $x\\to x_{0}$ 从两侧逼近的箭头。",
+     "textEn": "The three-column layout appears again: $\\lim_{x\\to0}f(x)=\\frac{1}{2\\sqrt2}$ on the left, $f(0)=\\frac{1}{2\\sqrt2}$ in the middle, $\\lim_{x\\to0}f(x)=f(0)$ on the right, with the verdict continuous at $x_{0}=0$. A sketch at the upper right of the page shows arrows approaching $x_{0}$ from both sides."
+    }
+   ]
+  },
+  {
+   "no": "14b",
+   "date": "2026-03-04",
+   "page": 5,
+   "file": "2026-03-04-p05-14.webp",
+   "nq": "notes/q/ch21/2026-03-04-p05-14.webp",
+   "topicZh": "连续性反求参数",
+   "topicEn": "Finding a parameter from continuity",
+   "zh": "若函数 $f(x)=\\begin{cases}\\dfrac{2x^{2}-x-1}{x-1}, & x\\ne1\\\\[4pt] c, & x=1\\end{cases}$ 是连续的，求 $c$。",
+   "en": "If the function $f(x)=\\begin{cases}\\dfrac{2x^{2}-x-1}{x-1}, & x\\ne1\\\\[4pt] c, & x=1\\end{cases}$ is continuous, find $c$.",
+   "hint": "连续性要求 $c$ 等于 $x\\to1$ 的极限，所以只需把分式约分后代入 $x=1$。",
+   "hintEn": "Continuity forces $c$ to equal the limit as $x\\to1$, so just simplify the fraction and substitute $x=1$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "连续要求 $\\displaystyle c=\\lim_{x\\to1}\\frac{2x^{2}-x-1}{x-1}$。",
+     "textEn": "Continuity requires $\\displaystyle c=\\lim_{x\\to1}\\frac{2x^{2}-x-1}{x-1}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分解分子：$2x^{2}-x-1=(2x+1)(x-1)$。",
+     "textEn": "Factor the numerator: $2x^{2}-x-1=(2x+1)(x-1)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约去 $x-1$ 得 $\\displaystyle\\lim_{x\\to1}(2x+1)=2+1=3$。",
+     "textEn": "Cancelling $x-1$ gives $\\displaystyle\\lim_{x\\to1}(2x+1)=2+1=3$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故 $c=3$。",
+     "textEn": "Hence $c=3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在题号旁画箭头写「参照 C.P.」（continuous point），并按三栏写 $\\lim_{x\\to1}f(x)=f(1)$：左栏把分式化为 $\\lim\\frac{(x-1)(2x+1)}{x-1}=2+1=3$，中栏 $c$，最后 $c=3$。同页题 15 是另一道无切片题：$\\lim_{n\\to\\infty}\\left(1+\\frac12+\\frac14+\\cdots+\\frac{1}{2^{n}}\\right)$，用等比和 $S_{n}=\\frac{a(1-r^{n})}{1-r}$ 得 $\\frac{1-0}{1-\\frac12}=2$，答案记在这里（旁框还抄了 $S_{\\infty}=\\frac{a}{1-r},\\ |r|<1$）。",
+     "textEn": "An arrow beside the number says \"see C.P.\" (continuous point), and the page again uses three columns for $\\lim_{x\\to1}f(x)=f(1)$: the fraction simplifies to $\\lim\\frac{(x-1)(2x+1)}{x-1}=2+1=3$ on the left, $c$ in the middle, and $c=3$ at the end. Question 15 on the same page has no crop: $\\lim_{n\\to\\infty}\\left(1+\\frac12+\\frac14+\\cdots+\\frac{1}{2^{n}}\\right)$, evaluated with $S_{n}=\\frac{a(1-r^{n})}{1-r}$ as $\\frac{1-0}{1-\\frac12}=2$; the answer is recorded here, together with the boxed $S_{\\infty}=\\frac{a}{1-r},\\ |r|<1$."
+    }
+   ]
+  },
+  {
+   "no": "M2",
+   "date": "2026-03-04",
+   "page": 7,
+   "file": "2026-03-04-p07-2.webp",
+   "nq": "notes/q/ch21/2026-03-04-p07-2.webp",
+   "topicZh": "选择题·可去间断",
+   "topicEn": "A multiple-choice question on a removable discontinuity",
+   "zh": "下列有关函数 $f(x)=\\dfrac{(x-1)^{2}}{x^{2}-3x+2}$ 的叙述，何者是正确的？<br>I. $f(0)=0$　II. $\\displaystyle\\lim_{x\\to1}f(x)=0$　III. 函数 $f$ 在点 $x=1$ 不连续　IV. 函数 $f$ 在点 $x=1$ 可微分<br>A. I　B. III　C. II, III　D. II, IV　E. I, II, III",
+   "en": "Which statements about $f(x)=\\dfrac{(x-1)^{2}}{x^{2}-3x+2}$ are correct?<br>I. $f(0)=0$ II. $\\displaystyle\\lim_{x\\to1}f(x)=0$ III. $f$ is not continuous at $x=1$ IV. $f$ is differentiable at $x=1$<br>A. I B. III C. II, III D. II, IV E. I, II, III",
+   "hint": "先分解分母：$x^{2}-3x+2=(x-1)(x-2)$，约去一个 $x-1$ 后函数变成 $\\frac{x-1}{x-2}$，四条叙述逐条用这个化简式检验。",
+   "hintEn": "Factor the denominator first: $x^{2}-3x+2=(x-1)(x-2)$. Cancelling one $x-1$ leaves $\\frac{x-1}{x-2}$, and each statement is tested against that simplified form.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "分母分解：$x^{2}-3x+2=(x-1)(x-2)$，故 $f(x)=\\dfrac{(x-1)^{2}}{(x-1)(x-2)}=\\dfrac{x-1}{x-2}$，定义域 $x\\ne1,\\,x\\ne2$。",
+     "textEn": "Factor: $x^{2}-3x+2=(x-1)(x-2)$, so $f(x)=\\dfrac{(x-1)^{2}}{(x-1)(x-2)}=\\dfrac{x-1}{x-2}$ on the domain $x\\ne1,\\,x\\ne2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "I 错：$f(0)=\\dfrac{0-1}{0-2}=\\dfrac{1}{2}\\ne0$。",
+     "textEn": "I is false: $f(0)=\\dfrac{0-1}{0-2}=\\dfrac12\\ne0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "II 对：$\\displaystyle\\lim_{x\\to1}f(x)=\\lim_{x\\to1}\\frac{x-1}{x-2}=\\frac{0}{-1}=0$。",
+     "textEn": "II is true: $\\displaystyle\\lim_{x\\to1}f(x)=\\lim_{x\\to1}\\frac{x-1}{x-2}=\\frac{0}{-1}=0$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "III 对：$x=1$ 不在定义域内，$f(1)$ 无定义，故在该点不连续。",
+     "textEn": "III is true: $x=1$ is outside the domain, so $f(1)$ is undefined and the function is not continuous there."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "IV 错：可微必先连续，而 $f$ 在 $x=1$ 连定义都没有，谈不上可微。",
+     "textEn": "IV is false: differentiability requires continuity, and $f$ is not even defined at $x=1$."
+    },
+    {
+     "label": "6",
+     "labelEn": "6",
+     "text": "正确的是 II 与 III，选 C。",
+     "textEn": "Statements II and III are correct, so the answer is C."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在 I 后打叉、II 与 III 后打勾、IV 空着，页边写了化简式 $\\frac{(x-1)^{2}}{(x-1)(x-2)}$ 并注「$x\\ne1$、$x\\ne2$ 有定义」。同页页底还抄了同一知识点的另一版本：「对函数 $f(x)=\\frac{(x-1)^{2}}{x^{2}-3x+2}$ 而言，下列哪一项是正确的？A. $f(0)=0$ B. $\\lim_{x\\to1}f(x)=0$ C. $f$ 在点 $x=1$ 处连续 D. $f$ 在点 $x=2$ 处连续 E. 以上皆非」，老师勾的是 B（其余均打叉），与本题 II 一致；该版本未单独建卡。",
+     "textEn": "The page crosses out I, ticks II and III, leaves IV blank, and writes the simplified form $\\frac{(x-1)^{2}}{(x-1)(x-2)}$ with the note that the domain excludes $x=1$ and $x=2$. At the foot of the page the same idea appears in another wording: for $f(x)=\\frac{(x-1)^{2}}{x^{2}-3x+2}$, which of A. $f(0)=0$, B. $\\lim_{x\\to1}f(x)=0$, C. continuous at $x=1$, D. continuous at $x=2$, E. none of the above is correct. Option B is ticked with the rest crossed out, matching II above; that version has no separate card."
+    }
+   ]
+  },
+  {
+   "no": "B1",
+   "date": "2026-03-04",
+   "page": 7,
+   "file": "2026-03-04-p07-1.webp",
+   "nq": "notes/q/ch21/2026-03-04-p07-1.webp",
+   "topicZh": "差商极限·有理化",
+   "topicEn": "A difference quotient cleared by rationalising",
+   "zh": "若 $G(x)=-\\sqrt{25-x^{2}}$，求 $\\displaystyle\\lim_{x\\to1}\\frac{G(x)-G(1)}{x-1}$ 的值。",
+   "en": "If $G(x)=-\\sqrt{25-x^{2}}$, find the value of $\\displaystyle\\lim_{x\\to1}\\frac{G(x)-G(1)}{x-1}$.",
+   "hint": "先算出 $G(1)=-\\sqrt{24}$，代进去是 $0/0$，再用共轭 $\\sqrt{24}+\\sqrt{25-x^{2}}$ 有理化。",
+   "hintEn": "First compute $G(1)=-\\sqrt{24}$; the quotient is then $0/0$, so rationalise using $\\sqrt{24}+\\sqrt{25-x^{2}}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$G(1)=-\\sqrt{25-1}=-\\sqrt{24}=-2\\sqrt6$。",
+     "textEn": "$G(1)=-\\sqrt{25-1}=-\\sqrt{24}=-2\\sqrt6$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "原式 $=\\displaystyle\\lim_{x\\to1}\\frac{-\\sqrt{25-x^{2}}+\\sqrt{24}}{x-1}$，属 $0/0$，上下同乘 $\\sqrt{24}+\\sqrt{25-x^{2}}$。",
+     "textEn": "The limit is $\\displaystyle\\lim_{x\\to1}\\frac{-\\sqrt{25-x^{2}}+\\sqrt{24}}{x-1}$, a $0/0$ form; multiply top and bottom by $\\sqrt{24}+\\sqrt{25-x^{2}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "分子 $=24-(25-x^{2})=x^{2}-1=(x-1)(x+1)$。",
+     "textEn": "The numerator becomes $24-(25-x^{2})=x^{2}-1=(x-1)(x+1)$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "约去 $x-1$：$\\displaystyle\\lim_{x\\to1}\\frac{x+1}{\\sqrt{24}+\\sqrt{25-x^{2}}}=\\frac{2}{2\\sqrt{24}}=\\frac{1}{\\sqrt{24}}=\\frac{\\sqrt6}{12}$。",
+     "textEn": "Cancelling $x-1$: $\\displaystyle\\lim_{x\\to1}\\frac{x+1}{\\sqrt{24}+\\sqrt{25-x^{2}}}=\\frac{2}{2\\sqrt{24}}=\\frac{1}{\\sqrt{24}}=\\frac{\\sqrt6}{12}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师把 $G(1)=-\\sqrt{24}$ 单独写在右上角，再分两路：一路直接把 $-\\sqrt{25-x^{2}}+\\sqrt{24}$ 有理化，一路先通分成 $\\frac{24-(25-x^{2})}{(x-1)(\\sqrt{24}+\\sqrt{25-x^{2}})}$ 再约分，两路都到 $\\frac{\\sqrt6}{12}$。结果写的是 $\\frac{2\\sqrt6}{24}=\\frac{\\sqrt6}{12}$，本站简化为 $\\frac{\\sqrt6}{12}$。",
+     "textEn": "The page puts $G(1)=-\\sqrt{24}$ in the top corner and works two routes: one rationalises $-\\sqrt{25-x^{2}}+\\sqrt{24}$ directly, the other first writes $\\frac{24-(25-x^{2})}{(x-1)(\\sqrt{24}+\\sqrt{25-x^{2}})}$ and then cancels. Both reach $\\frac{\\sqrt6}{12}$, written on the page as $\\frac{2\\sqrt6}{24}$."
+    }
+   ]
+  },
+  {
+   "no": "B2",
+   "date": "2026-03-04",
+   "page": 6,
+   "file": "2026-03-04-p06-2.webp",
+   "nq": "notes/q/ch21/2026-03-04-p06-2.webp",
+   "topicZh": "无穷远·先展开分母",
+   "topicEn": "At infinity, expanding the denominator first",
+   "zh": "求 $\\displaystyle\\lim_{x\\to\\infty}\\frac{2x^{3}-6}{(x^{2}-1)(x+2)}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to\\infty}\\frac{2x^{3}-6}{(x^{2}-1)(x+2)}$.",
+   "hint": "分母先展开成 $x^{3}+2x^{2}-x-2$，看清是三次比三次，再取首项系数比。",
+   "hintEn": "Expand the denominator to $x^{3}+2x^{2}-x-2$ to see it is cubic over cubic, then take the ratio of leading coefficients.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "展开分母：$(x^{2}-1)(x+2)=x^{3}+2x^{2}-x-2$。",
+     "textEn": "Expand: $(x^{2}-1)(x+2)=x^{3}+2x^{2}-x-2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "原式 $=\\displaystyle\\lim_{x\\to\\infty}\\frac{2x^{3}-6}{x^{3}+2x^{2}-x-2}$，上下同为 3 次。",
+     "textEn": "The limit is $\\displaystyle\\lim_{x\\to\\infty}\\frac{2x^{3}-6}{x^{3}+2x^{2}-x-2}$, cubic over cubic."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "同除 $x^{3}$：$\\dfrac{2-\\frac{6}{x^{3}}}{1+\\frac2x-\\frac{1}{x^{2}}-\\frac{2}{x^{3}}}\\to\\dfrac21=2$。",
+     "textEn": "Divide by $x^{3}$: $\\dfrac{2-\\frac{6}{x^{3}}}{1+\\frac2x-\\frac{1}{x^{2}}-\\frac{2}{x^{3}}}\\to\\dfrac21=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在题旁写「$x\\to\\infty$，上下次方相同」，并把分母展开后的 $x^{3}+2x^{2}-x-2$ 直接写在下面，结果 $=\\frac21=2$。同页右侧另有两道对照：$\\frac{x^{2}+1}{x^{2}-2}$ 标「大／小」写 $=\\infty$、Not exist，$\\frac{x+1}{x^{4}-5}$ 标「小／大」写 $=0$——正是本章判断次数高低的三种情形。",
+     "textEn": "Beside the question the page notes $x\\to\\infty$ with equal degrees, expands the denominator to $x^{3}+2x^{2}-x-2$ and closes with $=\\frac21=2$. Two contrasts sit at the right of the page: $\\frac{x^{2}+1}{x^{2}-2}$ tagged large over small, written $=\\infty$ with Not exist, and $\\frac{x+1}{x^{4}-5}$ tagged small over large, written $=0$. Those are the three cases of the chapter."
+    }
+   ]
+  },
+  {
+   "no": "B3",
+   "date": "2026-03-04",
+   "page": 6,
+   "file": "2026-03-04-p06-3.webp",
+   "nq": "notes/q/ch21/2026-03-04-p06-3.webp",
+   "topicZh": "求和型极限·等差和",
+   "topicEn": "A limit of a sum using an arithmetic series",
+   "zh": "求 $\\displaystyle\\lim_{n\\to\\infty}\\frac{8}{9n^{2}}\\left(1+2+\\cdots+n\\right)$。",
+   "en": "Find $\\displaystyle\\lim_{n\\to\\infty}\\frac{8}{9n^{2}}\\left(1+2+\\cdots+n\\right)$.",
+   "hint": "先把等差数列的和换成 $\\frac{n(n+1)}{2}$，分母是 $n^{2}$，于是只剩首项系数。",
+   "hintEn": "Replace the arithmetic sum by $\\frac{n(n+1)}{2}$; with $n^{2}$ below, only the leading coefficients remain.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$1+2+\\cdots+n=\\dfrac{n(n+1)}{2}$。",
+     "textEn": "$1+2+\\cdots+n=\\dfrac{n(n+1)}{2}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "代入：$\\dfrac{8}{9n^{2}}\\cdot\\dfrac{n(n+1)}{2}=\\dfrac{4(n^{2}+n)}{9n^{2}}$。",
+     "textEn": "Substituting: $\\dfrac{8}{9n^{2}}\\cdot\\dfrac{n(n+1)}{2}=\\dfrac{4(n^{2}+n)}{9n^{2}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约去 $n^{2}$ 后取极限：$\\dfrac49\\cdot\\dfrac{1+\\frac1n}{1}\\to\\dfrac49$。",
+     "textEn": "Cancelling $n^{2}$ gives $\\dfrac49\\cdot\\dfrac{1+\\frac1n}{1}\\to\\dfrac49$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师的写法是 $\\lim\\frac{8}{9n^{2}}\\left[\\frac{n(n+1)}{2}\\right]=\\lim\\frac{4(n^{2}+n)}{9n^{2}}=\\frac49$，中间把系数 $8$ 与 $\\frac12$ 先并成 $4$。同页题 5 是同类求和极限 $\\lim_{n\\to\\infty}\\left(\\frac{2}{n^{2}}+\\frac{4}{n^{2}}+\\frac{6}{n^{2}}+\\cdots+\\frac{2n}{n^{2}}\\right)$，分子提 $2$ 后用 $1+2+\\cdots+n$ 得 $\\lim\\frac{2}{n^{2}}\\cdot\\frac{n(n+1)}{2}=\\lim\\frac{n^{2}+n}{n^{2}}=1$，该题未单独切片，答案记在这里。",
+     "textEn": "The page writes $\\lim\\frac{8}{9n^{2}}\\left[\\frac{n(n+1)}{2}\\right]=\\lim\\frac{4(n^{2}+n)}{9n^{2}}=\\frac49$, merging $8$ with $\\frac12$ first. Question 5 on the same page is a companion sum, $\\lim_{n\\to\\infty}\\left(\\frac{2}{n^{2}}+\\frac{4}{n^{2}}+\\frac{6}{n^{2}}+\\cdots+\\frac{2n}{n^{2}}\\right)$: factoring $2$ and using $1+2+\\cdots+n$ gives $\\lim\\frac{2}{n^{2}}\\cdot\\frac{n(n+1)}{2}=\\lim\\frac{n^{2}+n}{n^{2}}=1$. It has no crop of its own, so the answer is recorded here."
+    }
+   ]
+  },
+  {
+   "no": "B4",
+   "date": "2026-03-04",
+   "page": 6,
+   "file": "2026-03-04-p07-4.webp",
+   "nq": "notes/q/ch21/2026-03-04-p07-4.webp",
+   "topicZh": "异次根式·换元",
+   "topicEn": "Roots of different orders handled by substitution",
+   "zh": "求 $\\displaystyle\\lim_{x\\to1}\\frac{\\sqrt x-1}{\\sqrt[3]x-1}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to1}\\frac{\\sqrt x-1}{\\sqrt[3]x-1}$.",
+   "hint": "两个根的次数不同，换元 $t=\\sqrt[6]{x}$ 让两者都变成整数幂：$\\sqrt x=t^{3}$、$\\sqrt[3]x=t^{2}$。",
+   "hintEn": "The two roots have different orders; let $t=\\sqrt[6]{x}$ so both become integer powers, $\\sqrt x=t^{3}$ and $\\sqrt[3]x=t^{2}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "令 $t=\\sqrt[6]{x}$，则 $x=t^{6}$，$x\\to1$ 时 $t\\to1$，且 $\\sqrt x=t^{3}$、$\\sqrt[3]x=t^{2}$。",
+     "textEn": "Put $t=\\sqrt[6]{x}$, so $x=t^{6}$; as $x\\to1$, $t\\to1$, with $\\sqrt x=t^{3}$ and $\\sqrt[3]x=t^{2}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "原式 $=\\displaystyle\\lim_{t\\to1}\\frac{t^{3}-1}{t^{2}-1}$，两者都能分解出 $t-1$。",
+     "textEn": "The limit becomes $\\displaystyle\\lim_{t\\to1}\\frac{t^{3}-1}{t^{2}-1}$, and both parts carry a factor $t-1$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\dfrac{(t-1)(t^{2}+t+1)}{(t-1)(t+1)}=\\dfrac{t^{2}+t+1}{t+1}\\to\\dfrac{1+1+1}{1+1}=\\dfrac32$。",
+     "textEn": "$\\dfrac{(t-1)(t^{2}+t+1)}{(t-1)(t+1)}=\\dfrac{t^{2}+t+1}{t+1}\\to\\dfrac{1+1+1}{1+1}=\\dfrac32$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "也可以直接用立方差与平方差的有理化因式：$\\dfrac{\\sqrt x-1}{\\sqrt[3]x-1}\\cdot\\dfrac{\\sqrt x+1}{\\sqrt x+1}\\cdot\\dfrac{\\sqrt[3]{x^{2}}+\\sqrt[3]x+1}{\\sqrt[3]{x^{2}}+\\sqrt[3]x+1}$，分子变成 $(x-1)(\\sqrt[3]{x^{2}}+\\sqrt[3]x+1)$、分母变成 $(x-1)(\\sqrt x+1)$，约去 $x-1$ 后代入 $x=1$ 得 $\\frac{1+1+1}{1+1}=\\frac32$，与换元法一致。",
+     "textEn": "A second route avoids the substitution: multiply by $\\dfrac{\\sqrt x+1}{\\sqrt x+1}$ and by $\\dfrac{\\sqrt[3]{x^{2}}+\\sqrt[3]x+1}{\\sqrt[3]{x^{2}}+\\sqrt[3]x+1}$. The numerator becomes $(x-1)(\\sqrt[3]{x^{2}}+\\sqrt[3]x+1)$ and the denominator $(x-1)(\\sqrt x+1)$; cancelling $x-1$ and putting $x=1$ gives $\\frac{1+1+1}{1+1}=\\frac32$, the same answer."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把两条路线并排写成 Solution 1（换元 $t=\\sqrt[6]{x}$）与 Solution 2（有理化），右上角另写 $(a-b)(a+b)=a^{2}-b^{2}$ 与 $x^{3}-y^{3}=(x-y)(x^{2}+xy+y^{2})$ 两个公式作依据，两路都得 $\\frac32$。",
+     "textEn": "The page sets the two routes side by side as Solution 1, with $t=\\sqrt[6]{x}$, and Solution 2, by rationalising, with the identities $(a-b)(a+b)=a^{2}-b^{2}$ and $x^{3}-y^{3}=(x-y)(x^{2}+xy+y^{2})$ written at the top as justification. Both give $\\frac32$."
+    }
+   ]
+  },
+  {
+   "no": "B6",
+   "date": "2026-03-04",
+   "page": 6,
+   "file": "2026-03-04-p06-6.webp",
+   "nq": "notes/q/ch21/2026-03-04-p06-6.webp",
+   "topicZh": "根式有理化·倒数形式",
+   "topicEn": "Rationalising, reciprocal form",
+   "zh": "求 $\\displaystyle\\lim_{x\\to0}\\frac{x}{\\sqrt{x+9}-3}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to0}\\frac{x}{\\sqrt{x+9}-3}$.",
+   "hint": "这一题是上一组的倒数形式，代入仍是 $0/0$，乘共轭 $\\sqrt{x+9}+3$ 后分子变成 $x(x)$ 一类。",
+   "hintEn": "This is the reciprocal shape of the earlier one; substitution still gives $0/0$, and multiplying by $\\sqrt{x+9}+3$ clears it.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入得 $\\dfrac{0}{0}$，旁注「有理化!!!」。",
+     "textEn": "Substitution gives $\\dfrac00$, annotated \"rationalise!!!\" on the page."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "上下同乘 $\\sqrt{x+9}+3$：$\\dfrac{x(\\sqrt{x+9}+3)}{(x+9)-9}=\\dfrac{x(\\sqrt{x+9}+3)}{x}$。",
+     "textEn": "Multiply top and bottom by $\\sqrt{x+9}+3$: $\\dfrac{x(\\sqrt{x+9}+3)}{(x+9)-9}=\\dfrac{x(\\sqrt{x+9}+3)}{x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约去 $x$ 后代入：$\\sqrt9+3=6$。",
+     "textEn": "Cancelling $x$ and substituting: $\\sqrt9+3=6$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师只写到 $\\lim_{x\\to0}(\\sqrt{x+9}+3)$ 并标「有理化」，结果 $6$ 由本站补全。与同组 $1f$ 的 $\\frac{\\sqrt{x+9}-3}{x}=\\frac16$ 互为倒数，可以对照记忆。",
+     "textEn": "The page stops at $\\lim_{x\\to0}(\\sqrt{x+9}+3)$ with the word \"rationalise\" and leaves the value to be written; $6$ is supplied here. It is the reciprocal of part $1f$, $\\frac{\\sqrt{x+9}-3}{x}=\\frac16$, which makes a useful pair."
+    }
+   ]
+  },
+  {
+   "no": "B7",
+   "date": "2026-03-04",
+   "page": 6,
+   "file": "2026-03-04-p06-7.webp",
+   "nq": "notes/q/ch21/2026-03-04-p06-7.webp",
+   "topicZh": "根式有理化·零比零型",
+   "topicEn": "Rationalising a surd in a $0/0$ limit",
+   "zh": "求 $\\displaystyle\\lim_{x\\to-3}\\frac{\\sqrt{x+7}-2}{x+3}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to-3}\\frac{\\sqrt{x+7}-2}{x+3}$.",
+   "hint": "$x=-3$ 时分子 $\\sqrt4-2=0$、分母 $0$，乘共轭 $\\sqrt{x+7}+2$，分子会剩下 $x+3$。",
+   "hintEn": "At $x=-3$ the numerator is $\\sqrt4-2=0$ and the denominator $0$; multiply by $\\sqrt{x+7}+2$ and a factor $x+3$ appears above.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入得 $\\dfrac00$。",
+     "textEn": "Substitution gives $\\dfrac00$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "上下同乘 $\\sqrt{x+7}+2$：$\\dfrac{(x+7)-4}{(x+3)(\\sqrt{x+7}+2)}=\\dfrac{x+3}{(x+3)(\\sqrt{x+7}+2)}$。",
+     "textEn": "Multiply by $\\sqrt{x+7}+2$: $\\dfrac{(x+7)-4}{(x+3)(\\sqrt{x+7}+2)}=\\dfrac{x+3}{(x+3)(\\sqrt{x+7}+2)}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约去 $x+3$，代入 $x=-3$：$\\dfrac{1}{\\sqrt4+2}=\\dfrac14$。",
+     "textEn": "Cancelling $x+3$ and setting $x=-3$: $\\dfrac{1}{\\sqrt4+2}=\\dfrac14$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在题号旁先标 $\\frac00$，再写有理化后的式子，最后代入 $x=-3$ 得 $\\frac14$。",
+     "textEn": "The page flags $\\frac00$ beside the number, writes the rationalised form, and substitutes $x=-3$ to get $\\frac14$."
+    }
+   ]
+  },
+  {
+   "no": "B9",
+   "date": "2026-03-04",
+   "page": 6,
+   "file": "2026-03-04-p06-9.webp",
+   "nq": "notes/q/ch21/2026-03-04-p06-9.webp",
+   "topicZh": "求和型极限·等差和",
+   "topicEn": "A limit of a sum using an arithmetic series",
+   "zh": "求 $\\displaystyle\\lim_{n\\to\\infty}\\left(\\frac{1}{n^{2}}+\\frac{2}{n^{2}}+\\frac{3}{n^{2}}+\\cdots+\\frac{n-1}{n^{2}}\\right)$。",
+   "en": "Find $\\displaystyle\\lim_{n\\to\\infty}\\left(\\frac{1}{n^{2}}+\\frac{2}{n^{2}}+\\frac{3}{n^{2}}+\\cdots+\\frac{n-1}{n^{2}}\\right)$.",
+   "hint": "分母相同，先并成一个分式，分子是 $1$ 到 $n-1$ 的等差和。",
+   "hintEn": "The denominators are equal, so merge into one fraction whose numerator is the arithmetic sum from $1$ to $n-1$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "合并：$\\dfrac{1+2+3+\\cdots+(n-1)}{n^{2}}$。",
+     "textEn": "Merging gives $\\dfrac{1+2+3+\\cdots+(n-1)}{n^{2}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分子 $=\\dfrac{(n-1)n}{2}$，故原式 $=\\displaystyle\\lim_{n\\to\\infty}\\frac{n^{2}-n}{2n^{2}}=\\frac12$。",
+     "textEn": "The numerator is $\\dfrac{(n-1)n}{2}$, so the limit is $\\displaystyle\\lim_{n\\to\\infty}\\frac{n^{2}-n}{2n^{2}}=\\frac12$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师的写法是 $\\lim\\frac{(n-1)(n+1)}{2n^{2}}$ 之后又划掉重写成 $\\frac12\\lim\\frac{n^{2}-n}{n^{2}}=\\frac12\\left(\\frac11\\right)=\\frac12$，中间那步把 $1+2+\\cdots+(n-1)$ 的公式抄成了 $\\frac{(n-1)(n+1)}{2}$（应为 $\\frac{(n-1)n}{2}$），随即自己改正，最终 $\\frac12$ 正确。页右下角另抄了 $\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}$、$\\sum k^{2}=\\frac{n(n+1)(2n+1)}{6}$、$\\left[\\frac{n(n+1)}{2}\\right]^{2}$ 三个求和公式。同页题 8 为 $\\lim_{n\\to\\infty}(\\sqrt{n+1}-\\sqrt n)\\sqrt{n+1}=\\frac12$，未单独切片，答案记在这里。",
+     "textEn": "The page first writes $\\lim\\frac{(n-1)(n+1)}{2n^{2}}$, then crosses it out and rewrites $\\frac12\\lim\\frac{n^{2}-n}{n^{2}}=\\frac12\\left(\\frac11\\right)=\\frac12$; the crossed-out line used $\\frac{(n-1)(n+1)}{2}$ for $1+2+\\cdots+(n-1)$ instead of $\\frac{(n-1)n}{2}$ and was corrected at once, with $\\frac12$ right. At the lower right the page lists $\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}$, $\\sum k^{2}=\\frac{n(n+1)(2n+1)}{6}$ and $\\left[\\frac{n(n+1)}{2}\\right]^{2}$. Question 8, $\\lim_{n\\to\\infty}(\\sqrt{n+1}-\\sqrt n)\\sqrt{n+1}=\\frac12$, has no crop and is recorded here."
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "date": "2026-03-11",
+   "page": 2,
+   "file": "2026-03-11-p02-13.webp",
+   "nq": "notes/q/ch21/2026-03-11-p02-13.webp",
+   "topicZh": "对数方程·再求级数极限",
+   "topicEn": "A logarithmic equation feeding a series limit",
+   "zh": "已知 $x$ 满足方程式 $\\dfrac{2}{\\log_{x}4}+\\log_{2}\\left(x-\\dfrac14\\right)+3=0$，求 $x$。<br>据此，求 $\\displaystyle\\lim_{n\\to\\infty}S_{n}$，其中 $S_{n}=1+x+x^{2}+\\cdots+x^{n-1}$。",
+   "en": "Given that $x$ satisfies the equation $\\dfrac{2}{\\log_{x}4}+\\log_{2}\\left(x-\\dfrac14\\right)+3=0$, find $x$.<br>Hence find $\\displaystyle\\lim_{n\\to\\infty}S_{n}$, where $S_{n}=1+x+x^{2}+\\cdots+x^{n-1}$.",
+   "hint": "先把换底公式用在第一项：$\\frac{2}{\\log_{x}4}=2\\log_{4}x=\\log_{2}x$，方程就成了一元二次的对数式。",
+   "hintEn": "Apply the change-of-base formula to the first term: $\\frac{2}{\\log_{x}4}=2\\log_{4}x=\\log_{2}x$, and the equation becomes a single logarithmic quadratic.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "换底：$\\dfrac{2}{\\log_{x}4}=2\\log_{4}x=2\\cdot\\dfrac{\\log_{2}x}{\\log_{2}4}=\\log_{2}x$。",
+     "textEn": "Change of base: $\\dfrac{2}{\\log_{x}4}=2\\log_{4}x=2\\cdot\\dfrac{\\log_{2}x}{\\log_{2}4}=\\log_{2}x$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "方程化为 $\\log_{2}x+\\log_{2}\\left(x-\\frac14\\right)+3=0$，即 $\\log_{2}\\left[x\\left(x-\\frac14\\right)\\right]=-3$。",
+     "textEn": "The equation becomes $\\log_{2}x+\\log_{2}\\left(x-\\frac14\\right)+3=0$, that is $\\log_{2}\\left[x\\left(x-\\frac14\\right)\\right]=-3$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "取指数：$x^{2}-\\frac{x}{4}=2^{-3}=\\frac18$，乘 $8$ 得 $8x^{2}-2x-1=0$。",
+     "textEn": "Exponentiating: $x^{2}-\\frac{x}{4}=2^{-3}=\\frac18$, and multiplying by $8$ gives $8x^{2}-2x-1=0$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "分解 $(2x-1)(4x+1)=0$，得 $x=\\frac12$ 或 $x=-\\frac14$；后者使 $x-\\frac14<0$、对数无定义，舍去，故 $x=\\frac12$。",
+     "textEn": "Factorising, $(2x-1)(4x+1)=0$, so $x=\\frac12$ or $x=-\\frac14$; the latter makes $x-\\frac14<0$ and the logarithm undefined, so it is rejected and $x=\\frac12$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "于是 $S_{n}=1+\\frac12+\\left(\\frac12\\right)^{2}+\\cdots+\\left(\\frac12\\right)^{n-1}$，公比 $\\frac12$。",
+     "textEn": "Hence $S_{n}=1+\\frac12+\\left(\\frac12\\right)^{2}+\\cdots+\\left(\\frac12\\right)^{n-1}$ with ratio $\\frac12$."
+    },
+    {
+     "label": "6",
+     "labelEn": "6",
+     "text": "$\\displaystyle\\lim_{n\\to\\infty}S_{n}=\\frac{1}{1-\\frac12}=2$。",
+     "textEn": "$\\displaystyle\\lim_{n\\to\\infty}S_{n}=\\frac{1}{1-\\frac12}=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在右侧用框抄了换底公式 $\\log_{a^{b}}c=\\frac{1}{b}\\log_{a}c$ 与 $\\log_{a}b=\\frac{1}{\\log_{b}a}$，并写出 $\\log_{2}5^{3}=3\\log_{2}5$、$\\log_{2^{5}}5=\\frac15\\log_{2}5$ 作示例，才把第一项化成 $\\log_{2}x$。第二次去对数时写成 $\\log_{2}x\\left(x-\\frac14\\right)=-3$，把括号漏在真数外，下面的 $x^{2}-\\frac14x=2^{-3}$ 才是正确的写法。最后 $S_{n}$ 一行写 $\\frac{1}{1-\\frac12}=2$，并在 $\\log$ 的定义旁注了 $b>0$、$a>0,\\ a\\ne1$ 的条件。",
+     "textEn": "At the right the page boxes the identities $\\log_{a^{b}}c=\\frac{1}{b}\\log_{a}c$ and $\\log_{a}b=\\frac{1}{\\log_{b}a}$, with the examples $\\log_{2}5^{3}=3\\log_{2}5$ and $\\log_{2^{5}}5=\\frac15\\log_{2}5$, before reducing the first term to $\\log_{2}x$. In exponentiating it writes $\\log_{2}x\\left(x-\\frac14\\right)=-3$ with the bracket outside the argument; the following line $x^{2}-\\frac14x=2^{-3}$ is the correct one. The last line gives $\\frac{1}{1-\\frac12}=2$, and the conditions $b>0$, $a>0,\\ a\\ne1$ are noted beside the definition of $\\log$."
+    }
+   ]
+  },
+  {
+   "no": "15",
+   "date": "2026-03-11",
+   "page": 3,
+   "file": "2026-03-11-p03-15.webp",
+   "nq": "notes/q/ch21/2026-03-11-p03-15.webp",
+   "topicZh": "极限存在反求常数",
+   "topicEn": "Existence of a limit fixing a constant",
+   "zh": "已知 $\\displaystyle\\lim_{x\\to-1}\\frac{x^{2}+ax-3}{x+1}=b$，式中 $a$ 及 $b$ 都是常数，求 $b$ 的值。",
+   "en": "Given that $\\displaystyle\\lim_{x\\to-1}\\frac{x^{2}+ax-3}{x+1}=b$, where $a$ and $b$ are constants, find the value of $b$.",
+   "hint": "分母在 $x=-1$ 处为 $0$，而极限是有限数 $b$，所以分子在 $x=-1$ 也必须为 $0$——先定 $a$，再约分求 $b$。",
+   "hintEn": "The denominator vanishes at $x=-1$ while the limit is the finite number $b$, so the numerator must vanish there too; fix $a$ first, then cancel and read off $b$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入 $x=-1$：分母 $=0$ 而极限有限，属 $\\frac00$ 型，故分子在 $x=-1$ 处为 $0$：$1-a-3=0$，得 $a=-2$。",
+     "textEn": "At $x=-1$ the denominator is $0$ while the limit is finite, a $\\frac00$ situation, so the numerator vanishes there: $1-a-3=0$, giving $a=-2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "于是分子 $=x^{2}-2x-3=(x-3)(x+1)$。",
+     "textEn": "The numerator is then $x^{2}-2x-3=(x-3)(x+1)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "约去 $x+1$：$\\displaystyle\\lim_{x\\to-1}(x-3)=-1-3=-4$，即 $b=-4$。",
+     "textEn": "Cancelling $x+1$: $\\displaystyle\\lim_{x\\to-1}(x-3)=-1-3=-4$, so $b=-4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师在题旁标 Sub $x=-1$、写「分母 $=0$」并注「分子也 $=0$」，据此求 $a=-2$；再分解成 $\\frac{(x-3)(x+1)}{x+1}$，代 $x=-1$ 得 $-4$，写 $\\therefore b=-4$。页右上另有三种情形的对照：$\\frac{0}{\\text{非}0}=0$、$\\frac{\\text{非}0}{0}=\\infty$ Not exist、$\\frac00$ ＝任何数。",
+     "textEn": "The page marks Sub $x=-1$, notes the denominator is $0$ and the numerator must be too, which gives $a=-2$; it then factors to $\\frac{(x-3)(x+1)}{x+1}$ and substitutes to get $-4$, writing $\\therefore b=-4$. At the upper right three cases are listed for reference: $\\frac{0}{\\text{non-}0}=0$, $\\frac{\\text{non-}0}{0}=\\infty$ Not exist, and $\\frac00$ equals any number."
+    }
+   ]
+  },
+  {
+   "no": "21",
+   "date": "2026-03-11",
+   "page": 3,
+   "file": "2026-03-11-p03-21.webp",
+   "nq": "notes/q/ch21/2026-03-11-p03-21.webp",
+   "topicZh": "极限存在反求两常数",
+   "topicEn": "Two constants fixed by an existing limit",
+   "zh": "若 $\\displaystyle\\lim_{x\\to a}\\frac{x^{2}+bx+4b}{x-a}=-6$，求 $a$ 和 $b$ 的值。",
+   "en": "If $\\displaystyle\\lim_{x\\to a}\\frac{x^{2}+bx+4b}{x-a}=-6$, find the values of $a$ and $b$.",
+   "hint": "两个条件：分子在 $x=a$ 为 $0$（否则极限不存在），以及约分后代入等于 $-6$。联立即可。",
+   "hintEn": "Two conditions: the numerator vanishes at $x=a$ (otherwise the limit could not be finite), and the reduced quotient equals $-6$ at $x=a$. Solve them together.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "分母在 $x=a$ 为 $0$，极限有限，故 $a^{2}+ab+4b=0$ ……①",
+     "textEn": "The denominator vanishes at $x=a$ and the limit is finite, so $a^{2}+ab+4b=0$ …①"
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分子分解为 $(x-a)\\left(x-\\dfrac{4b}{a}\\right)$（因为 $(-a)\\cdot\\left(-\\dfrac{4b}{a}\\right)=4b$），约去 $x-a$ 后代入 $x=a$：$a-\\dfrac{4b}{a}=-6$ ……②",
+     "textEn": "Factor the numerator as $(x-a)\\left(x-\\dfrac{4b}{a}\\right)$, since $(-a)\\cdot\\left(-\\dfrac{4b}{a}\\right)=4b$; cancelling $x-a$ and putting $x=a$ gives $a-\\dfrac{4b}{a}=-6$ …②"
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "由②得 $a^{2}+6a=4b$，即 $b=\\dfrac{a^{2}+6a}{4}$，代入①：$a^{2}+a\\cdot\\dfrac{a^{2}+6a}{4}+(a^{2}+6a)=0$，乘 $4$ 得 $a^{3}+14a^{2}+24a=0$。",
+     "textEn": "From ②, $a^{2}+6a=4b$, so $b=\\dfrac{a^{2}+6a}{4}$; substituting into ① gives $a^{2}+a\\cdot\\dfrac{a^{2}+6a}{4}+(a^{2}+6a)=0$, and multiplying by $4$ gives $a^{3}+14a^{2}+24a=0$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "因式分解 $a(a+2)(a+12)=0$，$a=0$、$-2$、$-12$；$a=0$ 时原式 $\\frac{x^{2}}{x}=x\\to0\\ne-6$，舍去。",
+     "textEn": "Factorising, $a(a+2)(a+12)=0$, so $a=0$, $-2$ or $-12$; $a=0$ gives $\\frac{x^{2}}{x}=x\\to0\\ne-6$ and is rejected."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "$a=-2$ 时 $b=\\dfrac{4-12}{4}=-2$；$a=-12$ 时 $b=\\dfrac{144-72}{4}=18$。故 $(a,b)=(-2,-2)$ 或 $(-12,18)$。",
+     "textEn": "For $a=-2$, $b=\\dfrac{4-12}{4}=-2$; for $a=-12$, $b=\\dfrac{144-72}{4}=18$. Hence $(a,b)=(-2,-2)$ or $(-12,18)$."
+    },
+    {
+     "label": "6",
+     "labelEn": "6",
+     "text": "验算：$a=-2,b=-2$ 时 $\\frac{x^{2}-2x-8}{x+2}=\\frac{(x-4)(x+2)}{x+2}\\to-6$ ✓；$a=-12,b=18$ 时 $\\frac{x^{2}+18x+72}{x+12}=\\frac{(x+6)(x+12)}{x+12}\\to-6$ ✓。",
+     "textEn": "Check: with $a=-2,b=-2$, $\\frac{x^{2}-2x-8}{x+2}=\\frac{(x-4)(x+2)}{x+2}\\to-6$; with $a=-12,b=18$, $\\frac{x^{2}+18x+72}{x+12}=\\frac{(x+6)(x+12)}{x+12}\\to-6$. Both hold."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿只做到两条关系式 $a-\\frac{4b}{a}=-6$ 与 $a^{2}-4b=-6a$ 就停笔（后者是把 $a^{2}+ab+4b=0$ 移项写出的），没有继续解出 $a$。本站把两组解补齐并验算。右侧另有草稿 $\\frac{2x+b}{2x}$ 一类的试算痕迹，未成结论。",
+     "textEn": "The page stops at the two relations $a-\\frac{4b}{a}=-6$ and $a^{2}-4b=-6a$, the latter being $a^{2}+ab+4b=0$ rearranged, and never solves for $a$. The two solution pairs are completed and checked here. Some rough work of the form $\\frac{2x+b}{2x}$ at the right does not reach a conclusion."
+    }
+   ]
+  },
+  {
+   "no": "22",
+   "date": "2026-03-11",
+   "page": 3,
+   "file": "2026-03-11-p03-22.webp",
+   "nq": "notes/q/ch21/2026-03-11-p03-22.webp",
+   "topicZh": "极限存在反求两常数",
+   "topicEn": "Two constants fixed by an existing limit",
+   "zh": "已知 $\\displaystyle\\lim_{x\\to2}\\left[\\frac{3x^{3}+ax-6}{x^{2}+(b-2)x-2b}\\right]=5$，求 $a$ 及 $b$ 的值。",
+   "en": "Given that $\\displaystyle\\lim_{x\\to2}\\left[\\frac{3x^{3}+ax-6}{x^{2}+(b-2)x-2b}\\right]=5$, find the values of $a$ and $b$.",
+   "hint": "注意分母在 $x=2$ 处自动为 $0$（与 $b$ 无关），所以先由分子为 $0$ 定 $a$，再把分母分解成 $(x-2)(x+b)$ 约分。",
+   "hintEn": "Notice the denominator vanishes at $x=2$ whatever $b$ is, so fix $a$ from the numerator and then factor the denominator as $(x-2)(x+b)$ to cancel.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "分母在 $x=2$ 处：$4+2(b-2)-2b=0$，恒为 $0$（因分母 $=x^{2}+(b-2)x-2b=(x-2)(x+b)$）。",
+     "textEn": "At $x=2$ the denominator is $4+2(b-2)-2b=0$ regardless of $b$, since $x^{2}+(b-2)x-2b=(x-2)(x+b)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "极限有限故分子在 $x=2$ 为 $0$：$24+2a-6=0$，得 $a=-9$。",
+     "textEn": "The limit is finite, so the numerator vanishes at $x=2$: $24+2a-6=0$, giving $a=-9$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "分子变为 $3x^{3}-9x-6=3(x^{3}-3x-2)=3(x-2)(x+1)^{2}$。",
+     "textEn": "The numerator becomes $3x^{3}-9x-6=3(x^{3}-3x-2)=3(x-2)(x+1)^{2}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "约去 $x-2$：$\\displaystyle\\lim_{x\\to2}\\frac{3(x+1)^{2}}{x+b}=\\frac{3\\cdot9}{2+b}=5$。",
+     "textEn": "Cancelling $x-2$: $\\displaystyle\\lim_{x\\to2}\\frac{3(x+1)^{2}}{x+b}=\\frac{3\\cdot9}{2+b}=5$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "故 $2+b=\\dfrac{27}{5}$，$b=\\dfrac{17}{5}$。",
+     "textEn": "So $2+b=\\dfrac{27}{5}$, giving $b=\\dfrac{17}{5}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先代 $x=2$ 得 $\\frac{0}{0}$，写 $24+2a-6=0$、$2a=-18$、$a=-9$；再把分母写成 $(x-2)(x+b)$ 与分子 $3(x-2)(x+1)^{2}$ 约去 $x-2$，最后 $\\frac{3(2+1)^{2}}{2+b}=5$ 解得 $b=\\frac{17}{5}$。全过程与本站一致。",
+     "textEn": "The page substitutes $x=2$ to get $\\frac00$, writes $24+2a-6=0$, $2a=-18$, $a=-9$, then factors the denominator as $(x-2)(x+b)$ and the numerator as $3(x-2)(x+1)^{2}$, cancels $x-2$ and solves $\\frac{3(2+1)^{2}}{2+b}=5$ for $b=\\frac{17}{5}$, in full agreement."
+    }
+   ]
+  },
+  {
+   "no": "16",
+   "date": "2026-03-11",
+   "page": 4,
+   "file": "2026-03-11-p04-16.webp",
+   "nq": "notes/q/ch21/2026-03-11-p04-16.webp",
+   "topicZh": "无穷远·根式与一次项",
+   "topicEn": "At infinity with a surd and a linear term",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{16x^{2}+5x}-x}{2x}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{16x^{2}+5x}-x}{2x}$.",
+   "hint": "分子分母同除 $x$：$\\frac{\\sqrt{16x^{2}+5x}}{x}=\\sqrt{16+\\frac5x}$，常数项归零后只剩 $\\sqrt{16}-1$。",
+   "hintEn": "Divide top and bottom by $x$: $\\frac{\\sqrt{16x^{2}+5x}}{x}=\\sqrt{16+\\frac5x}$, and with the constant terms gone only $\\sqrt{16}-1$ remains.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "上下同除 $x$：$\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{16+\\frac5x}-1}{2}$。",
+     "textEn": "Divide by $x$: $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{16+\\frac5x}-1}{2}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$x\\to\\infty$ 时 $\\frac5x\\to0$，故极限 $=\\dfrac{\\sqrt{16}-1}{2}=\\dfrac{4-1}{2}=\\dfrac32$。",
+     "textEn": "As $x\\to\\infty$, $\\frac5x\\to0$, so the limit is $\\dfrac{\\sqrt{16}-1}{2}=\\dfrac{4-1}{2}=\\dfrac32$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿写「上下次数相同」后直接给出 $\\frac{\\sqrt{16}}{2}=\\frac42=2$，把分子里的 $-x$ 漏掉了；正确做法是分子也同除 $x$，得到 $\\frac{\\sqrt{16}-1}{2}=\\frac32$。页右上角另有一份同除 $x$ 的写法（$\\frac{\\sqrt{16+\\frac5x}-1}{2}$），说明老师本来也想这么做，只是结果那一步没跟上。",
+     "textEn": "After noting equal degrees the page writes $\\frac{\\sqrt{16}}{2}=\\frac42=2$, dropping the $-x$ in the numerator. The numerator must also be divided by $x$, which gives $\\frac{\\sqrt{16}-1}{2}=\\frac32$. A division-by-$x$ form, $\\frac{\\sqrt{16+\\frac5x}-1}{2}$, does appear at the upper right, so the intent was there and only the final step slipped."
+    }
+   ]
+  },
+  {
+   "no": "17",
+   "date": "2026-03-11",
+   "page": 4,
+   "file": "2026-03-11-p04-17.webp",
+   "nq": "notes/q/ch21/2026-03-11-p04-17.webp",
+   "topicZh": "根式差·分母有理化",
+   "topicEn": "A denominator rationalised through a surd difference",
+   "zh": "求 $\\displaystyle\\lim_{x\\to\\infty}\\frac{6}{\\sqrt x\\left(\\sqrt{x+3}-\\sqrt x\\right)}$。",
+   "en": "Find $\\displaystyle\\lim_{x\\to\\infty}\\frac{6}{\\sqrt x\\left(\\sqrt{x+3}-\\sqrt x\\right)}$.",
+   "hint": "分母括号里有理化会得到 $\\frac{3}{\\sqrt{x+3}+\\sqrt x}$，乘上外面的 $\\sqrt x$ 后分母是 $\\frac32$ 量级。",
+   "hintEn": "Rationalising the bracket gives $\\frac{3}{\\sqrt{x+3}+\\sqrt x}$; with the outer $\\sqrt x$ the denominator settles at a constant.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "括号有理化：$\\sqrt{x+3}-\\sqrt x=\\dfrac{(x+3)-x}{\\sqrt{x+3}+\\sqrt x}=\\dfrac{3}{\\sqrt{x+3}+\\sqrt x}$。",
+     "textEn": "Rationalise the bracket: $\\sqrt{x+3}-\\sqrt x=\\dfrac{(x+3)-x}{\\sqrt{x+3}+\\sqrt x}=\\dfrac{3}{\\sqrt{x+3}+\\sqrt x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分母 $=\\dfrac{3\\sqrt x}{\\sqrt{x+3}+\\sqrt x}$，故原式 $=\\displaystyle\\lim_{x\\to\\infty}\\frac{6\\left(\\sqrt{x+3}+\\sqrt x\\right)}{3\\sqrt x}$。",
+     "textEn": "The denominator is $\\dfrac{3\\sqrt x}{\\sqrt{x+3}+\\sqrt x}$, so the limit is $\\displaystyle\\lim_{x\\to\\infty}\\frac{6\\left(\\sqrt{x+3}+\\sqrt x\\right)}{3\\sqrt x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "化简为 $=2\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{x+3}+\\sqrt x}{\\sqrt x}=2\\left(\\sqrt{1+0}+1\\right)=4$。",
+     "textEn": "This simplifies to $2\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{x+3}+\\sqrt x}{\\sqrt x}=2\\left(\\sqrt{1+0}+1\\right)=4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把这一步写成 $\\frac{6(\\sqrt{x+3}+\\sqrt x)}{\\sqrt x(x+3-x)}=\\frac{2(\\sqrt{x+3}+\\sqrt x)}{\\sqrt x}$，再代入时写成 $2\\left(\\sqrt{1+0}+0\\right)=2$，把 $\\frac{\\sqrt x}{\\sqrt x}=1$ 这一项当成 $0$，所以落在 $2$。正确值为 $4$。同页右侧有对照题 $\\frac{6}{\\sqrt x(\\sqrt{x+3}+\\sqrt x)}$，分母变成加号后极限为 $0$，那道题老师写对了。",
+     "textEn": "The page reaches $\\frac{6(\\sqrt{x+3}+\\sqrt x)}{\\sqrt x(x+3-x)}=\\frac{2(\\sqrt{x+3}+\\sqrt x)}{\\sqrt x}$ and then substitutes as $2\\left(\\sqrt{1+0}+0\\right)=2$, treating the $\\frac{\\sqrt x}{\\sqrt x}=1$ term as $0$, which lands on $2$. The correct value is $4$. A companion on the same page, $\\frac{6}{\\sqrt x(\\sqrt{x+3}+\\sqrt x)}$ with a plus sign, does tend to $0$ and is handled correctly."
+    }
+   ]
+  },
+  {
+   "no": "10b",
+   "date": "2026-03-11",
+   "page": 1,
+   "file": "2026-03-11-p01-10.webp",
+   "nq": "notes/q/ch21/2026-03-11-p01-10.webp",
+   "topicZh": "求和型极限·二次和",
+   "topicEn": "A limit of a sum with a quadratic series",
+   "zh": "求 $\\displaystyle\\lim_{n\\to\\infty}\\left[\\frac{1\\times2}{n^{3}}+\\frac{2\\times3}{n^{3}}+\\cdots+\\frac{n(n+1)}{n^{3}}\\right]$。",
+   "en": "Find $\\displaystyle\\lim_{n\\to\\infty}\\left[\\frac{1\\times2}{n^{3}}+\\frac{2\\times3}{n^{3}}+\\cdots+\\frac{n(n+1)}{n^{3}}\\right]$.",
+   "hint": "分母相同，并成 $\\frac{\\sum k(k+1)}{n^{3}}$；拆开 $k(k+1)=k^{2}+k$，分别用两个求和公式。",
+   "hintEn": "The denominators are the same, so merge into $\\frac{\\sum k(k+1)}{n^{3}}$; write $k(k+1)=k^{2}+k$ and use the two standard sums.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "并成一项：$\\displaystyle\\lim_{n\\to\\infty}\\frac{\\sum_{k=1}^{n}k(k+1)}{n^{3}}$。",
+     "textEn": "Merge: $\\displaystyle\\lim_{n\\to\\infty}\\frac{\\sum_{k=1}^{n}k(k+1)}{n^{3}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "拆开求和：$\\sum k^{2}=\\frac{n(n+1)(2n+1)}{6}$、$\\sum k=\\frac{n(n+1)}{2}$，故分子 $=\\frac{n(n+1)(2n+1)}{6}+\\frac{n(n+1)}{2}$。",
+     "textEn": "Split the sum: $\\sum k^{2}=\\frac{n(n+1)(2n+1)}{6}$ and $\\sum k=\\frac{n(n+1)}{2}$, so the numerator is $\\frac{n(n+1)(2n+1)}{6}+\\frac{n(n+1)}{2}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "上下同除 $n^{3}$，分子的首项是 $\\frac{2n^{3}}{6}=\\frac{n^{3}}{3}$，其余项都为低次，故极限 $=\\frac13$。",
+     "textEn": "Dividing by $n^{3}$, the leading part of the numerator is $\\frac{2n^{3}}{6}=\\frac{n^{3}}{3}$ and everything else is of lower degree, so the limit is $\\frac13$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师把 $\\sum k(k+1)$ 展开后通分写成 $\\frac{2n(n+1)(2n+1)}{12}+\\frac{6n(n+1)}{12}$，再把 $n$ 的部分比并，最后一步注「剩余项（看系数）」直接取 $\\frac{2}{6}=\\frac13$。页右抄了 $\\sum k=\\frac{n(n+1)}{2}$、$\\sum k^{2}=\\frac{n(n+1)(2n+1)}{6}$、$\\left[\\frac{n(n+1)}{2}\\right]^{2}$ 三个公式，并注「分母都除 $n^{3}$」。",
+     "textEn": "The page expands $\\sum k(k+1)$, puts it over $12$ as $\\frac{2n(n+1)(2n+1)}{12}+\\frac{6n(n+1)}{12}$, and jumps to $\\frac{2}{6}=\\frac13$ with the note \"remaining terms, read the coefficient\". The three sums $\\sum k$, $\\sum k^{2}$ and $\\left[\\frac{n(n+1)}{2}\\right]^{2}$ are copied at the right with \"divide everything by $n^{3}$\"."
+    }
+   ]
+  },
+  {
+   "no": "11b",
+   "date": "2026-03-11",
+   "page": 1,
+   "file": "2026-03-11-p01-11.webp",
+   "nq": "notes/q/ch21/2026-03-11-p01-11.webp",
+   "topicZh": "无穷等比级数",
+   "topicEn": "Infinite geometric series",
+   "zh": "求 $\\displaystyle\\lim_{n\\to\\infty}\\sum_{k=1}^{n}\\frac{2^{k}+5^{k}}{10^{k}}$ 的值。",
+   "en": "Find the value of $\\displaystyle\\lim_{n\\to\\infty}\\sum_{k=1}^{n}\\frac{2^{k}+5^{k}}{10^{k}}$.",
+   "hint": "把 $\\frac{2^{k}}{10^{k}}=\\left(\\frac15\\right)^{k}$、$\\frac{5^{k}}{10^{k}}=\\left(\\frac12\\right)^{k}$，于是变成两个无穷等比级数之和。",
+   "hintEn": "Since $\\frac{2^{k}}{10^{k}}=\\left(\\frac15\\right)^{k}$ and $\\frac{5^{k}}{10^{k}}=\\left(\\frac12\\right)^{k}$, the sum splits into two infinite geometric series.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "拆成两个和：$\\displaystyle\\lim_{n\\to\\infty}\\left(\\sum_{k=1}^{n}\\left(\\frac15\\right)^{k}+\\sum_{k=1}^{n}\\left(\\frac12\\right)^{k}\\right)$。",
+     "textEn": "Split into two sums: $\\displaystyle\\lim_{n\\to\\infty}\\left(\\sum_{k=1}^{n}\\left(\\frac15\\right)^{k}+\\sum_{k=1}^{n}\\left(\\frac12\\right)^{k}\\right)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "两个公比 $r=\\frac15,\\ \\frac12$ 都满足 $|r|<1$，用 $S_{\\infty}=\\frac{a}{1-r}$：$\\dfrac{\\frac15}{1-\\frac15}=\\dfrac14$，$\\dfrac{\\frac12}{1-\\frac12}=1$。",
+     "textEn": "Both ratios satisfy $|r|<1$, so use $S_{\\infty}=\\frac{a}{1-r}$: $\\dfrac{\\frac15}{1-\\frac15}=\\dfrac14$ and $\\dfrac{\\frac12}{1-\\frac12}=1$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "相加：$\\dfrac14+1=\\dfrac54$。",
+     "textEn": "Adding: $\\dfrac14+1=\\dfrac54$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "老师先写 $\\sum\\frac{2^{k}}{10^{k}}$ 与 $\\sum\\frac{5^{k}}{10^{k}}$ 两栏，注明 $\\frac{5^{k}}{10^{k}}=\\left(\\frac12\\right)^{k}$、$\\frac{2^{k}}{10^{k}}=\\left(\\frac15\\right)^{k}$，再各用 $S_{\\infty}=\\frac{a}{1-r}$，最后 $\\frac14+1=\\frac54$。右侧方框写着 $S_{\\infty}=\\frac{a}{1-r}$ 作为通式。",
+     "textEn": "The page lists the two columns $\\sum\\frac{2^{k}}{10^{k}}$ and $\\sum\\frac{5^{k}}{10^{k}}$, notes $\\frac{5^{k}}{10^{k}}=\\left(\\frac12\\right)^{k}$ and $\\frac{2^{k}}{10^{k}}=\\left(\\frac15\\right)^{k}$, applies $S_{\\infty}=\\frac{a}{1-r}$ to each and closes with $\\frac14+1=\\frac54$. The boxed $S_{\\infty}=\\frac{a}{1-r}$ sits at the right."
+    }
+   ]
+  },
+  {
+   "no": "12b",
+   "date": "2026-03-11",
+   "page": 2,
+   "file": "2026-03-11-p02-12.webp",
+   "nq": "notes/q/ch21/2026-03-11-p02-12.webp",
+   "topicZh": "裂项相消·部分分式",
+   "topicEn": "Telescoping via partial fractions",
+   "zh": "如果 $\\dfrac{2}{r(r+1)(r+2)}=\\dfrac{A}{r(r+1)}+\\dfrac{B}{(r+1)(r+2)}$，求 $A$ 及 $B$ 的值。<br>然后证明 $\\displaystyle\\sum_{r=1}^{n}\\frac{2}{r(r+1)(r+2)}=\\frac12-\\frac{1}{(n+1)(n+2)}$。<br>并求 $\\displaystyle\\sum_{r=1}^{\\infty}\\frac{1}{r(r+1)(r+2)}$ 的值。",
+   "en": "If $\\dfrac{2}{r(r+1)(r+2)}=\\dfrac{A}{r(r+1)}+\\dfrac{B}{(r+1)(r+2)}$, find $A$ and $B$.<br>Then prove that $\\displaystyle\\sum_{r=1}^{n}\\frac{2}{r(r+1)(r+2)}=\\frac12-\\frac{1}{(n+1)(n+2)}$.<br>And find the value of $\\displaystyle\\sum_{r=1}^{\\infty}\\frac{1}{r(r+1)(r+2)}$.",
+   "hint": "两边乘 $r(r+1)(r+2)$ 得 $2=A(r+2)+Br$，代 $r=0$ 与 $r=-2$ 两个根即得 $A,B$；求和时逐项相消即可。",
+   "hintEn": "Multiply both sides by $r(r+1)(r+2)$ to get $2=A(r+2)+Br$, then substitute the two roots $r=0$ and $r=-2$ for $A$ and $B$; the sum then telescopes term by term.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "去分母：$2=A(r+2)+Br$。",
+     "textEn": "Clearing denominators: $2=A(r+2)+Br$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "令 $r=0$：$2=2A$，$A=1$；令 $r=-2$：$2=-2B$，$B=-1$。",
+     "textEn": "At $r=0$: $2=2A$, so $A=1$; at $r=-2$: $2=-2B$, so $B=-1$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "于是 $\\dfrac{2}{r(r+1)(r+2)}=\\dfrac{1}{r(r+1)}-\\dfrac{1}{(r+1)(r+2)}$。",
+     "textEn": "Thus $\\dfrac{2}{r(r+1)(r+2)}=\\dfrac{1}{r(r+1)}-\\dfrac{1}{(r+1)(r+2)}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "相加（裂项相消）：$r=1$ 留 $\\frac{1}{1\\cdot2}$，$r=n$ 留 $-\\frac{1}{(n+1)(n+2)}$，中间全部成对消去，故 $\\sum_{r=1}^{n}=\\frac12-\\frac{1}{(n+1)(n+2)}$，得证。",
+     "textEn": "Summing, only $\\frac{1}{1\\cdot2}$ from $r=1$ and $-\\frac{1}{(n+1)(n+2)}$ from $r=n$ survive while the middle cancels in pairs, so $\\sum_{r=1}^{n}=\\frac12-\\frac{1}{(n+1)(n+2)}$, as required."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "第三问：$\\sum_{r=1}^{\\infty}\\frac{1}{r(r+1)(r+2)}=\\frac12\\sum_{r=1}^{\\infty}\\frac{2}{r(r+1)(r+2)}=\\frac12\\cdot\\frac12=\\frac14$（$n\\to\\infty$ 时尾项 $\\frac{1}{(n+1)(n+2)}\\to0$）。",
+     "textEn": "For the third part: $\\sum_{r=1}^{\\infty}\\frac{1}{r(r+1)(r+2)}=\\frac12\\sum_{r=1}^{\\infty}\\frac{2}{r(r+1)(r+2)}=\\frac12\\cdot\\frac12=\\frac14$, since the tail $\\frac{1}{(n+1)(n+2)}\\to0$ as $n\\to\\infty$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在题号旁把分子 $2$ 圈起来，写成分解式 $\\frac{1}{r(r+1)}+\\frac{-1}{(r+1)(r+2)}$，用 $r=0$、$r=-2$ 两个根定出 $A=1$、$B=-1$（草稿行里 $B$ 的值改过一次）。求和的中间一行把每一项的「$-$」写成跨行相消的弧线，标注 $r=1$ 到 $r=n$ 的端点，最后一行写 $\\frac12-0$ 得 $\\frac14$。",
+     "textEn": "The numerator $2$ is circled and the split $\\frac{1}{r(r+1)}+\\frac{-1}{(r+1)(r+2)}$ written, with $A=1$ and $B=-1$ fixed from the roots $r=0$ and $r=-2$ (the draft value of $B$ was corrected once). In the summation the minus signs are joined by arcs marking the ends $r=1$ to $r=n$, and the last line reads $\\frac12-0$, giving $\\frac14$."
+    }
+   ],
+   "files": [
+    "2026-03-11-p01-12.webp",
+    "2026-03-11-p02-12.webp"
+   ]
+  },
+  {
+   "no": "14c",
+   "date": "2026-03-11",
+   "page": 2,
+   "file": "2026-03-11-p02-14.webp",
+   "nq": "notes/q/ch21/2026-03-11-p02-14.webp",
+   "topicZh": "差商极限·本章范围外",
+   "topicEn": "A difference-quotient limit outside this chapter",
+   "zh": "求 $\\displaystyle\\lim_{h\\to0}\\frac{(x+h)^{n}-x^{n}}{h}$，式中 $n\\in\\mathbb{R}$。",
+   "en": "Find $\\displaystyle\\lim_{h\\to0}\\frac{(x+h)^{n}-x^{n}}{h}$, where $n\\in\\mathbb{R}$.",
+   "hint": "当 $n$ 是正整数时把 $(x+h)^{n}$ 二项式展开，除 $x^{n}$ 外每项都带 $h$，约去 $h$ 后令 $h\\to0$；$n$ 为一般实数则超出本章工具。",
+   "hintEn": "For a positive integer $n$, expand $(x+h)^{n}$ by the binomial theorem: every term except $x^{n}$ carries a factor $h$, so dividing by $h$ and letting $h\\to0$ finishes it. A general real $n$ is beyond the tools of this chapter.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "若 $n$ 为正整数：$(x+h)^{n}=x^{n}+nhx^{n-1}+\\dfrac{n(n-1)}{2}h^{2}x^{n-2}+\\cdots+h^{n}$。",
+     "textEn": "For a positive integer $n$: $(x+h)^{n}=x^{n}+nhx^{n-1}+\\dfrac{n(n-1)}{2}h^{2}x^{n-2}+\\cdots+h^{n}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "减去 $x^{n}$ 后每项都含 $h$，除以 $h$ 得 $nx^{n-1}+\\dfrac{n(n-1)}{2}hx^{n-2}+\\cdots+h^{n-1}$。",
+     "textEn": "After subtracting $x^{n}$ every term carries $h$; dividing by $h$ gives $nx^{n-1}+\\dfrac{n(n-1)}{2}hx^{n-2}+\\cdots+h^{n-1}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "令 $h\\to0$，只剩首项，故极限 $=nx^{n-1}$。",
+     "textEn": "Letting $h\\to0$ leaves only the first term, so the limit is $nx^{n-1}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "当 $n$ 是一般的实数（如 $n=\\frac12$ 或 $n=\\pi$）时，$(x+h)^{n}$ 无法用有限项二项式定理展开，本章的工具做不了；这个极限其实就是 $x^{n}$ 的导数，要到下一章学了微分公式才能一步写出。",
+     "textEn": "For a general real $n$ such as $n=\\frac12$ or $n=\\pi$, $(x+h)^{n}$ cannot be expanded by the finite binomial theorem, so the tools of this chapter do not reach it. The limit is in fact the derivative of $x^{n}$, which the next chapter settles in one step."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿只抄了题干，下面用大字写「不能做!!」——意思是在本章（极限）范围内，$n$ 取实数时该极限没有可用方法，不是题目本身无解。本站按「$n$ 为正整数可做、得 $nx^{n-1}$」写在这里，并把与导数定义的关联注明，供接上下一章时对照。",
+     "textEn": "The page copies the statement and writes \"cannot be done!!\" in large letters, meaning no method within this chapter reaches the limit for real $n$, not that the limit fails to exist. The answer here records the positive-integer case $nx^{n-1}$ and notes the link to the derivative definition, for use when the next chapter is reached."
+    }
+   ]
+  },
+  {
+   "no": "38",
+   "date": "2026-11-04",
+   "page": 1,
+   "file": "2026-11-04-p01-38.webp",
+   "nq": "notes/q/ch21/2026-11-04-p01-38.webp",
+   "topicZh": "重要极限 $e$",
+   "topicEn": "The limit defining $e$",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\frac{4}{x}\\right)^{3x}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\frac{4}{x}\\right)^{3x}$.",
+   "hint": "把底数写成 $1+u$，指数上凑出 $\\frac1u$ 使括号里趋 $e$，剩下指数的极限单独算。",
+   "hintEn": "Write the base as $1+u$, adjust the exponent so that the bracket tends to $e$, then take the limit of what is left in the exponent.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "把指数拆成 $\\frac{x}{4}$ 的倍数：$\\left(1+\\frac4x\\right)^{3x}=\\left[\\left(1+\\frac4x\\right)^{\\frac{x}{4}}\\right]^{12}$。",
+     "textEn": "Write the exponent as a multiple of $\\frac{x}{4}$: $\\left(1+\\frac4x\\right)^{3x}=\\left[\\left(1+\\frac4x\\right)^{\\frac{x}{4}}\\right]^{12}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "令 $u=\\frac4x\\to0$，方括号里就是 $\\lim_{u\\to0}(1+u)^{1/u}=e$。",
+     "textEn": "With $u=\\frac4x\\to0$ the bracket is $\\lim_{u\\to0}(1+u)^{1/u}=e$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故极限 $=e^{12}$。",
+     "textEn": "Hence the limit is $e^{12}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先把 $\\left(1+\\frac4x\\right)^{3x}$ 框起来，在指数处标「借、还、原式」三步（借 $\\frac{x}{4}$、还 $\\times 4$、原式 $3x$），写成 $\\left[\\left(1+\\frac4x\\right)^{\\frac x4}\\right]^{4\\cdot3x/x}=e^{12}$。页右上另抄了三条以 $e$ 为极限的模板：$\\lim_{x\\to\\infty}\\left(1+\\frac{\\square}{x}\\right)^{x}=e^{\\square}$、$\\lim_{x\\to0}(1+\\square)^{1/\\square}=e$、$\\lim_{x\\to0}\\frac{\\sin x}{x}=1$，并把第三种写成带遮罩的 $\\lim_{\\square\\to0}(1+\\square)^{1/\\square}=e$。",
+     "textEn": "The page boxes $\\left(1+\\frac4x\\right)^{3x}$ and marks the three steps borrow / return / original at the exponent (borrow $\\frac{x}{4}$, return $\\times4$, original $3x$), giving $\\left[\\left(1+\\frac4x\\right)^{\\frac x4}\\right]^{4\\cdot3x/x}=e^{12}$. Three templates are copied at the upper right: $\\lim_{x\\to\\infty}\\left(1+\\frac{\\square}{x}\\right)^{x}=e^{\\square}$, $\\lim_{x\\to0}(1+\\square)^{1/\\square}=e$ and $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$, the second also written with a blocked-out box."
+    }
+   ]
+  },
+  {
+   "no": "39",
+   "date": "2026-11-04",
+   "page": 1,
+   "file": "2026-11-04-p01-39.webp",
+   "nq": "notes/q/ch21/2026-11-04-p01-39.webp",
+   "topicZh": "重要极限 $e$",
+   "topicEn": "The limit defining $e$",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to\\infty}\\left(1-\\frac{2}{x}\\right)^{x}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to\\infty}\\left(1-\\frac{2}{x}\\right)^{x}$.",
+   "hint": "把底数写成 $1+u$，指数上凑出 $\\frac1u$ 使括号里趋 $e$，剩下指数的极限单独算。",
+   "hintEn": "Write the base as $1+u$, adjust the exponent so that the bracket tends to $e$, then take the limit of what is left in the exponent.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "把 $-\\frac2x$ 看成 $u$：$\\left(1-\\frac{2}{x}\\right)^{x}=\\left[\\left(1-\\frac{2}{x}\\right)^{-\\frac{x}{2}}\\right]^{-2}$。",
+     "textEn": "Treat $-\\frac2x$ as $u$: $\\left(1-\\frac{2}{x}\\right)^{x}=\\left[\\left(1-\\frac{2}{x}\\right)^{-\\frac{x}{2}}\\right]^{-2}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$u=-\\frac2x\\to0$，方括号 $\\to e$，故极限 $=e^{-2}=\\frac{1}{e^{2}}$。",
+     "textEn": "As $u=-\\frac2x\\to0$ the bracket tends to $e$, so the limit is $e^{-2}=\\frac{1}{e^{2}}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把括号里的 $-\\frac2x$ 单独框出，标「借 $-\\frac x2$、还 $-\\frac2x$、原式 $x$」，写成 $\\left[\\left(1-\\frac2x\\right)^{-\\frac x2}\\right]^{-\\frac2x\\cdot x}=e^{-2}$。",
+     "textEn": "The bracket $-\\frac2x$ is boxed and labelled borrow $-\\frac x2$ / return $-\\frac2x$ / original $x$, giving $\\left[\\left(1-\\frac2x\\right)^{-\\frac x2}\\right]^{-\\frac2x\\cdot x}=e^{-2}$."
+    }
+   ]
+  },
+  {
+   "no": "40",
+   "date": "2026-11-04",
+   "page": 1,
+   "file": "2026-11-04-p01-40.webp",
+   "nq": "notes/q/ch21/2026-11-04-p01-40.webp",
+   "topicZh": "重要极限 $e$",
+   "topicEn": "The limit defining $e$",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\frac{1}{3x}\\right)^{2x+1}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\frac{1}{3x}\\right)^{2x+1}$.",
+   "hint": "把底数写成 $1+u$，指数上凑出 $\\frac1u$ 使括号里趋 $e$，剩下指数的极限单独算。",
+   "hintEn": "Write the base as $1+u$, adjust the exponent so that the bracket tends to $e$, then take the limit of what is left in the exponent.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "借 $3x$ 还 $\\frac{1}{3x}$：$\\left(1+\\frac{1}{3x}\\right)^{2x+1}=\\left[\\left(1+\\frac{1}{3x}\\right)^{3x}\\right]^{\\frac{1}{3x}(2x+1)}$。",
+     "textEn": "Borrow $3x$ and return $\\frac{1}{3x}$: $\\left(1+\\frac{1}{3x}\\right)^{2x+1}=\\left[\\left(1+\\frac{1}{3x}\\right)^{3x}\\right]^{\\frac{1}{3x}(2x+1)}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "方括号 $\\to e$，指数上的极限 $\\displaystyle\\lim_{x\\to\\infty}\\frac{2x+1}{3x}=\\frac23$。",
+     "textEn": "The bracket tends to $e$ and $\\displaystyle\\lim_{x\\to\\infty}\\frac{2x+1}{3x}=\\frac23$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故极限 $=e^{2/3}$。",
+     "textEn": "Hence the limit is $e^{2/3}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿只在指数上算 $\\lim\\frac{2x+1}{3x}$，旁边三行小字是同类比的对照：$\\lim\\frac{x^5}{x^2}=\\infty$、$\\lim\\frac{3x^5}{4x^2}=\\frac34$、$\\lim\\frac{x^2}{4x^5}=0$，用来记「次数高者得」。答案写 $e^{2/3}$。",
+     "textEn": "Only the exponent limit $\\lim\\frac{2x+1}{3x}$ is computed, with three comparison lines beside it: $\\lim\\frac{x^5}{x^2}=\\infty$, $\\lim\\frac{3x^5}{4x^2}=\\frac34$ and $\\lim\\frac{x^2}{4x^5}=0$, a reminder of \"higher degree wins\". The answer is $e^{2/3}$."
+    }
+   ]
+  },
+  {
+   "no": "41",
+   "date": "2026-11-04",
+   "page": 1,
+   "file": "2026-11-04-p01-41.webp",
+   "nq": "notes/q/ch21/2026-11-04-p01-41.webp",
+   "topicZh": "重要极限 $e$",
+   "topicEn": "The limit defining $e$",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to0}(1+5x)^{\\frac{2}{x}}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to0}(1+5x)^{\\frac{2}{x}}$.",
+   "hint": "把底数写成 $1+u$，指数上凑出 $\\frac1u$ 使括号里趋 $e$，剩下指数的极限单独算。",
+   "hintEn": "Write the base as $1+u$, adjust the exponent so that the bracket tends to $e$, then take the limit of what is left in the exponent.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "借 $\\frac{1}{5x}$ 还 $5x$：$(1+5x)^{\\frac2x}=\\left[(1+5x)^{\\frac{1}{5x}}\\right]^{5x\\cdot\\frac2x}$。",
+     "textEn": "Borrow $\\frac{1}{5x}$ and return $5x$: $(1+5x)^{\\frac2x}=\\left[(1+5x)^{\\frac{1}{5x}}\\right]^{5x\\cdot\\frac2x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$x\\to0$ 时 $5x\\to0$，方括号 $\\to e$，指数 $5x\\cdot\\frac2x=10$。",
+     "textEn": "As $x\\to0$, $5x\\to0$, so the bracket tends to $e$ and the exponent is $5x\\cdot\\frac2x=10$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故极限 $=e^{10}$。",
+     "textEn": "Hence the limit is $e^{10}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $\\left(1+5x\\right)^{\\frac{1}{5x}}$ 框为「借」，指数写成 $\\frac{5x}{1}\\cdot\\frac2x$，末行写 $e^{10}$。",
+     "textEn": "The bracket $\\left(1+5x\\right)^{\\frac{1}{5x}}$ is boxed as the \"borrow\", the exponent written as $\\frac{5x}{1}\\cdot\\frac2x$, and the last line gives $e^{10}$."
+    }
+   ]
+  },
+  {
+   "no": "42",
+   "date": "2026-11-04",
+   "page": 2,
+   "file": "2026-11-04-p02-42.webp",
+   "nq": "notes/q/ch21/2026-11-04-p02-42.webp",
+   "topicZh": "重要极限 $e$·跨页题",
+   "topicEn": "The limit defining $e$, spanning two pages",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\frac{3}{4x}\\right)^{5x-2}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\frac{3}{4x}\\right)^{5x-2}$.",
+   "hint": "把底数写成 $1+u$，指数上凑出 $\\frac1u$ 使括号里趋 $e$，剩下指数的极限单独算。",
+   "hintEn": "Write the base as $1+u$, adjust the exponent so that the bracket tends to $e$, then take the limit of what is left in the exponent.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "借 $\\frac{4x}{3}$ 还 $\\frac{3}{4x}$：$\\left(1+\\frac{3}{4x}\\right)^{5x-2}=\\left[\\left(1+\\frac{3}{4x}\\right)^{\\frac{4x}{3}}\\right]^{\\frac{3}{4x}(5x-2)}$。",
+     "textEn": "Borrow $\\frac{4x}{3}$ and return $\\frac{3}{4x}$: $\\left(1+\\frac{3}{4x}\\right)^{5x-2}=\\left[\\left(1+\\frac{3}{4x}\\right)^{\\frac{4x}{3}}\\right]^{\\frac{3}{4x}(5x-2)}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "方括号 $\\to e$，指数上的极限 $\\displaystyle\\lim_{x\\to\\infty}\\frac{15x-6}{4x}=\\frac{15}{4}$。",
+     "textEn": "The bracket tends to $e$ and $\\displaystyle\\lim_{x\\to\\infty}\\frac{15x-6}{4x}=\\frac{15}{4}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故极限 $=e^{15/4}$。",
+     "textEn": "Hence the limit is $e^{15/4}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "题号 42 跨两页：第 1 页只有题干，第 2 页才是解答。原稿把 $\\left(1+\\frac{3}{4x}\\right)^{\\frac{4x}{3}}$ 框起，指数写 $\\frac{3}{4x}(5x-2)$，中间一行 $\\lim\\frac{15x-6}{4x}$，末行 $e^{15/4}$。",
+     "textEn": "Question 42 spans two pages: page 1 has the stem only and page 2 the work. The bracket $\\left(1+\\frac{3}{4x}\\right)^{\\frac{4x}{3}}$ is boxed, the exponent written $\\frac{3}{4x}(5x-2)$, then $\\lim\\frac{15x-6}{4x}$ and finally $e^{15/4}$."
+    }
+   ],
+   "files": [
+    "2026-11-04-p01-42.webp",
+    "2026-11-04-p02-42.webp"
+   ]
+  },
+  {
+   "no": "43",
+   "date": "2026-11-04",
+   "page": 2,
+   "file": "2026-11-04-p02-43.webp",
+   "nq": "notes/q/ch21/2026-11-04-p02-43.webp",
+   "topicZh": "重要极限 $e$·分式型",
+   "topicEn": "The limit defining $e$ with a rational base",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac{2x^{2}+3}{2x^{2}-1}\\right)^{x^{2}}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac{2x^{2}+3}{2x^{2}-1}\\right)^{x^{2}}$.",
+   "hint": "先把分子拆成「分母 $+$ 差」，写成 $1+\\frac{4}{2x^{2}-1}$，再用 $e$ 的模板。",
+   "hintEn": "Write the numerator as denominator plus the difference, giving $1+\\frac{4}{2x^{2}-1}$, then use the $e$ template.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "变形：$\\dfrac{2x^{2}+3}{2x^{2}-1}=\\dfrac{(2x^{2}-1)+4}{2x^{2}-1}=1+\\dfrac{4}{2x^{2}-1}$。",
+     "textEn": "Rewrite: $\\dfrac{2x^{2}+3}{2x^{2}-1}=\\dfrac{(2x^{2}-1)+4}{2x^{2}-1}=1+\\dfrac{4}{2x^{2}-1}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "借 $\\frac{2x^{2}-1}{4}$ 还 $\\frac{4}{2x^{2}-1}$，指数变为 $\\dfrac{4x^{2}}{2x^{2}-1}$。",
+     "textEn": "Borrow $\\frac{2x^{2}-1}{4}$ and return $\\frac{4}{2x^{2}-1}$, so the exponent becomes $\\dfrac{4x^{2}}{2x^{2}-1}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\displaystyle\\lim_{x\\to\\infty}\\frac{4x^{2}}{2x^{2}-1}=2$，故极限 $=e^{2}$。",
+     "textEn": "Since $\\displaystyle\\lim_{x\\to\\infty}\\frac{4x^{2}}{2x^{2}-1}=2$, the limit is $e^{2}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先在分子上写 $\\underline{2x^{2}-1}+4$，再写 $1+\\frac{4}{2x^{2}-1}$，右上角另抄 / or 一版 $2x^{2}+\\square$ 的试算，框出 $\\left(1+\\frac{4}{2x^{2}-1}\\right)^{\\frac{2x^{2}-1}{4}}$，指数写 $\\frac{4}{2x^{2}-1}\\cdot x^{2}$，得 $e^{\\lim\\frac{4x^{2}}{2x^{2}-1}}=e^{2}$。",
+     "textEn": "The numerator is written as $\\underline{2x^{2}-1}+4$ and then $1+\\frac{4}{2x^{2}-1}$; an alternative $2x^{2}+\\square$ attempt is jotted at the upper right. The bracket $\\left(1+\\frac{4}{2x^{2}-1}\\right)^{\\frac{2x^{2}-1}{4}}$ is boxed with exponent $\\frac{4}{2x^{2}-1}\\cdot x^{2}$, giving $e^{\\lim\\frac{4x^{2}}{2x^{2}-1}}=e^{2}$."
+    }
+   ]
+  },
+  {
+   "no": "44",
+   "date": "2026-11-04",
+   "page": 2,
+   "file": "2026-11-04-p02-44.webp",
+   "nq": "notes/q/ch21/2026-11-04-p02-44.webp",
+   "topicZh": "重要极限 $e$·分式型",
+   "topicEn": "The limit defining $e$ with a rational base",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to0}\\left(\\frac{1+x}{1-x}\\right)^{\\frac{1}{x}}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to0}\\left(\\frac{1+x}{1-x}\\right)^{\\frac{1}{x}}$.",
+   "hint": "把分子写成 $(1-x)+2x$，底数就成 $1+\\frac{2x}{1-x}$，再凑 $e$。",
+   "hintEn": "Write the numerator as $(1-x)+2x$, so the base becomes $1+\\frac{2x}{1-x}$, then set up $e$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "变形：$\\dfrac{1+x}{1-x}=\\dfrac{(1-x)+2x}{1-x}=1+\\dfrac{2x}{1-x}$。",
+     "textEn": "Rewrite: $\\dfrac{1+x}{1-x}=\\dfrac{(1-x)+2x}{1-x}=1+\\dfrac{2x}{1-x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "借 $\\frac{1-x}{2x}$ 还 $\\frac{2x}{1-x}$，指数变为 $\\frac{1-x}{2x}\\cdot\\frac1x$。",
+     "textEn": "Borrow $\\frac{1-x}{2x}$ and return $\\frac{2x}{1-x}$, so the exponent becomes $\\frac{1-x}{2x}\\cdot\\frac1x$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\displaystyle\\lim_{x\\to0}\\frac{2}{1-x}=2$，故极限 $=e^{2}$。",
+     "textEn": "$\\displaystyle\\lim_{x\\to0}\\frac{2}{1-x}=2$, so the limit is $e^{2}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把 $\\frac{(1-x)+2x}{1-x}$ 写成 $\\left(1+\\frac{2x}{1-x}\\right)^{\\frac1x}$，框出 $\\left(1+\\frac{2x}{1-x}\\right)^{\\frac{1-x}{2x}}$，指数写 $\\frac{2x}{1-x}\\cdot\\frac1x$，得 $e^{\\lim\\frac{2}{1-x}}=e^{2}$。中间有一处把 $x\\to0$ 误写成 $x\\to\\infty$，末行已改回。",
+     "textEn": "The page turns $\\frac{(1-x)+2x}{1-x}$ into $\\left(1+\\frac{2x}{1-x}\\right)^{\\frac1x}$, boxes $\\left(1+\\frac{2x}{1-x}\\right)^{\\frac{1-x}{2x}}$ and writes the exponent $\\frac{2x}{1-x}\\cdot\\frac1x$, ending at $e^{\\lim\\frac{2}{1-x}}=e^{2}$. One line mistypes $x\\to0$ as $x\\to\\infty$ and is corrected below."
+    }
+   ]
+  },
+  {
+   "no": "45",
+   "date": "2026-11-04",
+   "page": 3,
+   "file": "2026-11-04-p03-45.webp",
+   "nq": "notes/q/ch21/2026-11-04-p03-45.webp",
+   "topicZh": "重要极限 $e$·分式型",
+   "topicEn": "The limit defining $e$ with a rational base",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac{x^{3}+2x+1}{x^{3}-x}\\right)^{2x}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac{x^{3}+2x+1}{x^{3}-x}\\right)^{2x}$.",
+   "hint": "还是先拆成 $1+\\frac{3x+1}{x^{3}-x}$，再看指数乘积的极限——次数不够，会归零。",
+   "hintEn": "Again split as $1+\\frac{3x+1}{x^{3}-x}$, then look at the exponent product: the degrees do not match and it collapses to zero.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "变形：$\\dfrac{x^{3}+2x+1}{x^{3}-x}=\\dfrac{(x^{3}-x)+(3x+1)}{x^{3}-x}=1+\\dfrac{3x+1}{x^{3}-x}$。",
+     "textEn": "Rewrite: $\\dfrac{x^{3}+2x+1}{x^{3}-x}=\\dfrac{(x^{3}-x)+(3x+1)}{x^{3}-x}=1+\\dfrac{3x+1}{x^{3}-x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "借 $\\frac{x^{3}-x}{3x+1}$ 还回去，指数变为 $\\dfrac{3x+1}{x^{3}-x}\\cdot2x=\\dfrac{6x^{2}+2x}{x^{3}-x}$。",
+     "textEn": "Borrow $\\frac{x^{3}-x}{3x+1}$ and return it, so the exponent is $\\dfrac{3x+1}{x^{3}-x}\\cdot2x=\\dfrac{6x^{2}+2x}{x^{3}-x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "分母次数 3 高于分子次数 2，$\\displaystyle\\lim_{x\\to\\infty}\\frac{6x^{2}+2x}{x^{3}-x}=0$，故极限 $=e^{0}=1$。",
+     "textEn": "The numerator has degree 2 against degree 3 below, so $\\displaystyle\\lim_{x\\to\\infty}\\frac{6x^{2}+2x}{x^{3}-x}=0$ and the limit is $e^{0}=1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把分子拆成 $\\underline{x^{3}-x}+3x+1$，写 $1+\\frac{3x+1}{x^{3}-x}$，框出括号再标指数 $\\frac{x^{3}-x}{3x+1}\\cdot\\frac{3x+1}{x^{3}-x}\\cdot2x$，最后 $\\lim\\frac{6x^{2}+2x}{x^{3}-x}=e^{0}=1$。",
+     "textEn": "The numerator is split as $\\underline{x^{3}-x}+3x+1$ and written $1+\\frac{3x+1}{x^{3}-x}$; the bracket is boxed with the exponent chain $\\frac{x^{3}-x}{3x+1}\\cdot\\frac{3x+1}{x^{3}-x}\\cdot2x$, ending at $\\lim\\frac{6x^{2}+2x}{x^{3}-x}=e^{0}=1$."
+    }
+   ]
+  },
+  {
+   "no": "46",
+   "date": "2026-11-04",
+   "page": 3,
+   "file": "2026-11-04-p03-46.webp",
+   "nq": "notes/q/ch21/2026-11-04-p03-46.webp",
+   "topicZh": "重要极限 $e$·根式型",
+   "topicEn": "The limit defining $e$ with roots",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to0}\\left(\\frac{\\sqrt{1+x}}{\\sqrt[3]{1+x}}\\right)^{\\frac{1}{x}}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to0}\\left(\\frac{\\sqrt{1+x}}{\\sqrt[3]{1+x}}\\right)^{\\frac{1}{x}}$.",
+   "hint": "同底数相除即指数相减：$\\frac12-\\frac13=\\frac16$，底数只剩 $(1+x)$。",
+   "hintEn": "Same base divided means subtract the indices: $\\frac12-\\frac13=\\frac16$, leaving just $(1+x)$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "化成同底：$\\dfrac{(1+x)^{\\frac12}}{(1+x)^{\\frac13}}=(1+x)^{\\frac12-\\frac13}=(1+x)^{\\frac16}$。",
+     "textEn": "One base: $\\dfrac{(1+x)^{\\frac12}}{(1+x)^{\\frac13}}=(1+x)^{\\frac12-\\frac13}=(1+x)^{\\frac16}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "原式 $=\\displaystyle\\lim_{x\\to0}(1+x)^{\\frac{1}{6x}}$。",
+     "textEn": "The limit becomes $\\displaystyle\\lim_{x\\to0}(1+x)^{\\frac{1}{6x}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "借 $\\frac1x$：$=\\left[\\lim_{x\\to0}(1+x)^{\\frac1x}\\right]^{\\frac16}=e^{\\frac16}$。",
+     "textEn": "Borrow $\\frac1x$: this is $\\left[\\lim_{x\\to0}(1+x)^{\\frac1x}\\right]^{\\frac16}=e^{\\frac16}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿把根号写成指数 $\\frac12$、$\\frac13$，先合并为 $(1+x)^{\\frac12-\\frac13}$，再把 $\\frac{1}{6x}$ 的指数拆出 $\\frac1x\\cdot\\frac16$，框出 $(1+x)^{\\frac1x}$ 得 $e^{\\frac16}$。",
+     "textEn": "The roots are written as $\\frac12$ and $\\frac13$ and merged into $(1+x)^{\\frac12-\\frac13}$; the exponent $\\frac{1}{6x}$ is split as $\\frac1x\\cdot\\frac16$ and the boxed $(1+x)^{\\frac1x}$ gives $e^{\\frac16}$."
+    }
+   ]
+  },
+  {
+   "no": "62",
+   "date": "2026-11-04",
+   "page": 7,
+   "file": "2026-11-04-p07-62.webp",
+   "nq": "notes/q/ch21/2026-11-04-p07-62.webp",
+   "topicZh": "三角极限",
+   "topicEn": "A trigonometric limit",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to0}\\frac{\\sin 5x}{x}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to0}\\frac{\\sin 5x}{x}$.",
+   "hint": "凑出 $\\frac{\\sin 5x}{5x}$，用 $\\lim_{t\\to0}\\frac{\\sin t}{t}=1$。",
+   "hintEn": "Form $\\frac{\\sin 5x}{5x}$ and use $\\lim_{t\\to0}\\frac{\\sin t}{t}=1$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "乘除 $5$：$\\dfrac{\\sin5x}{x}=\\dfrac{\\sin5x}{5x}\\cdot5$。",
+     "textEn": "Multiply and divide by $5$: $\\dfrac{\\sin5x}{x}=\\dfrac{\\sin5x}{5x}\\cdot5$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$x\\to0$ 时 $5x\\to0$，$\\dfrac{\\sin5x}{5x}\\to1$，故极限 $=1\\times5=5$。",
+     "textEn": "As $x\\to0$, $5x\\to0$ and $\\dfrac{\\sin5x}{5x}\\to1$, so the limit is $1\\times5=5$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "直接用洛必达法则（$\\frac00$ 型）：$\\displaystyle\\lim_{x\\to0}\\frac{\\sin5x}{x}=\\lim_{x\\to0}\\frac{5\\cos5x}{1}=\\frac{5\\cos0}{1}=5$，一步到位，不必凑系数。",
+     "textEn": "Or use L\\^Hopital directly, since it is a $\\frac00$ form: $\\displaystyle\\lim_{x\\to0}\\frac{\\sin5x}{x}=\\lim_{x\\to0}\\frac{5\\cos5x}{1}=\\frac{5\\cos0}{1}=5$, one step, with no need to manufacture the coefficient."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿并列两种写法：左边凑 $\\frac{\\sin5x}{5x}\\cdot\\frac{5x}{x}=1\\times5$，右边标 $\\frac00$ 型后上下求导得 $\\frac{5\\cos5x}{1}=\\frac{5\\cos0}{1}=5$，两路同得 5。",
+     "textEn": "The page shows both routes side by side: on the left $\\frac{\\sin5x}{5x}\\cdot\\frac{5x}{x}=1\\times5$; on the right, after marking $\\frac00$, differentiating gives $\\frac{5\\cos5x}{1}=\\frac{5\\cos0}{1}=5$. Both reach 5."
+    }
+   ]
+  },
+  {
+   "no": "63",
+   "date": "2026-11-04",
+   "page": 7,
+   "file": "2026-11-04-p07-63.webp",
+   "nq": "notes/q/ch21/2026-11-04-p07-63.webp",
+   "topicZh": "指数极限",
+   "topicEn": "An exponential limit",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to0}\\frac{e^{3x}-1}{x}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to0}\\frac{e^{3x}-1}{x}$.",
+   "hint": "把 $e^{3x}-1$ 看成 $e^{t}-1$，$t=3x$，用 $\\lim_{t\\to0}\\frac{e^{t}-1}{t}=1$。",
+   "hintEn": "Read $e^{3x}-1$ as $e^{t}-1$ with $t=3x$ and use $\\lim_{t\\to0}\\frac{e^{t}-1}{t}=1$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "乘除 $3$：$\\dfrac{e^{3x}-1}{x}=3\\cdot\\dfrac{e^{3x}-1}{3x}$。",
+     "textEn": "Multiply and divide by $3$: $\\dfrac{e^{3x}-1}{x}=3\\cdot\\dfrac{e^{3x}-1}{3x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$t=3x\\to0$ 时 $\\dfrac{e^{t}-1}{t}\\to1$，故极限 $=3$。",
+     "textEn": "With $t=3x\\to0$, $\\dfrac{e^{t}-1}{t}\\to1$, so the limit is $3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在题旁先写 $\\frac{e^{0}-1}{0}=\\frac{0}{0}$ 点明类型，再上下求导：$\\lim\\frac{e^{3x}\\cdot3}{1}=\\frac{e^{0}\\times3}{1}=3$。",
+     "textEn": "The page first marks the type as $\\frac{e^{0}-1}{0}=\\frac00$ and then differentiates top and bottom: $\\lim\\frac{e^{3x}\\cdot3}{1}=\\frac{e^{0}\\times3}{1}=3$."
+    }
+   ]
+  },
+  {
+   "no": "65",
+   "date": "2026-11-04",
+   "page": 8,
+   "file": "2026-11-04-p08-65.webp",
+   "nq": "notes/q/ch21/2026-11-04-p08-65.webp",
+   "topicZh": "对数与幂的比较",
+   "topicEn": "A logarithm against a power",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\ln x}{x^{2}}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\ln x}{x^{2}}$.",
+   "hint": "$\\frac{\\infty}{\\infty}$ 型，上下求导后分母仍是 $x$ 的正幂，必归零。",
+   "hintEn": "An $\\frac{\\infty}{\\infty}$ form; after differentiating, the denominator is still a positive power of $x$ and the whole thing falls to zero.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$x\\to\\infty$ 时 $\\ln x\\to\\infty$、$x^{2}\\to\\infty$，属 $\\frac{\\infty}{\\infty}$ 型。",
+     "textEn": "As $x\\to\\infty$ both $\\ln x$ and $x^{2}$ blow up, an $\\frac{\\infty}{\\infty}$ form."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "上下求导：$\\displaystyle\\lim_{x\\to\\infty}\\frac{\\frac1x}{2x}=\\lim_{x\\to\\infty}\\frac{1}{2x^{2}}$。",
+     "textEn": "Differentiate top and bottom: $\\displaystyle\\lim_{x\\to\\infty}\\frac{\\frac1x}{2x}=\\lim_{x\\to\\infty}\\frac{1}{2x^{2}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$x\\to\\infty$ 时分母无限增大，故极限 $=0$。",
+     "textEn": "As $x\\to\\infty$ the denominator grows without bound, so the limit is $0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在题右标 $\\frac{\\ln\\infty}{\\infty}=\\frac{\\infty}{\\infty}$，求导后写 $\\frac{1}{2x^{2}}$ 并标「$\\frac{1}{\\infty}$」，末行 0。页右边缘另有一个孤立的字母 c，与本题无关。",
+     "textEn": "The page marks $\\frac{\\ln\\infty}{\\infty}=\\frac{\\infty}{\\infty}$ beside the question, differentiates to $\\frac{1}{2x^{2}}$ labelled \"$\\frac{1}{\\infty}$\", and closes with 0. A stray letter c at the right margin is unrelated."
+    }
+   ]
+  },
+  {
+   "no": "66",
+   "date": "2026-11-04",
+   "page": 8,
+   "file": "2026-11-04-p08-66.webp",
+   "nq": "notes/q/ch21/2026-11-04-p08-66.webp",
+   "topicZh": "三角极限·连用洛必达",
+   "topicEn": "A trigonometric limit needing repeated L\\^Hopital",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to0}\\frac{\\tan x-\\sin x}{x^{3}}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to0}\\frac{\\tan x-\\sin x}{x^{3}}$.",
+   "hint": "$\\tan x-\\sin x$ 提公因式 $\\tan x$ 会得到 $\\frac{\\sin x(1-\\cos x)}{\\cos x}$，配 $x^{3}$ 后每个因子都有熟极限。",
+   "hintEn": "Factoring $\\tan x$ gives $\\tan x-\\sin x=\\frac{\\sin x(1-\\cos x)}{\\cos x}$; against $x^{3}$ each factor has a familiar limit.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "提公因式：$\\tan x-\\sin x=\\sin x\\left(\\dfrac{1}{\\cos x}-1\\right)=\\dfrac{\\sin x\\left(1-\\cos x\\right)}{\\cos x}$。",
+     "textEn": "Factor: $\\tan x-\\sin x=\\sin x\\left(\\dfrac{1}{\\cos x}-1\\right)=\\dfrac{\\sin x\\left(1-\\cos x\\right)}{\\cos x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "于是原式 $=\\displaystyle\\lim_{x\\to0}\\frac{\\sin x}{x}\\cdot\\frac{1-\\cos x}{x^{2}}\\cdot\\frac{1}{\\cos x}$。",
+     "textEn": "So the limit is $\\displaystyle\\lim_{x\\to0}\\frac{\\sin x}{x}\\cdot\\frac{1-\\cos x}{x^{2}}\\cdot\\frac{1}{\\cos x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "三个因子分别趋 $1$、$\\frac12$、$1$，故极限 $=\\dfrac12$。",
+     "textEn": "The three factors tend to $1$, $\\frac12$ and $1$, so the limit is $\\dfrac12$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "另解",
+     "text": "用洛必达连求三次：第一、二次仍是 $\\frac00$（$\\frac{\\sec^{2}x-\\cos x}{3x^{2}}$、$\\frac{2\\sec^{2}x\\tan x+\\sin x}{6x}$），第三次得 $\\frac{4\\sec^{2}x\\tan^{2}x+2\\sec^{4}x+\\cos x}{6}$，代 $x=0$ 为 $\\frac{2+1}{6}=\\frac12$。",
+     "textEn": "Three rounds of L\\^Hopital: the first two are still $\\frac00$ ($\\frac{\\sec^{2}x-\\cos x}{3x^{2}}$, then $\\frac{2\\sec^{2}x\\tan x+\\sin x}{6x}$); the third gives $\\frac{4\\sec^{2}x\\tan^{2}x+2\\sec^{4}x+\\cos x}{6}$, which at $x=0$ equals $\\frac{2+1}{6}=\\frac12$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿走的是洛必达路线（连求三次导，写得较乱，中间还抄了一遍 $\\frac{\\sec^{2}x-\\cos x}{3x^{2}}$ 判型），右侧另起一栏用提公因式法：$\\frac{\\sin x}{\\cos x}\\cdot\\frac{\\sin x}{1}\\cdot\\frac{1}{x^{3}}$ 一路化简到 $\\frac{\\sin x}{x}\\cdot\\frac{\\sin x}{x}\\cdot\\frac{1}{\\cos x}\\cdot\\frac{1}{x}$，并在旁边画圆圈写「打扰」表示这条草稿不采用。两条路线都得 $\\frac12$。",
+     "textEn": "The page takes the L\\^Hopital route, differentiating three times with some scribbling (the $\\frac{\\sec^{2}x-\\cos x}{3x^{2}}$ type check is copied out again), while a column at the right tries factoring, $\\frac{\\sin x}{\\cos x}\\cdot\\frac{\\sin x}{1}\\cdot\\frac{1}{x^{3}}$ down to $\\frac{\\sin x}{x}\\cdot\\frac{\\sin x}{x}\\cdot\\frac{1}{\\cos x}\\cdot\\frac{1}{x}$, marked with a circle and the note \"disturbing\" to show it was abandoned. Both routes give $\\frac12$."
+    }
+   ]
+  },
+  {
+   "no": "67",
+   "date": "2026-11-04",
+   "page": 8,
+   "file": "2026-11-04-p08-67.webp",
+   "nq": "notes/q/ch21/2026-11-04-p08-67.webp",
+   "topicZh": "指数乘三角·连用洛必达",
+   "topicEn": "An exponential times a cosine, twice differentiated",
+   "zh": "求极限 $\\displaystyle\\lim_{x\\to0}\\frac{e^{x}\\cos x-1-x}{x^{2}}$。",
+   "en": "Find the limit $\\displaystyle\\lim_{x\\to0}\\frac{e^{x}\\cos x-1-x}{x^{2}}$.",
+   "hint": "$\\frac00$ 型，连求两次导；注意 $e^{x}\\cos x$ 的导数是 $e^{x}(\\cos x-\\sin x)$。",
+   "hintEn": "A $\\frac00$ form, two rounds of L\\^Hopital; the derivative of $e^{x}\\cos x$ is $e^{x}(\\cos x-\\sin x)$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代 $x=0$：分子 $1-1-0=0$、分母 $0$，属 $\\frac00$ 型。",
+     "textEn": "At $x=0$ the numerator is $1-1-0=0$ and the denominator $0$, so it is $\\frac00$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "第一次求导：$\\displaystyle\\lim_{x\\to0}\\frac{e^{x}\\cos x-e^{x}\\sin x-1}{2x}$，仍为 $\\frac{1-0-1}{0}=\\frac00$。",
+     "textEn": "First differentiation: $\\displaystyle\\lim_{x\\to0}\\frac{e^{x}\\cos x-e^{x}\\sin x-1}{2x}$, still $\\frac{1-0-1}{0}=\\frac00$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "第二次求导：分子 $=e^{x}\\cos x-e^{x}\\sin x-e^{x}\\sin x-e^{x}\\cos x=-2e^{x}\\sin x$，分母 $=2$。",
+     "textEn": "Second differentiation: the numerator is $e^{x}\\cos x-e^{x}\\sin x-e^{x}\\sin x-e^{x}\\cos x=-2e^{x}\\sin x$ and the denominator is $2$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故极限 $=\\displaystyle\\lim_{x\\to0}\\frac{-2e^{x}\\sin x}{2}=\\lim_{x\\to0}\\left(-e^{x}\\sin x\\right)=0$。",
+     "textEn": "So the limit is $\\displaystyle\\lim_{x\\to0}\\frac{-2e^{x}\\sin x}{2}=\\lim_{x\\to0}\\left(-e^{x}\\sin x\\right)=0$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿第一次求导用积的法则，第二次把四项逐项写出 $e^{x}\\cos x+e^{x}(-\\sin x)+e^{x}(-\\sin x)+e^{x}(-\\cos x)$，代 $x=0$ 得 $\\frac{1+0+0-1}{2}=\\frac{0}{2}=0$，与前一步 $-2e^{x}\\sin x$ 等价。",
+     "textEn": "The first derivative uses the product rule; the second writes the four terms out as $e^{x}\\cos x+e^{x}(-\\sin x)+e^{x}(-\\sin x)+e^{x}(-\\cos x)$, and substituting $x=0$ gives $\\frac{1+0+0-1}{2}=\\frac02=0$, the same as $-2e^{x}\\sin x$."
+    }
+   ]
+  },
+  {
+   "no": "70",
+   "date": "2026-11-04",
+   "page": 9,
+   "file": "2026-11-04-p09-70.webp",
+   "nq": "notes/q/ch21/2026-11-04-p09-70.webp",
+   "topicZh": "分段函数连续·定常数",
+   "topicEn": "Continuity of a piecewise function fixing constants",
+   "zh": "设函数 $f(x)=\\begin{cases}\\dfrac{\\sin 2x}{x}, & x<0\\\\[4pt] a, & x=0\\\\[4pt] \\dfrac{e^{2x}-1}{bx}, & x>0\\end{cases}$ 在 $x=0$ 处连续，求 $a,b$ 的值。",
+   "en": "Given the function $f(x)=\\begin{cases}\\dfrac{\\sin 2x}{x}, & x<0\\\\[4pt] a, & x=0\\\\[4pt] \\dfrac{e^{2x}-1}{bx}, & x>0\\end{cases}$ is continuous at $x=0$, find $a$ and $b$.",
+   "hint": "连续就是左右极限都等于 $f(0)=a$：左边用 $\\frac{\\sin2x}{x}\\to2$，右边用 $\\frac{e^{2x}-1}{x}\\to2$。",
+   "hintEn": "Continuity means both one-sided limits equal $f(0)=a$: the left gives $\\frac{\\sin2x}{x}\\to2$ and the right uses $\\frac{e^{2x}-1}{x}\\to2$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "左极限：$\\displaystyle\\lim_{x\\to0^{-}}\\frac{\\sin2x}{x}=2$。",
+     "textEn": "Left limit: $\\displaystyle\\lim_{x\\to0^{-}}\\frac{\\sin2x}{x}=2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "右极限：$\\displaystyle\\lim_{x\\to0^{+}}\\frac{e^{2x}-1}{bx}=\\frac{2}{b}$。",
+     "textEn": "Right limit: $\\displaystyle\\lim_{x\\to0^{+}}\\frac{e^{2x}-1}{bx}=\\frac{2}{b}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "由 $f(0)=a$ 且左右极限都等于 $a$：$a=2$，且 $\\frac{2}{b}=2$ 得 $b=1$。",
+     "textEn": "Since $f(0)=a$ and both one-sided limits equal $a$: $a=2$, and $\\frac{2}{b}=2$ gives $b=1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在括号左侧标 $x\\to0^{-}$、右侧标 $x\\to0^{+}$，写出 $\\lim f(x)=f(0)=\\lim f(x)$ 的三段等式，把 $\\frac{\\sin2x}{x}$ 配成 $\\frac{2\\sin2x}{2x}=2\\times1=2$，把 $\\frac{e^{2x}-1}{bx}$ 上下求导得 $\\frac{e^{2x}\\cdot2}{b}=\\frac{2}{b}$，最后联立 $2=\\frac2b$ 得 $b=1$。右侧另画了两幅示意图：一幅连续（实线一气呵成），一幅不连续（曲线在断点处有跳跃、标「Not continuous」）。",
+     "textEn": "The page marks $x\\to0^{-}$ and $x\\to0^{+}$ at the two branches and writes the chain $\\lim f(x)=f(0)=\\lim f(x)$, turning $\\frac{\\sin2x}{x}$ into $\\frac{2\\sin2x}{2x}=2\\times1=2$ and differentiating $\\frac{e^{2x}-1}{bx}$ to $\\frac{e^{2x}\\cdot2}{b}=\\frac{2}{b}$, then solving $2=\\frac2b$ for $b=1$. Two sketches at the right contrast a continuous curve with a jump labelled \"Not continuous\"."
+    }
+   ]
+  },
+  {
+   "no": "71",
+   "date": "2026-11-04",
+   "page": 9,
+   "file": "2026-11-04-p09-71.webp",
+   "nq": "notes/q/ch21/2026-11-04-p09-71.webp",
+   "topicZh": "分段函数连续·定两常数",
+   "topicEn": "Continuity of a piecewise function fixing two constants",
+   "zh": "设函数 $f(x)=\\begin{cases}ax+2, & x<1\\\\ x+b, & 1\\le x<2\\\\ 3x-1, & x\\ge2\\end{cases}$ 在 $x=1$ 和 $x=2$ 处连续，求 $a$ 和 $b$ 的值。",
+   "en": "Given the function $f(x)=\\begin{cases}ax+2, & x<1\\\\ x+b, & 1\\le x<2\\\\ 3x-1, & x\\ge2\\end{cases}$ is continuous at $x=1$ and $x=2$, find the values of $a$ and $b$.",
+   "hint": "两个接点各给一个方程：$x=1$ 处 $a+2=1+b$，$x=2$ 处 $2+b=5$。",
+   "hintEn": "Each junction gives one equation: at $x=1$, $a+2=1+b$; at $x=2$, $2+b=5$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$x=2$ 处：$\\displaystyle\\lim_{x\\to2^{-}}(x+b)=2+b$，$f(2)=3(2)-1=5$，故 $2+b=5$，$b=3$。",
+     "textEn": "At $x=2$: $\\displaystyle\\lim_{x\\to2^{-}}(x+b)=2+b$ and $f(2)=3(2)-1=5$, so $2+b=5$ and $b=3$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$x=1$ 处：$\\displaystyle\\lim_{x\\to1^{-}}(ax+2)=a+2$，$\\displaystyle\\lim_{x\\to1^{+}}(x+b)=1+b$，故 $a+2=1+b$。",
+     "textEn": "At $x=1$: $\\displaystyle\\lim_{x\\to1^{-}}(ax+2)=a+2$ and $\\displaystyle\\lim_{x\\to1^{+}}(x+b)=1+b$, so $a+2=1+b$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代入 $b=3$：$a+2=4$，得 $a=2$。故 $a=2,\\ b=3$。",
+     "textEn": "With $b=3$: $a+2=4$, so $a=2$. Hence $a=2,\\ b=3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿分两栏写「$x=1$，continuous」与「$x=2$，continuous」，各用 $\\lim f(x)=f(1)=\\lim f(x)$ 的三段式；$x=1$ 栏得 $a+2=1+b$ 记作①，$x=2$ 栏得 $2+b=5$ 直接把 $b=3$ 用箭头传回①，得 $a-3=-1$、$a=2$。",
+     "textEn": "The page runs two columns, \"$x=1$, continuous\" and \"$x=2$, continuous\", each with the chain $\\lim f(x)=f(1)=\\lim f(x)$; the $x=1$ column gives $a+2=1+b$ as ①, and the $x=2$ column gives $2+b=5$, so $b=3$ is carried back by an arrow to ①, giving $a-3=-1$ and $a=2$."
+    }
+   ]
+  },
+  {
+   "no": "68",
+   "date": "2026-11-11",
+   "page": 1,
+   "file": "2026-11-11-p01-68.webp",
+   "nq": "notes/q/ch21/2026-11-11-p01-68.webp",
+   "topicZh": "连续·重要极限",
+   "topicEn": "Continuity via a standard limit",
+   "zh": "已知函数 $f(x)=\\begin{cases}\\dfrac{\\sin 3x}{x}, & x\\ne0\\\\[4pt] a, & x=0\\end{cases}$ 在 $x=0$ 处连续，求 $a$ 的值。",
+   "en": "Given the function $f(x)=\\begin{cases}\\dfrac{\\sin 3x}{x}, & x\\ne0\\\\[4pt] a, & x=0\\end{cases}$ is continuous at $x=0$, find the value of $a$.",
+   "hint": "连续要求 $\\lim_{x\\to0}\\frac{\\sin3x}{x}=f(0)=a$，凑 $\\frac{\\sin3x}{3x}$。",
+   "hintEn": "Continuity requires $\\lim_{x\\to0}\\frac{\\sin3x}{x}=f(0)=a$, so form $\\frac{\\sin3x}{3x}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\displaystyle\\lim_{x\\to0}\\frac{\\sin3x}{x}=\\lim_{x\\to0}\\frac{\\sin3x}{3x}\\cdot3=1\\times3=3$。",
+     "textEn": "$\\displaystyle\\lim_{x\\to0}\\frac{\\sin3x}{x}=\\lim_{x\\to0}\\frac{\\sin3x}{3x}\\cdot3=1\\times3=3$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "连续故 $a=3$。",
+     "textEn": "By continuity, $a=3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先把分段函数按 $x<0$、$x>0$、$x=0$ 三行重抄一遍，写 $\\lim_{x\\to0}f(x)$ 与 $f(0)=a$ 对照，$\\frac{\\sin3x}{x}$ 旁标 $\\frac{3}{3}$ 并注「$\\therefore \\lim f(x)=f(0)$」，末行 $\\therefore a=3$。页右上另抄了一条同型模板：$f(x)$ 分 $x<2$、$x=2$、$x>2$ 三段，写「$x=2$，continuous」，并框注「三段」与 $\\lim f(x)=f(0)=\\lim f(x)$。",
+     "textEn": "The page recopies the function in three rows for $x<0$, $x>0$ and $x=0$, compares $\\lim_{x\\to0}f(x)$ with $f(0)=a$, marks $\\frac{3}{3}$ beside $\\frac{\\sin3x}{x}$ with \"$\\therefore \\lim f(x)=f(0)$\", and ends with $\\therefore a=3$. A template of the same shape (three branches about $x=2$, \"continuous\", boxed \"three branches\") is copied at the upper right."
+    }
+   ]
+  },
+  {
+   "no": "69",
+   "date": "2026-11-11",
+   "page": 1,
+   "file": "2026-11-11-p01-69.webp",
+   "nq": "notes/q/ch21/2026-11-11-p01-69.webp",
+   "topicZh": "连续·分子有理化",
+   "topicEn": "Continuity via rationalising the numerator",
+   "zh": "已知函数 $f(x)=\\begin{cases}\\dfrac{\\sqrt{1+x}-\\sqrt{1-x}}{x}, & x\\ne0\\\\[4pt] a, & x=0\\end{cases}$ 在 $x=0$ 处连续，求 $a$ 的值。",
+   "en": "Given the function $f(x)=\\begin{cases}\\dfrac{\\sqrt{1+x}-\\sqrt{1-x}}{x}, & x\\ne0\\\\[4pt] a, & x=0\\end{cases}$ is continuous at $x=0$, find the value of $a$.",
+   "hint": "分子有理化，分子变成 $2x$，与分母约去后趋于 $1$。",
+   "hintEn": "Rationalise the numerator: it becomes $2x$, cancels with the denominator, and the quotient tends to $1$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "有理化：$\\dfrac{\\sqrt{1+x}-\\sqrt{1-x}}{x}\\cdot\\dfrac{\\sqrt{1+x}+\\sqrt{1-x}}{\\sqrt{1+x}+\\sqrt{1-x}}=\\dfrac{(1+x)-(1-x)}{x\\left(\\sqrt{1+x}+\\sqrt{1-x}\\right)}$。",
+     "textEn": "Rationalise: $\\dfrac{\\sqrt{1+x}-\\sqrt{1-x}}{x}\\cdot\\dfrac{\\sqrt{1+x}+\\sqrt{1-x}}{\\sqrt{1+x}+\\sqrt{1-x}}=\\dfrac{(1+x)-(1-x)}{x\\left(\\sqrt{1+x}+\\sqrt{1-x}\\right)}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分子 $=2x$，约去 $x$ 得 $\\dfrac{2}{\\sqrt{1+x}+\\sqrt{1-x}}$。",
+     "textEn": "The numerator is $2x$, so cancelling $x$ leaves $\\dfrac{2}{\\sqrt{1+x}+\\sqrt{1-x}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$x\\to0$ 时分母 $\\to1+1=2$，极限 $=\\dfrac{2}{2}=1$，故 $a=1$。",
+     "textEn": "As $x\\to0$ the denominator tends to $1+1=2$, so the limit is $\\dfrac22=1$ and $a=1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿左侧编号 ①「有理化」、②「约简」，把分子写成 $1+x-1+x=2x$ 后与分母的 $x$ 约掉，右侧写「$\\because$ continuous at $x=0$，$\\therefore \\lim f(x)=f(0)$」，末行 $1=a$、$\\therefore a=1$。",
+     "textEn": "The page labels ① rationalise and ② simplify, rewrites the numerator as $1+x-1+x=2x$, cancels the $x$, and on the right writes \"$\\because$ continuous at $x=0$, $\\therefore \\lim f(x)=f(0)$\", ending with $1=a$ and $\\therefore a=1$."
+    }
+   ]
+  },
+  {
+   "no": "4b",
+   "date": "2026-11-11",
+   "page": 1,
+   "file": "2026-11-11-p01-4.webp",
+   "nq": "notes/q/ch21/2026-11-11-p01-4.webp",
+   "topicZh": "选择题·无穷远相减",
+   "topicEn": "A multiple-choice question on a difference at infinity",
+   "zh": "已知 $\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac{x^{2}}{x+1}-ax-b\\right)=0$，其中 $a,b$ 是常数，则<br>(A) $a=1,b=1$　(B) $a=-1,b=1$　(C) $a=1,b=-1$　(D) $a=-1,b=-1$",
+   "en": "Given that $\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac{x^{2}}{x+1}-ax-b\\right)=0$, where $a,b$ are constants, then<br>(A) $a=1,b=1$　(B) $a=-1,b=1$　(C) $a=1,b=-1$　(D) $a=-1,b=-1$",
+   "hint": "先把 $\\frac{x^{2}}{x+1}$ 做长除写成 $x-1+\\frac{1}{x+1}$，再把一次项与常数项的系数分别归零。",
+   "hintEn": "Do the division first: $\\frac{x^{2}}{x+1}=x-1+\\frac{1}{x+1}$, then force the linear and constant coefficients to vanish separately.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "长除：$\\dfrac{x^{2}}{x+1}=x-1+\\dfrac{1}{x+1}$。",
+     "textEn": "Long division: $\\dfrac{x^{2}}{x+1}=x-1+\\dfrac{1}{x+1}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "代入：原式 $=\\displaystyle\\lim_{x\\to\\infty}\\left[(1-a)x+(-1-b)+\\frac{1}{x+1}\\right]$。",
+     "textEn": "Substituting: the expression is $\\displaystyle\\lim_{x\\to\\infty}\\left[(1-a)x+(-1-b)+\\frac{1}{x+1}\\right]$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "要使极限为 $0$，一次项与常数项都必须为 $0$：$1-a=0$、$-1-b=0$，得 $a=1$、$b=-1$。",
+     "textEn": "For the limit to be $0$, both the linear and the constant term must vanish: $1-a=0$ and $-1-b=0$, giving $a=1$, $b=-1$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故选 C。",
+     "textEn": "Hence the answer is C."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿先把 $\\frac{x^{2}}{x+1}$ 写成 $\\frac{x^{2}-(ax+b)(x+1)}{x+1}$，展开得 $\\frac{(1-a)x^{2}-(a+b)x-b}{x+1}$，标「$\\frac{\\circ}{\\infty}=0$」后令 $1-a=0$、$a+b=0$，解得 $a=1$、$b=-1$，圈 C。页右另抄三条同型对照：$\\lim\\frac{x^{3}+1}{3x^{3}+3}=\\frac13$、$\\lim\\frac{x+1}{3x^{2}+1}=0$、$\\lim\\frac{3x^{2}+1}{x}=\\infty$。",
+     "textEn": "The page writes $\\frac{x^{2}}{x+1}$ as $\\frac{x^{2}-(ax+b)(x+1)}{x+1}=\\frac{(1-a)x^{2}-(a+b)x-b}{x+1}$, marks \"$\\frac{\\circ}{\\infty}=0$\", sets $1-a=0$ and $a+b=0$, solves $a=1$, $b=-1$ and circles C. Three companions are copied at the right: $\\lim\\frac{x^{3}+1}{3x^{3}+3}=\\frac13$, $\\lim\\frac{x+1}{3x^{2}+1}=0$, $\\lim\\frac{3x^{2}+1}{x}=\\infty$."
+    }
+   ]
+  },
+  {
+   "no": "8b",
+   "date": "2026-11-11",
+   "page": 2,
+   "file": "2026-11-11-p02-8.webp",
+   "nq": "notes/q/ch21/2026-11-11-p02-8.webp",
+   "topicZh": "次数比较·反求指数",
+   "topicEn": "Matching degrees to recover an exponent",
+   "zh": "如果 $\\displaystyle\\lim_{x\\to\\infty}\\frac{2x^{3}-3x^{2}+1}{(x-1)\\left(4x^{n}+7\\right)}=\\frac12$，则 $n=\\underline{\\qquad}$。",
+   "en": "If $\\displaystyle\\lim_{x\\to\\infty}\\frac{2x^{3}-3x^{2}+1}{(x-1)\\left(4x^{n}+7\\right)}=\\frac12$, then $n=\\underline{\\qquad}$.",
+   "hint": "分母展开后最高次是 $4x^{n+1}$，要与分子的 $2x^{3}$ 同次，才能留下非零的 $\\frac24$。",
+   "hintEn": "The denominator expands to a leading term $4x^{n+1}$; it must match the numerator degree $3$ for the ratio $\\frac24$ to survive.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "分母展开：$(x-1)\\left(4x^{n}+7\\right)=4x^{n+1}+7x-4x^{n}-7$，最高次项 $4x^{n+1}$。",
+     "textEn": "Expand: $(x-1)\\left(4x^{n}+7\\right)=4x^{n+1}+7x-4x^{n}-7$, with leading term $4x^{n+1}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "分子最高次是 $2x^{3}$。若 $n+1<3$ 极限为 $\\infty$，若 $n+1>3$ 极限为 $0$，要得 $\\frac12$ 必须 $n+1=3$。",
+     "textEn": "The numerator leads with $2x^{3}$. If $n+1<3$ the limit is $\\infty$, if $n+1>3$ it is $0$, so $\\frac12$ forces $n+1=3$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故 $n=2$；此时极限 $=\\frac{2}{4}=\\frac12$，相符。",
+     "textEn": "Hence $n=2$, and then the limit is $\\frac24=\\frac12$, as required."
+    },
+    {
+     "label": "备注",
+     "labelEn": "备注",
+     "text": "原稿在分母处补写 $4x^{\\underline{n+1}}$、旁注 $3=n+1$，并在横线上填 2。题目原件的方框（指数位）被遮罩盖住，本站按上下文读作 $2x^{3}$：只有这样 $n$ 才被唯一确定为 2，与老师所填答案一致。",
+     "textEn": "The page annotates the denominator as $4x^{\\underline{n+1}}$ with $3=n+1$ beside it and fills 2 on the line. The printed exponent is partly covered by a mask; it is read here as $2x^{3}$, the only reading that pins $n$ to a single value, matching the answer written in."
     }
    ]
   }
