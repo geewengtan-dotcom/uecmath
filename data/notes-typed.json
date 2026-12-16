@@ -35253,5 +35253,239 @@
       ],
       "ans": "D"
     }
+  ],
+  "27": [
+    {
+      "no": "8",
+      "date": "2026-11-18",
+      "page": 1,
+      "file": "2026-11-18-p01-8.webp",
+      "files": [
+        "2026-11-18-p01-8.webp"
+      ],
+      "nq": "notes/q/ch27/2026-11-18-p01-8.webp",
+      "topicZh": "选择题 · 由散点图判断相关系数区间",
+      "topicEn": "Multiple choice · reading the coefficient of correlation off a scatterplot",
+      "zh": "如图 2 是变量 $X$ 与 $Y$ 的散点图。根据该图，下列哪个区间最可能包含这两个变量的相关系数？",
+      "en": "Fig. 2 is a scatterplot of two variables, $X$ and $Y$. Based on the figure, which of the following intervals is most likely to include the coefficient of correlation of the two variables?",
+      "hint": "两件事分开看：点云往哪个方向斜，决定 $r$ 的正负；点云聚得多紧，决定 $|r|$ 离 $1$ 有多近。",
+      "hintEn": "Read it in two steps: the direction of the cloud fixes the sign of $r$; how tightly the points hug the line fixes how close $|r|$ is to $1$.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "① 方向：$X$ 增大时 $Y$ 减小，故 $r<0$，排除 C、D。\n<br>② 强度：点云紧贴一条下降直线，散布很小，$|r|$ 应接近 $1$（但图上仍有可见的散布，不到 $-1$）。\n<br>③ 因此 $r\\in(-1,-0.8)$，选 A。",
+          "textEn": "① Direction: $Y$ decreases as $X$ increases, so $r<0$ and options C and D are out.\n<br>② Strength: the points hug a falling line with little scatter, so $|r|$ is close to $1$ (yet the scatter is still visible, so it is not exactly $-1$).\n<br>③ Hence $r\\in(-1,-0.8)$: option A."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "只看 $r=-1$ 与 $r=-0.8$ 的区别：$r=-1$ 要求**所有**点严格共线，图中明显有一层厚度，所以不取 $-1$；再配合 $r<0$，只剩 $(-1,-0.8)$。",
+          "textEn": "Compare $r=-1$ with $r=-0.8$ directly: $r=-1$ forces **every** point onto one line, and the band here clearly has thickness, so $-1$ is out; with $r<0$ the only surviving interval is $(-1,-0.8)$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿在选项旁圈 A，并在图右侧写下 $r<0$；本卡沿用老师的两步判断（先定号、再定强度）。",
+          "textEn": "The manuscript circles A and writes $r<0$ beside the graph; this card follows the teacher's two-step reading (sign first, strength second)."
+        }
+      ],
+      "opts": [
+        "$(-1,-0.8)$",
+        "$(-0.2,0)$",
+        "$(0,0.2)$",
+        "$(0.8,1)$"
+      ],
+      "ans": "A"
+    },
+    {
+      "no": "10",
+      "date": "2026-11-18",
+      "page": 1,
+      "file": "2026-11-18-p01-10.webp",
+      "files": [
+        "2026-11-18-p01-10.webp"
+      ],
+      "nq": "notes/q/ch27/2026-11-18-p01-10.webp",
+      "topicZh": "选择题 · 生活中的负相关",
+      "topicEn": "Multiple choice · negative correlation in context",
+      "zh": "下列各组变量中，哪一组最可能呈负相关？",
+      "en": "Which group of variables in the following options is most likely to be negatively correlated?",
+      "hint": "把每组变量想成「一个变大时另一个怎样」：同向为正，反向为负，毫无关系就谈不上相关。",
+      "hintEn": "For each pair ask what happens to the second quantity when the first grows: same direction means positive, opposite means negative, and no link at all means no correlation.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "A 考生的身高与成绩：身高不决定成绩，几乎无关；\n<br>B 备考时间与成绩：准备越久通常越高分，正相关；\n<br>C 人的身高与体重：一般个子越高体重越大，正相关；\n<br>D 海拔与气温：海拔越高气温越低，负相关。\n<br>故选 D。",
+          "textEn": "A Candidate's height and score: height does not determine the score, essentially no correlation;\n<br>B Preparation time and score: more preparation usually means a higher score, positive;\n<br>C Human's height and weight: taller people are generally heavier, positive;\n<br>D Altitude and temperature: the higher you go, the colder it gets, negative.\n<br>Hence D."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "在草稿上给每组画方向箭头：A 打叉（无关）、B 与 C 都画「↑↑」、D 画「↑↓」，只有 D 是反向。",
+          "textEn": "Sketch a direction arrow for each pair: A gets a cross (no relation), B and C both get up-up, D gets up-down, so only D is reversed."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿在 D 处圈选并注 $-ve$，在 B、C 旁注 positive，在 A 旁注 No relation，右侧还标了 $\\uparrow$ 与 $\\downarrow$ 的方向对照。",
+          "textEn": "The manuscript circles D and writes $-ve$, notes positive beside B and C, No relation beside A, and marks $\\uparrow$ against $\\downarrow$ on the right."
+        }
+      ],
+      "opts": [
+        {
+          "zh": "考生的身高与他的成绩",
+          "en": "Candidate's height and his score"
+        },
+        {
+          "zh": "备考时间与考试成绩",
+          "en": "Preparation time for the test and the score"
+        },
+        {
+          "zh": "人的身高与体重",
+          "en": "Human's height and weight"
+        },
+        {
+          "zh": "海拔与气温",
+          "en": "Altitude and temperature"
+        }
+      ],
+      "ans": "D"
+    },
+    {
+      "no": "14",
+      "date": "2026-11-18",
+      "page": 1,
+      "file": "2026-11-18-p01-14.webp",
+      "files": [
+        "2026-11-18-p01-14.webp"
+      ],
+      "nq": "notes/q/ch27/2026-11-18-p01-14.webp",
+      "topicZh": "选择题 · 由散点图估相关系数",
+      "topicEn": "Multiple choice · estimating $r$ from a scatterplot",
+      "zh": "如图 2 是变量 $X$ 与 $Y$ 的散点图。下列哪一个最可能是它们的相关系数？",
+      "en": "Fig. 2 shows the scatterplot for the two variables $X$ and $Y$. Which of the following is most likely to be the coefficient of correlation for them?",
+      "hint": "先由走向定正负，再由「带子有多宽」定大小：带子越窄越接近 $\\pm1$。",
+      "hintEn": "Fix the sign from the direction first, then the size from the width of the band: the tighter the band, the closer $|r|$ is to $1$.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "① 方向向右下，$r<0$，排除 $0.7$ 与 $0.2$。\n<br>② 点虽成带状，但带子有明显的宽度，$r=-1$ 要求全部点严格共线，故不取 $-1$。\n<br>③ 剩下只有 $-0.8$，选 C。",
+          "textEn": "① The cluster runs down to the right, so $r<0$ and both $0.7$ and $0.2$ are out.\n<br>② The points form a band with visible width, while $r=-1$ would require all points to be exactly collinear, so $-1$ is out.\n<br>③ Only $-0.8$ is left: option C."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "老师在这题下方画了一张「$r$ 强度谱」：$r=\\pm1$、$0.7<|r|<1$、$0.3<|r|<0.7$、$0<|r|<0.3$、$r=0$ 各画一个点云。把本题的点云与谱上的图逐个比对，最像 $-0.8$ 那一格的高密度斜带。",
+          "textEn": "Under the question the teacher drew a strength chart for $r$: one cloud each for $r=\\pm1$, $0.7<|r|<1$, $0.3<|r|<0.7$, $0<|r|<0.3$ and $r=0$. Matching this cloud against the chart, it looks most like the dense sloping band of the $-0.8$ panel."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿圈出 C，并在图右侧写下 $r<0$；下方的强度谱是老师课堂随手补的，本卡保留在切图里。",
+          "textEn": "The manuscript circles C and writes $r<0$ beside the graph; the strength chart below is the teacher's own in-class addition and is kept in the crop."
+        }
+      ],
+      "opts": [
+        "$0.7$",
+        "$0.2$",
+        "$-0.8$",
+        "$-1$"
+      ],
+      "ans": "C"
+    },
+    {
+      "no": "14b",
+      "date": "2026-11-18",
+      "page": 1,
+      "file": "2026-11-18-p01-14_2.webp",
+      "files": [
+        "2026-11-18-p01-14_2.webp"
+      ],
+      "nq": "notes/q/ch27/2026-11-18-p01-14_2.webp",
+      "topicZh": "选择题 · 四幅散点图比较相关系数",
+      "topicEn": "Multiple choice · comparing four scatterplots by their correlation",
+      "zh": "在下列四幅散点图中，哪一幅的相关系数最小？",
+      "en": "In the following scatterplots, which one has the smallest coefficient of correlation?",
+      "hint": "「相关系数最小」指 $r$ 的数值最小，也就是最负——先找负相关的图，再比谁更负。",
+      "hintEn": "The smallest coefficient of correlation means the most negative value of $r$: pick the negatively correlated plots first, then the more negative of them.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "按老师的标注：A 图 $0<r<0.3$，B 图 $-0.7<r<-0.3$，C 图 $0.3<r<0.7$，D 图 $0.7<r<1$。\n<br>四者中只有 B 为负，负数小于任何正数，故 B 的相关系数最小，选 B。",
+          "textEn": "With the teacher's labels: plot A has $0<r<0.3$, plot B has $-0.7<r<-0.3$, plot C has $0.3<r<0.7$, plot D has $0.7<r<1$.\n<br>Only B is negative, and a negative number is smaller than any positive one, so B has the smallest coefficient of correlation: option B."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "不必算具体值：四幅图里 A、C、D 都向右上，$r>0$；B 向右下，$r<0$。任何负数都小于正数，答案立刻锁定 B。",
+          "textEn": "No calculation needed: A, C and D all rise to the right, so $r>0$; B falls to the right, so $r<0$. Any negative number is smaller than a positive one, which locks the answer to B."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷这一页出现了两个 14（一个是散点图估 $r$，一个是四图比 $r$），站内把后一题记作 14b 以区分；原稿在 B 处圈选，并在每幅图下方写出对应的 $r$ 区间。",
+          "textEn": "This page of the original carries two questions numbered 14 (one estimating $r$ from a cloud, one comparing four plots); the second is catalogued here as 14b. The manuscript circles B and writes the corresponding $r$ interval under each plot."
+        }
+      ],
+      "opts": [
+        {
+          "zh": "图 A（$0<r<0.3$）",
+          "en": "Plot A ($0<r<0.3$)"
+        },
+        {
+          "zh": "图 B（$-0.7<r<-0.3$）",
+          "en": "Plot B ($-0.7<r<-0.3$)"
+        },
+        {
+          "zh": "图 C（$0.3<r<0.7$）",
+          "en": "Plot C ($0.3<r<0.7$)"
+        },
+        {
+          "zh": "图 D（$0.7<r<1$）",
+          "en": "Plot D ($0.7<r<1$)"
+        }
+      ],
+      "ans": "B"
+    },
+    {
+      "no": "8b",
+      "date": "2026-11-18",
+      "page": 2,
+      "file": "2026-11-18-p02-8.webp",
+      "files": [
+        "2026-11-18-p02-8.webp"
+      ],
+      "nq": "notes/q/ch27/2026-11-18-p02-8.webp",
+      "topicZh": "试卷二 · 相关系数与回归系数",
+      "topicEn": "Paper 2 · coefficient of correlation and the regression coefficient",
+      "zh": "Ms Chong 整理班上 $12$ 名学生的期中成绩 $(x_i)$ 与期末成绩 $(y_i)$，得到下列结果：$\\sum x_i=536$，$\\sum y_i=713$，$\\sum x_i^{2}=34192$，$\\sum y_i^{2}=50073$，$\\sum x_iy_i=38906$。\n<br>(a) 根据这些结果，求相关系数并加以评论。\n<br>(b) 若用最小二乘法以期中成绩预测期末成绩，回归函数为 $\\hat y=\\alpha+\\beta x$，求 $\\beta$ 的值并解释它的意义。",
+      "en": "Ms Chong compiles the midterm scores $(x_i)$ and the final scores $(y_i)$ of $12$ students in a class and obtains: $\\sum x_i=536$, $\\sum y_i=713$, $\\sum x_i^{2}=34192$, $\\sum y_i^{2}=50073$, $\\sum x_iy_i=38906$.\n<br>(a) Based on these results, compute and comment on the correlation between the midterm and final scores.\n<br>(b) If the method of least squares is used to obtain a linear regression function $\\hat y=\\alpha+\\beta x$ predicting the final scores from the midterm scores, find the value of $\\beta$ and explain its meaning.",
+      "hint": "只需要五个和：先把 $\\bar x$、$\\bar y$ 算出来，再用「平方的平均减平均的平方」得两个标准差，用「乘积的平均减平均之积」得协方差。",
+      "hintEn": "Only the five sums are needed: get $\\bar x$ and $\\bar y$ first, then use mean of squares minus square of mean for the two standard deviations, and mean of products minus product of means for the covariance.",
+      "sol": [
+        {
+          "label": "参考解",
+          "labelEn": "Solution",
+          "text": "(a) $\\bar x=\\dfrac{536}{12}=44.667$，$\\bar y=\\dfrac{713}{12}=59.42$。\n<br>$\\sigma_{xy}=\\dfrac{38906}{12}-44.667\\times59.42=3242.17-2653.94=588.2$。\n<br>$\\sigma_x=\\sqrt{\\dfrac{34192}{12}-44.667^{2}}=\\sqrt{2849.33-1995.11}=\\sqrt{854.22}=29.23$。\n<br>$\\sigma_y=\\sqrt{\\dfrac{50073}{12}-59.42^{2}}=\\sqrt{4172.75-3530.34}=\\sqrt{642.41}=25.34$。\n<br>$r=\\dfrac{\\sigma_{xy}}{\\sigma_x\\sigma_y}=\\dfrac{588.2}{29.23\\times25.34}=\\dfrac{588.2}{740.7}=0.79$。按 $0.7\\le|r|\\le1$ 属高度相关，故期中与期末成绩高度正相关。\n<br>(b) $\\beta=\\dfrac{\\sigma_{xy}}{\\sigma_x^{2}}=\\dfrac{588.2}{854.22}=0.69$。其意义为回归直线的斜率：期中成绩每提高 $1$ 分，期末成绩平均提高约 $0.69$ 分。",
+          "textEn": "(a) $\\bar x=\\dfrac{536}{12}=44.667$, $\\bar y=\\dfrac{713}{12}=59.42$.\n<br>$\\sigma_{xy}=\\dfrac{38906}{12}-44.667\\times59.42=3242.17-2653.94=588.2$.\n<br>$\\sigma_x=\\sqrt{\\dfrac{34192}{12}-44.667^{2}}=\\sqrt{2849.33-1995.11}=\\sqrt{854.22}=29.23$.\n<br>$\\sigma_y=\\sqrt{\\dfrac{50073}{12}-59.42^{2}}=\\sqrt{4172.75-3530.34}=\\sqrt{642.41}=25.34$.\n<br>$r=\\dfrac{\\sigma_{xy}}{\\sigma_x\\sigma_y}=\\dfrac{588.2}{29.23\\times25.34}=\\dfrac{588.2}{740.7}=0.79$. Since $0.7\\le|r|\\le1$ this is a high correlation, so the midterm and final scores are strongly and positively correlated.\n<br>(b) $\\beta=\\dfrac{\\sigma_{xy}}{\\sigma_x^{2}}=\\dfrac{588.2}{854.22}=0.69$; it is the gradient of the regression line, so on average the final score rises by about $0.69$ for every extra mark in the midterm."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "直接用原始和一次算出，避免中间四舍五入：\n$$r=\\frac{12\\sum x_iy_i-\\sum x_i\\sum y_i}{\\sqrt{12\\sum x_i^{2}-(\\sum x_i)^{2}}\\,\\sqrt{12\\sum y_i^{2}-(\\sum y_i)^{2}}}=\\frac{84704}{350.7\\times304.2}=0.794$$\n同样得 $r=0.79$。",
+          "textEn": "Work from the raw sums in one step, so no intermediate rounding is carried:\n$$r=\\frac{12\\sum x_iy_i-\\sum x_i\\sum y_i}{\\sqrt{12\\sum x_i^{2}-(\\sum x_i)^{2}}\\,\\sqrt{12\\sum y_i^{2}-(\\sum y_i)^{2}}}=\\frac{84704}{350.7\\times304.2}=0.794$$\nwhich again gives $r=0.79$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿的数值与本站一致：$\\sigma_{xy}=588.07$、$\\sigma_x=29.23$、$\\sigma_y=25.34$、$r=0.79$、$\\beta=0.69$（手写的 $588.07$ 与本站精算的 $588.2$ 只差中间四舍五入）。原稿在 $r$ 旁写 highly correlated，在 $\\beta$ 旁写 the gradient of regression line is 0.69，两处解释都照录。题干左侧那张公式表是原书印刷的，切图按原样保留。",
+          "textEn": "The manuscript agrees with this site: $\\sigma_{xy}=588.07$, $\\sigma_x=29.23$, $\\sigma_y=25.34$, $r=0.79$, $\\beta=0.69$ (the hand-written $588.07$ differs from the precise $588.2$ only by intermediate rounding). It writes highly correlated beside $r$ and the gradient of regression line is 0.69 beside $\\beta$, and both readings are kept. The formula panel at the left of the stem is printed in the book and is preserved in the crop."
+        }
+      ]
+    }
   ]
 }
