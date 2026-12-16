@@ -1160,7 +1160,8 @@ const noteQHtml = (c) => {
   const typed = noteTypedOf(c.no);
   const done = new Set(typed.flatMap((t) => [t.file, ...(t.files || [])]).filter(Boolean));
   const movedOut = NOTES_BELONG.filter((b) => String(b.ch) === String(c.no));
-  const movedIn = NOTES_BELONG.filter((b) => String(b.to) === String(c.no));
+  /* 迁入的题片若已排版，就不再算进「未排版」清单（否则同一片会重复计数） */
+  const movedIn = NOTES_BELONG.filter((b) => String(b.to) === String(c.no) && !done.has(b.file));
   const list = [
     ...noteQOf(c.no)
       .filter((it) => !done.has(it.file) && !BELONG_MAP.has(belongKey(c.no, it.file)))
