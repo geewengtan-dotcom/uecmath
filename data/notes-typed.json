@@ -36154,6 +36154,165 @@
           "textEn": "The shortcut is at the start: both $\\vec{OA}$ and $\\vec{OB}$ carry the factor 15, so dividing down to $5\\mathbf a$ and $5\\mathbf b$ keeps every step free of fractions until $\\vec{PX}=\\frac14\\vec{PB}$ brings in $\\frac{15}{4}$.<br>$\\vec{AX}=3\\vec{XQ}$ says $X$ divides $AQ$ internally in the ratio $3:1$, matching the figure where $X$ is closer to $Q$."
         }
       ]
+    },
+    {
+      "no": "20",
+      "date": "2026-08-26",
+      "page": 3,
+      "file": "2026-08-26-p03-20.webp",
+      "nq": "notes/q/ch17/2026-08-26-p03-20.webp",
+      "topicZh": "共线定 k·符号易错",
+      "topicEn": "Collinearity for k, a sign trap",
+      "figs": [
+        {
+          "src": "notes/q/ch17/2026-08-26-p03-20.svg",
+          "alt": "三角形 OAB，X 在 AC 上使 AX=p、XC=2p，C 在 O 右下方使 OC=q，BA=2kp−q",
+          "caption": "三角形 $OAB$：$\\vec{OC}=\\mathbf q$、$\\vec{AX}=\\mathbf p$、$\\vec{XC}=2\\mathbf p$、$\\vec{BA}=2k\\mathbf p-\\mathbf q$",
+          "captionEn": "Triangle $OAB$ with $\\vec{OC}=\\mathbf q$, $\\vec{AX}=\\mathbf p$, $\\vec{XC}=2\\mathbf p$, $\\vec{BA}=2k\\mathbf p-\\mathbf q$"
+        }
+      ],
+      "zh": "如图，$\\vec{OC}=\\mathbf q$、$\\vec{AX}=\\mathbf p$、$\\vec{XC}=2\\mathbf p$、$\\vec{BA}=2k\\mathbf p-\\mathbf q$。<br>a) 以 $\\mathbf p,\\mathbf q$ 表示 $\\vec{OA}$、$\\vec{OX}$；<br>b) 以 $\\mathbf p,\\mathbf q,k$ 表示 $\\vec{BC}$、$\\vec{BX}$；<br>c) 若 $O$、$X$、$B$ 三点共线，求 $k$ 及 $OX:XB$。",
+      "en": "As shown, $\\vec{OC}=\\mathbf q$, $\\vec{AX}=\\mathbf p$, $\\vec{XC}=2\\mathbf p$, $\\vec{BA}=2k\\mathbf p-\\mathbf q$.<br>a) Express $\\vec{OA}$, $\\vec{OX}$ with $\\mathbf p,\\mathbf q$.<br>b) Express $\\vec{BC}$, $\\vec{BX}$ with $\\mathbf p,\\mathbf q,k$.<br>c) If $O$, $X$, $B$ are collinear, find $k$ and $OX:XB$.",
+      "hint": "题给的是 $\\vec{XC}=2\\mathbf p$，往另一边走时要先取负号（$\\vec{CX}=-2\\mathbf p$），这一处最容易翻车。共线一律设 $\\vec{OX}=s\\,\\vec{BX}$，再逐项比 $\\mathbf p$、$\\mathbf q$ 的系数。",
+      "hintEn": "The data give $\\vec{XC}=2\\mathbf p$, so heading the other way you must flip the sign ($\\vec{CX}=-2\\mathbf p$) — the classic place to slip. For collinearity set $\\vec{OX}=s\\,\\vec{BX}$ and compare the $\\mathbf p$ and $\\mathbf q$ coefficients.",
+      "sol": [
+        {
+          "label": "a) OA 与 OX",
+          "labelEn": "a) OA and OX",
+          "text": "$\\vec{AC}=\\vec{AX}+\\vec{XC}=3\\mathbf p$，故 $\\vec{CA}=-3\\mathbf p$。<br>$\\vec{OA}=\\vec{OC}+\\vec{CA}=\\mathbf q-3\\mathbf p$。<br>又 $\\vec{CX}=-\\vec{XC}=-2\\mathbf p$，<br>$\\vec{OX}=\\vec{OC}+\\vec{CX}=\\mathbf q-2\\mathbf p$。",
+          "textEn": "$\\vec{AC}=\\vec{AX}+\\vec{XC}=3\\mathbf p$, so $\\vec{CA}=-3\\mathbf p$ and<br>$\\vec{OA}=\\vec{OC}+\\vec{CA}=\\mathbf q-3\\mathbf p$.<br>Also $\\vec{CX}=-\\vec{XC}=-2\\mathbf p$, hence<br>$\\vec{OX}=\\vec{OC}+\\vec{CX}=\\mathbf q-2\\mathbf p$."
+        },
+        {
+          "label": "b) BC 与 BX",
+          "labelEn": "b) BC and BX",
+          "text": "$\\vec{BC}=\\vec{BA}+\\vec{AC}=(2k\\mathbf p-\\mathbf q)+3\\mathbf p=(2k+3)\\mathbf p-\\mathbf q$；<br>$\\vec{BX}=\\vec{BA}+\\vec{AX}=(2k\\mathbf p-\\mathbf q)+\\mathbf p=(2k+1)\\mathbf p-\\mathbf q$。",
+          "textEn": "$\\vec{BC}=\\vec{BA}+\\vec{AC}=(2k\\mathbf p-\\mathbf q)+3\\mathbf p=(2k+3)\\mathbf p-\\mathbf q$;<br>$\\vec{BX}=\\vec{BA}+\\vec{AX}=(2k\\mathbf p-\\mathbf q)+\\mathbf p=(2k+1)\\mathbf p-\\mathbf q$."
+        },
+        {
+          "label": "c) 定 k 与比值",
+          "labelEn": "c) k and the ratio",
+          "text": "共线设 $\\vec{OX}=s\\,\\vec{BX}$：<br>$\\mathbf q-2\\mathbf p=s\\left[(2k+1)\\mathbf p-\\mathbf q\\right]$。<br>比 $\\mathbf q$：$1=-s \\Rightarrow s=-1$；<br>比 $\\mathbf p$：$-2=-s(2k+1)=2k+1 \\Rightarrow k=\\boxed{\\dfrac12}$。<br>$s=-1$ 表示 $\\vec{OX}=-\\vec{BX}=\\vec{XB}$，两向量等长同向，故 $OX:XB=\\boxed{1:1}$，$X$ 是 $OB$ 的中点。<br>验：$k=\\frac12$ 时 $\\vec{AB}=-\\vec{BA}=\\mathbf q-\\mathbf p$，$\\vec{OB}=\\vec{OA}+\\vec{AB}=2\\mathbf q-4\\mathbf p=2(\\mathbf q-2\\mathbf p)=2\\vec{OX}$，确实共线且 $X$ 居中。",
+          "textEn": "Collinearity gives $\\vec{OX}=s\\,\\vec{BX}$:<br>$\\mathbf q-2\\mathbf p=s\\left[(2k+1)\\mathbf p-\\mathbf q\\right]$.<br>Comparing $\\mathbf q$: $1=-s \\Rightarrow s=-1$;<br>comparing $\\mathbf p$: $-2=-s(2k+1)=2k+1 \\Rightarrow k=\\boxed{\\dfrac12}$.<br>$s=-1$ means $\\vec{OX}=-\\vec{BX}=\\vec{XB}$: equal length, same direction, so $OX:XB=\\boxed{1:1}$ and $X$ is the midpoint of $OB$.<br>Check with $k=\\frac12$: $\\vec{AB}=-\\vec{BA}=\\mathbf q-\\mathbf p$, so $\\vec{OB}=\\vec{OA}+\\vec{AB}=2\\mathbf q-4\\mathbf p=2(\\mathbf q-2\\mathbf p)=2\\vec{OX}$ — indeed collinear with $X$ in the middle."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "老师原稿 (a) 把 $\\vec{OX}$ 写成 $\\vec{OC}+\\vec{CX}=\\mathbf q+2\\mathbf p$，但题设是 $\\vec{XC}=2\\mathbf p$，故 $\\vec{CX}=-2\\mathbf p$，正确应为 $\\mathbf q-2\\mathbf p$。同一行上方 $\\vec{OA}=\\vec{OC}+\\vec{CA}=\\mathbf q-3\\mathbf p$ 的负号处理是对的。<br>这处符号一路带到 (c)：原稿得 $t=-1$、$k=-\\frac32$；按正确符号重算得 $k=\\frac12$，此时 $\\vec{OB}=2\\vec{OX}$，$OX:XB=1:1$。原稿保留原样，改法记于此。",
+          "textEn": "In (a) the teacher wrote $\\vec{OX}=\\vec{OC}+\\vec{CX}=\\mathbf q+2\\mathbf p$, but the data give $\\vec{XC}=2\\mathbf p$, so $\\vec{CX}=-2\\mathbf p$ and the correct value is $\\mathbf q-2\\mathbf p$. The line just above, $\\vec{OA}=\\vec{OC}+\\vec{CA}=\\mathbf q-3\\mathbf p$, handles its sign correctly.<br>The slip carries into (c): the notes get $t=-1$, $k=-\\frac32$, whereas the correct signs give $k=\\frac12$, with $\\vec{OB}=2\\vec{OX}$ and $OX:XB=1:1$. The scan is left as it is and the correction recorded here."
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "date": "2026-08-26",
+      "page": 4,
+      "file": "2026-08-26-p04-21.webp",
+      "nq": "notes/q/ch17/2026-08-26-p04-21.webp",
+      "topicZh": "两线交点·双向比值",
+      "topicEn": "Intersection of two cevians",
+      "figs": [
+        {
+          "src": "notes/q/ch17/2026-08-26-p04-21.svg",
+          "alt": "三角形 OAB，C 在 OA 上使 OC:CA=2:1，D 在 OB 上使 OD:DB=3:1，线段 BC 与 AD 交于 E",
+          "caption": "三角形 $OAB$：$C$ 分 $OA$ 成 $2:1$，$D$ 分 $OB$ 成 $3:1$，$BC$ 与 $AD$ 交于 $E$",
+          "captionEn": "Triangle $OAB$ with $C$ dividing $OA$ in $2:1$, $D$ dividing $OB$ in $3:1$, and $BC$, $AD$ meeting at $E$"
+        }
+      ],
+      "zh": "如图，$C$ 分 $OA$ 成 $2:1$，$D$ 分 $OB$ 成 $3:1$，线段 $BC$ 与 $AD$ 交于 $E$。若 $\\vec{OA}=\\mathbf a$、$\\vec{OB}=\\mathbf b$，求 $\\vec{BE}$ 及 $\\vec{AE}$。",
+      "en": "As shown, $C$ divides $OA$ in the ratio $2:1$ and $D$ divides $OB$ in the ratio $3:1$; the segments $BC$ and $AD$ meet at $E$. If $\\vec{OA}=\\mathbf a$, $\\vec{OB}=\\mathbf b$, express $\\vec{BE}$ and $\\vec{AE}$.",
+      "hint": "$E$ 同时落在 $BC$ 与 $AD$ 上，所以 $\\vec{OE}$ 可以写两次：一次按 $BC$ 定比分点（设 $BE:EC=t:1$），一次按 $AD$ 定比分点（设 $DE:EA=m:1$）。两个表达式是同一个向量，比较系数就能解出 $t$、$m$。",
+      "hintEn": "$E$ lies on both $BC$ and $AD$, so $\\vec{OE}$ can be written twice: once via the section formula on $BC$ (let $BE:EC=t:1$), once via $AD$ (let $DE:EA=m:1$). Both describe the same vector, so equating coefficients gives $t$ and $m$.",
+      "sol": [
+        {
+          "label": "先把 C、D 定位",
+          "labelEn": "Locate C and D",
+          "text": "$\\vec{OC}=\\dfrac23\\vec{OA}=\\dfrac23\\mathbf a$，$\\vec{OD}=\\dfrac34\\vec{OB}=\\dfrac34\\mathbf b$。",
+          "textEn": "$\\vec{OC}=\\dfrac23\\vec{OA}=\\dfrac23\\mathbf a$ and $\\vec{OD}=\\dfrac34\\vec{OB}=\\dfrac34\\mathbf b$."
+        },
+        {
+          "label": "OE 的两条路",
+          "labelEn": "Two routes to OE",
+          "text": "设 $\\dfrac{BE}{EC}=t$，$E$ 内分 $BC$：<br>$\\vec{OE}=\\dfrac{t\\,\\vec{OC}+1\\cdot\\vec{OB}}{t+1}=\\dfrac{2t}{3(t+1)}\\mathbf a+\\dfrac{1}{t+1}\\mathbf b$。<br>设 $\\dfrac{DE}{EA}=m$，$E$ 内分 $DA$：<br>$\\vec{OE}=\\dfrac{m\\,\\vec{OA}+1\\cdot\\vec{OD}}{m+1}=\\dfrac{m}{m+1}\\mathbf a+\\dfrac{3}{4(m+1)}\\mathbf b$。",
+          "textEn": "Let $\\dfrac{BE}{EC}=t$, so $E$ divides $BC$ internally:<br>$\\vec{OE}=\\dfrac{t\\,\\vec{OC}+1\\cdot\\vec{OB}}{t+1}=\\dfrac{2t}{3(t+1)}\\mathbf a+\\dfrac{1}{t+1}\\mathbf b$.<br>Let $\\dfrac{DE}{EA}=m$, so $E$ divides $DA$ internally:<br>$\\vec{OE}=\\dfrac{m\\,\\vec{OA}+1\\cdot\\vec{OD}}{m+1}=\\dfrac{m}{m+1}\\mathbf a+\\dfrac{3}{4(m+1)}\\mathbf b$."
+        },
+        {
+          "label": "比系数解 t 与 m",
+          "labelEn": "Solve for t and m",
+          "text": "两式相等，比 $\\mathbf a$、$\\mathbf b$ 的系数：<br>(1) $\\dfrac{2t}{3(t+1)}=\\dfrac{m}{m+1}$；<br>(2) $\\dfrac{1}{t+1}=\\dfrac{3}{4(m+1)}$，即 $4m+4=3t+3$，$4m=3t-1$。<br>由 (2) 得 $m=\\dfrac{3t-1}{4}$，代入 (1) 并化简得 $t=1$，于是 $m=\\dfrac12$。<br>所以 $\\vec{OE}=\\dfrac13\\mathbf a+\\dfrac12\\mathbf b$。",
+          "textEn": "Equate the two forms coefficient by coefficient:<br>(1) $\\dfrac{2t}{3(t+1)}=\\dfrac{m}{m+1}$;<br>(2) $\\dfrac{1}{t+1}=\\dfrac{3}{4(m+1)}$, i.e. $4m+4=3t+3$, $4m=3t-1$.<br>From (2), $m=\\dfrac{3t-1}{4}$; substituting into (1) gives $t=1$, hence $m=\\dfrac12$.<br>Therefore $\\vec{OE}=\\dfrac13\\mathbf a+\\dfrac12\\mathbf b$."
+        },
+        {
+          "label": "求 BE 与 AE",
+          "labelEn": "BE and AE",
+          "text": "$\\vec{BE}=\\vec{BO}+\\vec{OE}=-\\mathbf b+\\dfrac13\\mathbf a+\\dfrac12\\mathbf b=\\dfrac13\\mathbf a-\\dfrac12\\mathbf b$；<br>$\\vec{AE}=\\vec{AO}+\\vec{OE}=-\\mathbf a+\\dfrac13\\mathbf a+\\dfrac12\\mathbf b=-\\dfrac23\\mathbf a+\\dfrac12\\mathbf b$。",
+          "textEn": "$\\vec{BE}=\\vec{BO}+\\vec{OE}=-\\mathbf b+\\dfrac13\\mathbf a+\\dfrac12\\mathbf b=\\dfrac13\\mathbf a-\\dfrac12\\mathbf b$;<br>$\\vec{AE}=\\vec{AO}+\\vec{OE}=-\\mathbf a+\\dfrac13\\mathbf a+\\dfrac12\\mathbf b=-\\dfrac23\\mathbf a+\\dfrac12\\mathbf b$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "用梅涅劳斯定理更快。把 $BC$ 看成截 $\\triangle OAD$ 的直线，三边上的比是 $\\dfrac{OB}{BD}=\\dfrac41$、$\\dfrac{DE}{EA}=\\dfrac{m}{1}$、$\\dfrac{AC}{CO}=\\dfrac12$，相乘等于 1：<br>$\\dfrac41\\cdot\\dfrac{m}{1}\\cdot\\dfrac12=1 \\Rightarrow m=\\dfrac12$。<br>再由 $m=\\frac12$ 直接写 $\\vec{OE}=\\dfrac{m\\mathbf a+\\frac34\\mathbf b}{m+1}=\\dfrac13\\mathbf a+\\dfrac12\\mathbf b$，一步到位。剩下的 $\\vec{BE}$、$\\vec{AE}$ 照上式算。",
+          "textEn": "Menelaus is quicker: view $BC$ as a transversal cutting $\\triangle OAD$, with ratios $\\dfrac{OB}{BD}=\\dfrac41$, $\\dfrac{DE}{EA}=\\dfrac{m}{1}$ and $\\dfrac{AC}{CO}=\\dfrac12$ on the three sides, whose product is 1:<br>$\\dfrac41\\cdot\\dfrac{m}{1}\\cdot\\dfrac12=1 \\Rightarrow m=\\dfrac12$.<br>Then $\\vec{OE}=\\dfrac{m\\mathbf a+\\frac34\\mathbf b}{m+1}=\\dfrac13\\mathbf a+\\dfrac12\\mathbf b$ at once, and $\\vec{BE}$, $\\vec{AE}$ follow as above."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "题干只说「求 $\\vec{BE}$ 及 $\\vec{AE}$」，$E$ 的身份靠图定：它是 $BC$ 与 $AD$ 的交点（原稿在 $BE$ 段标 $t$、$EC$ 段标 $1$，正是这个比例）。若误读成 $DC$ 与 $AB$ 的交点，$\\vec{BE}$ 就不在 $BC$ 方向上了，与答案对不上。<br>结果可以自查：$\\vec{BE}=\\frac13\\mathbf a-\\frac12\\mathbf b=\\frac12\\left(\\frac23\\mathbf a-\\mathbf b\\right)=\\frac12\\vec{BC}$，确实落在 $BC$ 上并平分它；同法 $\\vec{AE}=\\frac23\\vec{AD}$。",
+          "textEn": "The question only says \"express $\\vec{BE}$ and $\\vec{AE}$\"; $E$ is identified from the figure as the meeting point of $BC$ and $AD$ (the notes mark $t$ on $BE$ and $1$ on $EC$, which is exactly this ratio). Reading it as the intersection of $DC$ and $AB$ puts $\\vec{BE}$ off the line $BC$ and disagrees with the answer.<br>A useful self-check: $\\vec{BE}=\\frac13\\mathbf a-\\frac12\\mathbf b=\\frac12\\left(\\frac23\\mathbf a-\\mathbf b\\right)=\\frac12\\vec{BC}$, so it lies on $BC$ and bisects it; similarly $\\vec{AE}=\\frac23\\vec{AD}$."
+        }
+      ]
+    },
+    {
+      "no": "22",
+      "date": "2026-08-26",
+      "page": 4,
+      "file": "2026-08-26-p04-22.webp",
+      "nq": "notes/q/ch17/2026-08-26-p04-22.webp",
+      "topicZh": "中线与中点·化到同一顶点",
+      "topicEn": "Median and midpoint",
+      "figs": [
+        {
+          "src": "notes/q/ch17/2026-08-26-p04-22.svg",
+          "alt": "三角形 ABC，D 是 BC 中点，E 是中线 AD 的中点，连 EB",
+          "caption": "三角形 $ABC$：$AD$ 是 $BC$ 上的中线，$E$ 是 $AD$ 的中点",
+          "captionEn": "Triangle $ABC$ with $AD$ the median to $BC$ and $E$ the midpoint of $AD$"
+        }
+      ],
+      "zh": "如图在三角形 $ABC$ 中，$AD$ 是 $BC$ 的中线，$E$ 为 $AD$ 的中点，证明 $\\vec{EB}=\\dfrac34\\vec{AB}-\\dfrac14\\vec{AC}$。",
+      "en": "In triangle $ABC$, $AD$ is the median to $BC$ and $E$ is the midpoint of $AD$. Prove that $\\vec{EB}=\\dfrac34\\vec{AB}-\\dfrac14\\vec{AC}$.",
+      "hint": "把 $D$、$E$ 都写成 $B$、$C$ 的中点式：$\\vec{AD}=\\frac12(\\vec{AB}+\\vec{AC})$，再折半得 $\\vec{AE}$。最后从 $\\vec{AB}$ 里减掉 $\\vec{AE}$，$B$、$C$ 的系数自然配成 $\\frac34$ 与 $-\\frac14$。",
+      "hintEn": "Write $D$ and $E$ through midpoints: $\\vec{AD}=\\frac12(\\vec{AB}+\\vec{AC})$, then halve it for $\\vec{AE}$. Subtracting $\\vec{AE}$ from $\\vec{AB}$ leaves the coefficients $\\frac34$ and $-\\frac14$.",
+      "sol": [
+        {
+          "label": "中线",
+          "labelEn": "The median",
+          "text": "$D$ 是 $BC$ 中点，故 $\\vec{AD}=\\dfrac12\\left(\\vec{AB}+\\vec{AC}\\right)$。",
+          "textEn": "$D$ is the midpoint of $BC$, so $\\vec{AD}=\\dfrac12\\left(\\vec{AB}+\\vec{AC}\\right)$."
+        },
+        {
+          "label": "再取中点",
+          "labelEn": "Half again",
+          "text": "$E$ 是 $AD$ 中点：$\\vec{AE}=\\dfrac12\\vec{AD}=\\dfrac14\\left(\\vec{AB}+\\vec{AC}\\right)$。",
+          "textEn": "$E$ is the midpoint of $AD$: $\\vec{AE}=\\dfrac12\\vec{AD}=\\dfrac14\\left(\\vec{AB}+\\vec{AC}\\right)$."
+        },
+        {
+          "label": "相减得出",
+          "labelEn": "Subtract",
+          "text": "$\\vec{EB}=\\vec{AB}-\\vec{AE}=\\vec{AB}-\\dfrac14\\vec{AB}-\\dfrac14\\vec{AC}=\\dfrac34\\vec{AB}-\\dfrac14\\vec{AC}$，得证。",
+          "textEn": "$\\vec{EB}=\\vec{AB}-\\vec{AE}=\\vec{AB}-\\dfrac14\\vec{AB}-\\dfrac14\\vec{AC}=\\dfrac34\\vec{AB}-\\dfrac14\\vec{AC}$, as required."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "老师原稿走的是 $\\vec{EB}=\\vec{ED}+\\vec{DB}$：<br>$\\vec{ED}=\\vec{AD}-\\vec{AE}=\\dfrac14\\left(\\vec{AB}+\\vec{AC}\\right)$（$E$ 在 $AD$ 中点，$ED$ 与 $AE$ 同向等长，不要写成负号）；<br>$\\vec{DB}=\\dfrac12\\vec{CB}=\\dfrac12\\left(\\vec{AB}-\\vec{AC}\\right)$。<br>相加：$\\dfrac14\\vec{AB}+\\dfrac14\\vec{AC}+\\dfrac12\\vec{AB}-\\dfrac12\\vec{AC}=\\dfrac34\\vec{AB}-\\dfrac14\\vec{AC}$，同样得证。",
+          "textEn": "The teacher's page goes $\\vec{EB}=\\vec{ED}+\\vec{DB}$:<br>$\\vec{ED}=\\vec{AD}-\\vec{AE}=\\dfrac14\\left(\\vec{AB}+\\vec{AC}\\right)$ (with $E$ the midpoint of $AD$, $ED$ equals $AE$ in the same direction — no minus sign);<br>$\\vec{DB}=\\dfrac12\\vec{CB}=\\dfrac12\\left(\\vec{AB}-\\vec{AC}\\right)$.<br>Adding: $\\dfrac14\\vec{AB}+\\dfrac14\\vec{AC}+\\dfrac12\\vec{AB}-\\dfrac12\\vec{AC}=\\dfrac34\\vec{AB}-\\dfrac14\\vec{AC}$, the same result."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "这类「中线 + 中点」题一律先把所有点化到同一个顶点（这里取 $A$），化完就只剩机械的加减。$\\vec{EB}$ 而不是 $\\vec{BE}$ 要注意方向：$\\vec{EB}=\\vec{AB}-\\vec{AE}$，若写成 $\\vec{AE}-\\vec{AB}$ 则整式变号。<br>另一种自查：取 $A(0,0)$、$B(4,0)$、$C(0,2)$，则 $D(2,1)$、$E(1,0.5)$，$\\vec{EB}=(3,-0.5)$，而 $\\frac34\\vec{AB}-\\frac14\\vec{AC}=\\frac34(4,0)-\\frac14(0,2)=(3,-0.5)$，一致。",
+          "textEn": "For any median-plus-midpoint question, first bring every point to one vertex (here $A$); what is left is arithmetic. Mind the direction in $\\vec{EB}$: it equals $\\vec{AB}-\\vec{AE}$, and writing $\\vec{AE}-\\vec{AB}$ flips every sign.<br>Another check: take $A(0,0)$, $B(4,0)$, $C(0,2)$, so $D(2,1)$, $E(1,0.5)$ and $\\vec{EB}=(3,-0.5)$, while $\\frac34\\vec{AB}-\\frac14\\vec{AC}=\\frac34(4,0)-\\frac14(0,2)=(3,-0.5)$ — identical."
+        }
+      ]
     }
   ]
 }
