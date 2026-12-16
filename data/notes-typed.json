@@ -21177,6 +21177,314 @@
           "textEn": "Check: at $\\theta=150^\\circ$, $\\sqrt3\\left(-\\frac{\\sqrt3}{2}\\right)+\\frac12=-1$ ✓; at $\\theta=270^\\circ$, $\\sqrt3\\cdot0+(-1)=-1$ ✓. Step 4 needs the true range of $\\theta-30^\\circ$ before listing angles, otherwise spurious answers like $\\theta=390^\\circ$ creep in."
         }
       ]
+    },
+    {
+      "no": "19",
+      "date": "2025-07-30",
+      "page": 4,
+      "file": "2025-07-30-p04-19.webp",
+      "nq": "notes/q/ch11/2025-07-30-p04-19.webp",
+      "topicZh": "诱导公式的正误判断（选择题）",
+      "topicEn": "Testing reduction formulae (MCQ)",
+      "zh": "下列哪一项正确？<br>I. $\\tan\\left(-\\frac{23\\pi}{4}\\right)=\\tan\\frac{\\pi}{4}$<br>II. $\\sec\\left(\\frac{7\\pi}{2}-\\alpha\\right)=-\\operatorname{cosec}\\alpha$<br>III. $\\cot\\left(\\frac{\\pi}{2}-\\alpha\\right)=-\\tan\\alpha$",
+      "en": "Which of the following is correct?<br>I. $\\tan\\left(-\\frac{23\\pi}{4}\\right)=\\tan\\frac{\\pi}{4}$<br>II. $\\sec\\left(\\frac{7\\pi}{2}-\\alpha\\right)=-\\operatorname{cosec}\\alpha$<br>III. $\\cot\\left(\\frac{\\pi}{2}-\\alpha\\right)=-\\tan\\alpha$",
+      "hint": "口诀「奇变偶不变，符号看象限」：先看角写成 $\\dfrac{k\\pi}{2}\\pm\\alpha$ 时 $k$ 是奇数还是偶数——奇数则函数名换成余函数，偶数则不变；再把 $\\alpha$ 当锐角，看原角落在哪个象限，由**原函数**在该象限的正负定符号。三式逐个验。",
+      "hintEn": "Rule of thumb: write the angle as $\\dfrac{k\\pi}{2}\\pm\\alpha$. If $k$ is odd the function changes to its co-function, if even it stays; then treat $\\alpha$ as acute, see which quadrant the original angle lies in, and take the sign of the **original** function there. Check the three statements one by one.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "I：$-\\dfrac{23\\pi}{4}+6\\pi=\\dfrac{\\pi}{4}$，$\\tan$ 的周期是 $\\pi$，所以 $\\tan\\left(-\\dfrac{23\\pi}{4}\\right)=\\tan\\dfrac{\\pi}{4}$，I 正确。",
+          "textEn": "I: $-\\dfrac{23\\pi}{4}+6\\pi=\\dfrac{\\pi}{4}$, and $\\tan$ has period $\\pi$, so $\\tan\\left(-\\dfrac{23\\pi}{4}\\right)=\\tan\\dfrac{\\pi}{4}$; I is correct."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "II：$\\dfrac{7\\pi}{2}-\\alpha=\\dfrac{3\\pi}{2}-\\alpha+2\\pi$，$\\dfrac{3\\pi}{2}$ 是 $\\dfrac{\\pi}{2}$ 的**奇**数倍，函数名要变成余函数（$\\cos\\to\\sin$）。",
+          "textEn": "II: $\\dfrac{7\\pi}{2}-\\alpha=\\dfrac{3\\pi}{2}-\\alpha+2\\pi$; $\\dfrac{3\\pi}{2}$ is an **odd** multiple of $\\dfrac{\\pi}{2}$, so $\\cos$ changes to $\\sin$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "取 $\\alpha$ 为锐角，则 $\\dfrac{3\\pi}{2}-\\alpha$ 落在第三象限，$\\cos$ 在该象限为负：$\\cos\\left(\\dfrac{3\\pi}{2}-\\alpha\\right)=-\\sin\\alpha$。",
+          "textEn": "With $\\alpha$ acute, $\\dfrac{3\\pi}{2}-\\alpha$ lies in the third quadrant where $\\cos$ is negative: $\\cos\\left(\\dfrac{3\\pi}{2}-\\alpha\\right)=-\\sin\\alpha$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "于是 $\\sec\\left(\\dfrac{7\\pi}{2}-\\alpha\\right)=\\dfrac{1}{-\\sin\\alpha}=-\\operatorname{cosec}\\alpha$，II 正确。",
+          "textEn": "Hence $\\sec\\left(\\dfrac{7\\pi}{2}-\\alpha\\right)=\\dfrac{1}{-\\sin\\alpha}=-\\operatorname{cosec}\\alpha$; II is correct."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "III：$\\cot\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=\\tan\\alpha$，题给的是 $-\\tan\\alpha$，III 错误。",
+          "textEn": "III: $\\cot\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=\\tan\\alpha$, but the statement has $-\\tan\\alpha$; III is wrong."
+        },
+        {
+          "label": "6",
+          "labelEn": "6",
+          "text": "只有 I、II 正确，选 **A**。",
+          "textEn": "Only I and II are correct, so the answer is **A**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "取特殊值直接判 III：令 $\\alpha=\\dfrac{\\pi}{4}$，左边 $\\cot\\dfrac{\\pi}{4}=1$，右边 $-\\tan\\dfrac{\\pi}{4}=-1$，两边不等，III 必错（一个反例就够）。再用 $\\alpha=\\dfrac{\\pi}{6}$ 验 II：左边 $\\sec\\left(\\dfrac{7\\pi}{2}-\\dfrac{\\pi}{6}\\right)=\\sec\\dfrac{10\\pi}{3}=\\sec\\dfrac{4\\pi}{3}=-2$，右边 $-\\operatorname{cosec}\\dfrac{\\pi}{6}=-2$，II 成立。I 只要把角加 $6\\pi$ 就回到 $\\dfrac{\\pi}{4}$。故选 A。",
+          "textEn": "Test III with a special value: take $\\alpha=\\dfrac{\\pi}{4}$; the left side is $\\cot\\dfrac{\\pi}{4}=1$ while the right side is $-\\tan\\dfrac{\\pi}{4}=-1$ — one counterexample kills III. Test II with $\\alpha=\\dfrac{\\pi}{6}$: left $=\\sec\\left(\\dfrac{7\\pi}{2}-\\dfrac{\\pi}{6}\\right)=\\sec\\dfrac{10\\pi}{3}=\\sec\\dfrac{4\\pi}{3}=-2$, right $=-\\operatorname{cosec}\\dfrac{\\pi}{6}=-2$, so II holds. For I just add $6\\pi$. Answer A."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "III 的正确形式是 $\\cot\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=\\tan\\alpha$，原卷写作 $-\\tan\\alpha$ 是本题故意设的错项，不是老师笔误。II 的陷阱在 $\\dfrac{7\\pi}{2}$：它是 $\\dfrac{\\pi}{2}$ 的 **7 倍（奇数倍）**，函数名必须由 $\\sec$ 换成 $\\operatorname{cosec}$；原卷在题旁写了「奇变偶不变、正负看象限」的口诀，演算全程沿用。",
+          "textEn": "The correct identity is $\\cot\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=\\tan\\alpha$; the printed $-\\tan\\alpha$ is the deliberately wrong option of this question, not a slip by the teacher. The trap in II is $\\dfrac{7\\pi}{2}$, an **odd** multiple of $\\dfrac{\\pi}{2}$, so $\\sec$ must become $\\operatorname{cosec}$; the teacher wrote the rule \"odd changes the name, even keeps it; the sign follows the quadrant\" beside the question and used it throughout."
+        }
+      ],
+      "opts": [
+        "I, II",
+        "I, III",
+        "II, III",
+        "I, II, III"
+      ],
+      "ans": "A"
+    },
+    {
+      "no": "20",
+      "date": "2025-07-30",
+      "page": 4,
+      "file": "2025-07-30-p04-20.webp",
+      "nq": "notes/q/ch11/2025-07-30-p04-20.webp",
+      "topicZh": "由正切值与余弦符号求三角分式的值（选择题）",
+      "topicEn": "Value of a trigonometric fraction from tan and the sign of cos (MCQ)",
+      "zh": "已知 $4\\tan\\theta=-3$ 且 $\\cos\\theta>0$，求 $\\dfrac{5\\sin\\theta+4\\sec\\theta}{3\\cot\\theta+10\\cos\\theta}$ 的值。",
+      "en": "Given that $4\\tan\\theta=-3$ and $\\cos\\theta>0$, find the value of $\\dfrac{5\\sin\\theta+4\\sec\\theta}{3\\cot\\theta+10\\cos\\theta}$.",
+      "hint": "$\\tan\\theta$ 已知、$\\cos\\theta$ 的符号已知，象限就定了：$\\tan\\theta<0$ 且 $\\cos\\theta>0$ 只能落在第四象限，于是 $\\sin\\theta<0$。取 $3$-$4$-$5$ 直角三角形配符号，把 $\\sin$、$\\cos$、$\\sec$、$\\cot$ 四个值都写出来再代入。",
+      "hintEn": "The value of $\\tan\\theta$ and the sign of $\\cos\\theta$ together fix the quadrant: $\\tan\\theta<0$ with $\\cos\\theta>0$ forces the fourth quadrant, hence $\\sin\\theta<0$. Use a $3$-$4$-$5$ triangle with the correct signs, write down $\\sin$, $\\cos$, $\\sec$ and $\\cot$, then substitute.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "由 $4\\tan\\theta=-3$ 得 $\\tan\\theta=-\\dfrac34$，即 $\\dfrac{\\sin\\theta}{\\cos\\theta}<0$；又 $\\cos\\theta>0$，故 $\\sin\\theta<0$，$\\theta$ 在第四象限。",
+          "textEn": "From $4\\tan\\theta=-3$ we get $\\tan\\theta=-\\dfrac34$, so $\\dfrac{\\sin\\theta}{\\cos\\theta}<0$; with $\\cos\\theta>0$ this gives $\\sin\\theta<0$, i.e. $\\theta$ is in the fourth quadrant."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "取对边 $3$、邻边 $4$、斜边 $5$ 的直角三角形，配第四象限的符号：$\\sin\\theta=-\\dfrac35$，$\\cos\\theta=\\dfrac45$。",
+          "textEn": "Taking the $3$-$4$-$5$ right triangle with fourth-quadrant signs: $\\sin\\theta=-\\dfrac35$, $\\cos\\theta=\\dfrac45$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$\\sec\\theta=\\dfrac{1}{\\cos\\theta}=\\dfrac54$，$\\cot\\theta=\\dfrac{1}{\\tan\\theta}=-\\dfrac43$。",
+          "textEn": "$\\sec\\theta=\\dfrac{1}{\\cos\\theta}=\\dfrac54$ and $\\cot\\theta=\\dfrac{1}{\\tan\\theta}=-\\dfrac43$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "分子 $=5\\left(-\\dfrac35\\right)+4\\cdot\\dfrac54=-3+5=2$；分母 $=3\\left(-\\dfrac43\\right)+10\\cdot\\dfrac45=-4+8=4$。",
+          "textEn": "Numerator $=5\\left(-\\dfrac35\\right)+4\\cdot\\dfrac54=-3+5=2$; denominator $=3\\left(-\\dfrac43\\right)+10\\cdot\\dfrac45=-4+8=4$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "原式 $=\\dfrac{2}{4}=\\dfrac12$，选 **D**。",
+          "textEn": "The expression equals $\\dfrac{2}{4}=\\dfrac12$, answer **D**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "分子分母同除 $\\cos\\theta$，把整式化到 $\\tan\\theta$ 与 $\\sin\\theta$ 上：分子 $\\to 5\\tan\\theta+4\\sec^{2}\\theta$，分母 $\\to \\dfrac{3}{\\sin\\theta}+10$。代入 $\\tan\\theta=-\\dfrac34$、$\\sec^{2}\\theta=1+\\dfrac{9}{16}=\\dfrac{25}{16}$、$\\sin\\theta=-\\dfrac35$：$\\dfrac{5\\left(-\\frac34\\right)+4\\cdot\\frac{25}{16}}{-5+10}=\\dfrac{-\\frac{15}{4}+\\frac{25}{4}}{5}=\\dfrac{\\frac52}{5}=\\dfrac12$。这条路不用逐个写 $\\cos$、$\\cot$，适合考试赶时间。",
+          "textEn": "Divide numerator and denominator by $\\cos\\theta$ to reach $\\tan\\theta$ and $\\sin\\theta$ only: numerator $\\to 5\\tan\\theta+4\\sec^{2}\\theta$, denominator $\\to \\dfrac{3}{\\sin\\theta}+10$. Substituting $\\tan\\theta=-\\dfrac34$, $\\sec^{2}\\theta=1+\\dfrac{9}{16}=\\dfrac{25}{16}$ and $\\sin\\theta=-\\dfrac35$: $\\dfrac{5\\left(-\\frac34\\right)+4\\cdot\\frac{25}{16}}{-5+10}=\\dfrac{-\\frac{15}{4}+\\frac{25}{4}}{5}=\\dfrac{\\frac52}{5}=\\dfrac12$. This route avoids listing $\\cos$ and $\\cot$ and saves time in an exam."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷演算直接写 $\\dfrac{-3+5}{-4+8}=\\dfrac12$，中间 $\\sec\\theta=\\dfrac54$、$\\cot\\theta=-\\dfrac43$ 的代入被省掉了，本站补出第 3 步。注意 $\\cot\\theta$ 与 $\\tan\\theta$ 同号（都是负），漏负号会把分母算成 $8$、答案变成 $\\dfrac14$。",
+          "textEn": "The teacher's working jumps straight to $\\dfrac{-3+5}{-4+8}=\\dfrac12$, skipping the substitutions $\\sec\\theta=\\dfrac54$ and $\\cot\\theta=-\\dfrac43$; step 3 supplies them. Note $\\cot\\theta$ has the same sign as $\\tan\\theta$ (both negative) — dropping that sign makes the denominator $8$ and the answer $\\dfrac14$."
+        }
+      ],
+      "opts": [
+        "$-2$",
+        "$-\\dfrac{1}{2}$",
+        "$2$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "ans": "D"
+    },
+    {
+      "no": "21",
+      "date": "2025-07-30",
+      "page": 5,
+      "file": "2025-07-30-p05-21.webp",
+      "nq": "notes/q/ch11/2025-07-30-p05-21.webp",
+      "topicZh": "用诱导公式化简三角分式（选择题）",
+      "topicEn": "Simplifying a trigonometric fraction with reduction formulae (MCQ)",
+      "zh": "化简 $\\dfrac{\\cot(-\\pi-\\alpha)\\sin(\\pi+\\alpha)}{\\cos(-\\alpha)\\tan(2\\pi+\\alpha)}$。",
+      "en": "Simplify $\\dfrac{\\cot(-\\pi-\\alpha)\\sin(\\pi+\\alpha)}{\\cos(-\\alpha)\\tan(2\\pi+\\alpha)}$.",
+      "hint": "四个角分开处理：$\\cot$ 与 $\\tan$ 的周期是 $\\pi$，$\\sin$ 与 $\\cos$ 的周期是 $2\\pi$；负号提出去以后一律用「把 $\\alpha$ 当锐角、看象限定符号」。化简到最后只剩 $\\sin$、$\\cos$ 就能约分。",
+      "hintEn": "Treat the four angles separately: $\\cot$ and $\\tan$ have period $\\pi$, $\\sin$ and $\\cos$ have period $2\\pi$; pull the minus sign out, then always take $\\alpha$ acute and read the sign from the quadrant. Everything reduces to $\\sin$ and $\\cos$, which then cancel.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$\\cot(-\\pi-\\alpha)=\\cot\\big(-(\\pi+\\alpha)\\big)=-\\cot(\\pi+\\alpha)=-\\cot\\alpha$（$\\cot$ 是奇函数，且以 $\\pi$ 为周期）。",
+          "textEn": "$\\cot(-\\pi-\\alpha)=\\cot\\big(-(\\pi+\\alpha)\\big)=-\\cot(\\pi+\\alpha)=-\\cot\\alpha$ ($\\cot$ is odd and has period $\\pi$)."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$\\sin(\\pi+\\alpha)=-\\sin\\alpha$；$\\cos(-\\alpha)=\\cos\\alpha$；$\\tan(2\\pi+\\alpha)=\\tan\\alpha$。",
+          "textEn": "$\\sin(\\pi+\\alpha)=-\\sin\\alpha$; $\\cos(-\\alpha)=\\cos\\alpha$; $\\tan(2\\pi+\\alpha)=\\tan\\alpha$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "分子 $=(-\\cot\\alpha)(-\\sin\\alpha)=\\cot\\alpha\\sin\\alpha=\\dfrac{\\cos\\alpha}{\\sin\\alpha}\\cdot\\sin\\alpha=\\cos\\alpha$。",
+          "textEn": "Numerator $=(-\\cot\\alpha)(-\\sin\\alpha)=\\cot\\alpha\\sin\\alpha=\\dfrac{\\cos\\alpha}{\\sin\\alpha}\\cdot\\sin\\alpha=\\cos\\alpha$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "分母 $=\\cos\\alpha\\tan\\alpha=\\cos\\alpha\\cdot\\dfrac{\\sin\\alpha}{\\cos\\alpha}=\\sin\\alpha$。",
+          "textEn": "Denominator $=\\cos\\alpha\\tan\\alpha=\\cos\\alpha\\cdot\\dfrac{\\sin\\alpha}{\\cos\\alpha}=\\sin\\alpha$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "原式 $=\\dfrac{\\cos\\alpha}{\\sin\\alpha}=\\cot\\alpha$，选 **D**。",
+          "textEn": "The expression equals $\\dfrac{\\cos\\alpha}{\\sin\\alpha}=\\cot\\alpha$, answer **D**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "整体换成 $\\sin$、$\\cos$ 直接约分，不背诱导公式的结论：$\\cos(-\\pi-\\alpha)=\\cos(\\pi+\\alpha)=-\\cos\\alpha$，$\\sin(-\\pi-\\alpha)=-\\sin(\\pi+\\alpha)=\\sin\\alpha$，所以 $\\cot(-\\pi-\\alpha)=\\dfrac{-\\cos\\alpha}{\\sin\\alpha}$；分子 $=\\dfrac{-\\cos\\alpha}{\\sin\\alpha}\\cdot(-\\sin\\alpha)=\\cos\\alpha$；分母 $=\\cos\\alpha\\cdot\\dfrac{\\sin\\alpha}{\\cos\\alpha}=\\sin\\alpha$，同样得 $\\cot\\alpha$。",
+          "textEn": "Convert everything to $\\sin$ and $\\cos$ and cancel, without quoting the formulae: $\\cos(-\\pi-\\alpha)=\\cos(\\pi+\\alpha)=-\\cos\\alpha$ and $\\sin(-\\pi-\\alpha)=-\\sin(\\pi+\\alpha)=\\sin\\alpha$, so $\\cot(-\\pi-\\alpha)=\\dfrac{-\\cos\\alpha}{\\sin\\alpha}$; the numerator is $\\dfrac{-\\cos\\alpha}{\\sin\\alpha}\\cdot(-\\sin\\alpha)=\\cos\\alpha$ and the denominator is $\\cos\\alpha\\cdot\\dfrac{\\sin\\alpha}{\\cos\\alpha}=\\sin\\alpha$, again giving $\\cot\\alpha$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷演算正确（分子 $=\\cos\\alpha$、分母 $=\\sin\\alpha$，得 $\\cot\\alpha$，并在 D 打勾）。易错处是 $\\cot(-\\pi-\\alpha)$：先提负号再对 $\\pi+\\alpha$ 用「$\\cot$ 周期 $\\pi$ 不变」，两次符号要连乘，只提一次负号会得到 $-\\cot\\alpha$ 并使整式变成 $-\\cot\\alpha$。",
+          "textEn": "The teacher's working is correct (numerator $=\\cos\\alpha$, denominator $=\\sin\\alpha$, giving $\\cot\\alpha$, with D ticked). The pitfall is $\\cot(-\\pi-\\alpha)$: factor out the minus first, then use that $\\cot$ has period $\\pi$ — the two signs multiply, and taking only one of them turns the whole expression into $-\\cot\\alpha$."
+        }
+      ],
+      "opts": [
+        "$-\\tan\\alpha$",
+        "$-\\cot\\alpha$",
+        "$\\tan\\alpha$",
+        "$\\cot\\alpha$"
+      ],
+      "ans": "D"
+    },
+    {
+      "no": "22",
+      "date": "2025-07-30",
+      "page": 5,
+      "file": "2025-07-30-p05-22.webp",
+      "nq": "notes/q/ch11/2025-07-30-p05-22.webp",
+      "topicZh": "第二象限角求 $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)$（选择题）",
+      "topicEn": "Finding $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)$ for a second-quadrant angle (MCQ)",
+      "zh": "已知 $\\theta$ 是第二象限角且 $\\cos\\theta=a$，用 $a$ 表示 $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)$。",
+      "en": "Given that $\\theta$ is an angle in the second quadrant and $\\cos\\theta=a$, find $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)$ in terms of $a$.",
+      "hint": "先把 $\\dfrac{5\\pi}{2}$ 拆成 $\\dfrac{\\pi}{2}+2\\pi$，用 $\\cos$ 的周期 $2\\pi$ 甩掉整数圈，剩下 $\\cos\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\sin\\theta$。再由「第二象限、$\\cos\\theta=a$」定 $\\sin\\theta$ 的正负。",
+      "hintEn": "Split $\\dfrac{5\\pi}{2}$ as $\\dfrac{\\pi}{2}+2\\pi$ and use the period $2\\pi$ of $\\cos$ to drop the full turns, leaving $\\cos\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\sin\\theta$. Then use \"second quadrant, $\\cos\\theta=a$\" to fix the sign of $\\sin\\theta$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$\\dfrac{5\\pi}{2}=\\dfrac{\\pi}{2}+2\\pi$，$\\cos$ 的周期是 $2\\pi$，所以 $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=\\cos\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\sin\\theta$。",
+          "textEn": "$\\dfrac{5\\pi}{2}=\\dfrac{\\pi}{2}+2\\pi$ and $\\cos$ has period $2\\pi$, so $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=\\cos\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\sin\\theta$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$\\theta$ 在第二象限，$\\sin\\theta>0$，故 $\\sin\\theta=\\sqrt{1-\\cos^{2}\\theta}=\\sqrt{1-a^{2}}$。",
+          "textEn": "$\\theta$ is in the second quadrant, so $\\sin\\theta>0$ and $\\sin\\theta=\\sqrt{1-\\cos^{2}\\theta}=\\sqrt{1-a^{2}}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "于是 $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=-\\sin\\theta=-\\sqrt{1-a^{2}}$，选 **B**。",
+          "textEn": "Hence $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=-\\sin\\theta=-\\sqrt{1-a^{2}}$, answer **B**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "在单位圆上看旋转：第二象限角对应的点是 $(a,\\ \\sqrt{1-a^{2}})$，加 $\\dfrac{5\\pi}{2}$ 等于加 $90°$（再多转一整圈），点 $(x,y)$ 逆时针转 $90°$ 后变成 $(-y,x)$，所以新点的横坐标是 $-\\sqrt{1-a^{2}}$，这正是 $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)$。不用记 $\\cos\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\sin\\theta$ 也能做。",
+          "textEn": "Read the rotation on the unit circle: the second-quadrant point is $(a,\\ \\sqrt{1-a^{2}})$; adding $\\dfrac{5\\pi}{2}$ means adding $90°$ (plus a full turn), and a point $(x,y)$ turned counter-clockwise by $90°$ moves to $(-y,x)$. The new abscissa is $-\\sqrt{1-a^{2}}$, which is exactly $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)$ — no need to recall $\\cos\\left(\\theta+\\dfrac{\\pi}{2}\\right)=-\\sin\\theta$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷选项 B 印刷处 $1$ 与 $a^{2}$ 之间的符号被墨迹覆盖、又被笔描过，按正确值取 $\\mathbf{-\\sqrt{1-a^{2}}}$。若该处真的印成 $1+a^{2}$，则四个选项无一正确（A 缺负号、C、D 不是这个量），属原卷印刷问题，本站按 $\\sqrt{1-a^{2}}$ 的负值呈现并在选项区如实写出。原卷演算 $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=-\\sin\\theta=-\\dfrac{\\sqrt{1-a^{2}}}{1}=-\\sqrt{1-a^{2}}$，并在 B 打勾，过程无误。",
+          "textEn": "In option B of the original paper the sign between $1$ and $a^{2}$ is covered by ink and has been traced over; the correct value is taken as $\\mathbf{-\\sqrt{1-a^{2}}}$. Had it really been printed as $1+a^{2}$, none of the four options would be right (A lacks the minus, C and D are different quantities), so this is a printing issue in the paper; the site presents the negative of $\\sqrt{1-a^{2}}$ and reproduces the option honestly. The teacher's working $\\cos\\left(\\theta+\\dfrac{5\\pi}{2}\\right)=-\\sin\\theta=-\\dfrac{\\sqrt{1-a^{2}}}{1}=-\\sqrt{1-a^{2}}$, with B ticked, is correct."
+        }
+      ],
+      "opts": [
+        "$\\sqrt{1-a^{2}}$",
+        "$-\\sqrt{1-a^{2}}$",
+        "$a$",
+        "$-a$"
+      ],
+      "ans": "B"
+    },
+    {
+      "no": "23",
+      "date": "2025-07-30",
+      "page": 5,
+      "file": "2025-07-30-p05-23.webp",
+      "nq": "notes/q/ch11/2025-07-30-p05-23.webp",
+      "topicZh": "锐角、已知 $\\sec\\theta=p$ 求 $\\cot(-\\theta)$（选择题）",
+      "topicEn": "Finding $\\cot(-\\theta)$ given $\\sec\\theta=p$ for an acute angle (MCQ)",
+      "zh": "已知 $\\theta$ 为锐角且 $\\sec\\theta=p$，用 $p$ 表示 $\\cot(-\\theta)$。",
+      "en": "Given that $\\theta$ is an acute angle and $\\sec\\theta=p$, express $\\cot(-\\theta)$ in terms of $p$.",
+      "hint": "先处理负号：$\\cot$ 是奇函数，$\\cot(-\\theta)=-\\cot\\theta$，所以只需用 $p$ 表示 $\\cot\\theta$。$\\sec\\theta=p$ 给出 $\\cos\\theta=\\dfrac1p$，画邻边 $1$、斜边 $p$ 的直角三角形求对边。",
+      "hintEn": "Handle the minus first: $\\cot$ is odd, so $\\cot(-\\theta)=-\\cot\\theta$ and only $\\cot\\theta$ must be expressed in $p$. From $\\sec\\theta=p$ we get $\\cos\\theta=\\dfrac1p$; draw a right triangle with adjacent side $1$ and hypotenuse $p$ to get the opposite side.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$\\cot$ 是奇函数：$\\cot(-\\theta)=-\\cot\\theta$。",
+          "textEn": "$\\cot$ is odd: $\\cot(-\\theta)=-\\cot\\theta$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$\\sec\\theta=p\\Rightarrow\\cos\\theta=\\dfrac{1}{p}$；$\\theta$ 为锐角，$\\sin\\theta=\\sqrt{1-\\dfrac{1}{p^{2}}}=\\dfrac{\\sqrt{p^{2}-1}}{p}$。",
+          "textEn": "$\\sec\\theta=p\\Rightarrow\\cos\\theta=\\dfrac{1}{p}$; as $\\theta$ is acute, $\\sin\\theta=\\sqrt{1-\\dfrac{1}{p^{2}}}=\\dfrac{\\sqrt{p^{2}-1}}{p}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}=\\dfrac{1/p}{\\sqrt{p^{2}-1}/p}=\\dfrac{1}{\\sqrt{p^{2}-1}}$。",
+          "textEn": "$\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}=\\dfrac{1/p}{\\sqrt{p^{2}-1}/p}=\\dfrac{1}{\\sqrt{p^{2}-1}}$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "故 $\\cot(-\\theta)=-\\dfrac{1}{\\sqrt{p^{2}-1}}$，选 **A**。",
+          "textEn": "Therefore $\\cot(-\\theta)=-\\dfrac{1}{\\sqrt{p^{2}-1}}$, answer **A**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "用 $\\tan$ 的平方关系跳过 $\\sin$、$\\cos$：$\\tan^{2}\\theta=\\sec^{2}\\theta-1=p^{2}-1$，$\\theta$ 锐角故 $\\tan\\theta=\\sqrt{p^{2}-1}$，于是 $\\cot\\theta=\\dfrac{1}{\\tan\\theta}=\\dfrac{1}{\\sqrt{p^{2}-1}}$，再由奇函数取负号，一步得 A。",
+          "textEn": "Use the tangent identity and skip $\\sin$ and $\\cos$: $\\tan^{2}\\theta=\\sec^{2}\\theta-1=p^{2}-1$, and $\\theta$ acute gives $\\tan\\theta=\\sqrt{p^{2}-1}$, so $\\cot\\theta=\\dfrac{1}{\\tan\\theta}=\\dfrac{1}{\\sqrt{p^{2}-1}}$; the oddness of $\\cot$ supplies the minus, giving A in one move."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "题设为锐角，所以 $\\sec\\theta=p>1$、$\\sqrt{p^{2}-1}$ 取正号；若只知 $\\sec\\theta=p$ 而不限定象限，$\\cot(-\\theta)$ 就有 $\\pm$ 两支，$\\sqrt{p^{2}-1}$ 前的符号要由象限决定。原卷演算写 $\\cot(-\\theta)=-\\cot\\theta=-\\dfrac{1}{\\sqrt{p^{2}-1}}$ 并在 A 打勾，过程无误。",
+          "textEn": "The angle is acute, so $\\sec\\theta=p>1$ and $\\sqrt{p^{2}-1}$ takes the positive root; with $\\sec\\theta=p$ alone and no quadrant given, $\\cot(-\\theta)$ would have two $\\pm$ branches decided by the quadrant. The teacher's line $\\cot(-\\theta)=-\\cot\\theta=-\\dfrac{1}{\\sqrt{p^{2}-1}}$, with A ticked, is correct."
+        }
+      ],
+      "opts": [
+        "$-\\dfrac{1}{\\sqrt{p^{2}-1}}$",
+        "$\\dfrac{1}{\\sqrt{p^{2}-1}}$",
+        "$-\\sqrt{p^{2}-1}$",
+        "$\\sqrt{p^{2}-1}$"
+      ],
+      "ans": "A"
     }
   ],
   "12": [
