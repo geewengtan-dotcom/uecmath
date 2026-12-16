@@ -36494,6 +36494,360 @@
           "textEn": "Everything hinges on $\\vec{BC}$: $\\vec{AB}$ and $\\vec{OC}$ are one pair of opposite sides (both $\\mathbf b-\\mathbf a$), while $\\vec{BC}$ and $\\vec{AO}$ are the other (both $-\\mathbf a$). Writing $\\vec{BY}=\\dfrac25(\\mathbf b-\\mathbf a)$ by mistake yields $-\\dfrac7{20}\\mathbf a+\\dfrac34\\mathbf b$ instead of the teacher's $-\\dfrac{23}{20}\\mathbf a+\\dfrac34\\mathbf b$ — the most common slip on this question."
         }
       ]
+    },
+    {
+      "no": "2b",
+      "date": "2026-09-09",
+      "page": 4,
+      "file": "2026-09-09-p04-2.webp",
+      "nq": "notes/q/ch17/2026-09-09-p04-2.webp",
+      "topicZh": "三点共线定系数·求两线段之比",
+      "topicEn": "Collinearity fixes a constant, then two ratios",
+      "figs": [
+        {
+          "src": "notes/q/ch17/2026-09-09-p04-2.svg",
+          "alt": "O、B、C 共线，M 是 AB 中点，P 是 CM 与 OA 的交点",
+          "caption": "$B$、$O$、$C$ 共线，$M$ 是 $AB$ 中点，$P=CM\\cap OA$",
+          "captionEn": "$B$, $O$, $C$ are collinear, $M$ is the midpoint of $AB$, and $P=CM\\cap OA$"
+        }
+      ],
+      "zh": "图中，$\\vec{OA}=\\mathbf a$，$\\vec{OB}=\\mathbf b$，$M$ 是线段 $AB$ 之中点，$BOC$ 为一直线，$\\vec{CA}=k(3\\mathbf a+4\\mathbf b)$，式中 $k$ 为常数。试以 $\\mathbf a$ 与 $\\mathbf b$ 表达下列向量：<br>(a) (i) $\\vec{OM}$；(ii) $\\vec{OC}$；(iii) $\\vec{MC}$，并求出 $k$ 之值。<br>(b) 若 $P$ 为线段 $CM$ 及 $OA$ 之交点，试分别求 $\\dfrac{MP}{PC}$ 及 $\\dfrac{OP}{PA}$ 之比。",
+      "en": "In the figure, $\\vec{OA}=\\mathbf a$, $\\vec{OB}=\\mathbf b$, $M$ is the midpoint of $AB$, $BOC$ is a straight line and $\\vec{CA}=k(3\\mathbf a+4\\mathbf b)$ with $k$ constant. Express the following in terms of $\\mathbf a$ and $\\mathbf b$:<br>(a) (i) $\\vec{OM}$; (ii) $\\vec{OC}$; (iii) $\\vec{MC}$, and find the value of $k$.<br>(b) If $P$ is the intersection of $CM$ and $OA$, find the ratios $\\dfrac{MP}{PC}$ and $\\dfrac{OP}{PA}$.",
+      "hint": "$B$、$O$、$C$ 共线是本题的钥匙：$\\vec{OC}$ 只能是 $\\mathbf b$ 的倍数，**没有 $\\mathbf a$ 分量**。把 $\\vec{CA}=\\vec{OA}-\\vec{OC}$ 与右式比系数，$\\mathbf a$ 的系数立刻逼出 $k$，$\\mathbf b$ 的系数再逼出 $\\vec{OC}$。",
+      "hintEn": "Collinearity of $B$, $O$, $C$ is the key: $\\vec{OC}$ must be a multiple of $\\mathbf b$ with **no $\\mathbf a$ component**. Compare $\\vec{CA}=\\vec{OA}-\\vec{OC}$ against the given right-hand side; the $\\mathbf a$ coefficient forces $k$, and the $\\mathbf b$ coefficient then gives $\\vec{OC}$.",
+      "sol": [
+        {
+          "label": "(a)(i)",
+          "labelEn": "(a)(i)",
+          "text": "$M$ 是 $AB$ 中点：$\\vec{OM}=\\dfrac12\\left(\\vec{OA}+\\vec{OB}\\right)=\\dfrac12(\\mathbf a+\\mathbf b)$。",
+          "textEn": "$M$ is the midpoint of $AB$: $\\vec{OM}=\\dfrac12\\left(\\vec{OA}+\\vec{OB}\\right)=\\dfrac12(\\mathbf a+\\mathbf b)$."
+        },
+        {
+          "label": "(a)(ii)",
+          "labelEn": "(a)(ii)",
+          "text": "设 $\\vec{OC}=t\\,\\mathbf b$（$BOC$ 共线，没有 $\\mathbf a$ 分量）。则 $\\vec{CA}=\\vec{OA}-\\vec{OC}=\\mathbf a-t\\,\\mathbf b$。<br>与 $\\vec{CA}=3k\\,\\mathbf a+4k\\,\\mathbf b$ 比系数：$3k=1$ 得 $k=\\dfrac13$；$4k=-t$ 得 $t=-\\dfrac43$。<br>所以 $\\vec{OC}=-\\dfrac43\\mathbf b$（$C$ 落在 $OB$ 的反向延长线上）。",
+          "textEn": "Write $\\vec{OC}=t\\,\\mathbf b$ (collinear, no $\\mathbf a$ component). Then $\\vec{CA}=\\vec{OA}-\\vec{OC}=\\mathbf a-t\\,\\mathbf b$.<br>Comparing with $\\vec{CA}=3k\\,\\mathbf a+4k\\,\\mathbf b$: $3k=1$ gives $k=\\dfrac13$, and $4k=-t$ gives $t=-\\dfrac43$.<br>So $\\vec{OC}=-\\dfrac43\\mathbf b$, i.e. $C$ lies on the extension of $OB$ beyond $O$."
+        },
+        {
+          "label": "(a)(iii)",
+          "labelEn": "(a)(iii)",
+          "text": "$\\vec{MC}=\\vec{OC}-\\vec{OM}=-\\dfrac43\\mathbf b-\\dfrac12(\\mathbf a+\\mathbf b)=-\\dfrac12\\mathbf a-\\dfrac{11}{6}\\mathbf b$。",
+          "textEn": "$\\vec{MC}=\\vec{OC}-\\vec{OM}=-\\dfrac43\\mathbf b-\\dfrac12(\\mathbf a+\\mathbf b)=-\\dfrac12\\mathbf a-\\dfrac{11}{6}\\mathbf b$."
+        },
+        {
+          "label": "(b) 定位 P",
+          "labelEn": "(b) Locate $P$",
+          "text": "$P$ 在 $OA$ 上，设 $\\vec{OP}=s\\,\\mathbf a$；$P$ 也在 $CM$ 上，设 $\\vec{CP}=u\\,\\vec{CM}$。<br>$\\vec{OP}=\\vec{OC}+u\\left(\\vec{OM}-\\vec{OC}\\right)=-\\dfrac43\\mathbf b+u\\left(\\dfrac12\\mathbf a+\\mathbf b+\\dfrac43\\mathbf b\\right)=\\dfrac{u}{2}\\mathbf a+\\left(-\\dfrac43+\\dfrac{11u}{6}\\right)\\mathbf b$。",
+          "textEn": "$P$ lies on $OA$, say $\\vec{OP}=s\\,\\mathbf a$, and also on $CM$, say $\\vec{CP}=u\\,\\vec{CM}$.<br>$\\vec{OP}=\\vec{OC}+u\\left(\\vec{OM}-\\vec{OC}\\right)=-\\dfrac43\\mathbf b+u\\left(\\dfrac12\\mathbf a+\\mathbf b+\\dfrac43\\mathbf b\\right)=\\dfrac{u}{2}\\mathbf a+\\left(-\\dfrac43+\\dfrac{11u}{6}\\right)\\mathbf b$."
+        },
+        {
+          "label": "(b) 求比",
+          "labelEn": "(b) The ratios",
+          "text": "$\\mathbf b$ 的系数必须为 $0$：$-\\dfrac43+\\dfrac{11u}{6}=0$，$u=\\dfrac{8}{11}$。<br>于是 $\\dfrac{CP}{CM}=\\dfrac{8}{11}$，$\\dfrac{MP}{PC}=\\dfrac{11-8}{8}=\\dfrac38$。<br>且 $\\vec{OP}=\\dfrac{u}{2}\\mathbf a=\\dfrac{4}{11}\\mathbf a$，故 $\\dfrac{OP}{OA}=\\dfrac{4}{11}$，$\\dfrac{OP}{PA}=\\dfrac{4}{11-4}=\\dfrac47$。",
+          "textEn": "The $\\mathbf b$ coefficient must vanish: $-\\dfrac43+\\dfrac{11u}{6}=0$, so $u=\\dfrac{8}{11}$.<br>Hence $\\dfrac{CP}{CM}=\\dfrac{8}{11}$ and $\\dfrac{MP}{PC}=\\dfrac{11-8}{8}=\\dfrac38$.<br>Also $\\vec{OP}=\\dfrac{u}{2}\\mathbf a=\\dfrac{4}{11}\\mathbf a$, so $\\dfrac{OP}{OA}=\\dfrac{4}{11}$ and $\\dfrac{OP}{PA}=\\dfrac{4}{11-4}=\\dfrac47$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(b) 也可以纯用比值：在 $\\triangle OAB$ 中把 $C$ 看成 $BO$ 延长线上的点，$BO:OC=3:4$（因 $\\vec{OC}=-\\frac43\\mathbf b$），$M$ 是 $AB$ 中点，直线 $CM$ 与 $OA$ 交于 $P$——这正是「一点在边上、一点在延长线上、第三点在中点」的标准构型，可直接用面积比 / 梅涅劳斯得 $\\frac{MP}{PC}=\\frac38$、$\\frac{OP}{PA}=\\frac47$，不必再解一次系数方程。",
+          "textEn": "(b) can also be done with ratios alone: in $\\triangle OAB$, $C$ lies on the extension of $BO$ with $BO:OC=3:4$ (since $\\vec{OC}=-\\frac43\\mathbf b$), $M$ is the midpoint of $AB$, and $CM$ meets $OA$ at $P$ — the standard “one point on a side, one on an extension, one a midpoint” configuration, which yields $\\frac{MP}{PC}=\\frac38$ and $\\frac{OP}{PA}=\\frac47$ by area ratios or Menelaus without solving the coefficient equations again."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "本题与同页的题 7 是同一类：都靠「同一向量两种写法 + 系数相等」。区别在题 7 的未知量是 $k$、$l$（两个位置参数），本题的未知量先是 $t$（$\\vec{OC}$ 的倍数）再是 $u$（$P$ 在 $CM$ 上的位置），但方法完全一样。<br>负号提醒：$k=\\frac13$ 是正的，可是 $\\vec{OC}=-\\frac43\\mathbf b$ 是负的——$\\mathbf a$ 的系数决出 $k$、$\\mathbf b$ 的系数决出 $t$，两者不要混。<br>验算：$\\vec{CA}=\\mathbf a+\\frac43\\mathbf b=\\frac13(3\\mathbf a+4\\mathbf b)$ ✓ 与题设吻合。",
+          "textEn": "This is the same species as question 7 on the same page: one vector written two ways, coefficients equated. There the unknowns were $k$, $l$ (two position parameters); here they are first $t$ (the multiple of $\\vec{OC}$) and then $u$ (where $P$ sits on $CM$) — the method is identical.<br>Mind the signs: $k=\\frac13$ is positive while $\\vec{OC}=-\\frac43\\mathbf b$ is negative; the $\\mathbf a$ coefficient decides $k$ and the $\\mathbf b$ coefficient decides $t$, so do not mix them.<br>Check: $\\vec{CA}=\\mathbf a+\\frac43\\mathbf b=\\frac13(3\\mathbf a+4\\mathbf b)$ ✓ matches the given form."
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "date": "2026-09-09",
+      "page": 4,
+      "file": "2026-09-09-p04-7.webp",
+      "nq": "notes/q/ch17/2026-09-09-p04-7.webp",
+      "topicZh": "两式表同一向量·平行四边形内两线交点",
+      "topicEn": "Same vector, two routes: cevians in a parallelogram",
+      "figs": [
+        {
+          "src": "notes/q/ch17/2026-09-09-p04-7.svg",
+          "alt": "平行四边形 OABC，D 在 OA 上使 OD:DA=3:1，E 在 OC 上使 OE:EC=1:2，CD 与 BE 交于 F",
+          "caption": "平行四边形 $OABC$：$OD:DA=3:1$、$OE:EC=1:2$，$CD$ 与 $BE$ 交于 $F$",
+          "captionEn": "Parallelogram $OABC$ with $OD:DA=3:1$, $OE:EC=1:2$; $CD$ and $BE$ meet at $F$"
+        }
+      ],
+      "zh": "右图中，$OABC$ 为一平行四边形。已知 $\\vec{OA}=\\mathbf a$、$\\vec{OC}=\\mathbf c$，$OD:DA=3:1$，$OE:EC=1:2$，直线 $CD$ 与 $BE$ 相交于点 $F$。若 $\\vec{CF}=k\\vec{CD}$、$\\vec{EF}=l\\vec{EB}$，用两种式子表示 $\\vec{OF}$，并据此求 $k$ 与 $l$ 的值。",
+      "en": "In the figure, $OABC$ is a parallelogram with $\\vec{OA}=\\mathbf a$ and $\\vec{OC}=\\mathbf c$; $OD:DA=3:1$, $OE:EC=1:2$, and lines $CD$ and $BE$ meet at $F$. Given $\\vec{CF}=k\\vec{CD}$ and $\\vec{EF}=l\\vec{EB}$, express $\\vec{OF}$ in two different ways and hence find $k$ and $l$.",
+      "hint": "题眼是「$\\vec{OF}$ 只有一种，写法有两种」：一条从 $C$ 走到 $F$，一条从 $E$ 走到 $F$。先各自把 $\\vec{OF}$ 写成 $\\mathbf a$、$\\mathbf c$ 的组合，再让两组系数分别相等——两条方程、两个未知数。",
+      "hintEn": "The key is that $\\vec{OF}$ is one vector with two routes: one leaving $C$ for $F$, one leaving $E$ for $F$. Write $\\vec{OF}$ in $\\mathbf a$ and $\\mathbf c$ along each route, then equate the two pairs of coefficients — two equations, two unknowns.",
+      "sol": [
+        {
+          "label": "路线一：走 CD",
+          "labelEn": "Route one: via $CD$",
+          "text": "$\\vec{CF}=k\\vec{CD}$，故 $\\vec{OF}=\\vec{OC}+k\\vec{CD}=\\mathbf c+k\\left(\\vec{OD}-\\vec{OC}\\right)$。<br>$\\vec{OD}=\\frac34\\vec{OA}=\\frac34\\mathbf a$，于是 $\\vec{OF}=\\mathbf c+k\\left(\\frac34\\mathbf a-\\mathbf c\\right)=\\dfrac34k\\,\\mathbf a+(1-k)\\,\\mathbf c$。",
+          "textEn": "$\\vec{CF}=k\\vec{CD}$, so $\\vec{OF}=\\vec{OC}+k\\vec{CD}=\\mathbf c+k\\left(\\vec{OD}-\\vec{OC}\\right)$.<br>Since $\\vec{OD}=\\frac34\\vec{OA}=\\frac34\\mathbf a$, $\\vec{OF}=\\mathbf c+k\\left(\\frac34\\mathbf a-\\mathbf c\\right)=\\dfrac34k\\,\\mathbf a+(1-k)\\,\\mathbf c$."
+        },
+        {
+          "label": "路线二：走 BE",
+          "labelEn": "Route two: via $BE$",
+          "text": "$\\vec{EF}=l\\vec{EB}$，$\\vec{EB}=\\vec{OB}-\\vec{OE}=(\\mathbf a+\\mathbf c)-\\frac13\\mathbf c=\\mathbf a+\\frac23\\mathbf c$。<br>故 $\\vec{OF}=\\vec{OE}+l\\vec{EB}=\\frac13\\mathbf c+l\\left(\\mathbf a+\\frac23\\mathbf c\\right)=l\\,\\mathbf a+\\dfrac{2l+1}{3}\\,\\mathbf c$。",
+          "textEn": "$\\vec{EF}=l\\vec{EB}$ with $\\vec{EB}=\\vec{OB}-\\vec{OE}=(\\mathbf a+\\mathbf c)-\\frac13\\mathbf c=\\mathbf a+\\frac23\\mathbf c$.<br>Hence $\\vec{OF}=\\vec{OE}+l\\vec{EB}=\\frac13\\mathbf c+l\\left(\\mathbf a+\\frac23\\mathbf c\\right)=l\\,\\mathbf a+\\dfrac{2l+1}{3}\\,\\mathbf c$."
+        },
+        {
+          "label": "连等",
+          "labelEn": "Equate",
+          "text": "两组系数相等：$\\dfrac34k=l$ ……①，$1-k=\\dfrac{2l+1}{3}$ ……②。",
+          "textEn": "Equating coefficients: $\\dfrac34k=l$ (1) and $1-k=\\dfrac{2l+1}{3}$ (2)."
+        },
+        {
+          "label": "解出",
+          "labelEn": "Solve",
+          "text": "把①代入②：$1-k=\\dfrac{2\\cdot\\frac34k+1}{3}=\\dfrac{k}{2}+\\dfrac13$，得 $1-\\dfrac13=\\dfrac{3k}{2}$，$k=\\dfrac49$；再回代 $l=\\dfrac34\\cdot\\dfrac49=\\dfrac13$。",
+          "textEn": "Substituting (1) into (2): $1-k=\\dfrac{2\\cdot\\frac34k+1}{3}=\\dfrac{k}{2}+\\dfrac13$, so $\\dfrac23=\\dfrac{3k}{2}$, $k=\\dfrac49$; then $l=\\dfrac34\\cdot\\dfrac49=\\dfrac13$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "用梅涅劳斯定理可以一个方程搞定：在 $\\triangle OAB$ 中，$D$ 在 $OA$、$E$ 在 $OB$ 上、$F$ 在 $AB$ 之外——把直线 $DEF$ 看成截线，$\\dfrac{OD}{DA}\\cdot\\dfrac{AE}{EB}\\cdot\\dfrac{BF}{FO}=1$。<br>已知 $OD:DA=3:1$；由 $OE:EC=1:2$ 与 $OC=AB$ 得 $OE:EB=1:2$（$E$ 把 $OB$ 分成 $1:2$），$AF:FB=3:1$ 之类的比一旦理清即可直接读出 $k=\\frac49$、$l=\\frac13$。不过此法要先把「$F$ 在 $CD$ 上、也在 $BE$ 上」翻译成哪三点共线，考场上一不小心就会套错三角形，所以老师选了「两式表同一向量」——慢一点但不会错。",
+          "textEn": "Menelaus settles it in one equation: in $\\triangle OAB$ treat line $DEF$ as the transversal and use $\\dfrac{OD}{DA}\\cdot\\dfrac{AE}{EB}\\cdot\\dfrac{BF}{FO}=1$. With $OD:DA=3:1$ and $OE:EB=1:2$ (from $OE:EC=1:2$ and $OC=AB$) the ratios can be turned into $k=\\frac49$, $l=\\frac13$. But you must first decide which three points are collinear for the right triangle, and one slip destroys the result — that is why the teacher chose the slower but safe “one vector, two routes”."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "「$\\vec{OF}$ 有两条路线」这类题的关键不在于算，而在于**两条路线都从同一个起点出发**：路线一从 $C$ 出发、路线二从 $E$ 出发，两条都落到 $F$，才可能相等。若一条从 $O$ 写、一条从 $C$ 写，比较系数就毫无意义。<br>自查：把 $k=\\frac49$ 代回，$\\vec{OF}=\\frac13\\mathbf a+\\frac59\\mathbf c$，两条路线给出同一个结果。",
+          "textEn": "The point of “two routes to $\\vec{OF}$” is not arithmetic but that **both routes start from the same origin**: one leaves $C$, one leaves $E$, and both end at $F$, so they must be equal. Comparing coefficients is meaningless if one is written from $O$ and the other from $C$.<br>Check: substituting $k=\\frac49$ gives $\\vec{OF}=\\frac13\\mathbf a+\\frac59\\mathbf c$ — both routes agree."
+        }
+      ]
+    }
+  ],
+  "18": [
+    {
+      "no": "1",
+      "date": "2026-09-09",
+      "page": 4,
+      "file": "2026-09-09-p04-1.webp",
+      "nq": "notes/q/ch18/2026-09-09-p04-1.webp",
+      "topicZh": "立方体·线面角三问（找垂足）",
+      "topicEn": "Cube: three line-plane angles",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-09-p04-1.svg",
+          "alt": "立方体 KLMN-PQRS，K 在 S 正上方，M 在 Q 正上方，连 KQ、QS",
+          "caption": "立方体 $KLMN$-$PQRS$：$K$ 在 $S$ 正上方，$M$ 在 $Q$ 正上方",
+          "captionEn": "Cube $KLMN$-$PQRS$ with $K$ directly above $S$ and $M$ directly above $Q$"
+        }
+      ],
+      "zh": "如图是一个立方体，边长是 $8.5$ cm，试求：<br>a) 直线 $KQ$ 与平面 $PQRS$ 所成的夹角；<br>b) 直线 $KQ$ 与平面 $PQML$ 所成的夹角；<br>c) 直线 $QS$ 与平面 $MNRQ$ 所成的夹角。",
+      "en": "As shown is a cube of side $8.5$ cm. Find<br>a) the angle between line $KQ$ and plane $PQRS$;<br>b) the angle between line $KQ$ and plane $PQML$;<br>c) the angle between line $QS$ and plane $MNRQ$.",
+      "hint": "线面角只有一件事要做对：**找垂足**。$K$ 在 $S$ 的正上方，所以 $KQ$ 在底面上的投影就是 $SQ$；同一道理，$KQ$ 在平面 $PQML$ 上的投影是 $QL$，$QS$ 在平面 $MNRQ$ 上的投影是 $QR$。垂足一找准，每题都变成一个直角三角形。",
+      "hintEn": "A line-plane angle needs only one thing done right: **locate the foot**. $K$ sits directly above $S$, so the projection of $KQ$ on the base is $SQ$; similarly $KQ$ projects to $QL$ on plane $PQML$, and $QS$ projects to $QR$ on plane $MNRQ$. Once the foot is right, each part is a right triangle.",
+      "sol": [
+        {
+          "label": "先算面对角线",
+          "labelEn": "Face diagonal first",
+          "text": "立方体各面都是边长 $8.5$ 的正方形，面对角线 $SQ=QL=\\sqrt{8.5^2+8.5^2}=\\sqrt{144.5}$。",
+          "textEn": "Every face is a square of side $8.5$, so the face diagonal is $SQ=QL=\\sqrt{8.5^2+8.5^2}=\\sqrt{144.5}$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$K$ 在 $S$ 正上方，$KS\\perp$ 平面 $PQRS$，故夹角为 $\\angle KQS$：<br>$\\tan\\angle KQS=\\dfrac{KS}{SQ}=\\dfrac{8.5}{\\sqrt{144.5}}\\approx0.7071$，$\\angle KQS=35.26^\\circ$。",
+          "textEn": "$K$ is directly above $S$, so $KS\\perp$ plane $PQRS$ and the angle is $\\angle KQS$:<br>$\\tan\\angle KQS=\\dfrac{KS}{SQ}=\\dfrac{8.5}{\\sqrt{144.5}}\\approx0.7071$, giving $\\angle KQS=35.26^\\circ$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$L$ 是 $K$ 在平面 $PQML$ 上的垂足（$KL\\perp PQML$），夹角为 $\\angle KQL$：<br>$\\tan\\angle KQL=\\dfrac{KL}{QL}=\\dfrac{8.5}{\\sqrt{144.5}}\\approx0.7071$，$\\angle KQL=35.26^\\circ$。",
+          "textEn": "$L$ is the foot of $K$ on plane $PQML$ (as $KL\\perp PQML$), so the angle is $\\angle KQL$:<br>$\\tan\\angle KQL=\\dfrac{KL}{QL}=\\dfrac{8.5}{\\sqrt{144.5}}\\approx0.7071$, giving $\\angle KQL=35.26^\\circ$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$S$ 在平面 $MNRQ$ 上的垂足是 $R$，夹角为 $\\angle SQR$：<br>$\\tan\\angle SQR=\\dfrac{SR}{QR}=\\dfrac{8.5}{8.5}=1$，$\\angle SQR=45^\\circ$。",
+          "textEn": "$S$ projects onto plane $MNRQ$ at $R$, so the angle is $\\angle SQR$:<br>$\\tan\\angle SQR=\\dfrac{SR}{QR}=\\dfrac{8.5}{8.5}=1$, giving $\\angle SQR=45^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "三问还能用一个统一说法：线面角 $=\\arcsin\\dfrac{\\text{端点到平面的距离}}{\\text{斜线段长}}$。<br>(a) 端点 $K$ 到平面 $PQRS$ 的距离 $8.5$、斜线 $KQ=8.5\\sqrt3$：$\\sin\\theta=\\frac{8.5}{8.5\\sqrt3}=\\frac{1}{\\sqrt3}$，$\\theta=35.26^\\circ$；<br>(b) 同一个 $K$、同一条 $KQ$，距离也是 $8.5$，答案自然相同；<br>(c) $S$ 到平面 $MNRQ$ 的距离 $8.5$、斜线 $QS=8.5\\sqrt2$：$\\sin\\theta=\\frac{1}{\\sqrt2}$，$\\theta=45^\\circ$。这套算法连直角三角形都不用画。",
+          "textEn": "All three parts also follow one formula: line-plane angle $=\\arcsin\\dfrac{\\text{distance from the endpoint to the plane}}{\\text{length of the oblique segment}}$.<br>(a) $K$ is $8.5$ from plane $PQRS$ and $KQ=8.5\\sqrt3$, so $\\sin\\theta=\\frac{1}{\\sqrt3}$ and $\\theta=35.26^\\circ$;<br>(b) same $K$, same $KQ$, same distance, so the same answer;<br>(c) $S$ is $8.5$ from plane $MNRQ$ and $QS=8.5\\sqrt2$, so $\\sin\\theta=\\frac{1}{\\sqrt2}$ and $\\theta=45^\\circ$. No right triangle needs to be drawn."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "(a)(b) 答案相同不是巧合：两问的「高」都是 $8.5$，斜线段 $KQ$ 也同一条，只是换了平面的位置。立方体里凡是「同一个端点 + 同一条斜线 + 不同平面」，都可以先用 $\\sin\\theta=\\frac{h}{KQ}$ 判大小，再决定要不要展开计算。<br>原稿同一页上半是上一章（平面向量）的题，本章题 1 从这里开始；$M$ 在本题三个小问里都没有参与计算，只是标注顶点。",
+          "textEn": "The identical answers in (a) and (b) are no accident: both use the same height $8.5$ and the same oblique $KQ$, only different planes. In a cube, whenever the endpoint and the oblique segment stay fixed, compare candidates with $\\sin\\theta=\\frac{h}{KQ}$ before doing any real work.<br>The upper half of the same page belongs to the previous chapter (plane vectors); question 1 of this chapter starts here, and $M$ plays no part in these three parts."
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "date": "2026-09-09",
+      "page": 5,
+      "file": "2026-09-09-p05-3.webp",
+      "nq": "notes/q/ch18/2026-09-09-p05-3.webp",
+      "topicZh": "直四棱锥·两线夹角与线面角",
+      "topicEn": "Right pyramid: angle between lines and with the base",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-09-p05-3.svg",
+          "alt": "直四棱锥 V-ABCD，底面矩形 AB=5、AD=6，高 8，E 为底面中心，M 为 CD 中点",
+          "caption": "直四棱锥 $V$-$ABCD$：底面 $AB=5$、$AD=6$，高 $8$，$E$ 为底面中心",
+          "captionEn": "Right pyramid $V$-$ABCD$ with base $AB=5$, $AD=6$, height $8$ and $E$ the centre of the base"
+        }
+      ],
+      "zh": "如图一高为 $8$ cm 的直四棱锥，其底是一矩形，$AB=5$ cm，$AD=6$ cm，$M$ 是 $CD$ 的中点，试求：<br>a) 直线 $VA$ 与直线 $VE$ 的夹角；<br>b) 直线 $VC$ 与平面 $ABCD$ 的夹角。",
+      "en": "As shown, $V$-$ABCD$ is a right pyramid of height $8$ cm with a rectangular base, $AB=5$ cm, $AD=6$ cm; $M$ is the midpoint of $CD$. Find<br>a) the angle between lines $VA$ and $VE$;<br>b) the angle between line $VC$ and plane $ABCD$.",
+      "hint": "「直四棱锥」三个字的信息量全在 $VE\\perp$ 底面：$E$ 是底面中心，所以 $VA$、$VC$ 与底面的关系都能塞进直角三角形 $AVE$、$CVE$ 里。先算底面对角线，剩下就是 $\\tan$ 的事。",
+      "hintEn": "Everything in “right pyramid” lives in $VE\\perp$ base: $E$ is the centre of the base, so both $VA$ and $VC$ fit into the right triangles $AVE$ and $CVE$. Get the base diagonal first; the rest is just tangent.",
+      "sol": [
+        {
+          "label": "底面",
+          "labelEn": "The base",
+          "text": "底面是 $5\\times6$ 的矩形，对角线 $AC=\\sqrt{5^2+6^2}=\\sqrt{61}$；$E$ 是对角线交点，故 $AE=CE=\\dfrac{\\sqrt{61}}{2}\\approx3.905$。",
+          "textEn": "The base is a $5\\times6$ rectangle, so $AC=\\sqrt{5^2+6^2}=\\sqrt{61}$; $E$ is the intersection of the diagonals, hence $AE=CE=\\dfrac{\\sqrt{61}}{2}\\approx3.905$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$VE\\perp$ 底面，$VE=8$，$\\triangle AVE$ 在 $E$ 处为直角：<br>$\\tan\\angle AVE=\\dfrac{AE}{VE}=\\dfrac{\\sqrt{61}/2}{8}\\approx0.4881$，$\\angle AVE=26.02^\\circ$。",
+          "textEn": "$VE\\perp$ base and $VE=8$, and $\\triangle AVE$ is right-angled at $E$:<br>$\\tan\\angle AVE=\\dfrac{AE}{VE}=\\dfrac{\\sqrt{61}/2}{8}\\approx0.4881$, so $\\angle AVE=26.02^\\circ$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$VC$ 在底面的投影是 $EC$，夹角为 $\\angle VCE$：<br>$\\tan\\angle VCE=\\dfrac{VE}{CE}=\\dfrac{8}{\\sqrt{61}/2}\\approx2.0488$，$\\angle VCE=63.98^\\circ$。",
+          "textEn": "$VC$ projects onto the base along $EC$, so the angle is $\\angle VCE$:<br>$\\tan\\angle VCE=\\dfrac{VE}{CE}=\\dfrac{8}{\\sqrt{61}/2}\\approx2.0488$, giving $\\angle VCE=63.98^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "两问互余，算一个就够了：$AE=CE$，所以 $\\triangle AVE\\cong\\triangle CVE$，$\\angle CVE=\\angle AVE=26.02^\\circ$，于是<br>$\\angle VCE=90^\\circ-26.02^\\circ=63.98^\\circ$。<br>考场上这样写能省一次 $\\tan$ 与一次查表，也更不容易抄错数。",
+          "textEn": "The two parts are complementary, so one is enough: $AE=CE$ gives $\\triangle AVE\\cong\\triangle CVE$, hence $\\angle CVE=\\angle AVE=26.02^\\circ$ and<br>$\\angle VCE=90^\\circ-26.02^\\circ=63.98^\\circ$.<br>This saves one tangent and one lookup, and is harder to miscopy."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "$M$ 是 $CD$ 中点这个条件在 a、b 两问里都没有用到——它是给后面的问题（如 $VM$ 与底面、平面 $VCD$ 的夹角）预留的。原稿把 $M$ 画出来并标了 $VE=8$，但计算只走 $A$、$C$ 两条棱。<br>数值关系可以自查：$\\angle AVE+\\angle VCE=90^\\circ$，$\\tan$ 值 $0.4881\\times2.0488\\approx1$。",
+          "textEn": "The condition that $M$ is the midpoint of $CD$ is unused in (a) and (b) — it is reserved for later parts (say, $VM$ with the base, or plane $VCD$). The scan draws $M$ and labels $VE=8$, but the working only uses the edges through $A$ and $C$.<br>Self-check on the numbers: $\\angle AVE+\\angle VCE=90^\\circ$ and $0.4881\\times2.0488\\approx1$."
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "date": "2026-09-09",
+      "page": 5,
+      "file": "2026-09-09-p05-4.webp",
+      "nq": "notes/q/ch18/2026-09-09-p05-4.webp",
+      "topicZh": "四棱锥·顶点在底面中点正上方",
+      "topicEn": "Pyramid with the apex above a base midpoint",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-09-p05-4.svg",
+          "alt": "四棱锥 V-EFGH，M 为 EF 中点，V 在 M 正上方，EH=12，GH=10，VM=6",
+          "caption": "$V$-$EFGH$：$M$ 为 $EF$ 中点，$V$ 在 $M$ 正上方，$EH=12$、$GH=10$、$VM=6$",
+          "captionEn": "$V$-$EFGH$ with $M$ the midpoint of $EF$, $V$ directly above $M$, $EH=12$, $GH=10$, $VM=6$"
+        }
+      ],
+      "zh": "如图 $VEFGH$ 是一四棱锥，$M$ 是 $EF$ 的中点，$V$ 在 $M$ 的正上方，$EH=12$ cm，$GH=10$ cm，$VM=6$ cm，试求：<br>a) $VG$ 与 $VM$ 的夹角；<br>b) $VG$ 与平面 $EFGH$ 的夹角。",
+      "en": "As shown, $VEFGH$ is a pyramid with $M$ the midpoint of $EF$ and $V$ directly above $M$; $EH=12$ cm, $GH=10$ cm, $VM=6$ cm. Find<br>a) the angle between $VG$ and $VM$;<br>b) the angle between $VG$ and plane $EFGH$.",
+      "hint": "底面是矩形，所以 $EF=GH=10$、$FG=EH=12$；$M$ 是 $EF$ 中点给出 $EM=EM=5$，于是 $MG$ 就是 $5$-$12$-$13$ 的斜边。$VM\\perp$ 底面之后，a、b 两问只是同一个直角三角形的两个锐角。",
+      "hintEn": "The base is a rectangle, so $EF=GH=10$ and $FG=EH=12$; $M$ being the midpoint of $EF$ gives $EM=MF=5$, which makes $MG$ the hypotenuse of a $5$-$12$-$13$ triangle. With $VM\\perp$ base, parts (a) and (b) are just the two acute angles of one right triangle.",
+      "sol": [
+        {
+          "label": "底面上算 MG",
+          "labelEn": "$MG$ in the base",
+          "text": "$EF=GH=10$，$M$ 为 $EF$ 中点故 $MF=5$，而 $FG=EH=12$ 且 $\\angle MFG=90^\\circ$：<br>$MG=\\sqrt{5^2+12^2}=13$。",
+          "textEn": "$EF=GH=10$ and $M$ is the midpoint of $EF$, so $MF=5$; with $FG=EH=12$ and $\\angle MFG=90^\\circ$,<br>$MG=\\sqrt{5^2+12^2}=13$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$VM\\perp$ 底面，$\\triangle VMG$ 在 $M$ 处为直角：<br>$\\tan\\angle GVM=\\dfrac{MG}{VM}=\\dfrac{13}{6}\\approx2.1667$，$\\angle GVM=65.22^\\circ$。",
+          "textEn": "$VM\\perp$ base, so $\\triangle VMG$ is right-angled at $M$:<br>$\\tan\\angle GVM=\\dfrac{MG}{VM}=\\dfrac{13}{6}\\approx2.1667$, giving $\\angle GVM=65.22^\\circ$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$VG$ 在底面的投影是 $MG$，夹角为 $\\angle VGM=90^\\circ-\\angle GVM=90^\\circ-65.22^\\circ=24.78^\\circ$。",
+          "textEn": "$VG$ projects onto the base along $MG$, so the angle is $\\angle VGM=90^\\circ-\\angle GVM=90^\\circ-65.22^\\circ=24.78^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(b) 不必借 (a)：直接 $\\tan\\angle VGM=\\dfrac{VM}{MG}=\\dfrac{6}{13}\\approx0.4615$，$\\angle VGM=24.78^\\circ$。<br>更省事的判法：$VM<MG$，所以线面角（对着 $VM$ 的那个）一定小于 $45^\\circ$，一眼就能排除把 $65.22^\\circ$ 当答案的写法。",
+          "textEn": "(b) needs no help from (a): directly $\\tan\\angle VGM=\\dfrac{VM}{MG}=\\dfrac{6}{13}\\approx0.4615$, so $\\angle VGM=24.78^\\circ$.<br>Even quicker: $VM<MG$, so the line-plane angle (the one facing $VM$) must be under $45^\\circ$ — enough to rule out $65.22^\\circ$ at a glance."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "$MG=13$ 是整数不是巧合：命题人就是按 $5$-$12$-$13$ 配的数据，老师直接写 $MG=\\sqrt{5^2+12^2}=13$、不开近似值，说明这题本意是「不查表也能算」。<br>本题的易错点是把 $M$ 到 $G$ 看成「$EG$ 的一半」：$E$、$G$ 是底面对角的两点，$M$ 在 $EF$ 上而不在 $EG$ 上，所以 $MG$ 必须走 $MF$ 与 $FG$ 两条边。",
+          "textEn": "$MG=13$ is exact because the question was built on $5$-$12$-$13$; the teacher writes $MG=\\sqrt{5^2+12^2}=13$ with no decimals, so the intent is to avoid tables.<br>The usual slip is treating $MG$ as half of $EG$: $E$ and $G$ are opposite corners, and $M$ lies on $EF$, not $EG$, so $MG$ must go through $MF$ and $FG$."
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "date": "2026-09-09",
+      "page": 6,
+      "file": "2026-09-09-p06-5.webp",
+      "files": [
+        "2026-09-09-p06-5.webp",
+        "2026-09-09-p05-5.webp"
+      ],
+      "nq": "notes/q/ch18/2026-09-09-p06-5.webp",
+      "topicZh": "斜线与平面垂直·三问连算",
+      "topicEn": "A segment perpendicular to a plane",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-09-p06-5.svg",
+          "alt": "直角三角形 ABC，C 为直角，CD 垂直平面 ABC，CE 垂直 AB",
+          "caption": "$\\triangle ABC$ 中 $\\angle C=90^\\circ$，$CD\\perp$ 平面 $ABC$，$CE\\perp AB$",
+          "captionEn": "Right triangle $ABC$ with $\\angle C=90^\\circ$, $CD\\perp$ plane $ABC$ and $CE\\perp AB$"
+        }
+      ],
+      "zh": "如图 $ABC$ 是直角三角形，$CD$ 垂直于平面 $ABC$，$CE\\perp AB$。若 $AC=15$ cm，$BC=20$ cm，$CD=9$ cm。求<br>a) $CE$ 的长；<br>b) $\\angle DEC$；<br>c) $AD$ 与平面 $ABC$ 的夹角。",
+      "en": "As shown, $ABC$ is a right triangle, $CD$ is perpendicular to plane $ABC$, and $CE\\perp AB$. Given $AC=15$ cm, $BC=20$ cm and $CD=9$ cm, find<br>a) the length of $CE$;<br>b) $\\angle DEC$;<br>c) the angle between $AD$ and plane $ABC$.",
+      "hint": "$CD\\perp$ 平面 $ABC$ 意味着 $CD$ 垂直于平面里每一条线——包括 $AB$ 与 $CE$，这是全题的关键。于是 (b) 在 $\\triangle DCE$ 里、(c) 在 $\\triangle DAC$ 里，(a) 用面积法一步得 $CE$。",
+      "hintEn": "$CD\\perp$ plane $ABC$ means $CD$ is perpendicular to every line in that plane — including $AB$ and $CE$, which is the whole key. Then (b) lives in $\\triangle DCE$ and (c) in $\\triangle DAC$, while (a) gives $CE$ in one step by areas.",
+      "sol": [
+        {
+          "label": "斜边",
+          "labelEn": "Hypotenuse",
+          "text": "$\\angle C=90^\\circ$，故 $AB=\\sqrt{15^2+20^2}=25$。",
+          "textEn": "$\\angle C=90^\\circ$, so $AB=\\sqrt{15^2+20^2}=25$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "用面积两种算法：$\\dfrac12(AB)(CE)=\\dfrac12(AC)(BC)$，即 $25\\,CE=15\\times20$，$CE=12$。",
+          "textEn": "Equate two expressions for the area: $\\dfrac12(AB)(CE)=\\dfrac12(AC)(BC)$, i.e. $25\\,CE=15\\times20$, so $CE=12$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$CD\\perp$ 平面 $ABC$ 且 $CE$ 在平面内，故 $CD\\perp CE$，$\\triangle DCE$ 在 $C$ 处为直角：<br>$\\tan\\angle DEC=\\dfrac{CD}{CE}=\\dfrac{9}{12}=0.75$，$\\angle DEC=36.87^\\circ$。",
+          "textEn": "$CD\\perp$ plane $ABC$ and $CE$ lies in it, so $CD\\perp CE$ and $\\triangle DCE$ is right-angled at $C$:<br>$\\tan\\angle DEC=\\dfrac{CD}{CE}=\\dfrac{9}{12}=0.75$, giving $\\angle DEC=36.87^\\circ$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$CD\\perp$ 平面 $ABC$，$D$ 的垂足正是 $C$，所以 $AD$ 的投影是 $AC$，夹角为 $\\angle DAC$：<br>$\\tan\\angle DAC=\\dfrac{CD}{AC}=\\dfrac{9}{15}=0.6$，$\\angle DAC=30.96^\\circ$。",
+          "textEn": "$CD\\perp$ plane $ABC$, so the foot of $D$ is exactly $C$ and $AD$ projects along $AC$; the angle is $\\angle DAC$:<br>$\\tan\\angle DAC=\\dfrac{CD}{AC}=\\dfrac{9}{15}=0.6$, giving $\\angle DAC=30.96^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "三问都可以用「三边比」直接报角，不必求 $\\tan$ 再查表：<br>(b) $CD:CE=9:12=3:4$，是 $3$-$4$-$5$ 的直角边比，故 $\\angle DEC=\\arctan\\frac34=36.87^\\circ$；<br>(c) $CD:AC=9:15=3:5$，$\\angle DAC=\\arctan\\frac35=30.96^\\circ$。<br>另法验 (a)：$CE=\\dfrac{AC\\cdot BC}{AB}$ 本身就是「直角三角形斜边上的高 $=\\frac{ab}{c}$」这个常用结论，记住它可以跳过面积法。",
+          "textEn": "All three parts report angles from side ratios without tables:<br>(b) $CD:CE=9:12=3:4$, a $3$-$4$-$5$ pair, so $\\angle DEC=\\arctan\\frac34=36.87^\\circ$;<br>(c) $CD:AC=9:15=3:5$, so $\\angle DAC=\\arctan\\frac35=30.96^\\circ$.<br>Another check for (a): $CE=\\dfrac{AC\\cdot BC}{AB}$ is just the standard altitude-on-hypotenuse formula $h=\\frac{ab}{c}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "(c) 最容易错成 $\\angle DAB$ 或 $\\angle DAC$ 的余角：线面角一定要「斜线 + 它在平面内的投影」，$D$ 的垂足一确定是 $C$，投影就只能是 $AC$，不可能走 $AB$。<br>这题的数据是配好的：$15$-$20$-$25$、$9$-$12$-$15$、$3$-$4$-$5$ 层层套在一起，凡是算出 $CE=12$ 之后两个角都落在常见勾股角（$36.87^\\circ$、$30.96^\\circ$），可以当作验算信号。",
+          "textEn": "(c) is often botched into $\\angle DAB$ or the complement of $\\angle DAC$: a line-plane angle must be “oblique segment + its projection”, and once the foot of $D$ is $C$ the projection can only be $AC$, never $AB$.<br>The data are built to fit: $15$-$20$-$25$, $9$-$12$-$15$ and $3$-$4$-$5$ nest together, so after $CE=12$ both angles land on familiar Pythagorean angles ($36.87^\\circ$, $30.96^\\circ$) — a built-in check."
+        }
+      ]
     }
   ]
 }
