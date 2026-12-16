@@ -36062,6 +36062,98 @@
           "textEn": "Everything hinges on $\\vec{BC}$: $\\vec{AB}$ and $\\vec{OC}$ are one pair of opposite sides (both $\\mathbf b-\\mathbf a$), while $\\vec{BC}$ and $\\vec{AO}$ are the other (both $-\\mathbf a$). Writing $\\vec{BY}=\\dfrac25(\\mathbf b-\\mathbf a)$ by mistake yields $-\\dfrac7{20}\\mathbf a+\\dfrac34\\mathbf b$ instead of the teacher's $-\\dfrac{23}{20}\\mathbf a+\\dfrac34\\mathbf b$ — the most common slip on this question."
         }
       ]
+    },
+    {
+      "no": "17",
+      "date": "2026-08-26",
+      "page": 2,
+      "file": "2026-08-26-p02-17.webp",
+      "nq": "notes/q/ch17/2026-08-26-p02-17.webp",
+      "topicZh": "坐标式向量·平行四边形与矩形判定",
+      "topicEn": "Component vectors: parallelogram and rectangle",
+      "zh": "若 $\\vec{OA}=\\mathbf i+2\\mathbf j$、$\\vec{OB}=5\\mathbf i+2\\mathbf j$、$\\vec{OC}=5\\mathbf i+5\\mathbf j$、$\\vec{BD}=-4\\mathbf i+3\\mathbf j$，证明 $ABCD$ 是平行四边形，并判断它是否为矩形。",
+      "en": "If $\\vec{OA}=\\mathbf i+2\\mathbf j$, $\\vec{OB}=5\\mathbf i+2\\mathbf j$, $\\vec{OC}=5\\mathbf i+5\\mathbf j$ and $\\vec{BD}=-4\\mathbf i+3\\mathbf j$, prove that $ABCD$ is a parallelogram and determine whether it is a rectangle.",
+      "hint": "四个点里 $D$ 没有直接给位置，先从 $\\vec{OD}=\\vec{OB}+\\vec{BD}$ 求出 $D$，再算两条对边。判矩形只需要看相邻两边是否垂直——用点积，不用求角。",
+      "hintEn": "$D$ is not given directly: get it from $\\vec{OD}=\\vec{OB}+\\vec{BD}$, then compute a pair of opposite sides. To test the rectangle, check whether two adjacent sides are perpendicular — a dot product, no angle needed.",
+      "sol": [
+        {
+          "label": "出发前先定 D",
+          "labelEn": "Locate D first",
+          "text": "$\\vec{OD}=\\vec{OB}+\\vec{BD}=(5\\mathbf i+2\\mathbf j)+(-4\\mathbf i+3\\mathbf j)=\\mathbf i+5\\mathbf j$，即 $D(1,5)$。",
+          "textEn": "$\\vec{OD}=\\vec{OB}+\\vec{BD}=(5\\mathbf i+2\\mathbf j)+(-4\\mathbf i+3\\mathbf j)=\\mathbf i+5\\mathbf j$, so $D(1,5)$."
+        },
+        {
+          "label": "证平行四边形",
+          "labelEn": "Parallelogram",
+          "text": "$\\vec{AB}=\\vec{OB}-\\vec{OA}=(4,0)$，<br>$\\vec{DC}=\\vec{OC}-\\vec{OD}=(5,5)-(1,5)=(4,0)$。<br>$\\vec{AB}=\\vec{DC}$，一组对边平行且相等，故 $ABCD$ 是平行四边形。",
+          "textEn": "$\\vec{AB}=\\vec{OB}-\\vec{OA}=(4,0)$ and<br>$\\vec{DC}=\\vec{OC}-\\vec{OD}=(5,5)-(1,5)=(4,0)$.<br>Since $\\vec{AB}=\\vec{DC}$, one pair of opposite sides is equal and parallel, so $ABCD$ is a parallelogram."
+        },
+        {
+          "label": "判矩形",
+          "labelEn": "Rectangle",
+          "text": "$\\vec{AD}=\\vec{OD}-\\vec{OA}=(1,5)-(1,2)=(0,3)$。<br>$\\vec{AB}\\cdot\\vec{AD}=4\\times0+0\\times3=0$，所以 $\\vec{AB}\\perp\\vec{AD}$，即 $\\angle DAB=90^\\circ$。<br>有一个直角的平行四边形是矩形，故 $ABCD$ 是矩形。",
+          "textEn": "$\\vec{AD}=\\vec{OD}-\\vec{OA}=(1,5)-(1,2)=(0,3)$.<br>$\\vec{AB}\\cdot\\vec{AD}=4\\times0+0\\times3=0$, so $\\vec{AB}\\perp\\vec{AD}$, i.e. $\\angle DAB=90^\\circ$.<br>A parallelogram with a right angle is a rectangle, so $ABCD$ is a rectangle."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "换成另一组对边：$\\vec{BC}=\\vec{OC}-\\vec{OB}=(5,5)-(5,2)=(0,3)=\\vec{AD}$，同样得到平行四边形。<br>还有一条更快的路：既然 $\\vec{AB}=(4,0)$ 是水平的，只要 $A$、$B$ 与 $D$ 的纵坐标关系对上就直接看出垂直——$A(1,2)$、$B(5,2)$ 同高，$D(1,5)$ 与 $A$ 同列，于是 $AB$ 水平、$AD$ 铅直，画图即知是矩形。老师原稿右侧的小图走的就是这条路。",
+          "textEn": "Using the other pair: $\\vec{BC}=\\vec{OC}-\\vec{OB}=(5,5)-(5,2)=(0,3)=\\vec{AD}$, again a parallelogram.<br>A faster route: since $\\vec{AB}=(4,0)$ is horizontal, the coordinates settle it at a glance — $A(1,2)$ and $B(5,2)$ share a height, while $D(1,5)$ sits directly above $A$, so $AB$ is horizontal and $AD$ vertical; the sketch alone shows a right angle. That is exactly the small figure on the right of the teacher's page."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "老师在原稿左栏另记了两组判据作对照：直线 $l_1\\parallel l_2 \\rightarrow m_1=m_2$、$l_1\\perp l_2 \\rightarrow m_1m_2=-1$；向量 $\\mathbf a\\parallel\\mathbf b \\rightarrow \\mathbf a=k\\mathbf b$、$\\mathbf a\\perp\\mathbf b \\rightarrow \\mathbf a\\cdot\\mathbf b=0$。<br>本题给的就是 $\\mathbf i,\\mathbf j$ 分量，走向量这条更快：求斜率要先处理 $AD$ 铅直、斜率不存在的特例，而点积不用。",
+          "textEn": "In the left margin the teacher recorded two matching sets of tests: for lines, $l_1\\parallel l_2 \\rightarrow m_1=m_2$ and $l_1\\perp l_2 \\rightarrow m_1m_2=-1$; for vectors, $\\mathbf a\\parallel\\mathbf b \\rightarrow \\mathbf a=k\\mathbf b$ and $\\mathbf a\\perp\\mathbf b \\rightarrow \\mathbf a\\cdot\\mathbf b=0$.<br>Since the data come as $\\mathbf i,\\mathbf j$ components, the vector route is quicker: a slope test would first have to handle the vertical side $AD$ (undefined slope), while a dot product needs no special case."
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "date": "2026-08-26",
+      "page": 3,
+      "file": "2026-08-26-p03-19.webp",
+      "nq": "notes/q/ch17/2026-08-26-p03-19.webp",
+      "topicZh": "三等分点·同向倍数判共线",
+      "topicEn": "Trisection points and collinearity",
+      "figs": [
+        {
+          "src": "notes/q/ch17/2026-08-26-p03-19.svg",
+          "alt": "三角形 OAB，P 在 OA 上使 OP=⅓OA，Q 在 OB 上使 OQ=⅓OB，X 在 PB 上使 PX=¼PB，且 A、X、Q 共线",
+          "caption": "三角形 $OAB$：$\\vec{OP}=\\frac13\\vec{OA}$、$\\vec{OQ}=\\frac13\\vec{OB}$、$\\vec{PX}=\\frac14\\vec{PB}$，$A$、$X$、$Q$ 三点共线",
+          "captionEn": "Triangle $OAB$ with $\\vec{OP}=\\frac13\\vec{OA}$, $\\vec{OQ}=\\frac13\\vec{OB}$, $\\vec{PX}=\\frac14\\vec{PB}$; $A$, $X$, $Q$ are collinear"
+        }
+      ],
+      "zh": "如图，$\\vec{OA}=15\\mathbf a$、$\\vec{OB}=15\\mathbf b$、$\\vec{OP}=\\dfrac13\\vec{OA}$、$\\vec{OQ}=\\dfrac13\\vec{OB}$。<br>a) 以 $\\mathbf a,\\mathbf b$ 表示 $\\vec{PQ}$、$\\vec{AB}$；<br>b) 已知 $\\vec{PX}=\\dfrac14\\vec{PB}$，以 $\\mathbf a,\\mathbf b$ 表示 $\\vec{BP}$、$\\vec{AX}$、$\\vec{XQ}$。据此证明 $Q$、$X$、$A$ 三点共线。",
+      "en": "As shown, $\\vec{OA}=15\\mathbf a$, $\\vec{OB}=15\\mathbf b$, $\\vec{OP}=\\dfrac13\\vec{OA}$ and $\\vec{OQ}=\\dfrac13\\vec{OB}$.<br>a) Express $\\vec{PQ}$, $\\vec{AB}$ in terms of $\\mathbf a,\\mathbf b$.<br>b) If $\\vec{PX}=\\dfrac14\\vec{PB}$, express $\\vec{BP}$, $\\vec{AX}$, $\\vec{XQ}$ in terms of $\\mathbf a,\\mathbf b$. Hence prove that $Q$, $X$, $A$ are collinear.",
+      "hint": "先把 $\\vec{OP}$、$\\vec{OQ}$ 算成 $5\\mathbf a$、$5\\mathbf b$，整题就顺了。判共线不要算斜率：把 $\\vec{AX}$ 与 $\\vec{XQ}$ 都整理成同一个方向向量 $(\\mathbf b-3\\mathbf a)$ 的倍数，看倍数是否成比例即可。",
+      "hintEn": "Start by turning $\\vec{OP}$, $\\vec{OQ}$ into $5\\mathbf a$, $5\\mathbf b$ and the rest flows. To prove collinearity do not compute slopes: squeeze both $\\vec{AX}$ and $\\vec{XQ}$ into multiples of the same direction vector $(\\mathbf b-3\\mathbf a)$ and compare the multipliers.",
+      "sol": [
+        {
+          "label": "a) PQ 与 AB",
+          "labelEn": "a) PQ and AB",
+          "text": "$\\vec{OP}=\\dfrac13\\times15\\mathbf a=5\\mathbf a$，$\\vec{OQ}=5\\mathbf b$。<br>$\\vec{PQ}=\\vec{OQ}-\\vec{OP}=5\\mathbf b-5\\mathbf a=5(\\mathbf b-\\mathbf a)$；<br>$\\vec{AB}=\\vec{OB}-\\vec{OA}=15\\mathbf b-15\\mathbf a=15(\\mathbf b-\\mathbf a)$。<br>顺带看出 $\\vec{AB}=3\\vec{PQ}$，即 $PQ\\parallel AB$ 且 $PQ=\\dfrac13AB$。",
+          "textEn": "$\\vec{OP}=\\dfrac13\\times15\\mathbf a=5\\mathbf a$ and $\\vec{OQ}=5\\mathbf b$.<br>$\\vec{PQ}=\\vec{OQ}-\\vec{OP}=5\\mathbf b-5\\mathbf a=5(\\mathbf b-\\mathbf a)$;<br>$\\vec{AB}=\\vec{OB}-\\vec{OA}=15\\mathbf b-15\\mathbf a=15(\\mathbf b-\\mathbf a)$.<br>Incidentally $\\vec{AB}=3\\vec{PQ}$, so $PQ\\parallel AB$ and $PQ=\\dfrac13AB$."
+        },
+        {
+          "label": "b) BP、AX、XQ",
+          "labelEn": "b) BP, AX, XQ",
+          "text": "$\\vec{PB}=\\vec{OB}-\\vec{OP}=15\\mathbf b-5\\mathbf a$，故 $\\vec{BP}=-\\vec{PB}=5\\mathbf a-15\\mathbf b$。<br>$\\vec{PX}=\\dfrac14\\vec{PB}=\\dfrac{15}{4}\\mathbf b-\\dfrac54\\mathbf a$；又 $\\vec{AP}=\\vec{OP}-\\vec{OA}=5\\mathbf a-15\\mathbf a=-10\\mathbf a$，于是<br>$\\vec{AX}=\\vec{AP}+\\vec{PX}=-10\\mathbf a+\\dfrac{15}{4}\\mathbf b-\\dfrac54\\mathbf a=\\dfrac{15}{4}\\mathbf b-\\dfrac{45}{4}\\mathbf a=\\dfrac{15}{4}(\\mathbf b-3\\mathbf a)$。<br>$\\vec{OX}=\\vec{OP}+\\vec{PX}=5\\mathbf a+\\dfrac{15}{4}\\mathbf b-\\dfrac54\\mathbf a=\\dfrac{15}{4}\\mathbf a+\\dfrac{15}{4}\\mathbf b$，<br>$\\vec{XQ}=\\vec{OQ}-\\vec{OX}=5\\mathbf b-\\dfrac{15}{4}\\mathbf a-\\dfrac{15}{4}\\mathbf b=\\dfrac54\\mathbf b-\\dfrac{15}{4}\\mathbf a=\\dfrac54(\\mathbf b-3\\mathbf a)$。",
+          "textEn": "$\\vec{PB}=\\vec{OB}-\\vec{OP}=15\\mathbf b-5\\mathbf a$, so $\\vec{BP}=-\\vec{PB}=5\\mathbf a-15\\mathbf b$.<br>$\\vec{PX}=\\dfrac14\\vec{PB}=\\dfrac{15}{4}\\mathbf b-\\dfrac54\\mathbf a$; also $\\vec{AP}=\\vec{OP}-\\vec{OA}=5\\mathbf a-15\\mathbf a=-10\\mathbf a$, hence<br>$\\vec{AX}=\\vec{AP}+\\vec{PX}=-10\\mathbf a+\\dfrac{15}{4}\\mathbf b-\\dfrac54\\mathbf a=\\dfrac{15}{4}\\mathbf b-\\dfrac{45}{4}\\mathbf a=\\dfrac{15}{4}(\\mathbf b-3\\mathbf a)$.<br>$\\vec{OX}=\\vec{OP}+\\vec{PX}=5\\mathbf a+\\dfrac{15}{4}\\mathbf b-\\dfrac54\\mathbf a=\\dfrac{15}{4}\\mathbf a+\\dfrac{15}{4}\\mathbf b$,<br>$\\vec{XQ}=\\vec{OQ}-\\vec{OX}=5\\mathbf b-\\dfrac{15}{4}\\mathbf a-\\dfrac{15}{4}\\mathbf b=\\dfrac54\\mathbf b-\\dfrac{15}{4}\\mathbf a=\\dfrac54(\\mathbf b-3\\mathbf a)$."
+        },
+        {
+          "label": "b) 判共线",
+          "labelEn": "b) Collinearity",
+          "text": "$\\vec{AX}=\\dfrac{15}{4}(\\mathbf b-3\\mathbf a)=3\\times\\dfrac54(\\mathbf b-3\\mathbf a)=3\\vec{XQ}$。<br>两向量同向、共享点 $X$，故 $A$、$X$、$Q$ 三点共线。",
+          "textEn": "$\\vec{AX}=\\dfrac{15}{4}(\\mathbf b-3\\mathbf a)=3\\times\\dfrac54(\\mathbf b-3\\mathbf a)=3\\vec{XQ}$.<br>The two vectors point the same way and share the point $X$, so $A$, $X$, $Q$ are collinear."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "本题的捷径在开头：$\\vec{OA}$、$\\vec{OB}$ 都带系数 15，先除成 $5\\mathbf a$、$5\\mathbf b$，之后每一步都不会出现分数，直到 $\\vec{PX}=\\frac14\\vec{PB}$ 才出现 $\\frac{15}{4}$。<br>$\\vec{AX}=3\\vec{XQ}$ 说明 $X$ 内分 $AQ$ 成 $3:1$，与图上 $X$ 距 $Q$ 较近相符。",
+          "textEn": "The shortcut is at the start: both $\\vec{OA}$ and $\\vec{OB}$ carry the factor 15, so dividing down to $5\\mathbf a$ and $5\\mathbf b$ keeps every step free of fractions until $\\vec{PX}=\\frac14\\vec{PB}$ brings in $\\frac{15}{4}$.<br>$\\vec{AX}=3\\vec{XQ}$ says $X$ divides $AQ$ internally in the ratio $3:1$, matching the figure where $X$ is closer to $Q$."
+        }
+      ]
     }
   ]
 }
