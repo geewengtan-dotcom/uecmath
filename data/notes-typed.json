@@ -37578,5 +37578,1142 @@
         }
       ]
     }
+  ],
+  "24": [
+    {
+      "no": "11",
+      "date": "2026-04-29",
+      "page": 1,
+      "file": "2026-04-29-p01-11.webp",
+      "nq": "notes/q/ch24/2026-04-29-p01-11.webp",
+      "topicZh": "两曲线围成的面积·上减下",
+      "topicEn": "Area between a curve and a line: upper minus lower",
+      "zh": "求由曲线 $y=x^{2}-2x$ 和直线 $y=x$ 所围成区域的面积。",
+      "en": "Find the area of the region enclosed by the curve $y=x^{2}-2x$ and the line $y=x$.",
+      "hint": "先解 $x^{2}-2x=x$ 找交点当上下限；在两根之间直线在上、抛物线在下，被积函数就是「上减下」$x-(x^{2}-2x)$。",
+      "hintEn": "Solve $x^{2}-2x=x$ first to get the limits; between the two roots the line is above the parabola, so the integrand is the upper minus the lower, $x-(x^{2}-2x)$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立求交点：$x^{2}-2x=x\\Rightarrow x^{2}-3x=0\\Rightarrow x(x-3)=0$，得 $x=0$、$x=3$，交点为 $(0,0)$、$(3,3)$。",
+          "textEn": "Set the two equal: $x^{2}-2x=x\\Rightarrow x^{2}-3x=0\\Rightarrow x(x-3)=0$, so $x=0$ and $x=3$, giving the points $(0,0)$ and $(3,3)$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "在 $0<x<3$ 上直线在上，取「上减下」：$A=\\displaystyle\\int_{0}^{3}\\left[x-(x^{2}-2x)\\right]dx=\\int_{0}^{3}(3x-x^{2})\\,dx$。",
+          "textEn": "On $0<x<3$ the line is above, so take upper minus lower: $A=\\displaystyle\\int_{0}^{3}\\left[x-(x^{2}-2x)\\right]dx=\\int_{0}^{3}(3x-x^{2})\\,dx$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "原函数 $\\dfrac{3}{2}x^{2}-\\dfrac{1}{3}x^{3}$，代入上下限：$\\dfrac{3}{2}(9)-9=\\dfrac{27}{2}-9=\\dfrac{9}{2}$。故面积为 $\\dfrac{9}{2}$。",
+          "textEn": "The antiderivative is $\\dfrac{3}{2}x^{2}-\\dfrac{1}{3}x^{3}$; substituting the limits gives $\\dfrac{3}{2}(9)-9=\\dfrac{27}{2}-9=\\dfrac{9}{2}$. The area is $\\dfrac{9}{2}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "抛物线弓形公式：直线与抛物线交于 $x_{1}=0$、$x_{2}=3$，二次项系数 $a=1$，面积 $=\\dfrac{|a|}{6}(x_{2}-x_{1})^{3}=\\dfrac{1}{6}(27)=\\dfrac{9}{2}$，不必积分。",
+          "textEn": "Segmental formula: the line meets the parabola at $x_{1}=0$ and $x_{2}=3$, and the quadratic coefficient is $a=1$, so the area is $\\dfrac{|a|}{6}(x_{2}-x_{1})^{3}=\\dfrac{1}{6}(27)=\\dfrac{9}{2}$ with no integration at all."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "老师把 $y=x$ 画在上方并标「上下／左右」，提醒判断哪条曲线在上；两交点用联立求出。原卷未附答案，$\\dfrac{9}{2}$ 由本站算出。",
+          "textEn": "The teacher draws $y=x$ on top and labels which side is upper and which is lower; the intersections come from solving the pair. The sheet gives no answer, so $\\dfrac{9}{2}$ is worked out here."
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "date": "2026-04-29",
+      "page": 1,
+      "file": "2026-04-29-p01-12.webp",
+      "nq": "notes/q/ch24/2026-04-29-p01-12.webp",
+      "topicZh": "曲线、两条竖线与 x 轴围成的面积",
+      "topicEn": "Area bounded by a curve, two vertical lines and the x-axis",
+      "zh": "求由曲线 $y=4x-x^{2}$，直线 $x=1$，$x=3$ 及 $x$ 轴所围成区域的面积。",
+      "en": "Find the area of the region bounded by the curve $y=4x-x^{2}$, the lines $x=1$, $x=3$, and the $x$-axis.",
+      "hint": "曲线与 $x$ 轴交于 $0$ 与 $4$，所以整段 $1\\le x\\le3$ 都在轴上方，被积函数直接取 $4x-x^{2}$，不必分段。",
+      "hintEn": "The curve meets the $x$-axis at $0$ and $4$, so on the whole of $1\\le x\\le3$ it lies above the axis and the integrand is simply $4x-x^{2}$; no splitting is needed.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$y=4x-x^{2}=x(4-x)$，与 $x$ 轴交于 $x=0$、$x=4$，故 $[1,3]$ 上 $y>0$，$A=\\displaystyle\\int_{1}^{3}(4x-x^{2}-0)\\,dx$。",
+          "textEn": "$y=4x-x^{2}=x(4-x)$ meets the $x$-axis at $x=0$ and $x=4$, so $y>0$ on $[1,3]$ and $A=\\displaystyle\\int_{1}^{3}(4x-x^{2}-0)\\,dx$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "原函数 $2x^{2}-\\dfrac{1}{3}x^{3}$；代入 $x=3$ 得 $18-9=9$，代入 $x=1$ 得 $2-\\dfrac{1}{3}=\\dfrac{5}{3}$。",
+          "textEn": "The antiderivative is $2x^{2}-\\dfrac{1}{3}x^{3}$; at $x=3$ it is $18-9=9$ and at $x=1$ it is $2-\\dfrac{1}{3}=\\dfrac{5}{3}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$A=9-\\dfrac{5}{3}=\\dfrac{22}{3}$。",
+          "textEn": "$A=9-\\dfrac{5}{3}=\\dfrac{22}{3}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "配方成 $4-(x-2)^{2}$ 并令 $u=x-2$，区间变为 $-1\\le u\\le1$：$A=\\displaystyle\\int_{-1}^{1}(4-u^{2})\\,du=8-\\dfrac{2}{3}=\\dfrac{22}{3}$，被积函数成了偶函数，算起来更快。",
+          "textEn": "Complete the square to $4-(x-2)^{2}$ and put $u=x-2$, so the interval becomes $-1\\le u\\le1$: $A=\\displaystyle\\int_{-1}^{1}(4-u^{2})\\,du=8-\\dfrac{2}{3}=\\dfrac{22}{3}$. The integrand is then even, which is quicker."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "原卷未附答案，$\\dfrac{22}{3}$ 由本站算出。",
+          "textEn": "No answer is printed on the sheet; $\\dfrac{22}{3}$ is worked out here."
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "date": "2026-04-29",
+      "page": 1,
+      "file": "2026-04-29-p01-13.webp",
+      "nq": "notes/q/ch24/2026-04-29-p01-13.webp",
+      "topicZh": "两抛物线围成的面积",
+      "topicEn": "Area enclosed by two parabolas",
+      "zh": "求由曲线 $y=5x-x^{2}$ 与 $y=x^{2}-3x$ 所围成区域的面积。",
+      "en": "Find the area of the region enclosed by the curves $y=5x-x^{2}$ and $y=x^{2}-3x$.",
+      "hint": "两式相减：$5x-x^{2}-(x^{2}-3x)=8x-2x^{2}=2x(4-x)$，交点就是 $0$ 与 $4$，开口向下的那条在上。",
+      "hintEn": "Subtract the two: $5x-x^{2}-(x^{2}-3x)=8x-2x^{2}=2x(4-x)$, so the intersections are $0$ and $4$, and the downward parabola is the upper one.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立：$5x-x^{2}=x^{2}-3x\\Rightarrow 2x^{2}-8x=0\\Rightarrow 2x(x-4)=0$，得 $x=0$、$x=4$。",
+          "textEn": "Equate them: $5x-x^{2}=x^{2}-3x\\Rightarrow 2x^{2}-8x=0\\Rightarrow 2x(x-4)=0$, giving $x=0$ and $x=4$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$A=\\displaystyle\\int_{0}^{4}\\left[(5x-x^{2})-(x^{2}-3x)\\right]dx=\\int_{0}^{4}(8x-2x^{2})\\,dx$。",
+          "textEn": "$A=\\displaystyle\\int_{0}^{4}\\left[(5x-x^{2})-(x^{2}-3x)\\right]dx=\\int_{0}^{4}(8x-2x^{2})\\,dx$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "原函数 $4x^{2}-\\dfrac{2}{3}x^{3}$，代入 $4$ 得 $64-\\dfrac{128}{3}=\\dfrac{64}{3}$，代入 $0$ 得 $0$。故 $A=\\dfrac{64}{3}$，与卷上 Ans 一致。",
+          "textEn": "The antiderivative is $4x^{2}-\\dfrac{2}{3}x^{3}$, equal to $64-\\dfrac{128}{3}=\\dfrac{64}{3}$ at $4$ and $0$ at $0$. Hence $A=\\dfrac{64}{3}$, matching the Ans on the sheet."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "两条抛物线关于 $x=2$ 对称（把 $x$ 换成 $4-x$ 两者互换），故 $A=2\\displaystyle\\int_{0}^{2}(8x-2x^{2})\\,dx=2\\left[16-\\dfrac{16}{3}\\right]=\\dfrac{64}{3}$，只算半个区间。",
+          "textEn": "The two parabolas are mirror images in $x=2$ (replacing $x$ by $4-x$ swaps them), so $A=2\\displaystyle\\int_{0}^{2}(8x-2x^{2})\\,dx=2\\left[16-\\dfrac{16}{3}\\right]=\\dfrac{64}{3}$: only half the interval is needed."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{64}{3}$，与本站计算一致。",
+          "textEn": "The sheet prints Ans $\\dfrac{64}{3}$, which agrees with the computation here."
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "date": "2026-04-29",
+      "page": 2,
+      "file": "2026-04-29-p02-14.webp",
+      "nq": "notes/q/ch24/2026-04-29-p02-14.webp",
+      "topicZh": "根号曲线与抛物线的面积·对 x 与对 y 两种算法",
+      "topicEn": "Area between a square-root curve and a parabola, integrating in x or in y",
+      "zh": "求由曲线 $y=\\sqrt{x}$ 与 $y=x^{2}$ 所围成区域的面积。",
+      "en": "Find the area of the region enclosed by the curves $y=\\sqrt{x}$ and $y=x^{2}$.",
+      "hint": "交点只有 $0$ 与 $1$，在 $0<x<1$ 上 $\\sqrt{x}>x^{2}$；也可以改对 $y$ 积分，用 $x=y^{2}$ 与 $x=\\sqrt{y}$。",
+      "hintEn": "The curves meet only at $0$ and $1$, and $\\sqrt{x}>x^{2}$ on $0<x<1$; alternatively integrate in $y$ using $x=y^{2}$ and $x=\\sqrt{y}$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立：$\\sqrt{x}=x^{2}\\Rightarrow x=x^{4}\\Rightarrow x(x^{3}-1)=0$，得 $x=0$、$x=1$。",
+          "textEn": "Equate them: $\\sqrt{x}=x^{2}\\Rightarrow x=x^{4}\\Rightarrow x(x^{3}-1)=0$, so $x=0$ and $x=1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$A=\\displaystyle\\int_{0}^{1}(\\sqrt{x}-x^{2})\\,dx=\\left[\\dfrac{2}{3}x^{3/2}-\\dfrac{1}{3}x^{3}\\right]_{0}^{1}=\\dfrac{2}{3}-\\dfrac{1}{3}=\\dfrac{1}{3}$。",
+          "textEn": "$A=\\displaystyle\\int_{0}^{1}(\\sqrt{x}-x^{2})\\,dx=\\left[\\dfrac{2}{3}x^{3/2}-\\dfrac{1}{3}x^{3}\\right]_{0}^{1}=\\dfrac{2}{3}-\\dfrac{1}{3}=\\dfrac{1}{3}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "改对 $y$ 积分，$y$ 从 $0$ 到 $1$，右边界 $x=\\sqrt{y}$、左边界 $x=y^{2}$：$A=\\displaystyle\\int_{0}^{1}(\\sqrt{y}-y^{2})\\,dy=\\dfrac{2}{3}-\\dfrac{1}{3}=\\dfrac{1}{3}$，结果相同但不必处理 $\\sqrt{x}$ 的原函数。",
+          "textEn": "Integrate in $y$ instead, with $y$ from $0$ to $1$, right boundary $x=\\sqrt{y}$ and left boundary $x=y^{2}$: $A=\\displaystyle\\int_{0}^{1}(\\sqrt{y}-y^{2})\\,dy=\\dfrac{2}{3}-\\dfrac{1}{3}=\\dfrac{1}{3}$. Same value, and no need for the antiderivative of $\\sqrt{x}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "老师把对 $x$、对 $y$ 两条路都写了出来，答案都是 $\\dfrac{1}{3}$。",
+          "textEn": "The teacher writes both routes, in $x$ and in $y$, and both give $\\dfrac{1}{3}$."
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "date": "2026-04-29",
+      "page": 2,
+      "file": "2026-04-29-p02-15.webp",
+      "nq": "notes/q/ch24/2026-04-29-p02-15.webp",
+      "topicZh": "三次曲线与 x 轴围成的面积·必须分段",
+      "topicEn": "Area between a cubic and the x-axis: splitting is compulsory",
+      "zh": "求由曲线 $y=x^{3}-7x^{2}+10x$ 与 $x$ 轴所围成区域的面积。",
+      "en": "Find the area of the region enclosed by the curve $y=x^{3}-7x^{2}+10x$ and the $x$-axis.",
+      "hint": "先分解 $x(x-2)(x-5)$ 找三个根；曲线在 $[0,2]$ 上方、$[2,5]$ 下方，所以要分两段各自取正再相加，不能一次积到底。",
+      "hintEn": "Factor as $x(x-2)(x-5)$ to get the three roots; the curve is above the axis on $[0,2]$ and below on $[2,5]$, so the area must be split into two pieces taken positive and then added.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "令 $y=0$：$x(x^{2}-7x+10)=0\\Rightarrow x(x-2)(x-5)=0$，得 $x=0$、$2$、$5$。",
+          "textEn": "Put $y=0$: $x(x^{2}-7x+10)=0\\Rightarrow x(x-2)(x-5)=0$, giving $x=0$, $2$, $5$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "原函数 $F(x)=\\dfrac{1}{4}x^{4}-\\dfrac{7}{3}x^{3}+5x^{2}$。第一段：$F(2)=4-\\dfrac{56}{3}+20=\\dfrac{16}{3}$。",
+          "textEn": "Let $F(x)=\\dfrac{1}{4}x^{4}-\\dfrac{7}{3}x^{3}+5x^{2}$. First piece: $F(2)=4-\\dfrac{56}{3}+20=\\dfrac{16}{3}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "第二段：$F(5)=\\dfrac{625}{4}-\\dfrac{875}{3}+125=-\\dfrac{63}{4}$，即 $\\displaystyle\\int_{2}^{5}y\\,dx=-\\dfrac{63}{4}$，取绝对值 $\\dfrac{63}{4}$。",
+          "textEn": "Second piece: $F(5)=\\dfrac{625}{4}-\\dfrac{875}{3}+125=-\\dfrac{63}{4}$, i.e. $\\displaystyle\\int_{2}^{5}y\\,dx=-\\dfrac{63}{4}$, whose absolute value is $\\dfrac{63}{4}$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$A=\\dfrac{16}{3}+\\dfrac{63}{4}=\\dfrac{64+189}{12}=\\dfrac{253}{12}$。",
+          "textEn": "$A=\\dfrac{16}{3}+\\dfrac{63}{4}=\\dfrac{64+189}{12}=\\dfrac{253}{12}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "两段都写成 $\\left|F(b)-F(a)\\right|$ 再相加：$\\left|F(2)-F(0)\\right|+\\left|F(5)-F(2)\\right|=\\dfrac{16}{3}+\\dfrac{63}{4}$，这样不必事先判断每段的符号。",
+          "textEn": "Write each piece as $\\left|F(b)-F(a)\\right|$ and add: $\\left|F(2)-F(0)\\right|+\\left|F(5)-F(2)\\right|=\\dfrac{16}{3}+\\dfrac{63}{4}$. This avoids deciding the sign of each piece in advance."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "老师在图上用 ①、② 标出两块并在 $x$ 轴上下写「上／下」，分段思路与这里一致。原卷未附答案，$\\dfrac{253}{12}$ 由本站算出。",
+          "textEn": "The teacher marks the two pieces ① and ② on the sketch and labels which part lies above the $x$-axis, matching the split used here. No answer is printed; $\\dfrac{253}{12}$ is worked out here."
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "date": "2026-04-29",
+      "page": 2,
+      "file": "2026-04-29-p02-16.webp",
+      "nq": "notes/q/ch24/2026-04-29-p02-16.webp",
+      "topicZh": "横向抛物线与直线围成的面积",
+      "topicEn": "Area between a sideways parabola and a line",
+      "zh": "求曲线 $y^{2}=x$ 和直线 $y=x$ 所围成区域的面积。",
+      "en": "Find the area of the region enclosed by the curve $y^{2}=x$ and the line $y=x$.",
+      "hint": "$y^{2}=x$ 是开口向右的抛物线，对 $y$ 积分最省：$y$ 从 $0$ 到 $1$，右边界 $x=y^{2}$、左边界 $x=y$。",
+      "hintEn": "$y^{2}=x$ opens to the right, so integrating in $y$ is easiest: $y$ from $0$ to $1$, right boundary $x=y^{2}$, left boundary $x=y$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立：$y^{2}=y\\Rightarrow y(y-1)=0$，得 $y=0$、$y=1$，交点为 $(0,0)$、$(1,1)$。",
+          "textEn": "Equate them: $y^{2}=y\\Rightarrow y(y-1)=0$, so $y=0$ and $y=1$, with intersections $(0,0)$ and $(1,1)$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "在 $0<y<1$ 上 $y^{2}<y$，即抛物线在左、直线在右：$A=\\displaystyle\\int_{0}^{1}(y-y^{2})\\,dy=\\left[\\dfrac{1}{2}y^{2}-\\dfrac{1}{3}y^{3}\\right]_{0}^{1}=\\dfrac{1}{2}-\\dfrac{1}{3}=\\dfrac{1}{6}$。",
+          "textEn": "On $0<y<1$ we have $y^{2}<y$, so the parabola is on the left and the line on the right: $A=\\displaystyle\\int_{0}^{1}(y-y^{2})\\,dy=\\left[\\dfrac{1}{2}y^{2}-\\dfrac{1}{3}y^{3}\\right]_{0}^{1}=\\dfrac{1}{2}-\\dfrac{1}{3}=\\dfrac{1}{6}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "若对 $x$ 积分，区间要拆成 $[0,1]$ 上「$\\sqrt{x}$ 与 $-\\sqrt{x}$」…这个区域其实只在上半平面，直接对 $x$ 积要写成 $\\displaystyle\\int_{0}^{1}\\left(\\sqrt{x}-\\max(x,-\\sqrt{x})\\right)dx$，反而更麻烦。老师给两条式子各打一个勾，就是确认两种设法都成立，实际选对 $y$ 的那条。",
+          "textEn": "If you insist on $x$, the integrand has to pick $\\max(x,-\\sqrt{x})$ piecewise, which is more work: $\\displaystyle\\int_{0}^{1}\\left(\\sqrt{x}-\\max(x,-\\sqrt{x})\\right)dx$. The teacher ticks both set-ups as valid and then uses the $y$-version."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{1}{6}$。",
+          "textEn": "The sheet prints Ans $\\dfrac{1}{6}$."
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "date": "2026-04-29",
+      "page": 3,
+      "file": "2026-04-29-p03-18.webp",
+      "nq": "notes/q/ch24/2026-04-29-p03-18.webp",
+      "topicZh": "两条根号曲线与 x 轴围成的面积",
+      "topicEn": "Area bounded by two square-root curves and the x-axis",
+      "zh": "求由曲线 $y=\\sqrt{x}$ 和曲线 $y=\\sqrt{2-x}$ 及 $x$ 轴所围成区域的面积。",
+      "en": "Find the area of the region bounded by the curves $y=\\sqrt{x}$, $y=\\sqrt{2-x}$, and the $x$-axis.",
+      "hint": "两条曲线关于 $x=1$ 对称、在 $(1,1)$ 相交，区域下方是 $x$ 轴。对 $y$ 积分最干净：右边界 $x=2-y^{2}$、左边界 $x=y^{2}$，$y$ 从 $0$ 到 $1$。",
+      "hintEn": "The two curves are symmetric about $x=1$ and meet at $(1,1)$, with the $x$-axis below. Integrating in $y$ is cleanest: $y$ from $0$ to $1$, right boundary $x=2-y^{2}$, left boundary $x=y^{2}$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "求交点：$\\sqrt{x}=\\sqrt{2-x}\\Rightarrow x=2-x\\Rightarrow x=1$，$y=1$，即 $(1,1)$。",
+          "textEn": "Intersection: $\\sqrt{x}=\\sqrt{2-x}\\Rightarrow x=2-x\\Rightarrow x=1$, $y=1$, i.e. $(1,1)$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "把两条曲线反解成 $x=y^{2}$ 与 $x=2-y^{2}$，$y$ 从 $0$ 到 $1$：$A=\\displaystyle\\int_{0}^{1}\\left[(2-y^{2})-y^{2}\\right]dy=\\int_{0}^{1}(2-2y^{2})\\,dy$。",
+          "textEn": "Turn both curves into $x=y^{2}$ and $x=2-y^{2}$ with $y$ from $0$ to $1$: $A=\\displaystyle\\int_{0}^{1}\\left[(2-y^{2})-y^{2}\\right]dy=\\int_{0}^{1}(2-2y^{2})\\,dy$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$A=\\left[2y-\\dfrac{2}{3}y^{3}\\right]_{0}^{1}=2-\\dfrac{2}{3}=\\dfrac{4}{3}$，与卷上 Ans 一致。",
+          "textEn": "$A=\\left[2y-\\dfrac{2}{3}y^{3}\\right]_{0}^{1}=2-\\dfrac{2}{3}=\\dfrac{4}{3}$, matching the Ans on the sheet."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "对 $x$ 积分要分两段：$[0,1]$ 用 $y=\\sqrt{x}$、$[1,2]$ 用 $y=\\sqrt{2-x}$，每段 $\\displaystyle\\int_{0}^{1}\\sqrt{u}\\,du=\\dfrac{2}{3}$，合计 $\\dfrac{4}{3}$，说明两种设法等价。",
+          "textEn": "Splitting in $x$ works too: $y=\\sqrt{x}$ on $[0,1]$ and $y=\\sqrt{2-x}$ on $[1,2]$, each contributing $\\displaystyle\\int_{0}^{1}\\sqrt{u}\\,du=\\dfrac{2}{3}$, total $\\dfrac{4}{3}$ — the two set-ups agree."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{4}{3}$；老师把两条曲线分别反解并在图上标「左／右」。",
+          "textEn": "The sheet prints Ans $\\dfrac{4}{3}$; the teacher solves each curve for $x$ and labels left/right on the sketch."
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "date": "2026-04-29",
+      "page": 3,
+      "file": "2026-04-29-p03-19.webp",
+      "nq": "notes/q/ch24/2026-04-29-p03-19.webp",
+      "topicZh": "两条以 y 为参数的曲线围成的面积",
+      "topicEn": "Area between two curves given in terms of y",
+      "zh": "求由曲线 $x=y^{3}$ 与 $x=y^{2}$ 所围成区域的面积。",
+      "en": "Find the area of the region enclosed by the curves $x=y^{3}$ and $x=y^{2}$.",
+      "hint": "两条都写成 $x$ 关于 $y$ 的式子，直接对 $y$ 积分：交点 $y=0$、$1$，中间 $y^{2}>y^{3}$，右边界是 $y^{2}$。",
+      "hintEn": "Both curves are already given as $x$ in terms of $y$, so integrate in $y$: the intersections are $y=0$ and $1$, and between them $y^{2}>y^{3}$, so $x=y^{2}$ is on the right.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立：$y^{3}=y^{2}\\Rightarrow y^{2}(y-1)=0$，得 $y=0$、$y=1$。",
+          "textEn": "Equate them: $y^{3}=y^{2}\\Rightarrow y^{2}(y-1)=0$, so $y=0$ and $y=1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$A=\\displaystyle\\int_{0}^{1}(y^{2}-y^{3})\\,dy=\\left[\\dfrac{1}{3}y^{3}-\\dfrac{1}{4}y^{4}\\right]_{0}^{1}=\\dfrac{1}{3}-\\dfrac{1}{4}=\\dfrac{1}{12}$。",
+          "textEn": "$A=\\displaystyle\\int_{0}^{1}(y^{2}-y^{3})\\,dy=\\left[\\dfrac{1}{3}y^{3}-\\dfrac{1}{4}y^{4}\\right]_{0}^{1}=\\dfrac{1}{3}-\\dfrac{1}{4}=\\dfrac{1}{12}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{1}{12}$。这题若对 $x$ 积分，$x=y^{2}$ 与 $x=y^{3}$ 都要开根（$y=\\pm\\sqrt{x}$ 与 $y=\\sqrt[3]{x}$），区间还要分上下支，所以对 $y$ 积分是唯一省事的走法。",
+          "textEn": "The sheet prints Ans $\\dfrac{1}{12}$. Integrating in $x$ would force $y=\\pm\\sqrt{x}$ and $y=\\sqrt[3]{x}$ with a split into upper and lower branches, so integrating in $y$ is the only sensible route."
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "date": "2026-04-29",
+      "page": 3,
+      "file": "2026-04-29-p03-20.webp",
+      "nq": "notes/q/ch24/2026-04-29-p03-20.webp",
+      "topicZh": "两条横向抛物线围成的面积",
+      "topicEn": "Area enclosed by two sideways parabolas",
+      "zh": "求由曲线 $x=2y-y^{2}$ 与曲线 $x=y^{2}-2y$ 所围成区域的面积。",
+      "en": "Find the area of the region enclosed by the curves $x=2y-y^{2}$ and $x=y^{2}-2y$.",
+      "hint": "两条都是 $x$ 关于 $y$ 的抛物线，交于 $y=0$、$2$；相减得 $4y-2y^{2}=2y(2-y)$，右边界是 $2y-y^{2}$。",
+      "hintEn": "Both are parabolas in $x$ as a function of $y$, meeting at $y=0$ and $2$; subtracting gives $4y-2y^{2}=2y(2-y)$, and $2y-y^{2}$ is the right-hand one.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立：$2y-y^{2}=y^{2}-2y\\Rightarrow 2y^{2}-4y=0\\Rightarrow 2y(y-2)=0$，得 $y=0$、$y=2$。",
+          "textEn": "Equate them: $2y-y^{2}=y^{2}-2y\\Rightarrow 2y^{2}-4y=0\\Rightarrow 2y(y-2)=0$, so $y=0$ and $y=2$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$A=\\displaystyle\\int_{0}^{2}\\left[(2y-y^{2})-(y^{2}-2y)\\right]dy=\\int_{0}^{2}(4y-2y^{2})\\,dy=\\left[2y^{2}-\\dfrac{2}{3}y^{3}\\right]_{0}^{2}$。",
+          "textEn": "$A=\\displaystyle\\int_{0}^{2}\\left[(2y-y^{2})-(y^{2}-2y)\\right]dy=\\int_{0}^{2}(4y-2y^{2})\\,dy=\\left[2y^{2}-\\dfrac{2}{3}y^{3}\\right]_{0}^{2}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$A=8-\\dfrac{16}{3}=\\dfrac{8}{3}$，与卷上 Ans 一致。",
+          "textEn": "$A=8-\\dfrac{16}{3}=\\dfrac{8}{3}$, matching the Ans on the sheet."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "两条抛物线关于 $y=1$ 对称（把 $y$ 换成 $2-y$ 两者互换），故 $A=2\\displaystyle\\int_{0}^{1}(4y-2y^{2})\\,dy=2\\left(2-\\dfrac{2}{3}\\right)=\\dfrac{8}{3}$。",
+          "textEn": "The two parabolas are mirror images in $y=1$ (replacing $y$ by $2-y$ swaps them), so $A=2\\displaystyle\\int_{0}^{1}(4y-2y^{2})\\,dy=2\\left(2-\\dfrac{2}{3}\\right)=\\dfrac{8}{3}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{8}{3}$。",
+          "textEn": "The sheet prints Ans $\\dfrac{8}{3}$."
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "date": "2026-04-29",
+      "page": 4,
+      "file": "2026-04-29-p04-21.webp",
+      "nq": "notes/q/ch24/2026-04-29-p04-21.webp",
+      "topicZh": "绝对值函数与抛物线围成的面积",
+      "topicEn": "Area between the modulus function and a parabola",
+      "zh": "求由曲线 $y=|x|$ 和 $y=x^{2}-2$ 所围成区域的面积。",
+      "en": "Find the area of the region enclosed by the curves $y=|x|$ and $y=x^{2}-2$.",
+      "hint": "$y=|x|$ 是折线，左右对称；先算右半边（$y=x$ 与 $y=x^{2}-2$，交于 $x=2$）再乘 $2$，因为左半边是同形的一块。",
+      "hintEn": "$y=|x|$ is a broken line and the picture is left-right symmetric: compute the right half ($y=x$ against $y=x^{2}-2$, meeting at $x=2$) and double it.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "求交点：$x=x^{2}-2\\Rightarrow x^{2}-x-2=0\\Rightarrow x=2$（右）；$-x=x^{2}-2\\Rightarrow x=-2$（左）。",
+          "textEn": "Intersections: $x=x^{2}-2\\Rightarrow x^{2}-x-2=0\\Rightarrow x=2$ on the right, and $-x=x^{2}-2\\Rightarrow x=-2$ on the left."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "右半边 $\\left|x\\right|$ 就是 $y=x$，直线在上、抛物线在下：$A=2\\displaystyle\\int_{0}^{2}\\left[x-(x^{2}-2)\\right]dx=2\\int_{0}^{2}(x-x^{2}+2)\\,dx$。",
+          "textEn": "On the right half $\\left|x\\right|$ is just $y=x$, with the line above and the parabola below: $A=2\\displaystyle\\int_{0}^{2}\\left[x-(x^{2}-2)\\right]dx=2\\int_{0}^{2}(x-x^{2}+2)\\,dx$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$A=2\\left[\\dfrac{1}{2}x^{2}-\\dfrac{1}{3}x^{3}+2x\\right]_{0}^{2}=2\\left(2-\\dfrac{8}{3}+4\\right)=2\\times\\dfrac{10}{3}=\\dfrac{20}{3}$。",
+          "textEn": "$A=2\\left[\\dfrac{1}{2}x^{2}-\\dfrac{1}{3}x^{3}+2x\\right]_{0}^{2}=2\\left(2-\\dfrac{8}{3}+4\\right)=2\\times\\dfrac{10}{3}=\\dfrac{20}{3}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "把右半边拆成两块：直线下的三角形 $\\displaystyle\\int_{0}^{2}x\\,dx=2$，加上抛物线到 $x$ 轴补回的那块 $\\displaystyle\\int_{0}^{2}(2-x^{2})\\,dx=\\dfrac{4}{3}$，合计 $\\dfrac{10}{3}$，再乘 $2$ 得 $\\dfrac{20}{3}$。",
+          "textEn": "Split the right half into the triangle under the line, $\\displaystyle\\int_{0}^{2}x\\,dx=2$, plus the piece the parabola sits below the axis, $\\displaystyle\\int_{0}^{2}(2-x^{2})\\,dx=\\dfrac{4}{3}$; together $\\dfrac{10}{3}$, doubled to $\\dfrac{20}{3}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "原卷未附答案，$\\dfrac{20}{3}$ 由本站算出；老师在图旁批「左右对称、只做一半（右边）」。",
+          "textEn": "No answer is printed on the sheet; $\\dfrac{20}{3}$ is worked out here. The teacher notes beside the sketch: symmetric left-right, do one half only (the right one)."
+        }
+      ]
+    },
+    {
+      "no": "22",
+      "date": "2026-04-29",
+      "page": 4,
+      "file": "2026-04-29-p04-22.webp",
+      "nq": "notes/q/ch24/2026-04-29-p04-22.webp",
+      "topicZh": "抛物线与两条水平线围成的面积",
+      "topicEn": "Area between a parabola and two horizontal lines",
+      "zh": "求由曲线 $y=x^{2}-4x+5$，直线 $y=2$ 与 $y=5$ 所围成区域的面积。",
+      "en": "Find the area of the region enclosed by the curve $y=x^{2}-4x+5$, and the lines $y=2$ and $y=5$.",
+      "hint": "抛物线顶点在 $(2,1)$，比 $y=2$ 还低，所以下界是「取抛物线与该水平线中较高的那条」：$[0,4]$ 段用 $y=5$ 减抛物线，再把 $[1,3]$ 里抛物线低于 $2$ 的那块扣掉。",
+      "hintEn": "The vertex is $(2,1)$, below $y=2$, so the lower boundary is whichever of the parabola and the horizontal line is higher: integrate $5$ minus the parabola on $[0,4]$, then subtract the part where the parabola dips below $2$, namely $[1,3]$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "求交点：与 $y=5$：$x^{2}-4x+5=5\\Rightarrow x(x-4)=0\\Rightarrow x=0,\\,4$；与 $y=2$：$x^{2}-4x+3=0\\Rightarrow x=1,\\,3$。",
+          "textEn": "Intersections: with $y=5$, $x^{2}-4x+5=5\\Rightarrow x(x-4)=0\\Rightarrow x=0,4$; with $y=2$, $x^{2}-4x+3=0\\Rightarrow x=1,3$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$A=\\displaystyle\\int_{0}^{4}\\left[5-(x^{2}-4x+5)\\right]dx-\\int_{1}^{3}\\left[2-(x^{2}-4x+5)\\right]dx=\\int_{0}^{4}(4x-x^{2})\\,dx-\\int_{1}^{3}(4x-x^{2}-3)\\,dx$。",
+          "textEn": "$A=\\displaystyle\\int_{0}^{4}\\left[5-(x^{2}-4x+5)\\right]dx-\\int_{1}^{3}\\left[2-(x^{2}-4x+5)\\right]dx=\\int_{0}^{4}(4x-x^{2})\\,dx-\\int_{1}^{3}(4x-x^{2}-3)\\,dx$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "第一项 $\\left[2x^{2}-\\dfrac{1}{3}x^{3}\\right]_{0}^{4}=32-\\dfrac{64}{3}=\\dfrac{32}{3}$；第二项 $\\left[2x^{2}-\\dfrac{1}{3}x^{3}-3x\\right]_{1}^{3}=0-\\left(-\\dfrac{4}{3}\\right)=\\dfrac{4}{3}$。",
+          "textEn": "First term: $\\left[2x^{2}-\\dfrac{1}{3}x^{3}\\right]_{0}^{4}=32-\\dfrac{64}{3}=\\dfrac{32}{3}$. Second term: $\\left[2x^{2}-\\dfrac{1}{3}x^{3}-3x\\right]_{1}^{3}=0-\\left(-\\dfrac{4}{3}\\right)=\\dfrac{4}{3}$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$A=\\dfrac{32}{3}-\\dfrac{4}{3}=\\dfrac{28}{3}$。",
+          "textEn": "$A=\\dfrac{32}{3}-\\dfrac{4}{3}=\\dfrac{28}{3}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "几何上看成「$y=5$ 与抛物线之间的整块」减「$y=2$ 与抛物线之间的那块」：前者是 $y=5$ 与曲线围成的弓形，后者夹在 $x=1,3$ 之间，正是老师底下写的 $\\displaystyle\\int_{0}^{4}-\\int_{1}^{3}$ 两式。",
+          "textEn": "Geometrically: the whole region between $y=5$ and the parabola, minus the piece between $y=2$ and the parabola over $1\\le x\\le3$ — exactly the two integrals $\\displaystyle\\int_{0}^{4}-\\int_{1}^{3}$ written at the bottom of the page."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "老师上课先按 ①+②+③ 三段硬算，最后又补了「一整块减一小块」的写法，两条路都得 $\\dfrac{28}{3}$；原卷未印答案。",
+          "textEn": "In class the teacher first grinds through three pieces ①+②+③, then adds the shorter route of one whole block minus the dipped part; both give $\\dfrac{28}{3}$. No answer is printed."
+        }
+      ]
+    },
+    {
+      "no": "23",
+      "date": "2026-04-29",
+      "page": 5,
+      "file": "2026-04-29-p05-23.webp",
+      "nq": "notes/q/ch24/2026-04-29-p05-23.webp",
+      "topicZh": "绕 x 轴的旋转体·圆盘法",
+      "topicEn": "Solid of revolution about the x-axis: discs",
+      "zh": "求由曲线 $y=x^{2}$，直线 $x=2$ 及 $x$ 轴所围成区域绕 $x$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region bounded by the curve $y=x^{2}$, the line $x=2$, and the $x$-axis about the $x$-axis.",
+      "hint": "绕 $x$ 轴时每个截面是半径 $y$ 的圆盘，体积就是 $\\pi\\displaystyle\\int y^{2}\\,dx$，区间从 $0$ 到 $2$。",
+      "hintEn": "About the $x$-axis every cross-section is a disc of radius $y$, so the volume is $\\pi\\displaystyle\\int y^{2}\\,dx$ from $0$ to $2$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "区域由 $x=0$、$x=2$、$y=0$、$y=x^{2}$ 围成，绕 $x$ 轴用圆盘法：$V=\\pi\\displaystyle\\int_{0}^{2}\\left(x^{2}\\right)^{2}dx=\\pi\\int_{0}^{2}x^{4}\\,dx$。",
+          "textEn": "The region is bounded by $x=0$, $x=2$, $y=0$ and $y=x^{2}$, so discs about the $x$-axis give $V=\\pi\\displaystyle\\int_{0}^{2}\\left(x^{2}\\right)^{2}dx=\\pi\\int_{0}^{2}x^{4}\\,dx$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\left[\\dfrac{1}{5}x^{5}\\right]_{0}^{2}=\\pi\\cdot\\dfrac{32}{5}=\\dfrac{32\\pi}{5}$。",
+          "textEn": "$V=\\pi\\left[\\dfrac{1}{5}x^{5}\\right]_{0}^{2}=\\pi\\cdot\\dfrac{32}{5}=\\dfrac{32\\pi}{5}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "老师特别把 $y=x^{2}$ 写成 $\\left(x^{2}\\right)^{2}$ 再平方一次，提醒公式里是 $y^{2}$ 而不是 $y$；原卷未附答案，$\\dfrac{32\\pi}{5}$ 由本站算出。",
+          "textEn": "The teacher writes $\\left(x^{2}\\right)^{2}$ explicitly to stress that the formula uses $y^{2}$, not $y$. No answer is printed; $\\dfrac{32\\pi}{5}$ is worked out here."
+        }
+      ]
+    },
+    {
+      "no": "24",
+      "date": "2026-04-29",
+      "page": 5,
+      "file": "2026-04-29-p05-24.webp",
+      "nq": "notes/q/ch24/2026-04-29-p05-24.webp",
+      "topicZh": "绕 y 轴的旋转体·先反解 x",
+      "topicEn": "Solid of revolution about the y-axis: solve for x first",
+      "zh": "求由曲线 $y=\\sqrt{x}$，直线 $y=1$，$y=4$ 及 $y$ 轴所围成区域绕 $y$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region bounded by the curve $y=\\sqrt{x}$, the lines $y=1$, $y=4$, and the $y$-axis about the $y$-axis.",
+      "hint": "绕 $y$ 轴时截面半径是 $x$，所以必须先把 $y=\\sqrt{x}$ 反解成 $x=y^{2}$（$y\\ge0$），再用 $\\pi\\displaystyle\\int x^{2}\\,dy$，上下限是 $y=1$ 到 $4$。",
+      "hintEn": "About the $y$-axis the radius is $x$, so $y=\\sqrt{x}$ must first be inverted to $x=y^{2}$ with $y\\ge0$; then $V=\\pi\\displaystyle\\int x^{2}\\,dy$ from $y=1$ to $4$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "反解：$y=\\sqrt{x}\\Rightarrow x=y^{2}$（$y\\ge0$，取正支）。",
+          "textEn": "Invert: $y=\\sqrt{x}\\Rightarrow x=y^{2}$ with $y\\ge0$, the positive branch."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{1}^{4}\\left(y^{2}\\right)^{2}dy=\\pi\\int_{1}^{4}y^{4}\\,dy=\\pi\\left[\\dfrac{1}{5}y^{5}\\right]_{1}^{4}$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{1}^{4}\\left(y^{2}\\right)^{2}dy=\\pi\\int_{1}^{4}y^{4}\\,dy=\\pi\\left[\\dfrac{1}{5}y^{5}\\right]_{1}^{4}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$V=\\pi\\left(\\dfrac{1024}{5}-\\dfrac{1}{5}\\right)=\\dfrac{1023\\pi}{5}$。",
+          "textEn": "$V=\\pi\\left(\\dfrac{1024}{5}-\\dfrac{1}{5}\\right)=\\dfrac{1023\\pi}{5}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "老师在式子旁批「$y=\\sqrt{x}$ 不能用」，意思是绕 $y$ 轴时必须换成 $x$ 关于 $y$ 的式子；原卷未附答案，$\\dfrac{1023\\pi}{5}$ 由本站算出。",
+          "textEn": "Beside the working the teacher notes that $y=\\sqrt{x}$ cannot be used as it stands: about the $y$-axis it must be written as $x$ in terms of $y$. No answer is printed; $\\dfrac{1023\\pi}{5}$ is worked out here."
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "date": "2026-04-29",
+      "page": 6,
+      "file": "2026-04-29-p06-25.webp",
+      "nq": "notes/q/ch24/2026-04-29-p06-25.webp",
+      "topicZh": "三次曲线与 x 轴围成的区域绕 x 轴",
+      "topicEn": "Revolving a cubic region about the x-axis",
+      "zh": "求由曲线 $y=x^{3}-x$ 与 $x$ 轴所围成区域绕 $x$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region bounded by the curve $y=x^{3}-x$ and the $x$-axis about the $x$-axis.",
+      "hint": "曲线与 $x$ 轴交于 $-1$、$0$、$1$，但绕 $x$ 轴时上下两块各自转出的是同一个立体，$\\pi\\displaystyle\\int_{-1}^{1}(x^{3}-x)^{2}dx$ 一次算完，不必分两块。",
+      "hintEn": "The curve meets the $x$-axis at $-1$, $0$, $1$, but when revolving about the $x$-axis the two lobes sweep out the same solid, so a single $\\pi\\displaystyle\\int_{-1}^{1}(x^{3}-x)^{2}dx$ does the job.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "令 $y=0$：$x(x^{2}-1)=0\\Rightarrow x=-1,\\,0,\\,1$。",
+          "textEn": "Put $y=0$: $x(x^{2}-1)=0\\Rightarrow x=-1,0,1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{-1}^{1}\\left(x^{3}-x\\right)^{2}dx=\\pi\\int_{-1}^{1}\\left(x^{6}-2x^{4}+x^{2}\\right)dx$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{-1}^{1}\\left(x^{3}-x\\right)^{2}dx=\\pi\\int_{-1}^{1}\\left(x^{6}-2x^{4}+x^{2}\\right)dx$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "被积函数是偶函数，故 $V=2\\pi\\left[\\dfrac{1}{7}x^{7}-\\dfrac{2}{5}x^{5}+\\dfrac{1}{3}x^{3}\\right]_{0}^{1}=2\\pi\\left(\\dfrac{1}{7}-\\dfrac{2}{5}+\\dfrac{1}{3}\\right)=2\\pi\\cdot\\dfrac{8}{105}=\\dfrac{16\\pi}{105}$。",
+          "textEn": "The integrand is even, so $V=2\\pi\\left[\\dfrac{1}{7}x^{7}-\\dfrac{2}{5}x^{5}+\\dfrac{1}{3}x^{3}\\right]_{0}^{1}=2\\pi\\left(\\dfrac{1}{7}-\\dfrac{2}{5}+\\dfrac{1}{3}\\right)=2\\pi\\cdot\\dfrac{8}{105}=\\dfrac{16\\pi}{105}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "直接用对称性把区间缩成 $[0,1]$ 再乘 $2$（老师就是这么写的），比算 $\\left[-1,1\\right]$ 的六个端点值省事。",
+          "textEn": "Use symmetry to shrink the interval to $[0,1]$ and double it, which is what the teacher does; it is much less work than substituting six endpoint values on $[-1,1]$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "题 25 的题干在上一页底部只有两行，完整题干与解答在这一页，两片收在同一张卡里。原卷未附答案，$\\dfrac{16\\pi}{105}$ 由本站算出。",
+          "textEn": "The stem of Q25 begins with only two lines at the foot of the previous page; the full stem and the working are on this page, so both pieces belong to one card. No answer is printed; $\\dfrac{16\\pi}{105}$ is worked out here."
+        }
+      ],
+      "files": [
+        "2026-04-29-p05-25.webp",
+        "2026-04-29-p06-25.webp"
+      ]
+    },
+    {
+      "no": "26",
+      "date": "2026-04-29",
+      "page": 6,
+      "file": "2026-04-29-p06-26.webp",
+      "nq": "notes/q/ch24/2026-04-29-p06-26.webp",
+      "topicZh": "绕 y 轴的旋转体·下限由曲线与 y 轴交点决定",
+      "topicEn": "Solid about the y-axis: the lower limit comes from the axis intersection",
+      "zh": "求由曲线 $x=\\sqrt{y-1}$、直线 $y=4$ 及 $y$ 轴所围成的区域绕 $y$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region bounded by the curve $x=\\sqrt{y-1}$, the line $y=4$, and the $y$-axis about the $y$-axis.",
+      "hint": "曲线与 $y$ 轴交于 $y=1$（此时 $x=0$），所以 $y$ 从 $1$ 积到 $4$；半径就是 $x=\\sqrt{y-1}$。",
+      "hintEn": "The curve meets the $y$-axis at $y=1$ (where $x=0$), so integrate $y$ from $1$ to $4$, with radius $x=\\sqrt{y-1}$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "令 $x=0$：$\\sqrt{y-1}=0\\Rightarrow y=1$，故区域夹在 $y=1$ 与 $y=4$ 之间，左边界是 $y$ 轴、右边界是曲线。",
+          "textEn": "Put $x=0$: $\\sqrt{y-1}=0\\Rightarrow y=1$, so the region lies between $y=1$ and $y=4$, with the $y$-axis on the left and the curve on the right."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{1}^{4}\\left(\\sqrt{y-1}\\right)^{2}dy=\\pi\\int_{1}^{4}(y-1)\\,dy=\\pi\\left[\\dfrac{1}{2}y^{2}-y\\right]_{1}^{4}$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{1}^{4}\\left(\\sqrt{y-1}\\right)^{2}dy=\\pi\\int_{1}^{4}(y-1)\\,dy=\\pi\\left[\\dfrac{1}{2}y^{2}-y\\right]_{1}^{4}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$V=\\pi\\left[(8-4)-\\left(\\dfrac{1}{2}-1\\right)\\right]=\\pi\\left(4+\\dfrac{1}{2}\\right)=\\dfrac{9\\pi}{2}$。",
+          "textEn": "$V=\\pi\\left[(8-4)-\\left(\\dfrac{1}{2}-1\\right)\\right]=\\pi\\left(4+\\dfrac{1}{2}\\right)=\\dfrac{9\\pi}{2}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "根号平方后直接变成 $y-1$，老师写这一步时没有展开；原卷未附答案，$\\dfrac{9\\pi}{2}$ 由本站算出。",
+          "textEn": "Squaring the root gives $y-1$ immediately and the teacher does not expand it. No answer is printed; $\\dfrac{9\\pi}{2}$ is worked out here."
+        }
+      ]
+    },
+    {
+      "no": "27",
+      "date": "2026-05-06",
+      "page": 1,
+      "file": "2026-05-06-p01-27.webp",
+      "nq": "notes/q/ch24/2026-05-06-p01-27.webp",
+      "topicZh": "两曲线之间的区域绕 x 轴·垫片法",
+      "topicEn": "Region between two curves about the x-axis: washers",
+      "zh": "求由曲线 $y=x^{3}$ 与 $y=4x$ 在第一象限所围成区域绕 $x$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region in the first quadrant enclosed by the curves $y=x^{3}$ and $y=4x$ about the $x$-axis.",
+      "hint": "第一象限里交点只有 $x=2$（另一根 $-2$ 不要），直线 $y=4x$ 在外、$y=x^{3}$ 在内，用垫片法 $\\pi\\displaystyle\\int\\left(外^{2}-内^{2}\\right)dx$。",
+      "hintEn": "In the first quadrant the only intersection is $x=2$ (the root $-2$ is discarded); the line $y=4x$ is the outer radius and $y=x^{3}$ the inner one, so use washers $\\pi\\displaystyle\\int\\left(y_{out}^{2}-y_{in}^{2}\\right)dx$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立：$x^{3}=4x\\Rightarrow x(x-2)(x+2)=0$，第一象限取 $x=0$、$x=2$。",
+          "textEn": "Equate them: $x^{3}=4x\\Rightarrow x(x-2)(x+2)=0$; in the first quadrant take $x=0$ and $x=2$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{0}^{2}\\left[(4x)^{2}-\\left(x^{3}\\right)^{2}\\right]dx=\\pi\\int_{0}^{2}\\left(16x^{2}-x^{6}\\right)dx$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{0}^{2}\\left[(4x)^{2}-\\left(x^{3}\\right)^{2}\\right]dx=\\pi\\int_{0}^{2}\\left(16x^{2}-x^{6}\\right)dx$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$V=\\pi\\left[\\dfrac{16}{3}x^{3}-\\dfrac{1}{7}x^{7}\\right]_{0}^{2}=\\pi\\left(\\dfrac{128}{3}-\\dfrac{128}{7}\\right)=128\\pi\\cdot\\dfrac{4}{21}=\\dfrac{512\\pi}{21}$。",
+          "textEn": "$V=\\pi\\left[\\dfrac{16}{3}x^{3}-\\dfrac{1}{7}x^{7}\\right]_{0}^{2}=\\pi\\left(\\dfrac{128}{3}-\\dfrac{128}{7}\\right)=128\\pi\\cdot\\dfrac{4}{21}=\\dfrac{512\\pi}{21}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "老师先用 $\\pi\\displaystyle\\int\\left(外^{2}-内^{2}\\right)$ 写出通用式再代入具体函数，是这类题的标准起手；原卷未附答案，$\\dfrac{512\\pi}{21}$ 由本站算出。",
+          "textEn": "The teacher first writes the general washer form $\\pi\\displaystyle\\int\\left(y_{out}^{2}-y_{in}^{2}\\right)$ and then substitutes, the standard opening move for this type. No answer is printed; $\\dfrac{512\\pi}{21}$ is worked out here."
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "date": "2026-05-06",
+      "page": 1,
+      "file": "2026-05-06-p01-28.webp",
+      "nq": "notes/q/ch24/2026-05-06-p01-28.webp",
+      "topicZh": "抛物线与直线之间的区域绕 x 轴",
+      "topicEn": "Region between a parabola and a line about the x-axis",
+      "zh": "求由曲线 $y=2x-x^{2}$ 与 $y=x$ 所围区域绕 $x$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region enclosed by the curves $y=2x-x^{2}$ and $y=x$ about the $x$-axis.",
+      "hint": "交点是 $x=0$、$1$；在 $0<x<1$ 上抛物线 $2x-x^{2}$ 高于直线 $x$，所以外半径是抛物线。",
+      "hintEn": "The curves meet at $x=0$ and $1$; on $0<x<1$ the parabola $2x-x^{2}$ lies above the line $x$, so it is the outer radius.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立：$2x-x^{2}=x\\Rightarrow x^{2}-x=0\\Rightarrow x=0$、$x=1$。",
+          "textEn": "Equate them: $2x-x^{2}=x\\Rightarrow x^{2}-x=0\\Rightarrow x=0$, $x=1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{0}^{1}\\left[\\left(2x-x^{2}\\right)^{2}-x^{2}\\right]dx=\\pi\\int_{0}^{1}\\left(3x^{2}-4x^{3}+x^{4}\\right)dx$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{0}^{1}\\left[\\left(2x-x^{2}\\right)^{2}-x^{2}\\right]dx=\\pi\\int_{0}^{1}\\left(3x^{2}-4x^{3}+x^{4}\\right)dx$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$V=\\pi\\left[x^{3}-x^{4}+\\dfrac{1}{5}x^{5}\\right]_{0}^{1}=\\pi\\left(1-1+\\dfrac{1}{5}\\right)=\\dfrac{\\pi}{5}$。",
+          "textEn": "$V=\\pi\\left[x^{3}-x^{4}+\\dfrac{1}{5}x^{5}\\right]_{0}^{1}=\\pi\\left(1-1+\\dfrac{1}{5}\\right)=\\dfrac{\\pi}{5}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{\\pi}{5}$。展开 $\\left(2x-x^{2}\\right)^{2}$ 时很容易漏掉 $-x^{2}$ 这一项，展开后要与 $4x^{2}$ 合并。",
+          "textEn": "The sheet prints Ans $\\dfrac{\\pi}{5}$. When expanding $\\left(2x-x^{2}\\right)^{2}$ it is easy to forget the $-x^{2}$ term, which must be combined with $4x^{2}$."
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "date": "2026-05-06",
+      "page": 1,
+      "file": "2026-05-06-p01-29.webp",
+      "nq": "notes/q/ch24/2026-05-06-p01-29.webp",
+      "topicZh": "对称区域绕 x 轴·只用半区间",
+      "topicEn": "A symmetric region about the x-axis: half the interval",
+      "zh": "求由曲线 $y=x^{2}$ 与 $y=2-x^{2}$ 所围区域绕 $x$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region enclosed by the curves $y=x^{2}$ and $y=2-x^{2}$ about the $x$-axis.",
+      "hint": "交于 $x=\\pm1$，图形左右对称；$2-x^{2}$ 在外、$x^{2}$ 在内，先算 $[0,1]$ 再乘 $2$。",
+      "hintEn": "The curves meet at $x=\\pm1$ and the region is symmetric about the $y$-axis; $2-x^{2}$ is outer and $x^{2}$ inner, so compute on $[0,1]$ and double.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立：$x^{2}=2-x^{2}\\Rightarrow 2x^{2}=2\\Rightarrow x=\\pm1$。",
+          "textEn": "Equate them: $x^{2}=2-x^{2}\\Rightarrow 2x^{2}=2\\Rightarrow x=\\pm1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{-1}^{1}\\left[\\left(2-x^{2}\\right)^{2}-\\left(x^{2}\\right)^{2}\\right]dx$；被积函数为偶函数，故 $V=2\\pi\\displaystyle\\int_{0}^{1}\\left(4-4x^{2}+x^{4}-x^{4}\\right)dx=2\\pi\\int_{0}^{1}\\left(4-4x^{2}\\right)dx$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{-1}^{1}\\left[\\left(2-x^{2}\\right)^{2}-\\left(x^{2}\\right)^{2}\\right]dx$; the integrand is even, so $V=2\\pi\\displaystyle\\int_{0}^{1}\\left(4-4x^{2}+x^{4}-x^{4}\\right)dx=2\\pi\\int_{0}^{1}\\left(4-4x^{2}\\right) dx$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$V=2\\pi\\left[4x-\\dfrac{4}{3}x^{3}\\right]_{0}^{1}=2\\pi\\left(4-\\dfrac{4}{3}\\right)=\\dfrac{16\\pi}{3}$。",
+          "textEn": "$V=2\\pi\\left[4x-\\dfrac{4}{3}x^{3}\\right]_{0}^{1}=2\\pi\\left(4-\\dfrac{4}{3}\\right)=\\dfrac{16\\pi}{3}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "另解",
+          "text": "先看两式相减：$\\left(2-x^{2}\\right)^{2}-\\left(x^{2}\\right)^{2}=4-4x^{2}$ 里 $x^{4}$ 正好抵消，所以不必真的展开四次方，直接看出被积函数是 $4-4x^{2}$（老师正是这样写的）。",
+          "textEn": "Note that $x^{4}$ cancels inside $\\left(2-x^{2}\\right)^{2}-\\left(x^{2}\\right)^{2}=4-4x^{2}$, so the quartic never needs expanding; the integrand is $4-4x^{2}$ at sight, which is exactly how the teacher writes it."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{16\\pi}{3}$，老师批「左右对称」。",
+          "textEn": "The sheet prints Ans $\\dfrac{16\\pi}{3}$ and the teacher notes the left-right symmetry."
+        }
+      ]
+    },
+    {
+      "no": "30",
+      "date": "2026-05-06",
+      "page": 2,
+      "file": "2026-05-06-p02-30.webp",
+      "nq": "notes/q/ch24/2026-05-06-p02-30.webp",
+      "topicZh": "两曲线之间的区域绕 y 轴",
+      "topicEn": "Region between two curves about the y-axis",
+      "zh": "求由曲线 $y=x^{2}$ 与 $y=2x$ 所围成区域绕 $y$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region enclosed by the curves $y=x^{2}$ and $y=2x$ about the $y$-axis.",
+      "hint": "绕 $y$ 轴要改成 $x$ 关于 $y$：抛物线 $x=\\sqrt{y}$（外）、直线 $x=\\dfrac{y}{2}$（内），$y$ 从 $0$ 到 $4$。",
+      "hintEn": "About the $y$-axis both curves must be written as $x$ in $y$: the parabola $x=\\sqrt{y}$ is outer and the line $x=\\dfrac{y}{2}$ inner, with $y$ from $0$ to $4$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "联立：$x^{2}=2x\\Rightarrow x=0,\\,2$，对应 $y=0$、$y=4$。",
+          "textEn": "Equate them: $x^{2}=2x\\Rightarrow x=0,2$, giving $y=0$ and $y=4$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{0}^{4}\\left[\\left(\\sqrt{y}\\right)^{2}-\\left(\\dfrac{y}{2}\\right)^{2}\\right]dy=\\pi\\int_{0}^{4}\\left(y-\\dfrac{1}{4}y^{2}\\right)dy$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{0}^{4}\\left[\\left(\\sqrt{y}\\right)^{2}-\\left(\\dfrac{y}{2}\\right)^{2}\\right]dy=\\pi\\int_{0}^{4}\\left(y-\\dfrac{1}{4}y^{2}\\right)dy$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$V=\\pi\\left[\\dfrac{1}{2}y^{2}-\\dfrac{1}{12}y^{3}\\right]_{0}^{4}=\\pi\\left(8-\\dfrac{64}{12}\\right)=\\pi\\left(8-\\dfrac{16}{3}\\right)=\\dfrac{8\\pi}{3}$。",
+          "textEn": "$V=\\pi\\left[\\dfrac{1}{2}y^{2}-\\dfrac{1}{12}y^{3}\\right]_{0}^{4}=\\pi\\left(8-\\dfrac{64}{12}\\right)=\\pi\\left(8-\\dfrac{16}{3}\\right)=\\dfrac{8\\pi}{3}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{8\\pi}{3}$；老师在图旁标「外 $\\sqrt{y}$、内 $\\dfrac{y}{2}$」，避免内外弄反。",
+          "textEn": "The sheet prints Ans $\\dfrac{8\\pi}{3}$; the teacher labels the outer $\\sqrt{y}$ and the inner $\\dfrac{y}{2}$ on the sketch so the two do not get swapped."
+        }
+      ]
+    },
+    {
+      "no": "31",
+      "date": "2026-05-06",
+      "page": 2,
+      "file": "2026-05-06-p02-31.webp",
+      "nq": "notes/q/ch24/2026-05-06-p02-31.webp",
+      "topicZh": "绕 y 轴·外半径是常数 1",
+      "topicEn": "About the y-axis with a constant outer radius",
+      "zh": "求由曲线 $y=x^{3}$，直线 $x=1$，$x$ 轴所围成区域绕 $y$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region bounded by the curve $y=x^{3}$, the line $x=1$, and the $x$-axis about the $y$-axis.",
+      "hint": "绕 $y$ 轴竖着切片：外半径是直线 $x=1$，内半径是曲线反解出的 $x=\\sqrt[3]{y}$，$y$ 从 $0$ 到 $1$。",
+      "hintEn": "Slice horizontally about the $y$-axis: the outer radius is the fixed line $x=1$ and the inner one is $x=\\sqrt[3]{y}$ from the inverted curve, with $y$ from $0$ to $1$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "曲线 $y=x^{3}$ 反解为 $x=\\sqrt[3]{y}$；$x=1$ 与曲线的交点是 $(1,1)$，故 $y$ 从 $0$ 到 $1$。",
+          "textEn": "Invert $y=x^{3}$ to $x=\\sqrt[3]{y}$; the line $x=1$ meets the curve at $(1,1)$, so $y$ runs from $0$ to $1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{0}^{1}\\left[1^{2}-\\left(\\sqrt[3]{y}\\right)^{2}\\right]dy=\\pi\\int_{0}^{1}\\left(1-y^{2/3}\\right)dy$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{0}^{1}\\left[1^{2}-\\left(\\sqrt[3]{y}\\right)^{2}\\right]dy=\\pi\\int_{0}^{1}\\left(1-y^{2/3}\\right)dy$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$V=\\pi\\left[y-\\dfrac{3}{5}y^{5/3}\\right]_{0}^{1}=\\pi\\left(1-\\dfrac{3}{5}\\right)=\\dfrac{2\\pi}{5}$。",
+          "textEn": "$V=\\pi\\left[y-\\dfrac{3}{5}y^{5/3}\\right]_{0}^{1}=\\pi\\left(1-\\dfrac{3}{5}\\right)=\\dfrac{2\\pi}{5}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{2\\pi}{5}$。这里外半径是常数 $1$，所以没有 $y$ 的项，容易漏掉而写成 $\\pi\\displaystyle\\int\\left(1-y\\right)$。",
+          "textEn": "The sheet prints Ans $\\dfrac{2\\pi}{5}$. Here the outer radius is the constant $1$, so no $y$ appears in it; it is easy to drop that term and wrongly write $\\pi\\displaystyle\\int(1-y)$."
+        }
+      ]
+    },
+    {
+      "no": "32",
+      "date": "2026-05-06",
+      "page": 2,
+      "file": "2026-05-06-p02-32.webp",
+      "nq": "notes/q/ch24/2026-05-06-p02-32.webp",
+      "topicZh": "横向抛物线与 y 轴围成的区域绕 y 轴",
+      "topicEn": "Region between a sideways parabola and the y-axis",
+      "zh": "求由曲线 $x=y^{2}-4$、直线 $y=4$ 及两坐标轴所围成的区域绕 $y$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region bounded by the curve $x=y^{2}-4$, the line $y=4$, and the two coordinate axes about the $y$-axis.",
+      "hint": "曲线与 $y$ 轴交于 $y=\\pm2$，区域取 $y=-2$ 到 $4$；半径是 $\\left|y^{2}-4\\right|$，但平方后正负无关，直接 $\\pi\\displaystyle\\int\\left(y^{2}-4\\right)^{2}dy$。",
+      "hintEn": "The curve meets the $y$-axis at $y=\\pm2$ and the region runs from $y=-2$ to $4$; the radius is $\\left|y^{2}-4\\right|$, and since it is squared the sign does not matter: $\\pi\\displaystyle\\int\\left(y^{2}-4\\right)^{2}dy$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "令 $x=0$：$y^{2}-4=0\\Rightarrow y=\\pm2$，曲线的左端在 $(-4,0)$，右端延伸到 $(12,4)$。区域由 $y=-2$、$y=4$、$y$ 轴与曲线围成。",
+          "textEn": "Put $x=0$: $y^{2}-4=0\\Rightarrow y=\\pm2$. The curve has its leftmost point at $(-4,0)$ and reaches $(12,4)$; the region is bounded by $y=-2$, $y=4$, the $y$-axis and the curve."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{-2}^{4}\\left(y^{2}-4\\right)^{2}dy=\\pi\\int_{-2}^{4}\\left(y^{4}-8y^{2}+16\\right)dy=\\pi\\left[\\dfrac{1}{5}y^{5}-\\dfrac{8}{3}y^{3}+16y\\right]_{-2}^{4}$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{-2}^{4}\\left(y^{2}-4\\right)^{2}dy=\\pi\\int_{-2}^{4}\\left(y^{4}-8y^{2}+16\\right)dy=\\pi\\left[\\dfrac{1}{5}y^{5}-\\dfrac{8}{3}y^{3}+16y\\right]_{-2}^{4}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "代入 $4$：$\\dfrac{1024}{5}-\\dfrac{512}{3}+64=\\dfrac{1472}{15}$；代入 $-2$：$-\\dfrac{32}{5}+\\dfrac{64}{3}-32=-\\dfrac{256}{15}$。",
+          "textEn": "At $4$: $\\dfrac{1024}{5}-\\dfrac{512}{3}+64=\\dfrac{1472}{15}$; at $-2$: $-\\dfrac{32}{5}+\\dfrac{64}{3}-32=-\\dfrac{256}{15}$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$V=\\pi\\left(\\dfrac{1472}{15}+\\dfrac{256}{15}\\right)=\\dfrac{1728}{15}\\pi=\\dfrac{576\\pi}{5}$，与卷上 Ans 一致。",
+          "textEn": "$V=\\pi\\left(\\dfrac{1472}{15}+\\dfrac{256}{15}\\right)=\\dfrac{1728}{15}\\pi=\\dfrac{576\\pi}{5}$, matching the Ans on the sheet."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $\\dfrac{576\\pi}{5}$。这道题的积分区间不对称（$-2$ 到 $4$），不能像抛物线那样直接乘 $2$；图上标的 A、B 两块绕 $y$ 轴转出的其实是同一个旋转体，所以一条式子积完即可。",
+          "textEn": "The sheet prints Ans $\\dfrac{576\\pi}{5}$. The interval here is not symmetric ($-2$ to $4$), so no doubling is allowed; the two shaded pieces A and B marked on the sketch sweep out one and the same solid, so a single integral covers both."
+        }
+      ]
+    },
+    {
+      "no": "33",
+      "date": "2026-05-06",
+      "page": 3,
+      "file": "2026-05-06-p03-33.webp",
+      "nq": "notes/q/ch24/2026-05-06-p03-33.webp",
+      "topicZh": "抛物线与直线之间的区域绕 y 轴",
+      "topicEn": "Region between a parabola and a line about the y-axis",
+      "zh": "求由曲线 $y^{2}=6x$ 与直线 $y=x-3$ 所围成的区域绕 $y$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the region bounded by the curve $y^{2}=6x$ and the line $y=x-3$ about the $y$-axis.",
+      "hint": "两式都解成 $x$ 关于 $y$：直线 $x=y+3$（外）、抛物线 $x=\\dfrac{1}{6}y^{2}$（内）；交点由 $y^{2}=6y+18$ 得 $y=3\\pm3\\sqrt3$。",
+      "hintEn": "Solve both for $x$ in $y$: the line $x=y+3$ is outer and the parabola $x=\\dfrac{1}{6}y^{2}$ inner; the intersections come from $y^{2}=6y+18$, i.e. $y=3\\pm3\\sqrt3$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "直线 $y=x-3\\Rightarrow x=y+3$；抛物线 $6x=y^{2}\\Rightarrow x=\\dfrac{1}{6}y^{2}$。$y^{2}=6(y+3)\\Rightarrow y^{2}-6y-18=0\\Rightarrow y=3\\pm3\\sqrt3$。",
+          "textEn": "The line gives $x=y+3$ and the parabola gives $x=\\dfrac{1}{6}y^{2}$. Then $y^{2}=6(y+3)\\Rightarrow y^{2}-6y-18=0\\Rightarrow y=3\\pm3\\sqrt3$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=\\pi\\displaystyle\\int_{3-3\\sqrt3}^{3+3\\sqrt3}\\left[(y+3)^{2}-\\left(\\dfrac{1}{6}y^{2}\\right)^{2}\\right]dy=\\pi\\int\\left(y^{2}+6y+9-\\dfrac{1}{36}y^{4}\\right)dy$。",
+          "textEn": "$V=\\pi\\displaystyle\\int_{3-3\\sqrt3}^{3+3\\sqrt3}\\left[(y+3)^{2}-\\left(\\dfrac{1}{6}y^{2}\\right)^{2}\\right]dy=\\pi\\int\\left(y^{2}+6y+9-\\dfrac{1}{36}y^{4}\\right)dy$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "原函数 $G(y)=\\dfrac{1}{3}y^{3}+3y^{2}+9y-\\dfrac{1}{180}y^{5}$。记 $a=3+3\\sqrt3$、$b=3-3\\sqrt3$，则 $a+b=6$、$ab=-18$、$a-b=6\\sqrt3$。",
+          "textEn": "Let $G(y)=\\dfrac{1}{3}y^{3}+3y^{2}+9y-\\dfrac{1}{180}y^{5}$ and put $a=3+3\\sqrt3$, $b=3-3\\sqrt3$, so $a+b=6$, $ab=-18$, $a-b=6\\sqrt3$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "逐项相减：$a^{2}-b^{2}=36\\sqrt3$、$a^{3}-b^{3}=324\\sqrt3$、$a^{5}-b^{5}=21384\\sqrt3$。故 $G(a)-G(b)=108\\sqrt3+108\\sqrt3+54\\sqrt3-\\dfrac{21384}{180}\\sqrt3=270\\sqrt3-\\dfrac{594}{5}\\sqrt3=\\dfrac{756}{5}\\sqrt3$。",
+          "textEn": "Subtract term by term: $a^{2}-b^{2}=36\\sqrt3$, $a^{3}-b^{3}=324\\sqrt3$, $a^{5}-b^{5}=21384\\sqrt3$. Hence $G(a)-G(b)=108\\sqrt3+108\\sqrt3+54\\sqrt3-\\dfrac{21384}{180}\\sqrt3=270\\sqrt3-\\dfrac{594}{5}\\sqrt3=\\dfrac{756}{5}\\sqrt3$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "$V=\\dfrac{756\\sqrt3}{5}\\pi$，与卷上 Ans 一致。",
+          "textEn": "$V=\\dfrac{756\\sqrt3}{5}\\pi$, agreeing with the Ans on the sheet."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "老师把原函数列出来之后就停笔（最后一行只有一个等号），末值由本站补完；卷上 Ans $\\dfrac{756\\sqrt3}{5}\\pi$ 与补算结果相同，可放心。",
+          "textEn": "The teacher stops right after writing the antiderivative (the last line is just an equals sign); the final value is completed here. The printed Ans $\\dfrac{756\\sqrt3}{5}\\pi$ matches, which confirms it."
+        }
+      ]
+    },
+    {
+      "no": "34",
+      "date": "2026-05-06",
+      "page": 3,
+      "file": "2026-05-06-p03-34.webp",
+      "nq": "notes/q/ch24/2026-05-06-p03-34.webp",
+      "topicZh": "椭圆绕 x 轴·长轴方向旋转",
+      "topicEn": "An ellipse revolved about the x-axis",
+      "zh": "求由椭圆 $\\dfrac{x^{2}}{9}+\\dfrac{y^{2}}{4}=1$ 绕 $x$ 轴旋转一周所得旋转体的体积。",
+      "en": "Find the volume of the solid generated by revolving the ellipse $\\dfrac{x^{2}}{9}+\\dfrac{y^{2}}{4}=1$ about the $x$-axis.",
+      "hint": "把方程解成 $y^{2}=4-\\dfrac{4}{9}x^{2}$，绕 $x$ 轴直接 $\\pi\\displaystyle\\int y^{2}\\,dx$，$x$ 从 $-3$ 到 $3$，用对称性写 $2\\pi\\displaystyle\\int_{0}^{3}$。",
+      "hintEn": "Solve for $y^{2}=4-\\dfrac{4}{9}x^{2}$; about the $x$-axis use $\\pi\\displaystyle\\int y^{2}\\,dx$ from $x=-3$ to $3$, or $2\\pi\\displaystyle\\int_{0}^{3}$ by symmetry.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "由 $\\dfrac{x^{2}}{9}+\\dfrac{y^{2}}{4}=1$ 得 $4x^{2}+9y^{2}=36\\Rightarrow y^{2}=4-\\dfrac{4}{9}x^{2}$，$x$ 的范围是 $[-3,3]$。",
+          "textEn": "From $\\dfrac{x^{2}}{9}+\\dfrac{y^{2}}{4}=1$ we get $4x^{2}+9y^{2}=36\\Rightarrow y^{2}=4-\\dfrac{4}{9}x^{2}$ with $-3\\le x\\le3$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$V=2\\pi\\displaystyle\\int_{0}^{3}\\left(4-\\dfrac{4}{9}x^{2}\\right)dx=2\\pi\\left[4x-\\dfrac{4}{27}x^{3}\\right]_{0}^{3}=2\\pi\\left(12-4\\right)=16\\pi$。",
+          "textEn": "$V=2\\pi\\displaystyle\\int_{0}^{3}\\left(4-\\dfrac{4}{9}x^{2}\\right)dx=2\\pi\\left[4x-\\dfrac{4}{27}x^{3}\\right]_{0}^{3}=2\\pi\\left(12-4\\right)=16\\pi$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $16\\pi$；老师在图下批「上下、左右对称」，只用上半支与右半区间即可。",
+          "textEn": "The sheet prints Ans $16\\pi$; the teacher notes the symmetry both ways, so only the upper branch over the right half interval is needed."
+        }
+      ]
+    },
+    {
+      "no": "35",
+      "date": "2026-05-06",
+      "page": 3,
+      "file": "2026-05-06-p03-35.webp",
+      "nq": "notes/q/ch24/2026-05-06-p03-35.webp",
+      "topicZh": "加速度积分求速度、位移与总路程",
+      "topicEn": "Integrating acceleration for velocity, displacement and total distance",
+      "zh": "一质点从静止开始沿直线运动，其加速度 $a\\ \\text{m/s}^2$ 与时间 $t\\,(\\text{s})$ 满足关系：$a=3t-6$。求：<br>a) 质点在第 2 秒末的速度；<br>b) 质点在前 3 秒内的位移；<br>c) 质点在前 3 秒内运动的总路程。",
+      "en": "A particle starts from rest and moves along a straight line. Its acceleration $a\\ \\text{m/s}^2$ is related to time $t\\,(\\text{s})$ by $a=3t-6$. Find:<br>a) the velocity of the particle at the end of 2 seconds;<br>b) the displacement of the particle in the first 3 seconds;<br>c) the total distance travelled by the particle in the first 3 seconds.",
+      "hint": "由 $a$ 积分一次得 $v$（用 $v(0)=0$ 定常数），再积一次得 $s$（用 $s(0)=0$）；求总路程前必须先找 $v=0$ 的时刻，因为质点会掉头。",
+      "hintEn": "Integrate $a$ once for $v$ (using $v(0)=0$) and again for $s$ (using $s(0)=0$); before finding the total distance, locate $v=0$, because the particle turns round there.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$v=\\displaystyle\\int(3t-6)\\,dt=\\dfrac{3}{2}t^{2}-6t+C$，由 $v(0)=0$ 得 $C=0$。$v(2)=\\dfrac{3}{2}(4)-12=6-12=-6$ m/s（负号表示往负方向）。",
+          "textEn": "$v=\\displaystyle\\int(3t-6)\\,dt=\\dfrac{3}{2}t^{2}-6t+C$ and $v(0)=0$ gives $C=0$. Then $v(2)=\\dfrac{3}{2}(4)-12=6-12=-6$ m/s, the minus sign meaning motion in the negative direction."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$s=\\displaystyle\\int v\\,dt=\\dfrac{1}{2}t^{3}-3t^{2}+C'$，由 $s(0)=0$ 得 $C'=0$。$s(3)=\\dfrac{27}{2}-27=-13.5$ m。",
+          "textEn": "$s=\\displaystyle\\int v\\,dt=\\dfrac{1}{2}t^{3}-3t^{2}+C'$ and $s(0)=0$ gives $C'=0$. Then $s(3)=\\dfrac{27}{2}-27=-13.5$ m."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "令 $v=0$：$\\dfrac{3}{2}t(t-4)=0\\Rightarrow t=0$ 或 $t=4$，故前 3 秒内不换向（$v<0$ 全程），路程 $=\\left|s(3)-s(0)\\right|=13.5$ m。",
+          "textEn": "Put $v=0$: $\\dfrac{3}{2}t(t-4)=0\\Rightarrow t=0$ or $t=4$, so within the first 3 seconds there is no reversal ($v<0$ throughout) and the distance equals $\\left|s(3)-s(0)\\right|=13.5$ m."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上 Ans 印 (a) $-6$ m/s、(b) $-4.5$ m、(c) $6.5$ m，与题给 $a=3t-6$、$s(0)=0$ 重算的结果 $-13.5$ m 与 $13.5$ m 不符。老师自己算到 $s(3)=\\dfrac{27}{2}-27=-13.5$ m 却在 (b)、(c) 的答案栏抄了印刷值，本站以重算值为准，原卷答案照录在此备查。",
+          "textEn": "The sheet prints (a) $-6$ m/s, (b) $-4.5$ m, (c) $6.5$ m, which do not fit the given $a=3t-6$ with $s(0)=0$; recomputing gives $-13.5$ m and $13.5$ m. The teacher reaches $s(3)=\\dfrac{27}{2}-27=-13.5$ m but copies the printed values into (b) and (c); the recomputed answers are used here and the printed ones are recorded above."
+        }
+      ]
+    },
+    {
+      "no": "36",
+      "date": "2026-05-06",
+      "page": 4,
+      "file": "2026-05-06-p04-36.webp",
+      "nq": "notes/q/ch24/2026-05-06-p04-36.webp",
+      "topicZh": "速度函数给出的静止时刻、路程与加速度",
+      "topicEn": "Rest time, distance and acceleration from a velocity function",
+      "zh": "一物体沿直线运动，速度 $v\\,(\\text{m/s})$ 由 $v=t^{2}-4t+3$（$t\\ge0$）给出。已知初始位置 $s(0)=0$，求：<br>a) 物体第一次瞬时静止的时刻与该时刻的位置；<br>b) 前 4 秒内物体运动的总路程；<br>c) $t=4$ 秒时物体的加速度。",
+      "en": "An object moves along a straight line. Its velocity $v\\,(\\text{m/s})$ is given by $v=t^{2}-4t+3$, $t\\ge0$. Given initial position $s(0)=0$, find:<br>a) the time and position when the object first comes to instantaneous rest;<br>b) the total distance travelled in the first 4 seconds;<br>c) the acceleration of the object at $t=4$ seconds.",
+      "hint": "先解 $v=0$ 得 $t=1$、$3$，第一个是 $t=1$；再积分求 $s$。求总路程要按 $v$ 的符号分成 $0\\to1$、$1\\to3$、$3\\to4$ 三段。",
+      "hintEn": "Solve $v=0$ to get $t=1$ and $3$, of which $t=1$ is the first; then integrate for $s$. For the total distance, split at the sign changes into $0\\to1$, $1\\to3$ and $3\\to4$.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$v=0$：$t^{2}-4t+3=0\\Rightarrow(t-1)(t-3)=0$，第一次静止是 $t=1$ s。$s=\\displaystyle\\int(t^{2}-4t+3)\\,dt=\\dfrac{1}{3}t^{3}-2t^{2}+3t+C$，$s(0)=0\\Rightarrow C=0$，故 $s(1)=\\dfrac{1}{3}-2+3=\\dfrac{4}{3}$ m。",
+          "textEn": "$v=0$: $t^{2}-4t+3=0\\Rightarrow(t-1)(t-3)=0$, so the first rest is at $t=1$ s. With $s=\\dfrac{1}{3}t^{3}-2t^{2}+3t+C$ and $s(0)=0$ we get $C=0$, hence $s(1)=\\dfrac{1}{3}-2+3=\\dfrac{4}{3}$ m."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$s(1)=\\dfrac{4}{3}$、$s(3)=9-18+9=0$、$s(4)=\\dfrac{64}{3}-32+12=\\dfrac{4}{3}$。三段路程各为 $\\dfrac{4}{3}$，总路程 $=\\dfrac{4}{3}\\times3=4$ m。",
+          "textEn": "$s(1)=\\dfrac{4}{3}$, $s(3)=9-18+9=0$, $s(4)=\\dfrac{64}{3}-32+12=\\dfrac{4}{3}$. Each stretch contributes $\\dfrac{4}{3}$, so the total distance is $\\dfrac{4}{3}\\times3=4$ m."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$a=\\dfrac{dv}{dt}=2t-4$，$t=4$ 时 $a=8-4=4$ m/s$^{2}$。",
+          "textEn": "$a=\\dfrac{dv}{dt}=2t-4$, so at $t=4$, $a=8-4=4$ m/s$^{2}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "原卷这道题没有题号（被纸边遮住），按它在第 35 题之后的位置补编为 36；原卷只有英文题干，中文由本站补译。卷上 Ans：(a) 1 s、$\\dfrac{4}{3}$ m；(b) 4 m；(c) 4 m/s$^{2}$，与本站一致。",
+          "textEn": "This question carries no number on the sheet (the margin hides it); it is numbered 36 from its position after Q35. The stem exists only in English, so the Chinese is supplied here. The printed answers are (a) 1 s, $\\dfrac{4}{3}$ m; (b) 4 m; (c) 4 m/s$^{2}$, all matching."
+        }
+      ]
+    },
+    {
+      "no": "37",
+      "date": "2026-05-06",
+      "page": 5,
+      "file": "2026-05-06-p04-37.webp",
+      "nq": "notes/q/ch24/2026-05-06-p04-37.webp",
+      "topicZh": "速度 1−t² 的运动：返回原点与运动范围",
+      "topicEn": "Motion with v = 1 − t²: returning to the origin and the range of position",
+      "zh": "动点 $P$ 在 $x$ 轴上运动，通过原点 $O$ 后，经过时间 $t$ 秒的速度为 $v=1-t^{2}$ m/s。求：<br>a) 在时刻 $t$ 点 $P$ 的位置；<br>b) 点 $P$ 返回原点 $O$ 所需要的时间；<br>c) 在 $0\\le t\\le2$ 间，点 $P$ 的运动范围（即位置的最大值和最小值）。",
+      "en": "A moving point $P$ on the $x$-axis passes through the origin $O$; after $t$ seconds its velocity is $v=1-t^{2}$ m/s. Find:<br>a) the position of point $P$ at time $t$;<br>b) the time required for $P$ to return to the origin $O$;<br>c) the range of motion of $P$, i.e. the maximum and minimum positions, for $0\\le t\\le2$.",
+      "hint": "从原点出发，位置就是 $s=\\displaystyle\\int_{0}^{t}v\\,dt$；返回原点即 $s=0$ 的非零解；最大值、最小值出现在 $v=0$ 处与区间端点。",
+      "hintEn": "Starting at the origin, the position is $s=\\displaystyle\\int_{0}^{t}v\\,dt$; returning means the non-zero solution of $s=0$; the extremes occur where $v=0$ and at the endpoints.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$s=\\displaystyle\\int(1-t^{2})\\,dt=t-\\dfrac{1}{3}t^{3}+C$，由 $s(0)=0$ 得 $C=0$，故 $s=t-\\dfrac{t^{3}}{3}$。",
+          "textEn": "$s=\\displaystyle\\int(1-t^{2})\\,dt=t-\\dfrac{1}{3}t^{3}+C$ and $s(0)=0$ gives $C=0$, so $s=t-\\dfrac{t^{3}}{3}$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "令 $s=0$：$t-\\dfrac{t^{3}}{3}=0\\Rightarrow t\\left(3-t^{2}\\right)=0$，$t=0$ 是出发点，故返回原点需 $t=\\sqrt3$ s。",
+          "textEn": "Put $s=0$: $t-\\dfrac{t^{3}}{3}=0\\Rightarrow t\\left(3-t^{2}\\right)=0$; $t=0$ is the start, so $P$ returns at $t=\\sqrt3$ s."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$v=0$ 给出 $t=1$（区间内）。$s(1)=1-\\dfrac{1}{3}=\\dfrac{2}{3}$（最大）；$s(2)=2-\\dfrac{8}{3}=-\\dfrac{2}{3}$（最小），$s(0)=0$ 介于两者之间。故在 $[0,2]$ 上位置的最大值为 $\\dfrac{2}{3}$ m、最小值为 $-\\dfrac{2}{3}$ m。",
+          "textEn": "$v=0$ gives $t=1$ inside the interval. $s(1)=1-\\dfrac{1}{3}=\\dfrac{2}{3}$ is the maximum and $s(2)=2-\\dfrac{8}{3}=-\\dfrac{2}{3}$ the minimum, with $s(0)=0$ in between. Hence on $[0,2]$ the position ranges from $-\\dfrac{2}{3}$ m to $\\dfrac{2}{3}$ m."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans：(a) $t-\\dfrac{t^{3}}{3}$、(b) $\\sqrt3$ s、(c) 最大 $\\dfrac{2}{3}$ m、最小 $-\\dfrac{2}{3}$ m；老师在图旁标出 $t=0$（$s=0$）、$t=1$（$S_{max}$）、$t=\\sqrt3$（回原点）、$t=2$（$S_{min}$）四个关键点。",
+          "textEn": "The sheet prints Ans: (a) $t-\\dfrac{t^{3}}{3}$, (b) $\\sqrt3$ s, (c) max $\\dfrac{2}{3}$ m, min $-\\dfrac{2}{3}$ m. The teacher marks the four key instants on the sketch: $t=0$ ($s=0$), $t=1$ ($S_{max}$), $t=\\sqrt3$ (back at the origin) and $t=2$ ($S_{min}$)."
+        }
+      ]
+    },
+    {
+      "no": "38",
+      "date": "2026-05-06",
+      "page": 4,
+      "file": "2026-05-06-p04-38.webp",
+      "nq": "notes/q/ch24/2026-05-06-p04-38.webp",
+      "topicZh": "两质点相遇次数与最远距离",
+      "topicEn": "Two moving points: number of meetings and greatest separation",
+      "zh": "点 $A$ 以速度 $v_{A}=3t^{2}$ m/s 在一直线上运动，在此直线上有一个位于 $A$ 前方 $6$ m 处的点 $B$，与 $A$ 同时出发，并以速度 $v_{B}=12t-11$ m/s 沿同一直线运动。问：<br>a) 在 $0\\le t\\le5$ 范围内，点 $A$ 与点 $B$ 相遇几次？<br>b) 在 $0\\le t\\le5$ 范围内，当点 $A$ 与点 $B$ 相距最远时，$t$ 的值为多少？",
+      "en": "Point $A$ moves along a straight line with velocity $v_{A}=3t^{2}$ m/s. On the same line, point $B$ is $6$ m ahead of $A$ and starts simultaneously, moving with velocity $v_{B}=12t-11$ m/s. Find:<br>a) how many times $A$ and $B$ meet within $0\\le t\\le5$;<br>b) within $0\\le t\\le5$, the value of $t$ at which $A$ and $B$ are farthest apart.",
+      "hint": "各自积分得位移：$s_{A}=t^{3}$、$s_{B}=6t^{2}-11t+6$（别忘了 $B$ 的初位置是 $6$）。相遇就是 $s_{A}=s_{B}$；相距最远就是 $\\left|s_{A}-s_{B}\\right|$ 的最大值。",
+      "hintEn": "Integrate each velocity: $s_{A}=t^{3}$ and $s_{B}=6t^{2}-11t+6$ (do not forget $B$'s head start of $6$). They meet when $s_{A}=s_{B}$; the greatest separation is the maximum of $\\left|s_{A}-s_{B}\\right|$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$s_{A}=\\displaystyle\\int3t^{2}\\,dt=t^{3}+C_{1}$，$s_{A}(0)=0\\Rightarrow C_{1}=0$，故 $s_{A}=t^{3}$。",
+          "textEn": "$s_{A}=\\displaystyle\\int3t^{2}\\,dt=t^{3}+C_{1}$ with $s_{A}(0)=0$ gives $C_{1}=0$, so $s_{A}=t^{3}$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$s_{B}=\\displaystyle\\int(12t-11)\\,dt=6t^{2}-11t+C_{2}$，$s_{B}(0)=6\\Rightarrow C_{2}=6$，故 $s_{B}=6t^{2}-11t+6$。",
+          "textEn": "$s_{B}=\\displaystyle\\int(12t-11)\\,dt=6t^{2}-11t+C_{2}$ with $s_{B}(0)=6$ gives $C_{2}=6$, so $s_{B}=6t^{2}-11t+6$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "令 $s_{A}=s_{B}$：$t^{3}-6t^{2}+11t-6=0$。试根 $t=1$ 成立，分解得 $(t-1)(t-2)(t-3)=0$，故在 $0\\le t\\le5$ 内相遇 $3$ 次（$t=1,2,3$）。",
+          "textEn": "Put $s_{A}=s_{B}$: $t^{3}-6t^{2}+11t-6=0$. Since $t=1$ works, it factors as $(t-1)(t-2)(t-3)=0$, so the points meet $3$ times within $0\\le t\\le5$ (at $t=1,2,3$)."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "令 $D=s_{A}-s_{B}=t^{3}-6t^{2}+11t-6$，$D'=3t^{2}-12t+11=0\\Rightarrow t=2\\pm\\dfrac{\\sqrt3}{3}$，此时 $\\left|D\\right|\\approx0.38$。再看端点：$D(0)=-6$、$D(5)=125-150+55-6=24$。故相距最远发生在 $t=5$，距离 $24$ m。",
+          "textEn": "Let $D=s_{A}-s_{B}=t^{3}-6t^{2}+11t-6$; then $D'=3t^{2}-12t+11=0$ gives $t=2\\pm\\dfrac{\\sqrt3}{3}$, where $\\left|D\\right|\\approx0.38$. At the endpoints $D(0)=-6$ and $D(5)=125-150+55-6=24$. So the greatest separation occurs at $t=5$, with distance $24$ m."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans：(a) 3 次、(b) $t=5$，与本站一致。老师在 (b) 处写「$S_{min}=24$」，把「$A$ 相对 $B$ 的位移取最小（最负）时的绝对值」写成了 min；按距离衡量应是最大，值为 $24$ m。另外原卷把 $b)$ 问的 $t$ 值印作 $t=5$，而驻点 $t=2\\pm\\dfrac{\\sqrt3}{3}$ 只是局部极值（$0.38$ m），不要误答。",
+          "textEn": "The sheet prints (a) 3 times, (b) $t=5$, matching. In (b) the teacher writes $S_{min}=24$, a naming slip: measured as a distance this is the maximum, $24$ m. Note also that the stationary points $t=2\\pm\\dfrac{\\sqrt3}{3}$ only give a local extreme of about $0.38$ m, so they are not the answer."
+        }
+      ]
+    }
   ]
 }
