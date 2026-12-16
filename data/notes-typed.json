@@ -14201,6 +14201,370 @@
         "$20$"
       ],
       "ans": "C"
+    },
+    {
+      "no": "8",
+      "date": "2025-04-30",
+      "page": 1,
+      "file": "2025-04-30-p01-8.webp",
+      "nq": "notes/q/ch05/2025-04-30-p01-8.webp",
+      "topicZh": "由容积与造价建立函数（建模）",
+      "topicEn": "Building a cost function from a volume constraint",
+      "zh": "修筑一个容积为 $10000\\,\\mathrm{m}^{3}$、深 $10\\,\\mathrm{m}$ 的长方体水池，池壁每平方米造价为 RM $a$，池底每平方米造价为 RM $2a$。水池长不少于 $50\\,\\mathrm{m}$ 且不多于 $100\\,\\mathrm{m}$。试将水池总造价 $y$（RM）表示成水池长 $x$（m）的函数，并求其定义域。",
+      "en": "A cuboid reservoir of volume $10000\\,\\mathrm{m}^{3}$ and depth $10\\,\\mathrm{m}$ is to be built. The walls cost RM $a$ per square metre and the base costs RM $2a$ per square metre. The length of the reservoir is between $50\\,\\mathrm{m}$ and $100\\,\\mathrm{m}$ inclusive. Express the total cost $y$ (RM) as a function of the length $x$ (m), and state its domain.",
+      "hint": "先用容积把「宽」消掉：长 × 宽 × 深 $=10000$ 且深 $=10$，于是宽 $b=\\frac{1000}{x}$。再把五种面各自算面积乘单价——底面一块、前后两块、左右两块，别把单价 $a$ 与 $2a$ 记反。",
+      "hintEn": "First eliminate the width using the volume: length × width × depth $=10000$ with depth $=10$, so the width is $b=\\frac{1000}{x}$. Then price each face separately — one base, two front/back walls, two side walls — without swapping the rates $a$ and $2a$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "设长为 $x$、宽为 $b$（m）。由 $x\\cdot b\\cdot10=10000$ 得 $b=\\dfrac{1000}{x}$，此时底面积 $xb=1000\\,\\mathrm{m}^{2}$（与 $x$ 无关）。",
+          "textEn": "Let the length be $x$ and the width $b$ (in metres). From $x\\cdot b\\cdot10=10000$ we get $b=\\dfrac{1000}{x}$, and the base area is $xb=1000\\,\\mathrm{m}^{2}$, independent of $x$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "池底造价（单价 $2a$）：$1000\\times2a=2000a$。",
+          "textEn": "Cost of the base at RM $2a$ per square metre: $1000\\times2a=2000a$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "四壁造价（单价 $a$）：前后两面各 $10x$，左右两面各 $10b=\\dfrac{10000}{x}$，合计 $20x+\\dfrac{20000}{x}$，乘 $a$ 得 $20ax+\\dfrac{20000a}{x}$。",
+          "textEn": "Cost of the four walls at RM $a$ per square metre: the two front/back faces are $10x$ each and the two side faces are $10b=\\dfrac{10000}{x}$ each, totalling $20x+\\dfrac{20000}{x}$ square metres, i.e. $20ax+\\dfrac{20000a}{x}$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "相加：$y=2000a+20ax+\\dfrac{20000a}{x}$，定义域 $50\\le x\\le100$（即 $D_f=\\{x\\mid x\\in R,\\ 50\\le x\\le100\\}$）。",
+          "textEn": "Adding up: $y=2000a+20ax+\\dfrac{20000a}{x}$, with domain $50\\le x\\le100$, i.e. $D_f=\\{x\\mid x\\in R,\\ 50\\le x\\le100\\}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿写 $y=x\\cdot\\frac{1000}{x}\\cdot a+\\frac{1000}{x}\\cdot10\\times2\\times a+x\\times10\\times2\\times2a$，化简成 $1000a+\\frac{40000a}{x}+40ax$——它把**池底按单价 $a$、前后壁按单价 $2a$** 代入了，与题干「池底 $2a$、池壁 $a$」正好对调。本站按题意重算为 $y=2000a+20ax+\\frac{20000a}{x}$。校验：$x=50$、$b=20$ 时底 $1000\\times2a=2000a$、四壁 $(2\\times500+2\\times200)a=1400a$，合计 $3400a$；代回本站式子也得 $2000a+1000a+400a=3400a$，而代原稿式子得 $3800a$。定义域原稿写 $50\\le x\\le100$，与本站一致。",
+          "textEn": "The original writes $y=x\\cdot\\frac{1000}{x}\\cdot a+\\frac{1000}{x}\\cdot10\\times2\\times a+x\\times10\\times2\\times2a$, simplifying to $1000a+\\frac{40000a}{x}+40ax$ — it charges the **base at $a$ and the front/back walls at $2a$**, exactly swapping the rates given in the question (base $2a$, walls $a$). The site recomputes it as $y=2000a+20ax+\\frac{20000a}{x}$. Check with $x=50$, $b=20$: base $1000\\times2a=2000a$, walls $(2\\times500+2\\times200)a=1400a$, total $3400a$; the site's formula also gives $2000a+1000a+400a=3400a$, while the original's gives $3800a$. The domain $50\\le x\\le100$ matches."
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "date": "2025-04-30",
+      "page": 1,
+      "file": "2025-04-30-p01-9.webp",
+      "nq": "notes/q/ch05/2025-04-30-p01-9.webp",
+      "topicZh": "由实际情境确定定义域",
+      "topicEn": "Domain determined by a physical situation",
+      "zh": "列车从远处以 $30$ 米/秒的速度匀速减速驶向车站，到达车站后停在站上。列车速度 $v$（米/秒）与行车时间 $t$（秒）之间的函数关系为 $v=30-0.1t$。求这个函数的定义域。",
+      "en": "A train decelerates uniformly from $30\\ \\mathrm{m/s}$ towards a station and then stops there. Its speed $v$ (m/s) after $t$ seconds is given by $v=30-0.1t$. Find the domain of this function.",
+      "hint": "代数上 $v=30-0.1t$ 对一切实数都有意义，但速度不能为负——火车停住就不再按这个式子走。找出「刚出发」和「刚停下」两个时刻，夹在中间那段才是定义域。",
+      "hintEn": "Algebraically $v=30-0.1t$ is defined for all real $t$, but a speed cannot be negative — once the train stops, this formula no longer applies. Locate the moments of departure and of stopping; the domain is the stretch between them.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "出发时刻：$v=30$，即 $30=30-0.1t$，得 $t=0$。",
+          "textEn": "At departure $v=30$: $30=30-0.1t$, giving $t=0$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "停下时刻：$v=0$，即 $0=30-0.1t$，得 $0.1t=30$，$t=300$。",
+          "textEn": "At stopping $v=0$: $0=30-0.1t$, so $0.1t=30$ and $t=300$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "所以定义域为 $D=\\{t\\mid t\\in R,\\ 0\\le t\\le300\\}$（单位：秒）。",
+          "textEn": "Hence the domain is $D=\\{t\\mid t\\in R,\\ 0\\le t\\le300\\}$ (in seconds)."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "也可以从不等式入手：情境要求 $0\\le v\\le30$，即 $0\\le30-0.1t\\le30$；右边自动成立，左边给出 $t\\le300$，配上 $t\\ge0$ 同样得 $0\\le t\\le300$。",
+          "textEn": "From inequalities: the situation requires $0\\le v\\le30$, i.e. $0\\le30-0.1t\\le30$; the right inequality is automatic and the left gives $t\\le300$, which together with $t\\ge0$ yields $0\\le t\\le300$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿先标出「刚进站 $v=30$」「停下 $v=0$」两个时刻，再分别解方程得 $t=0$、$t=300$，写 $D=\\{t\\mid t\\in R,\\ 0\\le t\\le300\\}$，与本站一致。注意定义域的上界不是算出来的奇点，而是物理情境给的终点。",
+          "textEn": "The original marks the two moments ($v=30$ on arrival, $v=0$ when stopped), solves each equation for $t=0$ and $t=300$, and writes $D=\\{t\\mid t\\in R,\\ 0\\le t\\le300\\}$ — the same. Note the upper end is not an algebraic singularity but the physical end of the motion."
+        }
+      ]
+    },
+    {
+      "no": "3.2",
+      "date": "2025-04-30",
+      "page": 1,
+      "file": "2025-04-30-p01-3_2.webp",
+      "nq": "notes/q/ch05/2025-04-30-p01-3_2.webp",
+      "topicZh": "由反函数复合式反求原函数值",
+      "topicEn": "Recovering a function value from a composite with its inverse",
+      "zh": "已知 $g:R\\to R$，$g(x)=x-2$，$f:[0,\\infty)\\to(-\\infty,3]$，且 $(g\\circ f^{-1})(x)=\\dfrac{x^{2}-6x+1}{4}$。求 $f(9)$。",
+      "en": "Given $g:R\\to R$ with $g(x)=x-2$, and $f:[0,\\infty)\\to(-\\infty,3]$ such that $(g\\circ f^{-1})(x)=\\dfrac{x^{2}-6x+1}{4}$, find $f(9)$.",
+      "hint": "$g$ 只是「减 2」，所以由 $(g\\circ f^{-1})(x)$ 立刻读出 $f^{-1}(x)$；接着要反解 $f$，这里千万别漏掉题头 $f:[0,\\infty)\\to(-\\infty,3]$ 给出的值域——它决定开方取正支还是负支。",
+      "hintEn": "$g$ merely subtracts 2, so $f^{-1}(x)$ is read off immediately; then invert to get $f$. Do not overlook the codomain $(-\\infty,3]$ stated by $f:[0,\\infty)\\to(-\\infty,3]$ — it decides whether the square root takes the positive or the negative branch.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$(g\\circ f^{-1})(x)=g\\left(f^{-1}(x)\\right)=f^{-1}(x)-2$，故 $f^{-1}(x)-2=\\dfrac{x^{2}-6x+1}{4}$，即 $f^{-1}(x)=\\dfrac{x^{2}-6x+9}{4}=\\dfrac{(x-3)^{2}}{4}$。",
+          "textEn": "Since $(g\\circ f^{-1})(x)=f^{-1}(x)-2$, we get $f^{-1}(x)-2=\\dfrac{x^{2}-6x+1}{4}$, so $f^{-1}(x)=\\dfrac{x^{2}-6x+9}{4}=\\dfrac{(x-3)^{2}}{4}$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "反解：$y=\\dfrac{(x-3)^{2}}{4}$，即 $(x-3)^{2}=4y$，$x=3\\pm2\\sqrt{y}$。因为题给 $f$ 的值域是 $(-\\infty,3]$，即 $x\\le3$，必须取**负支** $x=3-2\\sqrt{y}$。",
+          "textEn": "Invert: $y=\\dfrac{(x-3)^{2}}{4}$ gives $(x-3)^{2}=4y$ and $x=3\\pm2\\sqrt{y}$. Since the stated codomain of $f$ is $(-\\infty,3]$, i.e. $x\\le3$, the **negative** branch $x=3-2\\sqrt{y}$ must be taken."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "所以 $f(x)=3-2\\sqrt{x}$（$x\\ge0$），$f(9)=3-2\\sqrt{9}=3-6=-3$。",
+          "textEn": "Hence $f(x)=3-2\\sqrt{x}$ for $x\\ge0$, and $f(9)=3-2\\sqrt{9}=3-6=-3$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "也可以绕开开方：设 $f(9)=u$，则 $f^{-1}(u)=9$，即 $\\dfrac{(u-3)^{2}}{4}=9$，$(u-3)^{2}=36$，$u=9$ 或 $u=-3$。再由值域 $(-\\infty,3]$ 舍去 $u=9$，得 $f(9)=-3$。（原稿的 Solution 2 走到这一步却取了 $u=9$，正是漏掉了值域限制。）",
+          "textEn": "Avoid the square root: let $f(9)=u$; then $f^{-1}(u)=9$, i.e. $\\dfrac{(u-3)^{2}}{4}=9$, $(u-3)^{2}=36$, so $u=9$ or $u=-3$. The codomain $(-\\infty,3]$ discards $u=9$, leaving $f(9)=-3$. (The original's Solution 2 reaches exactly this pair but keeps $u=9$, having dropped the codomain condition.)"
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿两路都写：Solution 1 得 $f^{-1}(x)=\\frac{(x-3)^{2}}{4}$ 后反解成 $f(x)=2\\sqrt{x}+3$、$f(9)=9$；Solution 2 由 $\\frac{x^{2}-6x+9}{4}=9$ 得 $x=9$ 或 $x=-3$，取 $x=9$。两路都取了正支，与题给的 $f:[0,\\infty)\\to(-\\infty,3]$ 矛盾——$2\\sqrt{x}+3$ 的值域是 $[3,\\infty)$，不是 $(-\\infty,3]$。本站更正为 $f(x)=3-2\\sqrt{x}$、$f(9)=-3$，并验证：$f^{-1}(-3)=\\frac{36}{4}=9$，代回原式 $g(9)=7=\\frac{(-3)^{2}-6(-3)+1}{4}=7$，完全自洽。",
+          "textEn": "The original gives two routes: Solution 1 inverts $f^{-1}(x)=\\frac{(x-3)^{2}}{4}$ into $f(x)=2\\sqrt{x}+3$ and $f(9)=9$; Solution 2 solves $\\frac{x^{2}-6x+9}{4}=9$ for $x=9$ or $x=-3$ and keeps $9$. Both take the positive branch, contradicting the stated $f:[0,\\infty)\\to(-\\infty,3]$ — the range of $2\\sqrt{x}+3$ is $[3,\\infty)$, not $(-\\infty,3]$. The site corrects this to $f(x)=3-2\\sqrt{x}$ and $f(9)=-3$, verified by $f^{-1}(-3)=\\frac{36}{4}=9$ and $g(9)=7=\\frac{(-3)^{2}-6(-3)+1}{4}$, which is fully consistent."
+        }
+      ]
+    },
+    {
+      "no": "3.4",
+      "date": "2025-04-30",
+      "page": 2,
+      "file": "2025-04-30-p02-3_4.webp",
+      "nq": "notes/q/ch05/2025-04-30-p02-3_4.webp",
+      "topicZh": "复合式给定时求反函数值",
+      "topicEn": "An inverse value from a given composite formula",
+      "zh": "已知 $f(1-2x)=4x+7$，求 $f^{-1}(5)$ 的值。",
+      "en": "Given $f(1-2x)=4x+7$, find the value of $f^{-1}(5)$.",
+      "hint": "两条路：换元 $t=1-2x$ 把 $f$ 的一般式求出来再反解；或者根本不管 $f$ 长什么样——$f^{-1}(5)$ 就是「让 $f$ 输出 5 的那个输入」，直接令 $4x+7=5$ 反求 $x$，再算 $1-2x$。",
+      "hintEn": "Two routes: substitute $t=1-2x$ to get a general formula for $f$ and invert it, or ignore the formula entirely — $f^{-1}(5)$ is the input making $f$ output 5, so set $4x+7=5$, solve for $x$ and evaluate $1-2x$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "换元：令 $t=1-2x$，则 $x=\\dfrac{1-t}{2}$，代入得 $f(t)=4\\cdot\\dfrac{1-t}{2}+7=2-2t+7=9-2t$，即 $f(x)=9-2x$。",
+          "textEn": "Substitute: let $t=1-2x$, so $x=\\dfrac{1-t}{2}$ and $f(t)=4\\cdot\\dfrac{1-t}{2}+7=2-2t+7=9-2t$, i.e. $f(x)=9-2x$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "求反函数：$y=9-2x$，$2x=9-y$，$x=\\dfrac{9-y}{2}$，故 $f^{-1}(x)=\\dfrac{9-x}{2}$。",
+          "textEn": "Invert: from $y=9-2x$ we get $2x=9-y$, $x=\\dfrac{9-y}{2}$, so $f^{-1}(x)=\\dfrac{9-x}{2}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$f^{-1}(5)=\\dfrac{9-5}{2}=2$。",
+          "textEn": "$f^{-1}(5)=\\dfrac{9-5}{2}=2$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "免求反函数：$f^{-1}(5)$ 就是解 $f(\\cdot)=5$ 的那个输入。令 $4x+7=5$ 得 $x=-\\dfrac12$，于是输入 $1-2x=1-2\\left(-\\dfrac12\\right)=2$，即 $f^{-1}(5)=2$。这也是原稿 Solution 2 的走法。",
+          "textEn": "Skip the inverse: $f^{-1}(5)$ is the input with $f(\\text{input})=5$. Setting $4x+7=5$ gives $x=-\\dfrac12$, so the input is $1-2x=1-2\\left(-\\dfrac12\\right)=2$, i.e. $f^{-1}(5)=2$ — the original's Solution 2."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿两法都完整：Solution 1 换元得 $f(x)=9-2x$、$f^{-1}(x)=\\frac{9-x}{2}$、$f^{-1}(5)=2$；Solution 2 令 $4x+7=5$ 反推输入为 $2$。结论一致，本站照录。",
+          "textEn": "The original carries both through: Solution 1 substitutes to get $f(x)=9-2x$, $f^{-1}(x)=\\frac{9-x}{2}$ and $f^{-1}(5)=2$; Solution 2 sets $4x+7=5$ and recovers the input $2$. The conclusions agree and are reproduced here."
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "date": "2025-05-07",
+      "page": 2,
+      "file": "2025-05-07-p02-9.webp",
+      "nq": "notes/q/ch05/2025-05-07-p02-9.webp",
+      "topicZh": "根式加分式的定义域（复习课重讲）",
+      "topicEn": "Domain of a square root plus a fraction (revision)",
+      "zh": "求函数 $f(x)=\\sqrt{x+1}+\\dfrac{1}{2-x}$ 的定义域。",
+      "en": "Find the domain of $f(x)=\\sqrt{x+1}+\\dfrac{1}{2-x}$.",
+      "hint": "两处限制：根号里非负、分母不为零，取交集。$-1$ 处根号可以为零所以取实点，$2$ 处分母为零所以挖掉。",
+      "hintEn": "Two restrictions — non-negative radicand and non-zero denominator — intersected. At $-1$ the root may be zero so the point is included; at $2$ the denominator vanishes so it is removed.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "根号内非负：$x+1\\ge0$，即 $x\\ge-1$。",
+          "textEn": "Radicand non-negative: $x+1\\ge0$, i.e. $x\\ge-1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "分母不为零：$2-x\\ne0$，即 $x\\ne2$。",
+          "textEn": "Denominator non-zero: $2-x\\ne0$, i.e. $x\\ne2$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "数轴上取交：$[-1,2)\\cup(2,\\infty)$，选 **A**。",
+          "textEn": "Intersecting on the number line: $[-1,2)\\cup(2,\\infty)$, answer **A**."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "本题与 2025-07-30 的第 9 题是同一道，这里是复习课上又讲了一遍，故单独留卡。原稿右侧写 $1°\\sqrt{}\\ge0$、$2°$ 分母 $\\ne0$，得 $x\\ge-1$、$x\\ne2$，圈 A，与本站一致。",
+          "textEn": "This is the same question as Question 9 of 2025-07-30, re-taught in a revision lesson, so it keeps its own card. The original notes $1°\\sqrt{}\\ge0$ and $2°$ denominator $\\ne0$, obtaining $x\\ge-1$, $x\\ne2$ and ticking A — the same."
+        }
+      ],
+      "opts": [
+        "$[-1,2)\\cup(2,\\infty)$",
+        "$(-1,2)\\cup(2,\\infty)$",
+        "$x\\ge-1$",
+        "$x>-1$"
+      ],
+      "ans": "A"
+    },
+    {
+      "no": "10",
+      "date": "2025-05-07",
+      "page": 2,
+      "file": "2025-05-07-p02-10.webp",
+      "nq": "notes/q/ch05/2025-05-07-p02-10.webp",
+      "topicZh": "自反函数的不动条件（复习课重讲）",
+      "topicEn": "Where a function equals its inverse (revision)",
+      "zh": "函数 $f(x)=\\dfrac{2x}{x-4}$，$x\\ne4$。求使 $f=f^{-1}$ 的非零 $x$ 值。",
+      "en": "A function $f(x)=\\dfrac{2x}{x-4}$, $x\\ne4$. Find the non-zero value of $x$ for which $f=f^{-1}$.",
+      "hint": "求出 $f^{-1}(x)=\\dfrac{4x}{x-2}$ 后令两式相等，交叉相乘得 $2x^{2}-12x=0$，两根一零一非零，按题意取非零那个。",
+      "hintEn": "Find $f^{-1}(x)=\\dfrac{4x}{x-2}$, equate the two expressions and cross-multiply to get $2x^{2}-12x=0$; one root is zero and the question asks for the other.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$y=\\dfrac{2x}{x-4}$ 去分母：$xy-4y=2x$，$x(y-2)=4y$，$x=\\dfrac{4y}{y-2}$，故 $f^{-1}(x)=\\dfrac{4x}{x-2}$。",
+          "textEn": "From $y=\\dfrac{2x}{x-4}$: $xy-4y=2x$, $x(y-2)=4y$, $x=\\dfrac{4y}{y-2}$, so $f^{-1}(x)=\\dfrac{4x}{x-2}$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "令 $\\dfrac{2x}{x-4}=\\dfrac{4x}{x-2}$，交叉相乘 $2x(x-2)=4x(x-4)$，即 $2x^{2}-4x=4x^{2}-16x$。",
+          "textEn": "Set $\\dfrac{2x}{x-4}=\\dfrac{4x}{x-2}$ and cross-multiply: $2x(x-2)=4x(x-4)$, i.e. $2x^{2}-4x=4x^{2}-16x$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "整理 $2x^{2}-12x=0$，$2x(x-6)=0$，$x=0$ 或 $x=6$；取非零值 $x=6$。",
+          "textEn": "This gives $2x^{2}-12x=0$, $2x(x-6)=0$, so $x=0$ or $x=6$; the non-zero value is $x=6$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷四个选项印作 8 / 12 / 18 / 20，老师在选项右侧手写 $x=6$——正确值是 6，四个选项中并没有。对照 2025-07-30 同一道题的版本，那里的选项 A 正是「6」，所以本份的 A 项（8）应是误印或改写遗留，本站按 A 记答案并在此说明。",
+          "textEn": "The printed options are 8 / 12 / 18 / 20, and the teacher wrote $x=6$ beside them — the correct value 6 is not among the choices. In the 2025-07-30 version of the same question option A reads \"6\", so the 8 here is presumably a misprint; the site records A as the answer and flags the issue here."
+        }
+      ],
+      "opts": [
+        "$8$",
+        "$12$",
+        "$18$",
+        "$20$"
+      ],
+      "ans": "A"
+    },
+    {
+      "no": "19",
+      "date": "2025-05-14",
+      "page": 8,
+      "file": "2025-05-14-p08-19.webp",
+      "nq": "notes/q/ch05/2025-05-14-p08-19.webp",
+      "topicZh": "复合函数反求外层函数（复习课重讲）",
+      "topicEn": "Recovering the outer function (revision)",
+      "zh": "已知 $f(x)=2x^{2}+7$ 及 $g\\circ f(x)=4x^{4}+22x^{2}+29$，求 $g(x)$。",
+      "en": "Given $f(x)=2x^{2}+7$ and $g\\circ f(x)=4x^{4}+22x^{2}+29$, find $g(x)$.",
+      "hint": "令 $y=f(x)=2x^{2}+7$，把右边整体改用 $y$ 表示：$2x^{2}=y-7$，故 $4x^{4}=(y-7)^{2}$、$22x^{2}=11(y-7)$，整理后把 $y$ 换回 $x$。",
+      "hintEn": "Let $y=f(x)=2x^{2}+7$ and rewrite the right side in $y$: $2x^{2}=y-7$, so $4x^{4}=(y-7)^{2}$ and $22x^{2}=11(y-7)$; simplify, then rename $y$ back to $x$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "令 $y=2x^{2}+7$，则 $2x^{2}=y-7$。",
+          "textEn": "Put $y=2x^{2}+7$; then $2x^{2}=y-7$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$g(y)=(y-7)^{2}+11(y-7)+29=y^{2}-14y+49+11y-77+29=y^{2}-3y+1$。",
+          "textEn": "$g(y)=(y-7)^{2}+11(y-7)+29=y^{2}-14y+49+11y-77+29=y^{2}-3y+1$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "故 $g(x)=x^{2}-3x+1$，选 **A**。",
+          "textEn": "So $g(x)=x^{2}-3x+1$, answer **A**."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "本题与 2025-07-30 的第 1 题同一道（那份的选项把正确答案排在 E）。原稿写 $g(2x^{2}+7)=4x^{4}+22x^{2}+29$、令 $2x^{2}+7=y$ 后得 $g(y)=y^{2}-3y+1$，圈 A，与本站一致。",
+          "textEn": "This is the same question as Question 1 of 2025-07-30 (where the correct option sat at E). The original writes $g(2x^{2}+7)=4x^{4}+22x^{2}+29$, substitutes $2x^{2}+7=y$ and obtains $g(y)=y^{2}-3y+1$, ticking A — the same."
+        }
+      ],
+      "opts": [
+        "$x^{2}-3x+1$",
+        "$x^{2}-3x-1$",
+        "$x^{2}+3x+1$",
+        "$x^{2}+3x-1$"
+      ],
+      "ans": "A"
+    },
+    {
+      "no": "20",
+      "date": "2025-05-14",
+      "page": 8,
+      "file": "2025-05-14-p08-20.webp",
+      "nq": "notes/q/ch05/2025-05-14-p08-20.webp",
+      "topicZh": "复合函数的反函数次序",
+      "topicEn": "The order of inverses of a composite",
+      "zh": "若 $f\\circ g(x)=\\dfrac{x+1}{x-2}$，$x\\ne2$，求 $g^{-1}\\circ f^{-1}(x)$。",
+      "en": "If $f\\circ g(x)=\\dfrac{x+1}{x-2}$, $x\\ne2$, find $g^{-1}\\circ f^{-1}(x)$.",
+      "hint": "关键恒等式 $(f\\circ g)^{-1}=g^{-1}\\circ f^{-1}$——次序要反过来，题目问的正是这个式子。所以只需求 $f\\circ g$ 的反函数，不必分别求 $f^{-1}$ 与 $g^{-1}$。",
+      "hintEn": "The key identity $(f\\circ g)^{-1}=g^{-1}\\circ f^{-1}$ reverses the order, and that is exactly what is asked. So find the inverse of $f\\circ g$ alone — no need for $f^{-1}$ and $g^{-1}$ separately.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "用恒等式 $(f\\circ g)^{-1}=g^{-1}\\circ f^{-1}$，所求就是 $f\\circ g$ 的反函数。",
+          "textEn": "By $(f\\circ g)^{-1}=g^{-1}\\circ f^{-1}$, the required expression is the inverse of $f\\circ g$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$y=\\dfrac{x+1}{x-2}$ 去分母：$xy-2y=x+1$，$x(y-1)=2y+1$，$x=\\dfrac{2y+1}{y-1}$。",
+          "textEn": "From $y=\\dfrac{x+1}{x-2}$: $xy-2y=x+1$, $x(y-1)=2y+1$, $x=\\dfrac{2y+1}{y-1}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "所以 $g^{-1}\\circ f^{-1}(x)=\\dfrac{2x+1}{x-1}$，选 **D**。",
+          "textEn": "Hence $g^{-1}\\circ f^{-1}(x)=\\dfrac{2x+1}{x-1}$, answer **D**."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿先写 $(f\\circ g)^{-1}=g^{-1}\\circ f^{-1}$、$(h\\circ k)^{-1}=k^{-1}\\circ h^{-1}$，再反解 $y=\\frac{x+1}{x-2}$ 得 $\\frac{2x+1}{x-1}$，圈 D。易错点：若误用 $f^{-1}\\circ g^{-1}$ 会得到倒数次序的式子，选项 B、C 正是这样设的干扰项。",
+          "textEn": "The original first states $(f\\circ g)^{-1}=g^{-1}\\circ f^{-1}$ and $(h\\circ k)^{-1}=k^{-1}\\circ h^{-1}$, then inverts $y=\\frac{x+1}{x-2}$ to $\\frac{2x+1}{x-1}$ and ticks D. The trap: using $f^{-1}\\circ g^{-1}$ instead reverses the order, which is exactly what distractors B and C offer."
+        }
+      ],
+      "opts": [
+        "$\\dfrac{2x+1}{x+1}$",
+        "$\\dfrac{2x-1}{x-1}$",
+        "$\\dfrac{2x-1}{x+1}$",
+        "$\\dfrac{2x+1}{x-1}$"
+      ],
+      "ans": "D"
     }
   ],
   "7": [
