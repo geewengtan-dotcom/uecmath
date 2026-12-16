@@ -35911,6 +35911,157 @@
           "textEn": "The original leaves a single blank, but $(4-2p)^{2}=36$ has two branches; this site lists both answers and notes that dropping one is a common loss of marks."
         }
       ]
+    },
+    {
+      "no": "4",
+      "date": "2026-09-09",
+      "page": 2,
+      "file": "2026-09-09-p02-4.webp",
+      "files": [
+        "2026-09-09-p02-4.webp",
+        "2026-09-09-p03-4.webp"
+      ],
+      "nq": "notes/q/ch17/2026-09-09-p02-4.webp",
+      "topicZh": "分点公式·共线定位",
+      "topicEn": "Section formula and collinearity",
+      "figs": [
+        {
+          "src": "notes/q/ch17/2026-09-09-p02-4.svg",
+          "alt": "三角形 OAB，P 在 AB 上使 AP:PB=1:2，M 是 OP 中点，直线 AM 延长交 OB 于 N",
+          "caption": "三角形 $OAB$：$\\vec{OA}=\\mathbf a$、$\\vec{OB}=\\mathbf b$，$AP:PB=1:2$，$M$ 为 $OP$ 中点，$AM$ 延长交 $OB$ 于 $N$",
+          "captionEn": "Triangle $OAB$ with $\\vec{OA}=\\mathbf a$, $\\vec{OB}=\\mathbf b$, $AP:PB=1:2$, $M$ the midpoint of $OP$, and $AM$ produced meeting $OB$ at $N$"
+        }
+      ],
+      "zh": "如图，$\\vec{OA}=\\mathbf a$、$\\vec{OB}=\\mathbf b$，$\\dfrac{AP}{PB}=\\dfrac12$，且 $OM=MP$。<br>(a) 试以 $\\mathbf a$ 与 $\\mathbf b$ 表示下列各项：(i) $\\vec{OP}$；(ii) $\\vec{OM}$；(iii) $\\vec{AM}$。<br>(b) 若 $\\vec{AM}=k\\vec{AN}$，试求 $\\vec{ON}$。已知 $\\vec{ON}=h\\vec{OB}$，求 $k$ 与 $h$ 之值。",
+      "en": "In the figure, $\\vec{OA}=\\mathbf a$, $\\vec{OB}=\\mathbf b$, $\\dfrac{AP}{PB}=\\dfrac12$ and $OM=MP$.<br>(a) Express the following in terms of $\\mathbf a$ and $\\mathbf b$: (i) $\\vec{OP}$; (ii) $\\vec{OM}$; (iii) $\\vec{AM}$.<br>(b) If $\\vec{AM}=k\\vec{AN}$, find $\\vec{ON}$. Given that $\\vec{ON}=h\\vec{OB}$, find the values of $k$ and $h$.",
+      "hint": "(a) $P$ 把 $AB$ 分成 $1:2$，用分点公式时权重是「反着给」——靠 $B$ 近的那段比例乘 $\\vec{OA}$。(b) $N$ 在 $OB$ 上，所以 $\\vec{ON}$ 里不该有 $\\mathbf a$ 的成分，让 $\\mathbf a$ 的系数等于 0 就能定 $k$。",
+      "hintEn": "(a) $P$ divides $AB$ in the ratio $1:2$, and in the section formula the weights go the opposite way — the share near $B$ multiplies $\\vec{OA}$. (b) $N$ lies on $OB$, so $\\vec{ON}$ must have no $\\mathbf a$ component; setting the coefficient of $\\mathbf a$ to zero pins down $k$.",
+      "sol": [
+        {
+          "label": "(a)(i) OP",
+          "labelEn": "(a)(i) OP",
+          "text": "$P$ 内分 $AB$ 成 $AP:PB=1:2$，由分点公式<br>$\\vec{OP}=\\dfrac{2\\vec{OA}+1\\vec{OB}}{1+2}=\\dfrac{2}{3}\\mathbf a+\\dfrac{1}{3}\\mathbf b$。",
+          "textEn": "$P$ divides $AB$ internally with $AP:PB=1:2$, so by the section formula<br>$\\vec{OP}=\\dfrac{2\\vec{OA}+1\\vec{OB}}{1+2}=\\dfrac{2}{3}\\mathbf a+\\dfrac{1}{3}\\mathbf b$."
+        },
+        {
+          "label": "(a)(ii) OM",
+          "labelEn": "(a)(ii) OM",
+          "text": "$M$ 是 $OP$ 中点：$\\vec{OM}=\\dfrac12\\vec{OP}=\\dfrac{1}{3}\\mathbf a+\\dfrac{1}{6}\\mathbf b$。",
+          "textEn": "$M$ is the midpoint of $OP$: $\\vec{OM}=\\dfrac12\\vec{OP}=\\dfrac{1}{3}\\mathbf a+\\dfrac{1}{6}\\mathbf b$."
+        },
+        {
+          "label": "(a)(iii) AM",
+          "labelEn": "(a)(iii) AM",
+          "text": "$\\vec{AM}=\\vec{OM}-\\vec{OA}=\\left(\\dfrac{1}{3}\\mathbf a+\\dfrac{1}{6}\\mathbf b\\right)-\\mathbf a=-\\dfrac{2}{3}\\mathbf a+\\dfrac{1}{6}\\mathbf b$。",
+          "textEn": "$\\vec{AM}=\\vec{OM}-\\vec{OA}=\\left(\\dfrac{1}{3}\\mathbf a+\\dfrac{1}{6}\\mathbf b\\right)-\\mathbf a=-\\dfrac{2}{3}\\mathbf a+\\dfrac{1}{6}\\mathbf b$."
+        },
+        {
+          "label": "(b) 定 k 与 h",
+          "labelEn": "(b) Find k and h",
+          "text": "由 $\\vec{AM}=k\\vec{AN}$ 得 $\\vec{AN}=\\dfrac1k\\vec{AM}$，故<br>$\\vec{ON}=\\vec{OA}+\\vec{AN}=\\mathbf a+\\dfrac1k\\left(-\\dfrac{2}{3}\\mathbf a+\\dfrac{1}{6}\\mathbf b\\right)=\\left(1-\\dfrac{2}{3k}\\right)\\mathbf a+\\dfrac{1}{6k}\\mathbf b$。<br>题设 $\\vec{ON}=h\\vec{OB}=h\\mathbf b$ 里没有 $\\mathbf a$，所以<br>$1-\\dfrac{2}{3k}=0 \\Rightarrow k=\\dfrac23$，<br>再代回得 $h=\\dfrac{1}{6k}=\\dfrac{1}{6\\cdot\\frac23}=\\boxed{\\dfrac14}$。<br>答：$\\vec{ON}=\\dfrac14\\mathbf b$，$k=\\dfrac23$、$h=\\dfrac14$。",
+          "textEn": "From $\\vec{AM}=k\\vec{AN}$ we get $\\vec{AN}=\\dfrac1k\\vec{AM}$, hence<br>$\\vec{ON}=\\vec{OA}+\\vec{AN}=\\mathbf a+\\dfrac1k\\left(-\\dfrac{2}{3}\\mathbf a+\\dfrac{1}{6}\\mathbf b\\right)=\\left(1-\\dfrac{2}{3k}\\right)\\mathbf a+\\dfrac{1}{6k}\\mathbf b$.<br>The given $\\vec{ON}=h\\vec{OB}=h\\mathbf b$ contains no $\\mathbf a$, so<br>$1-\\dfrac{2}{3k}=0 \\Rightarrow k=\\dfrac23$,<br>and then $h=\\dfrac{1}{6k}=\\dfrac{1}{6\\cdot\\frac23}=\\boxed{\\dfrac14}$.<br>Answer: $\\vec{ON}=\\dfrac14\\mathbf b$, $k=\\dfrac23$, $h=\\dfrac14$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "由 $\\vec{AM}=k\\vec{AN}$ 知 $AM:MN=k:(1-k)$，即 $M$ 内分 $AN$，反过来用分点公式：$\\vec{OM}=k\\vec{ON}+(1-k)\\vec{OA}$。<br>解出 $\\vec{ON}=\\dfrac1k\\vec{OM}-\\dfrac{1-k}{k}\\mathbf a=\\dfrac{1}{6k}\\mathbf b+\\dfrac{3k-2}{3k}\\mathbf a$。<br>同样令 $\\mathbf a$ 的系数为 0：$3k-2=0$，$k=\\dfrac23$，$h=\\dfrac{1}{6k}=\\dfrac14$。这条路径不必先写 $\\vec{AN}$，直接套分点公式即可，也是老师原稿走的路。",
+          "textEn": "From $\\vec{AM}=k\\vec{AN}$ we have $AM:MN=k:(1-k)$, i.e. $M$ divides $AN$ internally, so the section formula read backwards gives $\\vec{OM}=k\\vec{ON}+(1-k)\\vec{OA}$.<br>Hence $\\vec{ON}=\\dfrac1k\\vec{OM}-\\dfrac{1-k}{k}\\mathbf a=\\dfrac{1}{6k}\\mathbf b+\\dfrac{3k-2}{3k}\\mathbf a$.<br>Again the coefficient of $\\mathbf a$ must vanish: $3k-2=0$, so $k=\\dfrac23$ and $h=\\dfrac{1}{6k}=\\dfrac14$. This route skips $\\vec{AN}$ entirely and is the one taken in the teacher's notes."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "$h=\\dfrac{ON}{OB}=\\dfrac14$ 说明 $N$ 落在 $OB$ 上很靠近 $O$ 的地方，与图上位置相符。<br>第二片 `2026-09-09-p03-4` 是同一题在下一页的印刷版与老师最终答案（$\\vec{ON}=\\dfrac{1}{6k}\\mathbf b+\\dfrac{3k-2}{3k}\\mathbf a$，$h=\\dfrac14$、$k=\\dfrac23$），与本站结果一致，切片已去掉页底第 5 题的残行。",
+          "textEn": "$h=\\dfrac{ON}{OB}=\\dfrac14$ puts $N$ quite close to $O$ on $OB$, matching the figure.<br>The second scan `2026-09-09-p03-4` is the printed version of the same question on the next page together with the teacher's final answer ($\\vec{ON}=\\dfrac{1}{6k}\\mathbf b+\\dfrac{3k-2}{3k}\\mathbf a$, $h=\\dfrac14$, $k=\\dfrac23$); it agrees with the result here, and the crop has been trimmed of the stray opening line of question 5."
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "date": "2026-09-09",
+      "page": 3,
+      "file": "2026-09-09-p03-5.webp",
+      "nq": "notes/q/ch17/2026-09-09-p03-5.webp",
+      "topicZh": "两线交点·双系数比较",
+      "topicEn": "Intersecting cevians, comparing coefficients",
+      "figs": [
+        {
+          "src": "notes/q/ch17/2026-09-09-p03-5.svg",
+          "alt": "三角形 OAB，F 在 OA 上使 OF=k·OA，E 在 AB 上使 AE=h·AB，线段 BF 与 OE 交于 X",
+          "caption": "三角形 $OAB$：$\\vec{OF}=k\\vec{OA}$、$\\vec{AE}=h\\vec{AB}$，$BF$ 与 $OE$ 交于 $X$",
+          "captionEn": "Triangle $OAB$ with $\\vec{OF}=k\\vec{OA}$, $\\vec{AE}=h\\vec{AB}$; the segments $BF$ and $OE$ meet at $X$"
+        }
+      ],
+      "zh": "如图，$\\vec{OA}=\\mathbf a$、$\\vec{OB}=\\mathbf b$、$\\vec{OF}=k\\vec{OA}$ 及 $\\vec{AE}=h\\vec{AB}$。线段 $BF$ 与 $OE$ 交于 $X$。<br>(i) 若 $\\vec{OX}=\\dfrac25\\vec{OE}$ 及 $\\vec{XB}=\\dfrac45\\vec{FB}$，以 $\\mathbf a,\\mathbf b,k,h$ 表示 $\\vec{OX}$ 和 $\\vec{XB}$。<br>(ii) 据此，求 $k$ 及 $h$ 的值。",
+      "en": "In the figure, $\\vec{OA}=\\mathbf a$, $\\vec{OB}=\\mathbf b$, $\\vec{OF}=k\\vec{OA}$ and $\\vec{AE}=h\\vec{AB}$. The segments $BF$ and $OE$ meet at $X$.<br>(i) If $\\vec{OX}=\\dfrac25\\vec{OE}$ and $\\vec{XB}=\\dfrac45\\vec{FB}$, express $\\vec{OX}$ and $\\vec{XB}$ in terms of $\\mathbf a,\\mathbf b,k,h$.<br>(ii) Hence find the values of $k$ and $h$.",
+      "hint": "(i) $\\vec{XB}=\\frac45\\vec{FB}$ 意思是 $FX:XB=1:4$，所以 $X$ 内分 $FB$，用分点公式时 $\\vec{OF}$ 配 4、$\\vec{OB}$ 配 1。(ii) 同一个 $\\vec{OX}$ 有两条路：从 $FB$ 走（含 $k$）与从 $OE$ 走（含 $h$），比较 $\\mathbf a$、$\\mathbf b$ 的系数即可。",
+      "hintEn": "(i) $\\vec{XB}=\\frac45\\vec{FB}$ means $FX:XB=1:4$, so $X$ divides $FB$ internally; in the section formula $\\vec{OF}$ takes the weight 4 and $\\vec{OB}$ the weight 1. (ii) The same $\\vec{OX}$ has two descriptions — along $FB$ (carrying $k$) and along $OE$ (carrying $h$); compare coefficients of $\\mathbf a$ and $\\mathbf b$.",
+      "sol": [
+        {
+          "label": "(i) 表示 OX 与 XB",
+          "labelEn": "(i) Express OX and XB",
+          "text": "由 $\\vec{XB}=\\dfrac45\\vec{FB}$ 得 $FX:XB=1:4$，$X$ 内分 $FB$。分点公式：<br>$\\vec{OX}=\\dfrac{4\\vec{OF}+1\\vec{OB}}{1+4}=\\dfrac45\\vec{OF}+\\dfrac15\\vec{OB}=\\dfrac45k\\mathbf a+\\dfrac15\\mathbf b$。<br>再由减法：$\\vec{XB}=\\vec{OB}-\\vec{OX}=\\mathbf b-\\left(\\dfrac45k\\mathbf a+\\dfrac15\\mathbf b\\right)=\\dfrac45\\mathbf b-\\dfrac45k\\mathbf a$。",
+          "textEn": "From $\\vec{XB}=\\dfrac45\\vec{FB}$ we get $FX:XB=1:4$, so $X$ divides $FB$ internally. By the section formula,<br>$\\vec{OX}=\\dfrac{4\\vec{OF}+1\\vec{OB}}{1+4}=\\dfrac45\\vec{OF}+\\dfrac15\\vec{OB}=\\dfrac45k\\mathbf a+\\dfrac15\\mathbf b$.<br>Then $\\vec{XB}=\\vec{OB}-\\vec{OX}=\\mathbf b-\\left(\\dfrac45k\\mathbf a+\\dfrac15\\mathbf b\\right)=\\dfrac45\\mathbf b-\\dfrac45k\\mathbf a$."
+        },
+        {
+          "label": "(ii) 两支路比较系数",
+          "labelEn": "(ii) Compare the two routes",
+          "text": "另一条路：$\\vec{OE}=\\vec{OA}+\\vec{AE}=\\mathbf a+h(\\mathbf b-\\mathbf a)=(1-h)\\mathbf a+h\\mathbf b$，<br>所以 $\\vec{OX}=\\dfrac25\\vec{OE}=\\dfrac{2(1-h)}{5}\\mathbf a+\\dfrac{2h}{5}\\mathbf b$。<br>与 (i) 的 $\\vec{OX}=\\dfrac{4k}{5}\\mathbf a+\\dfrac15\\mathbf b$ 逐项比较：<br>$\\dfrac{2h}{5}=\\dfrac15 \\Rightarrow h=\\dfrac12$；<br>$\\dfrac{2(1-h)}{5}=\\dfrac{4k}{5} \\Rightarrow 2\\left(1-\\dfrac12\\right)=4k \\Rightarrow k=\\dfrac14$。<br>答：$k=\\dfrac14$、$h=\\dfrac12$（即 $OF=\\dfrac14OA$、$AE=\\dfrac12AB$）。",
+          "textEn": "The other route: $\\vec{OE}=\\vec{OA}+\\vec{AE}=\\mathbf a+h(\\mathbf b-\\mathbf a)=(1-h)\\mathbf a+h\\mathbf b$,<br>so $\\vec{OX}=\\dfrac25\\vec{OE}=\\dfrac{2(1-h)}{5}\\mathbf a+\\dfrac{2h}{5}\\mathbf b$.<br>Comparing with $\\vec{OX}=\\dfrac{4k}{5}\\mathbf a+\\dfrac15\\mathbf b$ from (i), term by term:<br>$\\dfrac{2h}{5}=\\dfrac15 \\Rightarrow h=\\dfrac12$;<br>$\\dfrac{2(1-h)}{5}=\\dfrac{4k}{5} \\Rightarrow 2\\left(1-\\dfrac12\\right)=4k \\Rightarrow k=\\dfrac14$.<br>Answer: $k=\\dfrac14$, $h=\\dfrac12$ (i.e. $OF=\\dfrac14OA$, $AE=\\dfrac12AB$)."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "(ii) 老师原稿另用 $\\vec{OX}+\\vec{XB}=\\vec{OB}$ 回代验证，得到 $\\mathbf b=\\mathbf b$ 的恒等式，注明「无用」——这不是漏算，而是该检查在本题里本来就不提供新信息（因为 $\\vec{XB}$ 正是由 $\\vec{OB}-\\vec{OX}$ 定义的）。真正定 $k,h$ 的是两条支路的系数比较。<br>$h=\\dfrac12$ 表示 $E$ 是 $AB$ 的中点，图上 $E$ 的位置与此相符。",
+          "textEn": "In (ii) the teacher also substituted back through $\\vec{OX}+\\vec{XB}=\\vec{OB}$ and obtained the identity $\\mathbf b=\\mathbf b$, marked \"无用\" (useless) — that is not a slip: this check simply carries no new information here, since $\\vec{XB}$ was defined as $\\vec{OB}-\\vec{OX}$. What fixes $k$ and $h$ is comparing the two routes' coefficients.<br>$h=\\dfrac12$ says $E$ is the midpoint of $AB$, consistent with its position in the figure."
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "date": "2026-09-09",
+      "page": 3,
+      "file": "2026-09-09-p03-6.webp",
+      "nq": "notes/q/ch17/2026-09-09-p03-6.webp",
+      "topicZh": "长方形·绕边求和",
+      "topicEn": "Rectangle: summing along the sides",
+      "figs": [
+        {
+          "src": "notes/q/ch17/2026-09-09-p03-6.svg",
+          "alt": "长方形 OABC，X 在 AB 上使 AX:XB=1:3，Y 在 BC 上使 BY:YC=2:3，连 OX、XY 与对角线 OB",
+          "caption": "长方形 $OABC$：$X\\in AB$ 且 $AX:XB=1:3$，$Y\\in BC$ 且 $BY:YC=2:3$",
+          "captionEn": "Rectangle $OABC$ with $X\\in AB$, $AX:XB=1:3$ and $Y\\in BC$, $BY:YC=2:3$"
+        }
+      ],
+      "zh": "$OABC$ 是一个长方形。若 $X$、$Y$ 分别为边 $AB$、$BC$ 上的点，且 $AX:XB=1:3$，及 $BY:YC=2:3$，又若 $\\vec{OA}=\\mathbf a$、$\\vec{OB}=\\mathbf b$。试以 $\\lambda\\mathbf a+\\mu\\mathbf b$ 的形式表示 (i) $\\vec{OX}$、(ii) $\\vec{XY}$，式中 $\\lambda$ 与 $\\mu$ 都是常数。",
+      "en": "$OABC$ is a rectangle. Points $X$ and $Y$ lie on sides $AB$ and $BC$ respectively, with $AX:XB=1:3$ and $BY:YC=2:3$. Given $\\vec{OA}=\\mathbf a$, $\\vec{OB}=\\mathbf b$, express (i) $\\vec{OX}$, (ii) $\\vec{XY}$ in the form $\\lambda\\mathbf a+\\mu\\mathbf b$, where $\\lambda$ and $\\mu$ are constants.",
+      "hint": "长方形里 $\\vec{AB}=\\vec{OC}=\\mathbf b-\\mathbf a$，而 $\\vec{BC}=\\vec{AO}=-\\mathbf a$——$\\vec{BC}$ 不是 $\\vec b-\\mathbf a$ 那一条，别顺手写错。$\\vec{XY}$ 从 $X$ 到 $Y$ 要沿边绕：$\\vec{XB}+\\vec{BY}$。",
+      "hintEn": "In the rectangle $\\vec{AB}=\\vec{OC}=\\mathbf b-\\mathbf a$, while $\\vec{BC}=\\vec{AO}=-\\mathbf a$ — $\\vec{BC}$ is not the $\\mathbf b-\\mathbf a$ side. Going from $X$ to $Y$ means following the edges: $\\vec{XB}+\\vec{BY}$.",
+      "sol": [
+        {
+          "label": "(i) OX",
+          "labelEn": "(i) OX",
+          "text": "$\\vec{AB}=\\vec{OB}-\\vec{OA}=\\mathbf b-\\mathbf a$，且 $AX=\\dfrac14 AB$，故<br>$\\vec{OX}=\\vec{OA}+\\dfrac14\\vec{AB}=\\mathbf a+\\dfrac14(\\mathbf b-\\mathbf a)=\\dfrac34\\mathbf a+\\dfrac14\\mathbf b$。",
+          "textEn": "$\\vec{AB}=\\vec{OB}-\\vec{OA}=\\mathbf b-\\mathbf a$ and $AX=\\dfrac14 AB$, so<br>$\\vec{OX}=\\vec{OA}+\\dfrac14\\vec{AB}=\\mathbf a+\\dfrac14(\\mathbf b-\\mathbf a)=\\dfrac34\\mathbf a+\\dfrac14\\mathbf b$."
+        },
+        {
+          "label": "(ii) XY",
+          "labelEn": "(ii) XY",
+          "text": "$\\vec{XB}=\\dfrac34\\vec{AB}=\\dfrac34(\\mathbf b-\\mathbf a)$。$Y$ 在 $BC$ 上，而 $BC$ 是与 $OA$ 平行的对边：$\\vec{BC}=\\vec{AO}=-\\mathbf a$（不是 $\\mathbf b-\\mathbf a$ 那一条），故 $\\vec{BY}=\\dfrac25\\vec{BC}=-\\dfrac25\\mathbf a$。<br>$\\vec{XY}=\\vec{XB}+\\vec{BY}=\\dfrac34(\\mathbf b-\\mathbf a)-\\dfrac25\\mathbf a=\\dfrac34\\mathbf b-\\dfrac{23}{20}\\mathbf a$。",
+          "textEn": "$\\vec{XB}=\\dfrac34\\vec{AB}=\\dfrac34(\\mathbf b-\\mathbf a)$. Also $\\vec{BC}$ follows the side through $C$: since $\\vec{OC}=\\vec{AB}$ are opposite sides, $\\vec{BC}=\\vec{AO}=-\\mathbf a$. Hence $\\vec{BY}=\\dfrac25\\vec{BC}=-\\dfrac25\\mathbf a$.<br>$\\vec{XY}=\\vec{XB}+\\vec{BY}=\\dfrac34(\\mathbf b-\\mathbf a)-\\dfrac25\\mathbf a=\\dfrac34\\mathbf b-\\dfrac{23}{20}\\mathbf a$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "放坐标：取长方形 $5\\times3$，令 $O(0,0)$、$A(0,3)$、$B(5,3)$、$C(5,0)$，则 $\\mathbf a=(0,3)$、$\\mathbf b=(5,3)$，$X(1.25,3)$、$Y(5,1.8)$。<br>把 $\\vec{OX}=(1.25,3)=\\lambda(0,3)+\\mu(5,3)$：由第一分量 $5\\mu=1.25$ 得 $\\mu=\\dfrac14$，再由第二分量 $3\\lambda+\\dfrac34=3$ 得 $\\lambda=\\dfrac34$。<br>把 $\\vec{XY}=(3.75,-1.2)=\\lambda(0,3)+\\mu(5,3)$：$5\\mu=3.75$ 得 $\\mu=\\dfrac34$，$3\\lambda+\\dfrac94=-1.2$ 得 $\\lambda=-\\dfrac{23}{20}$。<br>两条结果与向量法一致，而且不用判断哪条边对应哪个向量，适合验算。",
+          "textEn": "Use coordinates: take the rectangle $5\\times3$ with $O(0,0)$, $A(0,3)$, $B(5,3)$, $C(5,0)$; then $\\mathbf a=(0,3)$, $\\mathbf b=(5,3)$, $X(1.25,3)$, $Y(5,1.8)$.<br>Writing $\\vec{OX}=(1.25,3)=\\lambda(0,3)+\\mu(5,3)$: the first component gives $5\\mu=1.25$, so $\\mu=\\dfrac14$, and the second gives $3\\lambda+\\dfrac34=3$, so $\\lambda=\\dfrac34$.<br>Writing $\\vec{XY}=(3.75,-1.2)=\\lambda(0,3)+\\mu(5,3)$: $5\\mu=3.75$ gives $\\mu=\\dfrac34$, and $3\\lambda+\\dfrac94=-1.2$ gives $\\lambda=-\\dfrac{23}{20}$.<br>Both agree with the vector method, and this route needs no reasoning about which side is which — handy as a check."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "本题的分岔点全在 $\\vec{BC}$：$\\vec{AB}$ 与 $\\vec{OC}$ 是一组对边（都等于 $\\mathbf b-\\mathbf a$），$\\vec{BC}$ 与 $\\vec{AO}$ 是另一组（都等于 $-\\mathbf a$）。若把 $\\vec{BY}$ 误写成 $\\dfrac25(\\mathbf b-\\mathbf a)$，$\\vec{XY}$ 的 $\\mathbf b$ 分量会变成 $\\dfrac{23}{20}$，与老师原稿的 $-\\dfrac{23}{20}\\mathbf a+\\dfrac34\\mathbf b$ 不符——这是本题最常见的错法。",
+          "textEn": "Everything hinges on $\\vec{BC}$: $\\vec{AB}$ and $\\vec{OC}$ are one pair of opposite sides (both $\\mathbf b-\\mathbf a$), while $\\vec{BC}$ and $\\vec{AO}$ are the other (both $-\\mathbf a$). Writing $\\vec{BY}=\\dfrac25(\\mathbf b-\\mathbf a)$ by mistake yields $-\\dfrac7{20}\\mathbf a+\\dfrac34\\mathbf b$ instead of the teacher's $-\\dfrac{23}{20}\\mathbf a+\\dfrac34\\mathbf b$ — the most common slip on this question."
+        }
+      ]
     }
   ]
 }
