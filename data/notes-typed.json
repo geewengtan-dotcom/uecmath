@@ -12695,6 +12695,104 @@
           "textEn": "$=1-0.7=\\boxed{0.3}$."
         }
       ]
+    },
+    {
+      "no": "9",
+      "date": "2026-11-18",
+      "page": 2,
+      "file": "2026-11-18-p02-9.webp",
+      "nq": "notes/q/ch26/2026-11-18-p02-9.webp",
+      "topicZh": "常态分配·标准化与二项近似",
+      "topicEn": "Normal distribution: standardising",
+      "zh": "某工厂生产的零件中，$45\\%$ 属 A 级、$55\\%$ 属 B 级。A 级零件的长度 $X\\sim N(100,2^{2})$，B 级零件的长度 $Y\\sim N(100,7^{2})$，其中 $N(\\mu,\\sigma^{2})$ 表示平均数为 $\\mu$、标准差为 $\\sigma$ 的常态分配。<br>(a) 设 $Z\\sim N(0,1)$ 且 $P(X<95)=P(Z<z)$，求 $z$ 的值。<br>(b) 解释为什么 $P(X<95)$ 小于 $P(Y<95)$。<br>(c) 从该厂全部零件中随机抽取、检查后放回，共抽 10 个。求所抽到 A 级个数与 B 级个数相等的概率（答案给四位小数）。<br>(d) 一箱装有 50 个同级零件。测量后这些零件的长度为 $x_{1},x_{2},\\cdots,x_{50}$，且 $\\sum x_{i}=5031$、$\\sum x_{i}^{2}=510900$。这箱零件的标准差较接近 2 还是 7？",
+      "en": "Among the spare parts produced by a factory, $45\\%$ are Grade A and $55\\%$ are Grade B. The length of a Grade A spare part, $X\\sim N(100,2^{2})$, and the length of a Grade B spare part $Y\\sim N(100,7^{2})$, with $N(\\mu,\\sigma^{2})$ denoting the normal distribution with mean $\\mu$ and standard deviation $\\sigma$.<br>(a) If $Z\\sim N(0,1)$ and $P(X<95)=P(Z<z)$, find the value of $z$.<br>(b) Explain why $P(X<95)$ is less than $P(Y<95)$.<br>(c) Parts are randomly selected from all that are produced by this factory, inspected and then replaced. In 10 selections, find the probability that the number of Grade A parts and the number of Grade B parts are equal. (Give your answer correct to four decimal places)<br>(d) There is a box that contains 50 spare parts of the same grade. After some measurements, the lengths of these parts are found to be $x_{1},x_{2},\\cdots,x_{50}$, with $\\sum x_{i}=5031$ and $\\sum x_{i}^{2}=510900$. Is the standard deviation of this box of spare parts closer to 2 or 7?",
+      "hint": "(a) 标准化就是把 $X$ 减平均数、再除标准差。(b) 看 95 离平均数 100 有几个标准差——两个分配的「距离」相同，但尺子不一样长。(c) 10 个里 A、B 个数相等就是各 5 个，用二项分配。(d) 方差用 $\\dfrac{\\sum x_{i}^{2}}{n}-\\bar x^{2}$，不必先排成表。",
+      "hintEn": "(a) Standardising means subtract the mean, divide by the standard deviation. (b) Ask how many standard deviations 95 lies below 100 — same gap, but the two distributions use different rulers. (c) Equal numbers of A and B out of 10 means 5 each: a binomial count. (d) Use $\\dfrac{\\sum x_{i}^{2}}{n}-\\bar x^{2}$ for the variance; no table needed.",
+      "sol": [
+        {
+          "label": "(a) 标准化",
+          "labelEn": "(a) Standardise",
+          "text": "A 级分配的平均数 $\\mu=100$、标准差 $\\sigma=2$，故 $z=\\dfrac{95-100}{2}=-2.5$，即 $P(X<95)=P(Z<-2.5)$。<br>答案：$z=\\boxed{-2.5}$。",
+          "textEn": "For Grade A, $\\mu=100$ and $\\sigma=2$, so $z=\\dfrac{95-100}{2}=-2.5$, i.e. $P(X<95)=P(Z<-2.5)$.<br>Answer: $z=\\boxed{-2.5}$."
+        },
+        {
+          "label": "(b) 比较尾巴",
+          "labelEn": "(b) Compare the tails",
+          "text": "两个分配平均数同为 100，但尺子不同：A 级标准差 $2$、B 级标准差 $7$。95 距平均数 5 个单位，换成标准差是 $\\dfrac{5}{2}=2.5$ 个（A 级）与 $\\dfrac{5}{7}\\approx0.714$ 个（B 级）。<br>于是 $P(X<95)=P(Z<-2.5)$，$P(Y<95)=P(Z<-0.714)$。$-0.714$ 离中心近得多，左尾面积更大，所以 $P(X<95)<P(Y<95)$。<br>直观说：B 级零件长短参差，长得偏短的频率自然更高；A 级集中在 100 附近，短到 95 以下很罕见。",
+          "textEn": "Both distributions have mean 100 but different rulers: $\\sigma=2$ for Grade A, $\\sigma=7$ for Grade B. The gap from the mean to 95 is 5 units, which is $\\dfrac{5}{2}=2.5$ standard deviations for A and $\\dfrac{5}{7}\\approx0.714$ for B.<br>Hence $P(X<95)=P(Z<-2.5)$ while $P(Y<95)=P(Z<-0.714)$. Since $-0.714$ is much closer to the centre, its left tail is fatter, so $P(X<95)<P(Y<95)$.<br>In words: Grade B parts vary a lot, so genuinely short ones turn up far more often; Grade A parts cluster near 100 and only rarely fall below 95."
+        },
+        {
+          "label": "(c) 二项分配",
+          "labelEn": "(c) Binomial",
+          "text": "每次抽取后放回，10 次相互独立，抽到 A 级的概率恒为 $0.45$。设 A 级个数为 $W$，则 $W\\sim B(10,0.45)$。A、B 个数相等即 $W=5$。<br>$P(W=5)=\\binom{10}{5}(0.45)^{5}(0.55)^{5}=252\\times0.0184528\\times0.0503284\\approx\\boxed{0.2340}$。",
+          "textEn": "Sampling is with replacement, so the 10 selections are independent and the probability of Grade A stays $0.45$. Let $W$ be the number of Grade A parts; $W\\sim B(10,0.45)$. Equal numbers of A and B means $W=5$.<br>$P(W=5)=\\binom{10}{5}(0.45)^{5}(0.55)^{5}=252\\times0.0184528\\times0.0503284\\approx\\boxed{0.2340}$."
+        },
+        {
+          "label": "(d) 方差公式",
+          "labelEn": "(d) Variance formula",
+          "text": "$\\bar x=\\dfrac{5031}{50}=100.62$，<br>$\\sigma^{2}=\\dfrac{\\sum x_{i}^{2}}{n}-\\bar x^{2}=\\dfrac{510900}{50}-100.62^{2}=10218-10124.3844=93.6156$，<br>$\\sigma=\\sqrt{93.6156}\\approx9.68$。<br>与 7 差 $2.68$，与 2 差 $7.68$，所以标准差较接近 $\\boxed{7}$——这箱是 B 级零件。",
+          "textEn": "$\\bar x=\\dfrac{5031}{50}=100.62$,<br>$\\sigma^{2}=\\dfrac{\\sum x_{i}^{2}}{n}-\\bar x^{2}=\\dfrac{510900}{50}-100.62^{2}=10218-10124.3844=93.6156$,<br>$\\sigma=\\sqrt{93.6156}\\approx9.68$.<br>It is $2.68$ away from 7 but $7.68$ away from 2, so the standard deviation is closer to $\\boxed{7}$ — the box holds Grade B parts."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "(d) 若改用样本标准差 $s=\\sqrt{\\dfrac{\\sum x_{i}^{2}-n\\bar x^{2}}{n-1}}=\\sqrt{\\dfrac{4680.78}{49}}\\approx9.77$，结论一样是 7。两种口径差不到 0.1，不影响判断。<br>本题原属 CH27 的错归条目，按题干（常态分配 + 二项分配）归入概率章。",
+          "textEn": "In (d), the sample standard deviation $s=\\sqrt{\\dfrac{\\sum x_{i}^{2}-n\\bar x^{2}}{n-1}}=\\sqrt{\\dfrac{4680.78}{49}}\\approx9.77$ gives the same conclusion, 7; the two conventions differ by less than 0.1 and do not change the answer.<br>This question was originally filed under CH27; its content (normal and binomial distributions) places it in the probability chapter."
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "date": "2026-11-18",
+      "page": 2,
+      "file": "2026-11-18-p02-12.webp",
+      "nq": "notes/q/ch26/2026-11-18-p02-12.webp",
+      "topicZh": "格点计数·条件概率",
+      "topicEn": "Lattice points and conditional probability",
+      "figs": [
+        {
+          "src": "notes/q/ch26/2026-11-18-p02-12.svg",
+          "alt": "T 的矩形范围与 E 的圆，黑点 18 个为圆与矩形重叠的格点，蓝点 11 个在圆内但在 T 外，空心点 22 个在 T 内但在圆外",
+          "caption": "$T$ 与 $E$ 的格点图：$E$ 是圆心 $(1,-2)$、半径 $3$ 的圆，$n(E\\cap T)=18$、$n(E)=29$、$n(T)=40$",
+          "captionEn": "Lattice points of $T$ and $E$: $E$ is the disc centred at $(1,-2)$ with radius $3$; $n(E\\cap T)=18$, $n(E)=29$, $n(T)=40$"
+        }
+      ],
+      "zh": "设 $T=\\{(x,y)\\mid -2\\le x\\le 2,\\ -3\\le y\\le 4,\\ x,y\\in\\mathbb{Z}\\}$，$E=\\{(x,y)\\mid x^{2}+y^{2}-2x+4y-4\\le 0,\\ x,y\\in\\mathbb{Z}\\}$。<br>(a) 求集合 $T$ 的元素个数。<br>(b) 画图求集合 $E$ 的元素个数。<br>(c) 设 $T\\cup E$ 为样本空间，且其中每个样本点被选到的机会相等，求 $P(E\\mid T)$ 与 $P(T\\mid E)$。",
+      "en": "Let $T=\\{(x,y)\\mid -2\\le x\\le 2,\\ -3\\le y\\le 4,\\ x,y\\in\\mathbb{Z}\\}$ and $E=\\{(x,y)\\mid x^{2}+y^{2}-2x+4y-4\\le 0,\\ x,y\\in\\mathbb{Z}\\}$.<br>(a) Find the number of elements in the set $T$.<br>(b) Draw a graph to find the number of elements in the set $E$.<br>(c) Let $T\\cup E$ be the sample space and assume that each point in the sample space is equally likely to be selected. Find $P(E\\mid T)$ and $P(T\\mid E)$.",
+      "hint": "(a) 两个区间各含几个整数逐个点。 (b) 先把 $x^{2}+y^{2}-2x+4y-4\\le0$ 配成 $(x-1)^{2}+(y+2)^{2}\\le9$，画出圆再一次一行数格点。 (c) 分母跟着竖线后面的集合走：$P(E\\mid T)$ 除以 $n(T)$，$P(T\\mid E)$ 除以 $n(E)$。",
+      "hintEn": "(a) Count the integers in each interval. (b) Complete the square to $(x-1)^{2}+(y+2)^{2}\\le9$, draw the circle, then count lattice points row by row. (c) The denominator follows the set after the bar: divide by $n(T)$ for $P(E\\mid T)$ and by $n(E)$ for $P(T\\mid E)$.",
+      "sol": [
+        {
+          "label": "(a) 数点",
+          "labelEn": "(a) Counting",
+          "text": "$x$ 可取 $-2,-1,0,1,2$ 共 5 个；$y$ 可取 $-3,-2,\\cdots,4$ 共 8 个。$x$、$y$ 各自独立选取，故 $n(T)=5\\times8=\\boxed{40}$。",
+          "textEn": "$x$ takes $-2,-1,0,1,2$ (5 values); $y$ takes $-3,-2,\\cdots,4$ (8 values). They are chosen independently, so $n(T)=5\\times8=\\boxed{40}$."
+        },
+        {
+          "label": "(b) 配方成圆",
+          "labelEn": "(b) Complete the square",
+          "text": "配方：$x^{2}-2x+y^{2}+4y-4\\le0 \\Rightarrow (x-1)^{2}+(y+2)^{2}\\le9$。<br>这是一张以 $(1,-2)$ 为圆心、半径 $3$ 的闭圆盘（含圆周）。按行数格点（$y=-3$ 到 $y=3$）：$1+5+5+7+5+5+1=29$，故 $n(E)=\\boxed{29}$。",
+          "textEn": "Completing the square: $x^{2}-2x+y^{2}+4y-4\\le0 \\Rightarrow (x-1)^{2}+(y+2)^{2}\\le9$.<br>This is the closed disc centred at $(1,-2)$ with radius $3$ (boundary included). Counting row by row from $y=-3$ to $y=3$: $1+5+5+7+5+5+1=29$, so $n(E)=\\boxed{29}$."
+        },
+        {
+          "label": "(c) 条件概率",
+          "labelEn": "(c) Conditional probability",
+          "text": "圆与 $T$ 的矩形重叠部分共 18 个格点（图中黑点）：$y=-3$ 行 4 个、$y=-2$ 行 5 个、$y=-1$ 行 4 个、$y=0$ 行 4 个、$y=1$ 行 1 个。<br>$P(E\\mid T)=\\dfrac{n(E\\cap T)}{n(T)}=\\dfrac{18}{40}=\\boxed{\\dfrac{9}{20}}$，<br>$P(T\\mid E)=\\dfrac{n(E\\cap T)}{n(E)}=\\dfrac{18}{29}$。",
+          "textEn": "The disc overlaps the rectangle $T$ in 18 lattice points (the solid dots): 4 in row $y=-3$, 5 in $y=-2$, 4 in $y=-1$, 4 in $y=0$ and 1 in $y=1$.<br>$P(E\\mid T)=\\dfrac{n(E\\cap T)}{n(T)}=\\dfrac{18}{40}=\\boxed{\\dfrac{9}{20}}$,<br>$P(T\\mid E)=\\dfrac{n(E\\cap T)}{n(E)}=\\dfrac{18}{29}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "用文氏图记三块：$T$ 内 $E$ 外 $22$、重叠 $18$、$E$ 内 $T$ 外 $11$。条件概率只是把样本空间缩小成竖线后面那一块——$P(E\\mid T)$ 在 40 个点里看 18 个，$P(T\\mid E)$ 在 29 个点里看 18 个，所以两式分子相同、分母互换。这样连圆都不用再数，直接读图上的三块即可。",
+          "textEn": "A Venn diagram splits the points into three blocks: 22 inside $T$ but outside $E$, 18 in the overlap, and 11 inside $E$ but outside $T$. Conditioning just shrinks the sample space to the set after the bar — $P(E\\mid T)$ looks at 18 of 40 points, $P(T\\mid E)$ at 18 of 29. So the numerators match and the denominators swap; no recounting of the circle is needed."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "(b) 老师原稿在题旁批「图上 or 圈内」，提醒数的是圆周及其内部的整点。$n(E)=29$ 是全平面的格点总数（$E$ 的定义里没有 $T$ 的范围限制）；收进 $T$ 里只剩 18 个。<br>(c) 原稿算 $P(E\\mid T)=\\dfrac{18}{40}=\\dfrac{9}{20}$，$P(T\\mid E)$ 那一行被纸边切掉，本站补为 $\\dfrac{18}{29}$。<br>本题原属 CH27 的错归条目，按内容归入概率章。",
+          "textEn": "In (b) the teacher wrote \"图上 or 圈内\" beside the question, reminding that the boundary points count: $n(E)=29$ is the total over the whole plane (the definition of $E$ imposes no bound from $T$), and only 18 of them fall inside $T$.<br>In (c) the teacher's line for $P(T\\mid E)$ is cut off by the paper edge; the original gives $P(E\\mid T)=\\dfrac{18}{40}=\\dfrac{9}{20}$ and this site supplies $P(T\\mid E)=\\dfrac{18}{29}$.<br>Filed originally under CH27; the content places it in the probability chapter."
+        }
+      ]
     }
   ],
   "4": [
