@@ -14092,8 +14092,8 @@
         {
           "label": "备注",
           "labelEn": "Note",
-          "text": "原稿分别写 $\\sqrt{}\\ge0\\Rightarrow x+1\\ge0$、$\\dfrac{1}{2-x}\\Rightarrow 2-x\\ne0$，并在数轴上画出 $-1$ 处实点、$2$ 处空心，得 $[-1,2)\\cup(2,\\infty)$，圈 A。$-1$ 可取（根号允许为 0），$2$ 不可取（分母为零）。",
-          "textEn": "The original writes $\\sqrt{}\\ge0\\Rightarrow x+1\\ge0$ and $\\dfrac{1}{2-x}\\Rightarrow 2-x\\ne0$, marks $-1$ filled and $2$ open on a number line, and gets $[-1,2)\\cup(2,\\infty)$, ticking A. The point $-1$ is included (the root may be zero) while $2$ is not (the denominator vanishes)."
+          "text": "原稿分别写 $\\sqrt{}\\ge0\\Rightarrow x+1\\ge0$、$\\dfrac{1}{2-x}\\Rightarrow 2-x\\ne0$，并在数轴上画出 $-1$ 处实点、$2$ 处空心，得 $[-1,2)\\cup(2,\\infty)$，圈 A。$-1$ 可取（根号允许为 0），$2$ 不可取（分母为零）。同一题的题干（含四个选项）在 2025-07-30 的 p02 页底部也印了一次，解答与板书在 p03 页顶部；本站切片取 p03 页的完整演算。",
+          "textEn": "The original writes $\\sqrt{}\\ge0\\Rightarrow x+1\\ge0$ and $\\dfrac{1}{2-x}\\Rightarrow 2-x\\ne0$, marks $-1$ filled and $2$ open on a number line, and gets $[-1,2)\\cup(2,\\infty)$, ticking A. The point $-1$ is included (the root may be zero) while $2$ is not (the denominator vanishes). The stem with its four options also appears at the foot of page 02 of 2025-07-30, while the solution and working sit at the top of page 03; the site crops page 03, where the working is complete."
         }
       ],
       "opts": [
@@ -14102,7 +14102,10 @@
         "$x\\ge-1$",
         "$x>-1$"
       ],
-      "ans": "A"
+      "ans": "A",
+      "files": [
+        "2025-07-30-p02-9.webp"
+      ]
     },
     {
       "no": "10",
@@ -14565,6 +14568,391 @@
         "$\\dfrac{2x+1}{x-1}$"
       ],
       "ans": "D"
+    },
+    {
+      "no": "1.1",
+      "date": "2025-04-09",
+      "page": 2,
+      "file": "2025-04-09-p02-1_1.webp",
+      "nq": "notes/q/ch05/2025-04-09-p02-1_1.webp",
+      "topicZh": "已知函数式求若干个函数值",
+      "topicEn": "Evaluating a function at several inputs",
+      "zh": "已知 $f:R\\to R$，$f(x)=x^{2}-3x+2$，求：(a) $f(-2)$；(b) $f(-a^{3})$；(c) $f(x^{2}-3x+2)$；(d) $\\dfrac{f(x+t)-f(x)}{t}$；(e) $f(\\Delta)$。",
+      "en": "Given $f:R\\to R$ with $f(x)=x^{2}-3x+2$, find (a) $f(-2)$; (b) $f(-a^{3})$; (c) $f(x^{2}-3x+2)$; (d) $\\dfrac{f(x+t)-f(x)}{t}$; (e) $f(\\Delta)$.",
+      "hint": "这类题只是把括号里的东西整体塞进 $x$ 的位置，逐处代入、再去括号合并。(c) 里 $x^{2}-3x+2$ 本身跑进 $x^{2}$ 与 $-3x$ 两处，展开要仔细；(d) 是先算差再除，能约掉 $t$。",
+      "hintEn": "Every part just substitutes the bracket wholesale for $x$, then expands and collects. In (c) the expression $x^{2}-3x+2$ itself lands in both the $x^{2}$ and the $-3x$ slot, so expand carefully; in (d) form the difference first, then divide, and $t$ cancels.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "(a) $f(-2)=(-2)^{2}-3(-2)+2=4+6+2=12$。",
+          "textEn": "(a) $f(-2)=(-2)^{2}-3(-2)+2=4+6+2=12$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "(b) $f(-a^{3})=(-a^{3})^{2}-3(-a^{3})+2=a^{6}+3a^{3}+2$。",
+          "textEn": "(b) $f(-a^{3})=(-a^{3})^{2}-3(-a^{3})+2=a^{6}+3a^{3}+2$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "(c) 把 $x^{2}-3x+2$ 整体当作输入：$f(x^{2}-3x+2)=(x^{2}-3x+2)^{2}-3(x^{2}-3x+2)+2$，展开为 $x^{4}+9x^{2}+4-6x^{3}+4x^{2}-12x-3x^{2}+9x-6+2$，合并得 $x^{4}-6x^{3}+10x^{2}-3x$（常数 $4-6+2=0$，一次项 $-12x+9x=-3x$）。",
+          "textEn": "(c) Treat $x^{2}-3x+2$ as the input: $f(x^{2}-3x+2)=(x^{2}-3x+2)^{2}-3(x^{2}-3x+2)+2$, which expands to $x^{4}+9x^{2}+4-6x^{3}+4x^{2}-12x-3x^{2}+9x-6+2$ and simplifies to $x^{4}-6x^{3}+10x^{2}-3x$ (the constants give $4-6+2=0$ and the linear terms $-12x+9x=-3x$)."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "(d) 先求分子：$f(x+t)=(x+t)^{2}-3(x+t)+2=x^{2}+2xt+t^{2}-3x-3t+2$，减去 $f(x)=x^{2}-3x+2$ 得 $2xt+t^{2}-3t$；再除以 $t$（$t\\ne0$）：$\\dfrac{2xt+t^{2}-3t}{t}=2x+t-3$。",
+          "textEn": "(d) The numerator: $f(x+t)=(x+t)^{2}-3(x+t)+2=x^{2}+2xt+t^{2}-3x-3t+2$; subtracting $f(x)=x^{2}-3x+2$ leaves $2xt+t^{2}-3t$. Dividing by $t$ (with $t\\ne0$): $\\dfrac{2xt+t^{2}-3t}{t}=2x+t-3$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "(e) 把 $\\Delta$ 当作输入直接代入：$f(\\Delta)=\\Delta^{2}-3\\Delta+2$。",
+          "textEn": "(e) Substituting $\\Delta$ as the input: $f(\\Delta)=\\Delta^{2}-3\\Delta+2$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "(d) 可以少展一次：$f(x+t)-f(x)=\\left[(x+t)^{2}-x^{2}\\right]-3t=t(2x+t)-3t=t(2x+t-3)$，直接看出 $t$ 是公因子，除以 $t$ 即得 $2x+t-3$。这个写法也顺带解释了导数的意义——$t\\to0$ 时它趋于 $2x-3$。",
+          "textEn": "(d) One expansion fewer: $f(x+t)-f(x)=\\left[(x+t)^{2}-x^{2}\\right]-3t=t(2x+t)-3t=t(2x+t-3)$, so $t$ is visibly the common factor and division gives $2x+t-3$. This form also shows the derivative: as $t\\to0$ it tends to $2x-3$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿 (a)(b)(c)(e) 都算完整，(d) 只写到「$=\\dfrac{f(x+t)-f(x)}{t}$」这一行代入式、没有化简，本站补完为 $2x+t-3$。另注意原题首行排版是 $f(x)=x^{2}-3x+2$（平方，不是立方），低分辨率影印下容易误读成 $x^{3}$。",
+          "textEn": "The original completes (a), (b), (c) and (e); for (d) it only writes the substitution line $\\dfrac{f(x+t)-f(x)}{t}$ without simplifying, so the site finishes it as $2x+t-3$. Note the stem reads $f(x)=x^{2}-3x+2$ (a square, not a cube), which is easy to misread on a low-resolution scan."
+        }
+      ]
+    },
+    {
+      "no": "1.2",
+      "date": "2025-04-09",
+      "page": 2,
+      "file": "2025-04-09-p02-1_2.webp",
+      "nq": "notes/q/ch05/2025-04-09-p02-1_2.webp",
+      "topicZh": "分段函数求值 · 先判区间再代式",
+      "topicEn": "Evaluating a piecewise function",
+      "zh": "已知 $f:R\\to R$，$f(x)=\\begin{cases}x+3, & x<-1\\\\ x^{2}+1, & -1\\le x\\le3\\\\ 4x-5, & x>3\\end{cases}$，求：(a) $f(-3)$；(b) $f(3)$；(c) $f(0)+f(4)$。",
+      "en": "Given $f:R\\to R$ with $f(x)=\\begin{cases}x+3, & x<-1\\\\ x^{2}+1, & -1\\le x\\le3\\\\ 4x-5, & x>3\\end{cases}$, find (a) $f(-3)$; (b) $f(3)$; (c) $f(0)+f(4)$.",
+      "hint": "先看输入落在哪一段的区间里，再挑对应的式子代入——不要三段都算。注意 $x=-1$ 与 $x=3$ 都归中间那段，端点只属于一边。",
+      "hintEn": "Decide which interval the input falls in before choosing the formula — never evaluate all three. Note that $x=-1$ and $x=3$ both belong to the middle piece, so each endpoint is used only once.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "(a) $-3<-1$，用第一段：$f(-3)=-3+3=0$。",
+          "textEn": "(a) Since $-3<-1$, use the first piece: $f(-3)=-3+3=0$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "(b) $-1\\le3\\le3$，用第二段：$f(3)=3^{2}+1=10$。",
+          "textEn": "(b) Since $-1\\le3\\le3$, use the middle piece: $f(3)=3^{2}+1=10$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "(c) $f(0)$：$0$ 落在 $[-1,3]$，$f(0)=0^{2}+1=1$；$f(4)$：$4>3$，$f(4)=4(4)-5=11$；所以 $f(0)+f(4)=1+11=12$。",
+          "textEn": "(c) $f(0)$: $0$ lies in $[-1,3]$, so $f(0)=0^{2}+1=1$; $f(4)$: $4>3$, so $f(4)=4(4)-5=11$. Hence $f(0)+f(4)=1+11=12$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿三小题都算对。右侧还留了几行小练：$f(-2)$、$f(1)$ 与复合的 $f\\!\\left(f(-2)\\right)$——按同法 $f(-2)=-2+3=1$，于是 $f\\!\\left(f(-2)\\right)=f(1)=1^{2}+1=2$。这些属同一题的随堂练习，不另立卡。",
+          "textEn": "All three parts are correct in the original. A few extra drills sit in the right margin: $f(-2)$, $f(1)$ and the composite $f\\!\\left(f(-2)\\right)$ — here $f(-2)=-2+3=1$, so $f\\!\\left(f(-2)\\right)=f(1)=1^{2}+1=2$. They belong to the same question as margin practice and get no separate card."
+        }
+      ]
+    },
+    {
+      "no": "1.4",
+      "date": "2025-04-09",
+      "page": 3,
+      "file": "2025-04-09-p03-1_4.webp",
+      "nq": "notes/q/ch05/2025-04-09-p03-1_4.webp",
+      "topicZh": "六种基本函数的定义域",
+      "topicEn": "Domains of six elementary functions",
+      "zh": "求下列各函数的定义域：(a) $f(x)=-4x+3$；(b) $f(x)=\\dfrac{1}{4x+7}$；(c) $g(x)=\\dfrac{\\sqrt{2x-4}}{3}$；<br>(d) $h(x)=x^{2}+4x-5$；(e) $k(x)=\\dfrac{\\sqrt{x+3}}{x-3}$；(f) $g(x)=\\sqrt{x-1}+\\sqrt{2x+3}$。",
+      "en": "Find the domain of each function: (a) $f(x)=-4x+3$; (b) $f(x)=\\dfrac{1}{4x+7}$; (c) $g(x)=\\dfrac{\\sqrt{2x-4}}{3}$; <br>(d) $h(x)=x^{2}+4x-5$; (e) $k(x)=\\dfrac{\\sqrt{x+3}}{x-3}$; (f) $g(x)=\\sqrt{x-1}+\\sqrt{2x+3}$.",
+      "hint": "只认两条禁令：分母不能为零、偶次根号内必须非负。多项式没有任何禁令，定义域就是全体实数；几条限制同时出现时取交集。",
+      "hintEn": "Only two prohibitions matter: a denominator cannot vanish, and an even-index root needs a non-negative radicand. A polynomial has no prohibition, so its domain is all reals; when several restrictions appear together, intersect them.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "(a) 多项式，无限制：$D_f=\\{x\\mid x\\in R\\}=(-\\infty,\\infty)$。",
+          "textEn": "(a) A polynomial with no restriction: $D_f=\\{x\\mid x\\in R\\}=(-\\infty,\\infty)$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "(b) 分母不为零：$4x+7\\ne0$，$x\\ne-\\dfrac74$，故 $D_f=\\left(-\\infty,-\\dfrac74\\right)\\cup\\left(-\\dfrac74,\\infty\\right)$。",
+          "textEn": "(b) Non-zero denominator: $4x+7\\ne0$, so $x\\ne-\\dfrac74$ and $D_f=\\left(-\\infty,-\\dfrac74\\right)\\cup\\left(-\\dfrac74,\\infty\\right)$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "(c) 根号内非负：$2x-4\\ge0$，$x\\ge2$（分母是常数 $3$，不成限制），故 $D_g=[2,\\infty)$。",
+          "textEn": "(c) Non-negative radicand: $2x-4\\ge0$, so $x\\ge2$ (the denominator is the constant $3$ and imposes nothing); $D_g=[2,\\infty)$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "(d) 多项式：$D_h=\\{x\\mid x\\in R\\}=(-\\infty,\\infty)$。",
+          "textEn": "(d) A polynomial: $D_h=\\{x\\mid x\\in R\\}=(-\\infty,\\infty)$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "(e) 两条限制：$x-3\\ne0$ 得 $x\\ne3$；$x+3\\ge0$ 得 $x\\ge-3$。取交：$D_k=\\{x\\mid x\\in R,\\ x\\ge-3,\\ x\\ne3\\}=[-3,3)\\cup(3,\\infty)$。",
+          "textEn": "(e) Two restrictions: $x-3\\ne0$ gives $x\\ne3$, and $x+3\\ge0$ gives $x\\ge-3$. Intersecting, $D_k=\\{x\\mid x\\in R,\\ x\\ge-3,\\ x\\ne3\\}=[-3,3)\\cup(3,\\infty)$."
+        },
+        {
+          "label": "6",
+          "labelEn": "6",
+          "text": "(f) 两个根号各自要求 $x\\ge1$ 与 $2x+3\\ge0$（即 $x\\ge-\\dfrac32$），取交得 $D_g=\\{x\\mid x\\in R,\\ x\\ge1\\}=[1,\\infty)$。",
+          "textEn": "(f) The two roots demand $x\\ge1$ and $2x+3\\ge0$ (i.e. $x\\ge-\\dfrac32$); intersecting gives $D_g=\\{x\\mid x\\in R,\\ x\\ge1\\}=[1,\\infty)$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿六小题全算对，并在每题下画了数轴示意图（开点在 $x=-\\dfrac74$、$x=3$，实点在 $-3$、$2$、$1$）。页首老师写了总纲：$1^{\\circ}$ 分母 $\\ne0$，$2^{\\circ}$ 根号内 $\\ge0$——全题只用这两条。",
+          "textEn": "All six parts are correct in the original, each with a number-line sketch (open circles at $x=-\\dfrac74$ and $x=3$; closed dots at $-3$, $2$, $1$). At the top of the page the teacher sets out the two rules used throughout: $1^{\\circ}$ denominator $\\ne0$, $2^{\\circ}$ radicand $\\ge0$."
+        }
+      ]
+    },
+    {
+      "no": "1",
+      "date": "2025-04-09",
+      "page": 3,
+      "file": "2025-04-09-p03-1_.webp",
+      "nq": "notes/q/ch05/2025-04-09-p03-1_.webp",
+      "topicZh": "根式在分母：夹出严格不等式",
+      "topicEn": "A root in the denominator forces a strict inequality",
+      "zh": "求实数函数 $f(x)=\\dfrac{1}{\\sqrt{x+2}}$ 的定义域。",
+      "en": "Find the domain of the real function $f(x)=\\dfrac{1}{\\sqrt{x+2}}$.",
+      "hint": "根号在分母，两条限制叠在一起：根号内非负 $x+2\\ge0$，同时分母不为零 $x+2\\ne0$。两条一合并就变成严格大于。",
+      "hintEn": "With the root in the denominator two restrictions stack: the radicand must be non-negative, $x+2\\ge0$, and the denominator must not vanish, $x+2\\ne0$. Together they become a strict inequality.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$1^{\\circ}$ 分母不为零：$\\sqrt{x+2}\\ne0$，即 $x\\ne-2$。",
+          "textEn": "$1^{\\circ}$ Non-zero denominator: $\\sqrt{x+2}\\ne0$, i.e. $x\\ne-2$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$2^{\\circ}$ 根号内非负：$x+2\\ge0$，即 $x\\ge-2$。",
+          "textEn": "$2^{\\circ}$ Non-negative radicand: $x+2\\ge0$, i.e. $x\\ge-2$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "两条取交，$x=-2$ 被排除：$x+2>0$，$x>-2$，故 $D_f=\\{x\\mid x\\in R,\\ x>-2\\}$，选 **D**。",
+          "textEn": "Intersecting the two removes $x=-2$: $x+2>0$, so $x>-2$ and $D_f=\\{x\\mid x\\in R,\\ x>-2\\}$, answer **D**."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿在选项右侧写 $x+2>0$、$x>-2$，圈 D；C 项 $x\\ge-2$ 被打叉，因为 $x=-2$ 时分母为 $0$。这正是「根号在分母」与「根号在分子」的唯一差别。",
+          "textEn": "The original writes $x+2>0$, $x>-2$ beside the options and ticks D; option C ($x\\ge-2$) is crossed out because the denominator vanishes at $x=-2$. That is the only difference between a root in the denominator and a root in the numerator."
+        }
+      ],
+      "opts": [
+        "$\\{x\\mid x\\le-2,\\ x\\in R\\}$",
+        "$\\{x\\mid x<-2,\\ x\\in R\\}$",
+        "$\\{x\\mid x\\ge-2,\\ x\\in R\\}$",
+        "$\\{x\\mid x>-2,\\ x\\in R\\}$",
+        "$\\{x\\mid x\\ne-2,\\ x\\in R\\}$"
+      ],
+      "ans": "D"
+    },
+    {
+      "no": "5",
+      "date": "2025-04-09",
+      "page": 3,
+      "file": "2025-04-09-p03-5_.webp",
+      "nq": "notes/q/ch05/2025-04-09-p03-5_.webp",
+      "topicZh": "分式函数的定义域（挖点）",
+      "topicEn": "Domain of a rational function",
+      "zh": "求函数 $f(x)=\\dfrac{x-1}{x-2}$ 的定义域。",
+      "en": "Find the domain of $f(x)=\\dfrac{x-1}{x-2}$.",
+      "hint": "分子是什么都不影响定义域，只看分母：$x-2\\ne0$，把 $x=2$ 从实数里挖掉。",
+      "hintEn": "The numerator never affects the domain; look at the denominator only: $x-2\\ne0$, so punch the single point $x=2$ out of the reals.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "分母不为零：$x-2\\ne0$，即 $x\\ne2$。",
+          "textEn": "Non-zero denominator: $x-2\\ne0$, i.e. $x\\ne2$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "故 $D_f=\\{x\\mid x\\in R,\\ x\\ne2\\}=(-\\infty,2)\\cup(2,\\infty)$，选 **B**。",
+          "textEn": "Hence $D_f=\\{x\\mid x\\in R,\\ x\\ne2\\}=(-\\infty,2)\\cup(2,\\infty)$, answer **B**."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿写出 $x-2\\ne0$、$x\\ne2$，画数轴（$2$ 处开点），得 $(-\\infty,2)\\cup(2,\\infty)$，圈 B。干扰项 A、C 把 $x=1$（分子的零点）误当限制，D 把 $x=1$ 也收进定义域当端点——都是把「分子为零」与「分母为零」混淆。",
+          "textEn": "The original writes $x-2\\ne0$, $x\\ne2$, draws the number line with an open circle at $2$, obtains $(-\\infty,2)\\cup(2,\\infty)$ and ticks B. Distractors A and C treat $x=1$ (a zero of the numerator) as a restriction, and D brings $x=1$ in as an endpoint — all confusing a zero of the numerator with a zero of the denominator."
+        }
+      ],
+      "opts": [
+        "$(1,\\infty)$",
+        "$(-\\infty,2)\\cup(2,\\infty)$",
+        "$(2,\\infty)$",
+        "$[1,2)\\cup(2,\\infty)$"
+      ],
+      "ans": "B"
+    },
+    {
+      "no": "2",
+      "date": "2025-04-09",
+      "page": 3,
+      "file": "2025-04-09-p03-2_.webp",
+      "nq": "notes/q/ch05/2025-04-09-p03-2_.webp",
+      "topicZh": "分子分母各带根号的定义域",
+      "topicEn": "A domain with roots in both numerator and denominator",
+      "zh": "已知 $f(x)=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}$，求函数 $f$ 的定义域。",
+      "en": "Given $f(x)=\\dfrac{\\sqrt{x}+1}{\\sqrt{x}-2}$, find the domain of $f$.",
+      "hint": "分子 $\\sqrt{x}$ 要求 $x\\ge0$；分母 $\\sqrt{x}-2$ 要求它不为零，即 $\\sqrt{x}\\ne2$，也就是 $x\\ne4$。两条同时满足，用区间写出来是 $[0,4)\\cup(4,\\infty)$。",
+      "hintEn": "The numerator $\\sqrt{x}$ needs $x\\ge0$; the denominator $\\sqrt{x}-2$ must not vanish, so $\\sqrt{x}\\ne2$, i.e. $x\\ne4$. Both together give $[0,4)\\cup(4,\\infty)$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$1^{\\circ}$ 分子带根号：$x\\ge0$。",
+          "textEn": "$1^{\\circ}$ The numerator has a root: $x\\ge0$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$2^{\\circ}$ 分母不为零：$\\sqrt{x}-2\\ne0$，$\\sqrt{x}\\ne2$，两边平方得 $x\\ne4$。",
+          "textEn": "$2^{\\circ}$ Non-zero denominator: $\\sqrt{x}-2\\ne0$, so $\\sqrt{x}\\ne2$ and squaring gives $x\\ne4$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "两条取交：$D_f=\\{x\\mid x\\in R,\\ x\\ge0,\\ x\\ne4\\}=[0,4)\\cup(4,\\infty)$，选 **D**。",
+          "textEn": "Intersecting: $D_f=\\{x\\mid x\\in R,\\ x\\ge0,\\ x\\ne4\\}=[0,4)\\cup(4,\\infty)$, answer **D**."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "本题原稿的题号被纸边遮掉，本站按页面顺序编为第 2 题。原题分母印刷为 $\\sqrt{x}-2$（根号只覆盖 $x$，减号与 $2$ 在根号外），容易误读成 $\\sqrt{x-2}$；若是后者，定义域应为 $(2,\\infty)$，四个选项都不符，故此判读可由选项反证。原稿演算与答案 D 一致，并在数轴上标出 $0$ 实点、$4$ 开点。C 项 $R\\setminus\\{4\\}$ 漏掉了 $x\\ge0$，A 项 $\\{x\\ge0\\}$ 漏掉了 $x\\ne4$。",
+          "textEn": "The question number is clipped by the page edge, so the site numbers it 2 by position. The printed denominator is $\\sqrt{x}-2$ (the radical covers only $x$, with the minus and 2 outside), easily misread as $\\sqrt{x-2}$; if it were the latter the domain would be $(2,\\infty)$, matching none of the options, which is how the reading is confirmed. The original's working and answer D agree, marked on a number line with a closed dot at $0$ and an open one at $4$. Option C, $R\\setminus\\{4\\}$, drops $x\\ge0$; option A, $\\{x\\ge0\\}$, drops $x\\ne4$."
+        }
+      ],
+      "opts": [
+        "$\\{x\\in R\\mid x\\ge0\\}$",
+        {
+          "zh": "$\\{x\\in R\\mid x\\le-1$ 或 $x>4\\}$",
+          "en": "$\\{x\\in R\\mid x\\le-1$ or $x>4\\}$"
+        },
+        "$R\\setminus\\{4\\}$",
+        "$\\{x\\in R\\mid x\\ge0,\\ x\\ne4\\}$"
+      ],
+      "ans": "D"
+    },
+    {
+      "no": "1.5",
+      "date": "2025-04-09",
+      "page": 4,
+      "file": "2025-04-09-p04-1_5.webp",
+      "nq": "notes/q/ch05/2025-04-09-p04-1_5.webp",
+      "topicZh": "五种函数的值域",
+      "topicEn": "Ranges of five elementary functions",
+      "zh": "求下列各函数的值域：(a) $f(x)=\\dfrac{x+2}{3}$；(b) $k(x)=2x^{2}-1$；(c) $g(x)=\\dfrac{3x-1}{x+2}$；<br>(d) $h(x)=\\sqrt{x-3}+2$；(e) $t(x)=3^{x}$。",
+      "en": "Find the range of each function: (a) $f(x)=\\dfrac{x+2}{3}$; (b) $k(x)=2x^{2}-1$; (c) $g(x)=\\dfrac{3x-1}{x+2}$; <br>(d) $h(x)=\\sqrt{x-3}+2$; (e) $t(x)=3^{x}$.",
+      "hint": "一次函数看直线能不能取到所有高度；二次函数先配方看顶点；分式函数把 $y$ 当已知反解 $x$，看哪个 $y$ 会让分母为零；根式看 $\\sqrt{\\ }\\ge0$ 再整体平移；指数函数永远为正。",
+      "hintEn": "For a linear function ask whether the line reaches every height; for a quadratic, complete the square to find the vertex; for a fraction, solve for $x$ in terms of $y$ and see which $y$ kills the denominator; for a root use $\\sqrt{\\ }\\ge0$ and shift; an exponential is always positive.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "(a) 直线 $y=\\dfrac{x+2}{3}$ 斜率为正，可反解 $x=3y-2$ 对任意 $y$ 都有解，故 $R_f=(-\\infty,\\infty)$。",
+          "textEn": "(a) The line $y=\\dfrac{x+2}{3}$ has positive slope and inverts to $x=3y-2$, solvable for every $y$, so $R_f=(-\\infty,\\infty)$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "(b) $x^{2}\\ge0$，故 $2x^{2}-1\\ge-1$，顶点在 $x=0$ 取到 $-1$，且开口向上可无限增大：$R_k=\\{y\\mid y\\in R,\\ y\\ge-1\\}=[-1,\\infty)$。",
+          "textEn": "(b) $x^{2}\\ge0$, so $2x^{2}-1\\ge-1$; the vertex at $x=0$ attains $-1$ and the parabola opens upward without bound, so $R_k=\\{y\\mid y\\in R,\\ y\\ge-1\\}=[-1,\\infty)$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "(c) 令 $y=\\dfrac{3x-1}{x+2}$，去分母 $xy+2y=3x-1$，$x(3-y)=2y+1$，$x=\\dfrac{2y+1}{3-y}$。要 $x$ 有解须 $3-y\\ne0$，即 $y\\ne3$，故 $R_g=\\{y\\mid y\\in R,\\ y\\ne3\\}=(-\\infty,3)\\cup(3,\\infty)$。",
+          "textEn": "(c) Put $y=\\dfrac{3x-1}{x+2}$; clearing denominators gives $xy+2y=3x-1$ and $x(3-y)=2y+1$, so $x=\\dfrac{2y+1}{3-y}$. A solution $x$ exists iff $3-y\\ne0$, i.e. $y\\ne3$, so $R_g=\\{y\\mid y\\in R,\\ y\\ne3\\}=(-\\infty,3)\\cup(3,\\infty)$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "(d) $\\sqrt{x-3}\\ge0$，故 $y=\\sqrt{x-3}+2\\ge2$，$x=3$ 时取到 $2$：$R_h=\\{y\\mid y\\in R,\\ y\\ge2\\}=[2,\\infty)$。",
+          "textEn": "(d) $\\sqrt{x-3}\\ge0$, so $y=\\sqrt{x-3}+2\\ge2$, attained at $x=3$: $R_h=\\{y\\mid y\\in R,\\ y\\ge2\\}=[2,\\infty)$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "(e) 指数函数恒正：$3^{x}>0$，且 $x\\to-\\infty$ 时趋于 $0$、$x\\to\\infty$ 时无限增大，故 $R_t=\\{y\\mid y\\in R,\\ y>0\\}=(0,\\infty)$。",
+          "textEn": "(e) An exponential is always positive, $3^{x}>0$; it tends to $0$ as $x\\to-\\infty$ and grows without bound as $x\\to\\infty$, so $R_t=\\{y\\mid y\\in R,\\ y>0\\}=(0,\\infty)$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "(c) 也可以直接拆式而不用反解：$\\dfrac{3x-1}{x+2}=\\dfrac{3(x+2)-7}{x+2}=3-\\dfrac{7}{x+2}$。因为 $\\dfrac{7}{x+2}\\ne0$（分子非零），所以 $y$ 只能无限接近 $3$ 而取不到，得 $R_g=(-\\infty,3)\\cup(3,\\infty)$。这个写法同时说明 $y=3$ 是水平渐近线。",
+          "textEn": "(c) Instead of inverting, split the fraction: $\\dfrac{3x-1}{x+2}=\\dfrac{3(x+2)-7}{x+2}=3-\\dfrac{7}{x+2}$. Since $\\dfrac{7}{x+2}\\ne0$ (its numerator is non-zero), $y$ approaches $3$ but never attains it, so $R_g=(-\\infty,3)\\cup(3,\\infty)$ — and $y=3$ is the horizontal asymptote."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿 (a) 由 $y=\\dfrac{x+2}{3}$ 反解 $x=3y-2$ 判为直线、$R_f=(-\\infty,\\infty)$；(b) 用 $2x^{2}\\ge0$ 得 $2x^{2}-1\\ge-1$；(c) 拆式得 $R_g=\\{y\\mid y\\in R,\\ y\\ne3\\}$；(d) 用 $\\sqrt{x-3}\\ge0$ 得 $y\\ge2$；(e) 用 $3^{x}>0$ 并试算 $3^{0}=1$、$3^{-2}=\\dfrac19$、$3^{-100}$ 极小，判 $R_t=(0,\\infty)$。五小题结论与本站一致。原稿 (e) 之后另画了 $t(x)=3^{x}$ 与 $h(x)$ 的图像并复习 $y=x+2$ 的 domain/range，属旁注。",
+          "textEn": "The original solves (a) by inverting to $x=3y-2$ and calling it a line, $R_f=(-\\infty,\\infty)$; (b) from $2x^{2}\\ge0$ gets $2x^{2}-1\\ge-1$; (c) splits the fraction to $R_g=\\{y\\mid y\\in R,\\ y\\ne3\\}$; (d) uses $\\sqrt{x-3}\\ge0$ for $y\\ge2$; (e) uses $3^{x}>0$ with sample values $3^{0}=1$, $3^{-2}=\\dfrac19$ and a tiny $3^{-100}$ to conclude $R_t=(0,\\infty)$. All five agree with the site. After (e) the page sketches $t(x)=3^{x}$ and $h(x)$ and revises the domain/range of $y=x+2$ — margin notes, not part of the answer."
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "date": "2026-05-13",
+      "page": 3,
+      "file": "2026-05-13-p03-8.webp",
+      "nq": "notes/q/ch05/2026-05-13-p03-8.webp",
+      "topicZh": "抽象函数关系求值：$f(xy)=f(x)+f(y)$",
+      "topicEn": "Function values from the rule $f(xy)=f(x)+f(y)$",
+      "zh": "函数 $f$ 对所有正实数 $x,y$ 满足 $f(xy)=f(x)+f(y)$，且 $f(2)=3$。求 $f(8)$ 和 $f(\\sqrt{2})$。",
+      "en": "A function $f$ satisfies $f(xy)=f(x)+f(y)$ for all positive real numbers $x,y$, and $f(2)=3$. Find $f(8)$ and $f(\\sqrt{2})$.",
+      "hint": "把要求的自变量拆成已知量的乘积：$8=2\\times2\\times2$ 用三次加法；而 $2=\\sqrt2\\times\\sqrt2$ 只能算一次乘积，得到的是 $2f(\\sqrt2)$，再解一元一次方程。",
+      "hintEn": "Break each required input into a product of known pieces: $8=2\\times2\\times2$ needs three additions, while $2=\\sqrt2\\times\\sqrt2$ gives a single product equal to $2f(\\sqrt2)$, leaving a one-step linear equation.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$8=4\\times2$，故 $f(8)=f(4)+f(2)$；又 $4=2\\times2$，$f(4)=f(2)+f(2)=6$。所以 $f(8)=6+3=9$。",
+          "textEn": "$8=4\\times2$, so $f(8)=f(4)+f(2)$; and $4=2\\times2$ gives $f(4)=f(2)+f(2)=6$. Hence $f(8)=6+3=9$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$2=\\sqrt2\\times\\sqrt2$，故 $f(2)=f(\\sqrt2)+f(\\sqrt2)=2f(\\sqrt2)$，即 $3=2f(\\sqrt2)$，$f(\\sqrt2)=\\dfrac32$。",
+          "textEn": "$2=\\sqrt2\\times\\sqrt2$, so $f(2)=f(\\sqrt2)+f(\\sqrt2)=2f(\\sqrt2)$; from $3=2f(\\sqrt2)$ we get $f(\\sqrt2)=\\dfrac32$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "先把规则推广一步：由 $f(xy)=f(x)+f(y)$ 反复使用，可得 $f(x^{n})=n\\,f(x)$（$n$ 为正整数）。于是 $f(8)=f(2^{3})=3f(2)=9$；又 $f(2)=f\\!\\left((\\sqrt2)^{2}\\right)=2f(\\sqrt2)$，$f(\\sqrt2)=\\dfrac32$。原稿就是这条「连加三次」的路子。",
+          "textEn": "Generalise first: iterating $f(xy)=f(x)+f(y)$ gives $f(x^{n})=n\\,f(x)$ for positive integers $n$. Then $f(8)=f(2^{3})=3f(2)=9$, and $f(2)=f\\!\\left((\\sqrt2)^{2}\\right)=2f(\\sqrt2)$ gives $f(\\sqrt2)=\\dfrac32$ — the original's three-fold addition is this same route."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿写 $f(4\\times2)=f(4)+f(2)=f(2\\times2)+f(2)=f(2)+f(2)+f(2)=3+3+3=9$，另起一行 $f(\\sqrt2\\cdot\\sqrt2)=2f(\\sqrt2)$、$3=2f(\\sqrt2)$、$f(\\sqrt2)=\\dfrac32$，与本站一致。顺带一提：满足此式的函数正是 $f(x)=3\\log_2 x$，可代回验算 $f(8)=3\\log_2 8=9$、$f(\\sqrt2)=3\\log_2\\sqrt2=\\dfrac32$。",
+          "textEn": "The original writes $f(4\\times2)=f(4)+f(2)=f(2\\times2)+f(2)=f(2)+f(2)+f(2)=3+3+3=9$ and, on a separate line, $f(\\sqrt2\\cdot\\sqrt2)=2f(\\sqrt2)$, $3=2f(\\sqrt2)$, $f(\\sqrt2)=\\dfrac32$ — the same. Worth noting that the functions obeying this rule are exactly $f(x)=3\\log_2 x$, which checks out: $f(8)=3\\log_2 8=9$ and $f(\\sqrt2)=3\\log_2\\sqrt2=\\dfrac32$."
+        }
+      ]
     }
   ],
   "7": [
