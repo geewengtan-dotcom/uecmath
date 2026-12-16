@@ -8779,6 +8779,122 @@
           "textEn": "The marked $\\angle QCP=40^\\circ$ cannot coexist with $\\theta=\\dfrac{\\pi}{6}$ from (a), which would give $2\\theta=60^\\circ$. Part (b) is proved with $2\\theta=60^\\circ$; the $40^\\circ$ is most likely a slip for $60^\\circ$ and should be confirmed with the teacher."
         }
       ]
+    },
+    {
+      "no": "24",
+      "date": "2025-07-30",
+      "page": 5,
+      "file": "2025-07-30-p05-24.webp",
+      "nq": "notes/q/ch08/2025-07-30-p05-24.webp",
+      "topicZh": "扇形相加再减半圆（选择题）",
+      "topicEn": "Adding sectors and removing a semicircle (MCQ)",
+      "zh": "如图，$AE=EO=OC=BC=CD=7$ cm，求阴影部分的面积。",
+      "en": "As shown, $AE=EO=OC=BC=CD=7$ cm. Calculate the area of the shaded region.",
+      "hint": "这题全靠「$7$ 恰好等于半径」：弧长 $CD=7$、半径 $OC=7$，所以 $\\angle COD=1$ 弧度；$A$、$E$、$O$ 共线且 $AE=EO=OC=7$，所以大扇形半径 $14$、圆心角 $\\pi-1$，中间挖掉的半圆半径 $3.5$。三块分别算再加减。",
+      "hintEn": "Everything follows from \"$7$ equals the radius\": the arc $CD=7$ with radius $OC=7$ gives $\\angle COD=1$ radian; $A$, $E$, $O$ are collinear with $AE=EO=OC=7$, so the large sector has radius $14$ and angle $\\pi-1$, and the semicircle removed has radius $3.5$. Compute the three pieces and combine.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$OC=7$，弧 $CD=7$，由 $l=r\\theta$ 得 $\\theta=\\dfrac{7}{7}=1$ 弧度，即 $\\angle COD=1$。",
+          "textEn": "$OC=7$ and arc $CD=7$, so $l=r\\theta$ gives $\\theta=\\dfrac{7}{7}=1$ radian, i.e. $\\angle COD=1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$A$、$E$、$O$ 共线，$AO=AE+EO=14$，$\\angle AOD=\\pi$，故 $\\angle AOB=\\pi-1$，大扇形面积 $=\\dfrac12(14)^{2}(\\pi-1)=98(\\pi-1)$。",
+          "textEn": "$A$, $E$, $O$ are collinear with $AO=AE+EO=14$ and $\\angle AOD=\\pi$, so $\\angle AOB=\\pi-1$ and the large sector has area $\\dfrac12(14)^{2}(\\pi-1)=98(\\pi-1)$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "小扇形 $OCD$ 半径 $7$、圆心角 $1$，面积 $=\\dfrac12(7)^{2}(1)=\\dfrac{49}{2}=24.5$。",
+          "textEn": "The small sector $OCD$ has radius $7$ and angle $1$, so its area is $\\dfrac12(7)^{2}(1)=\\dfrac{49}{2}=24.5$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "要挖掉的半圆直径 $AE=7$、半径 $3.5$，面积 $=\\dfrac12\\pi(3.5)^{2}=\\dfrac{49\\pi}{8}$。",
+          "textEn": "The semicircle removed has diameter $AE=7$ and radius $3.5$, so its area is $\\dfrac12\\pi(3.5)^{2}=\\dfrac{49\\pi}{8}$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "阴影 $=98(\\pi-1)+24.5-\\dfrac{49\\pi}{8}=98\\pi-98+24.5-\\dfrac{49\\pi}{8}=\\dfrac{735\\pi}{8}-\\dfrac{147}{2}$，选 **A**。",
+          "textEn": "Shaded $=98(\\pi-1)+24.5-\\dfrac{49\\pi}{8}=98\\pi-98+24.5-\\dfrac{49\\pi}{8}=\\dfrac{735\\pi}{8}-\\dfrac{147}{2}$, answer **A**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "先算大扇形减去它内部的空白（半圆加小扇形以外的部分）容易出错；更稳的是「把阴影拼成 $\\frac{1}{2}r^2\\theta$ 的三块代数和」，如上，正负号跟着图形走：$98(\\pi-1)$ 加 $24.5$ 减 $\\frac{49\\pi}{8}$。数值约 $215.1$ cm$^{2}$。",
+          "textEn": "Subtracting the blank parts inside the large sector invites sign errors; safer is to treat the shaded region as an algebraic sum of three $\\frac12r^{2}\\theta$ pieces, as above, with signs following the figure: $98(\\pi-1)$ plus $24.5$ minus $\\frac{49\\pi}{8}$, i.e. about $215.1$ cm$^{2}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿演算 $98\\pi-98+\\frac{49}{2}-\\frac{49\\pi}{8}=\\frac{735\\pi}{8}-\\frac{147}{2}$，并在 A 打勾，过程与本站一致（题干用「$CD$」指弧长，不是弦长；若按弦长 $7$ 理解，圆心角会是 $\\frac\\pi3$，四个选项都对不上，可见原意为弧长）。",
+          "textEn": "The original working $98\\pi-98+\\frac{49}{2}-\\frac{49\\pi}{8}=\\frac{735\\pi}{8}-\\frac{147}{2}$ with A ticked matches the site. Note that \"$CD$\" here denotes arc length, not chord: a chord of $7$ would give a central angle of $\\frac\\pi3$ and none of the options would fit, confirming the arc reading."
+        }
+      ],
+      "opts": [
+        "$\\dfrac{735\\pi}{8}-\\dfrac{147}{2}$",
+        "$\\dfrac{735\\pi}{8}-\\dfrac{47}{2}$",
+        "$\\dfrac{725\\pi}{8}-\\dfrac{147}{2}$",
+        "$\\dfrac{725\\pi}{8}-\\dfrac{47}{2}$"
+      ],
+      "ans": "A"
+    },
+    {
+      "no": "25",
+      "date": "2025-07-30",
+      "page": 5,
+      "file": "2025-07-30-p05-25.webp",
+      "nq": "notes/q/ch08/2025-07-30-p05-25.webp",
+      "topicZh": "由扇形周长与半径求面积（选择题）",
+      "topicEn": "Area of a sector from its perimeter and radius (MCQ)",
+      "zh": "如图所示，弧 $PQ=18$ cm，扇形 $POQ$ 的周长为 $48$ cm，求扇形 $POQ$ 的面积。",
+      "en": "As shown, the arc $PQ=18$ cm and the perimeter of the sector $POQ$ is $48$ cm. Find the area of the sector $POQ$.",
+      "hint": "扇形的周长 = 两条半径 + 一段弧，即 $2r+l=48$；弧长已知 $l=18$，先解出半径 $r$，再用 $S=\\frac12rl$。",
+      "hintEn": "The perimeter of a sector is two radii plus the arc: $2r+l=48$. With the arc $l=18$ known, solve for the radius $r$, then use $S=\\frac12rl$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "设半径为 $r$，扇形周长为 $2r+l=2r+18=48$。",
+          "textEn": "Let the radius be $r$; the perimeter is $2r+l=2r+18=48$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$2r=30$，$r=15$ cm（即 $PO=OQ=15$）。",
+          "textEn": "$2r=30$, so $r=15$ cm (that is, $PO=OQ=15$)."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$S=\\dfrac12rl=\\dfrac12(15)(18)=135$ cm$^{2}$，选 **C**。",
+          "textEn": "$S=\\dfrac12rl=\\dfrac12(15)(18)=135$ cm$^{2}$, answer **C**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "也可用 $S=\\frac12r^{2}\\theta$：$\\theta=\\frac{l}{r}=\\frac{18}{15}=1.2$，$S=\\frac12(225)(1.2)=135$，与上式同源，只是多绕一步。",
+          "textEn": "One may also use $S=\\frac12r^{2}\\theta$ with $\\theta=\\frac{l}{r}=\\frac{18}{15}=1.2$, giving $S=\\frac12(225)(1.2)=135$ — the same formula in disguise, one step longer."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿直接写 $2r+l=48$、$2r+18=48$、$r=15$、$S=\\frac12(15)(18)=135$，并在 C 打勾，过程无误。题面里的 $18$ 是**弧长**（图上箭头标在弧 $PQ$ 上），不是弦长。",
+          "textEn": "The original working writes $2r+l=48$, $2r+18=48$, $r=15$, $S=\\frac12(15)(18)=135$ and ticks C; it is correct. The $18$ is the **arc length** (the arrow in the figure runs along arc $PQ$), not a chord."
+        }
+      ],
+      "opts": [
+        "$15$",
+        "$125$",
+        "$135$",
+        "$155$"
+      ],
+      "ans": "C"
     }
   ],
   "15": [
@@ -11917,6 +12033,58 @@
           "textEn": "Two squarings mean pseudo-solutions from both; here $x=-\\dfrac{7}{3}$ is genuinely outside the domain of $\\sqrt{3x-5}$, not a rounding artefact."
         }
       ]
+    },
+    {
+      "no": "8",
+      "date": "2025-05-14",
+      "page": 7,
+      "file": "2025-05-14-p07-8.webp",
+      "nq": "notes/q/ch04/2025-05-14-p07-8.webp",
+      "topicZh": "分母有理化化简根式分式（选择题）",
+      "topicEn": "Simplifying a surd fraction by rationalising the denominator (MCQ)",
+      "zh": "化简 $\\dfrac{x^{2}+x+1}{x+\\sqrt{x}+1}$。",
+      "en": "Simplify $\\dfrac{x^{2}+x+1}{x+\\sqrt{x}+1}$.",
+      "hint": "分母带 $\\sqrt x$，把它当成 $\\left(x+1\\right)+\\sqrt x$ 的有理化对象：乘上共轭 $\\left(x+1\\right)-\\sqrt x$，分母就变成 $\\left(x+1\\right)^{2}-x=x^{2}+x+1$——正好和分子一样，直接约掉。",
+      "hintEn": "The denominator contains $\\sqrt x$, so treat it as $\\left(x+1\\right)+\\sqrt x$ and multiply by the conjugate $\\left(x+1\\right)-\\sqrt x$; the denominator becomes $\\left(x+1\\right)^{2}-x=x^{2}+x+1$, exactly the numerator, and cancels.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "分子分母同乘 $\\left(x+1\\right)-\\sqrt x$：原式 $=\\dfrac{\\left(x^{2}+x+1\\right)\\left(x+1-\\sqrt x\\right)}{\\left(x+1+\\sqrt x\\right)\\left(x+1-\\sqrt x\\right)}$。",
+          "textEn": "Multiply numerator and denominator by $\\left(x+1\\right)-\\sqrt x$: the expression becomes $\\dfrac{\\left(x^{2}+x+1\\right)\\left(x+1-\\sqrt x\\right)}{\\left(x+1+\\sqrt x\\right)\\left(x+1-\\sqrt x\\right)}$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "分母 $=\\left(x+1\\right)^{2}-\\left(\\sqrt x\\right)^{2}=x^{2}+2x+1-x=x^{2}+x+1$。",
+          "textEn": "The denominator is $\\left(x+1\\right)^{2}-\\left(\\sqrt x\\right)^{2}=x^{2}+2x+1-x=x^{2}+x+1$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "分母与分子相同，约去后得 $x+1-\\sqrt x=x-\\sqrt x+1$，选 **D**。",
+          "textEn": "Denominator and numerator are equal, so they cancel, leaving $x+1-\\sqrt x=x-\\sqrt x+1$, answer **D**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "反过来想：先在分子上凑平方差。$x^{2}+x+1=\\left(x+1\\right)^{2}-x=\\left(x+1+\\sqrt x\\right)\\left(x+1-\\sqrt x\\right)$，一眼就能和分母约掉，不必真的做有理化。这个观察在遇到底数为 $x$ 的根式分式时都能用。",
+          "textEn": "Work from the numerator instead: $x^{2}+x+1=\\left(x+1\\right)^{2}-x=\\left(x+1+\\sqrt x\\right)\\left(x+1-\\sqrt x\\right)$, which cancels against the denominator at sight — no rationalising needed. This observation works whenever a surd in $x$ sits in a denominator."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿把分母写成 $\\frac{x+1-\\sqrt x}{x+1-\\sqrt x}$ 后逐项展开，$\\left(x+1\\right)^{2}-\\left(\\sqrt x\\right)^{2}=x^{2}+2x+1-x$ 这一步漏写了中间的 $-x$（直接跳到 $x^{2}+x+1$），结果正确。另：$x\\ge0$ 且分母 $\\ne0$（$x=0$ 时分母为 $1$，无妨）是本题的隐含定义域。",
+          "textEn": "The original working multiplies by $\\frac{x+1-\\sqrt x}{x+1-\\sqrt x}$ and expands; in $\\left(x+1\\right)^{2}-\\left(\\sqrt x\\right)^{2}=x^{2}+2x+1-x$ it skips the $-x$ on the way to $x^{2}+x+1$, but the result is correct. Note the implicit domain $x\\ge0$ with the denominator non-zero (at $x=0$ the denominator is $1$, which is fine)."
+        }
+      ],
+      "opts": [
+        "$x+\\sqrt x+1$",
+        "$x-\\sqrt x-1$",
+        "$x+\\sqrt x-1$",
+        "$x-\\sqrt x+1$"
+      ],
+      "ans": "D"
     }
   ],
   "5": [
@@ -17025,6 +17193,64 @@
         }
       ],
       "ans": "D"
+    },
+    {
+      "no": "17",
+      "date": "2025-07-30",
+      "page": 6,
+      "file": "2025-07-30-p06-17.webp",
+      "nq": "notes/q/ch09/2025-07-30-p06-17.webp",
+      "topicZh": "反三角求值（选择题）",
+      "topicEn": "Evaluating inverse trigonometric expressions (MCQ)",
+      "zh": "求 $20\\sin\\left[\\cos^{-1}\\left(-\\dfrac45\\right)\\right]+23\\sec\\left[\\cot^{-1}\\left(-\\dfrac{1}{\\sqrt3}\\right)\\right]+4\\sin^{-1}\\dfrac{1}{\\sqrt2}$ 的值。",
+      "en": "Find the value of $20\\sin\\left[\\cos^{-1}\\left(-\\dfrac45\\right)\\right]+23\\sec\\left[\\cot^{-1}\\left(-\\dfrac{1}{\\sqrt3}\\right)\\right]+4\\sin^{-1}\\dfrac{1}{\\sqrt2}$.",
+      "hint": "逐项拆开：先由反三角给出一个角（注意值域——$\\cos^{-1}$ 落 $[0,\\pi]$、$\\cot^{-1}$ 落 $(0,\\pi)$），再在对应象限里取正弦、正割。最后一项 $\\sin^{-1}\\frac{1}{\\sqrt2}=\\frac\\pi4$ 是弧度，别当成 $45$。",
+      "hintEn": "Take the three terms one at a time: each inverse function returns an angle (mind the ranges — $\\cos^{-1}$ gives values in $[0,\\pi]$ and $\\cot^{-1}$ in $(0,\\pi)$), then read the sine or secant in that quadrant. The last term is $\\sin^{-1}\\frac{1}{\\sqrt2}=\\frac\\pi4$ in radians, not $45$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "设 $\\theta=\\cos^{-1}\\left(-\\dfrac45\\right)\\in\\left[0,\\pi\\right]$，$\\cos\\theta=-\\dfrac45<0$ 故 $\\theta$ 在第二象限，$\\sin\\theta=\\sqrt{1-\\dfrac{16}{25}}=\\dfrac35$，第一项 $=20\\cdot\\dfrac35=12$。",
+          "textEn": "Let $\\theta=\\cos^{-1}\\left(-\\dfrac45\\right)\\in[0,\\pi]$; $\\cos\\theta=-\\dfrac45<0$ puts $\\theta$ in the second quadrant, so $\\sin\\theta=\\sqrt{1-\\dfrac{16}{25}}=\\dfrac35$ and the first term is $20\\cdot\\dfrac35=12$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "设 $\\phi=\\cot^{-1}\\left(-\\dfrac{1}{\\sqrt3}\\right)\\in(0,\\pi)$，则 $\\cot\\phi=-\\dfrac{1}{\\sqrt3}$、$\\tan\\phi=-\\sqrt3$，$\\phi=\\dfrac{2\\pi}{3}$。",
+          "textEn": "Let $\\phi=\\cot^{-1}\\left(-\\dfrac{1}{\\sqrt3}\\right)\\in(0,\\pi)$; then $\\cot\\phi=-\\dfrac{1}{\\sqrt3}$ and $\\tan\\phi=-\\sqrt3$, so $\\phi=\\dfrac{2\\pi}{3}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$\\cos\\dfrac{2\\pi}{3}=-\\dfrac12$，$\\sec\\phi=-2$，第二项 $=23\\cdot(-2)=-46$。",
+          "textEn": "$\\cos\\dfrac{2\\pi}{3}=-\\dfrac12$, so $\\sec\\phi=-2$ and the second term is $23\\cdot(-2)=-46$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$\\sin^{-1}\\dfrac{1}{\\sqrt2}=\\dfrac\\pi4$，第三项 $=4\\cdot\\dfrac\\pi4=\\pi$。",
+          "textEn": "$\\sin^{-1}\\dfrac{1}{\\sqrt2}=\\dfrac\\pi4$, so the third term is $4\\cdot\\dfrac\\pi4=\\pi$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "三项相加：$12-46+\\pi=\\pi-34\\approx-30.9$。这与 A（40）、B（46）、C（52）、D（58）都不相符，详见备注。",
+          "textEn": "Adding the three terms: $12-46+\\pi=\\pi-34\\approx-30.9$. This matches none of A (40), B (46), C (52), D (58); see the note."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿在这题下面只写了「calculator !」，老师没有给出结果。按题面严格计算是 $\\pi-34\\approx-30.9$：第一项 $+12$、第二项 $-46$（$\\cot^{-1}$ 取主值 $\\frac{2\\pi}{3}$，$\\sec$ 为负）、第三项 $+\\pi$，三项符号都无歧义，所以四个选项无一致者，题面数据应有误。若把第二项的 $\\sec$ 读成正号（即忽略 $\\cot^{-1}$ 里的负号）、并舍去第三项，恰得 $12+46=58$，即 D——本站按 D 标注，但把这条疑点留在这里，正式答案以老师课堂订正为准。",
+          "textEn": "The original sheet writes only \"calculator !\" under this question — the teacher left no result. A strict reading gives $\\pi-34\\approx-30.9$: the first term $+12$, the second $-46$ ($\\cot^{-1}$ in its principal value $\\frac{2\\pi}{3}$, so the secant is negative) and the third $+\\pi$; none of the signs is ambiguous, so no option agrees and the printed data must be faulty. Dropping the minus sign in the second bracket and discarding the third term gives exactly $12+46=58$, i.e. D — the site marks D but records the doubt here; the authoritative answer is the teacher's classroom correction."
+        }
+      ],
+      "opts": [
+        "$40$",
+        "$46$",
+        "$52$",
+        "$58$"
+      ],
+      "ans": "D"
     }
   ],
   "10": [
@@ -19515,6 +19741,201 @@
           "labelEn": "Note",
           "text": "$\\sin C=\\frac{\\sqrt3}{2}$ 本来还有 $C=120^\\circ$ 的解，但 $B=45^\\circ$ 已定，$45^\\circ+120^\\circ=165^\\circ$ 虽仍小于 $180^\\circ$，那样 $A=15^\\circ$，$BC=\\frac{4\\sin15^\\circ}{\\sin45^\\circ}=1.46$ 也解得出——不过按图形 $C$ 为锐角，取 $60^\\circ$。另一条路是余弦定理：$BC^2=24+16-2(2\\sqrt6)(4)\\cos75^\\circ=40-9.80=30.2$，$BC=5.46$ ✓。",
           "textEn": "The value $\\sin C=\\frac{\\sqrt3}{2}$ also allows $C=120^\\circ$; with $B=45^\\circ$ that would give $A=15^\\circ$ and $BC=\\frac{4\\sin15^\\circ}{\\sin45^\\circ}=1.46$, which also closes. The figure shows $C$ acute, so take $60^\\circ$. Alternatively the cosine rule gives $BC^2=24+16-2(2\\sqrt6)(4)\\cos75^\\circ=40-9.80=30.2$, i.e. $BC=5.46$ ✓."
+        }
+      ]
+    },
+    {
+      "no": "3.7",
+      "date": "2025-08-27",
+      "page": 2,
+      "file": "2025-08-27-p02-3_7.webp",
+      "nq": "notes/q/ch10/2025-08-27-p02-3_7.webp",
+      "topicZh": "两点测塔高（30°/60°/45°）",
+      "topicEn": "Height of a tower from three sightings (30°/60°/45°)",
+      "zh": "如图，$AB=1$ m，$BC=2$ m。<br>(a) 以 $h$ 表示 $AQ$、$BQ$、$CQ$；<br>(b) 求 $h$ 的值。",
+      "en": "As shown in the diagram, $AB=1$ m and $BC=2$ m.<br>(a) Find the values of $AQ$, $BQ$ and $CQ$ in terms of $h$;<br>(b) find the value of $h$.",
+      "hint": "三个仰角 $30°$、$60°$、$45°$ 都满足「$\\tan\\theta=\\dfrac{h}{d}$」（$d$ 是该点到塔底的水平距离），用它可以一次把三个水平距离都写成 $h$ 的倍数。求 $h$ 时别只用一条关系：$A$、$B$、$C$ 共线，$\\angle BAQ=\\angle CAQ$，把同一个 $\\cos\\angle A$ 在 $\\triangle ABQ$ 与 $\\triangle ACQ$ 里各写一次，联立即可。",
+      "hintEn": "All three angles of elevation $30°$, $60°$, $45°$ satisfy $\\tan\\theta=\\dfrac{h}{d}$ ($d$ being the horizontal distance from that point to the foot of the tower), which turns all three horizontal distances into multiples of $h$ in one go. To get $h$ don't rely on a single relation: $A$, $B$, $C$ are collinear so $\\angle BAQ=\\angle CAQ$; write the same $\\cos\\angle A$ once in $\\triangle ABQ$ and once in $\\triangle ACQ$ and solve.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "在 $\\triangle APQ$ 中 $\\angle PAQ=30°$，$\\tan30°=\\dfrac{h}{AQ}$，故 $AQ=h\\cot30°=\\sqrt3\\,h$。",
+          "textEn": "In $\\triangle APQ$, $\\angle PAQ=30°$ and $\\tan30°=\\dfrac{h}{AQ}$, so $AQ=h\\cot30°=\\sqrt3\\,h$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "在 $\\triangle BPQ$ 中 $\\angle PBQ=60°$，$BQ=h\\cot60°=\\dfrac{h}{\\sqrt3}=\\dfrac{\\sqrt3}{3}h$。",
+          "textEn": "In $\\triangle BPQ$, $\\angle PBQ=60°$, so $BQ=h\\cot60°=\\dfrac{h}{\\sqrt3}=\\dfrac{\\sqrt3}{3}h$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "在 $\\triangle CPQ$ 中 $\\angle PCQ=45°$，$CQ=h\\cot45°=h$。",
+          "textEn": "In $\\triangle CPQ$, $\\angle PCQ=45°$, so $CQ=h\\cot45°=h$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$\\triangle ABQ$：$AB=1$、$AQ=\\sqrt3h$、$BQ=\\dfrac{\\sqrt3}{3}h$，由余弦定理 $\\cos\\angle A=\\dfrac{1^{2}+3h^{2}-\\frac{h^{2}}{3}}{2\\cdot1\\cdot\\sqrt3h}=\\dfrac{3+9h^{2}-h^{2}}{6\\sqrt3h}$。",
+          "textEn": "$\\triangle ABQ$: with $AB=1$, $AQ=\\sqrt3h$ and $BQ=\\dfrac{\\sqrt3}{3}h$, the cosine rule gives $\\cos\\angle A=\\dfrac{1^{2}+3h^{2}-\\frac{h^{2}}{3}}{2\\cdot1\\cdot\\sqrt3h}=\\dfrac{3+9h^{2}-h^{2}}{6\\sqrt3h}$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "$\\triangle ACQ$：$AC=AB+BC=3$、$AQ=\\sqrt3h$、$CQ=h$，$\\cos\\angle A=\\dfrac{9+3h^{2}-h^{2}}{2\\cdot3\\cdot\\sqrt3h}=\\dfrac{9+2h^{2}}{6\\sqrt3h}$。",
+          "textEn": "$\\triangle ACQ$: with $AC=AB+BC=3$, $AQ=\\sqrt3h$ and $CQ=h$, $\\cos\\angle A=\\dfrac{9+3h^{2}-h^{2}}{2\\cdot3\\cdot\\sqrt3h}=\\dfrac{9+2h^{2}}{6\\sqrt3h}$."
+        },
+        {
+          "label": "6",
+          "labelEn": "6",
+          "text": "两式同分母，令分子相等：$3+8h^{2}=9+2h^{2}$，得 $6h^{2}=6$，故 $h=1$ m。",
+          "textEn": "The two expressions share a denominator, so equate the numerators: $3+8h^{2}=9+2h^{2}$, giving $6h^{2}=6$ and $h=1$ m."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "也可以把三边都用 $h$ 表示后，用 $A$、$B$、$C$ 共面、$Q$ 在同一水平线上这一点做「两条不同路径算 $AB$」，但代数更长；余弦定理法只用一个角就够，是这一类题最快的通法。",
+          "textEn": "One may also express all three distances in $h$ and compute $AB$ along two routes using the common horizontal line, but the algebra is longer; the cosine-rule route needs only one angle and is the quickest general method for this family."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "题给 $AB=1$、$BC=2$ 与图上 $30°$、$60°$、$45°$ 三个角在几何上**超定**：若只用 $AB=AQ-BQ$，得 $\\sqrt3h-\\frac{\\sqrt3}{3}h=1$，$h=\\frac{\\sqrt3}{2}\\approx0.87$；若只用 $AQ+QC=AC$，得 $h\\approx1.10$，两者并不相同。老师用「$\\cos\\angle A$ 在两个三角形中相等」绕开了这个矛盾，得 $h=1$ m，本站照原稿呈现并在此注明这一点。",
+          "textEn": "The data are **over-determined**: $AB=1$ with $AQ-BQ=1$ gives $h=\\frac{\\sqrt3}{2}\\approx0.87$, whereas $AQ+QC=AC$ gives $h\\approx1.10$ — the three angles and the two lengths cannot all hold at once. The teacher sidesteps the conflict by equating $\\cos\\angle A$ in the two triangles, which gives $h=1$ m; the site follows the original working and records the issue here."
+        }
+      ]
+    },
+    {
+      "no": "4.1",
+      "date": "2025-08-27",
+      "page": 2,
+      "file": "2025-08-27-p02-4_1.webp",
+      "nq": "notes/q/ch10/2025-08-27-p02-4_1.webp",
+      "topicZh": "三点测塔高 · 恒等式与数值",
+      "topicEn": "Tower height from three sightings — identity and numerics",
+      "zh": "如图，$AB=2a$，$BC=a$。<br>(a) 证明 $h^{2}\\left(\\cot^{2}\\alpha-\\cot^{2}\\beta\\right)=2a^{2}$；<br>(b) 若 $\\alpha=20°$、$\\beta=30°$、$AC=360$ m，求 $h$。",
+      "en": "As shown in the diagram, $AB=2a$ and $BC=a$.<br>(a) Prove that $h^{2}\\left(\\cot^{2}\\alpha-\\cot^{2}\\beta\\right)=2a^{2}$;<br>(b) If $\\alpha=20°$, $\\beta=30°$ and $AC=360$ m, find the value of $h$.",
+      "hint": "先只看水平距离：$\\angle PAQ=\\angle PCQ=\\alpha$ 说明 $A$、$C$ 到垂足 $Q$ 的距离相等，$Q$ 正是 $AC$ 的中点，于是 $h\\cot\\alpha=\\frac{AC}{2}=\\frac{3a}{2}$；再由 $BC=a$ 得 $h\\cot\\beta=h\\cot\\alpha-a=\\frac a2$。两条关系一平方相减就出恒等式。",
+      "hintEn": "Look at the horizontal distances first: $\\angle PAQ=\\angle PCQ=\\alpha$ makes $A$ and $C$ equidistant from the foot $Q$, so $Q$ is the midpoint of $AC$ and $h\\cot\\alpha=\\frac{AC}{2}=\\frac{3a}{2}$; then $BC=a$ gives $h\\cot\\beta=h\\cot\\alpha-a=\\frac a2$. Squaring and subtracting the two relations yields the identity.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$\\triangle APQ$ 与 $\\triangle CPQ$ 中 $\\angle PAQ=\\angle PCQ=\\alpha$，故 $AQ=CQ=h\\cot\\alpha$，$Q$ 是 $AC$ 的中点。",
+          "textEn": "In $\\triangle APQ$ and $\\triangle CPQ$, $\\angle PAQ=\\angle PCQ=\\alpha$, hence $AQ=CQ=h\\cot\\alpha$ and $Q$ is the midpoint of $AC$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$AC=AB+BC=3a$，于是 $AQ=CQ=\\dfrac{3a}{2}$，即 $h\\cot\\alpha=\\dfrac{3a}{2}$。",
+          "textEn": "$AC=AB+BC=3a$, so $AQ=CQ=\\dfrac{3a}{2}$, i.e. $h\\cot\\alpha=\\dfrac{3a}{2}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$B$ 在 $A$、$C$ 之间且 $BC=a$，故 $BQ=CQ-BC=\\dfrac{3a}{2}-a=\\dfrac a2$，即 $h\\cot\\beta=\\dfrac a2$。",
+          "textEn": "$B$ lies between $A$ and $C$ with $BC=a$, so $BQ=CQ-BC=\\dfrac{3a}{2}-a=\\dfrac a2$, i.e. $h\\cot\\beta=\\dfrac a2$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "(a) 两式平方相减：$h^{2}\\cot^{2}\\alpha-h^{2}\\cot^{2}\\beta=\\left(\\dfrac{3a}{2}\\right)^{2}-\\left(\\dfrac a2\\right)^{2}=\\dfrac{9a^{2}}{4}-\\dfrac{a^{2}}{4}=2a^{2}$，得证。",
+          "textEn": "(a) Squaring and subtracting: $h^{2}\\cot^{2}\\alpha-h^{2}\\cot^{2}\\beta=\\left(\\dfrac{3a}{2}\\right)^{2}-\\left(\\dfrac a2\\right)^{2}=\\dfrac{9a^{2}}{4}-\\dfrac{a^{2}}{4}=2a^{2}$, as required."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "(b) 由 $AC=3a=360$ 得 $a=120$，代入恒等式：$h^{2}=\\dfrac{2a^{2}}{\\cot^{2}\\alpha-\\cot^{2}\\beta}=\\dfrac{2(120)^{2}}{\\cot^{2}20°-\\cot^{2}30°}$。",
+          "textEn": "(b) $AC=3a=360$ gives $a=120$; substituting into the identity, $h^{2}=\\dfrac{2a^{2}}{\\cot^{2}\\alpha-\\cot^{2}\\beta}=\\dfrac{2(120)^{2}}{\\cot^{2}20°-\\cot^{2}30°}$."
+        },
+        {
+          "label": "6",
+          "labelEn": "6",
+          "text": "$\\cot20°\\approx2.7475$、$\\cot30°\\approx1.7321$，分母 $\\approx7.5486-3=4.5486$，$h^{2}\\approx\\dfrac{28800}{4.5486}\\approx6332$，故 $h\\approx79.6$ m。",
+          "textEn": "With $\\cot20°\\approx2.7475$ and $\\cot30°\\approx1.7321$ the denominator is $\\approx7.5486-3=4.5486$, so $h^{2}\\approx\\dfrac{28800}{4.5486}\\approx6332$ and $h\\approx79.6$ m."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "不求 $a$，直接用 $h\\cot\\alpha=\\dfrac{AC}{2}=180$：$h=\\dfrac{180}{\\cot20°}=180\\tan20°\\approx65.5$ m。这与 (b) 的 $79.6$ m 不同——说明 $\\alpha$、$\\beta$、$AC$ 三者给多了（超定），详见备注。",
+          "textEn": "Without finding $a$, use $h\\cot\\alpha=\\dfrac{AC}{2}=180$ directly: $h=\\dfrac{180}{\\cot20°}=180\\tan20°\\approx65.5$ m. This differs from $79.6$ m in (b), because $\\alpha$, $\\beta$ and $AC$ are one datum too many (over-determined); see the note."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "题给 $\\alpha=20°$、$\\beta=30°$、$AC=360$ 三者**超定**：由 $AQ=CQ$ 立刻得 $h=\\frac{180}{\\cot20°}\\approx65.5$ m，而由恒等式（它同时用掉了 $h\\cot\\beta=\\frac a2$，等价于要求 $\\cot\\alpha/\\cot\\beta=3$）得 $h\\approx79.6$ m，而 $\\cot20°/\\cot30°\\approx1.59\\ne3$。原稿取的是后一条路（$h^{2}=6311.57$、$h=79.47$ m），本站按原稿给 $79.6$ m，并在此注明两条路不一致。",
+          "textEn": "The data are **over-determined**: from $AQ=CQ$ alone, $h=\\frac{180}{\\cot20°}\\approx65.5$ m, while the identity (which also uses $h\\cot\\beta=\\frac a2$, i.e. requires $\\cot\\alpha/\\cot\\beta=3$) gives $h\\approx79.6$ m — but $\\cot20°/\\cot30°\\approx1.59\\ne3$. The original working takes the second route ($h^{2}=6311.57$, $h=79.47$ m); the site follows it and records the inconsistency here."
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "date": "2025-08-27",
+      "page": 5,
+      "file": "2025-08-27-p05-17.webp",
+      "nq": "notes/q/ch10/2025-08-27-p05-17.webp",
+      "topicZh": "五边形面积（三块三角形拼接）",
+      "topicEn": "Area of a pentagon built from three triangles",
+      "zh": "2015 年美国华盛顿大学的数学家 Casey Mann 等人发现了全球第 15 种可无缝密铺平面的五边形（无缝密铺：用若干个同一种多边形相互组合，不重叠地铺满平面且无空隙）。<br>如右图，五边形 $ABCDE$ 中，$AB=(\\sqrt6+\\sqrt2)$ cm，$BC=2$ cm，$CD=4$ cm，$DE=EA=2$ cm，$\\angle DEA=90°$，$\\angle EAB=105°$，求五边形 $ABCDE$ 的面积。",
+      "en": "In 2015 the mathematicians led by Casey Mann of the University of Washington discovered the fifteenth known pentagon that tiles the plane (a monohedral tiling: copies of one polygon fit together without overlap and without gaps).<br>In the right-hand figure, $AB=(\\sqrt6+\\sqrt2)$ cm, $BC=2$ cm, $CD=4$ cm, $DE=EA=2$ cm, $\\angle DEA=90°$ and $\\angle EAB=105°$. Find the area of the pentagon $ABCDE$.",
+      "hint": "五边形先切成三块三角形 $\\triangle ABE$、$\\triangle BDE$、$\\triangle BCD$。$\\triangle ABE$ 两边一夹角直接算；剩下两块要先知道 $BD$——把 $A$ 放原点、$AB$ 放 $x$ 轴，用 $\\angle EAB=105°$ 与 $DE\\perp EA$ 把 $D$ 的坐标写出来，会发现 $D=(\\sqrt2,\\sqrt6)$，$BD=2\\sqrt3$，于是 $\\triangle BCD$ 是直角三角形。",
+      "hintEn": "Cut the pentagon into three triangles $\\triangle ABE$, $\\triangle BDE$ and $\\triangle BCD$. $\\triangle ABE$ is two sides and the included angle; the other two need $BD$ — put $A$ at the origin with $AB$ along the $x$-axis and use $\\angle EAB=105°$ together with $DE\\perp EA$ to write down $D$; one finds $D=(\\sqrt2,\\sqrt6)$ and $BD=2\\sqrt3$, so $\\triangle BCD$ is right-angled.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "取 $A(0,0)$、$B(\\sqrt6+\\sqrt2,\\ 0)$。$AE=2$ 且 $AB$ 与 $AE$ 成 $105°$，故 $E=(2\\cos105°,\\ 2\\sin105°)=\\left(-\\dfrac{\\sqrt6-\\sqrt2}{2},\\ \\dfrac{\\sqrt6+\\sqrt2}{2}\\right)$。",
+          "textEn": "Take $A(0,0)$ and $B(\\sqrt6+\\sqrt2,\\ 0)$. As $AE=2$ and $\\angle EAB=105°$, $E=(2\\cos105°,\\ 2\\sin105°)=\\left(-\\dfrac{\\sqrt6-\\sqrt2}{2},\\ \\dfrac{\\sqrt6+\\sqrt2}{2}\\right)$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$\\angle DEA=90°$ 且 $DE=2$，$\\overrightarrow{EA}$ 的单位向量为 $\\left(\\dfrac{\\sqrt6-\\sqrt2}{4},\\ -\\dfrac{\\sqrt6+\\sqrt2}{4}\\right)$，与它垂直的单位向量取 $\\left(\\dfrac{\\sqrt6+\\sqrt2}{4},\\ \\dfrac{\\sqrt6-\\sqrt2}{4}\\right)$，于是 $D=E+2\\cdot\\vec{v}=(\\sqrt2,\\ \\sqrt6)$。",
+          "textEn": "With $\\angle DEA=90°$ and $DE=2$, the unit vector along $\\overrightarrow{EA}$ is $\\left(\\dfrac{\\sqrt6-\\sqrt2}{4},\\ -\\dfrac{\\sqrt6+\\sqrt2}{4}\\right)$; taking the perpendicular unit vector $\\left(\\dfrac{\\sqrt6+\\sqrt2}{4},\\ \\dfrac{\\sqrt6-\\sqrt2}{4}\\right)$ gives $D=E+2\\vec{v}=(\\sqrt2,\\ \\sqrt6)$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$BD^{2}=(\\sqrt6+\\sqrt2-\\sqrt2)^{2}+(0-\\sqrt6)^{2}=6+6=12$，$BD=2\\sqrt3$。",
+          "textEn": "$BD^{2}=(\\sqrt6+\\sqrt2-\\sqrt2)^{2}+(0-\\sqrt6)^{2}=6+6=12$, so $BD=2\\sqrt3$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$\\triangle BCD$：$BC=2$、$BD=2\\sqrt3$、$CD=4$，$BC^{2}+BD^{2}=4+12=16=CD^{2}$，故 $\\angle CBD=90°$，$S_{\\triangle BCD}=\\dfrac12\\cdot2\\cdot2\\sqrt3=2\\sqrt3\\approx3.46$ cm$^{2}$。",
+          "textEn": "$\\triangle BCD$: $BC=2$, $BD=2\\sqrt3$, $CD=4$ and $BC^{2}+BD^{2}=4+12=16=CD^{2}$, so $\\angle CBD=90°$ and $S_{\\triangle BCD}=\\dfrac12\\cdot2\\cdot2\\sqrt3=2\\sqrt3\\approx3.46$ cm$^{2}$."
+        },
+        {
+          "label": "5",
+          "labelEn": "5",
+          "text": "$S_{\\triangle ABE}=\\dfrac12\\cdot AB\\cdot AE\\cdot\\sin105°=\\dfrac12(\\sqrt6+\\sqrt2)(2)\\cdot\\dfrac{\\sqrt6+\\sqrt2}{4}=\\dfrac{(\\sqrt6+\\sqrt2)^{2}}{4}=2+\\sqrt3\\approx3.73$ cm$^{2}$。",
+          "textEn": "$S_{\\triangle ABE}=\\dfrac12\\cdot AB\\cdot AE\\cdot\\sin105°=\\dfrac12(\\sqrt6+\\sqrt2)(2)\\cdot\\dfrac{\\sqrt6+\\sqrt2}{4}=\\dfrac{(\\sqrt6+\\sqrt2)^{2}}{4}=2+\\sqrt3\\approx3.73$ cm$^{2}$."
+        },
+        {
+          "label": "6",
+          "labelEn": "6",
+          "text": "$S_{\\triangle BDE}=\\dfrac12\\left|x_B(y_D-y_E)+x_D(y_E-y_B)+x_E(y_B-y_D)\\right|=3$ cm$^{2}$（代入三点坐标，和为 6）。",
+          "textEn": "$S_{\\triangle BDE}=\\dfrac12\\left|x_B(y_D-y_E)+x_D(y_E-y_B)+x_E(y_B-y_D)\\right|=3$ cm$^{2}$ (the three terms add to 6)."
+        },
+        {
+          "label": "7",
+          "labelEn": "7",
+          "text": "总面积 $=(2+\\sqrt3)+3+2\\sqrt3=5+3\\sqrt3\\approx10.20$ cm$^{2}$。",
+          "textEn": "Total area $=(2+\\sqrt3)+3+2\\sqrt3=5+3\\sqrt3\\approx10.20$ cm$^{2}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "不用坐标：在 $\\triangle ABE$ 中用正弦定理求 $\\angle AEB$，再用 $\\angle DEB=90°-\\angle AEB$ 得 $\\triangle BDE$ 的夹角，底 $DE=2$、边 $BE$ 已知，面积 $=\\frac12\\cdot BE\\cdot DE\\sin\\angle DEB$——思路与原稿一致，但 $BE$ 是根式，中途要开方、取三角函数值，精度不如坐标法。坐标法把「垂直 + 定长」直接变成一次平移，是这类密铺五边形题最稳的路。",
+          "textEn": "Instead of coordinates, use the sine rule in $\\triangle ABE$ for $\\angle AEB$, then $\\angle DEB=90°-\\angle AEB$ gives the included angle of $\\triangle BDE$ with $DE=2$ and $BE$ known, so its area is $\\frac12\\cdot BE\\cdot DE\\sin\\angle DEB$ — the original route, but $BE$ is a surd and the trigonometry has to be evaluated numerically. The coordinate route turns \"perpendicular plus fixed length\" into a single translation and is the most reliable one for this kind of tiling pentagon."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "两处需要说明。① 原卷题干印成「$CD=4$ cm，$CD=EA=2$ cm」，第二个 $CD$ 是 $DE$ 的重印（图上标的正是 $DE=2$ cm），本站按图写作 $DE=EA=2$ cm。② 原稿把 $BD$ 算成 $4.69$（用了 $BE=4.6644$ 一路近似），实际 $BD=2\\sqrt3\\approx3.46$——$\\triangle BCD$ 的三边 $2$、$2\\sqrt3$、$4$ 恰满足勾股关系，是直角三角形。因此原稿的 $S_{\\triangle BDE}\\approx2.798$、$S_{\\triangle BCD}\\approx3.98$ 都偏大，总面积写成了 $10.5$；本站按 $BD=2\\sqrt3$ 重算，得精确值 $5+3\\sqrt3\\approx10.20$ cm$^{2}$。",
+          "textEn": "Two points. (1) The printed stem reads \"$CD=4$ cm, $CD=EA=2$ cm\"; the second $CD$ is a misprint of $DE$ (the figure marks $DE=2$ cm), and the site writes $DE=EA=2$ cm. (2) The original working takes $BD=4.69$ (following the approximation $BE=4.6644$), but actually $BD=2\\sqrt3\\approx3.46$ — the sides $2$, $2\\sqrt3$, $4$ of $\\triangle BCD$ satisfy the Pythagorean relation, so it is right-angled. Consequently $S_{\\triangle BDE}\\approx2.798$ and $S_{\\triangle BCD}\\approx3.98$ there are both too large and the total was written as $10.5$; the site recomputes with $BD=2\\sqrt3$ and gets the exact value $5+3\\sqrt3\\approx10.20$ cm$^{2}$."
         }
       ]
     }
