@@ -36848,6 +36848,735 @@
           "textEn": "(c) is often botched into $\\angle DAB$ or the complement of $\\angle DAC$: a line-plane angle must be “oblique segment + its projection”, and once the foot of $D$ is $C$ the projection can only be $AC$, never $AB$.<br>The data are built to fit: $15$-$20$-$25$, $9$-$12$-$15$ and $3$-$4$-$5$ nest together, so after $CE=12$ both angles land on familiar Pythagorean angles ($36.87^\\circ$, $30.96^\\circ$) — a built-in check."
         }
       ]
+    },
+    {
+      "no": "6",
+      "date": "2026-09-09",
+      "page": 6,
+      "file": "2026-09-09-p06-6.webp",
+      "nq": "notes/q/ch18/2026-09-09-p06-6.webp",
+      "topicZh": "直棱柱（屋脊形）·斜棱与底面",
+      "topicEn": "Right prism with a ridge: a slant edge and the base",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-09-p06-6.svg",
+          "alt": "直棱柱（屋脊形）：底面矩形 ABCD，AB=16、BC=7，屋脊 RS 在 AD、BC 中点正上方，P 在 RS 上且 SP=5",
+          "caption": "直棱柱（屋脊形）：$AB=16$、$BC=7$，屋脊 $RS$ 在 $AD$、$BC$ 中点的正上方，$SP=5$",
+          "captionEn": "Right prism with a ridge: rectangle $ABCD$ ($AB=16$, $BC=7$), ridge $RS$ above the midpoints of $AD$ and $BC$, $SP=5$"
+        }
+      ],
+      "zh": "如图一直棱柱，两个侧面是等边三角形，$AB=16$ cm，$BC=7$ cm，$SP=5$ cm，求：<br>a) $AP$ 的长；<br>b) $AP$ 与平面 $ABCD$ 的夹角。",
+      "en": "The diagram shows a right prism whose two triangular faces are equilateral. $AB=16$ cm, $BC=7$ cm, $SP=5$ cm. Find<br>a) the length of $AP$;<br>b) the angle between $AP$ and plane $ABCD$.",
+      "hint": "这题不是四棱柱：顶上是屋脊 $RS$，$R$ 在 $AD$ 中点正上方、$S$ 在 $BC$ 中点正上方，会等边的是两端的 $\\triangle ARD$ 与 $\\triangle BSC$。于是「高」就是边长 $7$ 的等边三角形的高，而 $P$ 落在屋脊上，高度与 $R$、$S$ 一样。",
+      "hintEn": "This is not a cuboid: the top is a ridge $RS$ with $R$ above the midpoint of $AD$ and $S$ above the midpoint of $BC$, and the equilateral triangles are the two ends $\\triangle ARD$ and $\\triangle BSC$. So the height is the height of an equilateral triangle of side $7$, and $P$ on the ridge shares that height.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$\\triangle ARD$ 等边，$AD=BC=7$，故高 $=\\dfrac{\\sqrt3}{2}\\times7=\\sqrt{36.75}\\approx6.06$；$\\triangle BSC$ 同样高。屋脊 $RS$ 与 $AB$ 平行且 $RS=16$。",
+          "textEn": "$\\triangle ARD$ is equilateral with $AD=BC=7$, so its height is $\\dfrac{\\sqrt3}{2}\\times7=\\sqrt{36.75}\\approx6.06$; $\\triangle BSC$ has the same height. The ridge $RS$ is parallel to $AB$ with $RS=16$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$SP=5$ 给出 $RP=16-5=11$。$P$ 的垂足 $P'$ 落在 $AB$ 上且 $AP'=RP=11$；$A$ 距中线 $\\frac{7}{2}=3.5$，高 $6.06$：<br>$AP^2=11^2+3.5^2+6.06^2=121+49=170$，$AP=\\sqrt{170}\\approx13.04$ cm。",
+          "textEn": "$SP=5$ gives $RP=16-5=11$. The foot $P'$ of $P$ lies on $AB$ with $AP'=RP=11$, while $A$ is $3.5$ from the mid-line and the height is $6.06$:<br>$AP^2=11^2+3.5^2+6.06^2=121+49=170$, so $AP=\\sqrt{170}\\approx13.04$ cm."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "投影 $AP'=\\sqrt{11^2+3.5^2}=\\sqrt{133.25}\\approx11.54$，高 $PT=6.06$：<br>$\\tan\\angle PAP'=\\dfrac{6.06}{11.54}\\approx0.525$，$\\angle PAP'=27.71^\\circ$。",
+          "textEn": "The projection is $AP'=\\sqrt{11^2+3.5^2}=\\sqrt{133.25}\\approx11.54$ and the height is $PT=6.06$:<br>$\\tan\\angle PAP'=\\dfrac{6.06}{11.54}\\approx0.525$, giving $\\angle PAP'=27.71^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(b) 直接用 $\\sin$ 少算一步：$\\sin\\angle PAP'=\\dfrac{PT}{AP}=\\dfrac{\\sqrt{36.75}}{\\sqrt{170}}\\approx0.465$，同样 $27.71^\\circ$。原稿走的正是这条，不必先算投影长度，也不受 $11.54$ 这类中间量进位影响。",
+          "textEn": "For (b), $\\sin$ saves a step: $\\sin\\angle PAP'=\\dfrac{PT}{AP}=\\dfrac{\\sqrt{36.75}}{\\sqrt{170}}\\approx0.465$, again $27.71^\\circ$. That is the route the notes take: no projection length to compute, and no rounding carried from numbers like $11.54$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷英文把平面写成 $ACBD$（应为 $ABCD$）。另外 $3.5^2+6.06^2=49=7^2$ 正好合成 $SC$，所以原稿把 (a) 写成 $\\sqrt{11^2+7^2}$ 不是笔误，而是先把横向 $3.5$ 与高 $6.06$ 合成了斜边 $7$。",
+          "textEn": "The English text prints the plane as $ACBD$ (it should be $ABCD$). Note also that $3.5^2+6.06^2=49=7^2$ reconstructs $SC$, so writing (a) as $\\sqrt{11^2+7^2}$ in the notes is not a slip: the horizontal $3.5$ and the height $6.06$ were first merged into the slant edge $7$."
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "date": "2026-09-09",
+      "page": 6,
+      "file": "2026-09-09-p06-7.webp",
+      "nq": "notes/q/ch18/2026-09-09-p06-7.webp",
+      "topicZh": "屋脊形（四坡顶）·距离、屋脊长与斜棱",
+      "topicEn": "Hip roof: distance to the base, ridge length and slant edge",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-09-p06-7.svg",
+          "alt": "屋脊形：底面矩形 ABCD，屋脊 HK 在 AD、BC 中点正上方，ST 为底面中线",
+          "caption": "屋脊形：底面矩形 $ABCD$，$S$、$T$ 是 $AD$、$BC$ 中点，屋脊 $HK$ 在 $ST$ 正上方",
+          "captionEn": "Roof ridge shape: rectangle base $ABCD$ with $S$, $T$ the midpoints of $AD$, $BC$ and ridge $HK$ above $ST$"
+        }
+      ],
+      "zh": "如图屋脊形状，$HA=HD=KB=KC$，$S$、$T$ 是 $AD$ 及 $BC$ 的中点，$\\angle HST=\\angle KTS=44^\\circ$，$AB=12$ m，$BC=9$ m，$KT=2$ m。求：<br>a) $HK$ 与平面 $ABCD$ 的距离；<br>b) $HK$ 的长；<br>c) $HA$ 与平面 $ABCD$ 的夹角。",
+      "en": "As shown is a roof ridge shape with $HA=HD=KB=KC$; $S$ and $T$ are the midpoints of $AD$ and $BC$, $\\angle HST=\\angle KTS=44^\\circ$, $AB=12$ m, $BC=9$ m, $KT=2$ m. Find<br>a) the distance from $HK$ to plane $ABCD$;<br>b) the length of $HK$;<br>c) the angle between $HA$ and plane $ABCD$.",
+      "hint": "屋脊两端完全对称：$KT$ 是一条斜棱，它与底面上的 $ST$ 夹 $44^\\circ$，所以 $K$ 的高度就是 $2\\sin44^\\circ$。$H$ 端同理、同高，于是 $HK$ 平行于底面，「距离」到哪都等于这个高度。",
+      "hintEn": "The two ends of the ridge are mirror images: $KT$ is a slant edge making $44^\\circ$ with $ST$ in the base, so the height of $K$ is $2\\sin44^\\circ$. The $H$ end is identical and equally high, so $HK$ is parallel to the base and the distance equals that height everywhere.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "作 $KF\\perp ST$ 于 $F$。$KF$ 就是 $K$ 到底面的距离，$\\angle KTF=44^\\circ$、$KT=2$：<br>$KF=2\\sin44^\\circ=1.39$ m。$H$ 端对称，同高。",
+          "textEn": "Drop $KF\\perp ST$ at $F$. Then $KF$ is the height of $K$ above the base, and with $\\angle KTF=44^\\circ$, $KT=2$:<br>$KF=2\\sin44^\\circ=1.39$ m. The $H$ end is symmetric and equally high."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$HK\\parallel$ 平面 $ABCD$，故距离处处相同：$1.39$ m。",
+          "textEn": "Since $HK\\parallel$ plane $ABCD$, the distance is the same everywhere: $1.39$ m."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$FT=2\\cos44^\\circ=1.44$；$H$ 端的 $SG$ 同理也是 $1.44$。$ST=AB=12$：<br>$HK=12-1.44-1.44=9.12$ m。",
+          "textEn": "$FT=2\\cos44^\\circ=1.44$; by symmetry $SG=1.44$ at the $H$ end. With $ST=AB=12$:<br>$HK=12-1.44-1.44=9.12$ m."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$AS=\\frac12AD=4.5$，$SE=SG=1.44$，故 $AE=\\sqrt{4.5^2+1.44^2}=4.72$；高 $HE=1.39$：<br>$\\tan\\angle HAE=\\dfrac{1.39}{4.72}=0.294$，$\\angle HAE=16.39^\\circ$。",
+          "textEn": "$AS=\\frac12AD=4.5$ and $SE=SG=1.44$, so $AE=\\sqrt{4.5^2+1.44^2}=4.72$; with $HE=1.39$:<br>$\\tan\\angle HAE=\\dfrac{1.39}{4.72}=0.294$, giving $\\angle HAE=16.39^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(b) 不必动三角函数：屋脊等于上长减去两端斜棱的水平投影，$12-2(2\\cos44^\\circ)=9.12$。自检也快：$HK$ 必须小于 $12$、大于 $12-4=8$，$9.12$ 正落在窗口里。",
+          "textEn": "For (b) no trigonometry is needed: the ridge is the top length minus twice the horizontal run of one slant edge, $12-2(2\\cos44^\\circ)=9.12$. A quick check: $HK$ must lie between $12-4=8$ and $12$, and $9.12$ does."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷 a)、b) 两行题干的字被划掉，但老师在右侧仍把 a、b、c 三问全部算完，本站照全算并按三问建卡。",
+          "textEn": "In the notes the wording of (a) and (b) is struck through, yet the teacher still works out all three parts on the right; this card keeps all three."
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "date": "2026-09-09",
+      "page": 7,
+      "file": "2026-09-09-p07-8.webp",
+      "nq": "notes/q/ch18/2026-09-09-p07-8.webp",
+      "topicZh": "三余弦定理·斜线与平面、平面内一条线",
+      "topicEn": "Three-cosine rule: a slant line, its plane and a line in the plane",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-09-p07-8.svg",
+          "alt": "平面 P 上的平行四边形，O 在平面内，B 是 A 的垂足，连 OA、OB、OC",
+          "caption": "$OA$ 与平面 $P$ 成 $45^\\circ$，$B$ 是 $A$ 的垂足，$\\angle BOC=45^\\circ$",
+          "captionEn": "$OA$ makes $45^\\circ$ with plane $P$, $B$ is the foot of $A$ and $\\angle BOC=45^\\circ$"
+        }
+      ],
+      "zh": "如图，$OA$ 与平面 $P$ 所成的角 $\\angle\\theta=45^\\circ$，$\\angle BOC=45^\\circ$，求 $\\angle AOC$。",
+      "en": "As shown, the angle between $OA$ and plane $P$ is $\\angle\\theta=45^\\circ$ and $\\angle BOC=45^\\circ$. Find $\\angle AOC$.",
+      "hint": "这是三余弦定理的题型：$\\cos\\angle AOC=\\cos\\angle AOB\\cdot\\cos\\angle BOC$。为什么能相乘？把 $OA$ 拆成 $OB+BA$，$BA$ 垂直平面，所以它和平面内任何向量（包括 $OC$）的点积都是零，一乘就只剩 $OB$ 那一份。",
+      "hintEn": "This is the three-cosine configuration: $\\cos\\angle AOC=\\cos\\angle AOB\\cdot\\cos\\angle BOC$. Why does the product work? Split $OA$ into $OB+BA$; since $BA$ is perpendicular to the plane, its dot product with any vector in the plane (including $OC$) is zero, so only the $OB$ part survives.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "设 $B$ 是 $A$ 在平面 $P$ 上的垂足，则 $\\vec{OA}=\\vec{OB}+\\vec{BA}$，其中 $\\vec{BA}\\perp P$、$OC\\subset P$，故 $\\vec{BA}\\cdot\\vec{OC}=0$。",
+          "textEn": "Let $B$ be the foot of $A$ on plane $P$. Then $\\vec{OA}=\\vec{OB}+\\vec{BA}$ with $\\vec{BA}\\perp P$ and $OC\\subset P$, so $\\vec{BA}\\cdot\\vec{OC}=0$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "两边点乘 $\\vec{OC}$：$|OA||OC|\\cos\\angle AOC=|OB||OC|\\cos\\angle BOC$，即<br>$\\cos\\angle AOC=\\cos\\angle AOB\\cdot\\cos\\angle BOC$。",
+          "textEn": "Dot both sides with $\\vec{OC}$: $|OA||OC|\\cos\\angle AOC=|OB||OC|\\cos\\angle BOC$, that is<br>$\\cos\\angle AOC=\\cos\\angle AOB\\cdot\\cos\\angle BOC$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$\\cos\\angle AOC=\\cos45^\\circ\\cos45^\\circ=\\dfrac{\\sqrt2}{2}\\cdot\\dfrac{\\sqrt2}{2}=\\dfrac12$，故 $\\angle AOC=60^\\circ$。",
+          "textEn": "$\\cos\\angle AOC=\\cos45^\\circ\\cos45^\\circ=\\dfrac{\\sqrt2}{2}\\cdot\\dfrac{\\sqrt2}{2}=\\dfrac12$, hence $\\angle AOC=60^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "取具体长度验一遍，顺便看出答案与 $OC$ 多长无关：令 $OA=2$，则 $OB=AB=\\sqrt2$；再取 $OC=OB=\\sqrt2$。<br>$BC^2=2+2-2\\cdot2\\cdot\\frac{\\sqrt2}{2}=4-2\\sqrt2$，$AC^2=AB^2+BC^2=2+4-2\\sqrt2=6-2\\sqrt2$。<br>$\\cos\\angle AOC=\\dfrac{OA^2+OC^2-AC^2}{2\\cdot OA\\cdot OC}=\\dfrac{4+2-(6-2\\sqrt2)}{4\\sqrt2}=\\dfrac{2\\sqrt2}{4\\sqrt2}=\\dfrac12$，仍得 $60^\\circ$。",
+          "textEn": "Test it with actual lengths, which also shows the answer does not depend on $OC$: take $OA=2$, so $OB=AB=\\sqrt2$, and take $OC=OB=\\sqrt2$.<br>$BC^2=2+2-2\\cdot2\\cdot\\frac{\\sqrt2}{2}=4-2\\sqrt2$, so $AC^2=AB^2+BC^2=2+4-2\\sqrt2=6-2\\sqrt2$.<br>$\\cos\\angle AOC=\\dfrac{OA^2+OC^2-AC^2}{2\\cdot OA\\cdot OC}=\\dfrac{4+2-(6-2\\sqrt2)}{4\\sqrt2}=\\dfrac{2\\sqrt2}{4\\sqrt2}=\\dfrac12$, again $60^\\circ$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "老师只抄了题、整页没写解答，答案 $60^\\circ$ 由本站补完。要点在于 $\\angle AOC$ 与 $OC$ 的长度无关，只由两个已知角决定。",
+          "textEn": "The notes copy the question but leave the page blank, so the working and the answer $60^\\circ$ are supplied here. The point is that $\\angle AOC$ does not depend on the length of $OC$, only on the two given angles."
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "date": "2026-09-16",
+      "page": 1,
+      "file": "2026-09-16-p01-9.webp",
+      "nq": "notes/q/ch18/2026-09-16-p01-9.webp",
+      "topicZh": "长方体·三组面面角",
+      "topicEn": "Cuboid: three angles between planes",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p01-9.svg",
+          "alt": "长方体 ABCDRSTU：底 ABCD，顶 RSTU，AB=8、BC=6、CT=5，X 是 UT 中点",
+          "caption": "长方体 $ABCDRSTU$：$AB=8$、$BC=6$、$CT=5$，$X$ 是 $UT$ 中点",
+          "captionEn": "Cuboid $ABCDRSTU$ with $AB=8$, $BC=6$, $CT=5$ and $X$ the midpoint of $UT$"
+        }
+      ],
+      "zh": "如图 $ABCDRSTU$ 是一长方体，$AB=8$ cm，$BC=6$ cm，$CT=5$ cm，$X$ 是 $UT$ 的中点，试求：<br>a) 平面 $TSAD$ 与平面 $ABCD$ 的夹角；<br>b) 平面 $BCUR$ 与平面 $ADUR$ 的夹角；<br>c) 平面 $XAB$ 与平面 $ABCD$ 的夹角。",
+      "en": "As shown, $ABCDRSTU$ is a cuboid with $AB=8$ cm, $BC=6$ cm, $CT=5$ cm, and $X$ is the midpoint of $UT$. Find<br>a) the angle between plane $TSAD$ and plane $ABCD$;<br>b) the angle between plane $BCUR$ and plane $ADUR$;<br>c) the angle between plane $XAB$ and plane $ABCD$.",
+      "hint": "面面角永远先找交线，再把两侧的垂线都落到交线上。a) 交线 $AD$、b) 交线 $UR$、c) 交线 $AB$。第三问的 $X$ 虽然在顶面，但 $UT\\parallel AB$，所以平面 $XAB$ 其实就是对角截面 $ABTU$——换一个点结果都不会变。",
+      "hintEn": "Always find the line of intersection first, then drop both perpendiculars onto it. Here: (a) intersection $AD$, (b) intersection $UR$, (c) intersection $AB$. In (c), $X$ sits on the top face but $UT\\parallel AB$, so plane $XAB$ is simply the diagonal section $ABTU$; the position of $X$ on $UT$ changes nothing.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$AB=8$、$BC=6$、$CT=5$。$AD\\parallel BC\\parallel UT$，$AB\\parallel DC\\parallel RS$，五条竖棱都是 $5$。",
+          "textEn": "$AB=8$, $BC=6$, $CT=5$. Here $AD\\parallel BC\\parallel UT$ and $AB\\parallel DC\\parallel RS$, and every vertical edge is $5$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "交线 $AD$，$SA\\perp AD$、$BA\\perp AD$，故所求角为 $\\angle SAB$：<br>$\\tan\\angle SAB=\\dfrac{SA}{AB}=\\dfrac58=0.625$，$\\angle SAB=32.01^\\circ$。",
+          "textEn": "The intersection is $AD$, and both $SA\\perp AD$ and $BA\\perp AD$, so the angle is $\\angle SAB$:<br>$\\tan\\angle SAB=\\dfrac{SA}{AB}=\\dfrac58=0.625$, giving $\\angle SAB=32.01^\\circ$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "交线 $UR$，$RA\\perp UR$（$RA\\perp$ 底面，$UR\\parallel AD$）、$RB\\perp UR$，故所求角为 $\\angle BRA$：<br>$\\tan\\angle BRA=\\dfrac{AB}{AR}=\\dfrac85=1.6$，$\\angle BRA=57.99^\\circ$。",
+          "textEn": "The intersection is $UR$, and $RA\\perp UR$ (as $RA\\perp$ base and $UR\\parallel AD$) together with $RB\\perp UR$, so the angle is $\\angle BRA$:<br>$\\tan\\angle BRA=\\dfrac{AB}{AR}=\\dfrac85=1.6$, giving $\\angle BRA=57.99^\\circ$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$UT\\parallel AB$ 且 $X$ 在 $UT$ 上，故平面 $XAB$ 就是平面 $ABTU$。$TC\\perp$ 底面、$CB\\perp AB$，$\\angle TBC$ 即所求：<br>$\\tan\\angle TBC=\\dfrac{TC}{BC}=\\dfrac56=0.8333$，$\\angle TBC=39.81^\\circ$。",
+          "textEn": "Since $UT\\parallel AB$ and $X$ lies on $UT$, plane $XAB$ is plane $ABTU$. With $TC\\perp$ base and $CB\\perp AB$, the angle is $\\angle TBC$:<br>$\\tan\\angle TBC=\\dfrac{TC}{BC}=\\dfrac56=0.8333$, giving $\\angle TBC=39.81^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(c) 从 $X$ 直接走也对：$X$ 的垂足是 $DC$ 中点 $N$，$M$ 是 $AB$ 中点，则 $\\tan\\angle XMN=\\dfrac{XN}{MN}=\\dfrac56$，答案一样。两条路的差别只在「用哪个点」——因为整个平面都是 $ABTU$，所以 $X$、$T$ 给出同一个角。",
+          "textEn": "For (c) starting from $X$ is equally valid: the foot of $X$ is the midpoint $N$ of $DC$ and $M$ is the midpoint of $AB$, so $\\tan\\angle XMN=\\dfrac{XN}{MN}=\\dfrac56$ with the same answer. The two routes differ only in which point is used, because the whole plane is $ABTU$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷 (c) 先写 $\\angle XMN$ 又划掉改成 $\\angle TBC$，两条路等价、答案相同，本站保留原稿的最终写法并把另一条放进另解。",
+          "textEn": "In the notes part (c) first reads $\\angle XMN$, is crossed out and replaced by $\\angle TBC$. The two are equivalent with the same answer, so the card keeps the final version and puts the other route in the alternative."
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "date": "2026-09-16",
+      "page": 1,
+      "file": "2026-09-16-p01-10.webp",
+      "nq": "notes/q/ch18/2026-09-16-p01-10.webp",
+      "topicZh": "直四棱锥·底面两组侧面与一组对侧面",
+      "topicEn": "Right pyramid: two side faces with the base and one pair of side faces",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p01-10.svg",
+          "alt": "直四棱锥 VABCD：底面矩形 AB=12、BC=10，高 6√3，M 为 BC 中点、N 为 CD 中点、O 为底面中心",
+          "caption": "直四棱锥 $VABCD$：底面 $AB=12$、$BC=10$，$M$、$N$ 是 $BC$、$CD$ 中点，$O$ 是底面中心",
+          "captionEn": "Right pyramid $VABCD$ with base $AB=12$, $BC=10$, $M$ and $N$ the midpoints of $BC$ and $CD$, $O$ the centre"
+        }
+      ],
+      "zh": "如图直四棱锥 $VABCD$，$AB=12$ cm，$BC=10$ cm，$VC=13$ cm。求：<br>a) 平面 $VBC$ 与底面 $ABCD$ 的夹角；<br>b) 平面 $VCD$ 与平面 $ABCD$ 的夹角；<br>c) 平面 $VBC$ 与平面 $VAD$ 的夹角。",
+      "en": "As shown, $VABCD$ is a right quadrilateral pyramid with $AB=12$ cm, $BC=10$ cm and $VC=13$ cm. Find<br>a) the angle between plane $VBC$ and the base $ABCD$;<br>b) the angle between plane $VCD$ and plane $ABCD$;<br>c) the angle between plane $VBC$ and plane $VAD$.",
+      "hint": "「直四棱锥」的全部信息都在 $VO\\perp$ 底面、$O$ 是对角线交点。取 $BC$ 中点 $M$、$CD$ 中点 $N$，三垂线定理保证 $VM\\perp BC$、$VN\\perp CD$，于是 a、b 各自落进一个直角三角形。c 的两平面交线是「无穷远的 $AD$ 方向」，用一个垂直截面去看。",
+      "hintEn": "Everything in a right pyramid is carried by $VO\\perp$ base with $O$ the intersection of the diagonals. Take $M$ the midpoint of $BC$ and $N$ the midpoint of $CD$; the three-perpendiculars theorem gives $VM\\perp BC$ and $VN\\perp CD$, so (a) and (b) each reduce to one right triangle. In (c) the two planes meet along a line parallel to $AD$, handled by a vertical cross-section.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$O$ 是底面对角线交点，$OM=\\frac12AB=6$、$ON=\\frac12BC=5$。$CM=5$ 且 $VM\\perp BC$：<br>$VM=\\sqrt{VC^2-CM^2}=\\sqrt{13^2-5^2}=12$，$VO=\\sqrt{VM^2-OM^2}=\\sqrt{144-36}=6\\sqrt3\\approx10.39$。",
+          "textEn": "$O$ is the centre of the base, so $OM=\\frac12AB=6$ and $ON=\\frac12BC=5$. With $CM=5$ and $VM\\perp BC$:<br>$VM=\\sqrt{VC^2-CM^2}=\\sqrt{13^2-5^2}=12$ and $VO=\\sqrt{VM^2-OM^2}=\\sqrt{144-36}=6\\sqrt3\\approx10.39$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$\\triangle VOM$ 在 $O$ 处直角，$\\cos\\angle VMO=\\dfrac{OM}{VM}=\\dfrac{6}{12}=\\dfrac12$，$\\angle VMO=60^\\circ$。",
+          "textEn": "$\\triangle VOM$ is right-angled at $O$, so $\\cos\\angle VMO=\\dfrac{OM}{VM}=\\dfrac{6}{12}=\\dfrac12$ and $\\angle VMO=60^\\circ$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$CN=6$，$VN=\\sqrt{13^2-6^2}=\\sqrt{133}$；$\\triangle VON$ 在 $O$ 处直角：<br>$\\cos\\angle VNO=\\dfrac{ON}{VN}=\\dfrac{5}{\\sqrt{133}}=0.4335$，$\\angle VNO=64.31^\\circ$。",
+          "textEn": "$CN=6$, so $VN=\\sqrt{13^2-6^2}=\\sqrt{133}$; $\\triangle VON$ is right-angled at $O$:<br>$\\cos\\angle VNO=\\dfrac{ON}{VN}=\\dfrac{5}{\\sqrt{133}}=0.4335$, giving $\\angle VNO=64.31^\\circ$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$AD\\parallel BC$，两平面 $VBC$、$VAD$ 的交线平行于 $AD$。取 $P$ 为 $AD$ 中点，截面 $PMV$ 垂直于 $BC$：<br>$PM=AB=12$，$\\angle VMO=\\angle VPO=60^\\circ$，故 $\\angle PVM=180^\\circ-60^\\circ-60^\\circ=60^\\circ$。",
+          "textEn": "$AD\\parallel BC$, so planes $VBC$ and $VAD$ meet along a line parallel to $AD$. Let $P$ be the midpoint of $AD$; the section $PMV$ is perpendicular to $BC$:<br>$PM=AB=12$ and $\\angle VMO=\\angle VPO=60^\\circ$, hence $\\angle PVM=180^\\circ-60^\\circ-60^\\circ=60^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(c) 可以用「对称」一眼读出：$V$ 在底面中心正上方，$PM$ 被 $O$ 平分且 $MO=OP=6$，所以截面 $PMV$ 是底边 $12$、两侧等长的等腰三角形；而 $\\angle VMO=60^\\circ$ 已定，两侧底角都是 $60^\\circ$，顶角只能是 $60^\\circ$——这题里三个角都是 $60^\\circ$。",
+          "textEn": "(c) can be read off by symmetry: $V$ is above the centre, $O$ bisects $PM$ with $MO=OP=6$, so section $PMV$ is isosceles on base $12$, and with $\\angle VMO=60^\\circ$ fixed both base angles are $60^\\circ$, forcing the apex angle to be $60^\\circ$ as well."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "(c) 的两平面严格来说不共点（交线在图形之外），老师用截面 $PMV$ 处理，这正是教科书对「平行交线」的标准做法。",
+          "textEn": "Strictly the two planes in (c) meet on a line outside the figure; the notes handle it with section $PMV$, which is the standard textbook treatment for parallel intersection lines."
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "date": "2026-09-16",
+      "page": 1,
+      "file": "2026-09-16-p01-11.webp",
+      "nq": "notes/q/ch18/2026-09-16-p01-11.webp",
+      "topicZh": "斜盖盒子·四个角",
+      "topicEn": "A box with a sloping lid: four angles",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p01-11.svg",
+          "alt": "盒子：底面 ABCD，盒盖 PQRS，前低后高，PA=5、SD=8、AB=20、BC=12",
+          "caption": "盒子：底面 $ABCD$，盒盖 $PQRS$，前低后高，$PA=5$、$SD=8$、$AB=20$、$BC=12$",
+          "captionEn": "A box with base $ABCD$ and lid $PQRS$, low at the front: $PA=5$, $SD=8$, $AB=20$, $BC=12$"
+        }
+      ],
+      "zh": "如图一盒子，前低后高，$PA=5$ cm，$SD=8$ cm，$AB=20$ cm，$BC=12$ cm。求：<br>a) 盒盖 $PQRS$ 与平面 $ABCD$ 的夹角；<br>b) $SB$ 与平面 $SRCD$ 的夹角；<br>c) $SQ$ 与平面 $ABCD$ 的夹角；<br>d) $SQ$ 与平面 $SPAD$ 的夹角。",
+      "en": "As shown, a box is low at the front and high at the back with $PA=5$ cm, $SD=8$ cm, $AB=20$ cm and $BC=12$ cm. Find<br>a) the angle between the lid $PQRS$ and plane $ABCD$;<br>b) the angle between $SB$ and plane $SRCD$;<br>c) the angle between $SQ$ and plane $ABCD$;<br>d) the angle between $SQ$ and plane $SPAD$.",
+      "hint": "盖子只在前后方向斜：前面高 $5$、后面高 $8$，落差 $3$ 分摊在 $BC=12$ 的宽度上；沿 $AB$ 方向（$20$）盖子完全水平。所以 $PQ\\parallel AB$、$SR\\parallel DC$，盖子是一个真正的平面。四个问都建立在这组坐标上。",
+      "hintEn": "The lid slopes only front-to-back: height $5$ at the front, $8$ at the back, so the drop of $3$ is spread over the width $BC=12$; along $AB$ ($20$) the lid is level. Hence $PQ\\parallel AB$ and $SR\\parallel DC$, making the lid a genuine plane. All four parts rest on this setup.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "以 $A$ 为原点，$AB$ 沿 $x$（长 $20$）、$AD$ 沿 $y$（宽 $12$）、竖直为 $z$。则 $P(0,0,5)$、$Q(20,0,5)$、$R(20,12,8)$、$S(0,12,8)$。",
+          "textEn": "Take $A$ as origin, $AB$ along $x$ (length $20$), $AD$ along $y$ (width $12$) and $z$ vertical. Then $P(0,0,5)$, $Q(20,0,5)$, $R(20,12,8)$, $S(0,12,8)$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "落差 $8-5=3$，水平跨度 $12$：$\\tan\\theta=\\dfrac{3}{12}=0.25$，$\\theta=14.04^\\circ$。",
+          "textEn": "The drop is $8-5=3$ over a horizontal run of $12$: $\\tan\\theta=\\dfrac{3}{12}=0.25$, so $\\theta=14.04^\\circ$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "平面 $SRCD$ 是 $y=12$ 的竖直平面，法向 $(0,1,0)$。$\\vec{SB}=(20,-12,-8)$，$|SB|=\\sqrt{400+144+64}=4\\sqrt{38}$：<br>$\\sin\\theta=\\dfrac{12}{4\\sqrt{38}}=0.4867$，$\\theta=29.13^\\circ$。",
+          "textEn": "Plane $SRCD$ is the vertical plane $y=12$ with normal $(0,1,0)$. With $\\vec{SB}=(20,-12,-8)$ and $|SB|=\\sqrt{400+144+64}=4\\sqrt{38}$:<br>$\\sin\\theta=\\dfrac{12}{4\\sqrt{38}}=0.4867$, so $\\theta=29.13^\\circ$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$\\vec{SQ}=(20,-12,-3)$，投影长 $\\sqrt{400+144}=\\sqrt{544}$，高 $3$：<br>$\\tan\\theta=\\dfrac{3}{\\sqrt{544}}=0.1286$，$\\theta=7.33^\\circ$。",
+          "textEn": "$\\vec{SQ}=(20,-12,-3)$, so the projection is $\\sqrt{400+144}=\\sqrt{544}$ and the height is $3$:<br>$\\tan\\theta=\\dfrac{3}{\\sqrt{544}}=0.1286$, giving $\\theta=7.33^\\circ$."
+        },
+        {
+          "label": "d",
+          "labelEn": "d",
+          "text": "平面 $SPAD$ 是 $x=0$ 的竖直平面，法向 $(1,0,0)$：<br>$\\sin\\theta=\\dfrac{20}{\\sqrt{400+144+9}}=\\dfrac{20}{\\sqrt{553}}=0.8505$，$\\theta=58.28^\\circ$。",
+          "textEn": "Plane $SPAD$ is the vertical plane $x=0$ with normal $(1,0,0)$:<br>$\\sin\\theta=\\dfrac{20}{\\sqrt{400+144+9}}=\\dfrac{20}{\\sqrt{553}}=0.8505$, giving $\\theta=58.28^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(c) 可以完全不算：$SQ$ 的高度只有 $3$，水平位移却约 $23.3$，所以答案必然在 $10^\\circ$ 以内。先估数量级再看计算结果，能立刻抓出「算成 $30^\\circ$ 以上」这类错误——这题最容易错的就是把 (b) 的 $29^\\circ$ 抄到 (c)。",
+          "textEn": "(c) needs no calculation at all: the height of $SQ$ is only $3$ against a horizontal run near $23.3$, so the answer must be under $10^\\circ$. Estimating first catches the common slip of copying the $29^\\circ$ from (b) into (c)."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷只起了 (a) 的头（$\\tan\\angle RQE=\\frac{3}{12}$），(b)(c)(d) 未算，本站补完。原卷 (a) 写成 $\\angle RQE$，$E$ 是 $PQEF\\parallel ABCD$ 里 $Q$ 后方 $12$ 的那个点。",
+          "textEn": "The notes only begin (a) ($\\tan\\angle RQE=\\frac{3}{12}$) and stop; (b), (c), (d) are completed here. Part (a) is written with $\\angle RQE$, where $E$ is the point $12$ behind $Q$ in the plane $PQEF\\parallel ABCD$."
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "date": "2026-09-16",
+      "page": 2,
+      "file": "2026-09-16-p02-12.webp",
+      "nq": "notes/q/ch18/2026-09-16-p02-12.webp",
+      "topicZh": "正四棱锥·侧面与底面、相邻两侧面",
+      "topicEn": "Regular square pyramid: side face with base, and two adjacent side faces",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p02-12.svg",
+          "alt": "正四棱锥 VPQRS：底面正方形 PQ=15，斜棱 VP=20，M 为 PQ 中点，O 为中心",
+          "caption": "正四棱锥 $VPQRS$：底面正方形 $PQ=15$，斜棱 $VP=20$，$M$ 是 $PQ$ 中点",
+          "captionEn": "Regular pyramid $VPQRS$ with square base $PQ=15$, slant edge $VP=20$ and $M$ the midpoint of $PQ$"
+        }
+      ],
+      "zh": "如图 $VPQRS$ 是一正棱锥，底面是一正方形，$PQ=15$ cm，$VP=20$ cm，求：<br>a) 侧面与底面的夹角；<br>b) 两个相邻侧面的夹角。",
+      "en": "As shown, $VPQRS$ is a regular pyramid with a square base, $PQ=15$ cm and $VP=20$ cm. Find<br>a) the angle between a side face and the base;<br>b) the angle between two adjacent side faces.",
+      "hint": "正棱锥的全部数据都在四个全等的等腰三角形里。a) 用底面边心距 $OM$ 与斜高 $VM$；b) 相邻两侧面共用一条棱 $VR$，从 $Q$、$S$ 各向 $VR$ 作垂线，$\\angle SNQ$ 就是二面角的平面角。",
+      "hintEn": "Everything in a regular pyramid lives in four congruent isosceles triangles. For (a) use the apothem $OM$ and the slant height $VM$; for (b) the adjacent faces share the edge $VR$, so drop perpendiculars from $Q$ and $S$ onto $VR$ and read the plane angle $\\angle SNQ$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$M$ 是 $PQ$ 中点，$OM=\\frac{15}{2}=7.5$；斜棱 $VP=20$、$OP=\\frac{15\\sqrt2}{2}$：<br>$VO=\\sqrt{400-112.5}=\\sqrt{287.5}$，$VM=\\sqrt{VO^2+OM^2}=\\sqrt{343.75}=18.54$。",
+          "textEn": "With $M$ the midpoint of $PQ$, $OM=\\frac{15}{2}=7.5$; and with $VP=20$, $OP=\\frac{15\\sqrt2}{2}$:<br>$VO=\\sqrt{400-112.5}=\\sqrt{287.5}$ and $VM=\\sqrt{VO^2+OM^2}=\\sqrt{343.75}=18.54$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$\\triangle VOM$ 在 $O$ 处直角：$\\cos\\angle OMV=\\dfrac{OM}{VM}=\\dfrac{7.5}{18.54}=0.4045$，$\\angle OMV=66.14^\\circ$。",
+          "textEn": "$\\triangle VOM$ is right-angled at $O$: $\\cos\\angle OMV=\\dfrac{OM}{VM}=\\dfrac{7.5}{18.54}=0.4045$, so $\\angle OMV=66.14^\\circ$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$\\triangle VQR$ 中 $QR=15$、$VR=20$、斜高 $VM=18.54$，用两张面积相等：<br>$\\frac12(QR)(VM)=\\frac12(VR)(QN)$ ⟹ $QN=\\dfrac{15\\times18.54}{20}=13.91$；又 $QS=15\\sqrt2=21.21$。<br>$\\cos\\angle SNQ=\\dfrac{13.91^2+13.91^2-21.21^2}{2\\times13.91^2}=-0.1637$，$\\angle SNQ=99.42^\\circ$。",
+          "textEn": "In $\\triangle VQR$, $QR=15$, $VR=20$ and the slant height is $VM=18.54$; equate two area expressions:<br>$\\frac12(QR)(VM)=\\frac12(VR)(QN)$ gives $QN=\\dfrac{15\\times18.54}{20}=13.91$; also $QS=15\\sqrt2=21.21$.<br>$\\cos\\angle SNQ=\\dfrac{13.91^2+13.91^2-21.21^2}{2\\times13.91^2}=-0.1637$, so $\\angle SNQ=99.42^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(b) 先判断大小再算，最省力：$QS=21.21$ 是正三角形底面上的对角线，比 $QN=13.91$ 长得多，所以 $\\angle SNQ$ 必为钝角，答案只能在 $90^\\circ$–$100^\\circ$ 之间。余弦定理给出负的 $-0.164$ 正好印证；若算出锐角，一定是把 $QN$ 当成 $13.9$ 后又抄成 $12$ 之类。",
+          "textEn": "For (b), size up the answer before computing: $QS=21.21$ is much longer than $QN=13.91$, so $\\angle SNQ$ must be obtuse and can only lie between $90^\\circ$ and $100^\\circ$. The cosine coming out negative at $-0.164$ confirms it; a reflex angle would mean $QN$ was mis-keyed."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿记 $99.14^\\circ$，按精确值算得 $99.42^\\circ$，$0.3^\\circ$ 的差来自中间量 $QN$ 取 $13.91$ 后的进位。本站正文用精确值，并在此保留原稿数值。",
+          "textEn": "The notes record $99.14^\\circ$; the exact value is $99.42^\\circ$. The $0.3^\\circ$ gap comes from rounding $QN$ to $13.91$. The card uses the exact value and keeps the original figure here."
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "date": "2026-09-16",
+      "page": 2,
+      "file": "2026-09-16-p02-13.webp",
+      "nq": "notes/q/ch18/2026-09-16-p02-13.webp",
+      "topicZh": "帐篷形·三组二面角与线面角",
+      "topicEn": "Tent shape: three dihedral angles and a line-plane angle",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p02-13.svg",
+          "alt": "帐篷形：底面矩形 PQRS，三角形 PQY 垂直底面，X 在 Y 后方 30，M、N 分别是 PQ、SR 中点",
+          "caption": "底面矩形 $PQRS$，$\triangle PQY$ 垂直于底面，$XY=30$，$M$、$N$ 是 $PQ$、$SR$ 中点",
+          "captionEn": "Rectangle base $PQRS$ with $\triangle PQY$ perpendicular to it, $XY=30$, $M$ and $N$ the midpoints of $PQ$ and $SR$"
+        }
+      ],
+      "zh": "如图底面一长方形 $PQRS$，三角形 $PQY$ 垂直于底面 $PQRS$，$PS=45$ cm，$SR=20$ cm，$XY=30$ cm，$PY=YQ$，$SX=XR$，$YM=18$ cm。求：<br>a) 平面 $PSXY$ 与平面 $QRXY$ 的夹角；<br>b) 平面 $SXR$ 与平面 $PQRS$ 的夹角；<br>c) $SX$ 与平面 $PQRS$ 的夹角。",
+      "en": "As shown, $PQRS$ is a rectangle, triangle $PQY$ is perpendicular to plane $PQRS$, $PS=45$ cm, $SR=20$ cm, $XY=30$ cm, $PY=YQ$, $SX=XR$ and $YM=18$ cm. Find<br>a) the angle between plane $PSXY$ and plane $QRXY$;<br>b) the angle between plane $SXR$ and plane $PQRS$;<br>c) the angle between $SX$ and plane $PQRS$.",
+      "hint": "$\\triangle PQY$ 立在 $PQ$ 上，$M$ 是中点、$YM=18$；$X$ 在 $Y$ 的正后方 $30$，$SX=XR$ 说明 $X$ 落在 $SR$ 的中垂面上。于是三个角分别对应三条交线：$XY$、$SR$，以及 $SX$ 的垂足 $T$。",
+      "hintEn": "$\\triangle PQY$ stands on $PQ$ with $M$ its midpoint and $YM=18$; $X$ is $30$ directly behind $Y$, and $SX=XR$ places $X$ on the perpendicular bisector plane of $SR$. The three angles then match three lines: $XY$, $SR$, and the foot $T$ of $SX$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$PQ=SR=20$，$PS=QR=45$。$M$ 是 $PQ$ 中点，$PM=10$、$YM=18$ 且 $YM\\perp PQ$。<br>$X$ 的垂足 $T$ 满足：$MT=XY=30$（水平），$XT=YM=18$。",
+          "textEn": "$PQ=SR=20$ and $PS=QR=45$. With $M$ the midpoint of $PQ$, $PM=10$, $YM=18$ and $YM\\perp PQ$.<br>The foot $T$ of $X$ satisfies $MT=XY=30$ (horizontal) and $XT=YM=18$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "两平面交于 $XY$，而 $XY\\perp PQ$（$XY\\parallel PS$、$PS\\perp PQ$），所以 $PXY$、$QXY$ 都是直角，$\\angle PYQ$ 就是所求。<br>$\\tan\\angle MYQ=\\dfrac{10}{18}=0.5556$，$\\angle MYQ=29.05^\\circ$，$\\angle PYQ=2\\times29.05^\\circ=58.11^\\circ$。",
+          "textEn": "The two planes meet along $XY$, and $XY\\perp PQ$ (as $XY\\parallel PS$ and $PS\\perp PQ$), so both $PXY$ and $QXY$ are right angles and $\\angle PYQ$ is the required angle.<br>$\\tan\\angle MYQ=\\dfrac{10}{18}=0.5556$ gives $\\angle MYQ=29.05^\\circ$, hence $\\angle PYQ=2\\times29.05^\\circ=58.11^\\circ$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "交线 $SR$，$N$ 是 $SR$ 中点：$TN=PS-MT=45-30=15$，$XT=18$。<br>$\\tan\\angle XNT=\\dfrac{18}{15}=1.2$，$\\angle XNT=50.19^\\circ$。",
+          "textEn": "The intersection is $SR$; with $N$ its midpoint, $TN=PS-MT=45-30=15$ and $XT=18$.<br>$\\tan\\angle XNT=\\dfrac{18}{15}=1.2$, so $\\angle XNT=50.19^\\circ$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "垂足 $T$，$ST=\\sqrt{PM^2+TN^2}=\\sqrt{10^2+15^2}=\\sqrt{325}=18.03$；高 $XT=18$：<br>$\\tan\\angle XST=\\dfrac{18}{\\sqrt{325}}=0.9985$，$\\angle XST=44.96^\\circ$。",
+          "textEn": "With foot $T$, $ST=\\sqrt{PM^2+TN^2}=\\sqrt{10^2+15^2}=\\sqrt{325}=18.03$ and the height is $XT=18$:<br>$\\tan\\angle XST=\\dfrac{18}{\\sqrt{325}}=0.9985$, giving $\\angle XST=44.96^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(a) 走「对称中面」更稳：两坡面关于过 $XY$ 的中面互为镜像，先算一半 $\\angle MYQ$，再乘 $2$，比直接求 $\\angle PYQ$ 少一次余弦定理，也不容易把 $PM=10$ 当成 $20$。",
+          "textEn": "For (a) the mirror argument is safer: the two slopes are reflections in the mid-plane through $XY$, so compute the half angle $\\angle MYQ$ and double it. That avoids one cosine rule and one chance of using $20$ instead of $PM=10$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷 (c) 只写到 $\\tan\\angle XST=\\dfrac{18}{\\sqrt{325}}$，$44.96^\\circ$ 由本站补完。",
+          "textEn": "The notes stop (c) at $\\tan\\angle XST=\\dfrac{18}{\\sqrt{325}}$; the value $44.96^\\circ$ is completed here."
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "date": "2026-09-16",
+      "page": 3,
+      "file": "2026-09-16-p03-14.webp",
+      "nq": "notes/q/ch18/2026-09-16-p03-14.webp",
+      "topicZh": "塔高与两个观测点·余弦定理",
+      "topicEn": "Tower height and two viewpoints: the cosine rule",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p03-14.svg",
+          "alt": "塔 PQ 竖直，P 为塔顶，A、B 在地面上，连 PA、PB、QA、QB、AB",
+          "caption": "塔 $PQ$ 竖直，$A$、$B$ 是地面上的两个观测点，$\\angle PAQ=35^\\circ$、$\\angle PBQ=42^\\circ$、$\\angle AQB=45^\\circ$",
+          "captionEn": "Vertical tower $PQ$ with ground points $A$, $B$: $\\angle PAQ=35^\\circ$, $\\angle PBQ=42^\\circ$, $\\angle AQB=45^\\circ$"
+        }
+      ],
+      "zh": "如图，塔高 $PQ=35$ m，$\\angle PAQ=35^\\circ$，$\\angle PBQ=42^\\circ$，$\\angle AQB=45^\\circ$，求 $AB$。",
+      "en": "As shown, the tower has height $PQ=35$ m, $\\angle PAQ=35^\\circ$, $\\angle PBQ=42^\\circ$ and $\\angle AQB=45^\\circ$. Find $AB$.",
+      "hint": "两个仰角各自锁住一个水平距离：$PQ\\perp$ 地面，所以 $\\triangle PQA$、$\\triangle PQB$ 都是直角三角形，$AQ$、$BQ$ 直接用 $\\tan$ 就出来。$AB$ 只在 $\\triangle AQB$ 里，一条余弦定理收尾。",
+      "hintEn": "Each angle of elevation pins down one horizontal distance: since $PQ\\perp$ ground, both $\\triangle PQA$ and $\\triangle PQB$ are right-angled, so $AQ$ and $BQ$ come straight from $\\tan$. Then $AB$ lives in $\\triangle AQB$ and one cosine rule finishes it.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$\\tan42^\\circ=\\dfrac{35}{BQ}$ ⟹ $BQ=\\dfrac{35}{\\tan42^\\circ}=38.87$；<br>$\\tan35^\\circ=\\dfrac{35}{AQ}$ ⟹ $AQ=\\dfrac{35}{\\tan35^\\circ}=49.99$。",
+          "textEn": "$\\tan42^\\circ=\\dfrac{35}{BQ}$ gives $BQ=\\dfrac{35}{\\tan42^\\circ}=38.87$;<br>$\\tan35^\\circ=\\dfrac{35}{AQ}$ gives $AQ=\\dfrac{35}{\\tan35^\\circ}=49.99$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$AB^2=38.87^2+49.99^2-2(38.87)(49.99)\\cos45^\\circ=1511+2499-2748=1262$，<br>$AB=35.53$ m。",
+          "textEn": "$AB^2=38.87^2+49.99^2-2(38.87)(49.99)\\cos45^\\circ=1511+2499-2748=1262$, so<br>$AB=35.53$ m."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "先做量级自检：若 $\\angle AQB=90^\\circ$，$AB=\\sqrt{38.87^2+49.99^2}\\approx63.3$；两点重合则 $AB=0$。$\\angle AQB=45^\\circ$ 介于两者之间，答案必然落在 $0$ 到 $63.3$ 的偏大一侧，$35.5$ 与两个仰角只差 $7^\\circ$ 的事实相符。这个判断比验算快。",
+          "textEn": "Sanity-check the size first: if $\\angle AQB=90^\\circ$ then $AB=\\sqrt{38.87^2+49.99^2}\\approx63.3$, and if the points coincide then $AB=0$. With $\\angle AQB=45^\\circ$ the answer must sit on the larger side of that range, and $35.5$ fits the fact that the two elevations differ by only $7^\\circ$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "英文原卷把 $35$ m 印成 $35$ cm（中文是 m），本站按 m 呈现。",
+          "textEn": "The English text prints $35$ m as $35$ cm while the Chinese says m; the card uses metres."
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "date": "2026-09-16",
+      "page": 3,
+      "file": "2026-09-16-p03-15.webp",
+      "nq": "notes/q/ch18/2026-09-16-p03-15.webp",
+      "topicZh": "立方体·平面 ACH 的两组二面角与点面距",
+      "topicEn": "Cube: two angles with plane ACH and a point-plane distance",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p03-15.svg",
+          "alt": "立方体 ABCD-EFGH，平面 ACH 与底面、侧面，M 为底面中心",
+          "caption": "立方体 $ABCD$-$EFGH$ 边长 $a$，$M$ 是底面中心，平面 $ACH$ 与 $D$、$F$ 的位置",
+          "captionEn": "Cube $ABCD$-$EFGH$ of side $a$ with $M$ the centre of the base and plane $ACH$"
+        }
+      ],
+      "zh": "如图立方体 $ABCD$-$EFGH$ 边长是 $a$，求：<br>a) 面 $ACH$ 与面 $ABCD$ 的夹角；<br>b) 面 $ACH$ 与面 $BCGF$ 的夹角；<br>c) 点 $F$ 到 $ACH$ 的距离。",
+      "en": "The diagram shows a cube $ABCD$-$EFGH$ with side $a$. Find<br>a) the angle between plane $ACH$ and plane $ABCD$;<br>b) the angle between plane $ACH$ and plane $BCGF$;<br>c) the distance from point $F$ to plane $ACH$.",
+      "hint": "$A$、$C$、$H$ 是三个两两相邻面上的对角顶点，$AC=CH=HA=a\\sqrt2$，所以 $\\triangle ACH$ 是正三角形。a) 用底面对角线的一半，b) 落在交线 $AH$ 上，c) 认出 $A$、$C$、$H$、$F$ 构成正四面体——它的高就是要的距离。",
+      "hintEn": "$A$, $C$, $H$ are the diagonal corners of three mutually adjacent faces, so $AC=CH=HA=a\\sqrt2$ and $\\triangle ACH$ is equilateral. Use half the base diagonal for (a), the intersection line $AH$ for (b), and for (c) notice that $A$, $C$, $H$, $F$ form a regular tetrahedron whose height is exactly the distance.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$AC=CH=HA=a\\sqrt2$，$\\triangle ACH$ 为正三角形；$M$ 是底面中心（$DB$ 中点），$DM=\\dfrac{\\sqrt2}{2}a$。",
+          "textEn": "$AC=CH=HA=a\\sqrt2$, so $\\triangle ACH$ is equilateral; $M$ is the centre of the base (midpoint of $DB$) with $DM=\\dfrac{\\sqrt2}{2}a$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "交线 $AC$，$HM\\perp AC$（$H$ 在底面投影是 $D$，$DB\\perp AC$）、$DM\\perp AC$，故所求为 $\\angle HMD$：<br>$\\tan\\angle HMD=\\dfrac{DH}{DM}=\\dfrac{a}{\\frac{\\sqrt2}{2}a}=\\sqrt2$，$\\angle HMD=54.74^\\circ$。",
+          "textEn": "The intersection is $AC$; both $HM\\perp AC$ ($H$ projects to $D$ and $DB\\perp AC$) and $DM\\perp AC$, so the angle is $\\angle HMD$:<br>$\\tan\\angle HMD=\\dfrac{DH}{DM}=\\dfrac{a}{\\frac{\\sqrt2}{2}a}=\\sqrt2$, giving $\\angle HMD=54.74^\\circ$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$BCGF\\parallel ADHE$，所求等于面 $ACH$ 与面 $ADHE$ 的夹角。交线 $AH$，$N$ 是 $C$ 在 $AH$ 上的垂足，同时 $DN\\perp AH$：<br>$CN=\\sqrt{1.5}\\,a$、$DN=\\dfrac{a}{\\sqrt2}$、$CD=a$，<br>$\\cos\\angle CND=\\dfrac{1.5a^2+0.5a^2-a^2}{2\\cdot\\sqrt{1.5}a\\cdot a/\\sqrt2}=\\dfrac{1}{\\sqrt3}$，$\\angle CND=54.74^\\circ$。",
+          "textEn": "$BCGF\\parallel ADHE$, so the angle equals that between $ACH$ and $ADHE$. The intersection is $AH$; let $N$ be the foot of $C$ on $AH$, and also $DN\\perp AH$:<br>$CN=\\sqrt{1.5}\\,a$, $DN=\\dfrac{a}{\\sqrt2}$, $CD=a$, so<br>$\\cos\\angle CND=\\dfrac{1.5a^2+0.5a^2-a^2}{2\\cdot\\sqrt{1.5}a\\cdot a/\\sqrt2}=\\dfrac{1}{\\sqrt3}$ and $\\angle CND=54.74^\\circ$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$A$、$C$、$H$、$F$ 四点的两两距离都是 $a\\sqrt2$，故 $ACFH$ 是正四面体，$F$ 到面 $ACH$ 的距离就是它的高：<br>$\\dfrac{\\sqrt6}{3}\\cdot a\\sqrt2=\\dfrac{2a}{\\sqrt3}=\\dfrac{2\\sqrt3}{3}a\\approx1.155a$。<br>坐标验算：面 $ACH$ 为 $x-y+z=0$，$F(a,0,a)$ 给出 $\\dfrac{|a-0+a|}{\\sqrt3}=\\dfrac{2a}{\\sqrt3}$。",
+          "textEn": "The six pairwise distances among $A$, $C$, $H$, $F$ are all $a\\sqrt2$, so $ACFH$ is a regular tetrahedron and the distance from $F$ to plane $ACH$ is its height:<br>$\\dfrac{\\sqrt6}{3}\\cdot a\\sqrt2=\\dfrac{2a}{\\sqrt3}=\\dfrac{2\\sqrt3}{3}a\\approx1.155a$.<br>Check by coordinates: plane $ACH$ is $x-y+z=0$ and $F(a,0,a)$ gives $\\dfrac{|a-0+a|}{\\sqrt3}=\\dfrac{2a}{\\sqrt3}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(a)(b) 同值 $54.74^\\circ$ 不是巧合也不是抄错，但两条路完全不同：(a) 走底面中线，(b) 走侧面交线。要一次验两个，用坐标最快——面 $ACH$ 法向 $(1,-1,1)$，底面法向 $(0,0,1)$ 与面 $BCGF$ 法向 $(1,0,0)$ 各自给出 $\\cos=\\dfrac{1}{\\sqrt3}$。",
+          "textEn": "That (a) and (b) share the value $54.74^\\circ$ is neither coincidence nor a copying error, but the two routes are entirely different. A single coordinate check handles both: the normal of $ACH$ is $(1,-1,1)$, and the normals $(0,0,1)$ and $(1,0,0)$ each give $\\cos=\\dfrac{1}{\\sqrt3}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷 (b) 的编号写成 (c)（页面出现两个 (c)）；(c) 的草稿把正四面体的第四个顶点写成 $D$，可 $D$ 到面 $ACH$ 只有 $\\dfrac{a}{\\sqrt3}$，与 $F$ 不等距，本站按 $F$ 算。",
+          "textEn": "In the notes part (b) is labelled (c) (two (c) labels appear), and the working for (c) writes $D$ as the fourth vertex. But $D$ is only $\\dfrac{a}{\\sqrt3}$ from plane $ACH$, not equidistant with the others, so the card uses $F$."
+        }
+      ],
+      "files": [
+        "2026-09-16-p03-15.webp",
+        "2026-09-16-p03-15_2.webp"
+      ]
+    },
+    {
+      "no": "16",
+      "date": "2026-09-16",
+      "page": 4,
+      "file": "2026-09-16-p04-16.webp",
+      "nq": "notes/q/ch18/2026-09-16-p04-16.webp",
+      "topicZh": "塔高·两个仰角与地面直角",
+      "topicEn": "Tower height: two elevations and a right angle on the ground",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p04-16.svg",
+          "alt": "塔 CD 竖直，D 为顶端，C 为地面垂足，A、B 在地面上，连 DA、DB、CA、CB、AB",
+          "caption": "塔 $CD$ 竖直，$C$ 是地面上的垂足，$A$、$B$ 在地面上，$\\angle DAC=45^\\circ$、$\\angle DBC=30^\\circ$、$\\angle ACB=90^\\circ$",
+          "captionEn": "Vertical $CD$ with $C$ the foot on the ground, ground points $A$, $B$, $\\angle DAC=45^\\circ$, $\\angle DBC=30^\\circ$, $\\angle ACB=90^\\circ$"
+        }
+      ],
+      "zh": "如图，$CD\\perp$ 平面 $ABC$，$\\angle DAC=45^\\circ$，$\\angle DBC=30^\\circ$，$\\angle ACB=90^\\circ$，$AB=100$ m，求 $CD$。",
+      "en": "As shown, $CD\\perp$ plane $ABC$, $\\angle DAC=45^\\circ$, $\\angle DBC=30^\\circ$, $\\angle ACB=90^\\circ$ and $AB=100$ m. Find $CD$.",
+      "hint": "两个仰角都是「竖直边比地面边」，而这两条地面边 $AC$、$BC$ 又被地面上的直角三角形 $ACB$ 锁在一起。把 $CD=h$ 设出来，三边关系一凑，$h$ 自己就掉出来了。",
+      "hintEn": "Both elevations are a vertical side over a ground side, and those two ground sides $AC$, $BC$ are tied together by the right triangle $ACB$ on the ground. Set $CD=h$ and the side relation alone produces $h$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "设 $CD=h$。$\\angle DAC=45^\\circ$ ⟹ $AC=h$；$\\angle DBC=30^\\circ$ ⟹ $BC=\\dfrac{h}{\\tan30^\\circ}=\\sqrt3 h$。",
+          "textEn": "Let $CD=h$. Then $\\angle DAC=45^\\circ$ gives $AC=h$, while $\\angle DBC=30^\\circ$ gives $BC=\\dfrac{h}{\\tan30^\\circ}=\\sqrt3 h$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$\\angle ACB=90^\\circ$：$AC^2+BC^2=AB^2$，即 $h^2+3h^2=100^2$，$4h^2=10^4$，$h^2=2500$，$h=50$。<br>故 $CD=50$ m。",
+          "textEn": "$\\angle ACB=90^\\circ$ gives $AC^2+BC^2=AB^2$, i.e. $h^2+3h^2=100^2$, so $4h^2=10^4$, $h^2=2500$ and $h=50$.<br>Hence $CD=50$ m."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "认出 $30^\\circ$-$60^\\circ$-$90^\\circ$ 的 $1:\\sqrt3:2$：$BC:AC:AB=1:\\sqrt3:2$，所以 $AB$ 是 $AC$ 的两倍，$h=AC=50$ 直接读出来。这也解释了题目为什么给 $100$——它是故意配成 $2h$ 的。",
+          "textEn": "Recognise the $1:\\sqrt3:2$ of a $30^\\circ$-$60^\\circ$-$90^\\circ$ triangle: $BC:AC:AB=1:\\sqrt3:2$, so $AB$ is twice $AC$ and $h=AC=50$ follows at sight. That is also why $100$ was chosen: it is deliberately $2h$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原题只有「如图，求 $CD$」，$45^\\circ$、$30^\\circ$、$100$ m 与那个直角全部标在图上。本站把图注写进题干，否则离开原图读不出条件。",
+          "textEn": "The original asks only 「find $CD$」, with $45^\\circ$, $30^\\circ$, $100$ m and the right angle carried entirely by the diagram. The card states them in the question so it can be read without the picture."
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "date": "2026-09-16",
+      "page": 4,
+      "file": "2026-09-16-p04-17.webp",
+      "nq": "notes/q/ch18/2026-09-16-p04-17.webp",
+      "topicZh": "水坝·两个坡面与一条斜棱",
+      "topicEn": "A dam: two sloping faces and one slant edge",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p04-17.svg",
+          "alt": "水坝：顶面 ABCD、底面 PQRS，后侧面 CDSR 竖直，前坡 APBQ",
+          "caption": "水坝：顶面 $ABCD$、底面 $PQRS$，后侧面 $CDSR$ 竖直，前坡 $APBQ$，$AB=150$、$PQ=120$、$QR=25$、$CR=50$、$BC=8$",
+          "captionEn": "A dam with top $ABCD$, base $PQRS$, vertical rear face $CDSR$ and front slope $APBQ$"
+        }
+      ],
+      "zh": "如图一水坝，平面 $CDSR$ 与水平面垂直，两个侧面 $ADSP$ 和 $BCRQ$ 的坡度相同，若 $AB=150$ m，$PQ=120$ m，$QR=25$ m，$CR=50$ m，$BC=8$ m，求：<br>a) 面 $ADSP$ 的坡度；<br>b) 面 $APBQ$ 的坡度；<br>c) $AP$ 与 $ABCD$ 的夹角。",
+      "en": "As shown is a dam; plane $CDSR$ is perpendicular to the horizontal plane and the slope angles of planes $ADSP$ and $BCRQ$ are the same. Given $AB=150$ m, $PQ=120$ m, $QR=25$ m, $CR=50$ m and $BC=8$ m, find<br>a) the slope angle of plane $ADSP$;<br>b) the slope angle of plane $APBQ$;<br>c) the angle between $AP$ and plane $ABCD$.",
+      "hint": "坝顶 $150$、坝底 $120$ 的差只发生在「沿坝长度」的方向，每端收进 $15$；而横断面上顶宽 $8$、底宽 $25$，前坡吃下 $17$。两个方向的收进不同，所以 a、b 两问的坡角也不同，不能互相套。",
+      "hintEn": "The top $150$ against the bottom $120$ differs only along the length of the dam, $15$ at each end; across the cross-section the top is $8$ wide and the bottom $25$, leaving $17$ for the front slope. Since the two directions close differently, parts (a) and (b) give different slope angles and cannot be interchanged.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "端部收进 $FS=\\dfrac{150-120}{2}=15$；坡面长 $DS=CR=50$：<br>高 $DF=\\sqrt{50^2-15^2}=\\sqrt{2275}\\approx47.70$。",
+          "textEn": "The end closure is $FS=\\dfrac{150-120}{2}=15$ and the sloping edge is $DS=CR=50$:<br>height $DF=\\sqrt{50^2-15^2}=\\sqrt{2275}\\approx47.70$."
+        },
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$\\cos\\angle DSF=\\dfrac{15}{50}=0.3$，$\\angle DSF=72.54^\\circ$。<br>（也可用 $\\tan=\\dfrac{47.70}{15}=3.18$，同一个角。）",
+          "textEn": "$\\cos\\angle DSF=\\dfrac{15}{50}=0.3$, so $\\angle DSF=72.54^\\circ$.<br>(Equally, $\\tan=\\dfrac{47.70}{15}=3.18$ gives the same angle.)"
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "前坡在横断面上收进 $ET=QR-BC=25-8=17$，高仍是 $47.70$：<br>$\\tan\\angle AET=\\dfrac{\\sqrt{2275}}{17}=2.806$，$\\angle AET=70.38^\\circ$。",
+          "textEn": "On the cross-section the front slope closes $ET=QR-BC=25-8=17$ against the same height $47.70$:<br>$\\tan\\angle AET=\\dfrac{\\sqrt{2275}}{17}=2.806$, giving $\\angle AET=70.38^\\circ$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$A$ 到 $P$ 的水平位移是 $(17,15)$ 两个方向：$AY=\\sqrt{17^2+15^2}=\\sqrt{514}=22.67$，高 $PY=\\sqrt{2275}$：<br>$\\tan\\angle PAY=\\dfrac{47.70}{22.67}=2.104$，$\\angle PAY=64.58^\\circ$。",
+          "textEn": "The horizontal displacement from $A$ to $P$ is $(17,15)$ in the two directions: $AY=\\sqrt{17^2+15^2}=\\sqrt{514}=22.67$ with height $PY=\\sqrt{2275}$:<br>$\\tan\\angle PAY=\\dfrac{47.70}{22.67}=2.104$, giving $\\angle PAY=64.58^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(c) 可以看成一个「空间对角」：$\\tan\\theta=\\dfrac{\\sqrt{2275}}{\\sqrt{514}}$，分子分母各是一条斜边。分别算 $\\sqrt{2275}=47.70$、$\\sqrt{514}=22.67$ 再相除，比先合成 $\\sqrt{2789}$ 少一次开方、也少一次进位。",
+          "textEn": "For (c) treat it as a space diagonal: $\\tan\\theta=\\dfrac{\\sqrt{2275}}{\\sqrt{514}}$, where numerator and denominator are each a slant. Computing $47.70$ and $22.67$ separately avoids one square root, and with it one rounding."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "① 原卷 (a) 写「$ADSR$ 的坡度」，按英文版应为面 $ADSP$（$R$ 属另一侧），本站照 $ADSP$ 呈现。② 题给数据让前坡两端的斜边并不严格平行（长向差 $15$、宽向差 $17$），严格说 $APBQ$ 不是平面，课本按横断面收进 $17$ 计算，本站沿用该口径。",
+          "textEn": "① The notes write 「slope of $ADSR$」 for (a); the English text gives plane $ADSP$ ($R$ belongs to the other side), and the card follows $ADSP$. ② With the given data the two slant edges of the front face are not exactly parallel ($15$ along the length, $17$ across), so strictly $APBQ$ is not planar; the textbook computes with the cross-sectional closure $17$ and the card keeps that convention."
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "date": "2026-09-16",
+      "page": 5,
+      "file": "2026-09-16-p05-18.webp",
+      "nq": "notes/q/ch18/2026-09-16-p05-18.webp",
+      "topicZh": "正四面体·对边中点连线与底面",
+      "topicEn": "Regular tetrahedron: the line joining midpoints of opposite edges",
+      "figs": [
+        {
+          "src": "notes/q/ch18/2026-09-16-p05-18.svg",
+          "alt": "正四面体 ABCD，E、F 分别是 AB、CD 的中点，连 EF、BF",
+          "caption": "正四面体 $ABCD$，$E$、$F$ 是 $AB$、$CD$ 的中点，求 $EF$ 与平面 $BCD$ 的夹角",
+          "captionEn": "Regular tetrahedron $ABCD$ with $E$, $F$ the midpoints of $AB$ and $CD$"
+        }
+      ],
+      "zh": "如图正四面体 $ABCD$，$E$、$F$ 分别是 $AB$、$CD$ 的中点，求 $EF$ 与平面 $BCD$ 的夹角。",
+      "en": "As shown, $ABCD$ is a regular tetrahedron with $E$ and $F$ the midpoints of $AB$ and $CD$. Find the angle between $EF$ and plane $BCD$.",
+      "hint": "$F$ 就在平面 $BCD$ 上，所以 $EF$ 在该平面的投影正是 $BF$，所求就是 $\\angle EFB$。更省事的是：正四面体里对边中点的连线垂直于两条对边，所以 $\\triangle EFB$ 在 $E$ 处是直角——一个 $\\sin$ 就结束。",
+      "hintEn": "$F$ lies in plane $BCD$, so the projection of $EF$ on that plane is exactly $BF$ and the required angle is $\\angle EFB$. Better still: in a regular tetrahedron the segment joining midpoints of opposite edges is perpendicular to both, so $\\triangle EFB$ is right-angled at $E$ and one sine finishes it.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "设棱长 $2a$，则 $EB=a$。$\\triangle BCD$ 是正三角形，$F$ 是 $CD$ 中点：<br>$BF=\\sqrt{(2a)^2-a^2}=\\sqrt3\\,a$。",
+          "textEn": "Let the edge be $2a$, so $EB=a$. Since $\\triangle BCD$ is equilateral and $F$ is the midpoint of $CD$:<br>$BF=\\sqrt{(2a)^2-a^2}=\\sqrt3\\,a$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "正四面体中 $EF\\perp AB$、$EF\\perp CD$，故 $EF\\perp EB$，$\\triangle EFB$ 在 $E$ 处直角，<br>$EF=\\sqrt{3a^2-a^2}=\\sqrt2\\,a$。",
+          "textEn": "In a regular tetrahedron $EF\\perp AB$ and $EF\\perp CD$, hence $EF\\perp EB$ and $\\triangle EFB$ is right-angled at $E$:<br>$EF=\\sqrt{3a^2-a^2}=\\sqrt2\\,a$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$F$ 在平面 $BCD$ 内，$EF$ 的投影是 $BF$，夹角即 $\\angle EFB$：<br>$\\sin\\angle EFB=\\dfrac{EB}{BF}=\\dfrac{a}{\\sqrt3\\,a}=\\dfrac{1}{\\sqrt3}=0.5774$，$\\angle EFB=35.26^\\circ$。",
+          "textEn": "$F$ lies in plane $BCD$ and $EF$ projects to $BF$, so the angle is $\\angle EFB$:<br>$\\sin\\angle EFB=\\dfrac{EB}{BF}=\\dfrac{a}{\\sqrt3\\,a}=\\dfrac{1}{\\sqrt3}=0.5774$, giving $\\angle EFB=35.26^\\circ$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "走「高度」这条路，连 $\\angle FEB=90^\\circ$ 都不必证：$E$ 是 $AB$ 中点，它的高度是顶点 $A$ 的一半，$\\frac12\\cdot\\dfrac{\\sqrt6}{3}(2a)=\\dfrac{\\sqrt6}{3}a$；而 $EF=\\sqrt2\\,a$，<br>$\\sin\\theta=\\dfrac{\\sqrt6a/3}{\\sqrt2a}=\\dfrac{1}{\\sqrt3}$，仍是 $35.26^\\circ$。",
+          "textEn": "Take the height route and skip proving $\\angle FEB=90^\\circ$ altogether: $E$ is the midpoint of $AB$, so its height is half that of $A$, namely $\\frac12\\cdot\\dfrac{\\sqrt6}{3}(2a)=\\dfrac{\\sqrt6}{3}a$, while $EF=\\sqrt2\\,a$, giving<br>$\\sin\\theta=\\dfrac{\\sqrt6a/3}{\\sqrt2a}=\\dfrac{1}{\\sqrt3}$, again $35.26^\\circ$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "$\\angle EFB$ 就是所求，因为 $F$ 在平面 $BCD$ 上：线面角的垂足一定落在过「线上一点与平面内一点」的投影线上，这里就是 $BF$。",
+          "textEn": "$\\angle EFB$ is indeed the answer because $F$ lies in plane $BCD$: the foot for the line-plane angle must sit on the projection through the point of the line that is already in the plane, which here is $BF$."
+        }
+      ]
     }
   ]
 }
