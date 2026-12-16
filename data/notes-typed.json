@@ -1591,6 +1591,537 @@
           "textEn": "$\\boxed{h=6,\\ k=5}$, $\\boxed{E\\left(\\dfrac{13}{3},4\\right)}$, $\\boxed{F\\left(\\dfrac{11}{3},\\dfrac{13}{3}\\right)}$."
         }
       ]
+    },
+    {
+      "no": "1",
+      "date": "2025-05-14",
+      "page": 4,
+      "file": "2025-05-14-p04-1.webp",
+      "files": [
+        "2025-05-14-p04-1.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p04-1.webp",
+      "topicZh": "选择题 · 由相邻顶点求正方形周长",
+      "topicEn": "MCQ · perimeter of a square from two adjacent vertices",
+      "zh": "$(3,-3)$ 与 $(9,-1)$ 是正方形相邻的两个顶点，求这个正方形的周长。",
+      "en": "$(3,-3)$ and $(9,-1)$ are two vertices of a square adjacent to each other. Find the perimeter of the square.",
+      "opts": [
+        "$8\\sqrt{10}$",
+        "$8\\sqrt{13}$",
+        "$40$",
+        "$52$"
+      ],
+      "ans": "A",
+      "hint": "\"相邻\"两字是关键：这两点的连线段本身就是正方形的一条边，不必先求中心或对角线。先算边长，再乘 4。",
+      "hintEn": "The word \"adjacent\" is the key: the segment joining these two points is itself one side of the square, so there is no need to find the centre or a diagonal first. Compute the side length, then multiply by 4.",
+      "sol": [
+        {
+          "label": "边长",
+          "labelEn": "Side length",
+          "text": "边长 $s=|AB|=\\sqrt{(9-3)^{2}+(-1+3)^{2}}=\\sqrt{36+4}=\\sqrt{40}=2\\sqrt{10}$。",
+          "textEn": "The side is $s=|AB|=\\sqrt{(9-3)^{2}+(-1+3)^{2}}=\\sqrt{36+4}=\\sqrt{40}=2\\sqrt{10}$."
+        },
+        {
+          "label": "周长",
+          "labelEn": "Perimeter",
+          "text": "周长 $=4s=4\\times 2\\sqrt{10}=8\\sqrt{10}$，选 A。",
+          "textEn": "Perimeter $=4s=4\\times 2\\sqrt{10}=8\\sqrt{10}$, answer A."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "选项 C 的 $40$ 正是 $|AB|^{2}$，是把\"边长\"与\"边长平方\"混掉的典型错项；D 的 $52$ 来自误把这两点当对角线（$\\sqrt{52}=2\\sqrt{13}$），那会得边长 $\\sqrt{26}$。",
+          "textEn": "Option C, $40$, is exactly $|AB|^{2}$ — the classic slip of using the squared side instead of the side. Option D, $52$, comes from treating the two points as opposite corners ($\\sqrt{52}=2\\sqrt{13}$), which would make the side $\\sqrt{26}$."
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "date": "2025-05-14",
+      "page": 4,
+      "file": "2025-05-14-p04-2.webp",
+      "files": [
+        "2025-05-14-p04-2.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p04-2.webp",
+      "topicZh": "选择题 · 外分点坐标",
+      "topicEn": "MCQ · coordinates of a point dividing a segment externally",
+      "zh": "已知两点 $A(-5,4)$、$B(1,-2)$。点 $C$ 外分 $AB$ 于 $3:5$，求 $C$ 的坐标。",
+      "en": "The coordinates of two points are $A(-5,4)$ and $B(1,-2)$. Point $C$ divides $AB$ externally in the ratio $3:5$. Determine the coordinates of $C$.",
+      "opts": [
+        "$\\left(-\\dfrac54,\\dfrac14\\right)$",
+        "$\\left(\\dfrac{11}{4},\\dfrac74\\right)$",
+        "$(10,-11)$",
+        "$(-14,13)$"
+      ],
+      "ans": "D",
+      "hint": "外分与内分只差一个符号：分子仍是\"比数乘对端坐标\"，但分母取两比之差 $3-5$。得到的分母是负的，正说明 $C$ 落在 $AB$ 延长线上、在最靠近 $A$ 的一侧之外。",
+      "hintEn": "External division differs from internal division only by a sign: the numerator is still \"ratio times the opposite endpoint\", but the denominator is the difference $3-5$. The negative denominator is exactly what tells you $C$ sits on the extension of $AB$, beyond the end nearer to $A$.",
+      "sol": [
+        {
+          "label": "外分公式",
+          "labelEn": "External division formula",
+          "text": "$AC:CB=3:5$（外分）时 $C=\\dfrac{3B-5A}{3-5}$。",
+          "textEn": "With $AC:CB=3:5$ (external), $C=\\dfrac{3B-5A}{3-5}$."
+        },
+        {
+          "label": "代入",
+          "labelEn": "Substitute",
+          "text": "$C=\\dfrac{3(1,-2)-5(-5,4)}{-2}=\\dfrac{(3+25,\\,-6-20)}{-2}=\\dfrac{(28,-26)}{-2}=(-14,13)$，选 D。",
+          "textEn": "$C=\\dfrac{3(1,-2)-5(-5,4)}{-2}=\\dfrac{(3+25,\\,-6-20)}{-2}=\\dfrac{(28,-26)}{-2}=(-14,13)$, answer D."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "参数法：设 $C=A+t(B-A)$。外分 $3:5$ 等价于 $t=\\dfrac{3}{3-5}=-\\dfrac32$（负值即越过 $A$ 继续走），于是 $C=(-5,4)-\\dfrac32(6,-6)=(-5-9,\\,4+9)=(-14,13)$。",
+          "textEn": "Parametric form: let $C=A+t(B-A)$. Dividing externally in $3:5$ means $t=\\dfrac{3}{3-5}=-\\dfrac32$ (a negative $t$ walks past $A$), so $C=(-5,4)-\\dfrac32(6,-6)=(-5-9,\\,4+9)=(-14,13)$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "选项 A 是内分 $3:5$ 的答案，B 是内分 $5:3$ 的答案——两个\"内分\"错项摆在一起，正是提醒先判内/外分。",
+          "textEn": "Option A is what internal division in $3:5$ gives, and B is internal division in $5:3$ — both distractors are internal-division results, a reminder to decide internal versus external first."
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "date": "2025-05-14",
+      "page": 4,
+      "file": "2025-05-14-p04-3.webp",
+      "files": [
+        "2025-05-14-p04-3.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p04-3.webp",
+      "topicZh": "选择题 · 平行四边形顶点与对角线斜率",
+      "topicEn": "MCQ · a missing vertex and the gradient of a diagonal",
+      "zh": "若 $P(-8,-4)$、$Q(5,-2)$、$R$、$S(-6,7)$ 是平行四边形 $PQRS$ 的四个顶点，求 $PR$ 的斜率。",
+      "en": "If the points $P(-8,-4)$, $Q(5,-2)$, $R$ and $S(-6,7)$ are the vertices of a parallelogram $PQRS$, find the gradient of $PR$.",
+      "opts": [
+        "$\\dfrac{13}{15}$",
+        "$\\dfrac{15}{13}$",
+        "$\\dfrac{9}{11}$",
+        "$\\dfrac{11}{9}$"
+      ],
+      "ans": "A",
+      "hint": "名字写作 $PQRS$ 就说明顶点是按 $P\\to Q\\to R\\to S$ 绕一圈排列的，因此 $PR$ 与 $QS$ 是对角线，而平行四边形的两条对角线互相平分——把它们的中点写成同一个点，$R$ 就出来了。",
+      "hintEn": "Writing the name as $PQRS$ fixes the order in which the vertices go round: $P\\to Q\\to R\\to S$. Hence $PR$ and $QS$ are the diagonals, and the diagonals of a parallelogram bisect each other — equate their midpoints and $R$ drops out.",
+      "sol": [
+        {
+          "label": "求 R",
+          "labelEn": "Find $R$",
+          "text": "对角线互相平分：$P+R=Q+S$，故 $R=Q+S-P=(5-6+8,\\,-2+7+4)=(7,9)$。",
+          "textEn": "The diagonals bisect each other: $P+R=Q+S$, so $R=Q+S-P=(5-6+8,\\,-2+7+4)=(7,9)$."
+        },
+        {
+          "label": "求斜率",
+          "labelEn": "Gradient",
+          "text": "$k_{PR}=\\dfrac{9-(-4)}{7-(-8)}=\\dfrac{13}{15}$，选 A。",
+          "textEn": "$k_{PR}=\\dfrac{9-(-4)}{7-(-8)}=\\dfrac{13}{15}$, answer A."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "不求 $R$ 也可以：$PR$ 与 $QS$ 有同一个中点，故 $PR$ 的方向向量 $=2\\left(\\text{中点}-P\\right)$。中点 $=\\dfrac{Q+S}{2}=\\left(-\\dfrac12,\\dfrac52\\right)$，方向向量 $=\\left(2\\cdot\\dfrac72,\\,2\\cdot\\dfrac{13}{2}\\right)=(7,13)$，斜率仍是 $\\dfrac{13}{15}$。",
+          "textEn": "You can skip $R$ altogether: $PR$ and $QS$ share a midpoint, so the direction of $PR$ is $2\\left(\\text{midpoint}-P\\right)$. The midpoint is $\\dfrac{Q+S}{2}=\\left(-\\dfrac12,\\dfrac52\\right)$, giving direction $\\left(2\\cdot\\dfrac72,\\,2\\cdot\\dfrac{13}{2}\\right)=(7,13)$ and again a gradient of $\\dfrac{13}{15}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "若误把 $PQ$、$QR$ 当对角线去配对（即认为 $QS$ 不是对角线），$R$ 会算错，斜率随之落到干扰项上。",
+          "textEn": "Pairing the wrong segments as diagonals (e.g. treating $QS$ as a side rather than a diagonal) gives a wrong $R$, and the gradient then lands on one of the distractors."
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "date": "2025-05-14",
+      "page": 4,
+      "file": "2025-05-14-p04-4.webp",
+      "files": [
+        "2025-05-14-p04-4.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p04-4.webp",
+      "topicZh": "选择题 · 由图求直线方程",
+      "topicEn": "MCQ · equation of a line from its graph",
+      "zh": "如 Fig. 1 所示，$M(-4,11)$，直线 $MN$ 与 $x$ 轴相交于点 $(5,0)$。求直线 $MN$ 的方程。",
+      "en": "Based on Fig. 1, $M(-4,11)$ and the straight line $MN$ meets the $x$-axis at the point $(5,0)$. Find the equation of the straight line $MN$.",
+      "opts": [
+        "$3x+2y=10$",
+        "$2x+3y=25$",
+        "$11x+9y=55$",
+        "$9x+11y=85$"
+      ],
+      "ans": "C",
+      "hint": "图给了两个点：$M(-4,11)$ 和 $x$ 轴上的 $(5,0)$。两点定一直线，先求斜率再点斜式；把答案化成 $ax+by=c$ 的整数形式便于与选项对照。",
+      "hintEn": "The figure supplies two points: $M(-4,11)$ and $(5,0)$ on the $x$-axis. Two points fix a line — find the gradient, then use point-slope form, and clear denominators so it looks like the options.",
+      "sol": [
+        {
+          "label": "斜率",
+          "labelEn": "Gradient",
+          "text": "$k=\\dfrac{0-11}{5-(-4)}=-\\dfrac{11}{9}$。",
+          "textEn": "$k=\\dfrac{0-11}{5-(-4)}=-\\dfrac{11}{9}$."
+        },
+        {
+          "label": "方程",
+          "labelEn": "Equation",
+          "text": "过 $(5,0)$：$y=-\\dfrac{11}{9}(x-5)$，即 $9y=-11x+55$，整理得 $11x+9y=55$，选 C。",
+          "textEn": "Through $(5,0)$: $y=-\\dfrac{11}{9}(x-5)$, i.e. $9y=-11x+55$, which rearranges to $11x+9y=55$, answer C."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "截距式：$x$ 截距为 $5$，$y$ 截距为 $\\dfrac{55}{9}$，故 $\\dfrac{x}{5}+\\dfrac{y}{55/9}=1$，两边乘 $55$ 即 $11x+9y=55$。",
+          "textEn": "Intercept form: the $x$-intercept is $5$ and the $y$-intercept is $\\dfrac{55}{9}$, so $\\dfrac{x}{5}+\\dfrac{y}{55/9}=1$; multiplying by $55$ gives $11x+9y=55$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "选项 D 是把 $x$、$y$ 位置对调后的结果，可用来检验\"斜率取了倒数\"这类错误。",
+          "textEn": "Option D is what you get with the $x$ and $y$ coefficients swapped — a quick check against the \"reciprocal gradient\" slip."
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "date": "2025-05-14",
+      "page": 4,
+      "file": "2025-05-14-p04-5.webp",
+      "files": [
+        "2025-05-14-p04-5.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p04-5.webp",
+      "topicZh": "选择题 · 两直线垂直求参数",
+      "topicEn": "MCQ · perpendicular lines with an unknown parameter",
+      "zh": "如 Fig. 2 所示，直线 $L_1$ 与 $L_2$ 相交于 $(4,-8)$。若 $O$ 为原点，$L_1$ 过 $O$，且 $L_2$ 过 $(h,-3)$ 并与 $L_1$ 垂直，求 $h$ 的值。",
+      "en": "In Fig. 2, the straight lines $L_1$ and $L_2$ intersect at $(4,-8)$. If $O$ is the origin, $L_1$ passes through $O$, and $L_2$ passes through $(h,-3)$ and is perpendicular to $L_1$, determine the value of $h$.",
+      "opts": [
+        "$6$",
+        "$14$",
+        "$20$",
+        "$26$"
+      ],
+      "ans": "B",
+      "hint": "$L_1$ 过原点与 $(4,-8)$，斜率立刻可读；图上 $(4,-8)$ 处的直角符号是\"垂直\"的唯一依据（题干文字没直接写 $L_2\\perp L_1$，别看漏）。两垂直直线斜率之积为 $-1$。",
+      "hintEn": "$L_1$ goes through the origin and $(4,-8)$, so its gradient is immediate. The right-angle mark at $(4,-8)$ in the figure is the only evidence that the lines are perpendicular — the wording does not say $L_2\\perp L_1$ outright, so do not miss it. Perpendicular gradients multiply to $-1$.",
+      "sol": [
+        {
+          "label": "L1 的斜率",
+          "labelEn": "Gradient of $L_1$",
+          "text": "$k_1=\\dfrac{-8-0}{4-0}=-2$。",
+          "textEn": "$k_1=\\dfrac{-8-0}{4-0}=-2$."
+        },
+        {
+          "label": "垂直条件",
+          "labelEn": "Perpendicularity",
+          "text": "$k_2=-\\dfrac{1}{k_1}=\\dfrac12$。而 $k_2=\\dfrac{-3-(-8)}{h-4}=\\dfrac{5}{h-4}$，故 $\\dfrac{5}{h-4}=\\dfrac12$，得 $h-4=10$，$h=14$，选 B。",
+          "textEn": "$k_2=-\\dfrac{1}{k_1}=\\dfrac12$. But $k_2=\\dfrac{-3-(-8)}{h-4}=\\dfrac{5}{h-4}$, so $\\dfrac{5}{h-4}=\\dfrac12$, giving $h-4=10$ and $h=14$, answer B."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "用方向向量点积：$L_1$ 的方向取 $(1,-2)$，$L_2$ 的方向为 $(h-4,5)$。垂直即 $(1)(h-4)+(-2)(5)=0$，得 $h-4=10$，$h=14$，一步到位。",
+          "textEn": "Dot-product route: take $(1,-2)$ along $L_1$ and $(h-4,5)$ along $L_2$. Perpendicular means $(1)(h-4)+(-2)(5)=0$, so $h-4=10$ and $h=14$ in a single step."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "图上 $L_1$ 还标了 $y$ 截距与 $x$ 轴夹角信息，但真正用到的只有 $(4,-8)$ 与直角符号。",
+          "textEn": "The figure also carries the $y$-intercept and an angle marking, but only $(4,-8)$ and the right-angle symbol are actually needed."
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "date": "2025-05-14",
+      "page": 4,
+      "file": "2025-05-14-p04-6.webp",
+      "files": [
+        "2025-05-14-p04-6.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p04-6.webp",
+      "topicZh": "选择题 · 四边形面积（鞋带公式）",
+      "topicEn": "MCQ · area of a quadrilateral (shoelace formula)",
+      "zh": "求以 $(4,3)$、$(-4,5)$、$(3,-1)$、$(-1,-3)$ 为顶点的四边形的面积。",
+      "en": "Find the area of the quadrilateral with vertices $(4,3)$, $(-4,5)$, $(3,-1)$ and $(-1,-3)$.",
+      "opts": [
+        "$10$",
+        "$20$",
+        "$36$",
+        "$72$"
+      ],
+      "ans": "C",
+      "hint": "先画个草图把四个点标出来：题目给的顺序并不是沿周界转一圈的顺序，直接照这个顺序套公式会把四边形算成两个三角形之差。务必先按周界重排顶点。",
+      "hintEn": "Sketch the four points first: the order listed in the question is not the order around the boundary, so plugging it straight into the formula turns the quadrilateral into the difference of two triangles. Rearrange the vertices into boundary order first.",
+      "sol": [
+        {
+          "label": "按周界重排",
+          "labelEn": "Reorder around the boundary",
+          "text": "四点按周界应为 $(4,3)\\to(-4,5)\\to(-1,-3)\\to(3,-1)$。",
+          "textEn": "Going round the boundary the order is $(4,3)\\to(-4,5)\\to(-1,-3)\\to(3,-1)$."
+        },
+        {
+          "label": "鞋带公式",
+          "labelEn": "Shoelace formula",
+          "text": "$2S=\\left|4\\cdot5-(-4)\\cdot3\\right|+\\left|(-4)(-3)-(-1)\\cdot5\\right|+\\left|(-1)(-1)-3\\cdot(-3)\\right|+\\left|3\\cdot3-4\\cdot(-1)\\right|=32+17+10+13=72$，故 $S=36$，选 C。",
+          "textEn": "$2S=\\left|4\\cdot5-(-4)\\cdot3\\right|+\\left|(-4)(-3)-(-1)\\cdot5\\right|+\\left|(-1)(-1)-3\\cdot(-3)\\right|+\\left|3\\cdot3-4\\cdot(-1)\\right|=32+17+10+13=72$, so $S=36$, answer C."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "把四边形沿对角线 $(4,3)(-1,-3)$ 拆成两个三角形：$S_1=\\dfrac12\\left|4(5+3)+(-4)(-3-3)+(-1)(3-5)\\right|=29$，$S_2=\\dfrac12\\left|4(-3+1)+(-1)(-1-3)+3(3+3)\\right|=7$，合计 $36$。这条对角线把图形完全分开，验算很省事。",
+          "textEn": "Cut the quadrilateral along the diagonal through $(4,3)$ and $(-1,-3)$: $S_1=\\dfrac12\\left|4(5+3)+(-4)(-3-3)+(-1)(3-5)\\right|=29$ and $S_2=\\dfrac12\\left|4(-3+1)+(-1)(-1-3)+3(3+3)\\right|=7$, total $36$. This diagonal genuinely splits the figure, so it is a cheap check."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "照印刷顺序 $(4,3),(-4,5),(3,-1),(-1,-3)$ 直接算鞋带，得 $2S=20$、$S=10$（正好是选项 A），原因就是那样连出来的\"四边形\"自交。选项 B 的 $20$ 是 $2S$，也是常见错项。",
+          "textEn": "Using the printed order $(4,3),(-4,5),(3,-1),(-1,-3)$ directly in the shoelace gives $2S=20$ and $S=10$ — exactly option A — because the \"quadrilateral\" drawn in that order crosses itself. Option B, $20$, is $2S$, another common slip."
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "date": "2025-05-14",
+      "page": 4,
+      "file": "2025-05-14-p04-7.webp",
+      "files": [
+        "2025-05-14-p04-7.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p04-7.webp",
+      "topicZh": "选择题 · 二次方程无实根的条件",
+      "topicEn": "MCQ · no real roots condition for a quadratic",
+      "zh": "求 $m$ 的取值范围，使二次方程 $mx^{2}+3=x(x-6)$ 没有实根。",
+      "en": "Find the range of values of $m$ so that the quadratic equation $mx^{2}+3=x(x-6)$ has no real roots.",
+      "opts": [
+        "$m>6$",
+        "$m>4$",
+        "$m<6,\\ m\\ne1$",
+        "$m<4,\\ m\\ne1$"
+      ],
+      "ans": "B",
+      "hint": "先把所有项挪到一边、按 $x^{2}$、$x$、常数整理，再认二次项系数 $(m-1)$。\"没有实根\"对二次方程就是 $\\Delta<0$；别忘了二次项系数不能为 $0$。",
+      "hintEn": "Move everything to one side and collect in powers of $x$ so that the coefficient of $x^{2}$ is $(m-1)$. For a quadratic, \"no real roots\" means $\\Delta<0$; remember the leading coefficient must not vanish.",
+      "sol": [
+        {
+          "label": "整理",
+          "labelEn": "Rearrange",
+          "text": "$mx^{2}+3=x^{2}-6x\\Rightarrow (m-1)x^{2}+6x+3=0$，需 $m\\ne1$。",
+          "textEn": "$mx^{2}+3=x^{2}-6x\\Rightarrow (m-1)x^{2}+6x+3=0$, requiring $m\\ne1$."
+        },
+        {
+          "label": "判别式",
+          "labelEn": "Discriminant",
+          "text": "$\\Delta=36-4(m-1)(3)=36-12m+12=48-12m<0\\Rightarrow m>4$，选 B。",
+          "textEn": "$\\Delta=36-4(m-1)(3)=36-12m+12=48-12m<0\\Rightarrow m>4$, answer B."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "$m>4$ 已自动满足 $m\\ne1$，所以不必在答案里另写 $m\\ne1$；这正是选项 B 与 C、D 的差别。",
+          "textEn": "$m>4$ already excludes $m=1$, so there is no need to state $m\\ne1$ separately — and that is precisely what separates B from C and D."
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "date": "2025-05-14",
+      "page": 4,
+      "file": "2025-05-14-p04-8.webp",
+      "files": [
+        "2025-05-14-p04-8.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p04-8.webp",
+      "topicZh": "选择题 · 根的对称式求值",
+      "topicEn": "MCQ · evaluating a symmetric expression in the roots",
+      "zh": "若 $\\alpha$、$\\beta$ 是方程 $2x^{2}-3x+4=0$ 的根，求 $(\\alpha+2\\beta)(\\beta+2\\alpha)$ 的值。",
+      "en": "If $\\alpha$ and $\\beta$ are the roots of the equation $2x^{2}-3x+4=0$, determine the value of $(\\alpha+2\\beta)(\\beta+2\\alpha)$.",
+      "opts": [
+        "$\\dfrac14$",
+        "$\\dfrac{17}{4}$",
+        "$\\dfrac{13}{2}$",
+        "$13$"
+      ],
+      "ans": "C",
+      "hint": "先把括号展开，把所有项都化成 $\\alpha+\\beta$ 与 $\\alpha\\beta$ 的组合，再用韦达定理。不要试图解出 $\\alpha$、$\\beta$ 的具体值——根是复数。",
+      "hintEn": "Expand the brackets first and rewrite everything in terms of $\\alpha+\\beta$ and $\\alpha\\beta$, then use Vieta's formulas. Do not try to solve for $\\alpha$ and $\\beta$ individually — the roots are complex.",
+      "sol": [
+        {
+          "label": "韦达定理",
+          "labelEn": "Vieta",
+          "text": "$\\alpha+\\beta=\\dfrac32$，$\\alpha\\beta=\\dfrac42=2$。",
+          "textEn": "$\\alpha+\\beta=\\dfrac32$, $\\alpha\\beta=\\dfrac42=2$."
+        },
+        {
+          "label": "展开",
+          "labelEn": "Expand",
+          "text": "$(\\alpha+2\\beta)(\\beta+2\\alpha)=\\alpha\\beta+2\\alpha^{2}+2\\beta^{2}+4\\alpha\\beta=5\\alpha\\beta+2\\left[(\\alpha+\\beta)^{2}-2\\alpha\\beta\\right]=10+2\\left(\\dfrac94-4\\right)=10-\\dfrac72=\\dfrac{13}{2}$，选 C。",
+          "textEn": "$(\\alpha+2\\beta)(\\beta+2\\alpha)=\\alpha\\beta+2\\alpha^{2}+2\\beta^{2}+4\\alpha\\beta=5\\alpha\\beta+2\\left[(\\alpha+\\beta)^{2}-2\\alpha\\beta\\right]=10+2\\left(\\dfrac94-4\\right)=10-\\dfrac72=\\dfrac{13}{2}$, answer C."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "用方程降次：由 $2\\alpha^{2}=3\\alpha-4$ 得 $\\alpha^{2}=\\dfrac{3\\alpha-4}{2}$，同理 $\\beta^{2}=\\dfrac{3\\beta-4}{2}$。于是 $2(\\alpha^{2}+\\beta^{2})=3(\\alpha+\\beta)-8=\\dfrac92-8=-\\dfrac72$，所求 $=5(2)-\\dfrac72=\\dfrac{13}{2}$，完全绕开 $\\alpha^{2}+\\beta^{2}$ 的平方展开。",
+          "textEn": "Reduce powers with the equation itself: $2\\alpha^{2}=3\\alpha-4$ gives $\\alpha^{2}=\\dfrac{3\\alpha-4}{2}$, and likewise $\\beta^{2}=\\dfrac{3\\beta-4}{2}$. Then $2(\\alpha^{2}+\\beta^{2})=3(\\alpha+\\beta)-8=\\dfrac92-8=-\\dfrac72$, so the required value is $5(2)-\\dfrac72=\\dfrac{13}{2}$ — no expansion of $\\alpha^{2}+\\beta^{2}$ needed at all."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "$\\Delta=9-32=-23<0$，两根确为共轭复数；本题只考对称式，不必也不该求出具体根。",
+          "textEn": "$\\Delta=9-32=-23<0$, so the roots are a conjugate pair of complex numbers; the question is purely about a symmetric expression, so there is no need — and no point — in finding them."
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "date": "2025-05-14",
+      "page": 6,
+      "file": "2025-05-14-p06-3.webp",
+      "files": [
+        "2025-05-14-p06-3.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p06-3.webp",
+      "topicZh": "试卷二 · 三角形中垂线与定点",
+      "topicEn": "Paper 2 · perpendicular line and a located vertex in a triangle",
+      "zh": "如 Fig. 3 所示，在 $\\triangle ABC$ 中，点 $B$ 落在 $y$ 轴上，点 $P$ 在线段 $AC$ 上且 $\\angle APB=90^{\\circ}$。已知 $AC=4AP$、$A(-7,-4)$，直线 $BP$ 的方程为 $x+3y+9=0$，求：(a) 直线 $AC$ 的方程；(b) 点 $B$ 到直线 $AC$ 的距离；(c) 点 $C$ 的坐标。",
+      "en": "Fig. 3 shows a triangle $ABC$. Point $B$ lies on the $y$-axis while $P$ is a point on the line $AC$ such that $\\angle APB=90^{\\circ}$. Given that $AC=4AP$, the coordinates of point $A$ is $(-7,-4)$, and the equation of straight line $BP$ is $x+3y+9=0$. Find (a) the equation of straight line $AC$; (b) the distance from point $B$ to line $AC$; (c) the coordinates of point $C$.",
+      "hint": "三段各有一把钥匙：(a) $\\angle APB=90^{\\circ}$ 说明 $AC\\perp BP$，斜率互为负倒数；(b) $B$ 在 $y$ 轴上，令 $x=0$ 代入 $BP$ 即得 $B$；(c) $AC=4AP$ 是长度比，先求交点 $P$，再按比例从 $A$ 伸到 $C$。",
+      "hintEn": "Each part has its own key: (a) $\\angle APB=90^{\\circ}$ means $AC\\perp BP$, so the gradients are negative reciprocals; (b) $B$ lies on the $y$-axis, so put $x=0$ into $BP$; (c) $AC=4AP$ is a length ratio — find the intersection $P$ first, then extend from $A$ to $C$ in that ratio.",
+      "sol": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "$BP$ 的斜率为 $-\\dfrac13$，由 $AC\\perp BP$ 得 $k_{AC}=3$。过 $A(-7,-4)$：$y+4=3(x+7)$，即 $3x-y+17=0$。",
+          "textEn": "The gradient of $BP$ is $-\\dfrac13$, and $AC\\perp BP$ gives $k_{AC}=3$. Through $A(-7,-4)$: $y+4=3(x+7)$, i.e. $3x-y+17=0$."
+        },
+        {
+          "label": "(b)",
+          "labelEn": "(b)",
+          "text": "$B$ 在 $y$ 轴上，代入 $BP$ 得 $3y+9=0$，$y=-3$，即 $B(0,-3)$。$d=\\dfrac{|3(0)-(-3)+17|}{\\sqrt{3^{2}+(-1)^{2}}}=\\dfrac{20}{\\sqrt{10}}=2\\sqrt{10}$。",
+          "textEn": "$B$ lies on the $y$-axis; putting $x=0$ into $BP$ gives $3y+9=0$, $y=-3$, so $B(0,-3)$. Then $d=\\dfrac{|3(0)-(-3)+17|}{\\sqrt{3^{2}+(-1)^{2}}}=\\dfrac{20}{\\sqrt{10}}=2\\sqrt{10}$."
+        },
+        {
+          "label": "(c)",
+          "labelEn": "(c)",
+          "text": "$P=AC\\cap BP$：由 $y=3x+17$ 与 $x+3y+9=0$ 得 $x+9x+51+9=0$，$x=-6$，$y=-1$，故 $P(-6,-1)$。$AP=\\sqrt{1^{2}+3^{2}}=\\sqrt{10}$，而 $AC=4AP$ 且 $A,P,C$ 共线，故 $C=A+4(P-A)=(-7,-4)+4(1,3)=(-3,8)$。",
+          "textEn": "$P=AC\\cap BP$: from $y=3x+17$ and $x+3y+9=0$ we get $x+9x+51+9=0$, $x=-6$, $y=-1$, so $P(-6,-1)$. Now $AP=\\sqrt{1^{2}+3^{2}}=\\sqrt{10}$, and since $AC=4AP$ with $A,P,C$ collinear, $C=A+4(P-A)=(-7,-4)+4(1,3)=(-3,8)$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(a) 用向量：$BP$ 的方向向量可取 $(3,-1)$，$AC\\perp BP$ 故 $AC$ 的方向向量取 $(1,3)$，法向量为 $(3,-1)$，直接设 $3x-y+c=0$，代入 $A(-7,-4)$ 得 $c=17$，比先算斜率更快。(c) 也可以设 $C(x,y)$，用 $C=A+\\dfrac{AC}{AP}(P-A)$ 与 $AC:PC=4:3$ 两种写法互验。",
+          "textEn": "(a) Vector form: a direction vector of $BP$ is $(3,-1)$, so $AC$, being perpendicular, has direction $(1,3)$ and normal $(3,-1)$. Write $3x-y+c=0$ at once and substitute $A(-7,-4)$ to get $c=17$ — quicker than going through the gradient. (c) Alternatively set $C(x,y)$ and cross-check with $C=A+\\dfrac{AC}{AP}(P-A)$, or with $AC:PC=4:3$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿三小题演算完整，答案依次为 $3x-y+17=0$、$2\\sqrt{10}$、$C(-3,8)$；$B$ 是由 $BP$ 与 $y$ 轴的交点得到的，原稿也写明了这一步。",
+          "textEn": "The original working covers all three parts, with answers $3x-y+17=0$, $2\\sqrt{10}$ and $C(-3,8)$; $B$ comes from the intersection of $BP$ with the $y$-axis, and the manuscript shows that step explicitly."
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "date": "2025-05-14",
+      "page": 6,
+      "file": "2025-05-14-p06-4.webp",
+      "files": [
+        "2025-05-14-p06-4.webp"
+      ],
+      "nq": "notes/q/ch01/2025-05-14-p06-4.webp",
+      "topicZh": "试卷二 · 立方差分解与两平行直线",
+      "topicEn": "Paper 2 · difference of cubes and a pair of parallel lines",
+      "zh": "(a) 完整分解 $2y^{5}-250y^{2}$。(b) 直线 $2px+6y-15=0$ 与 $4x+(p-1)y+10=0$ 不相交。(i) 求 $p$ 的值；(ii) 由此求这两条直线之间的距离。",
+      "en": "(a) Factorise completely: $2y^{5}-250y^{2}$. (b) The lines $2px+6y-15=0$ and $4x+(p-1)y+10=0$ do not intersect. (i) Determine the value of $p$. (ii) Hence, find the distance between the two straight lines.",
+      "hint": "(a) 先提公因式 $2y^{2}$，括号里是 $y^{3}-125=y^{3}-5^{3}$，用立方差。(b) \"不相交\"的两条直线必须平行（或重合），把两式的 $x$、$y$ 系数比相等写出来会得到 $p$ 的二次方程，解出后要回头检查是不是\"真的平行而不重合\"。",
+      "hintEn": "For (a) take out $2y^{2}$ first; what remains is $y^{3}-125=y^{3}-5^{3}$, a difference of cubes. For (b), two lines that do not intersect must be parallel (or identical); equating the ratios of the $x$ and $y$ coefficients gives a quadratic in $p$, and after solving you must check which root is genuinely parallel rather than coincident.",
+      "sol": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "$2y^{5}-250y^{2}=2y^{2}\\left(y^{3}-125\\right)=2y^{2}(y-5)\\left(y^{2}+5y+25\\right)$。$y^{2}+5y+25$ 的判别式为 $25-100<0$，在实数范围不可再分。",
+          "textEn": "$2y^{5}-250y^{2}=2y^{2}\\left(y^{3}-125\\right)=2y^{2}(y-5)\\left(y^{2}+5y+25\\right)$. The factor $y^{2}+5y+25$ has discriminant $25-100<0$, so it does not split over the reals."
+        },
+        {
+          "label": "(b)(i)",
+          "labelEn": "(b)(i)",
+          "text": "斜率相等：$-\\dfrac{2p}{6}=-\\dfrac{4}{p-1}\\Rightarrow p(p-1)=12\\Rightarrow p^{2}-p-12=0\\Rightarrow p=4$ 或 $p=-3$。检验：$p=4$ 时两式为 $8x+6y-15=0$ 与 $8x+6y+20=0$，平行不重合；$p=-3$ 时两式同为 $2x-2y+5=0$，是重合直线（有无穷多交点），舍去。故 $p=4$。",
+          "textEn": "Equal gradients: $-\\dfrac{2p}{6}=-\\dfrac{4}{p-1}\\Rightarrow p(p-1)=12\\Rightarrow p^{2}-p-12=0\\Rightarrow p=4$ or $p=-3$. Check: for $p=4$ the lines are $8x+6y-15=0$ and $8x+6y+20=0$, parallel but distinct; for $p=-3$ both reduce to $2x-2y+5=0$, the same line (infinitely many intersections), so reject it. Hence $p=4$."
+        },
+        {
+          "label": "(b)(ii)",
+          "labelEn": "(b)(ii)",
+          "text": "两式化为 $8x+6y-15=0$ 与 $8x+6y+20=0$，$d=\\dfrac{|20-(-15)|}{\\sqrt{8^{2}+6^{2}}}=\\dfrac{35}{10}=\\dfrac72$。",
+          "textEn": "Writing the pair as $8x+6y-15=0$ and $8x+6y+20=0$, $d=\\dfrac{|20-(-15)|}{\\sqrt{8^{2}+6^{2}}}=\\dfrac{35}{10}=\\dfrac72$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(b)(i) 也可用行列式判平行：$2p(p-1)-24=0$ 即 $2p^{2}-2p-24=0$，同样得 $p=4$ 或 $-3$，再靠常数项区分重合与否。(b)(ii) 还可取一条直线上的点，例如 $8x+6y-15=0$ 上取 $x=0$，$y=\\dfrac52$，再算它到另一条直线的距离，结果相同。",
+          "textEn": "For (b)(i) you may also use the determinant test for parallel lines, $2p(p-1)-24=0$, i.e. $2p^{2}-2p-24=0$, again giving $p=4$ or $-3$, with the constant terms deciding coincidence. For (b)(ii), pick a point on one line — e.g. $x=0$, $y=\\dfrac52$ on $8x+6y-15=0$ — and take its distance to the other line; the answer is the same."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "本题 (a) 用到立方差 $y^{3}-5^{3}$，属 CH03 的多项式分解内容；原卷把整题归入本章（坐标几何），故整卡留在本章，仅在此点明。",
+          "textEn": "Part (a) uses the difference of cubes $y^{3}-5^{3}$, which belongs to the polynomial work of CH03; the paper files the whole question under this chapter (coordinate geometry), so the card stays here with this pointer."
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "date": "2025-07-30",
+      "page": 3,
+      "file": "2025-07-30-p03-12.webp",
+      "files": [
+        "2025-07-30-p03-12.webp"
+      ],
+      "nq": "notes/q/ch01/2025-07-30-p03-12.webp",
+      "topicZh": "选择题 · 用不等式组表示阴影区域",
+      "topicEn": "MCQ · describing a shaded region by a system of inequalities",
+      "zh": "下列哪个不等式组表示图中的阴影区域？",
+      "en": "Which of the following system of inequalities represents the shaded region in figure?",
+      "opts": [
+        "$\\begin{cases} y\\le 2x\\\\ 5\\le 2y+x\\\\ y+x\\le 5\\end{cases}$",
+        "$\\begin{cases} y\\le 2x\\\\ 5>2y+x\\\\ y+x\\le 5\\end{cases}$",
+        "$\\begin{cases} y\\le 2x\\\\ 5<2y+x\\\\ y+x\\le 5\\end{cases}$",
+        "$\\begin{cases} y\\le 2x\\\\ 5\\ge 2y+x\\\\ y+x\\le 5\\end{cases}$"
+      ],
+      "ans": "C",
+      "hint": "四条选项只在第二式上不同，所以真正要比的只有一处：阴影落在直线 $2y+x=5$ 的哪一侧。别靠\"看着像\"，取阴影里一个整点代进去算。",
+      "hintEn": "All four options differ only in the second inequality, so there is just one thing to decide: which side of the line $2y+x=5$ the shaded region lies on. Do not eyeball it — substitute a lattice point inside the shaded region.",
+      "sol": [
+        {
+          "label": "三条边界",
+          "labelEn": "The three boundary lines",
+          "text": "围成阴影的三条直线为 $y=2x$、$x+y=5$、$2y+x=5$，三者两两相交于 $(1,2)$、$(5,0)$、$\\left(\\dfrac53,\\dfrac{10}{3}\\right)$，此即阴影三角形的三个顶点。",
+          "textEn": "The three lines bounding the shaded triangle are $y=2x$, $x+y=5$ and $2y+x=5$; their pairwise intersections are $(1,2)$, $(5,0)$ and $\\left(\\dfrac53,\\dfrac{10}{3}\\right)$, which are the vertices of the shaded triangle."
+        },
+        {
+          "label": "定方向",
+          "labelEn": "Fix each side",
+          "text": "取阴影内部一点 $(2,2)$：$2\\le 2(2)$ 成立，故 $y\\le 2x$；$2+2\\le 5$ 成立，故 $x+y\\le 5$；$2(2)+2=6$，落在 $2y+x>5$ 的一侧，等价于 $5<2y+x$。",
+          "textEn": "Take the interior point $(2,2)$: $2\\le 2(2)$ holds, so $y\\le 2x$; $2+2\\le 5$ holds, so $x+y\\le 5$; and $2(2)+2=6$ lies on the $2y+x>5$ side, i.e. $5<2y+x$."
+        },
+        {
+          "label": "结论",
+          "labelEn": "Conclusion",
+          "text": "三个不等式合起来为 $\\begin{cases} y\\le 2x\\\\ 5<2y+x\\\\ y+x\\le 5\\end{cases}$，选 C。",
+          "textEn": "The system is $\\begin{cases} y\\le 2x\\\\ 5<2y+x\\\\ y+x\\le 5\\end{cases}$, answer C."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "只看 $2y+x=5$ 与原点：把 $O(0,0)$ 代入得 $0<5$，而 $O$ 在阴影之外，可见阴影在 $2y+x=5$ 的另一侧，即 $2y+x>5$（改写为 $5<2y+x$）。一个点就够，无须再算另两条。",
+          "textEn": "Test the origin against $2y+x=5$: $O(0,0)$ gives $0<5$, and $O$ lies outside the shaded region, so the shading is on the opposite side, namely $2y+x>5$ (rewritten $5<2y+x$). One point settles it without checking the other two lines."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿在图上用\"1° 右下方、2° y 是正数\"两条口诀判断方向，并写下 $y\\le 2x$、$y+x\\le 5$、$2y+x>5$ 后在 $5<2y+x$ 处打圈，与答案 C 一致。",
+          "textEn": "The manuscript judges each side on the figure with two rules of thumb (\"1° keep to the lower right, 2° $y$ is positive\") and records $y\\le 2x$, $y+x\\le 5$, $2y+x>5$, circling $5<2y+x$ — consistent with answer C."
+        }
+      ]
     }
   ],
   "2": [
@@ -4274,6 +4805,449 @@
           "textEn": "The manuscript computes all three key values: $g(-2)=-1$, $g(-1)=-3$, $g(2)=15$, and its boxed conclusion $-3\\le y<15$ agrees with this card. If the interval were the closed $[-2,2]$, the answer would be E; among the five options, B ($-1\\le g\\le15$) and D ($-3<g<15$) correspond to taking $x=-2$ as the lower bound and to treating the vertex as unattained respectively."
         }
       ]
+    },
+    {
+      "no": "9",
+      "date": "2025-05-14",
+      "page": 4,
+      "file": "2025-05-14-p04-9.webp",
+      "files": [
+        "2025-05-14-p04-9.webp"
+      ],
+      "nq": "notes/q/ch02/2025-05-14-p04-9.webp",
+      "topicZh": "选择题 · 由旧根构造新根的方程",
+      "topicEn": "MCQ · building a new equation from transformed roots",
+      "zh": "方程 $3x^{2}-x-4=0$ 的根为 $\\alpha$、$\\beta$，求以 $2\\alpha+3$、$2\\beta+3$ 为根的二次方程。",
+      "en": "The roots of the quadratic equation $3x^{2}-x-4=0$ are $\\alpha$ and $\\beta$. Form a quadratic equation with roots $(2\\alpha+3)$ and $(2\\beta+3)$.",
+      "opts": [
+        "$3x^{2}+20x+5=0$",
+        "$3x^{2}-20x+25=0$",
+        "$3x^{2}+20x+13=0$",
+        "$3x^{2}-20x+17=0$"
+      ],
+      "ans": "D",
+      "hint": "新根由一个线性变换 $X=2x+3$ 得到，所以只需算\"新根之和\"与\"新根之积\"，不必真去解旧方程。和用 $\\alpha+\\beta$，积展开后化成 $\\alpha+\\beta$ 与 $\\alpha\\beta$ 的组合。",
+      "hintEn": "The new roots come from the linear map $X=2x+3$, so you only need the sum and the product of the new roots — never solve the old equation. Use $\\alpha+\\beta$ for the sum, and expand the product into $\\alpha+\\beta$ and $\\alpha\\beta$.",
+      "sol": [
+        {
+          "label": "韦达定理",
+          "labelEn": "Vieta",
+          "text": "$\\alpha+\\beta=\\dfrac13$，$\\alpha\\beta=-\\dfrac43$。",
+          "textEn": "$\\alpha+\\beta=\\dfrac13$, $\\alpha\\beta=-\\dfrac43$."
+        },
+        {
+          "label": "新根之和",
+          "labelEn": "Sum of new roots",
+          "text": "$(2\\alpha+3)+(2\\beta+3)=2(\\alpha+\\beta)+6=\\dfrac23+6=\\dfrac{20}{3}$。",
+          "textEn": "$(2\\alpha+3)+(2\\beta+3)=2(\\alpha+\\beta)+6=\\dfrac23+6=\\dfrac{20}{3}$."
+        },
+        {
+          "label": "新根之积",
+          "labelEn": "Product of new roots",
+          "text": "$(2\\alpha+3)(2\\beta+3)=4\\alpha\\beta+6(\\alpha+\\beta)+9=-\\dfrac{16}{3}+2+9=\\dfrac{17}{3}$。",
+          "textEn": "$(2\\alpha+3)(2\\beta+3)=4\\alpha\\beta+6(\\alpha+\\beta)+9=-\\dfrac{16}{3}+2+9=\\dfrac{17}{3}$."
+        },
+        {
+          "label": "写方程",
+          "labelEn": "Write the equation",
+          "text": "$x^{2}-\\dfrac{20}{3}x+\\dfrac{17}{3}=0$，两边乘 $3$：$3x^{2}-20x+17=0$，选 D。",
+          "textEn": "$x^{2}-\\dfrac{20}{3}x+\\dfrac{17}{3}=0$; multiply by $3$: $3x^{2}-20x+17=0$, answer D."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "代换法：令 $X=2x+3$，则 $x=\\dfrac{X-3}{2}$，代回原方程得 $3\\left(\\dfrac{X-3}{2}\\right)^{2}-\\dfrac{X-3}{2}-4=0$，两边乘 $4$ 展开得 $3X^{2}-20X+17=0$，把 $X$ 换回 $x$ 即为所求。这条路不用韦达定理，但要多算一次平方。",
+          "textEn": "Substitution route: put $X=2x+3$, so $x=\\dfrac{X-3}{2}$; substituting into the original equation gives $3\\left(\\dfrac{X-3}{2}\\right)^{2}-\\dfrac{X-3}{2}-4=0$, and multiplying by $4$ and expanding yields $3X^{2}-20X+17=0$. Rename $X$ back to $x$. This avoids Vieta but costs an extra squaring."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "四个选项的 $x^{2}$ 系数都是 $3$，所以只需比对 $x$ 项与常数项；符号错在常数项上是本题最常见的失分点。",
+          "textEn": "All four options carry $x^{2}$ coefficient $3$, so only the $x$ coefficient and the constant matter; a sign slip in the constant is the usual way this question is lost."
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "date": "2025-05-14",
+      "page": 5,
+      "file": "2025-05-14-p05-10.webp",
+      "files": [
+        "2025-05-14-p05-10.webp"
+      ],
+      "nq": "notes/q/ch02/2025-05-14-p05-10.webp",
+      "topicZh": "选择题 · 由极大点与一点定二次函数",
+      "topicEn": "MCQ · a quadratic from its maximum point and one more point",
+      "zh": "求局部极大点为 $(-3,2)$ 且图像经过点 $(1,-6)$ 的二次函数。",
+      "en": "Find the quadratic function which has local maximum point $(-3,2)$ and passes through the point $(1,-6)$.",
+      "opts": [
+        "$y=-2x^{2}+12x-16$",
+        "$y=-2x^{2}-12x-16$",
+        "$y=-\\dfrac12x^{2}+3x-\\dfrac52$",
+        "$y=-\\dfrac12x^{2}-3x-\\dfrac52$"
+      ],
+      "ans": "D",
+      "hint": "有\"极大点\"就直接用顶点式 $y=a(x-h)^{2}+k$，其中 $(h,k)=(-3,2)$；再把 $(1,-6)$ 代进去求 $a$。注意 $h=-3$ 时括号里是 $(x+3)$，符号最容易错。",
+      "hintEn": "With a given maximum point, start from vertex form $y=a(x-h)^{2}+k$ using $(h,k)=(-3,2)$, then substitute $(1,-6)$ to find $a$. Watch the sign: $h=-3$ makes the bracket $(x+3)$.",
+      "sol": [
+        {
+          "label": "顶点式",
+          "labelEn": "Vertex form",
+          "text": "$y=a(x+3)^{2}+2$。",
+          "textEn": "$y=a(x+3)^{2}+2$."
+        },
+        {
+          "label": "求 a",
+          "labelEn": "Find $a$",
+          "text": "代入 $(1,-6)$：$-6=a(1+3)^{2}+2=16a+2$，故 $a=-\\dfrac12$。",
+          "textEn": "Substituting $(1,-6)$: $-6=a(1+3)^{2}+2=16a+2$, so $a=-\\dfrac12$."
+        },
+        {
+          "label": "展开",
+          "labelEn": "Expand",
+          "text": "$y=-\\dfrac12(x+3)^{2}+2=-\\dfrac12\\left(x^{2}+6x+9\\right)+2=-\\dfrac12x^{2}-3x-\\dfrac52$，选 D。",
+          "textEn": "$y=-\\dfrac12(x+3)^{2}+2=-\\dfrac12\\left(x^{2}+6x+9\\right)+2=-\\dfrac12x^{2}-3x-\\dfrac52$, answer D."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "逐项排除更快：四个选项的开口都朝下（$a<0$），顶点横坐标 $x=-\\dfrac{b}{2a}$。A、B 的顶点横坐标为 $\\pm3$；A 的 $a=-2$，顶点是 $(3,2)$，方向不对；B 是 $(-3,-2)$，值是错的。C、D 的顶点横坐标都是 $-3$，再代 $x=-3$ 看纵坐标：C 得 $-\\dfrac12\\cdot9-9-\\dfrac52=-14$（不是 $2$），D 得 $-\\dfrac92+9-\\dfrac52=2$，故选 D。",
+          "textEn": "Eliminating options is quicker. All four open downwards ($a<0$) with vertex at $x=-\\dfrac{b}{2a}$. For A and B the vertex sits at $x=\\pm3$; A has $a=-2$ and vertex $(3,2)$, the wrong side, while B gives $(-3,-2)$, the wrong height. Both C and D have vertex at $x=-3$; substituting $x=-3$: C gives $-\\dfrac12\\cdot9-9-\\dfrac52=-14\\ne2$, D gives $-\\dfrac92+9-\\dfrac52=2$. Hence D."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "题目说的是\"局部极大点\"，所以开口必须向下、$a<0$：这条件先砍掉一半选项。原稿用顶点式与配方两路互验，结论都是 $(-3,2)$。",
+          "textEn": "The question says \"local maximum point\", so the parabola must open downwards with $a<0$ — that alone removes half the options. The manuscript checks the vertex both by the $\\dfrac{-b}{2a}$ formula and by completing the square, reaching $(-3,2)$ either way."
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "date": "2025-05-14",
+      "page": 5,
+      "file": "2025-05-14-p05-11.webp",
+      "files": [
+        "2025-05-14-p05-11.webp"
+      ],
+      "nq": "notes/q/ch02/2025-05-14-p05-11.webp",
+      "topicZh": "选择题 · 直线与抛物线相切",
+      "topicEn": "MCQ · tangency of a line to a parabola",
+      "zh": "若直线 $y=m(x-1)$ 与曲线 $y=x^{2}-5x+n$ 相切，求 $m$ 与 $n$ 之间的关系式。",
+      "en": "If the straight line $y=m(x-1)$ touches the curve $y=x^{2}-5x+n$, find the relationship between $m$ and $n$.",
+      "opts": [
+        "$m^{2}-14m-4n+25=0$",
+        "$m^{2}+6m-4n+25=0$",
+        "$m^{2}-6m-4n+25=0$",
+        "$m^{2}-4m-4n+25=0$"
+      ],
+      "ans": "B",
+      "hint": "\"相切\"对抛物线就是联立后得到的一元二次方程有重根，即 $\\Delta=0$。把直线代入曲线，整理成 $x$ 的二次式，再让判别式为零，$m$、$n$ 的关系就出来了。",
+      "hintEn": "For a parabola, \"touches\" means the quadratic obtained after eliminating $y$ has a double root, i.e. $\\Delta=0$. Substitute the line into the curve, collect in $x$, and set the discriminant to zero.",
+      "sol": [
+        {
+          "label": "联立",
+          "labelEn": "Eliminate $y$",
+          "text": "$m(x-1)=x^{2}-5x+n\\Rightarrow x^{2}-(5+m)x+(n+m)=0$。",
+          "textEn": "$m(x-1)=x^{2}-5x+n\\Rightarrow x^{2}-(5+m)x+(n+m)=0$."
+        },
+        {
+          "label": "重根",
+          "labelEn": "Double root",
+          "text": "$\\Delta=(5+m)^{2}-4(n+m)=0$，即 $25+10m+m^{2}-4n-4m=0$，整理得 $m^{2}+6m-4n+25=0$，选 B。",
+          "textEn": "$\\Delta=(5+m)^{2}-4(n+m)=0$, i.e. $25+10m+m^{2}-4n-4m=0$, which simplifies to $m^{2}+6m-4n+25=0$, answer B."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "直线过定点 $(1,0)$：切点处的切线必过 $(1,0)$，设切点 $(t,\\,t^{2}-5t+n)$。切线斜率 $2t-5$ 等于它与 $(1,0)$ 连线斜率 $\\dfrac{t^{2}-5t+n}{t-1}$，交叉相乘整理同样得 $m=2t-5$ 与 $m^{2}+6m-4n+25=0$。此法直接给出切点横坐标 $t=\\dfrac{m+5}{2}$，适合需要切点坐标的场合。",
+          "textEn": "The line passes through the fixed point $(1,0)$. A tangent through it touches at $(t,\\,t^{2}-5t+n)$, so the tangent gradient $2t-5$ equals $\\dfrac{t^{2}-5t+n}{t-1}$; cross-multiplying reproduces both $m=2t-5$ and $m^{2}+6m-4n+25=0$. This route also hands you the point of contact, $t=\\dfrac{m+5}{2}$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "四个选项只差在一次项的符号与系数：$+6m$、$-6m$、$-14m$、$-4m$。展开 $(5+m)^{2}$ 时把 $10m$ 与 $-4m$ 合并成 $6m$ 是关键一步，算错就会落到 $-14m$。",
+          "textEn": "The options differ only in the $m$ term: $+6m$, $-6m$, $-14m$, $-4m$. When expanding $(5+m)^{2}$, combining $10m$ with $-4m$ to get $6m$ is the decisive step; miss it and you land on $-14m$."
+        }
+      ]
+    },
+    {
+      "no": "1",
+      "date": "2025-05-14",
+      "page": 6,
+      "file": "2025-05-14-p06-1.webp",
+      "files": [
+        "2025-05-14-p06-1.webp"
+      ],
+      "nq": "notes/q/ch02/2025-05-14-p06-1.webp",
+      "topicZh": "试卷二 · 直线与抛物线交点、根的差",
+      "topicEn": "Paper 2 · line-meets-parabola and a given difference of roots",
+      "zh": "(a) 求直线 $2x+3y=2$ 与曲线 $y=x^{2}-3x-8$ 的交点坐标。(b) 若方程 $x^{2}+px+6=0$ 的一根比另一根大 $5$，求 $p$ 的正值。",
+      "en": "(a) Find the coordinates of the intersection point of the straight line $2x+3y=2$ and the curve $y=x^{2}-3x-8$. (b) If one root of the equation $x^{2}+px+6=0$ is $5$ more than the other root, determine the positive value of $p$.",
+      "hint": "(a) 把 $y=\\dfrac{2-2x}{3}$ 代进抛物线，整理成 $x$ 的二次方程再分解；得到两个 $x$ 后必须回代求 $y$，答案要写成坐标对。(b) 设两根为 $r$ 与 $r+5$，用乘积 $r(r+5)=6$ 定 $r$，再用和求 $p$。",
+      "hintEn": "For (a) substitute $y=\\dfrac{2-2x}{3}$ into the parabola, collect into a quadratic in $x$ and factor; then feed each $x$ back for $y$ — the answer must be coordinate pairs. For (b) let the roots be $r$ and $r+5$, use the product $r(r+5)=6$ to pin down $r$, then use the sum to get $p$.",
+      "sol": [
+        {
+          "label": "(a)",
+          "labelEn": "(a)",
+          "text": "由 $2x+3y=2$ 得 $y=\\dfrac{2-2x}{3}$。代入 $y=x^{2}-3x-8$：$2-2x=3x^{2}-9x-24$，即 $3x^{2}-7x-26=0$，分解为 $(3x-13)(x+2)=0$，故 $x=\\dfrac{13}{3}$ 或 $x=-2$。$x=\\dfrac{13}{3}$ 时 $y=-\\dfrac{20}{9}$；$x=-2$ 时 $y=2$。交点为 $\\left(\\dfrac{13}{3},-\\dfrac{20}{9}\\right)$ 与 $(-2,2)$。",
+          "textEn": "From $2x+3y=2$, $y=\\dfrac{2-2x}{3}$. Substituting into $y=x^{2}-3x-8$: $2-2x=3x^{2}-9x-24$, i.e. $3x^{2}-7x-26=0$, which factors as $(3x-13)(x+2)=0$, so $x=\\dfrac{13}{3}$ or $x=-2$. At $x=\\dfrac{13}{3}$, $y=-\\dfrac{20}{9}$; at $x=-2$, $y=2$. The intersections are $\\left(\\dfrac{13}{3},-\\dfrac{20}{9}\\right)$ and $(-2,2)$."
+        },
+        {
+          "label": "(b)",
+          "labelEn": "(b)",
+          "text": "设两根为 $r$、$r+5$。积 $r(r+5)=6$ 得 $r^{2}+5r-6=0$，$r=1$ 或 $r=-6$；和 $2r+5=-p$。$r=1$ 时 $p=-7$，$r=-6$ 时 $p=7$。题目要正值，故 $p=7$。",
+          "textEn": "Let the roots be $r$ and $r+5$. The product gives $r(r+5)=6$, i.e. $r^{2}+5r-6=0$, so $r=1$ or $r=-6$; the sum gives $2r+5=-p$. For $r=1$, $p=-7$; for $r=-6$, $p=7$. The positive value is $p=7$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(b) 用根差公式：两实根之差为 $\\dfrac{\\sqrt{\\Delta}}{|a|}=\\sqrt{p^{2}-24}=5$，平方得 $p^{2}=49$，$p=\\pm7$，取正值得 $p=7$。比设 $r$ 更快，也不必考虑哪个根较大。",
+          "textEn": "For (b), use the root-difference formula: the two real roots differ by $\\dfrac{\\sqrt{\\Delta}}{|a|}=\\sqrt{p^{2}-24}=5$, so $p^{2}=49$, $p=\\pm7$, and the positive value is $p=7$. Faster than introducing $r$, and it never matters which root is larger."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "(a) 的第二个交点原稿写作 $(-2,-2)$，按 $2x+3y=2$ 与 $y=x^{2}-3x-8$ 复核应为 $(-2,2)$：$2(-2)+3(2)=2$ ✓、$4+6-8=2$ ✓，本站按正确值呈现。",
+          "textEn": "The manuscript records the second intersection as $(-2,-2)$; checking against $2x+3y=2$ and $y=x^{2}-3x-8$ gives $(-2,2)$ instead: $2(-2)+3(2)=2$ ✓ and $4+6-8=2$ ✓. This site presents the corrected point."
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "date": "2025-05-14",
+      "page": 6,
+      "file": "2025-05-14-p06-2.webp",
+      "files": [
+        "2025-05-14-p06-2.webp"
+      ],
+      "nq": "notes/q/ch02/2025-05-14-p06-2.webp",
+      "topicZh": "试卷二 · 反求根与原方程、解三次方程",
+      "topicEn": "Paper 2 · recovering an equation, and solving a cubic",
+      "zh": "(a) 已知方程 $x^{2}+16x-52=0$ 的根为 $\\alpha+3\\beta$ 与 $3\\alpha+\\beta$，求以 $\\alpha$、$\\beta$ 为根的二次方程。(b) 解方程 $3x^{3}-11x^{2}+18x-8=0$。",
+      "en": "(a) Given that the roots of the equation $x^{2}+16x-52=0$ are $\\alpha+3\\beta$ and $3\\alpha+\\beta$, find a quadratic equation with roots $\\alpha$ and $\\beta$. (b) Solve the equation $3x^{3}-11x^{2}+18x-8=0$.",
+      "hint": "(a) 注意方向：已知的是\"两新根之和与积\"，要倒回去求 $\\alpha$、$\\beta$。先用和 $4(\\alpha+\\beta)$ 得 $\\alpha+\\beta$，再把积 $3(\\alpha^{2}+\\beta^{2})+10\\alpha\\beta$ 化成 $\\alpha\\beta$ 的一次式。(b) 三次方程先试有理根 $\\pm1,\\pm2,\\pm4,\\pm8$ 除以 $1,3$；找到一根后做综合除法，剩下的二次式若判别式为负就说明只有这一个实根。",
+      "hintEn": "For (a) the direction is reversed: you are given the sum and product of the two new roots and must recover $\\alpha$, $\\beta$. Use the sum $4(\\alpha+\\beta)$ to get $\\alpha+\\beta$, then rewrite the product $3(\\alpha^{2}+\\beta^{2})+10\\alpha\\beta$ in terms of $\\alpha\\beta$. For (b), test the rational candidates $\\pm1,\\pm2,\\pm4,\\pm8$ over $1,3$; once a root is found, use synthetic division — if the leftover quadratic has negative discriminant, that root is the only real one.",
+      "sol": [
+        {
+          "label": "(a) 和",
+          "labelEn": "(a) Sum",
+          "text": "$(\\alpha+3\\beta)+(3\\alpha+\\beta)=4(\\alpha+\\beta)=-16$，故 $\\alpha+\\beta=-4$。",
+          "textEn": "$(\\alpha+3\\beta)+(3\\alpha+\\beta)=4(\\alpha+\\beta)=-16$, so $\\alpha+\\beta=-4$."
+        },
+        {
+          "label": "(a) 积",
+          "labelEn": "(a) Product",
+          "text": "$(\\alpha+3\\beta)(3\\alpha+\\beta)=3\\alpha^{2}+10\\alpha\\beta+3\\beta^{2}=3\\left[(\\alpha+\\beta)^{2}-2\\alpha\\beta\\right]+10\\alpha\\beta=3(16-2\\alpha\\beta)+10\\alpha\\beta=48+4\\alpha\\beta=-52$，故 $\\alpha\\beta=-25$。",
+          "textEn": "$(\\alpha+3\\beta)(3\\alpha+\\beta)=3\\alpha^{2}+10\\alpha\\beta+3\\beta^{2}=3\\left[(\\alpha+\\beta)^{2}-2\\alpha\\beta\\right]+10\\alpha\\beta=3(16-2\\alpha\\beta)+10\\alpha\\beta=48+4\\alpha\\beta=-52$, so $\\alpha\\beta=-25$."
+        },
+        {
+          "label": "(a) 方程",
+          "labelEn": "(a) The equation",
+          "text": "$x^{2}-(\\alpha+\\beta)x+\\alpha\\beta=0$，即 $x^{2}+4x-25=0$。",
+          "textEn": "$x^{2}-(\\alpha+\\beta)x+\\alpha\\beta=0$, i.e. $x^{2}+4x-25=0$."
+        },
+        {
+          "label": "(b) 试根",
+          "labelEn": "(b) Find one root",
+          "text": "试 $x=\\dfrac23$：$3\\cdot\\dfrac{8}{27}-11\\cdot\\dfrac49+18\\cdot\\dfrac23-8=\\dfrac89-\\dfrac{44}{9}+12-8=0$，故 $3x-2$ 是因式。",
+          "textEn": "Try $x=\\dfrac23$: $3\\cdot\\dfrac{8}{27}-11\\cdot\\dfrac49+18\\cdot\\dfrac23-8=\\dfrac89-\\dfrac{44}{9}+12-8=0$, so $3x-2$ is a factor."
+        },
+        {
+          "label": "(b) 分解",
+          "labelEn": "(b) Factorise",
+          "text": "$3x^{3}-11x^{2}+18x-8=(3x-2)\\left(x^{2}-3x+4\\right)$。$x^{2}-3x+4$ 的判别式 $9-16=-7<0$，没有实根。故方程的实数解只有 $x=\\dfrac23$。",
+          "textEn": "$3x^{3}-11x^{2}+18x-8=(3x-2)\\left(x^{2}-3x+4\\right)$. The quadratic has discriminant $9-16=-7<0$, so it has no real roots. The only real solution is $x=\\dfrac23$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(a) 也可先算 $\\alpha-\\beta$：由 $(\\alpha+3\\beta)-(3\\alpha+\\beta)=2(\\beta-\\alpha)$ 与两根之差 $\\sqrt{16^{2}+4\\cdot52}=\\sqrt{464}=4\\sqrt{29}$ 得 $\\beta-\\alpha=\\pm2\\sqrt{29}$，与 $\\alpha+\\beta=-4$ 联立解出 $\\alpha$、$\\beta$ 再求积。数值较繁，只宜作验算。(b) 也可以用待定系数：设 $(3x-2)(x^{2}+bx+c)$ 展开比对 $x^{2}$ 与常数项，直接读出 $c=4$、$b=-3$。",
+          "textEn": "For (a) you may instead work through $\\alpha-\\beta$: subtracting gives $2(\\beta-\\alpha)$ while the root difference of the given equation is $\\sqrt{16^{2}+4\\cdot52}=4\\sqrt{29}$, so $\\beta-\\alpha=\\pm2\\sqrt{29}$; combine with $\\alpha+\\beta=-4$ and take the product. The numbers are messy, so this is best kept as a check. For (b), undetermined coefficients also work: expand $(3x-2)(x^{2}+bx+c)$ and read off $c=4$, $b=-3$ from the constant and $x^{2}$ terms."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "(a) 最容易犯的错是把 $x^{2}+16x-52=0$ 当成\"要求解的方程\"直接求根——那两根是 $\\alpha+3\\beta$ 与 $3\\alpha+\\beta$，题目要的是以 $\\alpha$、$\\beta$ 为根的方程。",
+          "textEn": "The usual trap in (a) is to solve $x^{2}+16x-52=0$ outright — those roots are $\\alpha+3\\beta$ and $3\\alpha+\\beta$, whereas the question wants the equation whose roots are $\\alpha$ and $\\beta$."
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "date": "2025-05-14",
+      "page": 6,
+      "file": "2025-05-14-p06-5.webp",
+      "files": [
+        "2025-05-14-p06-5.webp"
+      ],
+      "nq": "notes/q/ch02/2025-05-14-p06-5.webp",
+      "figs": [
+        {
+          "src": "notes/q/ch02/2025-05-14-p06-5.svg",
+          "alt": "抛物线 y=-2x^2+x-1，开口向下，顶点 (1/4,-7/8)，y 截距 (0,-1)，与 x 轴无交点",
+          "caption": "$k=\\dfrac23$ 时 $y=-2x^{2}+x-1$ 的图像：极大点 $\\left(\\dfrac14,-\\dfrac78\\right)$，$y$ 截距 $(0,-1)$，与 $x$ 轴不相交",
+          "captionEn": "Graph of $y=-2x^{2}+x-1$ with $k=\\dfrac23$: local maximum $\\left(\\dfrac14,-\\dfrac78\\right)$, $y$-intercept $(0,-1)$, no $x$-intercepts"
+        }
+      ],
+      "topicZh": "试卷二 · 配方定参数、作图像、判别式求整数界",
+      "topicEn": "Paper 2 · completing the square, sketching, and the discriminant",
+      "zh": "(a) 二次函数 $y=-2x^{2}+x+1-3k$ 的局部极大值为 $-\\dfrac78$，其中 $k$ 为常数。(i) 用配方法求 $k$ 的值；(ii) 由此画出该二次函数的图像，清楚标出局部极大点与 $y$ 截距。(b) 二次方程 $x^{2}-m=3(2x+1)$ 有两个不同的实根，求 $m$ 的最小整数值。",
+      "en": "(a) The local maximum value of the quadratic function $y=-2x^{2}+x+1-3k$ is $-\\dfrac78$, where $k$ is a constant. (i) By completing the square, find the value of $k$. (ii) Hence, sketch the graph of the quadratic function, clearly showing the local maximum point and the $y$-intercept. (b) The quadratic equation $x^{2}-m=3(2x+1)$ has two different real roots. Find the minimum integer value of $m$.",
+      "hint": "(a)(i) 配方后 $y=-2\\left(x-\\dfrac14\\right)^{2}+\\dfrac98-3k$，方括号外的常数就是极大值，令它等于 $-\\dfrac78$ 即得 $k$。(ii) 定顶点、定 $y$ 截距、看有没有 $x$ 截距，再画。(b) 先把方程整理成标准形式，再写 $\\Delta>0$；注意\"两个不同实根\"不能包含重根。",
+      "hintEn": "For (a)(i), completing the square gives $y=-2\\left(x-\\dfrac14\\right)^{2}+\\dfrac98-3k$; the constant outside the square is the maximum, so set it equal to $-\\dfrac78$. For (ii) fix the vertex, the $y$-intercept and whether $x$-intercepts exist, then sketch. For (b) put the equation in standard form and write $\\Delta>0$ — \"two different real roots\" excludes a repeated root.",
+      "sol": [
+        {
+          "label": "(a)(i) 配方",
+          "labelEn": "(a)(i) Complete the square",
+          "text": "$y=-2\\left(x^{2}-\\dfrac{x}{2}\\right)+1-3k=-2\\left(x-\\dfrac14\\right)^{2}+\\dfrac18+1-3k=-2\\left(x-\\dfrac14\\right)^{2}+\\dfrac98-3k$。",
+          "textEn": "$y=-2\\left(x^{2}-\\dfrac{x}{2}\\right)+1-3k=-2\\left(x-\\dfrac14\\right)^{2}+\\dfrac18+1-3k=-2\\left(x-\\dfrac14\\right)^{2}+\\dfrac98-3k$."
+        },
+        {
+          "label": "(a)(i) 求 k",
+          "labelEn": "(a)(i) Find $k$",
+          "text": "极大值 $=\\dfrac98-3k=-\\dfrac78$，故 $3k=2$，$k=\\dfrac23$。",
+          "textEn": "The maximum equals $\\dfrac98-3k=-\\dfrac78$, so $3k=2$ and $k=\\dfrac23$."
+        },
+        {
+          "label": "(a)(ii) 作图",
+          "labelEn": "(a)(ii) Sketch",
+          "text": "$k=\\dfrac23$ 时 $y=-2x^{2}+x-1$。顶点（极大点）$\\left(\\dfrac14,-\\dfrac78\\right)$；$x=0$ 得 $y=-1$，故 $y$ 截距为 $(0,-1)$。因为 $\\Delta=1-8=-7<0$，图像与 $x$ 轴不相交；开口向下，关于 $x=\\dfrac14$ 对称，画出的抛物线整个落在 $x$ 轴下方。",
+          "textEn": "With $k=\\dfrac23$, $y=-2x^{2}+x-1$. The vertex (the maximum) is $\\left(\\dfrac14,-\\dfrac78\\right)$; at $x=0$, $y=-1$, so the $y$-intercept is $(0,-1)$. Since $\\Delta=1-8=-7<0$ the curve misses the $x$-axis entirely; it opens downwards, is symmetric about $x=\\dfrac14$, and lies wholly below the $x$-axis."
+        },
+        {
+          "label": "(b) 判别式",
+          "labelEn": "(b) Discriminant",
+          "text": "$x^{2}-m=6x+3\\Rightarrow x^{2}-6x-(m+3)=0$。$\\Delta=36+4(m+3)=48+4m>0\\Rightarrow m>-12$。故 $m$ 的最小整数为 $-11$。",
+          "textEn": "$x^{2}-m=6x+3\\Rightarrow x^{2}-6x-(m+3)=0$. Then $\\Delta=36+4(m+3)=48+4m>0\\Rightarrow m>-12$, so the minimum integer is $-11$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(b) 也可用顶点：$y=x^{2}-6x-(m+3)=(x-3)^{2}-(m+12)$，开口向上，最小值 $-(m+12)$。要两个不同实根，最小值必须为负：$-(m+12)<0\\Rightarrow m>-12$。这与判别式法完全等价，但一步看出\"图像最低点压到 $x$ 轴以下\"的几何含义。(a)(i) 也可用 $\\dfrac{4ac-b^{2}}{4a}$：$a=-2$、$b=1$、$c=1-3k$，最大值 $=\\dfrac{4(-2)(1-3k)-1}{-8}=\\dfrac{24k-9}{8}$，令其等于 $-\\dfrac78$ 得 $k=\\dfrac23$。",
+          "textEn": "For (b) use the vertex instead: $y=x^{2}-6x-(m+3)=(x-3)^{2}-(m+12)$, opening upwards with minimum $-(m+12)$. Two distinct real roots requires that minimum to be negative: $-(m+12)<0\\Rightarrow m>-12$. Equivalent to the discriminant route, but it shows the geometry — the lowest point must dip below the $x$-axis. For (a)(i), $\\dfrac{4ac-b^{2}}{4a}$ with $a=-2$, $b=1$, $c=1-3k$ gives a maximum of $\\dfrac{24k-9}{8}$; setting this to $-\\dfrac78$ yields $k=\\dfrac23$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "(a)(ii) 要求\"画图\"，本站按 $\\left(\\dfrac14,-\\dfrac78\\right)$、$(0,-1)$ 与\"无 $x$ 截距\"三个特征给出 SVG 草图；原稿在这个位置只勾了一条带顶点与对称轴的抛物线，并在旁写了 $x=\\dfrac14$、$k=\\dfrac23$。",
+          "textEn": "Part (a)(ii) asks for a sketch; this site supplies an SVG built from the three features — $\\left(\\dfrac14,-\\dfrac78\\right)$, $(0,-1)$ and the absence of $x$-intercepts. The manuscript draws a parabola at that spot with its vertex and axis marked, annotating $x=\\dfrac14$ and $k=\\dfrac23$."
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "date": "2025-05-14",
+      "page": 7,
+      "file": "2025-05-14-p07-6.webp",
+      "files": [
+        "2025-05-14-p07-6.webp"
+      ],
+      "nq": "notes/q/ch02/2025-05-14-p07-6.webp",
+      "topicZh": "试卷二 · 由图像定系数、三角形面积定顶点",
+      "topicEn": "Paper 2 · coefficients from a graph, and a vertex from an area",
+      "zh": "(a) Fig. 4 是 $y=a(x-5)^{2}+k$ 的图像，$y=-3$ 是该曲线的局部极小值。(i) 求 $k$、$m$、$a$ 的值；(ii) 由此求点 $N$ 的坐标。(b) 已知两点 $P(5,-4)$、$Q(-3,2)$，点 $R$ 在 $x$ 轴上。若 $\\triangle PQR$ 的面积为 $22$ 个平方单位，求点 $R$ 所有可能的坐标。",
+      "en": "(a) Fig. 4 shows the graph of $y=a(x-5)^{2}+k$, where $y=-3$ is the local minimum value of the curve. (i) Find the values of $k$, $m$ and $a$. (ii) Hence, find the coordinates of point $N$. (b) Given the coordinates of two points are $P(5,-4)$ and $Q(-3,2)$, and point $R$ lies on the $x$-axis. If the area of $\\triangle PQR$ is $22$ square units, find all possible coordinates of point $R$.",
+      "hint": "(a)(i) 图上 $y=-3$ 是最低水平切线，故 $k=-3$；图像关于 $x=5$ 对称，右截距为 $8$，左截距 $m$ 就由对称性定出；再把顶点代入求 $a$。(ii) $N$ 在 $y$ 轴上，令 $x=0$。(b) $R$ 在 $x$ 轴上，设 $R(r,0)$，用坐标面积公式，一次方程化成绝对值等式，会有两解。",
+      "hintEn": "In (a)(i) the line $y=-3$ is the lowest tangent, so $k=-3$; the graph is symmetric about $x=5$, and with the right intercept at $8$ the left intercept $m$ is forced. Then use the vertex to get $a$. For (ii), $N$ is on the $y$-axis, so set $x=0$. In (b) put $R(r,0)$ on the $x$-axis and use the coordinate area formula; the modulus produces two solutions.",
+      "sol": [
+        {
+          "label": "(a)(i) k",
+          "labelEn": "(a)(i) $k$",
+          "text": "局部极小值就是顶点纵坐标，故 $k=-3$。",
+          "textEn": "The local minimum is the $y$-coordinate of the vertex, so $k=-3$."
+        },
+        {
+          "label": "(a)(i) m",
+          "labelEn": "(a)(i) $m$",
+          "text": "抛物线关于 $x=5$ 对称，两 $x$ 截距的中点为 $5$：$\\dfrac{m+8}{2}=5\\Rightarrow m=2$。",
+          "textEn": "The parabola is symmetric about $x=5$, so the midpoint of the two $x$-intercepts is $5$: $\\dfrac{m+8}{2}=5\\Rightarrow m=2$."
+        },
+        {
+          "label": "(a)(i) a",
+          "labelEn": "(a)(i) $a$",
+          "text": "把 $(2,0)$ 代入 $y=a(x-5)^{2}-3$：$0=9a-3\\Rightarrow a=\\dfrac13$。",
+          "textEn": "Substituting $(2,0)$ into $y=a(x-5)^{2}-3$: $0=9a-3\\Rightarrow a=\\dfrac13$."
+        },
+        {
+          "label": "(a)(ii) N",
+          "labelEn": "(a)(ii) $N$",
+          "text": "$N$ 在 $y$ 轴上：$y=\\dfrac13(0-5)^{2}-3=\\dfrac{25}{3}-3=\\dfrac{16}{3}$，故 $N\\left(0,\\dfrac{16}{3}\\right)$。",
+          "textEn": "$N$ is on the $y$-axis: $y=\\dfrac13(0-5)^{2}-3=\\dfrac{25}{3}-3=\\dfrac{16}{3}$, so $N\\left(0,\\dfrac{16}{3}\\right)$."
+        },
+        {
+          "label": "(b) 面积",
+          "labelEn": "(b) Area",
+          "text": "设 $R(r,0)$。$2S=\\left|x_P(y_Q-y_R)+x_Q(y_R-y_P)+x_R(y_P-y_Q)\\right|=\\left|5(2-0)+(-3)(0+4)+r(-4-2)\\right|=\\left|-2-6r\\right|$。由 $S=22$ 得 $\\left|-2-6r\\right|=44$，$r=7$ 或 $r=-\\dfrac{23}{3}$。故 $R(7,0)$ 或 $R\\left(-\\dfrac{23}{3},0\\right)$。",
+          "textEn": "Let $R(r,0)$. Then $2S=\\left|x_P(y_Q-y_R)+x_Q(y_R-y_P)+x_R(y_P-y_Q)\\right|=\\left|5(2-0)+(-3)(0+4)+r(-4-2)\\right|=\\left|-2-6r\\right|$. With $S=22$ we get $\\left|-2-6r\\right|=44$, so $r=7$ or $r=-\\dfrac{23}{3}$. Hence $R(7,0)$ or $R\\left(-\\dfrac{23}{3},0\\right)$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "(b) 换个看法：以 $R$ 到直线 $PQ$ 的距离为高。$PQ$ 的方程由两点式得 $4x+6y+4=0$，即 $2x+3y+2=0$，$|PQ|=\\sqrt{8^{2}+6^{2}}=10$。面积 $=\\dfrac12\\cdot10\\cdot d=22\\Rightarrow d=\\dfrac{22}{5}$，而 $d=\\dfrac{|2r+3(0)+2|}{\\sqrt{13}}=\\dfrac{|2r+2|}{\\sqrt{13}}$，于是 $\\left|2r+2\\right|=\\dfrac{22\\sqrt{13}}{5}$——这条算式含根号，反而不如直接算行列式干净，列出只为说明两种建模等价。",
+          "textEn": "For (b), view $R$'s distance to line $PQ$ as the height. Two-point form gives $PQ$: $4x+6y+4=0$, i.e. $2x+3y+2=0$, with $|PQ|=\\sqrt{8^{2}+6^{2}}=10$. Then $\\dfrac12\\cdot10\\cdot d=22$ gives $d=\\dfrac{22}{5}$, while $d=\\dfrac{|2r+3(0)+2|}{\\sqrt{13}}=\\dfrac{|2r+2|}{\\sqrt{13}}$, so $\\left|2r+2\\right|=\\dfrac{22\\sqrt{13}}{5}$ — messier than the determinant, shown only to confirm the two models agree."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "Fig. 4 上 $x$ 轴的左截距印作 $m$，右截距印作 $8$，$(2,0)$ 是老师手写补上的——即 $m=2$，与对称性算出的结果一致。$N$ 标在 $y$ 轴正半轴上。",
+          "textEn": "In Fig. 4 the left $x$-intercept is printed as $m$ and the right as $8$; $(2,0)$ is added by hand, i.e. $m=2$, matching the symmetry argument. $N$ is marked on the positive $y$-axis."
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "date": "2025-05-14",
+      "page": 7,
+      "file": "2025-05-14-p07-7.webp",
+      "files": [
+        "2025-05-14-p07-7.webp"
+      ],
+      "nq": "notes/q/ch02/2025-05-14-p07-7.webp",
+      "topicZh": "试卷二 · 四因子乘积方程（换元）",
+      "topicEn": "Paper 2 · a product of four linear factors (substitution)",
+      "zh": "解方程 $(2x-1)(2x-3)(2x-5)(2x-7)+15=0$。",
+      "en": "Solve the equation $(2x-1)(2x-3)(2x-5)(2x-7)+15=0$.",
+      "hint": "四个因子是等差数列，首尾配对：$(2x-1)(2x-7)$ 与 $(2x-3)(2x-5)$ 展开后都含 $4x^{2}-16x$。令 $u=2x-4$（中间值）可让两对变成 $u^{2}-9$ 与 $u^{2}-1$，方程立刻降成 $u$ 的二次式。",
+      "hintEn": "The four factors form an arithmetic progression, so pair the extremes: $(2x-1)(2x-7)$ and $(2x-3)(2x-5)$ both contain $4x^{2}-16x$. Putting $u=2x-4$ (the middle value) turns the pairs into $u^{2}-9$ and $u^{2}-1$, collapsing the equation to a quadratic in $u$.",
+      "sol": [
+        {
+          "label": "换元",
+          "labelEn": "Substitute",
+          "text": "令 $u=2x-4$，则四因子依次为 $u+3$、$u+1$、$u-1$、$u-3$，乘积 $=(u^{2}-9)(u^{2}-1)$。",
+          "textEn": "Put $u=2x-4$; the four factors become $u+3$, $u+1$, $u-1$, $u-3$, whose product is $(u^{2}-9)(u^{2}-1)$."
+        },
+        {
+          "label": "展开",
+          "labelEn": "Expand",
+          "text": "$(u^{2}-9)(u^{2}-1)+15=u^{4}-10u^{2}+9+15=u^{4}-10u^{2}+24=0$。",
+          "textEn": "$(u^{2}-9)(u^{2}-1)+15=u^{4}-10u^{2}+9+15=u^{4}-10u^{2}+24=0$."
+        },
+        {
+          "label": "解 u",
+          "labelEn": "Solve for $u$",
+          "text": "$(u^{2}-4)(u^{2}-6)=0$，故 $u=\\pm2$ 或 $u=\\pm\\sqrt6$。",
+          "textEn": "$(u^{2}-4)(u^{2}-6)=0$, so $u=\\pm2$ or $u=\\pm\\sqrt6$."
+        },
+        {
+          "label": "回代",
+          "labelEn": "Back-substitute",
+          "text": "$u=2x-4$：$2x-4=2\\Rightarrow x=3$；$2x-4=-2\\Rightarrow x=1$；$2x-4=\\pm\\sqrt6\\Rightarrow x=\\dfrac{4\\pm\\sqrt6}{2}$。故 $x=1,\\ 3,\\ \\dfrac{4+\\sqrt6}{2},\\ \\dfrac{4-\\sqrt6}{2}$。",
+          "textEn": "From $u=2x-4$: $2x-4=2\\Rightarrow x=3$; $2x-4=-2\\Rightarrow x=1$; $2x-4=\\pm\\sqrt6\\Rightarrow x=\\dfrac{4\\pm\\sqrt6}{2}$. Hence $x=1,\\ 3,\\ \\dfrac{4+\\sqrt6}{2},\\ \\dfrac{4-\\sqrt6}{2}$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "换元 $v=4x^{2}-16x$（两对展开后的公共部分）：$(v+7)(v+15)+15=0$，即 $v^{2}+22v+120=0$，$(v+10)(v+12)=0$。$v=-10$：$4x^{2}-16x+10=0$，$2x^{2}-8x+5=0$，$x=\\dfrac{4\\pm\\sqrt6}{2}$；$v=-12$：$4x^{2}-16x+12=0$，$x^{2}-4x+3=0$，$x=1$ 或 $3$。两法结果一致，这一路不必先猜「中间值」。",
+          "textEn": "Put $v=4x^{2}-16x$, the common part of the two expanded pairs: $(v+7)(v+15)+15=0$, i.e. $v^{2}+22v+120=0$, so $(v+10)(v+12)=0$. For $v=-10$: $4x^{2}-16x+10=0$, $2x^{2}-8x+5=0$, $x=\\dfrac{4\\pm\\sqrt6}{2}$; for $v=-12$: $4x^{2}-16x+12=0$, $x^{2}-4x+3=0$, $x=1$ or $3$. The results agree, and this route needs no guess at the \"middle value\"."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿答案是 $x=1,\\ 3,\\ \\dfrac{4\\pm\\sqrt6}{2}$，与本站一致；老师只写了最后一行结果，没有保留换元过程。",
+          "textEn": "The manuscript records $x=1,\\ 3,\\ \\dfrac{4\\pm\\sqrt6}{2}$, matching this site; only the final line of working survives, without the substitution steps."
+        }
+      ]
     }
   ],
   "3": [
@@ -6020,6 +6994,422 @@
       ],
       "ans": "A",
       "nq": "notes/q/ch03/2025-03-19-p05-8.webp"
+    },
+    {
+      "no": "12",
+      "date": "2025-05-14",
+      "page": 5,
+      "file": "2025-05-14-p05-12.webp",
+      "files": [
+        "2025-05-14-p05-12.webp"
+      ],
+      "nq": "notes/q/ch03/2025-05-14-p05-12.webp",
+      "topicZh": "选择题 · 余式定理反求系数",
+      "topicEn": "MCQ · using the remainder theorem backwards",
+      "zh": "若多项式 $f(x)=x^{202}+ax^{199}+4x^{2}-2$ 除以 $(x+1)$ 的余式为 $2$，求 $a$ 的值。",
+      "en": "If $(x+1)$ divides the polynomial $f(x)=x^{202}+ax^{199}+4x^{2}-2$ and the remainder is $2$, determine the value of $a$.",
+      "opts": [
+        "$-2$",
+        "$-1$",
+        "$0$",
+        "$1$"
+      ],
+      "ans": "D",
+      "hint": "除以 $(x+1)$ 的余式就是 $f(-1)$——这是余式定理最直接的用法，完全不用做除法。注意 $(-1)$ 的偶次幂是 $1$、奇次幂是 $-1$，$202$ 与 $199$ 的奇偶正决定符号。",
+      "hintEn": "The remainder on division by $(x+1)$ is simply $f(-1)$ — the most direct use of the remainder theorem, with no long division at all. Note that $(-1)$ to an even power is $1$ and to an odd power is $-1$; the parity of $202$ and $199$ fixes the signs.",
+      "sol": [
+        {
+          "label": "余式定理",
+          "labelEn": "Remainder theorem",
+          "text": "$f(-1)=(-1)^{202}+a(-1)^{199}+4(-1)^{2}-2=1-a+4-2=3-a$。",
+          "textEn": "$f(-1)=(-1)^{202}+a(-1)^{199}+4(-1)^{2}-2=1-a+4-2=3-a$."
+        },
+        {
+          "label": "解 a",
+          "labelEn": "Solve for $a$",
+          "text": "令 $3-a=2$，得 $a=1$，选 D。",
+          "textEn": "Setting $3-a=2$ gives $a=1$, answer D."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "本题在 $2025-07-30$ 的第 3 页以同一形式再出现一次（题号 12），两处答案一致；本站只为它建一张卡。",
+          "textEn": "The same question reappears on page 3 of the $2025-07-30$ notes (also numbered 12) with the same answer; this site keeps a single card for it."
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "date": "2025-05-14",
+      "page": 5,
+      "file": "2025-05-14-p05-13.webp",
+      "files": [
+        "2025-05-14-p05-13.webp"
+      ],
+      "nq": "notes/q/ch03/2025-05-14-p05-13.webp",
+      "topicZh": "选择题 · 由商与余式反求除式",
+      "topicEn": "MCQ · recovering the divisor from quotient and remainder",
+      "zh": "当 $2x^{4}-11x^{3}+3x^{2}-7$ 除以 $p(x)$ 时，商为 $x^{2}-4x-6$，余式为 $-6x+11$。求 $p(x)$。",
+      "en": "When $(2x^{4}-11x^{3}+3x^{2}-7)$ is divided by $p(x)$, the quotient is $(x^{2}-4x-6)$ and the remainder is $(-6x+11)$. Find $p(x)$.",
+      "opts": [
+        "$2x^{2}-19x+67$",
+        "$2x^{2}-19x+91$",
+        "$2x^{2}-3x-21$",
+        "$2x^{2}-3x+3$"
+      ],
+      "ans": "D",
+      "hint": "被除式 $=$ 除式 $\\times$ 商 $+$ 余式，所以除式 $=\\dfrac{\\text{被除式}-\\text{余式}}{\\text{商}}$。先把余式减掉，剩下的式子应当被商整除——除回去就是一次长除。",
+      "hintEn": "Dividend $=$ divisor $\\times$ quotient $+$ remainder, so divisor $=\\dfrac{\\text{dividend}-\\text{remainder}}{\\text{quotient}}$. Subtract the remainder first; what is left must be exactly divisible by the quotient — that division is the whole job.",
+      "sol": [
+        {
+          "label": "减余式",
+          "labelEn": "Remove the remainder",
+          "text": "$\\left(2x^{4}-11x^{3}+3x^{2}-7\\right)-(-6x+11)=2x^{4}-11x^{3}+3x^{2}+6x-18$。",
+          "textEn": "$\\left(2x^{4}-11x^{3}+3x^{2}-7\\right)-(-6x+11)=2x^{4}-11x^{3}+3x^{2}+6x-18$."
+        },
+        {
+          "label": "长除",
+          "labelEn": "Long division",
+          "text": "除以 $x^{2}-4x-6$：首项 $2x^{4}\\div x^{2}=2x^{2}$，乘回得 $2x^{4}-8x^{3}-12x^{2}$，相减余 $-3x^{3}+15x^{2}+6x-18$；再 $-3x^{3}\\div x^{2}=-3x$，乘回得 $-3x^{3}+12x^{2}+18x$，相减余 $3x^{2}-12x-18$；再 $3x^{2}\\div x^{2}=3$，恰好除尽。",
+          "textEn": "Divide by $x^{2}-4x-6$: the leading term $2x^{4}\\div x^{2}=2x^{2}$, and subtracting $2x^{4}-8x^{3}-12x^{2}$ leaves $-3x^{3}+15x^{2}+6x-18$; next $-3x^{3}\\div x^{2}=-3x$, and subtracting $-3x^{3}+12x^{2}+18x$ leaves $3x^{2}-12x-18$; finally $3x^{2}\\div x^{2}=3$, dividing exactly."
+        },
+        {
+          "label": "结论",
+          "labelEn": "Conclusion",
+          "text": "$p(x)=2x^{2}-3x+3$，选 D。",
+          "textEn": "$p(x)=2x^{2}-3x+3$, answer D."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "用次数与首项\"猜\"：$p$ 是二次式，首项 $2x^{4}\\div x^{2}=2x^{2}$，常数项 $(-18)\\div(-6)=3$，故可设 $p=2x^{2}+bx+3$。比较 $x^{3}$ 项：$2x^{2}\\cdot(-4x)+bx\\cdot x^{2}=-8x^{3}+bx^{3}=-11x^{3}$，得 $b=-3$，一次定出答案，长除只在验算时用。",
+          "textEn": "Guess from degree and end terms: $p$ is quadratic with leading term $2x^{4}\\div x^{2}=2x^{2}$ and constant $(-18)\\div(-6)=3$, so write $p=2x^{2}+bx+3$. Comparing $x^{3}$: $2x^{2}\\cdot(-4x)+bx\\cdot x^{2}=-8x^{3}+bx^{3}=-11x^{3}$, giving $b=-3$ at once; long division is only needed to verify."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "选项 A、B 是把余式符号弄反（该减却加）后的结果，C 是常数项漏算的结果——三种错法各对应一步常见失误。",
+          "textEn": "Options A and B come from using the wrong sign for the remainder (adding instead of subtracting), and C from mishandling the constant term — each distractor mirrors one common slip."
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "date": "2025-05-14",
+      "page": 5,
+      "file": "2025-05-14-p05-14.webp",
+      "files": [
+        "2025-05-14-p05-14.webp"
+      ],
+      "nq": "notes/q/ch03/2025-05-14-p05-14.webp",
+      "topicZh": "选择题 · 复合除式的余式",
+      "topicEn": "MCQ · remainder on division by a factorable quadratic",
+      "zh": "多项式 $f(x)$ 除以 $(x+3)$ 的余式为 $14$，且 $(2x-1)$ 是 $f(x)$ 的因式。求 $f(x)$ 除以 $2x^{2}+5x-3$ 的余式。",
+      "en": "The polynomial $f(x)$ leaves remainder $14$ when divided by $(x+3)$, and $(2x-1)$ is a factor of $f(x)$. Find the remainder when $f(x)$ is divided by $(2x^{2}+5x-3)$.",
+      "opts": [
+        "$-4x+2$",
+        "$4x-2$",
+        "$-12x+6$",
+        "$12x-6$"
+      ],
+      "ans": "A",
+      "hint": "$2x^{2}+5x-3=(2x-1)(x+3)$，是二次式，所以余式只能是 $ax+b$ 的形状。把 $x=-3$ 与 $x=\\dfrac12$ 分别代入 $f(x)=$ 商 $\\times$ 除式 $+ax+b$，两次都能把商项消掉，得到关于 $a$、$b$ 的两个方程。",
+      "hintEn": "$2x^{2}+5x-3=(2x-1)(x+3)$ is quadratic, so the remainder has the form $ax+b$. Substituting $x=-3$ and $x=\\dfrac12$ into $f(x)=$ quotient $\\times$ divisor $+ax+b$ kills the quotient both times, leaving two equations in $a$ and $b$.",
+      "sol": [
+        {
+          "label": "已知条件",
+          "labelEn": "Given data",
+          "text": "$f(-3)=14$（余式定理），$f\\left(\\dfrac12\\right)=0$（$(2x-1)$ 是因式）。",
+          "textEn": "$f(-3)=14$ (remainder theorem) and $f\\left(\\dfrac12\\right)=0$ (since $(2x-1)$ is a factor)."
+        },
+        {
+          "label": "设余式",
+          "labelEn": "Set the remainder",
+          "text": "$2x^{2}+5x-3=(2x-1)(x+3)$，设余式为 $ax+b$。代入 $x=-3$：$f(-3)=-3a+b=14$；代入 $x=\\dfrac12$：$f\\left(\\dfrac12\\right)=\\dfrac{a}{2}+b=0$。",
+          "textEn": "$2x^{2}+5x-3=(2x-1)(x+3)$, so write the remainder as $ax+b$. At $x=-3$: $f(-3)=-3a+b=14$; at $x=\\dfrac12$: $f\\left(\\dfrac12\\right)=\\dfrac{a}{2}+b=0$."
+        },
+        {
+          "label": "解方程组",
+          "labelEn": "Solve",
+          "text": "两式相减：$-3a-\\dfrac{a}{2}=14$，即 $-\\dfrac{7a}{2}=14$，$a=-4$；代回得 $b=2$。余式为 $-4x+2$，选 A。",
+          "textEn": "Subtracting: $-3a-\\dfrac{a}{2}=14$, i.e. $-\\dfrac{7a}{2}=14$, so $a=-4$ and then $b=2$. The remainder is $-4x+2$, answer A."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "不必真的知道 $f$：设 $f(x)=(2x-1)(x+3)Q(x)+ax+b$ 后，也可先由 $f\\left(\\dfrac12\\right)=0$ 得 $b=-\\dfrac{a}{2}$，再代入 $x=-3$ 一步得 $a$。这与上面完全等价，只是把代换的先后调换，能少解一次方程组。",
+          "textEn": "You never need $f$ itself: write $f(x)=(2x-1)(x+3)Q(x)+ax+b$, use $f\\left(\\dfrac12\\right)=0$ to get $b=-\\dfrac{a}{2}$, then substitute $x=-3$ to obtain $a$ in one step. Identical logic, but with the substitutions ordered so no simultaneous equations are needed."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "选项 C、D 是忘了\"除以二次式\"、误把余式当成一次式的倍数写成的形如 $k(2x-1)$ 的结果；B 只是符号相反。",
+          "textEn": "Options C and D are of the shape $k(2x-1)$ — what you get by forgetting that the divisor is quadratic and that the remainder must be linear; B is the same as A with the sign flipped."
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "date": "2025-05-14",
+      "page": 5,
+      "file": "2025-05-14-p05-15.webp",
+      "files": [
+        "2025-05-14-p05-15.webp"
+      ],
+      "nq": "notes/q/ch03/2025-05-14-p05-15.webp",
+      "topicZh": "选择题 · 三次多项式完整分解",
+      "topicEn": "MCQ · complete factorisation of a cubic",
+      "zh": "完整分解 $3x^{3}+7x^{2}-8x-20$。",
+      "en": "Factorise completely $3x^{3}+7x^{2}-8x-20$.",
+      "opts": [
+        "$(3x+5)(x-2)^{2}$",
+        "$(3x-5)(x+2)^{2}$",
+        "$(3x+5)^{2}(x-2)$",
+        "$(3x-5)^{2}(x+2)$"
+      ],
+      "ans": "B",
+      "hint": "先试有理根：常数项 $-20$ 的因数除以首项系数 $3$ 的因数，重点试 $x=\\dfrac53$、$x=-2$。找到一根后用综合除法降次，再看剩下的二次式能否再分。",
+      "hintEn": "Try rational roots first: factors of $-20$ over factors of $3$, with $x=\\dfrac53$ and $x=-2$ worth testing first. Once a root is found, use synthetic division to reduce the degree, then check whether the leftover quadratic splits further.",
+      "sol": [
+        {
+          "label": "试根",
+          "labelEn": "Find a root",
+          "text": "$f\\left(\\dfrac53\\right)=3\\cdot\\dfrac{125}{27}+7\\cdot\\dfrac{25}{9}-8\\cdot\\dfrac53-20=\\dfrac{125}{9}+\\dfrac{175}{9}-\\dfrac{40}{3}-20=\\dfrac{300-120-180}{9}=0$，故 $(3x-5)$ 是因式。",
+          "textEn": "$f\\left(\\dfrac53\\right)=\\dfrac{125}{9}+\\dfrac{175}{9}-\\dfrac{40}{3}-20=\\dfrac{300}{9}-\\dfrac{120}{9}-\\dfrac{180}{9}=0$, so $(3x-5)$ is a factor."
+        },
+        {
+          "label": "降次",
+          "labelEn": "Reduce",
+          "text": "长除得 $3x^{3}+7x^{2}-8x-20=(3x-5)\\left(x^{2}+4x+4\\right)$。",
+          "textEn": "Long division gives $3x^{3}+7x^{2}-8x-20=(3x-5)\\left(x^{2}+4x+4\\right)$."
+        },
+        {
+          "label": "再分解",
+          "labelEn": "Factor again",
+          "text": "$x^{2}+4x+4=(x+2)^{2}$，故原式 $=(3x-5)(x+2)^{2}$，选 B。",
+          "textEn": "$x^{2}+4x+4=(x+2)^{2}$, so the expression is $(3x-5)(x+2)^{2}$, answer B."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "先试 $x=-2$：$3(-8)+7(4)-8(-2)-20=-24+28+16-20=0$，于是 $(x+2)$ 是因式；再除一次仍得 $x+2$，即 $(x+2)^{2}$ 是二重因式，剩下的一次因式由首项与常数项直接读出：$3x-5$。这条路先找整数根，比先试分数根省事。",
+          "textEn": "Try $x=-2$ first: $3(-8)+7(4)-8(-2)-20=-24+28+16-20=0$, so $(x+2)$ is a factor; dividing again gives $x+2$ once more, making $(x+2)^{2}$ a repeated factor, and the remaining linear factor is read off from the leading and constant terms: $3x-5$. Hunting an integer root first is easier than starting with a fraction."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "四个选项的因式组合都有 $(x\\pm2)$ 的平方，差别在另一个一次因式的符号与平方落在何处；把 $(3x-5)$ 与 $(3x+5)$ 分清的关键是常数项：$(3x-5)(x+2)^{2}$ 的常数项为 $-5\\cdot4=-20$ ✓。",
+          "textEn": "All four options contain a squared $(x\\pm2)$; what differs is the sign of the other linear factor and where the square sits. The constant term separates $(3x-5)$ from $(3x+5)$: $(3x-5)(x+2)^{2}$ has constant $-5\\cdot4=-20$ ✓."
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "date": "2025-05-14",
+      "page": 5,
+      "file": "2025-05-14-p05-16.webp",
+      "files": [
+        "2025-05-14-p05-16.webp"
+      ],
+      "nq": "notes/q/ch03/2025-05-14-p05-16.webp",
+      "topicZh": "选择题 · 由四个函数值求第五个（差分法）",
+      "topicEn": "MCQ · a cubic pinned by four values (finite differences)",
+      "zh": "已知 $f(x)$ 是三次多项式。若 $f(1)=0$、$f(2)=0$、$f(3)=6$、$f(4)=12$，求 $f(5)$。",
+      "en": "Given that $f(x)$ is a cubic polynomial. If $f(1)=0$, $f(2)=0$, $f(3)=6$, $f(4)=12$, find $f(5)$.",
+      "opts": [
+        "$12$",
+        "$18$",
+        "$36$",
+        "$216$"
+      ],
+      "ans": "A",
+      "hint": "两个零点太显眼了：$f(x)=(x-1)(x-2)(ax+b)$，再用 $f(3)$、$f(4)$ 定 $a$、$b$。另一条路更漂亮——三次多项式的三阶差分是常数，把数值排成差分表，一列一列算下去，第四个数就被逼出来了。",
+      "hintEn": "The two zeros stand out: $f(x)=(x-1)(x-2)(ax+b)$, and $f(3)$, $f(4)$ then fix $a$ and $b$. There is a slicker route too — a cubic has constant third differences, so arrange the values in a difference table and keep subtracting; the fourth value is forced.",
+      "sol": [
+        {
+          "label": "设式子",
+          "labelEn": "Set up",
+          "text": "$f(x)=(x-1)(x-2)(ax+b)$。$f(3)=2\\cdot1\\cdot(3a+b)=6\\Rightarrow 3a+b=3$；$f(4)=3\\cdot2\\cdot(4a+b)=12\\Rightarrow 4a+b=2$。",
+          "textEn": "$f(x)=(x-1)(x-2)(ax+b)$. Then $f(3)=2\\cdot1\\cdot(3a+b)=6\\Rightarrow 3a+b=3$ and $f(4)=3\\cdot2\\cdot(4a+b)=12\\Rightarrow 4a+b=2$."
+        },
+        {
+          "label": "定系数",
+          "labelEn": "Fix coefficients",
+          "text": "相减得 $a=-1$，$b=6$，故 $f(x)=(x-1)(x-2)(6-x)$。",
+          "textEn": "Subtracting gives $a=-1$ and $b=6$, so $f(x)=(x-1)(x-2)(6-x)$."
+        },
+        {
+          "label": "求 f(5)",
+          "labelEn": "Evaluate",
+          "text": "$f(5)=4\\cdot3\\cdot1=12$，选 A。",
+          "textEn": "$f(5)=4\\cdot3\\cdot1=12$, answer A."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "差分表：$f$ 值 $0,\\ 0,\\ 6,\\ 12,\\ f(5)$；一阶差 $0,\\ 6,\\ 6,\\ f(5)-12$；二阶差 $6,\\ 0,\\ f(5)-18$；三阶差 $-6,\\ f(5)-18$。三次多项式的三阶差分恒定，故 $f(5)-18=-6$，$f(5)=12$。一行算式即可，不必设 $a$、$b$——这正是三次多项式被四个值唯一确定的原因。",
+          "textEn": "Difference table: values $0,\\ 0,\\ 6,\\ 12,\\ f(5)$; first differences $0,\\ 6,\\ 6,\\ f(5)-12$; second differences $6,\\ 0,\\ f(5)-18$; third differences $-6,\\ f(5)-18$. A cubic has constant third differences, so $f(5)-18=-6$ and $f(5)=12$. One line, no $a$ or $b$ — and this is exactly why four values determine a cubic uniquely."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "选项 D 的 $216$ 来自误当成 $f(5)=6^{3}$ 之类的乘方运算；C 的 $36$ 是把 $f$ 当成二次的 $f(x)=k(x-1)(x-2)$ 后取 $k=6$ 的结果（那样 $f(4)$ 会是 $36\\ne12$）。",
+          "textEn": "Option D, $216$, comes from treating the answer as a power such as $6^{3}$; option C, $36$, is what you get by forcing a quadratic $f(x)=k(x-1)(x-2)$ with $k=6$, which would make $f(4)=36\\ne12$."
+        }
+      ]
+    },
+    {
+      "no": "6",
+      "date": "2025-07-30",
+      "page": 2,
+      "file": "2025-07-30-p02-6.webp",
+      "files": [
+        "2025-07-30-p02-6.webp"
+      ],
+      "nq": "notes/q/ch03/2025-07-30-p02-6.webp",
+      "topicZh": "选择题 · 除以二次式的余式（待定系数）",
+      "topicEn": "MCQ · remainder on division by a quadratic",
+      "zh": "求 $4x^{4}+3x^{2}+2x-1$ 除以 $(x-1)(x-2)$ 的余式。",
+      "en": "Find the remainder when $4x^{4}+3x^{2}+2x-1$ is divided by $(x-1)(x-2)$.",
+      "opts": [
+        "$-71x-63$",
+        "$-71x+63$",
+        "$71x-63$",
+        "$71x+63$"
+      ],
+      "ans": "C",
+      "hint": "除式是二次，余式必为一次：设 $R=ax+b$。分别代 $x=1$、$x=2$——这两点让 $(x-1)(x-2)$ 变成 $0$，商项整块消失，只剩 $a$、$b$ 的两个方程。",
+      "hintEn": "The divisor is quadratic, so the remainder is linear: write $R=ax+b$. Substitute $x=1$ and $x=2$ — at those points $(x-1)(x-2)$ vanishes, the quotient term disappears, and only two equations in $a$ and $b$ remain.",
+      "sol": [
+        {
+          "label": "设余式",
+          "labelEn": "Set the remainder",
+          "text": "$f(x)=4x^{4}+3x^{2}+2x-1=(x-1)(x-2)Q(x)+ax+b$。",
+          "textEn": "$f(x)=4x^{4}+3x^{2}+2x-1=(x-1)(x-2)Q(x)+ax+b$."
+        },
+        {
+          "label": "代入 x=1, 2",
+          "labelEn": "Substitute $x=1,2$",
+          "text": "$f(1)=4+3+2-1=8=a+b$；$f(2)=4\\cdot16+3\\cdot4+4-1=79=2a+b$。",
+          "textEn": "$f(1)=4+3+2-1=8=a+b$; $f(2)=4\\cdot16+3\\cdot4+4-1=79=2a+b$."
+        },
+        {
+          "label": "解出",
+          "labelEn": "Solve",
+          "text": "相减得 $a=71$，$b=-63$，余式为 $71x-63$，选 C。",
+          "textEn": "Subtracting gives $a=71$ and $b=-63$, so the remainder is $71x-63$, answer C."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "直接长除（原稿 Solution 1 的做法）：用 $x^{2}-3x+2$ 除 $4x^{4}+0x^{3}+3x^{2}+2x-1$，得商 $4x^{2}+12x+31$、余 $71x-63$，与待定系数法一致。长除能看到商，遇到需要商的问题就必须用它。",
+          "textEn": "Straight long division, as in Solution 1 of the manuscript: dividing $4x^{4}+0x^{3}+3x^{2}+2x-1$ by $x^{2}-3x+2$ gives quotient $4x^{2}+12x+31$ and remainder $71x-63$, agreeing with the undetermined-coefficient route. Long division also produces the quotient, which you need whenever the quotient is asked for."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "四个选项就是 $\\pm71x\\pm63$ 的四种符号组合，一次符号失误就会落到邻项：$f(1)=8>0$ 且 $f(2)=79>0$，$a=71>0$ 由此可先判号。",
+          "textEn": "The four options are the sign combinations of $\\pm71x\\pm63$, so a single sign slip lands on a neighbour. Since $f(1)=8>0$ and $f(2)=79>0$, you can predict $a=71>0$ before solving."
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "date": "2025-07-30",
+      "page": 2,
+      "file": "2025-07-30-p02-7.webp",
+      "files": [
+        "2025-07-30-p02-7.webp"
+      ],
+      "nq": "notes/q/ch03/2025-07-30-p02-7.webp",
+      "topicZh": "选择题 · 因式定理求系数",
+      "topicEn": "MCQ · factor theorem with an unknown coefficient",
+      "zh": "若 $f(x)=ax^{3}-5x^{2}+4x-4$ 能被 $x-2$ 整除，求 $a$ 的值。",
+      "en": "If $f(x)=ax^{3}-5x^{2}+4x-4$ is divisible by $x-2$, find the value of $a$.",
+      "opts": [
+        "$-2$",
+        "$-\\dfrac12$",
+        "$\\dfrac12$",
+        "$2$"
+      ],
+      "ans": "D",
+      "hint": "\"能被 $x-2$ 整除\"就是 $f(2)=0$，一个方程一个未知数，直接解。注意 $a$ 只在立方项上，代 $x=2$ 后是 $8a$。",
+      "hintEn": "\"Divisible by $x-2$\" means $f(2)=0$ — one equation, one unknown. Note that $a$ sits on the cube term, so $x=2$ turns it into $8a$.",
+      "sol": [
+        {
+          "label": "因式定理",
+          "labelEn": "Factor theorem",
+          "text": "$f(2)=a(8)-5(4)+4(2)-4=8a-20+8-4=8a-16$。",
+          "textEn": "$f(2)=a(8)-5(4)+4(2)-4=8a-20+8-4=8a-16$."
+        },
+        {
+          "label": "解 a",
+          "labelEn": "Solve",
+          "text": "令 $8a-16=0$，得 $a=2$，选 D。",
+          "textEn": "Setting $8a-16=0$ gives $a=2$, answer D."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "选项 B、C 的 $\\pm\\dfrac12$ 来自把 $8a$ 误算成 $2a$ 或把常数项符号弄反；代入验算 $f(x)=2x^{3}-5x^{2}+4x-4$ 时 $f(2)=16-20+8-4=0$ ✓。",
+          "textEn": "Options B and C ($\\pm\\dfrac12$) come from misreading $8a$ as $2a$ or flipping a constant sign; as a check, $f(x)=2x^{3}-5x^{2}+4x-4$ gives $f(2)=16-20+8-4=0$ ✓."
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "date": "2025-07-30",
+      "page": 6,
+      "file": "2025-07-30-p06-3.webp",
+      "files": [
+        "2025-07-30-p06-3.webp"
+      ],
+      "nq": "notes/q/ch03/2025-07-30-p06-3.webp",
+      "topicZh": "选择题 · 由余式定系数再求另一余数",
+      "topicEn": "MCQ · fix a coefficient from one remainder, then find another",
+      "zh": "多项式 $f(x)=x^{4}-2x^{3}+x^{2}+px-5$ 除以 $x^{2}-2x-3$ 的余式为 $4x+7$，求 $f(x)$ 除以 $x+2$ 的余数。",
+      "en": "When the polynomial $f(x)=x^{4}-2x^{3}+x^{2}+px-5$ is divided by $x^{2}-2x-3$, its remainder is $4x+7$. Find the remainder when $f(x)$ is divided by $x+2$.",
+      "opts": [
+        "$33$",
+        "$36$",
+        "$39$",
+        "$42$"
+      ],
+      "ans": "C",
+      "hint": "两步走：先用除式的两根 $x=3$、$x=-1$ 把 $p$ 定下来（代进去时商项消失，只剩 $p$ 的一次方程），再用余式定理求 $f(-2)$。",
+      "hintEn": "Two steps: first use the two roots of the divisor, $x=3$ and $x=-1$, to pin down $p$ (the quotient term vanishes, leaving a linear equation in $p$); then apply the remainder theorem for $f(-2)$.",
+      "sol": [
+        {
+          "label": "求 p",
+          "labelEn": "Find $p$",
+          "text": "$x^{2}-2x-3=(x-3)(x+1)$。代 $x=-1$：$f(-1)=1+2+1-p-5=-1-p$，而余式为 $4(-1)+7=3$，故 $-1-p=3$，$p=-4$。",
+          "textEn": "$x^{2}-2x-3=(x-3)(x+1)$. At $x=-1$: $f(-1)=1+2+1-p-5=-1-p$, while the remainder gives $4(-1)+7=3$, so $-1-p=3$ and $p=-4$."
+        },
+        {
+          "label": "验算 p",
+          "labelEn": "Check $p$",
+          "text": "代 $x=3$：$f(3)=81-54+9-12-5=19$，而 $4(3)+7=19$ ✓，$p=-4$ 正确。",
+          "textEn": "At $x=3$: $f(3)=81-54+9-12-5=19$ and $4(3)+7=19$ ✓, confirming $p=-4$."
+        },
+        {
+          "label": "求 f(-2)",
+          "labelEn": "Find $f(-2)$",
+          "text": "$f(-2)=16-2(-8)+4-4(-2)-5=16+16+4+8-5=39$，选 C。",
+          "textEn": "$f(-2)=16-2(-8)+4-4(-2)-5=16+16+4+8-5=39$, answer C."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alternative",
+          "text": "用一次长除代替两处代入：$x^{4}-2x^{3}+x^{2}+px-5$ 除以 $x^{2}-2x-3$ 的商为 $x^{2}+4$，余式为 $(p+8)x+7$。与其说余式是 $4x+7$，直接得 $p+8=4$，$p=-4$；同一次长除还给出了商，需要时可用。",
+          "textEn": "Replace the two substitutions by one long division: dividing $x^{4}-2x^{3}+x^{2}+px-5$ by $x^{2}-2x-3$ gives quotient $x^{2}+4$ and remainder $(p+8)x+7$. Matching $4x+7$ gives $p+8=4$, so $p=-4$; the same division also supplies the quotient if it is wanted."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿手写只算到 $f(-2)=39$ 就停笔、未圈选项，正确答案是 C（$39$）；选项 D 的 $42$ 是 $p$ 取了 $+4$ 时的结果。原卷在题干上有一道红笔划线（老师课堂标注），切图按原样保留。",
+          "textEn": "The manuscript works out $f(-2)=39$ and stops without circling an option; the correct choice is C ($39$), while option D ($42$) is what $p=+4$ would give. The question carries a red pen stroke on the paper (a classroom annotation), preserved as-is in the crop."
+        }
+      ]
     }
   ],
   "6": [
