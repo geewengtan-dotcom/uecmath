@@ -795,7 +795,7 @@ const noteTypedOf = (no) => NOTES_TYPED[String(no)] || [];
 const NOTES_BELONG = existsSync(join(ROOT, "data", "notes-q-belong.json")) ? read("data/notes-q-belong.json") : [];
 const belongKey = (ch, file) => `${ch}|${file}`;
 const BELONG_MAP = new Map(NOTES_BELONG.map((b) => [belongKey(b.ch, b.file), b]));
-const noteQOf = (no) => (NOTES_Q[String(no)] || []).slice().sort((a, b) => (b.date + b.page).localeCompare(a.date + a.page));
+const noteQOf = (no) => (NOTES_Q[String(no)] || []).slice().sort((a, b) => `${b.date || ""}${b.page || ""}`.localeCompare(`${a.date || ""}${a.page || ""}`));
 /* 每份笔记的题号索引：点题号直接开该页并裁出该题 */
 /* 下一题的上界：同页里 y 更大的最近一个锚点，找不到就留 0.18 的窗口 */
 const y2of = (list, k) => {
@@ -1124,6 +1124,15 @@ const nqCard = (q) => {
   /* 图形题：笔记题卡也支持 figs（站内 svg），题干下方直接内联展示，不必点开原稿 */
   const figs = (q.figs || []).map((f) => `
             <div class="figbox"><img src="../${f.src}" alt="${esc(f.alt || "题图")}" loading="eager" decoding="async">${f.caption ? `<span class="figcap">${biText(f.caption, f.captionEn || "")}</span>` : ""}</div>`).join("");
+  /* 数据表：笔记题卡也支持 tab（数组，可多张表），与试卷题卡共用 .ftab 样式 */
+  const cellHtml = (c, head) => (c && typeof c === "object")
+    ? biText(String(c.zh ?? ""), c.en == null ? "" : String(c.en))
+    : renderText(String(c ?? ""));
+  const nqTab = (q.tab || []).map((t) => `
+            <table class="ftab">
+              <thead><tr>${t.head.map((h) => `<th>${cellHtml(h, true)}</th>`).join("")}</tr></thead>
+              <tbody>${t.rows.map((r) => `<tr>${r.map((c, i) => i === 0 ? `<th scope="row">${cellHtml(c, false)}</th>` : `<td>${cellHtml(c, false)}</td>`).join("")}</tr>`).join("")}</tbody>
+            </table>`).join("");
   const ansIdx = q.ans ? "ABCDE".indexOf(String(q.ans).toUpperCase()) : -1;
   const opts = (q.opts || []).length ? `<ol class="opts">${q.opts.map((o, i) => `
             <li class="opt${i === ansIdx ? " is-answer" : ""}"><span class="mark">${"ABCDE"[i] || i + 1}</span><span class="opt-body">${typeof o === "string" ? renderText(o) : biText(o.zh, o.en)}</span>${i === ansIdx ? '<span class="tag-ans" data-zh="答案" data-en="Key">答案</span>' : ""}</li>`).join("")}
@@ -1137,7 +1146,7 @@ const nqCard = (q) => {
         </header>
         <div class="qbody">
           <p class="stem" data-lang="en">${renderText(q.en)}</p>
-          <p class="stem" data-lang="zh">${renderText(q.zh || q.en)}</p>${figs}
+          <p class="stem" data-lang="zh">${renderText(q.zh || q.en)}</p>${figs}${nqTab}
           ${opts}
           ${q.nq ? `<details class="fold nqimg">
             <summary><span class="fico">▣</span><span class="ftitle" data-zh="老师原稿 · 展开看整段演算" data-en="Teacher's scan · the whole stretch">老师原稿 · 展开看整段演算</span><span class="fchev"></span></summary>
@@ -1167,7 +1176,7 @@ const noteQHtml = (c) => {
       .filter((it) => !done.has(it.file) && !BELONG_MAP.has(belongKey(c.no, it.file)))
       .map((it) => ({ ...it, ch: c.no })),
     ...movedIn.map((b) => ({ ...b, ch: b.ch }))]
-    .sort((a, b) => (b.date + b.page).localeCompare(a.date + a.page));
+    .sort((a, b) => `${b.date || ""}${b.page || ""}`.localeCompare(`${a.date || ""}${a.page || ""}`));
   if (!typed.length && !list.length) return "";
   const pre = `../notes/q/ch${String(c.no).padStart(2, "0")}`;
   return `<section class="nqsec" id="nq">

@@ -52716,5 +52716,1545 @@
     }
    ]
   }
+ ],
+ "25": [
+  {
+   "no": "1",
+   "date": "2026-08-12",
+   "page": 1,
+   "file": "2026-08-12-p01-1.webp",
+   "nq": "notes/q/ch25/2026-08-12-p01-1.webp",
+   "topicZh": "统计·平均数与离散度",
+   "topicEn": "Statistics: averages and spread",
+   "zh": "下表是 $60$ 位学生的体重分布：若平均数是 $60.1\\text{ kg}$，求 $x$、$y$。",
+   "en": "The table below is the body weight of $60$ students. If the mean is $60.1\\text{ kg}$, find the values of $x$ and $y$.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "体重 (kg)",
+       "en": "Weight (kg)"
+      },
+      "54-56",
+      "57-59",
+      "60-62",
+      "63-65",
+      "66-68",
+      "69-71"
+     ],
+     "rows": [
+      [
+       {
+        "zh": "频数",
+        "en": "Frequency"
+       },
+       10,
+       20,
+       "$x$",
+       8,
+       4,
+       "$y$"
+      ]
+     ]
+    }
+   ],
+   "hint": "先把两组条件写出来：总人数 $60$ 给出一条方程，平均数 $60.1$ 给出另一条。组中值取 $55,58,61,64,67,70$。",
+   "hintEn": "Write down two conditions: the total frequency is $60$, and the mean is $60.1$. Use class mid-values $55,58,61,64,67,70$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "由总频数：$10+20+x+8+4+y=60$，即 $x+y=18$ ……①",
+     "textEn": "From the total frequency: $10+20+x+8+4+y=60$, so $x+y=18$ … ①"
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "组中值为 $55,58,61,64,67,70$，由平均数：$\\dfrac{55\\times10+58\\times20+61x+64\\times8+67\\times4+70y}{60}=60.1$。",
+     "textEn": "With class mid-values $55,58,61,64,67,70$, the mean gives $\\dfrac{55\\times10+58\\times20+61x+64\\times8+67\\times4+70y}{60}=60.1$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "左边分子 $=550+1160+61x+512+268+70y=2490+61x+70y$，而 $60\\times60.1=3606$，故 $61x+70y=1116$ ……②",
+     "textEn": "The numerator is $550+1160+61x+512+268+70y=2490+61x+70y$, while $60\\times60.1=3606$, so $61x+70y=1116$ … ②"
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "由① $y=18-x$ 代入②：$61x+70(18-x)=1116$，$-9x=-144$，得 $x=16$，$y=2$。",
+     "textEn": "Put $y=18-x$ from ① into ②: $61x+70(18-x)=1116$, $-9x=-144$, so $x=16$ and $y=2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿的方程与解都正确；本站只把组中值 $55$、$58$ 的乘法补全，方便核对。",
+     "textEn": "The teacher's equations and answer are both correct; the site only spells out the multiplications by the mid-values $55$ and $58$ for checking."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2026-08-12",
+   "page": 1,
+   "file": "2026-08-12-p01-2.webp",
+   "nq": "notes/q/ch25/2026-08-12-p01-2.webp",
+   "topicZh": "统计·平均数、众数、中位数",
+   "topicEn": "Statistics: mean, mode, median",
+   "zh": "根据下表数据，求出平均数、众数、中位数。",
+   "en": "The table below is the score of a test. Find the mean, mode and median.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "分数",
+       "en": "Score"
+      },
+      "[40,50)",
+      "[50,60)",
+      "[60,70)",
+      "[70,80)",
+      "[80,90)",
+      "[90,100]"
+     ],
+     "rows": [
+      [
+       {
+        "zh": "频数",
+        "en": "Freq."
+       },
+       10,
+       20,
+       18,
+       8,
+       4,
+       2
+      ]
+     ]
+    }
+   ],
+   "hint": "先把人数加总，$N=62$。众数看频数最大的那一组，中位数看累积频数跨过 $\\frac N2=31$ 的那一组。",
+   "hintEn": "Add the frequencies first: $N=62$. The mode comes from the class with the largest frequency, and the median from the class where the cumulative frequency passes $\\frac N2=31$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$N=10+20+18+8+4+2=62$，组中值 $45,55,65,75,85,95$。",
+     "textEn": "$N=10+20+18+8+4+2=62$, with class mid-values $45,55,65,75,85,95$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "平均数：$\\bar x=\\dfrac{45\\times10+55\\times20+65\\times18+75\\times8+85\\times4+95\\times2}{62}=\\dfrac{450+1100+1170+600+340+190}{62}=\\dfrac{3850}{62}\\approx62.10$。",
+     "textEn": "Mean: $\\bar x=\\dfrac{45\\times10+55\\times20+65\\times18+75\\times8+85\\times4+95\\times2}{62}=\\dfrac{450+1100+1170+600+340+190}{62}=\\dfrac{3850}{62}\\approx62.10$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "众数：频数最大的是 $20$，落在 $[50,60)$，$d_1=20-10=10$，$d_2=20-18=2$，故 $\\text{mode}=50+\\dfrac{10}{10+2}\\times10=58.33$。",
+     "textEn": "Mode: the largest frequency is $20$, in $[50,60)$, so $d_1=20-10=10$, $d_2=20-18=2$ and $\\text{mode}=50+\\dfrac{10}{10+2}\\times10=58.33$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "中位数：$\\frac N2=31$，累积频数为 $10,\\,30,\\,48$，跨过 $31$ 的是 $[60,70)$，故 $\\text{median}=60+\\dfrac{31-30}{18}\\times10\\approx60.6$。",
+     "textEn": "Median: $\\frac N2=31$; the cumulative frequencies $10,\\,30,\\,48$ first pass $31$ in $[60,70)$, so $\\text{median}=60+\\dfrac{31-30}{18}\\times10\\approx60.6$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "众数也可用 $\\text{mode}=3\\,\\text{median}-2\\,\\text{mean}$ 的近似关系粗校：$3(60.6)-2(62.10)=57.6$，与 $58.33$ 同量级，说明结果没有量级的偏差。",
+     "textEn": "The mode can be cross-checked by the empirical relation $\\text{mode}\\approx3\\,\\text{median}-2\\,\\text{mean}$: $3(60.6)-2(62.10)=57.6$, the same order as $58.33$, so the answer is at least of the right size."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿有三处要留意：① 众数公式里老师把众数组取在 $[60,70)$、代 $d_1=2,\\ d_2=10$ 得 $61.67$，但全表最高频 $20$ 其实在 $[50,60)$，众数应为 $58.33$；② 中位数老师按 $N=60$ 算得 $60$，实际表内共 $62$ 人，应落在 $[60,70)$ 得 $60.6$；③ 平均数原稿没算，本站补上 $62.10$。",
+     "textEn": "Three points to watch in the teacher's page: (1) the mode formula is applied to the class $[60,70)$ with $d_1=2,\\ d_2=10$, giving $61.67$, but the largest frequency $20$ actually lies in $[50,60)$, so the mode is $58.33$; (2) the median is worked out with $N=60$, giving $60$, while the table holds $62$ students, so it falls in $[60,70)$ and equals $60.6$; (3) the mean was not computed on the page, and the site supplies $62.10$."
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "date": "2026-08-12",
+   "page": 1,
+   "file": "2026-08-12-p01-3.webp",
+   "nq": "notes/q/ch25/2026-08-12-p01-3.webp",
+   "topicZh": "统计·累积频数、ogive 与百分位",
+   "topicEn": "Statistics: cumulative frequency, ogive, percentiles",
+   "zh": "下列是 $50$ 位学生成绩的频数分布表。a) 作累积频数分布表及累积频数多边形（ogive）。b) 求出 $68$ 分的同学的排名。c) 求出分数超过 $86$ 的同学的百分比。d) 若有 $30$ 名学生及格，求及格分数线。e) 若 $75$ 分以上为优秀，求有多少优秀生。f) 根据频数多边形求平均数、众数、中位数。g) 求四分位距。",
+   "en": "The following frequency distribution table shows the distribution of marks of $50$ students. a) Find the cumulative frequency distribution, then draw the cumulative frequency polygon (ogive). b) Find the ranking place of a student with $68$ marks. c) Find the percentage of students having marks greater than $86$. d) If $30$ students are admitted, find the minimum admission score. e) The score above $75$ is outstanding; how many students are outstanding? f) Find the mean, mode and median from the ogive. g) Find the interquartile range $(Q_3-Q_1)$.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "分数",
+       "en": "Marks"
+      },
+      "51-60",
+      "61-70",
+      "71-80",
+      "81-90",
+      "91-100"
+     ],
+     "rows": [
+      [
+       {
+        "zh": "频数",
+        "en": "Freq."
+       },
+       5,
+       8,
+       14,
+       14,
+       9
+      ]
+     ]
+    }
+   ],
+   "hint": "累积频数表用组上限 $60.5,70.5,80.5,90.5,100.5$，从 $(50.5,0)$ 起画。百分位、排名、及格线都靠「在某一组里按比例插值」这一招。",
+   "hintEn": "Build the cumulative table on the upper class boundaries $60.5,70.5,80.5,90.5,100.5$ and start the ogive at $(50.5,0)$. Ranking, percentages and the cut-off all use proportional interpolation inside one class.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "(a) 累积频数：$60.5\\to5$，$70.5\\to13$，$80.5\\to27$，$90.5\\to41$，$100.5\\to50$；把点 $(50.5,0)$ 与这五点顺次相连即得 ogive。",
+     "textEn": "(a) Cumulative frequencies: $60.5\\to5$, $70.5\\to13$, $80.5\\to27$, $90.5\\to41$, $100.5\\to50$; join $(50.5,0)$ and these five points in order to obtain the ogive."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "(b) 低于 $68$ 分的人数 $=5+8\\times\\dfrac{68-60.5}{10}=5+6=11$，故该同学的排名为 $50-11=39$，即第 $39$ 名。",
+     "textEn": "(b) The number below $68$ marks is $5+8\\times\\dfrac{68-60.5}{10}=5+6=11$, so the ranking place is $50-11=39$, i.e. the 39th place."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "(c) 不超过 $86$ 分的人数 $=27+14\\times\\dfrac{86-80.5}{10}=27+7.7=34.7$，超过 $86$ 分者 $50-34.7=15.3\\approx15$ 人，占 $\\dfrac{15.3}{50}\\times100\\%\\approx31\\%$。",
+     "textEn": "(c) Those with at most $86$ marks number $27+14\\times\\dfrac{86-80.5}{10}=27+7.7=34.7$, so about $50-34.7=15.3\\approx15$ students exceed $86$, i.e. $\\dfrac{15.3}{50}\\times100\\%\\approx31\\%$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "(d) 及格 $30$ 人即不及格 $20$ 人，在 $[70.5,80.5)$ 内插值：$x=70.5+\\dfrac{20-13}{14}\\times10=70.5+5=75.5$，及格线约 $75.5$ 分。",
+     "textEn": "(d) With $30$ admitted, $20$ fail; interpolating inside $[70.5,80.5)$: $x=70.5+\\dfrac{20-13}{14}\\times10=70.5+5=75.5$, so the cut-off is about $75.5$ marks."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "(e) 不超过 $75$ 分的人数 $=13+14\\times\\dfrac{75-70.5}{10}=13+6.3=19.3$，故 $75$ 分以上约 $50-19.3=30.7\\approx31$ 人。",
+     "textEn": "(e) Those with at most $75$ marks number $13+14\\times\\dfrac{75-70.5}{10}=13+6.3=19.3$, so about $50-19.3=30.7\\approx31$ students are outstanding."
+    },
+    {
+     "label": "6",
+     "labelEn": "6",
+     "text": "(f) 由 ogive 读数：中位数 $M\\approx79$，上四分位数 $Q_3\\approx81$，下四分位数 $Q_1\\approx70$；平均数取组中值加权，$\\bar x=\\dfrac{55.5\\times5+65.5\\times8+75.5\\times14+85.5\\times14+95.5\\times9}{50}=78.1$，众数所在组为 $[70.5,80.5)$ 与 $[80.5,90.5)$ 并列（各 $14$ 人），通常取较低者为 $75.5$。",
+     "textEn": "(f) Reading the ogive: median $M\\approx79$, upper quartile $Q_3\\approx81$, lower quartile $Q_1\\approx70$; weighting the class mid-values gives the mean $\\bar x=\\dfrac{55.5\\times5+65.5\\times8+75.5\\times14+85.5\\times14+95.5\\times9}{50}=78.1$, and the modal class is tied between $[70.5,80.5)$ and $[80.5,90.5)$ (14 each), so the lower one, $75.5$, is normally quoted."
+    },
+    {
+     "label": "7",
+     "labelEn": "7",
+     "text": "(g) 四分位距 $Q_3-Q_1=81-70=11$。",
+     "textEn": "(g) Interquartile range $Q_3-Q_1=81-70=11$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在 (g) 的算式里把 $Q_3$ 抄成 $87$，写成 $87-70=17$，与图上读到的 $Q_3=81$ 不一致；按图应为 $81-70=11$。(c) 原稿只留下 $\\dfrac{30}{50}$ 一类草算，本站按插值给足过程；(f) 的平均数原稿未算，本站补 $78.1$。",
+     "textEn": "In part (g) the page copies $Q_3$ as $87$ and writes $87-70=17$, which contradicts the value $Q_3=81$ read off the graph; from the graph it should be $81-70=11$. For (c) the page leaves only a rough fraction such as $\\dfrac{30}{50}$, so the interpolation is written out here; the mean in (f) was not computed on the page and is supplied as $78.1$."
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "date": "2026-08-12",
+   "page": 1,
+   "file": "2026-08-12-p01-4.webp",
+   "nq": "notes/q/ch25/2026-08-12-p01-4.webp",
+   "topicZh": "统计·方差与标准差",
+   "topicEn": "Statistics: variance and standard deviation",
+   "zh": "求下列数据的方差和标准差：a) $2,\\,9,\\,10,\\,10,\\,12,\\,2,\\,10,\\,9$；b) 下表：",
+   "en": "Find the standard deviation and variance of the following data: a) $2,\\,9,\\,10,\\,10,\\,12,\\,2,\\,10,\\,9$; b) the table below.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "分数",
+       "en": "Score"
+      },
+      60,
+      70,
+      80,
+      90,
+      100
+     ],
+     "rows": [
+      [
+       {
+        "zh": "频数",
+        "en": "Freq."
+       },
+       4,
+       6,
+       2,
+       5,
+       1
+      ]
+     ]
+    }
+   ],
+   "hint": "两组都用 $\\sigma^2=\\dfrac{\\sum fx^2}{\\sum f}-\\bar x^2$；a) 是每个数据频数都为 $1$ 的特例。先算平均数再算平方平均。",
+   "hintEn": "Use $\\sigma^2=\\dfrac{\\sum fx^2}{\\sum f}-\\bar x^2$ for both; in (a) every item has frequency $1$. Get the mean first, then the mean of the squares.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "a) $n=8$，$\\sum x=64$，$\\bar x=8$；$\\sum x^2=4+81+100+100+144+4+100+81=614$。",
+     "textEn": "a) $n=8$, $\\sum x=64$, $\\bar x=8$; $\\sum x^2=4+81+100+100+144+4+100+81=614$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sigma^2=\\dfrac{614}{8}-8^2=76.75-64=12.75$，$\\sigma=\\sqrt{12.75}\\approx3.57$。",
+     "textEn": "$\\sigma^2=\\dfrac{614}{8}-8^2=76.75-64=12.75$, $\\sigma=\\sqrt{12.75}\\approx3.57$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "b) $N=4+6+2+5+1=18$，$\\sum fx=240+420+160+450+100=1370$，$\\bar x=\\dfrac{1370}{18}\\approx76.11$。",
+     "textEn": "b) $N=4+6+2+5+1=18$, $\\sum fx=240+420+160+450+100=1370$, $\\bar x=\\dfrac{1370}{18}\\approx76.11$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$\\sum fx^2=14400+29400+12800+40500+10000=107100$，$\\sigma^2=\\dfrac{107100}{18}-76.11^2\\approx5950-5792.9=157.1$，$\\sigma\\approx12.53$。",
+     "textEn": "$\\sum fx^2=14400+29400+12800+40500+10000=107100$, $\\sigma^2=\\dfrac{107100}{18}-76.11^2\\approx5950-5792.9=157.1$, $\\sigma\\approx12.53$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在下一页把 b) 组的数据当成组中值 $64.5,74.5,84.5,94.5$ 的分组数据重算了一次，且只用了 $4+6+2+5=17$ 人（漏掉 $100$ 分那 $1$ 人），得 $\\bar x=79.21$、$\\sigma=11.4$。题面的 $60,70,80,90,100$ 是具体分数而非组中值，全班共 $18$ 人，故应按本站的 $76.11$ 与 $\\sigma\\approx12.53$。若改按样本方差（除以 $n-1$），a) 为 $14.57$（$\\sigma\\approx3.82$）、b) 为 $166.3$（$\\sigma\\approx12.90$）。",
+     "textEn": "On the next page the teacher recomputes group b) as if $60,70,80,90,100$ were class mid-values $64.5,74.5,84.5,94.5$ and uses only $4+6+2+5=17$ students (dropping the single $100$), getting $\\bar x=79.21$ and $\\sigma=11.4$. The values in the question are actual scores, not mid-values, and the class has $18$ students, so $76.11$ and $\\sigma\\approx12.53$ stand. With the sample variance (dividing by $n-1$) part (a) would be $14.57$ ($\\sigma\\approx3.82$) and part (b) $166.3$ ($\\sigma\\approx12.90$)."
+    }
+   ],
+   "files": [
+    "2026-08-12-p01-4.webp",
+    "2026-08-12-p02-4.webp"
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2026-08-12",
+   "page": 2,
+   "file": "2026-08-12-p02-5.webp",
+   "nq": "notes/q/ch25/2026-08-12-p02-5.webp",
+   "topicZh": "统计·由平均数与标准差反求数据",
+   "topicEn": "Statistics: recovering unknown data",
+   "zh": "一组数据 $3,6,7,8,9,12,14,15,x,y$ 的平均数是 $13$，标准差是 $\\sqrt{102}$，求 $x$、$y$。",
+   "en": "If the mean of $3,6,7,8,9,12,14,15,x,y$ is $13$, and the standard deviation is $\\sqrt{102}$, find the value of $x$ and $y$.",
+   "hint": "用两条等式搭台：$\\sum x=10\\bar x$ 与 $\\sum x^2=10(\\sigma^2+\\bar x^2)$，再借 $(x+y)^2-(x^2+y^2)=2xy$ 求积。",
+   "hintEn": "Build two equations: $\\sum x=10\\bar x$ and $\\sum x^2=10(\\sigma^2+\\bar x^2)$, then use $(x+y)^2-(x^2+y^2)=2xy$ to get the product.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "已知八数之和 $3+6+7+8+9+12+14+15=74$，故 $74+x+y=13\\times10=130$，得 $x+y=56$。",
+     "textEn": "The eight known numbers add to $3+6+7+8+9+12+14+15=74$, so $74+x+y=13\\times10=130$, giving $x+y=56$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "已知八数平方和 $=9+36+49+64+81+144+196+225=804$；又 $\\sigma^2+\\bar x^2=102+169=271$，故 $804+x^2+y^2=2710$，得 $x^2+y^2=1906$。",
+     "textEn": "The squares of the known eight add to $9+36+49+64+81+144+196+225=804$; and $\\sigma^2+\\bar x^2=102+169=271$, so $804+x^2+y^2=2710$, giving $x^2+y^2=1906$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$2xy=(x+y)^2-(x^2+y^2)=3136-1906=1230$，即 $xy=615$。",
+     "textEn": "$2xy=(x+y)^2-(x^2+y^2)=3136-1906=1230$, so $xy=615$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "以 $x,y$ 为根的方程 $t^2-56t+615=0$，$(t-15)(t-41)=0$，故 $\\{x,y\\}=\\{15,41\\}$。",
+     "textEn": "The numbers are the roots of $t^2-56t+615=0$, i.e. $(t-15)(t-41)=0$, so $\\{x,y\\}=\\{15,41\\}$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把 $x+y=56$ 与 $x^2+y^2=1906$ 都算对了，最后一步的解没有写完，本站补上；$15$ 与 $41$ 可以互换。",
+     "textEn": "The page gets $x+y=56$ and $x^2+y^2=1906$ right but stops before solving; the site finishes it. The values $15$ and $41$ may be interchanged."
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "date": "2026-08-12",
+   "page": 2,
+   "file": "2026-08-12-p02-6.webp",
+   "nq": "notes/q/ch25/2026-08-12-p02-6.webp",
+   "topicZh": "统计·加入新数据后的方差",
+   "topicEn": "Statistics: variance after adding a datum",
+   "zh": "一组 $5$ 个数据的平均数是 $10$，新加入一个数据 $p$ 后平均数不变。a) 求 $p$ 的值。b) 若原来 $5$ 个数的平方和是 $558$，求加入新数据后的方差。",
+   "en": "Given the mean of $5$ numbers is $10$, and the mean keeps unchanged after adding one more number $p$. a) Find the value of $p$. b) If the sum of squares of the $5$ numbers is $558$, find the variance after adding the number $p$.",
+   "hint": "平均数不变就先写总和：$5\\times10=50$，加 $p$ 后是 $6\\times10=60$。方差用 $\\frac{\\sum x^2}{n}-\\bar x^2$。",
+   "hintEn": "Write the totals first: $5\\times10=50$ before, $6\\times10=60$ after. Then use $\\frac{\\sum x^2}{n}-\\bar x^2$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "a) 原总和 $50$，加 $p$ 后总和 $6\\times10=60$，故 $p=60-50=10$。",
+     "textEn": "a) The original total is $50$; after adding $p$ the total is $6\\times10=60$, so $p=60-50=10$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "b) 六个数的平方和 $=558+10^2=658$，$\\sigma^2=\\dfrac{658}{6}-10^2=109.67-100=9.67$。",
+     "textEn": "b) The six squares add to $558+10^2=658$, so $\\sigma^2=\\dfrac{658}{6}-10^2=109.67-100=9.67$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿两小题都正确。本站只把 $\\sigma^2$ 的分母写成 $6$ 明示（加入 $p$ 后共 $6$ 个数）。",
+     "textEn": "Both parts are correct on the page; the site only makes the denominator $6$ explicit, since there are six numbers after $p$ is added."
+    }
+   ]
+  },
+  {
+   "no": "7",
+   "date": "2026-08-12",
+   "page": 2,
+   "file": "2026-08-12-p02-7.webp",
+   "nq": "notes/q/ch25/2026-08-12-p02-7.webp",
+   "topicZh": "统计·更正错误数据后的平均数",
+   "topicEn": "Statistics: correcting mis-recorded data",
+   "zh": "某班级 $50$ 名学生的平均成绩为 $68$ 分。后来发现两名学生的成绩录入有误：一名将 $80$ 分误录为 $60$ 分，另一名将 $70$ 分误录为 $50$ 分。求修正后的正确平均分。",
+   "en": "The average score of $50$ students in a class is $68$. Later, it was found that two scores were recorded incorrectly: one student's score of $80$ was recorded as $60$, and another's $70$ was recorded as $50$. Find the corrected average score.",
+   "hint": "错的分数少记了 $20+20$，把这两笔补回总和再除 $50$，不必逐个重算。",
+   "hintEn": "Each wrong entry is short by $20$, so put $20+20$ back into the total and divide by $50$ again; there is no need to recompute every score.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "原总和 $=50\\times68=3400$。",
+     "textEn": "Original total $=50\\times68=3400$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "两处更正各补 $80-60=20$ 与 $70-50=20$，正确总和 $=3400+40=3440$。",
+     "textEn": "The corrections add $80-60=20$ and $70-50=20$, so the correct total is $3400+40=3440$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "正确平均分 $=\\dfrac{3440}{50}=68.8$ 分。",
+     "textEn": "Corrected average $=\\dfrac{3440}{50}=68.8$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿完全正确。",
+     "textEn": "The page is completely correct."
+    }
+   ]
+  },
+  {
+   "no": "8",
+   "date": "2026-08-12",
+   "page": 3,
+   "file": "2026-08-12-p03-8.webp",
+   "nq": "notes/q/ch25/2026-08-12-p03-8.webp",
+   "topicZh": "统计·两组数据合并的方差",
+   "topicEn": "Statistics: combined variance of two groups",
+   "zh": "甲组有 $20$ 个数据，平均数为 $10$，方差为 $30$；乙组有 $30$ 个数据，平均数也是 $10$，方差为 $20$。求这两组数据合并后的总方差。",
+   "en": "Group A has $20$ data points with a mean of $10$ and a variance of $30$. Group B has $30$ data points with a mean of $10$ and a variance of $20$. Find the combined variance of the two groups.",
+   "hint": "先由 $\\sigma^2=\\frac{\\sum x^2}{n}-\\bar x^2$ 反求两组的平方和 $\\sum x^2=n(\\sigma^2+\\bar x^2)$，合并后再除回去。",
+   "hintEn": "First get each group's sum of squares from $\\sum x^2=n(\\sigma^2+\\bar x^2)$, add them, then divide back by the combined size.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "甲：$\\sum x^2=20(30+100)=2600$；乙：$\\sum y^2=30(20+100)=3600$。",
+     "textEn": "Group A: $\\sum x^2=20(30+100)=2600$; group B: $\\sum y^2=30(20+100)=3600$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "合并后 $n=50$，$\\bar x=\\dfrac{20\\times10+30\\times10}{50}=10$。",
+     "textEn": "Combined $n=50$ and $\\bar x=\\dfrac{20\\times10+30\\times10}{50}=10$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\sigma^2=\\dfrac{2600+3600}{50}-10^2=\\dfrac{6200}{50}-100=124-100=24$。",
+     "textEn": "$\\sigma^2=\\dfrac{2600+3600}{50}-10^2=\\dfrac{6200}{50}-100=124-100=24$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿正确。两组平均数相同，所以合并方差就是两方差按人数加权平均 $\\dfrac{20\\times30+30\\times20}{50}=24$。",
+     "textEn": "The page is correct. Since both means equal $10$, the combined variance is just the size-weighted average of the two variances, $\\dfrac{20\\times30+30\\times20}{50}=24$."
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "date": "2026-08-12",
+   "page": 3,
+   "file": "2026-08-12-p03-9.webp",
+   "nq": "notes/q/ch25/2026-08-12-p03-9.webp",
+   "topicZh": "统计·由平方和求标准差",
+   "topicEn": "Statistics: standard deviation from a sum of squares",
+   "zh": "已知一组样本量为 $n=20$ 的数据，其数据的平方和 $\\sum x_i^2=2500$，且平均数 $\\bar x=10$。求这组数据的标准差。",
+   "en": "Given a data set with sample size $n=20$, the sum of squares $\\sum x_i^2=2500$, and the mean $\\bar x=10$. Find the standard deviation of this data set.",
+   "hint": "$\\sigma=\\sqrt{\\frac{\\sum x^2}{n}-\\bar x^2}$，代入即可。",
+   "hintEn": "Simply substitute into $\\sigma=\\sqrt{\\frac{\\sum x^2}{n}-\\bar x^2}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\sigma^2=\\dfrac{2500}{20}-10^2=125-100=25$。",
+     "textEn": "$\\sigma^2=\\dfrac{2500}{20}-10^2=125-100=25$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "故标准差 $\\sigma=5$。",
+     "textEn": "Hence the standard deviation is $\\sigma=5$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿正确。",
+     "textEn": "The page is correct."
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "date": "2026-08-12",
+   "page": 3,
+   "file": "2026-08-12-p03-10.webp",
+   "nq": "notes/q/ch25/2026-08-12-p03-10.webp",
+   "topicZh": "统计·线性变换后的标准差",
+   "topicEn": "Statistics: standard deviation under a linear change",
+   "zh": "已知数据 $x_1,x_2,\\cdots,x_n$ 的方差为 $5$。若定义新数据 $y_i=3x_i-2$，求新数据 $y$ 的标准差。",
+   "en": "The variance of the data $x_1,x_2,\\cdots,x_n$ is $5$. If new data is defined as $y_i=3x_i-2$, find the standard deviation of $y$.",
+   "hint": "加减常数不动离散程度，乘 $k$ 则方差乘 $k^2$、标准差乘 $|k|$。",
+   "hintEn": "Adding a constant leaves the spread alone; multiplying by $k$ multiplies the variance by $k^2$ and the standard deviation by $|k|$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\sigma_y^2=3^2\\sigma_x^2=9\\times5=45$。",
+     "textEn": "$\\sigma_y^2=3^2\\sigma_x^2=9\\times5=45$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sigma_y=\\sqrt{45}=3\\sqrt5\\approx6.71$。",
+     "textEn": "$\\sigma_y=\\sqrt{45}=3\\sqrt5\\approx6.71$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿左栏用 $\\sigma^2=\\frac{\\sum(3x_i-2)^2}{n}-(3\\bar x-2)^2$ 做完整展开，思路正确；右栏另一处用「方差为 $6$」的例子算出 $3^2\\times6=54$，那是另一组条件。本题给定方差 $5$，故 $\\sigma_y^2=45$、$\\sigma_y=3\\sqrt5$。",
+     "textEn": "The left column expands $\\sigma^2=\\frac{\\sum(3x_i-2)^2}{n}-(3\\bar x-2)^2$ correctly; the note on the right uses a different example with variance $6$ and gets $3^2\\times6=54$. For the variance $5$ given here, $\\sigma_y^2=45$ and $\\sigma_y=3\\sqrt5$."
+    }
+   ]
+  },
+  {
+   "no": "11",
+   "date": "2026-08-12",
+   "page": 4,
+   "file": "2026-08-12-p04-11.webp",
+   "nq": "notes/q/ch25/2026-08-12-p04-11.webp",
+   "topicZh": "统计·删除一个数据后的方差",
+   "topicEn": "Statistics: variance after removing a datum",
+   "zh": "一组数据共 $6$ 个，总和为 $60$，平方和 $\\sum x_i^2=700$。若从这组数据中移除一个数值为 $10$ 的数据，求剩余 $5$ 个数据的方差。",
+   "en": "A set contains $6$ data points with a sum of $60$ and a sum of squares $\\sum x_i^2=700$. If one data point with the value $10$ is removed, find the variance of the remaining $5$ data points.",
+   "hint": "减掉这个数：总和 $60-10$，平方和 $700-10^2$，再算 $5$ 个数的方差。",
+   "hintEn": "Subtract it: the sum becomes $60-10$ and the sum of squares $700-10^2$; then take the variance over $5$ numbers.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "剩余总和 $=60-10=50$，平均数 $=\\dfrac{50}{5}=10$。",
+     "textEn": "Remaining total $=60-10=50$, so the mean is $\\dfrac{50}{5}=10$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "剩余平方和 $=700-100=600$，$\\sigma^2=\\dfrac{600}{5}-10^2=120-100=20$。",
+     "textEn": "Remaining sum of squares $=700-100=600$, so $\\sigma^2=\\dfrac{600}{5}-10^2=120-100=20$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿正确。",
+     "textEn": "The page is correct."
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "date": "2026-08-12",
+   "page": 4,
+   "file": "2026-08-12-p04-12.webp",
+   "nq": "notes/q/ch25/2026-08-12-p04-12.webp",
+   "topicZh": "统计·由平均数与方差求两个未知数",
+   "topicEn": "Statistics: two unknowns from mean and variance",
+   "zh": "一组数据为 $3,7,x,y$。已知这组数据的平均数为 $5$，方差为 $4$，且 $x<y$。求 $x$ 和 $y$ 的值。",
+   "en": "A data set is $3,7,x,y$. The mean is $5$ and the variance is $4$, with $x<y$. Find the values of $x$ and $y$.",
+   "hint": "仿第 $5$ 题：先得 $x+y$，再由 $\\sum x^2=4(\\sigma^2+\\bar x^2)$ 得 $x^2+y^2$，最后解二次方程。",
+   "hintEn": "Same scheme as question 5: get $x+y$ first, then $x^2+y^2$ from $\\sum x^2=4(\\sigma^2+\\bar x^2)$, and finish with a quadratic.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$3+7+x+y=4\\times5=20$，故 $x+y=10$。",
+     "textEn": "$3+7+x+y=4\\times5=20$, so $x+y=10$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sum x^2=4(4+25)=116$，即 $9+49+x^2+y^2=116$，得 $x^2+y^2=58$。",
+     "textEn": "$\\sum x^2=4(4+25)=116$, i.e. $9+49+x^2+y^2=116$, so $x^2+y^2=58$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$2xy=100-58=42$，$xy=21$；$t^2-10t+21=0$，$t=3$ 或 $7$。因 $x<y$，故 $x=3$、$y=7$。",
+     "textEn": "$2xy=100-58=42$, $xy=21$; from $t^2-10t+21=0$, $t=3$ or $7$. Since $x<y$, $x=3$ and $y=7$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只写「自己做，参考 Q5」并未演算，本卡按第 $5$ 题同一套路补完。",
+     "textEn": "The page only says to try it yourself by referring to Q5 and gives no working; this card completes it with the same scheme as question 5."
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "date": "2026-08-12",
+   "page": 4,
+   "file": "2026-08-12-p04-13.webp",
+   "nq": "notes/q/ch25/2026-08-12-p04-13.webp",
+   "topicZh": "统计·由平方的平均数求方差",
+   "topicEn": "Statistics: variance from the mean of squares",
+   "zh": "若三个数 $x,y,z$ 的平均数为 $6$，且 $x^2,y^2,z^2$ 的算术平均数为 $44$，求这三个数的方差。",
+   "en": "If the arithmetic mean of $x,y,z$ is $6$, and the arithmetic mean of $x^2,y^2,z^2$ is $44$, find the variance of these three numbers.",
+   "hint": "方差就是「平方的平均」减「平均的平方」。",
+   "hintEn": "The variance is the mean of the squares minus the square of the mean.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\bar x=6$，$\\dfrac{x^2+y^2+z^2}{3}=44$。",
+     "textEn": "$\\bar x=6$ and $\\dfrac{x^2+y^2+z^2}{3}=44$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sigma^2=44-6^2=44-36=8$。",
+     "textEn": "$\\sigma^2=44-6^2=44-36=8$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "题面只问方差，故答案为 $8$；顺带 $\\sigma=2\\sqrt2$。",
+     "textEn": "Only the variance is asked, so the answer is $8$; incidentally $\\sigma=2\\sqrt2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿写成 $\\sigma=\\sqrt{\\frac{132}{3}-6^2}=\\sqrt8=2\\sqrt2$，把题面「求方差」答成了标准差；方差的答案应为 $8$。",
+     "textEn": "The page writes $\\sigma=\\sqrt{\\frac{132}{3}-6^2}=\\sqrt8=2\\sqrt2$, i.e. it answers with the standard deviation although the question asks for the variance; the variance is $8$."
+    }
+   ]
+  },
+  {
+   "no": "14",
+   "date": "2026-08-12",
+   "page": 4,
+   "file": "2026-08-12-p04-14.webp",
+   "files": [
+    "2026-08-12-p04-14.webp",
+    "2026-08-12-p05-14.webp"
+   ],
+   "nq": "notes/q/ch25/2026-08-12-p04-14.webp",
+   "topicZh": "统计·线性变换后的标准差",
+   "topicEn": "Statistics: standard deviation after a linear change",
+   "zh": "已知数据组 A 的均值为 $10$，标准差为 $2$。数据组 B 是由数据组 A 中的每个数乘以 $3$ 再加 $5$ 得到的。求数据组 B 的标准差。",
+   "en": "Data set A has a mean of $10$ and a standard deviation of $2$. Data set B is obtained by multiplying each number in set A by $3$ and then adding $5$. Find the standard deviation of data set B.",
+   "hint": "$\\sigma_B=|3|\\sigma_A$；加 $5$ 只移动位置，不影响散布。",
+   "hintEn": "$\\sigma_B=|3|\\,\\sigma_A$; adding $5$ shifts the data without changing the spread.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\sigma_A=2$，故 $\\sigma_B=3\\times2=6$。",
+     "textEn": "Since $\\sigma_A=2$, $\\sigma_B=3\\times2=6$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "（顺带）$\\bar x_B=3\\times10+5=35$。",
+     "textEn": "(In passing) $\\bar x_B=3\\times10+5=35$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿先算 $\\sigma_B^2=9\\times4=36$ 再开方得 $6$，正确。",
+     "textEn": "The page computes $\\sigma_B^2=9\\times4=36$ first and then takes the root to get $6$, which is correct."
+    }
+   ]
+  },
+  {
+   "no": "15",
+   "date": "2026-08-12",
+   "page": 5,
+   "file": "2026-08-12-p05-15.webp",
+   "files": [
+    "2026-08-12-p05-15.webp",
+    "2026-08-19-p01-15.webp"
+   ],
+   "nq": "notes/q/ch25/2026-08-12-p05-15.webp",
+   "topicZh": "统计·箱线图与四分位距",
+   "topicEn": "Statistics: boxplot and interquartile range",
+   "zh": "画出下列数据的箱线图。a) $15,17,12,10,6,3,11,3,0$。b) $3.2,4.6,5.9,4.0,7.3,6.9,5.7,9.1$。c) 读出图中箱线图的 $Q_1$、$Q_3$。d) 下图是 Prestige 与 Luxury 两个品牌顾客年龄的箱线图，求两者的中位数年龄与四分位距。",
+   "en": "Draw the boxplot of the following data. a) $15,17,12,10,6,3,11,3,0$. b) $3.2,4.6,5.9,4.0,7.3,6.9,5.7,9.1$. c) Read $Q_1$ and $Q_3$ from the boxplot in the figure. d) The figure shows the ages of the customers of Prestige and Luxury; find the median age and the interquartile range of each.",
+   "hint": "先排序，再取中位数 $M$、下半的中位数 $Q_1$、上半的中位数 $Q_3$；须与须的端点用「$Q_1-1.5\\,\\mathrm{IQR}$ 与 $Q_3+1.5\\,\\mathrm{IQR}$」判定异常值。",
+   "hintEn": "Sort the data, then take the median $M$, the median of the lower half $Q_1$ and of the upper half $Q_3$; the whiskers are cut off at $Q_1-1.5\\,\\mathrm{IQR}$ and $Q_3+1.5\\,\\mathrm{IQR}$, beyond which a point counts as an outlier.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "a) 排序：$0,3,3,6,10,11,12,15,17$（$9$ 个）。中位数 $M=10$；下半 $0,3,3,6$ 的 $Q_1=\\dfrac{3+3}{2}=3$；上半 $11,12,15,17$ 的 $Q_3=\\dfrac{12+15}{2}=13.5$。$\\mathrm{IQR}=10.5$，上下限为 $-12.75$ 与 $29.25$，无异常值。",
+     "textEn": "a) Sorted: $0,3,3,6,10,11,12,15,17$ ($9$ values). Median $M=10$; the lower half $0,3,3,6$ gives $Q_1=\\dfrac{3+3}{2}=3$; the upper half $11,12,15,17$ gives $Q_3=\\dfrac{12+15}{2}=13.5$. Here $\\mathrm{IQR}=10.5$ and the fences are $-12.75$ and $29.25$, so there is no outlier."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "b) 排序：$3.2,4.0,4.6,5.7,5.9,6.9,7.3,9.1$（$8$ 个）。$M=\\dfrac{5.7+5.9}{2}=5.8$，$Q_1=\\dfrac{4.0+4.6}{2}=4.3$，$Q_3=\\dfrac{6.9+7.3}{2}=7.1$，$\\mathrm{IQR}=2.8$；上下限 $0.1$ 与 $11.3$，$9.1$ 不算异常值。",
+     "textEn": "b) Sorted: $3.2,4.0,4.6,5.7,5.9,6.9,7.3,9.1$ ($8$ values). $M=\\dfrac{5.7+5.9}{2}=5.8$, $Q_1=\\dfrac{4.0+4.6}{2}=4.3$, $Q_3=\\dfrac{6.9+7.3}{2}=7.1$, $\\mathrm{IQR}=2.8$; the fences are $0.1$ and $11.3$, so $9.1$ is not an outlier."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "c) 按图读：最小值 $\\approx0$，$Q_1\\approx20$，$M\\approx40$，$Q_3\\approx60$，最大值 $\\approx100$，故 $Q_3-Q_1\\approx40$。",
+     "textEn": "c) Reading the figure: minimum $\\approx0$, $Q_1\\approx20$, $M\\approx40$, $Q_3\\approx60$, maximum $\\approx100$, so $Q_3-Q_1\\approx40$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "d) Prestige：$Q_1=37.5$，$M=40.5$，$Q_3=42.5$，$\\mathrm{IQR}=5$。Luxury 的箱体约自 $46$ 到 $55$、中位线约 $50$，故 $M\\approx50$、$\\mathrm{IQR}\\approx9$。",
+     "textEn": "d) Prestige: $Q_1=37.5$, $M=40.5$, $Q_3=42.5$, $\\mathrm{IQR}=5$. The Luxury box runs from about $46$ to $55$ with the median near $50$, so $M\\approx50$ and $\\mathrm{IQR}\\approx9$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 a) 的数据只抄了 $8$ 个（漏掉一个 $3$），因此写成 $M=\\frac{10+11}{2}=10.5$、$Q_1=\\frac{3+6}{2}=4.5$；按题面 $9$ 个数应为 $M=10$、$Q_1=3$、$Q_3=13.5$。d) 原稿只读了 Prestige（$40.5$ 与 $5$），Luxury 未读，本站按图补估。c) 原稿未读数。",
+     "textEn": "In (a) the page copies only $8$ values (one $3$ is missing) and therefore writes $M=\\frac{10+11}{2}=10.5$ and $Q_1=\\frac{3+6}{2}=4.5$; with the $9$ values given, $M=10$, $Q_1=3$ and $Q_3=13.5$. In (d) only Prestige is read off ($40.5$ and $5$), so Luxury is estimated from the figure here. Part (c) is not read on the page."
+    }
+   ]
+  },
+  {
+   "no": "16",
+   "date": "2026-08-12",
+   "page": 6,
+   "file": "2026-08-12-p06-16.webp",
+   "nq": "notes/q/ch25/2026-08-12-p06-16.webp",
+   "topicZh": "统计·价比（物价指数）",
+   "topicEn": "Statistics: price relatives",
+   "zh": "下表是一间公司三个年份在四个方面的花费。A 是以 $2012$ 年为基期、$2013$ 年为计算期的价比；B 是以 $2012$ 年为基期、$2014$ 年为计算期的价比。求 $x$、$y$、$z$、$P$、$Q$、$R$ 的值。",
+   "en": "The table shows a company's expenditure on four items over three years. Column A is the price relative with $2012$ as the base year and $2013$ as the calculation year; column B uses $2012$ as the base and $2014$ as the calculation year. Find $x,y,z,P,Q,R$.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "项目",
+       "en": "Item"
+      },
+      {
+       "zh": "2012",
+       "en": "2012"
+      },
+      {
+       "zh": "2013",
+       "en": "2013"
+      },
+      {
+       "zh": "2014",
+       "en": "2014"
+      },
+      "A",
+      "B"
+     ],
+     "rows": [
+      [
+       {
+        "zh": "工资",
+        "en": "Wages"
+       },
+       20000,
+       30000,
+       30000,
+       150,
+       "$P$"
+      ],
+      [
+       {
+        "zh": "文具",
+        "en": "Stationery"
+       },
+       5000,
+       "$x$",
+       7000,
+       120,
+       140
+      ],
+      [
+       {
+        "zh": "维修",
+        "en": "Repair"
+       },
+       4000,
+       5000,
+       "$z$",
+       125,
+       150
+      ],
+      [
+       {
+        "zh": "其他",
+        "en": "Others"
+       },
+       6000,
+       "$Q$",
+       15000,
+       "$R$",
+       "—"
+      ]
+     ]
+    }
+   ],
+   "hint": "价比 $=\\dfrac{\\text{计算期价格}}{\\text{基期价格}}\\times100$；同一行里三个年份与两列价比互为倍数关系，缺哪个补哪个。",
+   "hintEn": "Price relative $=\\dfrac{\\text{price in the calculation year}}{\\text{price in the base year}}\\times100$. Within a row the three years and the two relatives are linked by ratios, so the missing entry follows from the others.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "文具：$120=\\dfrac{x}{5000}\\times100$，得 $x=6000$（校核 $B$：$\\dfrac{7000}{5000}\\times100=140$ ✓）。",
+     "textEn": "Stationery: $120=\\dfrac{x}{5000}\\times100$, so $x=6000$ (check $B$: $\\dfrac{7000}{5000}\\times100=140$ ✓)."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "工资：$A=150$ 与 $\\dfrac{30000}{20000}\\times100=150$ 相符，故 $P=\\dfrac{30000}{20000}\\times100=150$。",
+     "textEn": "Wages: $A=150$ agrees with $\\dfrac{30000}{20000}\\times100=150$, so $P=\\dfrac{30000}{20000}\\times100=150$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "维修：$150=\\dfrac{z}{4000}\\times100$，得 $z=6000$（校核 $A$：$\\dfrac{5000}{4000}\\times100=125$ ✓）。",
+     "textEn": "Repair: $150=\\dfrac{z}{4000}\\times100$, so $z=6000$ (check $A$: $\\dfrac{5000}{4000}\\times100=125$ ✓)."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "其他：$2014$ 年的价比为 $\\dfrac{15000}{6000}\\times100=250$；至于 $R=\\dfrac{Q}{6000}\\times100$，题表未给 $Q$，无法定值。",
+     "textEn": "Others: the $2014$ relative is $\\dfrac{15000}{6000}\\times100=250$; but $R=\\dfrac{Q}{6000}\\times100$ cannot be fixed because the table does not give $Q$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿这一栏写得混乱：先写 $\\dfrac{Q}{8000}\\times100=R$，又令 $Q=15000$，再用 $\\dfrac{15000}{5000}\\times100=187.5$ 得 $R$。表里并没有 $8000$ 与 $5000$，$15000$ 是 $2014$ 年的数，所以 $187.5$ 站不住。按表可定的只有 $x=6000$、$z=6000$、$P=150$；$Q$ 与 $R$ 需再给一个条件。",
+     "textEn": "The page is muddled here: it writes $\\dfrac{Q}{8000}\\times100=R$, then sets $Q=15000$, then uses $\\dfrac{15000}{5000}\\times100=187.5$ for $R$. Neither $8000$ nor $5000$ appears in the table, and $15000$ is the $2014$ figure, so $187.5$ does not stand. What the table determines is $x=6000$, $z=6000$ and $P=150$; $Q$ and $R$ need one more condition."
+    }
+   ]
+  },
+  {
+   "no": "12b",
+   "date": "2026-08-12",
+   "page": 6,
+   "file": "2026-08-12-p06-12.webp",
+   "nq": "notes/q/ch25/2026-08-12-p06-12.webp",
+   "topicZh": "统计·生活指数（加权指数）",
+   "topicEn": "Statistics: cost of living index",
+   "zh": "下表是某家庭在 $2007$ 年 $1$ 月与 $2009$ 年 $1$ 月各项开支，以 $2007$ 年 $1$ 月为基期，若 $2009$ 年 $1$ 月的生活费指数为 $123.38$，求 $a$、$b$、$c$、$d$ 的值。",
+   "en": "The table shows the expenditures of a family in January $2007$ and January $2009$. Taking January $2007$ as the base period, if the cost of living index for January $2009$ is $123.38$, find the values of $a,b,c,d$.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "项目",
+       "en": "Item"
+      },
+      {
+       "zh": "2007 (RM)",
+       "en": "2007 (RM)"
+      },
+      {
+       "zh": "2009 (RM)",
+       "en": "2009 (RM)"
+      },
+      {
+       "zh": "价比",
+       "en": "Price relative"
+      },
+      {
+       "zh": "权数",
+       "en": "Weight"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "食物",
+        "en": "Food"
+       },
+       "$a$",
+       585,
+       130,
+       30
+      ],
+      [
+       {
+        "zh": "衣着",
+        "en": "Clothing"
+       },
+       300,
+       363,
+       "$b$",
+       18
+      ],
+      [
+       {
+        "zh": "房租",
+        "en": "Rent"
+       },
+       250,
+       "$c$",
+       124,
+       20
+      ],
+      [
+       {
+        "zh": "交通",
+        "en": "Transport"
+       },
+       180,
+       207,
+       115,
+       "$d$"
+      ],
+      [
+       {
+        "zh": "其他",
+        "en": "Others"
+       },
+       80,
+       100,
+       125,
+       10
+      ]
+     ]
+    }
+   ],
+   "hint": "先由每一行的「价比 $=\\frac{2009\\text{ 价}}{2007\\text{ 价}}\\times100$」救回 $a,b,c$，再用生活费指数 $=\\frac{\\sum(\\text{价比}\\times\\text{权数})}{\\sum\\text{权数}}=123.38$ 解 $d$。",
+   "hintEn": "Recover $a,b,c$ from the row-wise relation price relative $=\\frac{2009\\text{ price}}{2007\\text{ price}}\\times100$, then solve for $d$ from the index $=\\frac{\\sum(\\text{relative}\\times\\text{weight})}{\\sum\\text{weight}}=123.38$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "食物：$130=\\dfrac{585}{a}\\times100$，得 $a=450$。",
+     "textEn": "Food: $130=\\dfrac{585}{a}\\times100$, so $a=450$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "衣着：$b=\\dfrac{363}{300}\\times100=121$。",
+     "textEn": "Clothing: $b=\\dfrac{363}{300}\\times100=121$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "房租：$124=\\dfrac{c}{250}\\times100$，得 $c=310$。",
+     "textEn": "Rent: $124=\\dfrac{c}{250}\\times100$, so $c=310$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "指数：$\\dfrac{130\\times30+121\\times18+124\\times20+115d+125\\times10}{30+18+20+d+10}=123.38$，即 $\\dfrac{9808+115d}{78+d}=123.38$。",
+     "textEn": "Index: $\\dfrac{130\\times30+121\\times18+124\\times20+115d+125\\times10}{30+18+20+d+10}=123.38$, i.e. $\\dfrac{9808+115d}{78+d}=123.38$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "展开：$9808+115d=9623.64+123.38d$，$184.36=8.38d$，得 $d=22$。",
+     "textEn": "Expanding: $9808+115d=9623.64+123.38d$, so $184.36=8.38d$ and $d=22$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿四问全对。同一题在 $08$-$19$ 第 $4$ 页又出现一次（老师重讲），本站只建这一卡。",
+     "textEn": "All four parts are correct. The same question reappears on page 4 of 08-19 (the teacher redid it); only this card is made for it."
+    }
+   ]
+  },
+  {
+   "no": "5b",
+   "date": "2026-08-12",
+   "page": 7,
+   "file": "2026-08-12-p07-5.webp",
+   "nq": "notes/q/ch25/2026-08-12-p07-5.webp",
+   "topicZh": "统计·不同基期的价比换算",
+   "topicEn": "Statistics: price relatives with different bases",
+   "zh": "下表是 A、B、C 三种零件以不同年份为基期及计算期的价比，求 $x$、$y$、$z$ 的值。",
+   "en": "The table shows the price relatives of three items A, B and C with different base and calculation years. Find $x,y,z$.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "计算期",
+       "en": "Calculation year"
+      },
+      {
+       "zh": "基期",
+       "en": "Base year"
+      },
+      "A",
+      "B",
+      "C"
+     ],
+     "rows": [
+      [
+       {
+        "zh": "2010",
+        "en": "2010"
+       },
+       {
+        "zh": "2005",
+        "en": "2005"
+       },
+       160,
+       "$x$",
+       170
+      ],
+      [
+       {
+        "zh": "2015",
+        "en": "2015"
+       },
+       {
+        "zh": "2005",
+        "en": "2005"
+       },
+       140,
+       190,
+       150
+      ],
+      [
+       {
+        "zh": "2015",
+        "en": "2015"
+       },
+       {
+        "zh": "2010",
+        "en": "2010"
+       },
+       "$z$",
+       210,
+       "$y$"
+      ]
+     ]
+    }
+   ],
+   "hint": "同一列里，换基期就等于两个价比相除：$\\dfrac{P_{2015}}{P_{2010}}=\\dfrac{P_{2015}/P_{2005}}{P_{2010}/P_{2005}}$。",
+   "hintEn": "In one column, changing the base just divides two relatives: $\\dfrac{P_{2015}}{P_{2010}}=\\dfrac{P_{2015}/P_{2005}}{P_{2010}/P_{2005}}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$z$（A 件 $2015$ 对 $2010$）$=\\dfrac{140}{160}\\times100=87.5$。",
+     "textEn": "$z$ (item A, 2015 over 2010) $=\\dfrac{140}{160}\\times100=87.5$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$x$（B 件 $2010$ 对 $2005$，由 $190$ 与 $210$ 反推）$=\\dfrac{190}{210}\\times100\\approx90.48$。",
+     "textEn": "$x$ (item B, 2010 over 2005, from $190$ and $210$) $=\\dfrac{190}{210}\\times100\\approx90.48$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$y$（C 件 $2015$ 对 $2010$）$=\\dfrac{150}{170}\\times100\\approx88.24$。",
+     "textEn": "$y$ (item C, 2015 over 2010) $=\\dfrac{150}{170}\\times100\\approx88.24$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 $z=87.5$、$x=90.5$ 都对，$y$ 却写成 $1.5\\times1.7\\times100=255$——那是把「$2015$ 对 $2005$」又乘一次基期，算出的是 $2015$ 年相对 $2005$ 的价比。$y$ 是「$2015$ 对 $2010$」，应为 $\\frac{150}{170}\\times100\\approx88.24$。本页上方题 $17$（A、B、C 三件的比较表只给 $x$、$y$ 两格）未解且缺条件，不另立卡。",
+     "textEn": "The page gets $z=87.5$ and $x=90.5$ right but writes $y$ as $1.5\\times1.7\\times100=255$, which is the 2015-over-2005 relative rather than $y$. $y$ is 2015 over 2010, so it is $\\frac{150}{170}\\times100\\approx88.24$. Question 17 at the top of the page (a comparison table with only $x$ and $y$ missing) is neither solved nor determined by the data, so no separate card is made."
+    }
+   ],
+   "files": [
+    "2026-08-12-p07-5.webp",
+    "2026-08-12-p07-17.webp"
+   ]
+  },
+  {
+   "no": "1b",
+   "date": "2026-08-19",
+   "page": 1,
+   "file": "2026-08-19-p01-1.webp",
+   "nq": "notes/q/ch25/2026-08-19-p01-1.webp",
+   "topicZh": "统计·由分组的平均数求中位数",
+   "topicEn": "Statistics: median from partial means",
+   "zh": "已知九个数的平均数是 $70$。若将这九个数按由小到大的顺序排列，前五个数的平均数是 $56$，后五个数的平均数是 $82$。求该组数据的中位数。",
+   "en": "The mean of nine numbers is $70$. If the nine numbers are arranged in ascending order, the mean of the first five numbers is $56$, and the mean of the last five numbers is $82$. Find the median of the data set.",
+   "hint": "前五个与后五个相加，正中间那个数被算了两遍。",
+   "hintEn": "Add the first five and the last five: the middle number is counted twice.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "九数总和 $=9\\times70=630$，前五个和 $=5\\times56=280$，后五个和 $=5\\times82=410$。",
+     "textEn": "The nine numbers total $9\\times70=630$; the first five total $5\\times56=280$ and the last five $5\\times82=410$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$x_5=280+410-630=60$，即中位数为 $60$。",
+     "textEn": "$x_5=280+410-630=60$, so the median is $60$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿正确。",
+     "textEn": "The page is correct."
+    }
+   ]
+  },
+  {
+   "no": "2b",
+   "date": "2026-08-19",
+   "page": 1,
+   "file": "2026-08-19-p01-2.webp",
+   "nq": "notes/q/ch25/2026-08-19-p01-2.webp",
+   "topicZh": "统计·含参频数表的中位数与众数",
+   "topicEn": "Statistics: median and mode of a table with a parameter",
+   "zh": "下表为一组升幂排列的分数分配。a) 试以 $m$ 表示，求中位数。b) 若平均分数为 $8$，试求 $m$ 的值。据此，求其众数。",
+   "en": "The table below shows the frequency distribution of scores in ascending order. a) Express the median in terms of $m$. b) If the mean score is $8$, find the value of $m$. Hence, find the mode.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "分数",
+       "en": "Score"
+      },
+      2,
+      "$m-2$",
+      7,
+      "$m+1$",
+      11,
+      14
+     ],
+     "rows": [
+      [
+       {
+        "zh": "频数",
+        "en": "Frequency"
+       },
+       3,
+       5,
+       3,
+       4,
+       5,
+       2
+      ]
+     ]
+    }
+   ],
+   "hint": "总人数 $22$，中位数是第 $11$ 与第 $12$ 个的平均；先累加频数看这两个落在哪一格。",
+   "hintEn": "There are $22$ students, so the median averages the 11th and 12th; accumulate the frequencies to see which cells they fall in.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "a) 总频数 $=3+5+3+4+5+2=22$。累积频数为 $3,8,11,15,20,22$，故第 $11$ 个是 $7$、第 $12$ 个是 $m+1$，中位数 $=\\dfrac{7+(m+1)}{2}=\\dfrac{m+8}{2}$。",
+     "textEn": "a) The total frequency is $3+5+3+4+5+2=22$. The cumulative frequencies are $3,8,11,15,20,22$, so the 11th score is $7$ and the 12th is $m+1$, giving the median $\\dfrac{7+(m+1)}{2}=\\dfrac{m+8}{2}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "b) $\\sum fx=2(3)+(m-2)(5)+7(3)+(m+1)(4)+11(5)+14(2)=9m+104$，而 $8\\times22=176$，故 $9m=72$，$m=8$。",
+     "textEn": "b) $\\sum fx=2(3)+(m-2)(5)+7(3)+(m+1)(4)+11(5)+14(2)=9m+104$, while $8\\times22=176$, so $9m=72$ and $m=8$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$m=8$ 时各分数为 $2,6,7,9,11,14$，频数 $3,5,3,4,5,2$：最高频 $5$ 出现在 $6$ 与 $11$，故众数为 $6$ 与 $11$（双众数）。",
+     "textEn": "With $m=8$ the scores are $2,6,7,9,11,14$ with frequencies $3,5,3,4,5,2$; the largest frequency $5$ occurs at $6$ and $11$, so the modes are $6$ and $11$ (bimodal)."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (a) 的 $M=\\frac{7+m+1}{2}$ 与 (b) 的式子都正确，(b) 停在 $m=$ 未算完，本站补 $m=8$ 并补出众数。",
+     "textEn": "Parts (a) and the equation in (b) are correct on the page, but (b) stops at $m=$; the site finishes it as $m=8$ and adds the mode."
+    }
+   ]
+  },
+  {
+   "no": "3b",
+   "date": "2026-08-19",
+   "page": 2,
+   "file": "2026-08-19-p02-1.webp",
+   "nq": "notes/q/ch25/2026-08-19-p02-1.webp",
+   "topicZh": "统计·正态近似求百分比",
+   "topicEn": "Statistics: normal approximation for percentages",
+   "zh": "下表是某工厂员工周薪的频数分布。(a) 求员工的平均周薪。(b) 求周薪超过 RM $950$ 的员工所占的百分比。(c) 若随机选出一名员工，求其周薪介于 RM $300$ 与 RM $499$ 之间的概率。",
+   "en": "The table below shows the frequency distribution of weekly wages of employees in a factory. (a) Find the mean weekly wage. (b) Find the percentage of employees whose weekly wage exceeds RM $950$. (c) If an employee is selected at random, find the probability that his weekly wage is between RM $300$ and RM $499$.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "周薪 (RM)",
+       "en": "Weekly wage (RM)"
+      },
+      "0-199",
+      "200-399",
+      "400-599",
+      "600-799",
+      "800-999",
+      "1000-1199"
+     ],
+     "rows": [
+      [
+       {
+        "zh": "频数",
+        "en": "Frequency"
+       },
+       65,
+       160,
+       250,
+       350,
+       150,
+       25
+      ]
+     ]
+    }
+   ],
+   "hint": "组中值取 $99.5,299.5,\\cdots,1099.5$；后两问把工资当正态分布，先标准化 $z=\\frac{x-\\mu}{\\sigma}$ 再查表。",
+   "hintEn": "Use mid-values $99.5,299.5,\\cdots,1099.5$; for the last two parts treat wages as normal and standardise with $z=\\frac{x-\\mu}{\\sigma}$ before reading the table.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "(a) $N=1000$，$\\sum fx=99.5(65)+299.5(160)+499.5(250)+699.5(350)+899.5(150)+1099.5(25)=586500$，故 $\\bar x=\\text{RM }586.50$。",
+     "textEn": "(a) $N=1000$ and $\\sum fx=99.5(65)+299.5(160)+499.5(250)+699.5(350)+899.5(150)+1099.5(25)=586500$, so $\\bar x=\\text{RM }586.50$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sum fx^2=400333250$，$\\sigma^2=\\dfrac{400333250}{1000}-586.5^2=400333.25-343981.25=56352$，$\\sigma\\approx237.4$。",
+     "textEn": "$\\sum fx^2=400333250$, so $\\sigma^2=\\dfrac{400333250}{1000}-586.5^2=400333.25-343981.25=56352$ and $\\sigma\\approx237.4$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "(b) $z=\\dfrac{950-586.5}{237.4}\\approx1.53$，$P(Z>1.53)=1-0.9370=0.0630$，约 $6.3\\%$。",
+     "textEn": "(b) $z=\\dfrac{950-586.5}{237.4}\\approx1.53$, $P(Z>1.53)=1-0.9370=0.0630$, about $6.3\\%$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "(c) $z_1=\\dfrac{300-586.5}{237.4}\\approx-1.21$，$z_2=\\dfrac{499-586.5}{237.4}\\approx-0.37$，故 $P(-1.21<Z<-0.37)=0.3557-0.1131=0.2426$，约 $24.3\\%$。",
+     "textEn": "(c) $z_1=\\dfrac{300-586.5}{237.4}\\approx-1.21$ and $z_2=\\dfrac{499-586.5}{237.4}\\approx-0.37$, so $P(-1.21<Z<-0.37)=0.3557-0.1131=0.2426$, about $24.3\\%$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (a) 的 $586.50$ 与 $\\sigma=237.13$ 与本站复算（$237.4$）只在四舍五入上有微差；(b) 的 $0.063$ 正确；(c) 原稿只写到 $P(\\ \\ <Z<\\ \\ )$ 就停，未查表，本站补完。",
+     "textEn": "The page's $586.50$ agrees, and its $\\sigma=237.13$ differs from the recomputation here ($237.4$) only by rounding; (b) $0.063$ is correct; in (c) the page stops at $P(\\ \\ <Z<\\ \\ )$ without reading the table, and the site finishes it."
+    }
+   ]
+  },
+  {
+   "no": "5c",
+   "date": "2026-08-19",
+   "page": 2,
+   "file": "2026-08-19-p02-5.webp",
+   "nq": "notes/q/ch25/2026-08-19-p02-5.webp",
+   "topicZh": "统计·由频数多边形求平均数与标准差",
+   "topicEn": "Statistics: mean and s.d. from a frequency polygon",
+   "zh": "图中所示的频数多边形代表 $20$ 名学生的考试分数分配情况。求 (a) 其平均数；(b) 标准差。",
+   "en": "The frequency polygon shown in the figure represents the distribution of exam scores of $20$ students. Find (a) the mean score; (b) the standard deviation.",
+   "hint": "先从多边形读出各分数的频数：$40$ 分 $4$ 人、$50$ 分 $10$ 人、$60$ 分 $6$ 人，$30$ 与 $70$ 分各 $0$ 人。",
+   "hintEn": "Read the frequencies off the polygon first: $4$ at $40$, $10$ at $50$, $6$ at $60$, and $0$ at both $30$ and $70$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "(a) $\\bar x=\\dfrac{30(0)+40(4)+50(10)+60(6)+70(0)}{4+10+6}=\\dfrac{1020}{20}=51$。",
+     "textEn": "(a) $\\bar x=\\dfrac{30(0)+40(4)+50(10)+60(6)+70(0)}{4+10+6}=\\dfrac{1020}{20}=51$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "(b) $\\dfrac{30^2(0)+40^2(4)+50^2(10)+60^2(6)+70^2(0)}{20}=\\dfrac{53000}{20}=2650$，$\\sigma^2=2650-51^2=2650-2601=49$，$\\sigma=7$。",
+     "textEn": "(b) $\\dfrac{30^2(0)+40^2(4)+50^2(10)+60^2(6)+70^2(0)}{20}=\\dfrac{53000}{20}=2650$, so $\\sigma^2=2650-51^2=2650-2601=49$ and $\\sigma=7$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把式子列对了，但分母写成 $4+10+6$ 之后没算出 $51$ 与 $7$ 的终值，本站补完。",
+     "textEn": "The page sets the formulas up correctly but stops before the final values $51$ and $7$; the site completes them."
+    }
+   ]
+  },
+  {
+   "no": "6b",
+   "date": "2026-08-19",
+   "page": 2,
+   "file": "2026-08-19-p02-6.webp",
+   "nq": "notes/q/ch25/2026-08-19-p02-6.webp",
+   "topicZh": "统计·平均数与标准差反求两数",
+   "topicEn": "Statistics: two unknowns from mean and s.d.",
+   "zh": "已知 $x,y$ 为正数。若数据 $8,10,x+y,x-y$ 的平均数为 $9$，标准差为 $\\sqrt5$，求 $x$ 与 $y$ 的值。",
+   "en": "Given that $x$ and $y$ are positive numbers. If the mean of the data $8,10,x+y,x-y$ is $9$ and the standard deviation is $\\sqrt5$, find the values of $x$ and $y$.",
+   "hint": "四个数相加时 $+y$ 与 $-y$ 相消，先得 $x$；平方时 $(x+y)^2+(x-y)^2=2x^2+2y^2$。",
+   "hintEn": "When adding the four values the $+y$ and $-y$ cancel, so $x$ comes first; when squaring, $(x+y)^2+(x-y)^2=2x^2+2y^2$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$8+10+x+y+x-y=4\\times9=36$，得 $18+2x=36$，$x=9$。",
+     "textEn": "$8+10+x+y+x-y=4\\times9=36$, so $18+2x=36$ and $x=9$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\sigma^2=\\dfrac{64+100+(x+y)^2+(x-y)^2}{4}-81=5$，即 $\\dfrac{164+2x^2+2y^2}{4}=86$。",
+     "textEn": "$\\sigma^2=\\dfrac{64+100+(x+y)^2+(x-y)^2}{4}-81=5$, i.e. $\\dfrac{164+2x^2+2y^2}{4}=86$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代入 $x=9$：$164+162+2y^2=344$，$2y^2=18$，$y^2=9$，因 $y>0$ 故 $y=3$。",
+     "textEn": "With $x=9$: $164+162+2y^2=344$, $2y^2=18$, $y^2=9$, and since $y>0$, $y=3$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿正确。",
+     "textEn": "The page is correct."
+    }
+   ]
+  },
+  {
+   "no": "7b",
+   "date": "2026-08-19",
+   "page": 3,
+   "file": "2026-08-19-p03-7.webp",
+   "nq": "notes/q/ch25/2026-08-19-p03-7.webp",
+   "topicZh": "统计·两组合并的平均数与标准差",
+   "topicEn": "Statistics: combined mean and s.d. of two groups",
+   "zh": "某班 $50$ 名学生中男生有 $20$ 人，女生有 $30$ 人。数学成绩方面，男生的平均分数为 $70$ 分，标准差为 $1$ 分；女生的平均分数为 $65$ 分，标准差为 $4$ 分。求全班数学成绩的平均值及标准差。",
+   "en": "In a class of $50$ students, there are $20$ boys and $30$ girls. In mathematics, the boys have a mean score of $70$ with a standard deviation of $1$, and the girls have a mean score of $65$ with a standard deviation of $4$. Find the mean and standard deviation of the mathematics scores for the whole class.",
+   "hint": "两组平均数相同才可以简单加权方差；这里不同，必须回到 $\\sum x^2=n(\\sigma^2+\\bar x^2)$ 再合并。",
+   "hintEn": "Only equal means allow just averaging the variances; here they differ, so go back to $\\sum x^2=n(\\sigma^2+\\bar x^2)$ and combine.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\bar x=\\dfrac{70\\times20+65\\times30}{50}=\\dfrac{3350}{50}=67$。",
+     "textEn": "$\\bar x=\\dfrac{70\\times20+65\\times30}{50}=\\dfrac{3350}{50}=67$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "男生 $\\sum x^2=20(1^2+70^2)=20\\times4901=98020$；女生 $\\sum y^2=30(4^2+65^2)=30\\times4241=127230$。",
+     "textEn": "Boys: $\\sum x^2=20(1^2+70^2)=20\\times4901=98020$; girls: $\\sum y^2=30(4^2+65^2)=30\\times4241=127230$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\sigma^2=\\dfrac{98020+127230}{50}-67^2=\\dfrac{225250}{50}-4489=4505-4489=16$，故 $\\sigma=4$。",
+     "textEn": "$\\sigma^2=\\dfrac{98020+127230}{50}-67^2=\\dfrac{225250}{50}-4489=4505-4489=16$, so $\\sigma=4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把女生的平方和写成 $30(65^2+4)=126870$，把 $4^2$ 当成 $4$，于是得 $\\sigma=2.96$。正确应为 $30(65^2+4^2)=127230$，$\\sigma=4$（幸运的是 $16$ 开方正好是整数）。",
+     "textEn": "The page writes the girls' sum of squares as $30(65^2+4)=126870$, using $4$ instead of $4^2$, and so gets $\\sigma=2.96$. It should be $30(65^2+4^2)=127230$, giving $\\sigma=4$."
+    }
+   ]
+  },
+  {
+   "no": "8b",
+   "date": "2026-08-19",
+   "page": 3,
+   "file": "2026-08-19-p03-8.webp",
+   "nq": "notes/q/ch25/2026-08-19-p03-8.webp",
+   "topicZh": "统计·由中位数与众数定两数",
+   "topicEn": "Statistics: two unknowns from median and mode",
+   "zh": "已知数据 $2,8,7,4,4,8,3,2,10,7,x,y$ 的中位数和众数分别是 $6$ 及 $7$。若 $x<y$，求 $x$ 及 $y$ 的值。据此，求数据的四分位差。",
+   "en": "Given that the median and mode of the data $2,8,7,4,4,8,3,2,10,7,x,y$ are $6$ and $7$ respectively. If $x<y$, find the values of $x$ and $y$. Hence, find the interquartile range of the data.",
+   "hint": "共 $12$ 个数，中位数是第 $6$ 与第 $7$ 个的平均；要让 $7$ 成为众数，必须让它出现三次。",
+   "hintEn": "There are $12$ values, so the median averages the 6th and 7th; for $7$ to be the mode it must appear three times.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "已知 $2,4,8$ 各出现两次、$7$ 出现两次，要使 $7$ 成为众数须再补一个 $7$，即 $y=7$。",
+     "textEn": "Among the given values $2,4,8$ each appear twice and so does $7$; to make $7$ the mode one more $7$ is needed, so $y=7$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "此时排序为 $2,2,3,4,4,x,7,7,7,8,8,10$ 附近；要中位数为 $6$，需第 $6$ 与第 $7$ 个平均为 $6$，即 $x+7=12$，$x=5$。",
+     "textEn": "The order is then $2,2,3,4,4,x,7,7,7,8,8,10$; the median is $6$ when the 6th and 7th average to $6$, i.e. $x+7=12$, so $x=5$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "排序后为 $2,2,3,4,4,5,7,7,7,8,8,10$：$Q_1=\\dfrac{3+4}{2}=3.5$，$Q_3=\\dfrac{7+8}{2}=7.5$，故四分位差 $=7.5-3.5=4$。",
+     "textEn": "Sorted: $2,2,3,4,4,5,7,7,7,8,8,10$; $Q_1=\\dfrac{3+4}{2}=3.5$ and $Q_3=\\dfrac{7+8}{2}=7.5$, so the interquartile range is $7.5-3.5=4$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿解出 $x=5$、$y=7$ 正确，但题面还要求四分位差，原稿未算，本站补 $4$。",
+     "textEn": "The page correctly gets $x=5$ and $y=7$ but does not work out the interquartile range the question also asks for; the site adds $4$."
+    }
+   ]
+  },
+  {
+   "no": "9b",
+   "date": "2026-08-19",
+   "page": 3,
+   "file": "2026-08-19-p03-9.webp",
+   "nq": "notes/q/ch25/2026-08-19-p03-9.webp",
+   "topicZh": "统计·由中位数与四分位距定两数",
+   "topicEn": "Statistics: two unknowns from median and IQR",
+   "zh": "一组数据按由小到大的顺序是 $1.1,\\,2.0,\\,x,\\,(x+0.2),\\,2.7,\\,(x+0.4),\\,(y-0.4),\\,3.5,\\,y,\\,3.8,\\,4.8,\\,6.1$。若数据的中位数是 $3$，四分位距是 $0.6$，求 $x$ 及 $y$ 的值。",
+   "en": "A set of data in ascending order is $1.1,\\,2.0,\\,x,\\,(x+0.2),\\,2.7,\\,(x+0.4),\\,(y-0.4),\\,3.5,\\,y,\\,3.8,\\,4.8,\\,6.1$. If the median of the data is $3$ and the interquartile range is $0.6$, find the values of $x$ and $y$.",
+   "hint": "$12$ 个数：中位数取第 $6$、$7$ 个，$Q_1$ 取第 $3$、$4$ 个，$Q_3$ 取第 $9$、$10$ 个；四分位距就是 $Q_3-Q_1$，不要再除以 $2$。",
+   "hintEn": "With $12$ values the median averages the 6th and 7th, $Q_1$ the 3rd and 4th, and $Q_3$ the 9th and 10th; the interquartile range is $Q_3-Q_1$ with no further division.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "中位数 $=\\dfrac{(x+0.4)+(y-0.4)}{2}=\\dfrac{x+y}{2}=3$，故 $x+y=6$。",
+     "textEn": "The median is $\\dfrac{(x+0.4)+(y-0.4)}{2}=\\dfrac{x+y}{2}=3$, so $x+y=6$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$Q_1=\\dfrac{x+(x+0.2)}{2}=x+0.1$，$Q_3=\\dfrac{y+3.8}{2}$。",
+     "textEn": "$Q_1=\\dfrac{x+(x+0.2)}{2}=x+0.1$ and $Q_3=\\dfrac{y+3.8}{2}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "由 $Q_3-Q_1=0.6$：$\\dfrac{y+3.8}{2}-x-0.1=0.6$，即 $y-2x=-2.4$。与 $x+y=6$ 联立得 $x=2.8$、$y=3.2$。",
+     "textEn": "From $Q_3-Q_1=0.6$: $\\dfrac{y+3.8}{2}-x-0.1=0.6$, i.e. $y-2x=-2.4$. Together with $x+y=6$ this gives $x=2.8$ and $y=3.2$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "本题条件彼此不相容：取 $x=2.8$ 时 $x+0.2=3.0>2.7$，与「由小到大」矛盾。原稿另得 $x=2.4$、$y=3.6$，那是因为把 $Q_3-Q_1$ 又除以 $2$（写成 $\\frac{Q_3-Q_1}{2}=0.6$）；这组值虽保住升序与中位数，但实际四分位距为 $1.2$。若严格按四分位距 $0.6$ 作答，答案就是 $x=2.8$、$y=3.2$，并须注明升序条件被破坏。",
+     "textEn": "The conditions in this question are mutually inconsistent: with $x=2.8$, $x+0.2=3.0>2.7$, contradicting the ascending order. The page instead gets $x=2.4$, $y=3.6$ because it divides $Q_3-Q_1$ by $2$ again (writing $\\frac{Q_3-Q_1}{2}=0.6$); those values keep the ascending order and the median, but the actual interquartile range is $1.2$. Answering strictly from the interquartile range $0.6$ gives $x=2.8$, $y=3.2$, with a note that the ordering fails."
+    }
+   ]
+  },
+  {
+   "no": "1c",
+   "date": "2026-08-19",
+   "page": 4,
+   "file": "2026-08-19-p04-1.webp",
+   "nq": "notes/q/ch25/2026-08-19-p04-1.webp",
+   "topicZh": "统计·变异系数比较两班",
+   "topicEn": "Statistics: coefficient of variation",
+   "zh": "下表是 A 班与 B 班学生的数学成绩。(a) 求：$(i)$ 每班的平均分；$(ii)$ 每班的标准差；$(iii)$ 每班的变异系数（答案取两位小数）。(b) 据此判断哪一班的数学表现较好。",
+   "en": "The mathematics scores of students in classes A and B are shown in the table below. (a) Find: $(i)$ the mean score for each class; $(ii)$ the standard deviation for each class; $(iii)$ the coefficient of variation for each class (answers to two decimal places). (b) Hence, determine which class has a better performance in mathematics.",
+   "tab": [
+    {
+     "head": [
+      {
+       "zh": "分数",
+       "en": "Score"
+      },
+      "30-39",
+      "40-49",
+      "50-59",
+      "60-69",
+      "70-80"
+     ],
+     "rows": [
+      [
+       {
+        "zh": "A 班",
+        "en": "Class A"
+       },
+       5,
+       7,
+       8,
+       6,
+       4
+      ],
+      [
+       {
+        "zh": "B 班",
+        "en": "Class B"
+       },
+       8,
+       5,
+       6,
+       3,
+       8
+      ]
+     ]
+    }
+   ],
+   "hint": "组中值取 $34.5,44.5,54.5,64.5,74.5$；变异系数 $v=\\frac{\\sigma}{\\bar x}\\times100\\%$，它把「离散程度」换算成相对量，才可以跨班比较。",
+   "hintEn": "Use mid-values $34.5,44.5,54.5,64.5,74.5$; the coefficient of variation $v=\\frac{\\sigma}{\\bar x}\\times100\\%$ turns the spread into a relative measure, which is what makes the two classes comparable.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "(i) A 班：$\\bar x=\\dfrac{34.5(5)+44.5(7)+54.5(8)+64.5(6)+74.5(4)}{30}=\\dfrac{1605}{30}=53.5$；B 班：$\\dfrac{34.5(8)+44.5(5)+54.5(6)+64.5(3)+74.5(8)}{30}=\\dfrac{1615}{30}\\approx53.83$。",
+     "textEn": "(i) Class A: $\\bar x=\\dfrac{34.5(5)+44.5(7)+54.5(8)+64.5(6)+74.5(4)}{30}=\\dfrac{1605}{30}=53.5$; class B: $\\dfrac{34.5(8)+44.5(5)+54.5(6)+64.5(3)+74.5(8)}{30}=\\dfrac{1615}{30}\\approx53.83$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "(ii) A 班 $\\sum fx^2=90737.5$，$\\sigma^2=\\dfrac{90737.5}{30}-53.5^2=3024.58-2862.25=162.33$，$\\sigma\\approx12.74$；B 班 $\\sum fx^2=94126.5$，$\\sigma^2=3137.55-2897.67=239.88$，$\\sigma\\approx15.49$。",
+     "textEn": "(ii) Class A: $\\sum fx^2=90737.5$, $\\sigma^2=\\dfrac{90737.5}{30}-53.5^2=3024.58-2862.25=162.33$, $\\sigma\\approx12.74$; class B: $\\sum fx^2=94126.5$, $\\sigma^2=3137.55-2897.67=239.88$, $\\sigma\\approx15.49$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "(iii) $v_A=\\dfrac{12.74}{53.5}\\times100\\%\\approx23.82\\%$，$v_B=\\dfrac{15.49}{53.83}\\times100\\%\\approx28.78\\%$。",
+     "textEn": "(iii) $v_A=\\dfrac{12.74}{53.5}\\times100\\%\\approx23.82\\%$ and $v_B=\\dfrac{15.49}{53.83}\\times100\\%\\approx28.78\\%$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "(b) 两班平均分几乎相同，而 $v_A<v_B$，A 班的成绩较集中、较稳定，故 A 班表现较好。",
+     "textEn": "(b) The two means are almost equal while $v_A<v_B$, so class A's scores are more concentrated and steadier; class A performs better."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿给 A 班 $53.57$、$12.85$、$23.99\\%$，B 班 $52.97$、$15.66$、$29.02\\%$，与本站（$53.5$、$12.74$、$23.82\\%$ / $53.83$、$15.49$、$28.78\\%$）只差在组中值的取法，结论相同。原稿的 $v_B$ 手写为 $29.02\\%$，按它自己的 $15.66/52.97$ 应为 $29.57\\%$，抄写时有小误差。",
+     "textEn": "The page gives $53.57$, $12.85$, $23.99\\%$ for A and $52.97$, $15.66$, $29.02\\%$ for B, which differ from the values here ($53.5$, $12.74$, $23.82\\%$ / $53.83$, $15.49$, $28.78\\%$) only through the choice of mid-values; the conclusion is the same. The page's $v_B$ is written as $29.02\\%$, although its own $15.66/52.97$ gives $29.57\\%$, a small copying slip."
+    }
+   ]
+  }
  ]
 }
