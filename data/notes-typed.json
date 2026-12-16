@@ -38715,5 +38715,2787 @@
         }
       ]
     }
+  ],
+  "19": [
+    {
+      "no": "1",
+      "date": "2026-05-27",
+      "page": 1,
+      "file": "2026-05-27-p01-1.webp",
+      "nq": "notes/q/ch19/2026-05-27-p01-1.webp",
+      "topicZh": "乘法原理·分步选取",
+      "topicEn": "Multiplication principle: choosing in stages",
+      "zh": "一家餐厅提供 $5$ 种主菜、$4$ 种汤品和 $3$ 种甜点。若一份套餐需包含一种主菜、一种汤品和一种甜点，问共有多少种不同的套餐选择？",
+      "en": "A restaurant offers 5 main dishes, 4 soups, and 3 desserts. If a set meal must include one main dish, one soup, and one dessert, how many different set meal choices are there?",
+      "hint": "一份套餐是由「选主菜、选汤、选甜点」三步连起来的一件事，三步都完成才算一种套餐，所以用乘法原理，把三个数相乘。",
+      "hintEn": "One set meal is a single job made of three steps (choose a main, a soup, a dessert); all three must happen, so the multiplication principle applies and the three counts are multiplied.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "选主菜 $5$ 种、选汤 $4$ 种、选甜点 $3$ 种，三步互相独立，各自完成后才组成一份套餐：$5\\times4\\times3=60$。",
+          "textEn": "There are $5$ mains, $4$ soups and $3$ desserts; the three steps are independent and together make one meal: $5\\times4\\times3=60$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "写成组合记号就是 $5C_{1}\\times4C_{1}\\times3C_{1}=60$ 种。",
+          "textEn": "In combination notation this is $5C_{1}\\times4C_{1}\\times3C_{1}=60$ choices."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "老师在页边用同一页举了「加法原理」的对照例子：从 $P$ 到 $KL$ 若只有单向交通，$5$ 趟火车 $+$ $4$ 班飞机 $+$ $6$ 趟巴士 $=15$ 种（分类相加）；若中途要经 $J$ 转车，则是 $(3$ 巴士 $+4$ 火车$)\\times(5$ 巴士 $+2$ 飞机$)=7\\times7=49$ 种（分步相乘）。做题先判断是「或」还是「且」。",
+          "textEn": "On the same page the teacher contrasts the addition principle: getting from $P$ to $KL$ by any single means gives $5$ trains plus $4$ flights plus $6$ buses, i.e. $15$ (add the classes); if the trip must go through $J$, then $(3$ buses $+4$ trains$)\\times(5$ buses $+2$ flights$)=7\\times7=49$ (multiply the stages). Decide first whether the cases are alternatives or stages."
+        }
+      ]
+    },
+    {
+      "no": "2",
+      "date": "2026-05-27",
+      "page": 1,
+      "file": "2026-05-27-p01-2.webp",
+      "nq": "notes/q/ch19/2026-05-27-p01-2.webp",
+      "topicZh": "先选代表再选组长·不能重复计数",
+      "topicEn": "Choose the pair, then the leader without double counting",
+      "zh": "某班级有 $10$ 名男生和 $8$ 名女生。老师要从中选出一名男生和一名女生组成代表小组，然后再从剩下的学生中选出一名组长（组长可以是男生或女生）。问共有多少种不同的选择方式？",
+      "en": "In a class there are $10$ boys and $8$ girls. The teacher selects one boy and one girl to form a representative pair, and then from the remaining students chooses a leader (the leader can be a boy or a girl). How many different ways are there to make this selection?",
+      "hint": "分两步：先按性别各选一人（$10\\times8$），此时班上只剩 $18-2=16$ 人可选组长，不是 $18$ 也不是 $17$。",
+      "hintEn": "Two stages: first pick one boy and one girl ($10\\times8$); at that moment only $18-2=16$ students remain eligible as leader, not $18$ and not $17$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "选代表小组：男生 $10$ 选 $1$、女生 $8$ 选 $1$，共 $10\\times8=80$ 种。",
+          "textEn": "Forming the pair: $10$ choices of boy and $8$ of girl, so $10\\times8=80$ ways."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "选完两人后剩下 $16$ 人，组长有 $16$ 种选法：$80\\times16=1280$ 种。",
+          "textEn": "After the pair is chosen $16$ students remain, so there are $16$ choices for leader: $80\\times16=1280$ ways."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $1280$。易错处是把组长写成 $18$ 种（忘了两人已被选走）或 $17$ 种（只减了一个人）。",
+          "textEn": "The sheet prints Ans $1280$. The common slip is to use $18$ for the leader (forgetting both are already chosen) or $17$ (subtracting only one)."
+        }
+      ]
+    },
+    {
+      "no": "3",
+      "date": "2026-05-27",
+      "page": 1,
+      "file": "2026-05-27-p01-3.webp",
+      "nq": "notes/q/ch19/2026-05-27-p01-3.webp",
+      "topicZh": "组合·任选若干人",
+      "topicEn": "Combination: choosing a group",
+      "zh": "从 $10$ 名学生中选出 $4$ 人参加比赛，有多少种不同的选法？",
+      "en": "From 10 students, choose 4 to participate in a competition. How many different selections are there?",
+      "hint": "只选人不排位，用组合 $10C_{4}$；顺序不同不算新的一种。",
+      "hintEn": "Only a group is chosen, with no ordering, so use $10C_{4}$; a different order is not a different selection.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$10C_{4}=\\dfrac{10\\times9\\times8\\times7}{4!}=\\dfrac{5040}{24}=210$。",
+          "textEn": "$10C_{4}=\\dfrac{10\\times9\\times8\\times7}{4!}=\\dfrac{5040}{24}=210$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $210$。若题目改成「选 4 人分别担任 4 个职务」，就变成排列 $10P_{4}=5040$。",
+          "textEn": "The sheet prints Ans $210$. If the four chosen students were assigned four different posts, it would be a permutation, $10P_{4}=5040$."
+        }
+      ]
+    },
+    {
+      "no": "4",
+      "date": "2026-05-27",
+      "page": 2,
+      "file": "2026-05-27-p02-4.webp",
+      "nq": "notes/q/ch19/2026-05-27-p02-4.webp",
+      "topicZh": "数字不重复的三位数·分类处理首位与末位",
+      "topicEn": "Three-digit numbers without repetition: treat the first and last digits by cases",
+      "zh": "用数字 $1,2,3,4,5,6$ 组成多少个<br>a) 没有重复数字的三位数；<br>b) 数字不重复的大于 $300$ 的三位数；<br>c) 数字不重复的三位数偶数。",
+      "en": "Using the digits $1,2,3,4,5,6$, form<br>a) three-digit numbers with no repeated digits;<br>b) three-digit numbers bigger than $300$ with no repeated digits;<br>c) three-digit even numbers with no repeated digits.",
+      "hint": "三位数从 $6$ 个数字里各取一位填百、十、个位；(b) 的约束在百位（要 $3$ 以上），(c) 的约束在个位（要是偶数），都从受限制的那一位先选。",
+      "hintEn": "A three-digit number fills the hundreds, tens and units from the six digits. In (b) the restriction sits on the hundreds digit (at least $3$), in (c) on the units digit (must be even), so start from the restricted position.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "百位 $6$ 选 $1$，十位剩 $5$ 选 $1$，个位剩 $4$ 选 $1$：$6P_{3}=6\\times5\\times4=120$。",
+          "textEn": "$6$ choices for the hundreds, then $5$ for the tens and $4$ for the units: $6P_{3}=6\\times5\\times4=120$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "百位只能取 $4,5,6$ 共有 $4$ 种（$3$ 也算，$312>300$），余下两位从剩 $5$ 个数字取 $2$ 排列：$4P_{1}\\times5P_{2}=4\\times20=80$。",
+          "textEn": "The hundreds digit must be $3,4,5$ or $6$, i.e. $4$ choices ($3$ counts because $312>300$); the other two places take $2$ of the remaining $5$ digits: $4P_{1}\\times5P_{2}=4\\times20=80$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "个位只能取 $2,4,6$ 共 $3$ 种，前两位从剩 $5$ 个数字取 $2$ 排列：$3P_{1}\\times5P_{2}=3\\times20=60$。",
+          "textEn": "The units digit must be $2,4$ or $6$, i.e. $3$ choices; the first two places take $2$ of the remaining $5$ digits: $3P_{1}\\times5P_{2}=3\\times20=60$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $120,80,60$，与本站一致；老师在图下批「都可以」，指 (a) 既可按 $6P_{3}$ 也可按 $6P_{1}\\times5P_{1}\\times4P_{1}$ 算。",
+          "textEn": "The sheet prints Ans $120,80,60$, matching. Under (a) the teacher notes either route works: $6P_{3}$ or $6P_{1}\\times5P_{1}\\times4P_{1}$."
+        }
+      ]
+    },
+    {
+      "no": "5",
+      "date": "2026-05-27",
+      "page": 4,
+      "file": "2026-05-27-p04-5.webp",
+      "nq": "notes/q/ch19/2026-05-27-p04-5.webp",
+      "topicZh": "解含排列数的方程",
+      "topicEn": "Solving equations that involve permutations",
+      "zh": "求下列各式中 $n$ 或 $r$ 的值：<br>a) $\\dfrac{(n+1)!}{n!}=42$；<br>b) $127\\left({}_{2n}P_{3}\\right)={}_{2n}P_{4}$；<br>c) $18\\left({}_{n-1}P_{2}\\right)={}_{n}P_{3}$；<br>d) ${}_{2n+1}P_{4}=132\\left({}_{n}P_{3}\\right)$；<br>e) $4\\left({}_{10}P_{r-1}\\right)={}_{10}P_{r}$；<br>f) $6\\left({}_{9}P_{r-2}\\right)={}_{9}P_{r}$。",
+      "en": "Find $n$ or $r$ in each of the following:<br>a) $\\dfrac{(n+1)!}{n!}=42$;<br>b) $127\\left({}_{2n}P_{3}\\right)={}_{2n}P_{4}$;<br>c) $18\\left({}_{n-1}P_{2}\\right)={}_{n}P_{3}$;<br>d) ${}_{2n+1}P_{4}=132\\left({}_{n}P_{3}\\right)$;<br>e) $4\\left({}_{10}P_{r-1}\\right)={}_{10}P_{r}$;<br>f) $6\\left({}_{9}P_{r-2}\\right)={}_{9}P_{r}$.",
+      "hint": "核心手段是「同底的两个排列数相除，长的那串会短一截」：${}_{m}P_{k+1}\\div{}_{m}P_{k}=m-k$。把不想要的因子约掉，剩下的就是一两个未知数的一次或二次方程。",
+      "hintEn": "The key move is dividing two permutations with the same lower index, where the longer product loses its tail: ${}_{m}P_{k+1}\\div{}_{m}P_{k}=m-k$. Cancel the unwanted factors and what remains is linear or quadratic in the unknown.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$\\dfrac{(n+1)!}{n!}=n+1=42$，故 $n=41$。",
+          "textEn": "$\\dfrac{(n+1)!}{n!}=n+1=42$, so $n=41$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "两边同除以 ${}_{2n}P_{3}$：$127=\\dfrac{{}_{2n}P_{4}}{{}_{2n}P_{3}}=2n-3$，故 $2n=130$，$n=65$。",
+          "textEn": "Divide by ${}_{2n}P_{3}$: $127=\\dfrac{{}_{2n}P_{4}}{{}_{2n}P_{3}}=2n-3$, so $2n=130$ and $n=65$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "展开成阶乘：$18(n-1)(n-2)=n(n-1)(n-2)(n-3)$。因 $n\\ge4$，两边约去 $(n-1)(n-2)$，得 $18=n(n-3)$，即 $n^{2}-3n-18=0$，$(n-6)(n+3)=0$，故 $n=6$（$n=-3$ 舍）。",
+          "textEn": "Expand: $18(n-1)(n-2)=n(n-1)(n-2)(n-3)$. Since $n\\ge4$, cancel $(n-1)(n-2)$ to get $18=n(n-3)$, i.e. $n^{2}-3n-18=0$ or $(n-6)(n+3)=0$, so $n=6$ (reject $n=-3$)."
+        },
+        {
+          "label": "d",
+          "labelEn": "d",
+          "text": "${}_{2n+1}P_{4}=(2n+1)(2n)(2n-1)(2n-2)$，${}_{n}P_{3}=n(n-1)(n-2)$。代 $n=5$ 验算：左边 ${}_{11}P_{4}=11\\times10\\times9\\times8=7920$，右边 $132\\times5\\times4\\times3=7920$，成立，故 $n=5$。",
+          "textEn": "Here ${}_{2n+1}P_{4}=(2n+1)(2n)(2n-1)(2n-2)$ and ${}_{n}P_{3}=n(n-1)(n-2)$. Checking $n=5$: the left side is ${}_{11}P_{4}=11\\times10\\times9\\times8=7920$ and the right side is $132\\times5\\times4\\times3=7920$, so $n=5$."
+        },
+        {
+          "label": "e",
+          "labelEn": "e",
+          "text": "同除以 ${}_{10}P_{r-1}$：$4=\\dfrac{{}_{10}P_{r}}{{}_{10}P_{r-1}}=10-(r-1)=11-r$，故 $r=7$。",
+          "textEn": "Divide by ${}_{10}P_{r-1}$: $4=\\dfrac{{}_{10}P_{r}}{{}_{10}P_{r-1}}=10-(r-1)=11-r$, so $r=7$."
+        },
+        {
+          "label": "f",
+          "labelEn": "f",
+          "text": "$6=\\dfrac{{}_{9}P_{r}}{{}_{9}P_{r-2}}=(11-r)(10-r)$，即 $r^{2}-21r+104=0$，$(r-8)(r-13)=0$，因 $r\\le9$ 故 $r=8$。",
+          "textEn": "$6=\\dfrac{{}_{9}P_{r}}{{}_{9}P_{r-2}}=(11-r)(10-r)$, i.e. $r^{2}-21r+104=0$ or $(r-8)(r-13)=0$; since $r\\le9$, $r=8$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "题 5 的题干与 (a)(c)(e)(f) 的起手写在上一页，解答跨到本页，两片收在同一张卡里。老师在 (d) 旁批「6 个」，与本题验算不符（$n=5$ 才使两边都等于 $7920$），应是标注小问数。同一片里另有一组无编号的「求 $n$ 或 $r$」：$16C_{r+3}=16C_{7-r}$ 得 $r=2$；$30C_{r}=30C_{r+2}$ 得 $r=14$；$nC_{8}=nC_{7}$ 得 $n=15$，依「同片另有完整题目不单独建卡」的口径记在这里。",
+          "textEn": "The stem of Q5 and the opening of (a)(c)(e)(f) are on the previous page and the working runs onto this one, so both slices belong to the same card. The teacher writes 6 ge beside (d), which does not fit the check ($n=5$ makes both sides $7920$); it is most likely a count of the sub-parts. The same slice also holds an unnumbered group: $16C_{r+3}=16C_{7-r}$ gives $r=2$, $30C_{r}=30C_{r+2}$ gives $r=14$, and $nC_{8}=nC_{7}$ gives $n=15$; following the rule that a second complete question on one slice is not given its own card, they are recorded here."
+        }
+      ],
+      "files": [
+        "2026-05-27-p03-5.webp",
+        "2026-05-27-p04-5.webp"
+      ]
+    },
+    {
+      "no": "6",
+      "date": "2026-05-27",
+      "page": 2,
+      "file": "2026-05-27-p02-6.webp",
+      "nq": "notes/q/ch19/2026-05-27-p02-6.webp",
+      "topicZh": "全排列与插空法·辅音不相邻",
+      "topicEn": "Full arrangement and the gap method: no two consonants adjacent",
+      "zh": "有 $8$ 个不同的字母：$a,e,i,o$（元音）和 $b,c,d,f$（辅音）。<br>a) 将它们全部排列，有多少种排法？<br>b) 若所有辅音都不能相邻，有多少个不同的排法？",
+      "en": "There are 8 distinct letters: $a,e,i,o$ (vowels) and $b,c,d,f$ (consonants).<br>a) How many arrangements are there if we use all letters?<br>b) If no two consonants are adjacent, how many distinct strings can be formed?",
+      "hint": "(b) 用插空法：先把 $4$ 个元音排好（$4!$），它们之间和两端共 $5$ 个空位，再从这 $5$ 个空位里选 $4$ 个放辅音并排序（${}_{5}P_{4}$）。",
+      "hintEn": "For (b) use the gap method: arrange the four vowels first ($4!$), which creates five gaps (including the two ends); then choose four of those gaps and order the consonants into them (${}_{5}P_{4}$).",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$8$ 个字母全排列：${}_{8}P_{8}=8!=40320$。",
+          "textEn": "All eight letters in a row: ${}_{8}P_{8}=8!=40320$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "先排元音 $a,e,i,o$：$4!=24$ 种，排好后形成 $\\square\\,v\\,\\square\\,v\\,\\square\\,v\\,\\square\\,v\\,\\square$ 共 $5$ 个空位。辅音 $4$ 个互不相邻，就是从 $5$ 个空位里取 $4$ 个再排序：${}_{5}P_{4}=5\\times4\\times3\\times2=120$。",
+          "textEn": "Arrange the vowels $a,e,i,o$: $4!=24$ ways, creating five gaps. The four consonants must occupy four different gaps, chosen and ordered: ${}_{5}P_{4}=5\\times4\\times3\\times2=120$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "合计 $4!\\times{}_{5}P_{4}=24\\times120=2880$。",
+          "textEn": "Altogether $4!\\times{}_{5}P_{4}=24\\times120=2880$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $40320,\\,2880$。老师在图旁画了 $\\vee\\circ\\vee\\circ\\vee\\circ\\circ\\vee$ 的示意图，标出「插空」；若反过来先排辅音（$4!$）再插元音，会有 $5$ 个空但元音只有 $4$ 个、且两端可空，数目变成 ${}_{5}P_{4}\\times4!$ 之外的另一种算法，容易多算，不如先用元音打底。",
+          "textEn": "The sheet prints Ans $40320,2880$. The teacher sketches the alternating pattern and labels the gap method. Doing it the other way round (arrange the consonants, then place vowels) is easy to overcount, so the vowels are laid out first."
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "date": "2026-05-27",
+      "page": 2,
+      "file": "2026-05-27-p02-7.webp",
+      "nq": "notes/q/ch19/2026-05-27-p02-7.webp",
+      "topicZh": "相邻、不相邻、交替排列四种问法",
+      "topicEn": "Adjacent, separated and alternating arrangements",
+      "zh": "有 $8$ 个字母 $a,c,d,e,i,h,k,o$ 排列，下列有多少种排法？<br>a) 若 $8$ 个字母全排列；<br>b) 若辅音不相邻；<br>c) 若元音必须相邻；<br>d) 若元音辅音交替排列。",
+      "en": "Eight letters $a,c,d,e,i,h,k,o$ are arranged. How many arrangements are there if<br>a) all eight letters are used;<br>b) the consonants cannot be adjacent;<br>c) the vowels must be adjacent;<br>d) the consonants and vowels alternate?",
+      "hint": "四种问法对应四种套路：全排 $8!$；不相邻用插空；相邻用捆绑（把 $aeio$ 当一个整体）；交替则只能「元-辅-元-辅…」这一种骨架，再各排 $4!$。",
+      "hintEn": "Four wordings, four devices: everything is $8!$; separated means gaps; adjacent means bundling $aeio$ into one block; alternating allows only the single skeleton vowel-consonant-vowel-... with each group arranged in $4!$ ways.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$8!=40320$。",
+          "textEn": "$8!=40320$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "元音 $a,e,i,o$ 先排 $4!=24$，形成 $5$ 个空位，辅音 $c,d,h,k$ 取 $4$ 个空位排序 ${}_{5}P_{4}=120$，共 $4!\\times{}_{5}P_{4}=2880$。",
+          "textEn": "Arrange $a,e,i,o$ first ($4!=24$), making five gaps; place $c,d,h,k$ into four of them, ${}_{5}P_{4}=120$, so $4!\\times{}_{5}P_{4}=2880$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "捆绑法：把 $a,e,i,o$ 捆成一块，与 $c,d,h,k$ 共 $5$ 个单元排 $5!=120$，块内再排 $4!=24$，共 $5!\\times4!=2880$。",
+          "textEn": "Bundling: treat $a,e,i,o$ as one block, giving $5$ units with $c,d,h,k$ to arrange, $5!=120$; inside the block $4!=24$, so $5!\\times4!=2880$."
+        },
+        {
+          "label": "d",
+          "labelEn": "d",
+          "text": "交替只能是「元辅元辅元辅元辅」，元音占 $1,3,5,7$ 位、辅音占 $2,4,6,8$ 位：$4!\\times4!\\times2=1152$（乘 $2$ 是允许「辅元辅元…」另一种骨架）。",
+          "textEn": "Alternation allows only vowel-consonant-vowel-... or the reverse: $4!\\times4!\\times2=1152$, the factor $2$ covering the two possible skeletons."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $40320,\\,2880,\\,2880,\\,1152$。老师在右侧另写了「$5$ 男 $4$ 女，女生不相邻 $/\\ $女生相邻」两个同类小题作对照：女生不相邻 $5!\\times{}_{6}P_{4}$、女生相邻 $6!\\times4!$。",
+          "textEn": "The sheet prints Ans $40320,2880,2880,1152$. On the right the teacher adds two parallel mini-cases with $5$ men and $4$ women: women separated $5!\\times{}_{6}P_{4}$ and women adjacent $6!\\times4!$."
+        }
+      ]
+    },
+    {
+      "no": "8",
+      "date": "2026-05-27",
+      "page": 3,
+      "file": "2026-05-27-p03-8.webp",
+      "nq": "notes/q/ch19/2026-05-27-p03-8.webp",
+      "topicZh": "九人排队·中间、两端、相邻、分开、左右次序",
+      "topicEn": "Nine people in a line: middle, ends, adjacent, separated, left-right order",
+      "zh": "有 $9$ 个人站成一排，以下有多少种排法。<br>a) 特殊人物 $A$ 必须站在中间；<br>b) $AB$ 两人站在两端；<br>c) $AB$ 两人必须相邻；<br>d) $AB$ 两人必须分开；<br>e) $A$ 必须在 $B$ 的右边。",
+      "en": "Nine people stand in a line. How many ways are there if<br>a) person $A$ stands in the middle;<br>b) $A$ and $B$ stand at the two ends;<br>c) $A$ and $B$ are adjacent;<br>d) $A$ and $B$ are separated;<br>e) $A$ stands to the right of $B$?",
+      "hint": "a、b 是「先钉住受限位置再排其余」；c 用捆绑；d 用「总数减相邻」；e 利用对称性——$A$ 在 $B$ 右和在 $B$ 左的机会各半，直接总排数除以 $2$。",
+      "hintEn": "Parts a and b pin the restricted positions first; c bundles; d subtracts the adjacent case from the total; e uses symmetry, since being right of $B$ and left of $B$ are equally likely, so halve the total.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$A$ 固定在正中（第 $5$ 位），其余 $8$ 人任意排：$8!=40320$。",
+          "textEn": "With $A$ fixed in the middle seat, the other eight are free: $8!=40320$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$A$、$B$ 占两端有 $2$ 种放法，中间 $7$ 人排 $7!$：$2\\times7!=10080$。",
+          "textEn": "$A$ and $B$ occupy the two ends in $2$ ways and the middle seven arrange in $7!$: $2\\times7!=10080$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "捆绑：$AB$ 作为一个单元，与其余 $7$ 人共 $8$ 个单元排 $8!$，内部 $2!$ 种：$8!\\times2!=80640$。",
+          "textEn": "Bundle: $AB$ counts as one unit, giving $8$ units with the other seven, $8!$, times $2!$ inside: $8!\\times2!=80640$."
+        },
+        {
+          "label": "d",
+          "labelEn": "d",
+          "text": "总数减相邻：$9!-8!\\times2!=362880-80640=282240$。也可用插空法：先排其余 $7$ 人成 $7!$，产生 $8$ 个空位放 $A$、$B$，${}_{8}P_{2}=56$，得 $7!\\times{}_{8}P_{2}=5040\\times56=282240$。",
+          "textEn": "Total minus adjacent: $9!-8!\\times2!=362880-80640=282240$. By gaps: arrange the other seven ($7!$), making eight gaps for $A$ and $B$, ${}_{8}P_{2}=56$, giving $7!\\times{}_{8}P_{2}=5040\\times56=282240$."
+        },
+        {
+          "label": "e",
+          "labelEn": "e",
+          "text": "$A$ 与 $B$ 谁在左谁在右共 $9!=362880$ 种排法，两种次序机会均等，故 $A$ 在 $B$ 右边的有 $9!\\div2=181440$ 种。",
+          "textEn": "Across all $9!=362880$ arrangements, $A$ is right of $B$ exactly as often as left of $B$, so $9!\\div2=181440$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未给答案，五个算式由本站补完并验算；老师 (d) 写的是 $7!\\times{}_{8}P_{2}$、(e) 写 $9!\\div2$，与本卡一致。",
+          "textEn": "The sheet gives no answers; the five values are worked out and checked here. The teacher's (d) uses $7!\\times{}_{8}P_{2}$ and (e) uses $9!\\div2$, matching this card."
+        }
+      ]
+    },
+    {
+      "no": "9",
+      "date": "2026-05-27",
+      "page": 3,
+      "file": "2026-05-27-p03-9.webp",
+      "nq": "notes/q/ch19/2026-05-27-p03-9.webp",
+      "topicZh": "捆绑法·偶数必须相邻",
+      "topicEn": "Bundling: the even digits must be adjacent",
+      "zh": "用数字 $1,2,3,4,5$ 组成多少个没有重复数字的五位数，其中偶数必须相邻。",
+      "en": "Using the digits $1,2,3,4,5$, how many five-digit numbers with no repeated digits can be formed such that all even digits are adjacent?",
+      "hint": "偶数只有 $2$ 和 $4$，把它们捆成一块，与 $1,3,5$ 一起就是 $4$ 个单元排 $4!$，块内 $2!$ 种顺序。",
+      "hintEn": "The only even digits are $2$ and $4$; bundle them into one block, which together with $1,3,5$ gives $4$ units arranged in $4!$ ways, with $2!$ orders inside the block.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "把 $2,4$ 捆绑为一个单元，加上 $1,3,5$ 共 $4$ 个单元：$4!=24$。",
+          "textEn": "Treat $2,4$ as one unit, giving four units with $1,3,5$: $4!=24$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "块内 $2$ 与 $4$ 可互换：$2!=2$。总数 $4!\\times2!=48$。",
+          "textEn": "Inside the block $2$ and $4$ can swap: $2!=2$. Total $4!\\times2!=48$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "原卷未印答案，$48$ 由本站算出。若题意是「$2$、$4$ 都要出现且相邻」，答案正是 $48$；若允许不用某些数字（则不是五位数，不符合「用五个数字组成五位数」）。",
+          "textEn": "No answer is printed; $48$ is computed here. The reading is that both $2$ and $4$ are used and adjacent, which is what a five-digit number from these five digits requires."
+        }
+      ]
+    },
+    {
+      "no": "10",
+      "date": "2026-05-27",
+      "page": 3,
+      "file": "2026-05-27-p03-10.webp",
+      "nq": "notes/q/ch19/2026-05-27-p03-10.webp",
+      "topicZh": "四位数偶数·末位优先",
+      "topicEn": "Four-digit even numbers: fix the units digit first",
+      "zh": "用数字 $2,3,4,5,6,7$ 可以组成多少个数字不重复的 $4$ 位偶数？",
+      "en": "How many 4-digit even numbers can be formed using $2,3,4,5,6,7$ with no repeated digits?",
+      "hint": "偶数看末位：末位只能 $2,4,6$；先定末位，再从剩下 $5$ 个数字里给前三位选排 ${}_{5}P_{3}$。",
+      "hintEn": "Evenness is decided by the units digit, which must be $2,4$ or $6$; fix it first, then fill the leading three from the remaining five digits with ${}_{5}P_{3}$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "末位 $3$ 种（$2,4,6$），前三位从剩下 $5$ 个数字取 $3$ 个排列：${}_{5}P_{3}=5\\times4\\times3=60$。",
+          "textEn": "There are $3$ choices for the units digit and ${}_{5}P_{3}=5\\times4\\times3=60$ ways for the leading three."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "${}_{3}P_{1}\\times{}_{5}P_{3}=3\\times60=180$。",
+          "textEn": "${}_{3}P_{1}\\times{}_{5}P_{3}=3\\times60=180$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "这道题在题 9 右侧，原卷题片未切出，切片由本站补切（`2026-05-27-p03-10.webp`）。原卷未印答案，$180$ 由本站算出。",
+          "textEn": "This question sits to the right of Q9 and had no slice; it was cut here as `2026-05-27-p03-10.webp`. No answer is printed; $180$ is computed here."
+        }
+      ]
+    },
+    {
+      "no": "11",
+      "date": "2026-05-27",
+      "page": 4,
+      "file": "2026-05-27-p04-11.webp",
+      "nq": "notes/q/ch19/2026-05-27-p04-11.webp",
+      "topicZh": "含 0 的四位偶数·按末位是否取 0 分类",
+      "topicEn": "Four-digit even numbers containing 0: split by whether the units digit is 0",
+      "zh": "用数字 $0,2,3,4,5,6,7$ 可以组成多少个数字不重复的 $4$ 位偶数。",
+      "en": "How many 4-digit even numbers can be formed using $0,2,3,4,5,6,7$ with no repeats?",
+      "hint": "有 $0$ 的题必须考虑「首位不能是 $0$」。按末位分两类：末位取 $0$ 时没有首位限制；末位取 $2,4,6$ 时首位只能从剩下的非零数字选。",
+      "hintEn": "With $0$ in the set the leading digit cannot be $0$. Split by the units digit: if it is $0$ there is no leading restriction; if it is $2,4$ or $6$ the leading digit must come from the remaining non-zero digits.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "末位取 $2,4,6$（$3$ 种）：首位不能 $0$、也不能是已用的末位，可从剩下的 $5$ 个非零数字中取 $1$ 个（${}_{5}P_{1}=5$），中间两位从余下 $5$ 个数字取 $2$ 排列（${}_{5}P_{2}=20$）。得 $3\\times5\\times20=300$。",
+          "textEn": "Units digit $2,4,6$ (3 ways): the leading digit is neither $0$ nor the units digit, so $5$ choices from the non-zero digits left; the middle two places take $2$ of the remaining $5$ digits (${}_{5}P_{2}=20$). This gives $3\\times5\\times20=300$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "末位取 $0$：前三位从 $6$ 个非零数字取 $3$ 个排列，${}_{6}P_{3}=120$。",
+          "textEn": "Units digit $0$: the leading three places take $3$ of the six non-zero digits, ${}_{6}P_{3}=120$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "合计 ${}_{3}P_{1}\\times{}_{5}P_{1}\\times{}_{5}P_{2}+{}_{6}P_{3}=300+120=420$。",
+          "textEn": "Total ${}_{3}P_{1}\\times{}_{5}P_{1}\\times{}_{5}P_{2}+{}_{6}P_{3}=300+120=420$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $420$，与本站一致；老师在图旁写 $0\\ 3\\ 2$ 提醒「$0$ 要单独当一类」。",
+          "textEn": "The sheet prints Ans $420$, matching. The teacher writes 0 3 2 beside the sketch as a reminder to treat $0$ as its own case."
+        }
+      ]
+    },
+    {
+      "no": "12",
+      "date": "2026-05-27",
+      "page": 5,
+      "file": "2026-05-27-p05-12.webp",
+      "nq": "notes/q/ch19/2026-05-27-p05-12.webp",
+      "topicZh": "5 的倍数·末位 0 或 5",
+      "topicEn": "Multiples of 5: the units digit is 0 or 5",
+      "zh": "用数字 $0,1,2,3,4,5$ 可以组成多少个四位数的 $5$ 的倍数（数字不重复）。",
+      "en": "How many 4-digit multiples of 5 can be formed using $0,1,2,3,4,5$ without repetition?",
+      "hint": "$5$ 的倍数看末位：末位是 $0$ 或 $5$，分两种情形；末位取 $5$ 时要小心首位不能是 $0$。",
+      "hintEn": "A multiple of 5 ends in $0$ or $5$; treat the two cases separately, and note that with $5$ in the units place the leading digit still cannot be $0$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "末位取 $5$：首位不能 $0$、不能 $5$，从 $\\{1,2,3,4\\}$ 取 $1$ 个（$4$ 种），中间两位从余下 $4$ 个数字取 $2$ 排列 ${}_{4}P_{2}=12$。得 $4\\times12=48$。",
+          "textEn": "Units digit $5$: the leading digit comes from $\\{1,2,3,4\\}$ (4 ways) and the middle two from the remaining four digits, ${}_{4}P_{2}=12$. This gives $4\\times12=48$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "末位取 $0$：前三位从 $\\{1,2,3,4,5\\}$ 取 $3$ 个排列，${}_{5}P_{3}=60$。",
+          "textEn": "Units digit $0$: the leading three come from $\\{1,2,3,4,5\\}$, ${}_{5}P_{3}=60$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "合计 ${}_{4}P_{1}\\times{}_{4}P_{2}+{}_{5}P_{3}=48+60=108$。",
+          "textEn": "Total ${}_{4}P_{1}\\times{}_{4}P_{2}+{}_{5}P_{3}=48+60=108$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $108$。老师在图上把 $5$ 与 $0$ 两种末位分开画成两个方格，并标「$0$ 不行」提醒首位。",
+          "textEn": "The sheet prints Ans $108$. The teacher draws the two units cases separately and marks that $0$ is not allowed in front."
+        }
+      ]
+    },
+    {
+      "no": "13",
+      "date": "2026-05-27",
+      "page": 5,
+      "file": "2026-05-27-p05-13.webp",
+      "nq": "notes/q/ch19/2026-05-27-p05-13.webp",
+      "topicZh": "25 的倍数·末两位的三种可能",
+      "topicEn": "Multiples of 25: three possible last-two-digit blocks",
+      "zh": "用数字 $0,1,2,3,4,5,6,7$ 可以组成多少个数字不重复的 $5$ 位数 $25$ 的倍数。",
+      "en": "How many 5-digit multiples of 25 can be formed using $0,1,2,3,4,5,6,7$ without repetition?",
+      "hint": "$25$ 的倍数看末两位，在本数字池里只有 $25$、$50$、$75$ 三种可能。$25$ 与 $75$ 结构相同（首位都不能 $0$）可合并成 $2$ 倍，$50$ 单独算。",
+      "hintEn": "Multiples of 25 are decided by the last two digits; from this pool only $25$, $50$ and $75$ are possible. The cases $25$ and $75$ behave identically (the leading digit cannot be $0$) and can be doubled, while $50$ is counted separately.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "末两位 $25$：首位不能 $0$、$2$、$5$，有 $5$ 种；中间两位从余下 $5$ 个数字取 $2$ 排列 ${}_{5}P_{2}=20$。得 $5\\times20=100$。",
+          "textEn": "Ending $25$: the leading digit is not $0,2,5$, so $5$ choices; the middle two come from the other five digits, ${}_{5}P_{2}=20$. This gives $5\\times20=100$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "末两位 $75$：结构相同，同样是 $5\\times20=100$。",
+          "textEn": "Ending $75$: the same structure, again $5\\times20=100$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "末两位 $50$：首位不能 $0$、$5$，从 $\\{1,2,3,4,6,7\\}$ 取 $1$ 个（$6$ 种），中间两位 ${}_{5}P_{2}=20$。得 $6\\times20=120$。",
+          "textEn": "Ending $50$: the leading digit comes from $\\{1,2,3,4,6,7\\}$ (6 ways) and the middle two give ${}_{5}P_{2}=20$. This gives $6\\times20=120$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "合计 $100+100+120=320$。老师写成 ${}_{5}P_{1}\\times{}_{5}P_{2}\\times2+{}_{6}P_{3}$，其中「$\\times2$」正是 $25$ 与 $75$ 两种末两位，而 ${}_{6}P_{3}=120$ 与 $6\\times20$ 同值。",
+          "textEn": "Total $100+100+120=320$. The teacher writes ${}_{5}P_{1}\\times{}_{5}P_{2}\\times2+{}_{6}P_{3}$, where the factor $2$ covers the endings $25$ and $75$, and ${}_{6}P_{3}=120$ equals $6\\times20$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上答案栏原写 $80$ 被涂掉，最后印 $320$，与本站一致；老师特别标出末两位 $25$ 与 $50$ 的方格图，并把「$00$、$05$、$15$」等不可能的末两位划掉。",
+          "textEn": "The printed answer was first written as $80$ and corrected to $320$, matching. The teacher draws the two ending blocks and crosses out impossible endings such as $00$, $05$ and $15$."
+        }
+      ]
+    },
+    {
+      "no": "14",
+      "date": "2026-05-27",
+      "page": 5,
+      "file": "2026-05-27-p05-14.webp",
+      "nq": "notes/q/ch19/2026-05-27-p05-14.webp",
+      "topicZh": "四位数的奇偶与大小·同时受两个条件限制",
+      "topicEn": "Four-digit numbers by parity and size: two restrictions at once",
+      "zh": "由 $0,1,2,3,4,5,6$ 可组成<br>a) 多少个 $4$ 位奇数；<br>b) 多少个 $4$ 位偶数；<br>c) 多少个 $4$ 位大于 $3000$ 的奇数；<br>d) 多少个 $4$ 位大于 $3000$ 的偶数。",
+      "en": "Using $0,1,2,3,4,5,6$, form<br>a) 4-digit odd numbers;<br>b) 4-digit even numbers;<br>c) 4-digit odd numbers bigger than $3000$;<br>d) 4-digit even numbers bigger than $3000$.",
+      "hint": "奇偶看末位、大小看首位，两个条件要同时照顾：先定末位，再按首位是否被末位「占掉」分类。含 $0$ 时还要记住首位不能是 $0$。",
+      "hintEn": "Parity sits on the units digit and size on the leading digit, so both must be handled together: fix the units digit first, then split by whether the leading digit is used up by it. Remember the leading digit cannot be $0$.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "末位取 $1,3,5$（$3$ 种）；首位不能 $0$、不能取末位，有 $5$ 种；中间两位从余下 $5$ 个数字取 $2$ 排列 ${}_{5}P_{2}=20$。得 $3\\times5\\times20=300$。",
+          "textEn": "Units digit $1,3,5$ (3 ways); the leading digit is neither $0$ nor the units digit, giving $5$ choices; the middle two give ${}_{5}P_{2}=20$. This gives $3\\times5\\times20=300$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "末位取 $0$：${}_{6}P_{3}=120$；末位取 $2,4,6$：$3\\times5\\times20=300$。合计 $420$。",
+          "textEn": "Units digit $0$ gives ${}_{6}P_{3}=120$; units digit $2,4,6$ gives $3\\times5\\times20=300$. Total $420$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "按首位分类（要 $\\ge3$）：首位 $3$ 或 $5$，末位从剩下的奇数中选 $2$ 种，中间两位 $20$，共 $2\\times2\\times20=80$；首位 $4$ 或 $6$，末位有 $1,3,5$ 三种，中间两位 $20$，共 $2\\times3\\times20=120$。合计 $200$。",
+          "textEn": "Split by the leading digit, which must be at least $3$: with $3$ or $5$ in front the units digit has $2$ odd choices and the middle two give $20$, so $2\\times2\\times20=80$; with $4$ or $6$ in front the units digit has $3$ odd choices, so $2\\times3\\times20=120$. Total $200$."
+        },
+        {
+          "label": "d",
+          "labelEn": "d",
+          "text": "首位 $3$ 或 $5$：末位可取 $0,2,4,6$ 共 $4$ 种，$2\\times4\\times20=160$；首位 $4$：末位可取 $0,2,6$ 共 $3$ 种，得 $60$；首位 $6$：末位可取 $0,2,4$ 共 $3$ 种，得 $60$。合计 $280$。",
+          "textEn": "Leading $3$ or $5$: the units digit may be $0,2,4,6$, giving $2\\times4\\times20=160$; leading $4$: units digit $0,2,6$, giving $60$; leading $6$: units digit $0,2,4$, giving $60$. Total $280$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上 Ans 印 $300,\\,420,\\,140,\\,280$，(c) 的 $140$ 与重算的 $200$ 不符（老师自己也算到 $200$：$80+120$）。核对：首位 $3,4,5,6$ 四种，其中 $3,5$ 时末位只有 $2$ 个奇数可选、$4,6$ 时有 $3$ 个，故 $80+120=200$；若把 $4$ 当奇数的情形漏掉一半才会得到 $140$。本站以 $200$ 为准，原卷答案照录备查。",
+          "textEn": "The sheet prints $300,420,140,280$; the $140$ in (c) does not match the recomputed $200$ (the teacher himself reaches $200$ as $80+120$). Check: among the leading digits $3,4,5,6$, the cases $3,5$ leave only two odd units digits while $4,6$ leave three, so $80+120=200$. The value $200$ is used here and the printed one is recorded."
+        }
+      ]
+    },
+    {
+      "no": "15",
+      "date": "2026-06-03",
+      "page": 1,
+      "file": "2026-06-03-p01-15.webp",
+      "nq": "notes/q/ch19/2026-06-03-p01-15.webp",
+      "topicZh": "固定数位关系·千位比个位大 1",
+      "topicEn": "A fixed digit relation: the thousands digit is one more than the units digit",
+      "zh": "用数字 $0,1,2,3,4,5$ 组成没有重复数字的四位数，其中千位数字比个位数字大 $1$ 的有多少个？",
+      "en": "Using the digits $0,1,2,3,4,5$, form four-digit numbers with no repeated digits such that the thousands digit is 1 greater than the units digit. How many such numbers can be formed?",
+      "hint": "先列出所有满足「大 $1$」的 (千位, 个位) 数对，再对每一对补上十位与百位。因为千位被数对钉住，自动不会取 $0$，不必另分情形。",
+      "hintEn": "First list every (thousands, units) pair that satisfies the difference of 1, then fill the tens and hundreds for each pair. The pair pins the thousands digit, so it can never be 0 and no separate case split is needed.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "满足「千位比个位大 $1$」的数对只有 $(1,0),(2,1),(3,2),(4,3),(5,4)$ 共 $5$ 组；$(0,-1)$ 不在数字池里，故无遗漏。",
+          "textEn": "The pairs with the thousands digit one more than the units digit are $(1,0),(2,1),(3,2),(4,3),(5,4)$, five in all (a pair starting at $(0,-1)$ is impossible)."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "每组定下后还剩 $4$ 个数字，十位、百位从中取 $2$ 个排列：${}_{4}P_{2}=4\\times3=12$。",
+          "textEn": "Each pair leaves four digits, from which the tens and hundreds places take an ordered choice of two: ${}_{4}P_{2}=4\\times3=12$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$5\\times{}_{4}P_{2}=5\\times12=60$。",
+          "textEn": "$5\\times{}_{4}P_{2}=5\\times12=60$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $60$，老师的算式 $5\\times{}_{4}P_{2}=60$ 与本站一致。易错处是把「大 $1$」误当成「相邻的两位」而多加情形。",
+          "textEn": "The sheet prints Ans $60$ and the teacher writes $5\\times{}_{4}P_{2}=60$, matching. The usual slip is to read the condition as two neighbouring places and overcount."
+        }
+      ]
+    },
+    {
+      "no": "16",
+      "date": "2026-06-03",
+      "page": 1,
+      "file": "2026-06-03-p01-16.webp",
+      "nq": "notes/q/ch19/2026-06-03-p01-16.webp",
+      "topicZh": "可重复分配·冠军可以来自同一人",
+      "topicEn": "Repetition allowed: one contestant may win several events",
+      "zh": "有 $6$ 位选手参加 $3$ 个不同项目的比赛，每个项目只有一个冠军，且冠军可以来自同一位选手。问冠军分配的可能情况有多少种？",
+      "en": "Six contestants compete in three different events. Each event has exactly one champion, and the champion may come from the same contestant in different events. How many possible champion allocations are there?",
+      "hint": "每个项目各自从 $6$ 人里选 $1$ 个冠军，三个项目互不排斥，用乘法原理 $6\\times6\\times6$。",
+      "hintEn": "Each event independently picks one champion out of six, and the three choices do not rule each other out, so multiply: $6\\times6\\times6$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "项目 $A$ 的冠军有 $6$ 种、项目 $B$ 有 $6$ 种、项目 $C$ 有 $6$ 种。",
+          "textEn": "Event $A$ has 6 possible champions, event $B$ has 6, event $C$ has 6."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "同一个人可以重复夺冠，所以三格互不扣减：${}_{6}C_{1}\\times{}_{6}C_{1}\\times{}_{6}C_{1}=6^{3}=216$。",
+          "textEn": "The same person may win repeatedly, so no choice is removed after the previous one: ${}_{6}C_{1}\\times{}_{6}C_{1}\\times{}_{6}C_{1}=6^{3}=216$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $216$。老师在右侧把 $3$ 个项目画成三个方框 $A,B,C$，并列出 $1,1,1$、$1,1,2$ 等组合示意「可以重复」。若题意改成「三个冠军必须来自不同的人」，答案就变成 ${}_{6}P_{3}=120$。",
+          "textEn": "The sheet prints Ans $216$. The teacher draws three boxes $A,B,C$ and lists patterns such as $1,1,1$ and $1,1,2$ to show repetition is allowed. If the champions had to be three different people, the answer would be ${}_{6}P_{3}=120$."
+        }
+      ]
+    },
+    {
+      "no": "17",
+      "date": "2026-06-03",
+      "page": 1,
+      "file": "2026-06-03-p01-17.webp",
+      "nq": "notes/q/ch19/2026-06-03-p01-17.webp",
+      "topicZh": "可重复选择·每个孩子各买一个",
+      "topicEn": "Repetition allowed: each child buys one scoop",
+      "zh": "某冰淇淋店提供 $8$ 种口味的冰淇淋。如果有 $4$ 个孩子每人买一个冰淇淋球（口味可以重复），问有多少种不同的购买组合？",
+      "en": "An ice cream shop offers 8 flavours. If 4 children each buy one scoop (flavours may repeat), how many different purchase combinations are there?",
+      "hint": "题目问的是「谁买了什么」，$4$ 个孩子彼此可分辨，故是 $8\\times8\\times8\\times8$，不是可重复组合。",
+      "hintEn": "The question records who bought what, and the four children are distinguishable, so the count is $8\\times8\\times8\\times8$ rather than a combination with repetition.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "第 $1$ 个孩子有 $8$ 种口味可选，第 $2$、$3$、$4$ 个同样各 $8$ 种，前一个人的选择不影响后一个人。",
+          "textEn": "The first child has 8 flavours to choose from, and so do the second, third and fourth; one child's choice does not restrict another."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "${}_{8}C_{1}\\times{}_{8}C_{1}\\times{}_{8}C_{1}\\times{}_{8}C_{1}=8^{4}=4096$。",
+          "textEn": "${}_{8}C_{1}\\times{}_{8}C_{1}\\times{}_{8}C_{1}\\times{}_{8}C_{1}=8^{4}=4096$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $4096$。若题意改成「只问一共买了哪几种口味、不管谁买」（可重复组合），则是 ${}_{8+4-1}C_{4}={}_{11}C_{4}=330$；两者的差别正是「孩子是否可分辨」，做题要先确定这一点。",
+          "textEn": "The sheet prints Ans $4096$. If the question only asked which flavours were bought in total, ignoring who bought them (a combination with repetition), the count would be ${}_{11}C_{4}=330$; the difference is exactly whether the children are distinguishable, so settle that first."
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "date": "2026-06-03",
+      "page": 1,
+      "file": "2026-06-03-p01-18.webp",
+      "nq": "notes/q/ch19/2026-06-03-p01-18.webp",
+      "topicZh": "首末两位受限·不重复与可重复对照",
+      "topicEn": "First and last digits restricted: without and with repetition",
+      "zh": "用数字 $2,4,6,8,9$ 组成没有重复数字的五位数，要求首位数字和末位数字都是偶数，问可以组成多少个这样的五位数？若数字可重复使用呢？",
+      "en": "Using the digits $2,4,6,8,9$, form five-digit numbers with no repeated digits such that both the first and the last digit are even. How many such numbers can be formed? What if digits may be repeated?",
+      "hint": "偶数是 $2,4,6,8$ 共 $4$ 个、奇数只有 $9$。首末都要偶数时，先把这两个位置从偶数里选好，再看中间三位。可重复与不可重复的差别只在中间三位能否重复取数。",
+      "hintEn": "The even digits are $2,4,6,8$ (four of them) and $9$ is the only odd digit. When both ends must be even, fill those two places from the even digits first, then deal with the middle three; repetition only affects whether the middle three may reuse digits.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "不重复：首位 ${}_{4}P_{1}=4$，末位从剩下 $3$ 个偶数选 ${}_{3}P_{1}=3$，中间三位由余下 $3$ 个数字全排 ${}_{3}P_{3}=6$。得 $4\\times3\\times6=72$。",
+          "textEn": "Without repetition: the first digit has ${}_{4}P_{1}=4$ choices, the last takes one of the three even digits left (${}_{3}P_{1}=3$), and the middle three are the remaining three digits in any order (${}_{3}P_{3}=6$), so $4\\times3\\times6=72$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "可重复：首位 $4$ 种、末位 $4$ 种，中间三位每位都有 $5$ 种：$4\\times4\\times5^{3}=2000$。",
+          "textEn": "With repetition: 4 choices for the first digit, 4 for the last, and 5 for each of the three middle places: $4\\times4\\times5^{3}=2000$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $72,\\,2000$，老师的算式 ${}_{4}P_{2}\\times{}_{3}P_{3}=72$ 与 ${}_{4}P_{1}\\times{}_{4}P_{1}\\times{}_{5}P_{1}^{3}=2000$ 均与本站一致。${}_{4}P_{2}$ 一步到位地处理了「首末都偶数且不同」这件事。",
+          "textEn": "The sheet prints Ans $72,2000$; the teacher writes ${}_{4}P_{2}\\times{}_{3}P_{3}=72$ and ${}_{4}P_{1}\\times{}_{4}P_{1}\\times{}_{5}P_{1}^{3}=2000$, both matching. The single factor ${}_{4}P_{2}$ handles both ends being even and distinct at once."
+        }
+      ]
+    },
+    {
+      "no": "19",
+      "date": "2026-06-03",
+      "page": 2,
+      "file": "2026-06-03-p02-19.webp",
+      "nq": "notes/q/ch19/2026-06-03-p02-19.webp",
+      "topicZh": "可重复七位偶数·首位与末位分别处理",
+      "topicEn": "Seven-digit even numbers with repetition: treat the ends separately",
+      "zh": "由数字 $0,1,2,3,4,5,6$ 这七个数字，可以组成多少个数字可重复的七位偶数？",
+      "en": "Using the digits $0,1,2,3,4,5,6$, how many seven-digit even numbers can be formed if digits may be repeated?",
+      "hint": "七位数的首位不能是 $0$，所以首位只有 $6$ 种；末位要偶数，在 $0,2,4,6$ 中取，$4$ 种；中间五位各自可任取 $7$ 个数字。三个部分相乘即可。",
+      "hintEn": "The leading digit of a seven-digit number cannot be 0, leaving 6 choices; the last digit must be even, so 4 choices among $0,2,4,6$; each of the five middle places may be any of the 7 digits. Multiply the three parts.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "首位：$1,2,3,4,5,6$ 共 $6$ 种。末位：$0,2,4,6$ 共 $4$ 种。",
+          "textEn": "Leading place: 6 choices. Last place: 4 choices."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "中间五位每位都有 $7$ 种：$7^{5}=16807$。",
+          "textEn": "Each of the five middle places has 7 choices: $7^{5}=16807$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "合计 $6\\times4\\times7^{5}=24\\times16807=403368$。",
+          "textEn": "Total $6\\times4\\times7^{5}=24\\times16807=403368$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $403368$，老师先写 $302526$（把中间五位的指数算少了）后划掉改正，最后写 ${}_{4}P_{1}\\times{}_{6}P_{1}\\times\\left({}_{7}P_{1}\\right)^{5}=403368$，与本站一致。注意首位与末位可以同为一个数字（如 $2000002$），两者互不扣减。",
+          "textEn": "The sheet prints Ans $403368$; the teacher first wrote $302526$ (miscounting the exponent) and corrected it to ${}_{4}P_{1}\\times{}_{6}P_{1}\\times\\left({}_{7}P_{1}\\right)^{5}=403368$, matching. Note the first and last digits may coincide (as in $2000002$), so they are not reduced by each other."
+        }
+      ]
+    },
+    {
+      "no": "20",
+      "date": "2026-06-03",
+      "page": 2,
+      "file": "2026-06-03-p02-20.webp",
+      "nq": "notes/q/ch19/2026-06-03-p02-20.webp",
+      "topicZh": "车牌重排·新旧格式作差",
+      "topicEn": "Reformatting a plate: subtract the old count from the new one",
+      "zh": "某国的车牌号码由 $3$ 个字母（从 $26$ 个字母中选）后接 $4$ 个数字（$0$-$9$）组成。现在计划将格式改为 $4$ 个字母后接 $3$ 个数字。问新格式会比旧格式多出多少个可能的车牌号码？",
+      "en": "In a country, license plates consist of 3 letters (from 26 letters) followed by 4 digits (0-9). It is planned to change the format to 4 letters followed by 3 digits. How many more possible plates will the new format have compared with the old format?",
+      "hint": "每种格式都是「每位独立选取」，位数固定，直接算 $26^{a}\\times10^{b}$，再相减。字母可重复、数字可重复是这类车牌题的默认约定。",
+      "hintEn": "Each format is a fixed number of independent places, so compute $26^{a}\\times10^{b}$ for each and subtract. Repetition of letters and digits is the usual convention for plates.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "旧格式：$26^{3}\\times10^{4}=17576\\times10000=175760000$。",
+          "textEn": "Old format: $26^{3}\\times10^{4}=17576\\times10000=175760000$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "新格式：$26^{4}\\times10^{3}=456976\\times1000=456976000$。",
+          "textEn": "New format: $26^{4}\\times10^{3}=456976\\times1000=456976000$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "多出 $456976000-175760000=281216000$ 个。也可写成 $26^{3}\\times10^{3}\\times(26-10)=17576000\\times16=281216000$，即把公共的 $26^{3}\\times10^{3}$ 提出来，差额只在「多一个字母、少一个数字」上。",
+          "textEn": "The increase is $456976000-175760000=281216000$. It can also be written $26^{3}\\times10^{3}\\times(26-10)$, factoring out the common $26^{3}\\times10^{3}$, which shows the gain is exactly one extra letter place instead of a digit place."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $281216000$，老师把新旧两式的每一位都画成方格逐格标 $26$ 或 $10$，再作差，与本站一致。",
+          "textEn": "The sheet prints Ans $281216000$. The teacher draws a box per place for both formats, marks 26 or 10 in each, and subtracts, matching this card."
+        }
+      ]
+    },
+    {
+      "no": "21",
+      "date": "2026-06-03",
+      "page": 2,
+      "file": "2026-06-03-p02-21.webp",
+      "nq": "notes/q/ch19/2026-06-03-p02-21.webp",
+      "topicZh": "圆排列·相邻用捆绑",
+      "topicEn": "Circular arrangement: bundle for the adjacent pair",
+      "zh": "$8$ 人举行圆桌会议，有几种坐法？若其中两人必须相邻，有几种坐法？",
+      "en": "Eight people hold a round-table meeting. How many seating arrangements are there? If two specific people must sit next to each other, how many arrangements are there?",
+      "hint": "圆桌没有起点，$n$ 人的排法是 $(n-1)!$（也可写成 $n!/n$）；相邻时把两人捆成一个单元，单元数少 $1$，最后乘上两人的内部顺序 $2!$。",
+      "hintEn": "A round table has no starting point, so $n$ people sit in $(n-1)!$ ways (equivalently $n!/n$); for adjacency bundle the pair into one unit, which reduces the unit count by one, then multiply by the $2!$ internal orders.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$8$ 人围圆：$(8-1)!=7!=5040$，也可写 $8!/8=5040$。",
+          "textEn": "Eight people around the table: $(8-1)!=7!=5040$, the same as $8!/8$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "两人捆绑成一个单元，与其余 $6$ 人共 $7$ 个单元围圆：$(7-1)!=720$；单元内两人可互换 $2!$。得 $720\\times2=1440$。",
+          "textEn": "Bundle the pair into one unit, giving seven units around the table: $(7-1)!=720$; the pair swaps in $2!$ ways, so $720\\times2=1440$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $5040;1440$。老师在右侧用 $5$ 人 $A,B,C,D,E$ 作对照：线性排列 $5!=120$，圆排列 $(5-1)!=24$，并画出 $ABCDE$、$EABCD$、$DEABC$、$CDEAB$、$BCDEA$ 五种写法「一样多」，说明圆排列要除以人数。",
+          "textEn": "The sheet prints Ans $5040;1440$. On the right the teacher uses five people $A,B,C,D,E$ to contrast linear ($5!=120$) with circular ($(5-1)!=24$), drawing the five rotations $ABCDE$, $EABCD$, $DEABC$, $CDEAB$, $BCDEA$ as one and the same arrangement."
+        }
+      ]
+    },
+    {
+      "no": "22",
+      "date": "2026-06-03",
+      "page": 3,
+      "file": "2026-06-03-p03-22.webp",
+      "nq": "notes/q/ch19/2026-06-03-p03-22.webp",
+      "topicZh": "圆排列·多对捆绑",
+      "topicEn": "Circular arrangement: bundling several couples",
+      "zh": "$4$ 对夫妇围坐一张圆桌，若每对夫妇必须相邻，问有几种坐法？",
+      "en": "Four couples sit around a round table. If each couple must sit next to each other, how many seating arrangements are there?",
+      "hint": "把每对夫妇各捆成一块，$4$ 对就是 $4$ 个单元围圆 $(4-1)!$；每块内部两人可互换，共 $2!^{4}$。",
+      "hintEn": "Bundle each couple into one block, so four units sit around the table in $(4-1)!$ ways; inside each block the pair swaps, giving $2!^{4}$ altogether.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$4$ 个单元围圆：$(4-1)!=3!=6$。",
+          "textEn": "Four units around the table: $(4-1)!=3!=6$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "每对内部各 $2!$ 种，四对共 $2^{4}=16$。",
+          "textEn": "Each couple has $2!$ internal orders, so four couples give $2^{4}=16$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$6\\times16=96$。",
+          "textEn": "$6\\times16=96$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $96$，老师的算式 $(4-1)!\\times2!\\times2!\\times2!\\times2!=96$ 与本站一致。若题意是「每对夫妇相对而坐」而不是「相邻」，答案会变成 $3!\\times2^{4}$ 的另一值，务必分清「相邻」与「相对」。",
+          "textEn": "The sheet prints Ans $96$, matching the teacher's $(4-1)!\\times2!\\times2!\\times2!\\times2!=96$. Had the condition been opposite seats rather than adjacent seats, a different count would result, so the two words must be kept apart."
+        }
+      ]
+    },
+    {
+      "no": "23",
+      "date": "2026-06-03",
+      "page": 3,
+      "file": "2026-06-03-p03-23.webp",
+      "nq": "notes/q/ch19/2026-06-03-p03-23.webp",
+      "topicZh": "圆排列·插空法",
+      "topicEn": "Circular arrangement: the gap method",
+      "zh": "$6$ 个男孩和 $4$ 个女孩围成一圈，若女孩不能相邻，问有多少种围法？",
+      "en": "Six boys and four girls stand in a circle. If no two girls are adjacent, how many arrangements are there?",
+      "hint": "圆桌上插空：先把 $6$ 个男孩围圆 $(6-1)!$，他们之间形成 $6$ 个空位（不是 $7$ 个，因为首尾相接），再从 $6$ 个空位里选 $4$ 个放女孩并排序 ${}_{6}P_{4}$。",
+      "hintEn": "Gaps on a circle: seat the six boys first, $(6-1)!$, which creates six gaps (not seven, since the ends meet), then choose and order four of them for the girls, ${}_{6}P_{4}$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "男孩先围圆：$(6-1)!=5!=120$。",
+          "textEn": "Boys around the circle: $(6-1)!=5!=120$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$6$ 个男孩围成圈后两两之间共 $6$ 个空位，女孩各占一个不同的空位：${}_{6}P_{4}=6\\times5\\times4\\times3=360$。",
+          "textEn": "Six boys in a ring leave six gaps, and the girls take four different ones: ${}_{6}P_{4}=6\\times5\\times4\\times3=360$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$120\\times360=43200$。",
+          "textEn": "$120\\times360=43200$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $43200$，老师写 $(6-1)!\\times{}_{6}P_{4}=43200$ 并在圈图上标「$6$ 个空位」，与本站一致。若照直线排列的老习惯写 $7$ 个空位就会多算。",
+          "textEn": "The sheet prints Ans $43200$ and the teacher writes $(6-1)!\\times{}_{6}P_{4}=43200$, marking six gaps on the circle. Writing seven gaps out of linear habit would overcount."
+        }
+      ]
+    },
+    {
+      "no": "24",
+      "date": "2026-06-03",
+      "page": 3,
+      "file": "2026-06-03-p03-24.webp",
+      "nq": "notes/q/ch19/2026-06-03-p03-24.webp",
+      "topicZh": "圆排列·两组各自捆绑",
+      "topicEn": "Circular arrangement: two blocks at once",
+      "zh": "一家六口围圆桌吃饭，其中爸爸、妈妈必须坐在一起，两个孩子必须坐在一起，问有多少种坐法？",
+      "en": "A family of six sits around a round table. The father and mother must sit together, and the two children must sit adjacent. How many seating arrangements are there?",
+      "hint": "两组捆绑：爸妈一块、两个孩子一块，加上其余 $2$ 人共 $4$ 个单元围圆 $(4-1)!$；两块内部各 $2!$。",
+      "hintEn": "Bundle both groups: the parents form one block and the two children another, so with the other two people there are four units in a circle, $(4-1)!$; each block has $2!$ internal orders.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "单元数：爸妈块 $+$ 孩子块 $+$ 另 $2$ 人 $=4$ 个单元，围圆 $(4-1)!=6$。",
+          "textEn": "Units: the parents' block, the children's block, and the other two people make four units in a circle, $(4-1)!=6$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "两块内部可互换：$2!\\times2!=4$。",
+          "textEn": "Inside each block the pair swaps: $2!\\times2!=4$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$6\\times4=24$。",
+          "textEn": "$6\\times4=24$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $24$，老师画「爸妈」与「孩子」两块再围圆，算式 $(4-1)!\\times2!\\times2!=24$，与本站一致。",
+          "textEn": "The sheet prints Ans $24$; the teacher bundles the parents and the children, then arranges the units in a circle, $(4-1)!\\times2!\\times2!=24$, matching."
+        }
+      ]
+    },
+    {
+      "no": "25",
+      "date": "2026-06-03",
+      "page": 3,
+      "file": "2026-06-03-p03-25.webp",
+      "nq": "notes/q/ch19/2026-06-03-p03-25.webp",
+      "topicZh": "圆排列·一边相邻一边不相邻",
+      "topicEn": "Circular arrangement: one pair adjacent, another separated",
+      "zh": "$8$ 个朋友围圆桌坐下，其中甲和乙必须相邻，丙和丁不能相邻，问有多少种坐法？",
+      "en": "Eight friends sit around a round table. Persons A and B must be adjacent, and persons C and D cannot be adjacent. How many seating arrangements are there?",
+      "hint": "先把甲乙捆成一块，与「不含丙丁的另外 $4$ 人」共 $5$ 个单元围圆，这一步就把丙丁排除在外；$5$ 个单元之间正好有 $5$ 个空位，丙丁各占一个不同的空位即不相邻。",
+      "hintEn": "Bundle A and B first, then arrange that block together with the four people other than C and D, giving five units in a circle with C and D held back; five units leave exactly five gaps, so placing C and D in two different gaps keeps them apart.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "甲乙捆绑，与其余 $4$ 人共 $5$ 个单元围圆：$(5-1)!=24$。",
+          "textEn": "With A and B bundled, five units sit around the table: $(5-1)!=24$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "甲乙可互换：$2!=2$。此时共 $24\\times2=48$ 种骨架。",
+          "textEn": "A and B swap: $2!=2$, giving $48$ skeletons."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$5$ 个单元围成圈后有 $5$ 个空位，丙、丁占两个不同的空位并排定先后：${}_{5}P_{2}=20$。",
+          "textEn": "The five units leave five gaps; C and D take two different gaps in a definite order: ${}_{5}P_{2}=20$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$48\\times20=960$。",
+          "textEn": "$48\\times20=960$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $960$，老师写 $(5-1)!\\times2!\\times{}_{5}P_{2}=960$ 并在圈图上把丙丁画在两个不同空位，与本站一致。也可用减法验算：甲乙相邻共 $(7-1)!\\times2!=1440$，其中丙丁也相邻的有 $(6-1)!\\times2!\\times2!=480$，$1440-480=960$。",
+          "textEn": "The sheet prints Ans $960$ and the teacher writes $(5-1)!\\times2!\\times{}_{5}P_{2}=960$, marking C and D in two different gaps. A subtraction check agrees: A,B adjacent gives $(7-1)!\\times2!=1440$, and among those C,D adjacent gives $(6-1)!\\times2!\\times2!=480$, so $1440-480=960$."
+        }
+      ]
+    },
+    {
+      "no": "26",
+      "date": "2026-06-03",
+      "page": 4,
+      "file": "2026-06-03-p04-26.webp",
+      "nq": "notes/q/ch19/2026-06-03-p04-26.webp",
+      "topicZh": "线形与环形排列数之比",
+      "topicEn": "The ratio of linear to circular arrangements",
+      "zh": "若 $n$ 个人的线形排列数等于其环形排列数的 $12$ 倍，求 $n$ 的值，并给出线形排列数和环形排列数。",
+      "en": "If the number of linear arrangements of $n$ people is 12 times the number of their circular arrangements, find the value of $n$, and give the linear and the circular arrangement numbers.",
+      "hint": "线形是 $n!$、环形是 $(n-1)!$，两者相除恰好等于 $n$，所以 $n=12$，再代回求两个数值。",
+      "hintEn": "The linear count is $n!$ and the circular count is $(n-1)!$; their ratio is exactly $n$, so $n=12$, and the two numbers follow by substitution.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "列式：$n!=12\\,(n-1)!$。",
+          "textEn": "Set up: $n!=12\\,(n-1)!$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "两边同除以 $(n-1)!$：$n=12$。",
+          "textEn": "Divide both sides by $(n-1)!$: $n=12$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "线形排列数 $12!=479001600$；环形排列数 $11!=39916800$。校验：$12\\times39916800=479001600$ ✓。",
+          "textEn": "Linear: $12!=479001600$; circular: $11!=39916800$. Check: $12\\times39916800=479001600$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上只印 Ans $n=12$，两个具体数值由本站补出（题意要求「并给出」，原卷未写）。老师在下方用 $10!=n\\cdot9!$ 的写法演示「约分后只剩 $n$」，正是同一手法。",
+          "textEn": "The sheet prints only Ans $n=12$; the two numbers are supplied here because the question asks for them. Below it the teacher demonstrates the same cancellation with $10!=n\\cdot9!$, showing that only $n$ survives."
+        }
+      ]
+    },
+    {
+      "no": "27",
+      "date": "2026-06-03",
+      "page": 5,
+      "file": "2026-06-03-p05-27.webp",
+      "nq": "notes/q/ch19/2026-06-03-p05-27.webp",
+      "topicZh": "项链串法·可旋转不翻转",
+      "topicEn": "Necklace strings: rotation allowed, flipping not",
+      "zh": "$5$ 个不同的红色珠子和 $5$ 个不同的蓝色珠子串成一个项链（可以旋转但不能翻转），问有多少种不同的串法？若要求红色珠子不能相邻，又有多少种？",
+      "en": "Five distinct red beads and five distinct blue beads are strung into a necklace (rotation allowed but flipping not allowed). How many different strings can be made? If red beads cannot be adjacent, how many such strings are there?",
+      "hint": "「可转不可翻」就是圆排列，用 $(n-1)!$；「红珠不相邻」用插空：蓝珠先围圆 $(5-1)!$，$5$ 个空位放 $5$ 颗红珠 $5!$。",
+      "hintEn": "Rotation without flipping is exactly the circular arrangement, $(n-1)!$. For non-adjacent reds use gaps: the blues form a ring in $(5-1)!$ ways and the five reds fill the five gaps in $5!$ ways.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$10$ 颗珠子整体围圆：$(10-1)!=9!=362880$。",
+          "textEn": "All ten beads in a ring: $(10-1)!=9!=362880$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "红珠不相邻：蓝珠先围圆 $(5-1)!=24$，圈上 $5$ 个空位放 $5$ 颗红珠 $5!=120$。",
+          "textEn": "Reds separated: the blues form a ring in $(5-1)!=24$ ways and the five gaps take the five reds in $5!=120$ ways."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$24\\times120=2880$。",
+          "textEn": "$24\\times120=2880$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $362880;2880$。老师特别画了「翻过来」的示意图并注明此处不许翻转，若允许翻转（如手链）就要再除以 $2$。",
+          "textEn": "The sheet prints Ans $362880;2880$. The teacher sketches the flipped version and notes that flipping is not allowed here; if it were (as with a bracelet), a further division by 2 would be needed."
+        }
+      ]
+    },
+    {
+      "no": "28",
+      "date": "2026-06-03",
+      "page": 5,
+      "file": "2026-06-03-p05-28.webp",
+      "nq": "notes/q/ch19/2026-06-03-p05-28.webp",
+      "topicZh": "圆排列·相邻且两对相对",
+      "topicEn": "Circular arrangement: adjacent couples with one pair opposite another",
+      "zh": "$4$ 对夫妇圆桌聚餐，要求每对夫妇必须相邻，且王先生夫妇必须坐在李先生夫妇的对面（即两对夫妇相对而坐），有多少种坐法？",
+      "en": "Four couples sit around a round table. Each couple must sit next to each other, and the couple of Mr Wang must sit directly opposite the couple of Mr Li. How many seating arrangements are there?",
+      "hint": "先把「王夫妇块」与「李夫妇块」钉在一条直径的两端，剩下的 $2$ 对只需围圆排 $(3-1)!$，再乘四对各自的内部顺序 $2!^{4}$。",
+      "hintEn": "Pin the Wang block and the Li block at the two ends of a diameter first; the remaining two couples then go around the circle in $(3-1)!$ ways, and the four couples each have $2!$ internal orders.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "四个单元（王块、李块、另两对各成一块）围圆共 $(4-1)!=6$ 种；圆上任一单元的正对面有三个可能位置，只有一个是李块，故「王李相对」占其中的 $\\dfrac13$：$6\\times\\dfrac13=2$，即 $(3-1)!=2$。",
+          "textEn": "Arranging the four blocks (Wang, Li, and the other two couples) in a circle gives $(4-1)!=6$ ways; opposite any block there are three possible seats and only one holds the Li block, so the opposite condition keeps one third of them: $6\\times\\dfrac13=2$, i.e. $(3-1)!=2$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "更直接的看法：王块与李块钉在一条直径的两端后，剩余 $4$ 个座位正好分成两组相邻的两座，另两对各占一组，有 $2!$ 种分配。",
+          "textEn": "More directly: once Wang and Li are pinned at the ends of a diameter, the remaining four seats form two adjacent pairs, and the other two couples take one pair each in $2!$ ways."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "每对夫妇内部可互换，四对各 $2!$：$2^{4}=16$。",
+          "textEn": "Each couple swaps inside, four times $2!$: $2^{4}=16$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$2\\times16=32$。",
+          "textEn": "$2\\times16=32$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $32$，老师写 $(3-1)!\\times2!\\times2!\\times2!\\times2!=32$ 并画出「王—李」跨直径、另两对补位的图，与本站一致。$2!^{4}$ 中的四个 $2!$ 分别是四对夫妇各自的换位。",
+          "textEn": "The sheet prints Ans $32$; the teacher writes $(3-1)!\\times2!\\times2!\\times2!\\times2!=32$ and draws the diameter through Wang and Li with the other couples filling the rest, matching. The four factors $2!$ are the swaps of the four couples."
+        }
+      ]
+    },
+    {
+      "no": "29",
+      "date": "2026-06-03",
+      "page": 6,
+      "file": "2026-06-03-p06-29.webp",
+      "nq": "notes/q/ch19/2026-06-03-p06-29.webp",
+      "topicZh": "项链·全取与任取",
+      "topicEn": "Necklace: using all beads versus a subset",
+      "zh": "小红有 $7$ 颗不同的珠子，她想要串成一个项链（项链可以旋转，但不能翻转）。问：<br>(a) 如果使用全部 $7$ 颗珠子，有多少种不同的串法？<br>(b) 如果从中任意选取 $4$ 颗珠子串成项链，有多少种不同的串法？",
+      "en": "Xiaohong has 7 distinct beads and wants to string them into a necklace (rotation allowed but not flipping).<br>(a) If she uses all 7 beads, how many different necklaces can she make?<br>(b) If she arbitrarily chooses 4 beads, how many different necklaces can be made?",
+      "hint": "(a) 圆排列 $(7-1)!$；(b) 先选珠子 ${}_{7}C_{4}$，再对这 $4$ 颗排成圆 $(4-1)!$。也可以写成 ${}_{7}P_{4}/4$，两种写法同值。",
+      "hintEn": "For (a) it is the circular arrangement $(7-1)!$; for (b) choose the beads first, ${}_{7}C_{4}$, then arrange the four in a ring, $(4-1)!$. Equivalently ${}_{7}P_{4}/4$, which gives the same value.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$(7-1)!=6!=720$。",
+          "textEn": "$(7-1)!=6!=720$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "${}_{7}C_{4}\\times(4-1)!=\\dfrac{7P_{4}}{4}=\\dfrac{840}{4}=210$。",
+          "textEn": "${}_{7}C_{4}\\times(4-1)!=\\dfrac{{}_{7}P_{4}}{4}=\\dfrac{840}{4}=210$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans (a) $720$, (b) $210$，老师直接写 $\\dfrac{{}_{7}P_{4}}{4}=210$，与本站一致。注意这里仍未允许翻转，若允许翻转要再除以 $2$（见下一题）。",
+          "textEn": "The sheet prints Ans (a) $720$, (b) $210$, and the teacher writes $\\dfrac{{}_{7}P_{4}}{4}=210$, matching. Flipping is still not allowed; permitting it would require a further division by 2, as in the next question."
+        }
+      ]
+    },
+    {
+      "no": "30",
+      "date": "2026-06-03",
+      "page": 6,
+      "file": "2026-06-03-p06-30.webp",
+      "nq": "notes/q/ch19/2026-06-03-p06-30.webp",
+      "topicZh": "手链·允许翻转要除以 2",
+      "topicEn": "Bracelet: allowing flips means dividing by 2",
+      "zh": "小刚有 $9$ 颗不同的珠子，他想串成一个手链（手链可以翻转）。问：<br>(a) 使用全部 $9$ 颗珠子有多少种的串法？<br>(b) 任意选取 $3$ 颗珠子串成手链，有多少种的串法？",
+      "en": "Xiaogang has 9 distinct beads and wants to string them into a bracelet (the bracelet can be flipped).<br>(a) If he uses all 9 beads, how many different bracelets can be made?<br>(b) If he arbitrarily chooses 3 beads to string into a bracelet, how many different bracelets can be made?",
+      "hint": "手链 = 项链再「除以 $2$」：旋转已经用 $(n-1)!$ 处理掉，翻转会把每种串法和它的镜像配成一对。所以圆排列后除以 $2$。若珠子数少于 $3$，翻转也重合，需单独看。",
+      "hintEn": "A bracelet is a necklace with the mirror image identified: rotation was already removed by $(n-1)!$, and flipping pairs each string with its reflection, so divide by 2. With fewer than three beads flipping changes nothing and must be handled separately.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$\\dfrac{(9-1)!}{2}=\\dfrac{40320}{2}=20160$。",
+          "textEn": "$\\dfrac{(9-1)!}{2}=\\dfrac{40320}{2}=20160$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "先选 ${}_{9}C_{3}=84$；$3$ 颗珠子的圆排列为 $(3-1)!=2$，翻转再除以 $2$ 得 $1$，即每选出 $3$ 颗只有一种手链。故 $84\\times1=84$。写成 $\\dfrac{{}_{9}P_{3}}{3}\\div2=168\\div2=84$。",
+          "textEn": "Choose first: ${}_{9}C_{3}=84$. Three beads have $(3-1)!=2$ circular orders, and flipping halves that to 1, so each chosen triple gives a single bracelet: $84\\times1=84$, i.e. $\\dfrac{{}_{9}P_{3}}{3}\\div2=168\\div2=84$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans (a) $20160$, (b) $84$，老师的算式 $\\dfrac{(9-1)!}{2}$ 与 $\\dfrac{{}_{9}P_{3}}{3}\\div2$ 都标了「rotation 重复」与「flip 重复」，与本站一致。对比题 29（项链不给翻）可见这除以 $2$ 的差别。",
+          "textEn": "The sheet prints Ans (a) $20160$, (b) $84$; the teacher labels $\\dfrac{(9-1)!}{2}$ and $\\dfrac{{}_{9}P_{3}}{3}\\div2$ with rotation duplication and flip duplication respectively, matching. Comparing with Q29, where flipping is not allowed, shows exactly where the factor 2 enters."
+        }
+      ]
+    },
+    {
+      "no": "31",
+      "date": "2026-06-03",
+      "page": 7,
+      "file": "2026-06-03-p07-31.webp",
+      "nq": "notes/q/ch19/2026-06-03-p07-31.webp",
+      "topicZh": "不尽相异全排列·分给不同的人",
+      "topicEn": "Permutations with repeated items: handing identical pens to children",
+      "zh": "将 $4$ 支相同的铅笔、$5$ 支相同的圆珠笔和 $2$ 支相同的钢笔分给 $11$ 个孩子，每个孩子得到一支笔。问有多少种分配方法？",
+      "en": "Distribute 4 identical pencils, 5 identical ballpoint pens and 2 identical fountain pens to 11 children, each child receiving one pen. How many ways are there?",
+      "hint": "把 $11$ 个孩子排成一列（孩子彼此不同，位置就是孩子），每个位置填上笔的种类；同一种笔完全相同，交换它们不产生新方式，所以用分成相同物的排列 $11!/(4!5!2!)$。",
+      "hintEn": "Line up the eleven children (they are distinct, so a position is a child) and fill each with a type of pen; pens of the same type are identical, so permuting them creates nothing new, giving the multinomial $11!/(4!5!2!)$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$11$ 个位置要放 $4$ 个 P、$5$ 个 B、$2$ 个 F，同种互换不产生新排列：$\\dfrac{11!}{4!\\,5!\\,2!}$。",
+          "textEn": "Eleven positions take 4 P, 5 B and 2 F, with identical items interchangeable: $\\dfrac{11!}{4!\\,5!\\,2!}$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$\\dfrac{39916800}{24\\times120\\times2}=\\dfrac{39916800}{5760}=6930$。",
+          "textEn": "$\\dfrac{39916800}{24\\times120\\times2}=\\dfrac{39916800}{5760}=6930$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $6930$。老师在右上用 $1,1,1,2,2,3$ 六个数字作对照：全排 $6!=720$，扣掉 $3$ 个 $1$ 与 $2$ 个 $2$ 的重复后 $\\dfrac{6!}{3!\\,2!}=60$，正是同一除法思想。若题目改成「$3$ 支相同的笔分给 $3$ 个不同的人、每人一支」，答案就退化为 $1$。",
+          "textEn": "The sheet prints Ans $6930$. At the top right the teacher uses the digits $1,1,1,2,2,3$: arranging all six gives $6!=720$, and removing the repeats of three 1s and two 2s gives $\\dfrac{6!}{3!\\,2!}=60$, the same division idea."
+        }
+      ],
+      "files": [
+        "2026-06-03-p06-31.webp",
+        "2026-06-03-p07-31.webp"
+      ]
+    },
+    {
+      "no": "32",
+      "date": "2026-06-03",
+      "page": 7,
+      "file": "2026-06-03-p07-32.webp",
+      "nq": "notes/q/ch19/2026-06-03-p07-32.webp",
+      "topicZh": "MATHEMATICS 全排列·三个重复字母",
+      "topicEn": "Permuting MATHEMATICS with three repeated letters",
+      "zh": "求单词 MATHEMATICS 的字母全取的排列数。",
+      "en": "Find the number of permutations of all letters in the word MATHEMATICS.",
+      "hint": "$11$ 个字母里 M、A、T 各出现 $2$ 次，其余 I,H,E,I,C,S 各 $1$ 次；用 $11!$ 除以每个重复字母的阶乘。",
+      "hintEn": "Among the eleven letters, M, A and T each appear twice and the rest once; divide $11!$ by the factorial of each repeated count.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "数清字母：M$\\times2$、A$\\times2$、T$\\times2$，H、E、I、C、S 各 $1$，共 $11$ 个。",
+          "textEn": "Count the letters: M twice, A twice, T twice, and H, E, I, C, S once each, eleven in all."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$\\dfrac{11!}{2!\\,2!\\,2!}=\\dfrac{39916800}{8}=4989600$。",
+          "textEn": "$\\dfrac{11!}{2!\\,2!\\,2!}=\\dfrac{39916800}{8}=4989600$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $4989600$。老师在右侧写了 MATRICS（$7$ 个互不相同的字母，$7!$）作对照，说明「没有重复就只除 $1$」。有人会把 I 误算成重复（其实是 MATHEMATICS 里只有一个 I），那会得到 $2494800$，少一半。",
+          "textEn": "The sheet prints Ans $4989600$. Beside it the teacher writes MATRICS, seven distinct letters giving $7!$, to show that with no repeats the division is by 1. A common slip is to treat I as repeated (there is only one I in MATHEMATICS), which would halve the result."
+        }
+      ]
+    },
+    {
+      "no": "33",
+      "date": "2026-06-03",
+      "page": 7,
+      "file": "2026-06-03-p07-33.webp",
+      "nq": "notes/q/ch19/2026-06-03-p07-33.webp",
+      "topicZh": "四组重复数字的八位数",
+      "topicEn": "Eight-digit numbers from four pairs of repeated digits",
+      "zh": "将数字 $1,1,2,2,3,3,4,4$ 排列，可以组成多少个不同的八位数？",
+      "en": "Arrange the digits $1,1,2,2,3,3,4,4$ to form different eight-digit numbers. How many such numbers are there?",
+      "hint": "四组各 $2$ 个相同数字，直接用 $\\dfrac{8!}{2!\\,2!\\,2!\\,2!}$；不必再处理首位为 $0$ 的问题，因为这组数字里没有 $0$。",
+      "hintEn": "Four pairs of identical digits give $\\dfrac{8!}{2!\\,2!\\,2!\\,2!}$ directly; there is no leading-zero case because the digit 0 is absent.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "分母是四组重复：$2!^{4}=16$。",
+          "textEn": "The denominator collects the four repeated pairs: $2!^{4}=16$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$\\dfrac{8!}{16}=\\dfrac{40320}{16}=2520$。",
+          "textEn": "$\\dfrac{8!}{16}=\\dfrac{40320}{16}=2520$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $2520$。老师在右侧先用 $1,1,2$ 小例子演示：$3!=6$ 除掉两个 $1$ 的重复得 $\\dfrac{3!}{2!}=3$（即 $112,121,211$），再类推到四组重复，方法与本卡相同。",
+          "textEn": "The sheet prints Ans $2520$. On the right the teacher demonstrates with the small case $1,1,2$: $3!=6$ divided by the repeat of the two 1s gives $\\dfrac{3!}{2!}=3$ (namely $112,121,211$), then generalises to four pairs."
+        }
+      ]
+    },
+    {
+      "no": "34",
+      "date": "2026-06-03",
+      "page": 7,
+      "file": "2026-06-03-p07-34.webp",
+      "nq": "notes/q/ch19/2026-06-03-p07-34.webp",
+      "topicZh": "BANANA·三个 A 不全相邻",
+      "topicEn": "BANANA: the three As are not all together",
+      "zh": "将 BANANA 的所有字母排列，使得三个 A 不完全在一起（即不全部相邻）。问有多少种不同的排法？",
+      "en": "Arrange all letters of the word BANANA such that the three As are not all together (i.e. not all adjacent). How many different arrangements are there?",
+      "hint": "「不全在一起」用减法最快：先算全排 $\\dfrac{6!}{3!\\,2!}$，再减去「三个 A 全相邻」的 $\\dfrac{4!}{2!}$（AAA 当一块，与 B、N、N 共 $4$ 个单元）。",
+      "hintEn": "Not all together is quickest by subtraction: total $\\dfrac{6!}{3!\\,2!}$ minus the case where the three As are one block, which leaves four units (AAA, B, N, N) giving $\\dfrac{4!}{2!}$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "全排：BANANA 有 $6$ 个字母，A 三同、N 两个相同，$\\dfrac{6!}{3!\\,2!}=\\dfrac{720}{12}=60$。",
+          "textEn": "Total: BANANA has six letters with three identical As and two identical Ns, $\\dfrac{6!}{3!\\,2!}=\\dfrac{720}{12}=60$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "三个 A 全相邻：把 AAA 捆成一块，与 B、N、N 共 $4$ 个单元，N 重复：$\\dfrac{4!}{2!}=12$。",
+          "textEn": "All three As together: bundle AAA as one block, leaving four units (AAA, B, N, N) with N repeated, $\\dfrac{4!}{2!}=12$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$60-12=48$。",
+          "textEn": "$60-12=48$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $48$，老师写 $\\dfrac{6!}{3!\\,2!}-\\dfrac{4!}{2!}=48$，并在图下画出三种「不完全相邻」的形态（A AA、A A A 等）说明要排除的只有 AAA 连排一种。",
+          "textEn": "The sheet prints Ans $48$; the teacher writes $\\dfrac{6!}{3!\\,2!}-\\dfrac{4!}{2!}=48$ and sketches the allowed shapes (A AA, A A A and so on), showing that only the solid AAA block is excluded."
+        }
+      ]
+    },
+    {
+      "no": "35",
+      "date": "2026-06-10",
+      "page": 1,
+      "file": "2026-06-10-p01-35.webp",
+      "nq": "notes/q/ch19/2026-06-10-p01-35.webp",
+      "topicZh": "MISSISSIPPI·四个 I 不全相邻",
+      "topicEn": "MISSISSIPPI: the four Is are not all adjacent",
+      "zh": "将 MISSISSIPPI 一字的所有字母加以排列，使其中的四个 I 不完全连在一起，问有多少种不同的排法？",
+      "en": "Arrange all letters of the word MISSISSIPPI such that the four Is are not all together. How many different arrangements are there?",
+      "hint": "「不全连」用减法：全排减去「四个 I 连成 IIII 一块」的情形。前者分母是 $4!4!2!$，后者块内 $4!$ 与分母的 $4!$ 约掉。",
+      "hintEn": "Not all together is handled by subtraction: the total minus the case where the four Is form one block. The total divides by $4!4!2!$, while in the blocked case the internal $4!$ cancels the denominator's $4!$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "MISSISSIPPI 共 $11$ 个字母：I$\\times4$、S$\\times4$、P$\\times2$、M$\\times1$，全排 $\\dfrac{11!}{4!\\,4!\\,2!}=\\dfrac{39916800}{1152}=34650$。",
+          "textEn": "MISSISSIPPI has eleven letters: four Is, four Ss, two Ps and one M, so the total is $\\dfrac{11!}{4!\\,4!\\,2!}=\\dfrac{39916800}{1152}=34650$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "四个 I 全连：把 IIII 捆成一块，与 S,S,S,S,P,P,M 共 $8$ 个单元，$\\dfrac{8!}{4!\\,2!}=\\dfrac{40320}{48}=840$；块内 $4!/4!=1$。",
+          "textEn": "Four Is together: bundle IIII into one block, leaving eight units with S,S,S,S,P,P,M, $\\dfrac{8!}{4!\\,2!}=\\dfrac{40320}{48}=840$; inside the block $4!/4!=1$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$34650-840=33810$。",
+          "textEn": "$34650-840=33810$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $33810$，老师写 $\\dfrac{11!}{4!\\,4!\\,2!}-\\dfrac{8!}{4!\\,2!}\\times\\dfrac{4!}{4!}=33810$，与本站一致。右侧的 $A,B,C,D,E$、$\\dfrac{6!}{3!\\,2!}$ 等小注是老师顺手做的排列对照，不属于本题。",
+          "textEn": "The sheet prints Ans $33810$; the teacher writes $\\dfrac{11!}{4!\\,4!\\,2!}-\\dfrac{8!}{4!\\,2!}\\times\\dfrac{4!}{4!}=33810$, matching. The small notes at the right ($A,B,C,D,E$, $\\dfrac{6!}{3!\\,2!}$) are the teacher's side comparisons, not part of this question."
+        }
+      ]
+    },
+    {
+      "no": "36",
+      "date": "2026-06-10",
+      "page": 1,
+      "file": "2026-06-10-p01-36.webp",
+      "nq": "notes/q/ch19/2026-06-10-p01-36.webp",
+      "topicZh": "BOOKKEEPER·三个 E 不全相邻",
+      "topicEn": "BOOKKEEPER: the three Es are not all adjacent",
+      "zh": "将 BOOKKEEPER 一字的所有字母加以排列，使其中的三个 E 不完全连在一起，问有多少种不同的排法？",
+      "en": "Arrange all letters of the word BOOKKEEPER such that the three Es are not all together. How many different arrangements are there?",
+      "hint": "同题 35 的减法结构；注意 BOOKKEEPER 的重复字母是 O$\\times2$、K$\\times2$、E$\\times3$，分母为 $2!2!3!$。",
+      "hintEn": "Same subtraction structure as Q35; note the repeats in BOOKKEEPER are two Os, two Ks and three Es, so the denominator is $2!2!3!$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "BOOKKEEPER 共 $10$ 个字母：B,M,P,R 各 $1$，O$\\times2$、K$\\times2$、E$\\times3$。全排 $\\dfrac{10!}{2!\\,2!\\,3!}=\\dfrac{3628800}{24}=151200$。",
+          "textEn": "BOOKKEEPER has ten letters: B, M, P, R once each, two Os, two Ks and three Es. The total is $\\dfrac{10!}{2!\\,2!\\,3!}=\\dfrac{3628800}{24}=151200$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "三个 E 全连：EEE 一块，与其余 $7$ 个单元排，$\\dfrac{8!}{2!\\,2!}=\\dfrac{40320}{4}=10080$；块内 $3!/3!=1$。",
+          "textEn": "Three Es together: EEE as one block with the other seven units gives $\\dfrac{8!}{2!\\,2!}=10080$; inside the block $3!/3!=1$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$151200-10080=141120$。",
+          "textEn": "$151200-10080=141120$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $141120$，老师写 $\\dfrac{10!}{2!\\,2!\\,3!}-\\dfrac{8!}{2!\\,2!}\\times\\dfrac{3!}{3!}=141120$，与本站一致。若误把 EEE 块内顺序乘上 $3!$ 而忘了同时改分母，会多算 $6$ 倍。",
+          "textEn": "The sheet prints Ans $141120$; the teacher writes $\\dfrac{10!}{2!\\,2!\\,3!}-\\dfrac{8!}{2!\\,2!}\\times\\dfrac{3!}{3!}=141120$, matching. Multiplying by $3!$ inside the block without adjusting the denominator would overcount sixfold."
+        }
+      ]
+    },
+    {
+      "no": "37",
+      "date": "2026-06-10",
+      "page": 2,
+      "file": "2026-06-10-p02-37.webp",
+      "nq": "notes/q/ch19/2026-06-10-p02-37.webp",
+      "topicZh": "书分到不同书架且每架至少一本·按堆型分类",
+      "topicEn": "Placing distinct books on distinct shelves, none empty: split by pile type",
+      "zh": "将 $5$ 本不同的书放入 $3$ 个不同的书架，每个书架至少放一本书。问有多少种不同的放法？",
+      "en": "Place 5 distinct books into 3 distinct bookshelves, each bookshelf containing at least one book. How many different ways are there?",
+      "hint": "「每个书架至少一本」先按数量分型：$5$ 分成 $3$ 个正整数只有 $2,2,1$ 与 $3,1,1$ 两型，分别算出后相加。每型都要乘上「哪本书去哪一堆」和「哪一堆去哪个书架」。",
+      "hintEn": "At least one per shelf means splitting 5 into three positive parts, and only the types 2,2,1 and 3,1,1 occur. Handle each type, multiplying the choice of books per pile by the assignment of piles to shelves, then add.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$2,2,1$ 型：先按书架区分，$5$ 本中取 $2$ 本（${}_{5}C_{2}=10$）、再从剩 $3$ 本取 $2$ 本（${}_{3}C_{2}=3$）、最后 $1$ 本，得 $10\\times3\\times1=30$；三个书架中「哪一个是那 $1$ 本」有 $3$ 种（$\\dfrac{3!}{2!}=3$）。合计 $30\\times3=90$。",
+          "textEn": "Type 2,2,1: choosing the books gives ${}_{5}C_{2}\\times{}_{3}C_{2}\\times{}_{1}C_{1}=10\\times3\\times1=30$, and the shelf that receives the single book can be any of three ($\\dfrac{3!}{2!}=3$), so $30\\times3=90$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$3,1,1$ 型：${}_{5}C_{3}\\times{}_{2}C_{1}\\times{}_{1}C_{1}=10\\times2\\times1=20$；哪个书架拿 $3$ 本有 $3$ 种（$\\dfrac{3!}{2!}=3$）。合计 $20\\times3=60$。",
+          "textEn": "Type 3,1,1: ${}_{5}C_{3}\\times{}_{2}C_{1}\\times{}_{1}C_{1}=10\\times2\\times1=20$, and the shelf receiving three books can be any of three, so $20\\times3=60$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$90+60=150$。",
+          "textEn": "$90+60=150$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $150$，老师把 $2,2,1$ 与 $3,1,1$ 两种堆型画成方格并分别写 $\\dfrac{3!}{2!}$，与本站一致。若书架也相同（只说「分成三堆」），就要去掉 $\\dfrac{3!}{2!}$ 这一步，答案变成 $50$。",
+          "textEn": "The sheet prints Ans $150$; the teacher draws both pile types and writes $\\dfrac{3!}{2!}$ for each, matching. If the shelves were identical (only splitting into three piles), the factor $\\dfrac{3!}{2!}$ would drop and the answer would be $50$."
+        }
+      ]
+    },
+    {
+      "no": "38",
+      "date": "2026-06-10",
+      "page": 1,
+      "file": "2026-06-10-p01-38.webp",
+      "nq": "notes/q/ch19/2026-06-10-p01-38.webp",
+      "topicZh": "街道网格·必经点与不经该点",
+      "topicEn": "Street grid: routes through a point and routes avoiding it",
+      "zh": "在如图的街道网格中，有 $9$ 条直街和 $6$ 条横街。小王从 $P$ 点到 $Q$ 点，必须经过 $R$ 点，只能向右或向上走。问有多少种最短走法？",
+      "en": "In the street grid shown, there are 9 vertical streets and 6 horizontal streets. Xiao Wang walks from $P$ to $Q$, must pass through $R$, and moves only rightward or upward. How many shortest routes are there?",
+      "hint": "最短走法的本质是「$8$ 个右、$5$ 个上」的排列，用 $\\dfrac{13!}{8!\\,5!}$；「必须经过 $R$」就把它切成 $P\\to R$ 与 $R\\to Q$ 两段，两段数相乘。",
+      "hintEn": "A shortest route is just an arrangement of eight right moves and five up moves, $\\dfrac{13!}{8!\\,5!}$; requiring $R$ splits it into $P\\to R$ and $R\\to Q$, and the two counts multiply.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$P\\to R$：需 $3$ 右 $2$ 上，$\\dfrac{5!}{3!\\,2!}=10$。",
+          "textEn": "$P\\to R$: three rights and two ups, $\\dfrac{5!}{3!\\,2!}=10$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$R\\to Q$：需 $5$ 右 $3$ 上，$\\dfrac{8!}{5!\\,3!}=56$。",
+          "textEn": "$R\\to Q$: five rights and three ups, $\\dfrac{8!}{5!\\,3!}=56$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "经 $R$ 的最短走法：$10\\times56=560$。",
+          "textEn": "Through $R$: $10\\times56=560$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $560$；「不经 $R$」的补问老师在下一页上方补完：全部走法 $\\dfrac{13!}{8!\\,5!}=1287$，减去经 $R$ 的 $560$，得 $727$。同一页右侧还抄了课本图 19-9 的小题（$5$ 条南北向、$4$ 条东西向大道，从西南角 $A$ 到东北角 $B$）：$\\dfrac{7!}{4!\\,3!}=35$ 条，无题号，依「同片另有完整题目不单独建卡」的口径记在这里。",
+          "textEn": "The sheet prints Ans $560$. The follow-up question avoiding $R$ is finished by the teacher at the top of the next page: all routes give $\\dfrac{13!}{8!\\,5!}=1287$, minus $560$ through $R$, leaving $727$. The same page also copies a textbook exercise (figure 19-9: five north-south and four east-west avenues, from the south-west corner $A$ to the north-east corner $B$), giving $\\dfrac{7!}{4!\\,3!}=35$ routes; it has no number, so by the rule that a second complete question on one slice is not given its own card it is recorded here."
+        }
+      ]
+    },
+    {
+      "no": "39",
+      "date": "2026-06-10",
+      "page": 2,
+      "file": "2026-06-10-p02-39.webp",
+      "nq": "notes/q/ch19/2026-06-10-p02-39.webp",
+      "topicZh": "楼梯走法·按两级的步数分类",
+      "topicEn": "Staircase routes: split by the number of two-step moves",
+      "zh": "右图为 $15$ 个梯级的楼梯。某人上楼时，有时一步跨一个梯级，有时一步跨两个梯级。问此人共有多少种上楼的方法？",
+      "en": "The figure shows a staircase with 15 steps. A person goes upstairs, sometimes taking one step at a time, sometimes two steps at a time. How many different ways are there for the person to ascend the stairs?",
+      "hint": "设跨两级的步数为 $k$，则总步数为 $15-k$，其中 $k$ 步是两级、$15-2k$ 步是一级，走法数 $\\dfrac{(15-k)!}{k!\\,(15-2k)!}$；$k$ 从 $0$ 到 $7$ 求和。",
+      "hintEn": "Let $k$ be the number of two-step moves; the total number of moves is $15-k$, of which $k$ are double steps and $15-2k$ single, giving $\\dfrac{(15-k)!}{k!\\,(15-2k)!}$. Sum over $k$ from 0 to 7.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$k=0$：全部一级，$1$ 种；$k=1$：$\\dfrac{14!}{1!\\,13!}=14$；$k=2$：$\\dfrac{13!}{2!\\,11!}=78$；$k=3$：$\\dfrac{12!}{3!\\,9!}=220$。",
+          "textEn": "For $k=0$ there is 1 way; $k=1$ gives $\\dfrac{14!}{1!\\,13!}=14$; $k=2$ gives $\\dfrac{13!}{2!\\,11!}=78$; $k=3$ gives $\\dfrac{12!}{3!\\,9!}=220$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$k=4$：$\\dfrac{11!}{4!\\,7!}=330$；$k=5$：$\\dfrac{10!}{5!\\,5!}=252$；$k=6$：$\\dfrac{9!}{6!\\,3!}=84$；$k=7$：$\\dfrac{8!}{7!\\,1!}=8$。",
+          "textEn": "$k=4$ gives $\\dfrac{11!}{4!\\,7!}=330$; $k=5$ gives $\\dfrac{10!}{5!\\,5!}=252$; $k=6$ gives $\\dfrac{9!}{6!\\,3!}=84$; $k=7$ gives $\\dfrac{8!}{7!\\,1!}=8$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$1+14+78+220+330+252+84+8=987$。",
+          "textEn": "$1+14+78+220+330+252+84+8=987$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $987$，老师逐行列出 $0$ 个到 $7$ 个两级步的七种情形再相加，与本站一致。$k$ 最大只能到 $7$（$8$ 个两级已超过 $15$ 级）。另一种做法是递推 $a_n=a_{n-1}+a_{n-2}$（斐波那契型，$a_1=1,a_2=2$），到 $a_{15}=987$，可作为另解。",
+          "textEn": "The sheet prints Ans $987$, and the teacher lists the cases from zero to seven double steps before adding, matching. The number of double steps cannot exceed 7. A recursion $a_n=a_{n-1}+a_{n-2}$ with $a_1=1,a_2=2$ reaches $a_{15}=987$ and serves as a second method."
+        }
+      ]
+    },
+    {
+      "no": "40",
+      "date": "2026-06-10",
+      "page": 3,
+      "file": "2026-06-10-p03-40.webp",
+      "nq": "notes/q/ch19/2026-06-10-p03-40.webp",
+      "topicZh": "组合恒等式解方程·帕斯卡恒等式合并",
+      "topicEn": "Solving with a combination identity: merging by Pascal's rule",
+      "zh": "已知 ${}_{x}C_{3}+{}_{x}C_{2}=15(x^{2}-1)$，求 $x$。",
+      "en": "Given ${}_{x}C_{3}+{}_{x}C_{2}=15(x^{2}-1)$, find $x$.",
+      "hint": "左边是同底相邻的两个组合数，先用帕斯卡恒等式并成 ${}_{x+1}C_{3}$，展开后与右边的 $15(x^{2}-1)=15(x-1)(x+1)$ 约去公因子。",
+      "hintEn": "The left side is two adjacent binomial coefficients with the same lower index, so Pascal's rule merges them into ${}_{x+1}C_{3}$; expanding and cancelling the common factor with $15(x^{2}-1)=15(x-1)(x+1)$ finishes it.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "${}_{x}C_{3}+{}_{x}C_{2}={}_{x+1}C_{3}=\\dfrac{(x+1)x(x-1)}{3!}$。",
+          "textEn": "${}_{x}C_{3}+{}_{x}C_{2}={}_{x+1}C_{3}=\\dfrac{(x+1)x(x-1)}{3!}$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "右边 $15(x^{2}-1)=15(x-1)(x+1)$。等式变为 $\\dfrac{(x+1)x(x-1)}{6}=15(x+1)(x-1)$。",
+          "textEn": "The right side is $15(x^{2}-1)=15(x-1)(x+1)$, so the equation reads $\\dfrac{(x+1)x(x-1)}{6}=15(x+1)(x-1)$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "因 $x\\ge3$，$(x+1)(x-1)\\neq0$，两边约去：$\\dfrac{x}{6}=15$，得 $x=90$。",
+          "textEn": "Since $x\\ge3$, $(x+1)(x-1)\\neq0$ and it cancels, leaving $\\dfrac{x}{6}=15$, so $x=90$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案。老师通分移项后得到 $x^{3}-90x^{2}-x+90=0$，解出 $x=90,\\,-1,\\,1$，再把 $-1$ 与 $1$ 划掉（$x\\ge3$），与本站结论一致。若不舍去 $x=\\pm1$，代入 ${}_{x}C_{3}$ 会出现负数下标，无意义。",
+          "textEn": "No answer is printed. The teacher clears denominators to reach $x^{3}-90x^{2}-x+90=0$, finds $x=90,-1,1$ and crosses out $-1$ and $1$ because $x\\ge3$, agreeing with this card. Keeping $x=\\pm1$ would give a negative lower index in ${}_{x}C_{3}$, which is meaningless."
+        }
+      ]
+    },
+    {
+      "no": "41",
+      "date": "2026-06-10",
+      "page": 2,
+      "file": "2026-06-10-p02-41.webp",
+      "nq": "notes/q/ch19/2026-06-10-p02-41.webp",
+      "topicZh": "组合数相等推参数·对称性",
+      "topicEn": "Equal binomial coefficients: the symmetry rule",
+      "zh": "已知 ${}_{x}C_{4}={}_{x}C_{6}$，求 ${}_{11}C_{x}$。",
+      "en": "Given ${}_{x}C_{4}={}_{x}C_{6}$, find the value of ${}_{11}C_{x}$.",
+      "hint": "${}_{n}C_{r}={}_{n}C_{s}$ 且 $r\\neq s$ 时必有 $r+s=n$（组合数的对称性），所以 $x=4+6=10$，再算 ${}_{11}C_{10}$。",
+      "hintEn": "When ${}_{n}C_{r}={}_{n}C_{s}$ with $r\\neq s$, necessarily $r+s=n$ by the symmetry of binomial coefficients, so $x=4+6=10$, and then ${}_{11}C_{10}$ follows.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "由对称性 $x=4+6=10$。",
+          "textEn": "By symmetry $x=4+6=10$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "${}_{11}C_{10}={}_{11}C_{1}=11$。",
+          "textEn": "${}_{11}C_{10}={}_{11}C_{1}=11$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师写 $x=10$、${}_{11}C_{10}={}_{11}C_{1}=11$，与本站一致。同页还抄了 ${}_{10}C_{4}=\\dfrac{10\\times9\\times8\\times7}{4!}$、${}_{81}C_{10}={}_{81}C_{71}$、${}_{20}C_{18}={}_{20}C_{2}=\\dfrac{20\\times19}{2!}=190$ 等例子，都是「对称性 + 约分」的练习。若 $r=s$ 则只能得 $x$ 任意，题设已排除这种可能。",
+          "textEn": "No answer is printed; the teacher writes $x=10$ and ${}_{11}C_{10}={}_{11}C_{1}=11$, matching. The same page also copies ${}_{10}C_{4}=\\dfrac{10\\times9\\times8\\times7}{4!}$, ${}_{81}C_{10}={}_{81}C_{71}$ and ${}_{20}C_{18}={}_{20}C_{2}=190$ as practice on symmetry plus cancellation."
+        }
+      ]
+    },
+    {
+      "no": "42",
+      "date": "2026-06-10",
+      "page": 3,
+      "file": "2026-06-10-p03-42.webp",
+      "nq": "notes/q/ch19/2026-06-10-p03-42.webp",
+      "topicZh": "两侧下标相等·讨论两种可能",
+      "topicEn": "Equal coefficients: the two possible cases",
+      "zh": "Given ${}_{28}C_{2r-4}={}_{28}C_{2r}$, find the value of $r$.",
+      "en": "Given ${}_{28}C_{2r-4}={}_{28}C_{2r}$, find the value of $r$.",
+      "hint": "${}_{n}C_{a}={}_{n}C_{b}$ 只有两种出路：$a=b$，或 $a+b=n$。要把两种都写出来再筛，不能只取一种。",
+      "hintEn": "${}_{n}C_{a}={}_{n}C_{b}$ has only two possibilities: $a=b$, or $a+b=n$. Both must be written down and then filtered, not just one.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "情形一：$2r-4=2r$，得 $-4=0$，无解。",
+          "textEn": "Case one: $2r-4=2r$ gives $-4=0$, so no solution."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "情形二：$(2r-4)+2r=28$，得 $4r=32$，$r=8$。",
+          "textEn": "Case two: $(2r-4)+2r=28$ gives $4r=32$, so $r=8$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "校验：$r=8$ 时 ${}_{28}C_{12}={}_{28}C_{16}$，$12+16=28$ ✓。",
+          "textEn": "Check: with $r=8$ the statement is ${}_{28}C_{12}={}_{28}C_{16}$ and $12+16=28$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $8$，老师先写 $2r-4=2r$ 得无解（No solution），再写 $(2r-4)+2r=28$ 得 $r=8$，与本站一致。右侧的 ${}_{28}C_{5}={}_{28}C_{x}$、$x=5$ 或 $x=23$ 是老师顺手举的同型例子。",
+          "textEn": "The sheet prints Ans $8$; the teacher first tries $2r-4=2r$, finds no solution, then solves $(2r-4)+2r=28$ for $r=8$, matching. The note ${}_{28}C_{5}={}_{28}C_{x}$ giving $x=5$ or $x=23$ is a parallel example."
+        }
+      ]
+    },
+    {
+      "no": "43",
+      "date": "2026-06-10",
+      "page": 4,
+      "file": "2026-06-10-p04-43.webp",
+      "nq": "notes/q/ch19/2026-06-10-p04-43.webp",
+      "topicZh": "证明组合恒等式·化为阶乘",
+      "topicEn": "Proving a combination identity via factorials",
+      "zh": "证明 ${}_{n}C_{r}\\cdot{}_{n-r}C_{k-r}={}_{n}C_{k}\\cdot{}_{k}C_{r}$。",
+      "en": "Prove ${}_{n}C_{r}\\cdot{}_{n-r}C_{k-r}={}_{n}C_{k}\\cdot{}_{k}C_{r}$.",
+      "hint": "两边都化成阶乘，看谁先化简到 $n!/\\left(r!(k-r)!(n-k)!\\right)$；这是「先选哪一组」的两种数法，也可用组合意义说明。",
+      "hintEn": "Turn both sides into factorials and reduce to $n!/\\left(r!(k-r)!(n-k)!\\right)$. In meaning, both count the same selection taken in two different orders.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "左边：${}_{n}C_{r}\\cdot{}_{n-r}C_{k-r}=\\dfrac{n!}{r!\\,(n-r)!}\\times\\dfrac{(n-r)!}{(k-r)!\\,(n-k)!}=\\dfrac{n!}{r!\\,(k-r)!\\,(n-k)!}$。",
+          "textEn": "Left: ${}_{n}C_{r}\\cdot{}_{n-r}C_{k-r}=\\dfrac{n!}{r!\\,(n-r)!}\\times\\dfrac{(n-r)!}{(k-r)!\\,(n-k)!}=\\dfrac{n!}{r!\\,(k-r)!\\,(n-k)!}$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "右边：${}_{n}C_{k}\\cdot{}_{k}C_{r}=\\dfrac{n!}{k!\\,(n-k)!}\\times\\dfrac{k!}{r!\\,(k-r)!}=\\dfrac{n!}{r!\\,(k-r)!\\,(n-k)!}$。",
+          "textEn": "Right: ${}_{n}C_{k}\\cdot{}_{k}C_{r}=\\dfrac{n!}{k!\\,(n-k)!}\\times\\dfrac{k!}{r!\\,(k-r)!}=\\dfrac{n!}{r!\\,(k-r)!\\,(n-k)!}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "两边同值，故恒等式成立。组合意义：从 $n$ 人中先选 $r$ 人再在剩下的人里补到 $k$ 人，与先选出 $k$ 人再在其中挑出那 $r$ 人，选出的组合一一对应。",
+          "textEn": "Both sides coincide, so the identity holds. In meaning: picking $r$ people and then completing a group of $k$ from the rest corresponds one-to-one with picking the $k$ first and then choosing the $r$ inside it."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上无 Ans，是证明题；老师把左侧先写成 $\\dfrac{n!}{r!(n-r)!}\\times\\dfrac{(n-r)!}{(k-r)![(n-r)-(k-r)]!}$，再整理成与右侧相同的形状，并用箭头把 $r!(n-r)!$ 与 $k!(n-k)!$ 的互换标了出来，与本站一致。",
+          "textEn": "There is no printed answer; it is a proof question. The teacher writes the left side as $\\dfrac{n!}{r!(n-r)!}\\times\\dfrac{(n-r)!}{(k-r)![(n-r)-(k-r)]!}$ and reshapes it to match the right side, marking the swap of $r!(n-r)!$ with $k!(n-k)!$."
+        }
+      ]
+    },
+    {
+      "no": "44",
+      "date": "2026-06-10",
+      "page": 5,
+      "file": "2026-06-10-p05-44.webp",
+      "nq": "notes/q/ch19/2026-06-10-p05-44.webp",
+      "topicZh": "证明组合数求和·反复用帕斯卡恒等式",
+      "topicEn": "Summing binomial coefficients by repeated Pascal steps",
+      "zh": "证明 ${}_{n-1}C_{r}+{}_{n-2}C_{r}+{}_{n-3}C_{r}+\\cdots+{}_{r+1}C_{r}+{}_{r}C_{r}={}_{n}C_{r+1}$。",
+      "en": "Prove ${}_{n-1}C_{r}+{}_{n-2}C_{r}+{}_{n-3}C_{r}+\\cdots+{}_{r+1}C_{r}+{}_{r}C_{r}={}_{n}C_{r+1}$.",
+      "hint": "从最右端两项开始，反复把 ${}_{m}C_{r}+{}_{m}C_{r+1}={}_{m+1}C_{r+1}$ 型的关系往上折叠，像折纸一样一层层并成 ${}_{n}C_{r+1}$；关键是要先把 ${}_{r}C_{r}$ 看成 ${}_{r+1}C_{r+1}$。",
+      "hintEn": "Start from the rightmost pair and fold upward repeatedly with ${}_{m}C_{r}+{}_{m+1}C_{r}={}_{m+1}C_{r+1}$; the trick is to read ${}_{r}C_{r}$ as ${}_{r+1}C_{r+1}$ first.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "准备：${}_{r}C_{r}=1={}_{r+1}C_{r+1}$，于是 ${}_{r}C_{r}+{}_{r+1}C_{r}={}_{r+1}C_{r+1}+{}_{r+1}C_{r}={}_{r+2}C_{r+1}$（帕斯卡）。",
+          "textEn": "Prepare: ${}_{r}C_{r}=1={}_{r+1}C_{r+1}$, so ${}_{r}C_{r}+{}_{r+1}C_{r}={}_{r+1}C_{r+1}+{}_{r+1}C_{r}={}_{r+2}C_{r+1}$ by Pascal's rule."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "再并下一项：${}_{r+2}C_{r+1}+{}_{r+2}C_{r}={}_{r+3}C_{r+1}$；继续 ${}_{r+3}C_{r+1}+{}_{r+3}C_{r}={}_{r+4}C_{r+1}$，每并一项下标加一。",
+          "textEn": "Fold the next term: ${}_{r+2}C_{r+1}+{}_{r+2}C_{r}={}_{r+3}C_{r+1}$, then ${}_{r+3}C_{r+1}+{}_{r+3}C_{r}={}_{r+4}C_{r+1}$, each fold raising the lower index by one."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "一直折到最高一项 ${}_{n-1}C_{r}$：得到 ${}_{n}C_{r+1}$。证毕。",
+          "textEn": "Folding all the way to the top term ${}_{n-1}C_{r}$ leaves ${}_{n}C_{r+1}$, completing the proof."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上无 Ans，是证明题。老师从 ${}_{r}C_{r}+{}_{r+1}C_{r}$ 开始写成一列，逐行把前两项并成 ${}_{r+1}C_{r+1}$、${}_{r+2}C_{r+1}$…，末端写 ${}_{n-1}C_{r+1}+{}_{n-1}C_{r}={}_{n}C_{r+1}$，与本站一致。同页框出的 ${}_{n}C_{r-1}+{}_{n}C_{r}={}_{n+1}C_{r}$ 与 ${}_{n}C_{0}+{}_{n}C_{1}+\\cdots+{}_{n}C_{n}=2^{n}$ 是老师列的公式小结（用 ${}_{8}C_{0}+\\cdots+{}_{8}C_{8}=2^{8}$ 举例），可当作本题的工具箱。",
+          "textEn": "No answer is printed; it is a proof. The teacher starts from ${}_{r}C_{r}+{}_{r+1}C_{r}$ and folds line by line to ${}_{n-1}C_{r+1}+{}_{n-1}C_{r}={}_{n}C_{r+1}$, matching. The boxed identities ${}_{n}C_{r-1}+{}_{n}C_{r}={}_{n+1}C_{r}$ and ${}_{n}C_{0}+\\cdots+{}_{n}C_{n}=2^{n}$ on the same page are the teacher's toolkit summary."
+        }
+      ]
+    },
+    {
+      "no": "45",
+      "date": "2026-06-10",
+      "page": 3,
+      "file": "2026-06-10-p03-45.webp",
+      "nq": "notes/q/ch19/2026-06-10-p03-45.webp",
+      "topicZh": "阶乘比化简·二次方程",
+      "topicEn": "Simplifying a factorial ratio into a quadratic",
+      "zh": "Given $\\dfrac{(n+2)!}{n!}=42$, find the value of $n$.",
+      "en": "Given $\\dfrac{(n+2)!}{n!}=42$, find the value of $n$.",
+      "hint": "$(n+2)!/n!$ 约剩 $(n+2)(n+1)$，得到一元二次方程；解出两根后要按 $n$ 为正整数筛掉负根。",
+      "hintEn": "$(n+2)!/n!$ cancels down to $(n+2)(n+1)$, giving a quadratic; after solving, discard the negative root because $n$ must be a positive integer.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$\\dfrac{(n+2)!}{n!}=(n+2)(n+1)$，故 $n^{2}+3n+2=42$。",
+          "textEn": "$\\dfrac{(n+2)!}{n!}=(n+2)(n+1)$, so $n^{2}+3n+2=42$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$n^{2}+3n-40=0$，$(n+8)(n-5)=0$，得 $n=5$ 或 $n=-8$。",
+          "textEn": "$n^{2}+3n-40=0$ factors as $(n+8)(n-5)=0$, giving $n=5$ or $n=-8$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$n$ 是人数/项数，须为正整数，故 $n=5$。校验：$\\dfrac{7!}{5!}=7\\times6=42$ ✓。",
+          "textEn": "Since $n$ must be a positive integer, $n=5$. Check: $\\dfrac{7!}{5!}=7\\times6=42$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师写 $n=-8$（打叉）与 $n=5$（打勾），与本站一致。右侧的 $12!=12\\times11\\times10!$ 是老师演示「阶乘可以拆开」的引子。",
+          "textEn": "No answer is printed; the teacher writes $n=-8$ (crossed out) and $n=5$ (ticked), matching. The note $12!=12\\times11\\times10!$ at the right is the teacher's reminder that factorials split."
+        }
+      ]
+    },
+    {
+      "no": "46",
+      "date": "2026-06-10",
+      "page": 3,
+      "file": "2026-06-10-p03-46.webp",
+      "nq": "notes/q/ch19/2026-06-10-p03-46.webp",
+      "topicZh": "含排列数的方程·本站补完",
+      "topicEn": "An equation in permutations, completed here",
+      "zh": "Given $100\\,{}_{n}P_{2}={}_{2n}P_{3}$, find the value of $n$.",
+      "en": "Given $100\\,{}_{n}P_{2}={}_{2n}P_{3}$, find the value of $n$.",
+      "hint": "${}_{n}P_{2}=n(n-1)$、${}_{2n}P_{3}=2n(2n-1)(2n-2)$，把后者拆成 $2n\\cdot(2n-1)\\cdot2(n-1)$，$n(n-1)$ 就整体约掉。",
+      "hintEn": "${}_{n}P_{2}=n(n-1)$ while ${}_{2n}P_{3}=2n(2n-1)(2n-2)$, and the latter splits as $2n\\cdot(2n-1)\\cdot2(n-1)$, so $n(n-1)$ cancels as a whole.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "左边 $=100\\,n(n-1)$；右边 $=2n(2n-1)(2n-2)=4n(n-1)(2n-1)$。",
+          "textEn": "Left $=100\\,n(n-1)$; right $=2n(2n-1)(2n-2)=4n(n-1)(2n-1)$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$n\\ge2$ 时 $n(n-1)\\neq0$，两边约去得 $100=4(2n-1)$，即 $2n-1=25$，$n=13$。",
+          "textEn": "For $n\\ge2$, $n(n-1)\\neq0$ and cancels, leaving $100=4(2n-1)$, so $2n-1=25$ and $n=13$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "校验：${}_{13}P_{2}=156$，$100\\times156=15600$；${}_{26}P_{3}=26\\times25\\times24=15600$ ✓。",
+          "textEn": "Check: ${}_{13}P_{2}=156$ and $100\\times156=15600$; ${}_{26}P_{3}=26\\times25\\times24=15600$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "这题老师没算完。他在本页写 $100\\times\\dfrac{n(n-1)}{2!}=\\dfrac{2n(2n-1)(2n-2)}{3!}$，下一页顶部续写 $50=\\dfrac46(2n-1)$ 并停笔（按此式会得 $n=38$）。问题在于把 ${}_{n}P_{2}$ 写成了 $\\dfrac{n(n-1)}{2!}$、把 ${}_{2n}P_{3}$ 写成含 $3!$ 分母，那是组合数 ${}_{n}C_{2}$ 的写法；代回 $n=38$ 时 $100\\,{}_{38}P_{2}=140600$ 而 ${}_{76}P_{3}=421800$，并不相等。按排列的正确展开重解得 $n=13$，本站以此为答案，原稿写法照录备查。",
+          "textEn": "The teacher left this unfinished. He wrote $100\\times\\dfrac{n(n-1)}{2!}=\\dfrac{2n(2n-1)(2n-2)}{3!}$ and continued at the top of the next page with $50=\\dfrac46(2n-1)$, which would give $n=38$. The slip is writing ${}_{n}P_{2}$ as $\\dfrac{n(n-1)}{2!}$ and ${}_{2n}P_{3}$ with a $3!$ denominator, which is the form of a combination: with $n=38$, $100\\,{}_{38}P_{2}=140600$ but ${}_{76}P_{3}=421800$. Expanding the permutations correctly gives $n=13$, which is used here, with the original working recorded."
+        }
+      ]
+    },
+    {
+      "no": "48",
+      "date": "2026-06-10",
+      "page": 4,
+      "file": "2026-06-10-p04-48.webp",
+      "nq": "notes/q/ch19/2026-06-10-p04-48.webp",
+      "topicZh": "证明排列数的降阶递推",
+      "topicEn": "Proving the reduction rule for permutations",
+      "zh": "Prove ${}_{n}P_{r}=n\\left({}_{n-1}P_{r-1}\\right)$.",
+      "en": "Prove ${}_{n}P_{r}=n\\left({}_{n-1}P_{r-1}\\right)$.",
+      "hint": "右侧括号里是「从 $n-1$ 个里排 $r-1$ 个」，展开成阶乘后乘上 $n$，分母 $(n-r)!$ 正好对上 ${}_{n}P_{r}$。也可用组合意义：先定第一位（$n$ 种），再从剩下 $n-1$ 个排其余 $r-1$ 位。",
+      "hintEn": "The bracket counts arrangements of $r-1$ objects from $n-1$; expanding it into factorials and multiplying by $n$ gives exactly ${}_{n}P_{r}$. In meaning: fix the first place ($n$ ways), then arrange the other $r-1$ places from the remaining $n-1$.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "${}_{n-1}P_{r-1}=\\dfrac{(n-1)!}{\\left[(n-1)-(r-1)\\right]!}=\\dfrac{(n-1)!}{(n-r)!}$。",
+          "textEn": "${}_{n-1}P_{r-1}=\\dfrac{(n-1)!}{\\left[(n-1)-(r-1)\\right]!}=\\dfrac{(n-1)!}{(n-r)!}$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "乘上 $n$：$n\\cdot\\dfrac{(n-1)!}{(n-r)!}=\\dfrac{n!}{(n-r)!}={}_{n}P_{r}$。",
+          "textEn": "Multiplying by $n$: $n\\cdot\\dfrac{(n-1)!}{(n-r)!}=\\dfrac{n!}{(n-r)!}={}_{n}P_{r}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "故等式成立。注意 $(n-1)-(r-1)=n-r$ 这一步不能算错成 $n-r-1$。",
+          "textEn": "Hence the identity holds. Note $(n-1)-(r-1)=n-r$, not $n-r-1$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上无 Ans，是证明题。老师把 ${}_{n}P_{r}$ 写成 $n(n-1)(n-2)\\cdots(n-r+1)$ 的连乘形式，标出共 $r$ 个因子，再用右侧例子 ${}_{8}P_{3}=8\\times7\\times6$、${}_{78}P_{41}=78\\times77\\times\\cdots\\times38$ 说明「最后一个因子是 $n-r+1$」，与本站一致。",
+          "textEn": "There is no printed answer; it is a proof. The teacher writes ${}_{n}P_{r}$ as the product $n(n-1)\\cdots(n-r+1)$ with $r$ factors, and uses ${}_{8}P_{3}=8\\times7\\times6$ and ${}_{78}P_{41}=78\\times77\\times\\cdots\\times38$ to show the last factor is $n-r+1$."
+        }
+      ]
+    },
+    {
+      "no": "49",
+      "date": "2026-06-10",
+      "page": 4,
+      "file": "2026-06-10-p04-49.webp",
+      "nq": "notes/q/ch19/2026-06-10-p04-49.webp",
+      "topicZh": "证明相邻两排列数之差",
+      "topicEn": "Proving the difference of two neighbouring permutations",
+      "zh": "Prove ${}_{n+1}P_{r}-{}_{n}P_{r}=r\\left({}_{n}P_{r-1}\\right)$.",
+      "en": "Prove ${}_{n+1}P_{r}-{}_{n}P_{r}=r\\left({}_{n}P_{r-1}\\right)$.",
+      "hint": "两项都含 ${}_{n}P_{r-1}$ 的因子：${}_{n+1}P_{r}=(n+1)\\,{}_{n}P_{r-1}$、${}_{n}P_{r}=(n-r+1)\\,{}_{n}P_{r-1}$，相减后括号里正好剩 $r$。",
+      "hintEn": "Both terms carry ${}_{n}P_{r-1}$: ${}_{n+1}P_{r}=(n+1)\\,{}_{n}P_{r-1}$ and ${}_{n}P_{r}=(n-r+1)\\,{}_{n}P_{r-1}$, and subtracting leaves exactly $r$ in the bracket.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "拆项：${}_{n+1}P_{r}=(n+1)(n)(n-1)\\cdots(n-r+2)$，共 $r$ 个因子；${}_{n}P_{r}=n(n-1)\\cdots(n-r+2)(n-r+1)$，也是 $r$ 个因子。",
+          "textEn": "Write out both products: ${}_{n+1}P_{r}=(n+1)n(n-1)\\cdots(n-r+2)$ with $r$ factors, and ${}_{n}P_{r}=n(n-1)\\cdots(n-r+2)(n-r+1)$, also with $r$ factors."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "提公因式 $n(n-1)\\cdots(n-r+2)$：差 $=\\left[(n+1)-(n-r+1)\\right]\\times n(n-1)\\cdots(n-r+2)=r\\cdot\\dfrac{n!}{(n-r+1)!}$。",
+          "textEn": "Factor out $n(n-1)\\cdots(n-r+2)$: the difference is $\\left[(n+1)-(n-r+1)\\right]$ times that product, i.e. $r\\cdot\\dfrac{n!}{(n-r+1)!}$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "而 $r\\left({}_{n}P_{r-1}\\right)=r\\cdot\\dfrac{n!}{(n-r+1)!}$，两边相等，证毕。",
+          "textEn": "Meanwhile $r\\left({}_{n}P_{r-1}\\right)=r\\cdot\\dfrac{n!}{(n-r+1)!}$, so the two sides agree."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上无 Ans，是证明题。老师写的正是「提公因式」路线：先把 ${}_{n+1}P_{r}$ 与 ${}_{n}P_{r}$ 展开成同长的连乘，标出公因式，括号里化简成 $n+1-(n-r+1)=r$，与本站一致。",
+          "textEn": "No answer is printed; it is a proof. The teacher takes exactly this route: expand both permutations to equal-length products, extract the common factor, and simplify the bracket to $n+1-(n-r+1)=r$."
+        }
+      ]
+    },
+    {
+      "no": "50",
+      "date": "2026-06-10",
+      "page": 5,
+      "file": "2026-06-10-p05-50.webp",
+      "nq": "notes/q/ch19/2026-06-10-p05-50.webp",
+      "topicZh": "分组分配·人数各不相同的组",
+      "topicEn": "Allocating distinct group sizes",
+      "zh": "某班有 $8$ 名学生负责卫生工作：一名负责擦黑板，两名负责扫地，三名负责排桌椅，两名负责倒垃圾。问有多少种方法分配这些工作？",
+      "en": "There are 8 students assigned to cleaning duties: one cleans the blackboard, two sweep the floor, three arrange desks and chairs, and two take out the trash. How many ways are there to assign these duties?",
+      "hint": "四组人数 $1,2,3,2$ 互不相同（有两组同为 $2$ 但职务不同，职务本身可分辨），所以按顺序一组一组选人即可，不再除以组数的阶乘。",
+      "hintEn": "The four groups have sizes $1,2,3,2$; although two groups share the size 2, the duties themselves are distinct, so pick group by group in order and do not divide by a factorial of groups.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "擦黑板：${}_{8}C_{1}=8$；扫地：${}_{7}C_{2}=21$；排桌椅：${}_{5}C_{3}=10$；倒垃圾：${}_{2}C_{2}=1$。",
+          "textEn": "Blackboard: ${}_{8}C_{1}=8$; sweeping: ${}_{7}C_{2}=21$; desks: ${}_{5}C_{3}=10$; trash: ${}_{2}C_{2}=1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$8\\times21\\times10\\times1=1680$。",
+          "textEn": "$8\\times21\\times10\\times1=1680$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师写 ${}_{8}C_{1}\\times{}_{7}C_{2}\\times{}_{5}C_{3}\\times{}_{2}C_{2}=1680$，并在左侧标出 ABC 三人「一组」只是组内不计顺序的示意，与本站一致。若题目改成「分成 $1,2,3,2$ 四个小组、组别无名称」，则两组 $2$ 人要互换视为同一种，须除以 $2!=2$，答案变成 $840$。",
+          "textEn": "No answer is printed; the teacher writes ${}_{8}C_{1}\\times{}_{7}C_{2}\\times{}_{5}C_{3}\\times{}_{2}C_{2}=1680$, matching. If the four groups had no names, the two groups of two would be interchangeable and a division by $2!$ would give $840$."
+        }
+      ]
+    },
+    {
+      "no": "51",
+      "date": "2026-06-10",
+      "page": 5,
+      "file": "2026-06-10-p05-51.webp",
+      "nq": "notes/q/ch19/2026-06-10-p05-51.webp",
+      "topicZh": "多边形对角线·组合减去边",
+      "topicEn": "Polygon diagonals: combinations minus the sides",
+      "zh": "凸十二边形有多少条对角线？",
+      "en": "How many diagonals are there in a convex dodecagon (12-sided polygon)?",
+      "hint": "任取两个顶点连一条线共 ${}_{12}C_{2}$ 条，其中相邻顶点连出的是边（不是对角线），减去 $12$ 条边即可。",
+      "hintEn": "Any two vertices determine a segment, ${}_{12}C_{2}$ in all; pairs of adjacent vertices give sides rather than diagonals, so subtract the 12 sides.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "${}_{12}C_{2}=\\dfrac{12\\times11}{2}=66$ 条线段。",
+          "textEn": "${}_{12}C_{2}=\\dfrac{12\\times11}{2}=66$ segments."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "减去 $12$ 条边：$66-12=54$。",
+          "textEn": "Subtract the 12 sides: $66-12=54$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "也可按每个顶点发出 $12-3=9$ 条对角线、每条被数两次：$\\dfrac{12\\times9}{2}=54$。",
+          "textEn": "Alternatively each vertex sends $12-3=9$ diagonals and each is counted twice: $\\dfrac{12\\times9}{2}=54$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师写 ${}_{12}C_{2}-12=54$，与本站一致。同一片下方另有一道无编号的补充题（两平行线 $l_{1}$ 上有 $A,B,C,D$ 四点、$l_{2}$ 上有 $E,F,G$ 三点，可组成多少个三角形），答案 ${}_{4}C_{1}\\times{}_{3}C_{2}+{}_{4}C_{2}\\times{}_{3}C_{1}=12+18=30$；下一页还有一道无编号题（$8$ 位主持人排两排，三人前排五人后排，某两人必须前排、某人必须后排），老师写了 ${}_{5}C_{1}\\times{}_{4}C_{1}\\times3!\\times5!$ 后停笔，正确应为 ${}_{5}C_{1}\\times3!\\times5!=5\\times6\\times120=3600$。两题均无切片、亦无正式题号，依「不单独建卡」的口径记在这里。",
+          "textEn": "No answer is printed; the teacher writes ${}_{12}C_{2}-12=54$, matching. On the same slice there is an unnumbered supplementary question (four points $A,B,C,D$ on one of two parallel lines and three points $E,F,G$ on the other; how many triangles), giving ${}_{4}C_{1}\\times{}_{3}C_{2}+{}_{4}C_{2}\\times{}_{3}C_{1}=12+18=30$; on the next page another unnumbered question (eight hosts in two rows, three in front and five behind, with two given people in front and one behind) is left unfinished by the teacher at ${}_{5}C_{1}\\times{}_{4}C_{1}\\times3!\\times5!$, whose correct value is ${}_{5}C_{1}\\times3!\\times5!=3600$. Neither has a slice or an official number, so per the rule they are recorded here."
+        }
+      ]
+    },
+    {
+      "no": "52",
+      "date": "2026-06-17",
+      "page": 1,
+      "file": "2026-06-17-p01-52.webp",
+      "nq": "notes/q/ch19/2026-06-17-p01-52.webp",
+      "topicZh": "圆周取点·弦、三角形与分类",
+      "topicEn": "Points on a circle: chords, triangles and classification",
+      "zh": "圆上有 $12$ 个点：<br>a) 过每两点可画一条弦，一共可画多少条弦？<br>b) 一共可画多少个圆内接三角形？<br>c) 一共可画多少个内接直角三角形？<br>d) 一共可画多少个内接钝角或锐角三角形？",
+      "en": "There are 12 points on a circle:<br>a) How many chords can be drawn?<br>b) How many inscribed triangles can be drawn?<br>c) How many inscribed right-angled triangles can be drawn?<br>d) How many inscribed obtuse or acute angled triangles can be drawn?",
+      "hint": "a、b 都是「任取」的组合；c 抓住「直径所对的圆周角是直角」，先数直径（$6$ 条），再数第三个点；d 用总数减直角。",
+      "hintEn": "Parts a and b are plain selections; c uses the fact that an angle in a semicircle is a right angle, so count the diameters (six) and then the third point; d subtracts the right-angled ones from the total.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "任取两点定一条弦：${}_{12}C_{2}=66$。",
+          "textEn": "Any two points give one chord: ${}_{12}C_{2}=66$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "任取三点定一个内接三角形：${}_{12}C_{3}=220$。",
+          "textEn": "Any three points give one inscribed triangle: ${}_{12}C_{3}=220$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "直角三角形必须含一条直径：$12$ 个点两两配对成 $6$ 条直径，每条直径配上其余 $10$ 个点中的任一个：$6\\times10=60$。",
+          "textEn": "A right-angled triangle must contain a diameter: the twelve points pair into six diameters, and each diameter combines with any of the other ten points, giving $6\\times10=60$."
+        },
+        {
+          "label": "d",
+          "labelEn": "d",
+          "text": "$220-60=160$（钝角与锐角之外只剩直角）。",
+          "textEn": "$220-60=160$, since apart from obtuse and acute only right-angled triangles remain."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师的算式 ${}_{12}C_{2}=66$、${}_{12}C_{3}=220$、$10\\times6=60$、$220-60=160$ 与本站一致。图上把 $12$ 个点编号并把一条直径标成粗线，正是 (c) 的关键；若忘了「一条直径只算一次」而写成 $12\\times10$，会多算一倍。",
+          "textEn": "No answer is printed; the teacher's ${}_{12}C_{2}=66$, ${}_{12}C_{3}=220$, $10\\times6=60$ and $220-60=160$ match. The figure numbers the twelve points and draws one diameter in bold, which is the key to (c); using $12\\times10$ instead would double count each diameter."
+        }
+      ]
+    },
+    {
+      "no": "53",
+      "date": "2026-06-17",
+      "page": 1,
+      "file": "2026-06-17-p01-53.webp",
+      "nq": "notes/q/ch19/2026-06-17-p01-53.webp",
+      "topicZh": "六对夫妇选四人·拆成「选对再选边」",
+      "topicEn": "Choosing four from six couples without taking a pair",
+      "zh": "从 $6$ 对夫妇中选出 $4$ 人，要求任何一对夫妇不能同时被选，问有多少种选法？",
+      "en": "From 6 couples, select 4 people such that no couple is selected together. How many ways are there?",
+      "hint": "先从 $6$ 对里挑出 $4$ 对（${}_{6}C_{4}$），被选中的每一对各贡献 $2$ 种「选夫还是选妻」，四个 $2$ 相乘。",
+      "hintEn": "First choose which four couples are represented (${}_{6}C_{4}$), then each chosen couple contributes two options (husband or wife), so four factors of 2.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "挑出 $4$ 对：${}_{6}C_{4}=15$。",
+          "textEn": "Choose the four couples: ${}_{6}C_{4}=15$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "每对里选 $1$ 人：$2^{4}=16$。",
+          "textEn": "One person from each couple: $2^{4}=16$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$15\\times16=240$。",
+          "textEn": "$15\\times16=240$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师写 ${}_{6}C_{4}\\times{}_{2}C_{1}\\times{}_{2}C_{1}\\times{}_{2}C_{1}\\times{}_{2}C_{1}=240$，并在六对夫妇的图上把选中的四对圈起来，与本站一致。若题目只要「选出 4 人不含夫妻」而不管性别来源，这一步「挑对」就不能省。",
+          "textEn": "No answer is printed; the teacher writes ${}_{6}C_{4}\\times{}_{2}C_{1}\\times{}_{2}C_{1}\\times{}_{2}C_{1}\\times{}_{2}C_{1}=240$ and circles four of the six couples, matching. The step of choosing which couples are represented cannot be skipped."
+        }
+      ]
+    },
+    {
+      "no": "54",
+      "date": "2026-06-17",
+      "page": 1,
+      "file": "2026-06-17-p01-54.webp",
+      "nq": "notes/q/ch19/2026-06-17-p01-54.webp",
+      "topicZh": "两类人取七人·恰、至少、至多",
+      "topicEn": "Two groups of seven: exactly, at least, at most",
+      "zh": "从 $10$ 名数学系学生和 $5$ 名物理系学生中，选出 $7$ 人组成一个科学考察团。问在下列情况下，各有多少种组团方法？<br>(a) 团员中恰有 $3$ 名物理系学生；<br>(b) 团员中至少有 $4$ 名物理系学生；<br>(c) 团员中至多有 $2$ 名物理系学生。",
+      "en": "From 10 mathematics students and 5 physics students, select 7 to form a science investigation group. How many ways are there under each condition?<br>(a) the group has exactly 3 physics students;<br>(b) the group has at least 4 physics students;<br>(c) the group has at most 2 physics students.",
+      "hint": "「恰」直接分两步取；「至少」「至多」把符合的物理人数一一列出相加。注意物理系只有 $5$ 人，所以「$6$ 物理」这种项根本不存在，不要硬加。",
+      "hintEn": "Exactly is a two-step product; at least and at most list the admissible numbers of physics students and add. Since there are only five physics students, a term with six physics students does not exist and must not be invented.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$3$ 物 $4$ 数：${}_{5}C_{3}\\times{}_{10}C_{4}=10\\times210=2100$。",
+          "textEn": "Three physics, four mathematics: ${}_{5}C_{3}\\times{}_{10}C_{4}=10\\times210=2100$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$4$ 物 $3$ 数 或 $5$ 物 $2$ 数：${}_{5}C_{4}\\times{}_{10}C_{3}+{}_{5}C_{5}\\times{}_{10}C_{2}=5\\times120+1\\times45=645$。（$6$ 物不可能，老师在该项上打了叉。）",
+          "textEn": "Four physics with three mathematics, or five with two: ${}_{5}C_{4}\\times{}_{10}C_{3}+{}_{5}C_{5}\\times{}_{10}C_{2}=5\\times120+1\\times45=645$. A case with six physics students is impossible and is crossed out in the notes."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$0$ 物 $7$ 数 或 $1$ 物 $6$ 数 或 $2$ 物 $5$ 数：${}_{5}C_{0}\\times{}_{10}C_{7}+{}_{5}C_{1}\\times{}_{10}C_{6}+{}_{5}C_{2}\\times{}_{10}C_{5}=120+5\\times210+10\\times252=120+1050+2520=3690$。",
+          "textEn": "Zero physics with seven mathematics, one with six, or two with five: ${}_{5}C_{0}\\times{}_{10}C_{7}+{}_{5}C_{1}\\times{}_{10}C_{6}+{}_{5}C_{2}\\times{}_{10}C_{5}=120+1050+2520=3690$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师三式的数值 $2100$、$645$、$3690$ 与本站一致，并在 (b) 的 $6$ 物 $1$ 数 一项上写了叉。可以交叉验算：全选 $\\dfrac{15!}{7!\\,8!}$ 种，而 (c) 的「至多 $2$ 物」与「至少 $3$ 物」互补，把 $3,4,5$ 物的三项相加应等于总数减去 (c) 的 $3690$。",
+          "textEn": "No answer is printed; the teacher's $2100$, $645$ and $3690$ match, with the impossible six-physics case crossed out. A cross-check is available: the total is $\\dfrac{15!}{7!\\,8!}$, and the cases with 3, 4 and 5 physics students together with (c) must exhaust it."
+        }
+      ]
+    },
+    {
+      "no": "55",
+      "date": "2026-06-17",
+      "page": 2,
+      "file": "2026-06-17-p02-55.webp",
+      "nq": "notes/q/ch19/2026-06-17-p02-55.webp",
+      "topicZh": "班委与非班委·用减法算「至少」",
+      "topicEn": "Committee members among a class: subtraction for at least",
+      "zh": "某班有 $50$ 名学生，其中班委有 $8$ 人，现派 $6$ 名学生参加某校外活动：<br>(a) 如果班委中恰有 $2$ 人在内，有多少种选派法？<br>(b) 如果班委中至少有一人在内，有多少种选派法？<br>(c) 如果班委中至多有一人在内，有多少种选派法？",
+      "en": "There are 50 students in a class, 8 of them committee members. Select 6 students for an off-campus activity:<br>(a) if exactly 2 committee members are selected, how many ways are there?<br>(b) if at least one committee member is selected, how many ways are there?<br>(c) if at most one committee member is selected, how many ways are there?",
+      "hint": "班级分成班委 $8$ 人与非班委 $42$ 人。「至少一个」用总数 ${}_{50}C_{6}$ 减去「一个都没有」${}_{42}C_{6}$，比逐项相加快得多。",
+      "hintEn": "Split the class into 8 committee members and 42 others. At least one is quickest as the total ${}_{50}C_{6}$ minus none at all, ${}_{42}C_{6}$.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$2$ 班委 $4$ 非班委：${}_{8}C_{2}\\times{}_{42}C_{4}=28\\times111930=3134040$。",
+          "textEn": "Two members and four others: ${}_{8}C_{2}\\times{}_{42}C_{4}=28\\times111930=3134040$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "${}_{50}C_{6}-{}_{42}C_{6}=15890700-5245786=10644914$。",
+          "textEn": "${}_{50}C_{6}-{}_{42}C_{6}=15890700-5245786=10644914$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "$0$ 班委 或 $1$ 班委：${}_{8}C_{0}\\times{}_{42}C_{6}+{}_{8}C_{1}\\times{}_{42}C_{5}=5245786+8\\times850668=5245786+6805344=12051130$。",
+          "textEn": "Zero or one member: ${}_{8}C_{0}\\times{}_{42}C_{6}+{}_{8}C_{1}\\times{}_{42}C_{5}=5245786+6805344=12051130$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans (a) $3,134,040$、(b) $10,644,914$、(c) $12,051,130$，与本站一致。老师特别在 (b) 旁写「减法：全部 − $0$ 班委」，在 (c) 旁写「至多 = $0$ 或 $1$」，并把「$3$ 或 $4$ 或 $5$ 或 $6$ 班委」的加法思路划掉，说明减法更省。",
+          "textEn": "The sheet prints Ans (a) $3,134,040$, (b) $10,644,914$, (c) $12,051,130$, matching. The teacher notes that (b) is best done by subtracting the no-member case and that (c) means zero or one member, crossing out the longer addition route."
+        }
+      ]
+    },
+    {
+      "no": "56",
+      "date": "2026-06-17",
+      "page": 2,
+      "file": "2026-06-17-p02-56.webp",
+      "nq": "notes/q/ch19/2026-06-17-p02-56.webp",
+      "topicZh": "排队与两排·附加位置约束",
+      "topicEn": "One row versus two rows, with extra positional constraints",
+      "zh": "若 $8$ 个人坐一排有多少种坐法？若 $8$ 个人平均坐两排有多少种坐法？若 $A,B$ 必须坐第一排、$C$ 必须坐第二排有多少种坐法？",
+      "en": "How many ways if 8 people sit in a row? How many ways if 8 people sit in two rows equally? How many ways if A and B must be seated at the first row and C must be seated at the second row?",
+      "hint": "一排是 $8!$；两排各 $4$ 人时先给前排选人（${}_{8}P_{4}$）再排后一排（$4!$），若两排有前后之分就正好是 $8!$；有指名约束时先按「谁去哪一排」选人，再各排内部排。",
+      "hintEn": "A single row is $8!$. With two rows of four, choose and order the front row (${}_{8}P_{4}$) then arrange the back row ($4!$), which is $8!$ again when the rows are distinguished. With named constraints, first decide who goes to which row, then order within each row.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$8!=40320$。",
+          "textEn": "$8!=40320$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "${}_{8}P_{4}\\times{}_{4}P_{4}=1680\\times24=40320$。",
+          "textEn": "${}_{8}P_{4}\\times{}_{4}P_{4}=1680\\times24=40320$."
+        },
+        {
+          "label": "c",
+          "labelEn": "c",
+          "text": "第一排 $4$ 人已含 $A,B$，再从其余 $5$ 人选 $2$ 人（${}_{5}C_{2}=10$）；第二排 $4$ 人已含 $C$，其余 $3$ 人就是剩下的 $3$ 人（${}_{3}C_{3}=1$）。再各排内部排列：$4!\\times4!=576$。得 $10\\times1\\times576=5760$。",
+          "textEn": "The front row already holds A and B, so pick two of the other five (${}_{5}C_{2}=10$); the back row already holds C and takes the remaining three (${}_{3}C_{3}=1$). Order within each row: $4!\\times4!=576$, so $10\\times1\\times576=5760$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $40320,\\,40320,\\,5760$，老师的算式 $8!$、${}_{8}P_{4}\\times{}_{4}P_{4}$、${}_{5}C_{2}\\times{}_{3}C_{3}\\times4!\\times4!$ 与本站一致。老师在 (c) 旁标「先选，再排」，并画了两排各四个方格。",
+          "textEn": "The sheet prints Ans $40320,40320,5760$; the teacher writes $8!$, ${}_{8}P_{4}\\times{}_{4}P_{4}$ and ${}_{5}C_{2}\\times{}_{3}C_{3}\\times4!\\times4!$, matching, with the note choose first, then arrange."
+        }
+      ]
+    },
+    {
+      "no": "58",
+      "date": "2026-06-17",
+      "page": 2,
+      "file": "2026-06-17-p02-58.webp",
+      "nq": "notes/q/ch19/2026-06-17-p02-58.webp",
+      "topicZh": "委员会·至少一男一女再排除指定两人",
+      "topicEn": "A committee: at least one of each sex, excluding a forbidden pair",
+      "zh": "从 $5$ 名男生和 $6$ 名女生中选出 $4$ 人组成一个委员会，要求委员会中至少有一名男生和一名女生，且男生甲和女生乙不能同时入选，问有多少种选法？",
+      "en": "From 5 boys and 6 girls, select 4 people to form a committee. The committee must contain at least one boy and one girl, and boy A and girl B cannot both be selected. How many ways are there?",
+      "hint": "用容斥：从全部 ${}_{11}C_{4}$ 出发，依次减掉「全女」「全男」「甲、乙同时入选」三种不合格情形。三种情形互不重叠，可以直接相减。",
+      "hintEn": "Use inclusion and exclusion: start from ${}_{11}C_{4}$ and subtract the three bad situations (all girls, all boys, A together with B). They do not overlap, so the subtractions are direct.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "全部：${}_{11}C_{4}=330$。",
+          "textEn": "All: ${}_{11}C_{4}=330$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "减全女 ${}_{6}C_{4}=15$、减全男 ${}_{5}C_{4}=5$。",
+          "textEn": "Subtract all girls ${}_{6}C_{4}=15$ and all boys ${}_{5}C_{4}=5$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "减「甲、乙同时入选」：甲乙已占两席，再从其余 $9$ 人取 $2$，${}_{9}C_{2}=36$。",
+          "textEn": "Subtract A with B: the pair fills two seats, and the other two come from the remaining nine, ${}_{9}C_{2}=36$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$330-15-5-36=274$。",
+          "textEn": "$330-15-5-36=274$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师写 ${}_{11}C_{4}-{}_{6}C_{4}-{}_{5}C_{4}-{}_{9}C_{2}=274$，与本站一致。注意「甲乙同时入选」的情形里可能同时全男或全女吗？不会——含一女乙又含一男甲，必是混合，故与前面两项不重叠。",
+          "textEn": "No answer is printed; the teacher writes ${}_{11}C_{4}-{}_{6}C_{4}-{}_{5}C_{4}-{}_{9}C_{2}=274$, matching. The forbidden pair case cannot also be single-sex, so the three subtractions do not overlap."
+        }
+      ]
+    },
+    {
+      "no": "59",
+      "date": "2026-06-17",
+      "page": 3,
+      "file": "2026-06-17-p03-59.webp",
+      "nq": "notes/q/ch19/2026-06-17-p03-59.webp",
+      "topicZh": "分堆·平均分堆要除组数阶乘",
+      "topicEn": "Splitting into piles: equal piles need dividing by the factorial of the pile count",
+      "zh": "有 $8$ 份不同的礼物，<br>(a) 若平均分成两堆，有几种堆法？<br>(b) 若分成 $3$ 本一堆、$5$ 本一堆，有几种堆法？",
+      "en": "There are 8 distinct gifts.<br>(a) If they are divided equally into two piles, how many ways are there?<br>(b) If they are divided into one pile of 3 and one pile of 5, how many ways are there?",
+      "hint": "堆没有名字。两堆同为 $4$ 份时，先选后选会重复数一遍，要除以 $2!$；两堆数量不同（$3$ 与 $5$）时不会重复，不必除。",
+      "hintEn": "Piles are unnamed. When both piles hold four items, choosing one pile then the other counts each split twice, so divide by $2!$; with different sizes (3 and 5) there is no such double counting.",
+      "sol": [
+        {
+          "label": "a",
+          "labelEn": "a",
+          "text": "$N=\\dfrac{{}_{8}C_{4}\\times{}_{4}C_{4}}{2!}=\\dfrac{70}{2}=35$。",
+          "textEn": "$N=\\dfrac{{}_{8}C_{4}\\times{}_{4}C_{4}}{2!}=\\dfrac{70}{2}=35$."
+        },
+        {
+          "label": "b",
+          "labelEn": "b",
+          "text": "$N={}_{8}C_{3}\\times{}_{5}C_{5}=56\\times1=56$。",
+          "textEn": "$N={}_{8}C_{3}\\times{}_{5}C_{5}=56\\times1=56$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师的 $N=\\dfrac{{}_{8}C_{4}\\times{}_{4}C_{4}}{2!}=35$ 与 $N={}_{8}C_{3}\\times{}_{5}C_{5}=56$ 与本站一致。同一页右侧老师另做了 $9$ 本书的分堆练习（$3,3,3$ 除以 $3!$；$2,2,5$ 除以 $2!$；$2,3,4$ 不除），并在下方框出「分书问题整理」九式（$6$ 本书的各种分配与分堆），都是同一条原则的延伸。",
+          "textEn": "No answer is printed; the teacher's $N=\\dfrac{{}_{8}C_{4}\\times{}_{4}C_{4}}{2!}=35$ and $N={}_{8}C_{3}\\times{}_{5}C_{5}=56$ match. On the same page the teacher also works nine books into piles of $3,3,3$ (divide by $3!$), $2,2,5$ (divide by $2!$) and $2,3,4$ (no division), and boxes a summary table for six books, all instances of the same rule."
+        }
+      ]
+    },
+    {
+      "no": "60",
+      "date": "2026-06-17",
+      "page": 3,
+      "file": "2026-06-17-p03-60.webp",
+      "nq": "notes/q/ch19/2026-06-17-p03-60.webp",
+      "topicZh": "分堆·三个堆的大小互不相同",
+      "topicEn": "Splitting into three piles of distinct sizes",
+      "zh": "有 $9$ 本不同的书，分成三堆，每堆分别有 $2$ 本、$3$ 本、$4$ 本，有多少种分法？",
+      "en": "There are 9 distinct books divided into three piles of 2, 3 and 4 books respectively. How many ways are there to do this?",
+      "hint": "三堆大小 $2,3,4$ 互不相同，堆的大小已把三堆区分开，不会重复数，直接连乘三个组合数即可，不除任何阶乘。",
+      "hintEn": "The sizes 2, 3 and 4 are all different, which already distinguishes the piles, so multiply the three binomial coefficients and divide by nothing.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$N={}_{9}C_{2}\\times{}_{7}C_{3}\\times{}_{4}C_{4}=36\\times35\\times1$。",
+          "textEn": "$N={}_{9}C_{2}\\times{}_{7}C_{3}\\times{}_{4}C_{4}=36\\times35\\times1$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$=1260$。",
+          "textEn": "$=1260$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上未印答案，老师写 $N={}_{9}C_{2}\\times{}_{7}C_{3}\\times{}_{4}C_{4}=1260$，与本站一致。对比同页的 $9$ 本分 $2,2,5$ 要除以 $2!$：两堆同为 $2$ 本才会重复。",
+          "textEn": "No answer is printed; the teacher writes $N={}_{9}C_{2}\\times{}_{7}C_{3}\\times{}_{4}C_{4}=1260$, matching. Contrast the $2,2,5$ split on the same page, which needs a division by $2!$ precisely because two piles share the same size."
+        }
+      ]
+    },
+    {
+      "no": "61",
+      "date": "2026-06-17",
+      "page": 4,
+      "file": "2026-06-17-p04-61.webp",
+      "nq": "notes/q/ch19/2026-06-17-p04-61.webp",
+      "topicZh": "BOOKKEEPER 取三个·选法与排列两种问法",
+      "topicEn": "Three letters of BOOKKEEPER: selections versus arrangements",
+      "zh": "由 BOOKKEEPER 一字的字母中，每次选取三个，共有多少种不同的选取法？又有多少种不同的排列法？",
+      "en": "From the letters of the word BOOKKEEPER, if three letters are selected each time, how many different selections are there? And how many different arrangements are there?",
+      "hint": "「选取」不看顺序，按取到的字母形态分三类：三个相同、两同一异、三个都不同；「排列」则要把每一类再乘上该类内部的不同排法。",
+      "hintEn": "A selection ignores order and is classified by the shape of the three letters: three alike, two alike plus one, or all different; an arrangement multiplies each class by the number of distinct orders inside it.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "BOOKKEEPER 共 $10$ 个字母，字母种类为 $E,K,O,B,P,R$ 六种，其中 $E$ 有 $3$ 个、$K,O$ 各 $2$ 个。",
+          "textEn": "BOOKKEEPER has ten letters of six kinds ($E,K,O,B,P,R$), with three Es and two each of K and O."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "选取法：三个相同只有 $EEE$ 一种（$1$）；两同一异 $3\\times{}_{5}C_{1}=15$（三组双字母各配一个不同的字母）；三个都不同 ${}_{6}C_{3}=20$。合计 $1+15+20=36$。",
+          "textEn": "Selections: three alike gives only $EEE$ (1); two alike plus one gives $3\\times{}_{5}C_{1}=15$; all different gives ${}_{6}C_{3}=20$. Total $1+15+20=36$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "排列法：$EEE$ 内部仅 $1$ 种；两同一异每组合 $\\dfrac{3!}{2!}=3$ 种，$15\\times3=45$；三个都不同每组合 $3!=6$ 种，$20\\times6=120$。合计 $1+45+120=166$。",
+          "textEn": "Arrangements: $EEE$ gives 1; each two-alike selection gives $\\dfrac{3!}{2!}=3$, so $15\\times3=45$; each all-different selection gives $3!=6$, so $20\\times6=120$. Total $1+45+120=166$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "卷上已印 Ans $36;166$，老师把「选」与「排」两栏分开写，并在两同一异一行旁标 $EED$、$KK\\_$ 说明配对方式，与本站一致。",
+          "textEn": "The sheet prints Ans $36;166$. The teacher keeps a selection column and an arrangement column side by side and annotates the two-alike row, matching this card."
+        }
+      ]
+    },
+    {
+      "no": "P1",
+      "date": "2026-06-17",
+      "page": 4,
+      "file": "2026-06-17-p04-1.webp",
+      "nq": "notes/q/ch19/2026-06-17-p04-1.webp",
+      "topicZh": "PAST QUESTIONS·四位数的个数与偶数个数",
+      "topicEn": "Past questions: counting four-digit numbers and the even ones",
+      "zh": "从数字 $0,1,2,3,4,5$ 中选出 $4$ 个不同的数字组成一个四位数，有多少种不同的四位数？其中有多少个是偶数？",
+      "en": "From the digits $0,1,2,3,4,5$, choose 4 different digits to form a four-digit number. How many different four-digit numbers can be formed? How many of them are even?",
+      "hint": "含 $0$ 的四位数必须单独处理首位。偶数再按末位是否为 $0$ 分两类：末位 $0$ 时首位不受额外限制，末位取 $2$ 或 $4$ 时首位还要避开 $0$。",
+      "hintEn": "With 0 present the leading digit needs care. For even numbers split by whether the units digit is 0: if it is 0 the leading digit is only bounded by the four-digit rule, otherwise the leading digit must also avoid 0.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "四位数：首位 $5$ 种（$1$-$5$），后三位从剩 $5$ 个数字取 $3$ 排列 ${}_{5}P_{3}=60$，得 ${}_{5}P_{1}\\times{}_{5}P_{3}=300$。",
+          "textEn": "Four-digit numbers: five choices for the leading digit and ${}_{5}P_{3}=60$ for the rest, giving ${}_{5}P_{1}\\times{}_{5}P_{3}=300$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "末位取 $0$：前三位从 $1$-$5$ 取 $3$ 排列，${}_{5}P_{3}=60$。",
+          "textEn": "Units digit 0: the first three come from 1 to 5, ${}_{5}P_{3}=60$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "末位取 $2$ 或 $4$：末位 $2$ 种，首位避开 $0$ 与末位（$4$ 种），中间两位从剩 $4$ 个数字取 $2$ 排列 ${}_{4}P_{2}=12$，得 $2\\times4\\times12=96$。",
+          "textEn": "Units digit 2 or 4: two choices for the units, four for the leading digit (avoiding 0 and the units digit), and ${}_{4}P_{2}=12$ for the middle two, giving $2\\times4\\times12=96$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "偶数共 $60+96=156$。",
+          "textEn": "Even numbers: $60+96=156$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "这一题属该页下半的 PAST QUESTIONS 板块，题号另起，故本站用前缀 $P$ 区分（$P1$ 即该板块第 $1$ 题）。原卷未印答案，老师写的 ${}_{5}P_{1}\\times{}_{5}P_{3}=300$ 与 ${}_{2}P_{1}\\times{}_{4}P_{1}\\times{}_{4}P_{2}+{}_{5}P_{3}=156$ 与本站一致，并在首位格子上写了 $0$ 打叉。",
+          "textEn": "This question belongs to the PAST QUESTIONS section that restarts its numbering, so the prefix $P$ is used here ($P1$ is its first question). No answer is printed; the teacher's ${}_{5}P_{1}\\times{}_{5}P_{3}=300$ and ${}_{2}P_{1}\\times{}_{4}P_{1}\\times{}_{4}P_{2}+{}_{5}P_{3}=156$ match, with 0 crossed out in the leading box."
+        }
+      ]
+    },
+    {
+      "no": "P2",
+      "date": "2026-06-17",
+      "page": 5,
+      "file": "2026-06-17-p05-2.webp",
+      "nq": "notes/q/ch19/2026-06-17-p05-2.webp",
+      "topicZh": "PAST QUESTIONS·MISSISSIPPI 与子音不相邻",
+      "topicEn": "Past questions: MISSISSIPPI and separated consonants",
+      "zh": "将 MISSISSIPPI 一词中的字母全部取出进行排列，有多少种不同的排列方法？其中子音字母（M,P,P）不相邻的排列有多少种？",
+      "en": "All letters of the word MISSISSIPPI are taken and arranged. How many different arrangements are possible? How many arrangements are there in which the consonants (M, P, P) are not adjacent to each other?",
+      "hint": "第二问用插空：先把 $4$ 个 S 和 $4$ 个 I 排好（${}_{8}C_{4}$ 种，也写作 $\\dfrac{8!}{4!4!}$），它们之间及两端形成 $9$ 个空位，再把 $M,P,P$ 三张牌放进三个不同的空位，因两张 P 相同要除以 $2!$。",
+      "hintEn": "The second part uses gaps: arrange the four Ss and four Is first (${}_{8}C_{4}$, i.e. $\\dfrac{8!}{4!4!}$), which leaves nine gaps, then place M, P, P into three different gaps and divide by $2!$ because the two Ps are identical.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "全排：$\\dfrac{11!}{4!\\,4!\\,2!}=34650$。",
+          "textEn": "All arrangements: $\\dfrac{11!}{4!\\,4!\\,2!}=34650$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "先排 S 与 I：$\\dfrac{8!}{4!\\,4!}=\\dfrac{40320}{576}=70$，排好后有 $9$ 个空位（含两端）。",
+          "textEn": "Arrange the Ss and Is: $\\dfrac{8!}{4!\\,4!}=70$, which leaves nine gaps including the two ends."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "把 M,P,P 放入 $9$ 个空位中的三个：$\\dfrac{{}_{9}P_{3}}{2!}=\\dfrac{504}{2}=252$。",
+          "textEn": "Place M, P, P in three of the nine gaps: $\\dfrac{{}_{9}P_{3}}{2!}=\\dfrac{504}{2}=252$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$70\\times252=17640$。",
+          "textEn": "$70\\times252=17640$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P2$。原卷未印答案，老师写 $\\dfrac{8!}{4!\\,4!}\\times\\dfrac{{}_{9}P_{3}}{2!}=17640$，与本站一致；他在图旁标「插空」并画出 S、I 之间的九个位置。本题与笔记题 35 是同一词的两种问法，$35$ 问「四个 I 不全连」，本题问「三个子音互不相邻」，不要混淆。",
+          "textEn": "The page belongs to the PAST QUESTIONS section, hence $P2$. No answer is printed; the teacher writes $\\dfrac{8!}{4!\\,4!}\\times\\dfrac{{}_{9}P_{3}}{2!}=17640$, matching, with the gap method marked. Q35 asked that the four Is not all be together, whereas here the three consonants must be mutually separated."
+        }
+      ]
+    },
+    {
+      "no": "P4",
+      "date": "2026-06-17",
+      "page": 5,
+      "file": "2026-06-17-p05-4.webp",
+      "nq": "notes/q/ch19/2026-06-17-p05-4.webp",
+      "topicZh": "PAST QUESTIONS·六位数被 5 整除",
+      "topicEn": "Past questions: six-digit multiples of 5",
+      "zh": "用 $0,1,2,3,4,5$ 组成没有重复数字的六位数，其中有多少个能被 $5$ 整除？",
+      "en": "Using the digits $0,1,2,3,4,5$, form six-digit numbers with no repeated digits. How many of them are divisible by 5?",
+      "hint": "被 $5$ 整除看末位：$0$ 或 $5$。末位 $0$ 时余下五个数字全排；末位 $5$ 时首位不能是 $0$，要先把首位从非零数字里选。",
+      "hintEn": "Divisibility by 5 depends on the last digit: 0 or 5. With 0 at the end the other five digits arrange freely; with 5 at the end the leading digit must avoid 0.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "末位 $0$：${}_{5}P_{5}=120$。",
+          "textEn": "Units digit 0: ${}_{5}P_{5}=120$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "末位 $5$：首位从 $\\{1,2,3,4\\}$ 取 $1$ 个（$4$ 种），其余四位全排 ${}_{4}P_{4}=24$，得 $4\\times24=96$。",
+          "textEn": "Units digit 5: the leading digit comes from $\\{1,2,3,4\\}$ (4 ways) and the rest arrange in ${}_{4}P_{4}=24$, giving $4\\times24=96$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$120+96=216$。",
+          "textEn": "$120+96=216$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P4$。原卷未印答案，老师把两种末位画成两格并写 ${}_{5}P_{5}+{}_{4}P_{1}\\times{}_{4}P_{4}=216$，与本站一致。本题与笔记题 12（四位、数字池含 $0$）同型，只是位数不同。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P4$. No answer is printed; the teacher draws the two units cases and writes ${}_{5}P_{5}+{}_{4}P_{1}\\times{}_{4}P_{4}=216$, matching. It is the same pattern as Q12 with more digits."
+        }
+      ]
+    },
+    {
+      "no": "P5",
+      "date": "2026-06-17",
+      "page": 5,
+      "file": "2026-06-17-p05-5.webp",
+      "nq": "notes/q/ch19/2026-06-17-p05-5.webp",
+      "topicZh": "PAST QUESTIONS·五书分三人每人至少一本",
+      "topicEn": "Past questions: five books to three people, none empty",
+      "zh": "将 $5$ 本不同的书分给 $3$ 个人，每人至少一本，有多少种不同的分法？",
+      "en": "Five different books are to be distributed to 3 people, each receiving at least one book. How many different ways of distribution are there?",
+      "hint": "人是有区别的，书也是有区别的。按每人的本数分型：$3,1,1$ 与 $2,2,1$ 两种，各型里先分组再给到具体的人。",
+      "hintEn": "Both people and books are distinct. Classify by how many books each person gets: the types $3,1,1$ and $2,2,1$, and within each type form the groups and assign them to named people.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$3,1,1$ 型：谁得 $3$ 本有 $3$ 种，书的分法 ${}_{5}C_{3}\\times{}_{2}C_{1}\\times{}_{1}C_{1}=10\\times2=20$，得 $3\\times20=60$。",
+          "textEn": "Type 3,1,1: three choices for who receives three books, and the books split as ${}_{5}C_{3}\\times{}_{2}C_{1}\\times{}_{1}C_{1}=20$, giving $60$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$2,2,1$ 型：谁得 $1$ 本有 $3$ 种，书的分法 ${}_{5}C_{2}\\times{}_{3}C_{2}\\times{}_{1}C_{1}=10\\times3=30$，得 $3\\times30=90$。",
+          "textEn": "Type 2,2,1: three choices for who receives one book, and the books split as ${}_{5}C_{2}\\times{}_{3}C_{2}\\times{}_{1}C_{1}=30$, giving $90$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$60+90=150$。",
+          "textEn": "$60+90=150$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P5$。原卷未印答案，老师写 ${}_{5}C_{3}\\times{}_{2}C_{1}\\times{}_{1}C_{1}\\times3=60$ 与 ${}_{5}C_{2}\\times{}_{3}C_{2}\\times{}_{1}C_{1}\\times3=90$，合计 $150$，与本站一致。本题与笔记题 37（放进三个不同书架）结果同为 $150$，因为「人」与「书架」都是可分辨的。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P5$. No answer is printed; the teacher writes $60$ and $90$ and adds to $150$, matching. Q37, about three distinct shelves, also gives $150$, since people and shelves are equally distinguishable."
+        }
+      ]
+    },
+    {
+      "no": "P7",
+      "date": "2026-06-17",
+      "page": 5,
+      "file": "2026-06-17-p05-7.webp",
+      "nq": "notes/q/ch19/2026-06-17-p05-7.webp",
+      "topicZh": "PAST QUESTIONS·一边相邻一边不相邻",
+      "topicEn": "Past questions: one pair adjacent, another separated",
+      "zh": "将字母 $A,B,C,D,E,F$ 排成一排，要求 $A$ 和 $B$ 必须相邻，$C$ 和 $D$ 不能相邻，有多少种不同的排法？",
+      "en": "The letters A,B,C,D,E,F are arranged in a row. A and B must be adjacent, while C and D must not be adjacent. How many different arrangements are possible?",
+      "hint": "先捆绑 $AB$，与 $E,F$ 共 $3$ 个单元排好（$3!$），乘上块内 $2!$；此时这一排形成 $4$ 个空位，把 $C,D$ 放进两个不同的空位即不相邻（${}_{4}P_{2}$）。",
+      "hintEn": "Bundle A and B, arrange the three units with E and F ($3!$) and multiply by the internal $2!$; this row leaves four gaps, and putting C and D into two different gaps keeps them apart (${}_{4}P_{2}$).",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$AB$ 捆绑后与 $E,F$ 共 $3$ 个单元：$3!=6$；块内 $AB$ 互换 $2!=2$。共 $12$ 种骨架。",
+          "textEn": "Bundling A and B leaves three units with E and F: $3!=6$, times the internal $2!=2$, giving 12 skeletons."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "每个骨架有 $4$ 个空位（两端与中间），$C,D$ 取两个不同空位并排定先后：${}_{4}P_{2}=12$。",
+          "textEn": "Each skeleton has four gaps, and C and D take two of them in order: ${}_{4}P_{2}=12$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$12\\times12=144$。验算：$AB$ 相邻共 $5!\\times2=240$，其中 $C,D$ 也相邻的 $4!\\times2\\times2=96$，$240-96=144$ ✓。",
+          "textEn": "$12\\times12=144$. Check: A,B adjacent gives $5!\\times2=240$, of which C,D also adjacent gives $4!\\times2\\times2=96$, and $240-96=144$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P7$。原卷未印答案，老师写 $3!\\times2!\\times{}_{4}P_{2}=144$，与本站一致；他在图上把 $AB$ 框起、$C,D$ 标在两个 $^\\vee$ 形的空位上。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P7$. No answer is printed; the teacher writes $3!\\times2!\\times{}_{4}P_{2}=144$, matching, boxing AB and marking C and D in two gaps."
+        }
+      ]
+    },
+    {
+      "no": "P9",
+      "date": "2026-06-17",
+      "page": 6,
+      "file": "2026-06-17-p06-9.webp",
+      "nq": "notes/q/ch19/2026-06-17-p06-9.webp",
+      "topicZh": "PAST QUESTIONS·三数之和为偶数",
+      "topicEn": "Past questions: three numbers with an even sum",
+      "zh": "从 $1,2,3,4,5,6,7,8,9$ 中选出 $3$ 个不同的数字，使得它们的和是偶数，有多少种不同的选法？",
+      "en": "From the numbers 1,2,3,4,5,6,7,8,9, choose 3 different numbers such that their sum is even. How many different choices are there?",
+      "hint": "和的奇偶只看奇数的个数：$3$ 个奇数和为奇、$2$ 奇 $1$ 偶为偶、$1$ 奇 $2$ 偶为奇、$0$ 奇（全偶）为偶。所以符合的是「$2$ 奇 $1$ 偶」与「$3$ 偶」两种。",
+      "hintEn": "The parity of a sum depends only on how many odd numbers it contains: three odds give an odd sum, two odds plus one even give an even sum, one odd plus two evens give an odd sum, and three evens give an even sum. So two cases qualify: two odds with one even, and three evens.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "奇数 $5$ 个（$1,3,5,7,9$），偶数 $4$ 个（$2,4,6,8$）。",
+          "textEn": "Five odd numbers and four even numbers."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$2$ 奇 $1$ 偶：${}_{5}C_{2}\\times{}_{4}C_{1}=10\\times4=40$；$3$ 偶：${}_{4}C_{3}=4$。",
+          "textEn": "Two odds and one even: ${}_{5}C_{2}\\times{}_{4}C_{1}=10\\times4=40$; three evens: ${}_{4}C_{3}=4$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$40+4=44$。",
+          "textEn": "$40+4=44$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P9$。原卷未印答案，老师写 ${}_{5}C_{2}\\times{}_{4}C_{1}+{}_{4}C_{3}=44$ 并把奇偶两类分成两栏，与本站一致。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P9$. No answer is printed; the teacher writes ${}_{5}C_{2}\\times{}_{4}C_{1}+{}_{4}C_{3}=44$ in two columns for the odd and even cases, matching."
+        }
+      ]
+    },
+    {
+      "no": "P12",
+      "date": "2026-06-17",
+      "page": 6,
+      "file": "2026-06-17-p06-12.webp",
+      "nq": "notes/q/ch19/2026-06-17-p06-12.webp",
+      "topicZh": "PAST QUESTIONS·大于 300 的三位数",
+      "topicEn": "Past questions: three-digit numbers greater than 300",
+      "zh": "用数字 $0,1,2,3,4,5$ 组成没有重复数字的三位数，其中大于 $300$ 的有多少个？",
+      "en": "Using the digits $0,1,2,3,4,5$, form three-digit numbers with no repeated digits. How many are greater than 300?",
+      "hint": "「大于 $300$」只看首位：首位取 $3,4,5$ 共 $3$ 种，后两位从剩下 $5$ 个数字取 $2$ 排列 ${}_{5}P_{2}$。首位既然已非 $0$，不必再另分情形。",
+      "hintEn": "Greater than 300 depends only on the leading digit: three choices ($3,4,5$), then ${}_{5}P_{2}$ for the other two places. Since the leading digit is already non-zero, no extra case split is needed.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "首位 $3,4,5$ 共 ${}_{3}P_{1}=3$ 种。",
+          "textEn": "The leading digit has ${}_{3}P_{1}=3$ choices."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "后两位从剩 $5$ 个数字取 $2$ 排列：${}_{5}P_{2}=20$。",
+          "textEn": "The other two places take two of the remaining five digits: ${}_{5}P_{2}=20$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "${}_{3}P_{1}\\times{}_{5}P_{2}=3\\times20=60$。",
+          "textEn": "${}_{3}P_{1}\\times{}_{5}P_{2}=3\\times20=60$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P12$。原卷未印答案，老师写 ${}_{3}P_{1}\\times{}_{5}P_{2}=60$，与本站一致。他在旁边另做的「大于 $300$ 的奇数」与「大于 $300$ 的偶数」两个细分，写的是 $21$ 与 $24$；逐一核对应为 $28$ 与 $32$（首位 $3$ 或 $5$ 时末位有 $2$ 个可用奇数、首位 $4$ 时有 $3$ 个，各配十位 $4$ 种），$28+32=60$ 与本题总答吻合，可见原旁注两处都少算了十位的选择数。这不影响本题答案。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P12$. No answer is printed; the teacher writes ${}_{3}P_{1}\\times{}_{5}P_{2}=60$, matching. His side notes split the odd and even cases with $21$ and $24$; checking digit by digit gives $28$ and $32$ (with 3 or 5 leading there are two usable odd units, with 4 leading there are three, times four choices for the tens). Since $28+32=60$ agrees with the main answer, the side notes simply dropped some choices for the tens place and do not affect the result."
+        }
+      ]
+    },
+    {
+      "no": "P13",
+      "date": "2026-06-17",
+      "page": 6,
+      "file": "2026-06-17-p06-13.webp",
+      "nq": "notes/q/ch19/2026-06-17-p06-13.webp",
+      "topicZh": "PAST QUESTIONS·EQUATION 选四至少一元音",
+      "topicEn": "Past questions: four letters of EQUATION with at least one vowel",
+      "zh": "从单词 EQUATION 中选取 $4$ 个字母，要求至少有一个元音字母（$A,E,I,O,U$），有多少种不同的选法？",
+      "en": "From the word EQUATION, 4 letters are chosen. There must be at least one vowel (A,E,I,O,U). How many different selections are possible?",
+      "hint": "EQUATION 有 $8$ 个字母，元音 $5$ 个（$E,U,A,I,O$）、辅音只 $3$ 个（$Q,T,N$）。既然辅音不足 $4$ 个，「$4$ 个全辅音」根本选不出来，所以全部选法都合格。",
+      "hintEn": "EQUATION has eight letters: five vowels and only three consonants. Since four consonants do not exist, every selection of four contains a vowel, so all selections qualify.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "数清字母：元音 $E,U,A,I,O$ 共 $5$ 个，辅音 $Q,T,N$ 共 $3$ 个，合计 $8$ 个（字母互不相同）。",
+          "textEn": "Count: five vowels and three consonants, eight distinct letters."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "任取 $4$ 个：${}_{8}C_{4}=70$。其中「$4$ 个全辅音」需 ${}_{3}C_{4}=0$，不存在。",
+          "textEn": "Any four: ${}_{8}C_{4}=70$. The all-consonant case would need ${}_{3}C_{4}=0$, which does not exist."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "故至少一元音的选法为 $70$ 种。",
+          "textEn": "Hence all $70$ selections contain at least one vowel."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P13$。原卷未印答案，老师直接写 ${}_{8}C_{4}=70$，并在上方标出「$5$ 元音 / $3$ 辅音」的分栏，正是本题的关键。也可按 ${}_{5}C_{1}{}_{3}C_{3}+{}_{5}C_{2}{}_{3}C_{2}+{}_{5}C_{3}{}_{3}C_{1}+{}_{5}C_{4}{}_{3}C_{0}$ 逐项相加验算，同样得 $70$。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P13$. No answer is printed; the teacher writes ${}_{8}C_{4}=70$ with the vowel and consonant split marked above, which is the point. Summing the four cases by number of vowels also gives $70$."
+        }
+      ]
+    },
+    {
+      "no": "P14",
+      "date": "2026-06-17",
+      "page": 7,
+      "file": "2026-06-17-p07-14.webp",
+      "nq": "notes/q/ch19/2026-06-17-p07-14.webp",
+      "topicZh": "PAST QUESTIONS·consonant 取三排列",
+      "topicEn": "Past questions: arranging three letters of consonant",
+      "zh": "如果从英文字母 consonant 中任意选取三个字母加以排列，问共有多少种不同的排法？",
+      "en": "If three letters are chosen from the word consonant and arranged, how many different permutations are there?",
+      "hint": "consonant 的字母为 $c,o,n,s,o,n,a,n,t$ 共 $9$ 个，其中 $n$ 有 $3$ 个、$o$ 有 $2$ 个。按取到的形态分三类：三个相同、两同一异、三个都不同。",
+      "hintEn": "The letters of consonant are $c,o,n,s,o,n,a,n,t$, nine in all, with three ns and two os. Classify by the shape of the three letters: three alike, two alike plus one, and all different.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "三个相同：只有 $nnn$，排法 $1$。",
+          "textEn": "Three alike: only $nnn$, one arrangement."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "两同一异：双字母组为 $nn$ 与 $oo$。$nn$ 配一个不同字母（从 $o,c,s,a,t$ 中取，$5$ 种），排法 $\\dfrac{3!}{2!}=3$；$oo$ 同理配 $5$ 种。合计 $2\\times5\\times3=30$。",
+          "textEn": "Two alike plus one: the repeated pairs are $nn$ and $oo$. Pair $nn$ with one of $o,c,s,a,t$ (five ways), each giving $\\dfrac{3!}{2!}=3$ orders; the same for $oo$. Total $2\\times5\\times3=30$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "三个都不同：从 $n,o,c,s,a,t$ 六个字母中取 $3$ 个排列，${}_{6}P_{3}=120$。",
+          "textEn": "All different: choose and order three of the six distinct letters $n,o,c,s,a,t$, ${}_{6}P_{3}=120$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$1+30+120=151$。",
+          "textEn": "$1+30+120=151$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P14$。原卷未印答案，老师写的 $1$、$2\\times{}_{5}C_{1}\\times\\dfrac{3!}{2!}=30$、${}_{6}P_{3}=120$ 与合计 $151$ 都与本站一致，并在左侧列出 $9$ 个字母的重复情况。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P14$. No answer is printed; the teacher's $1$, $2\\times{}_{5}C_{1}\\times\\dfrac{3!}{2!}=30$ and ${}_{6}P_{3}=120$ summing to $151$ match, with the nine letters' repetition listed at the left."
+        }
+      ]
+    },
+    {
+      "no": "P15",
+      "date": "2026-06-17",
+      "page": 6,
+      "file": "2026-06-17-p06-15.webp",
+      "nq": "notes/q/ch19/2026-06-17-p06-15.webp",
+      "topicZh": "PAST QUESTIONS·奇偶位各就各位",
+      "topicEn": "Past questions: odd places for odd numbers, even places for even numbers",
+      "zh": "将数字 $1,2,3,4,5,6,7$ 排成一排，要求奇数位必须是奇数，偶数位必须是偶数，有多少种不同的排法？",
+      "en": "The numbers 1,2,3,4,5,6,7 are arranged in a row. The odd positions (1st, 3rd, 5th, 7th) must be occupied by odd numbers, and the even positions (2nd, 4th, 6th) must be occupied by even numbers. How many different arrangements are possible?",
+      "hint": "两套位置和两套数字数量正好对上：奇数 $4$ 个（$1,3,5,7$）配奇数位 $4$ 个，偶数 $3$ 个（$2,4,6$）配偶数位 $3$ 个，各自全排再相乘。",
+      "hintEn": "The two sets match in size: four odd numbers fill the four odd positions and three even numbers fill the three even positions, each arranged internally and then multiplied.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "奇数位（第 $1,3,5,7$ 位）放 $1,3,5,7$：$4!=24$。",
+          "textEn": "Odd positions take 1,3,5,7: $4!=24$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "偶数位（第 $2,4,6$ 位）放 $2,4,6$：$3!=6$。",
+          "textEn": "Even positions take 2,4,6: $3!=6$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$24\\times6=144$。",
+          "textEn": "$24\\times6=144$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P15$。原卷未印答案，老师的 $4!\\times3!=144$ 与本站一致。他在右侧另写了「$4$ 男 $4$ 女交替，直线 $4!\\times4!\\times2$」作为类比，注意本題不必乘 $2$，因为位置本身已规定「奇数位放奇数」，只有一种骨架。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P15$. No answer is printed; the teacher's $4!\\times3!=144$ matches. His side note about four men and four women alternating in a row needs a factor 2, but here no such factor arises because the positions already fix which parity goes where."
+        }
+      ]
+    },
+    {
+      "no": "P18",
+      "date": "2026-06-17",
+      "page": 7,
+      "file": "2026-06-17-p07-18.webp",
+      "nq": "notes/q/ch19/2026-06-17-p07-18.webp",
+      "topicZh": "PAST QUESTIONS·两组都不相邻·本站以容斥为准",
+      "topicEn": "Past questions: two separated pairs, settled by inclusion and exclusion",
+      "zh": "用数字 $1,2,3,4,5$ 组成没有重复数字的五位数，若 $1$ 和 $2$ 不相邻，$3$ 和 $4$ 也不相邻，有多少个五位数？",
+      "en": "Using the digits 1,2,3,4,5, form five-digit numbers with no repeated digits, such that 1 and 2 are not adjacent, and 3 and 4 are not adjacent. How many such five-digit numbers are there?",
+      "hint": "两个「不相邻」同时出现，捆绑法会互相干扰，用容斥最稳：总数减去「$1,2$ 相邻」与「$3,4$ 相邻」的并集，注意两者相交部分要加回。",
+      "hintEn": "Two separation conditions at once make bundling messy, so inclusion and exclusion is safest: subtract the union of the two adjacency events from the total and add back their intersection.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "总数 $5!=120$。记 $A$ 为「$1,2$ 相邻」、$B$ 为「$3,4$ 相邻」。",
+          "textEn": "Total $5!=120$. Let $A$ be the event that 1 and 2 are adjacent and $B$ that 3 and 4 are adjacent."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "$|A|=4!\\times2=48$，$|B|=4!\\times2=48$。",
+          "textEn": "$|A|=4!\\times2=48$ and $|B|=4!\\times2=48$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "$|A\\cap B|$：两对都捆绑，共 $3$ 个单元，每对内部 $2!$，故 $3!\\times2\\times2=24$。",
+          "textEn": "$|A\\cap B|$: both pairs bundled give three units with $2!$ inside each, $3!\\times2\\times2=24$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "$|A\\cup B|=48+48-24=72$，所求 $=120-72=48$。",
+          "textEn": "$|A\\cup B|=48+48-24=72$, so the answer is $120-72=48$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "原卷老师写的是 $2\\times{}_{4}P_{2}=24$，思路只覆盖了「$5$ 夹在 $1,2$ 之间」这一种形态，漏掉 $1,2$ 之间可以夹 $3,4,5$ 中任一个的情形，故 $24$ 不足。本站以容斥重算得 $48$，并逐一枚举校验（$1,2$ 与 $3,4$ 均不相邻的排列确为 $48$ 个）。该页属 PAST QUESTIONS 板块，故编号用 $P18$，原稿的 $24$ 照录备查。",
+          "textEn": "The teacher writes $2\\times{}_{4}P_{2}=24$, which only covers the shape where 5 sits between 1 and 2 and misses the cases where 3, 4 or 5 may separate them, so $24$ is short. Recomputing by inclusion and exclusion gives $48$, confirmed by enumeration. The page is in the PAST QUESTIONS section, so $P18$ is used, with the original 24 recorded."
+        }
+      ]
+    },
+    {
+      "no": "P19",
+      "date": "2026-06-17",
+      "page": 7,
+      "file": "2026-06-17-p07-19.webp",
+      "nq": "notes/q/ch19/2026-06-17-p07-19.webp",
+      "topicZh": "PAST QUESTIONS·八点取三作三角形",
+      "topicEn": "Past questions: triangles from eight points",
+      "zh": "有 $8$ 个不同的点，其中任意三点不共线，可以组成多少个不同的三角形？",
+      "en": "There are 8 distinct points, no three of which are collinear. How many different triangles can be formed?",
+      "hint": "任取三点必然构成一个三角形（因为无三点共线），所以是纯组合 ${}_{8}C_{3}$，不需要任何减法。",
+      "hintEn": "Any three points form a triangle because no three are collinear, so it is a plain ${}_{8}C_{3}$ with no subtraction.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "${}_{8}C_{3}=\\dfrac{8\\times7\\times6}{3!}=\\dfrac{336}{6}=56$。",
+          "textEn": "${}_{8}C_{3}=\\dfrac{8\\times7\\times6}{3!}=\\dfrac{336}{6}=56$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P19$。原卷未印答案，老师写 ${}_{8}C_{3}=56$，与本站一致。对照下一题（$P24$，有四点是共线的）就要减掉「共线的三点」。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P19$. No answer is printed; the teacher writes ${}_{8}C_{3}=56$, matching. Contrast $P24$, where four points are collinear and the degenerate triples must be removed."
+        }
+      ]
+    },
+    {
+      "no": "P24",
+      "date": "2026-06-17",
+      "page": 7,
+      "file": "2026-06-17-p07-24.webp",
+      "nq": "notes/q/ch19/2026-06-17-p07-24.webp",
+      "topicZh": "PAST QUESTIONS·九点四共线求直线数",
+      "topicEn": "Past questions: lines from nine points with four collinear",
+      "zh": "平面上有 $9$ 个点。除了有 $4$ 个点是共线点外，没有其他 $3$ 个点在同一条直线上。问这 $9$ 个点可作多少条直线？",
+      "en": "There are 9 points in a plane. Except for 4 points which are collinear, no other three points are collinear. How many straight lines can be determined by these 9 points?",
+      "hint": "任取两点定一条直线共 ${}_{9}C_{2}$ 条，但共线的那 $4$ 个点两两连线其实都是同一条，被多算了 ${}_{4}C_{2}$ 次、只该算 $1$ 条，所以要减 ${}_{4}C_{2}$ 再加 $1$。",
+      "hintEn": "Any two points determine a line, giving ${}_{9}C_{2}$; but the four collinear points all lie on one and the same line, which was counted ${}_{4}C_{2}$ times and should count once, so subtract ${}_{4}C_{2}$ and add 1.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "${}_{9}C_{2}=36$ 条（按两点逐对数）。",
+          "textEn": "${}_{9}C_{2}=36$ counted pairwise."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "共线四点的 ${}_{4}C_{2}=6$ 对数其实是同一条直线，只能算 $1$ 条：$36-6+1=31$。",
+          "textEn": "The ${}_{4}C_{2}=6$ pairs among the four collinear points are one line, counted once: $36-6+1=31$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "备注",
+          "text": "该页属 PAST QUESTIONS 板块，故用 $P24$。原卷未印答案，老师写 ${}_{9}C_{2}-{}_{4}C_{2}+1=31$，与本站一致。同页右侧他还做了「$9$ 点可作多少三角形」的对照：减法 ${}_{9}C_{3}-{}_{3}C_{3}=83$（共线四点只能贡献 $3$ 个退化三元组中的 $1$ 种，故只减 ${}_{3}C_{3}$），加法 ${}_{3}C_{1}\\times{}_{6}C_{2}+{}_{3}C_{2}\\times{}_{6}C_{1}+{}_{6}C_{3}=45+18+20=83$，两法同得 $83$，是同一组点的另一问。",
+          "textEn": "The page is in the PAST QUESTIONS section, hence $P24$. No answer is printed; the teacher writes ${}_{9}C_{2}-{}_{4}C_{2}+1=31$, matching. On the same page he also counts triangles from these points: subtracting gives ${}_{9}C_{3}-{}_{3}C_{3}=83$ and adding the cases gives ${}_{3}C_{1}\\times{}_{6}C_{2}+{}_{3}C_{2}\\times{}_{6}C_{1}+{}_{6}C_{3}=83$, both reaching the same value."
+        }
+      ]
+    }
   ]
 }
