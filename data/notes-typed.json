@@ -7607,6 +7607,349 @@
           "textEn": "The scan only shows the feasible region and the objective line, with the final answer cut off. Since the question asks for whole cows, the continuous optimum $\\frac{40}{3}$, $\\frac{35}{3}$ still needs a check of nearby lattice points, and the answer is $(14,11)$."
         }
       ]
+    },
+    {
+      "no": "14",
+      "date": "2025-07-30",
+      "page": 4,
+      "file": "2025-07-30-p04-14.webp",
+      "nq": "notes/q/ch06/2025-07-30-p04-14.webp",
+      "topicZh": "分式不等式（四次零点排序）",
+      "topicEn": "A rational inequality with four critical points",
+      "zh": "解不等式 $\\dfrac{x^{2}-3x+2}{x^{2}-2x-3}\\le0$。",
+      "en": "Solve the inequality $\\dfrac{x^{2}-3x+2}{x^{2}-2x-3}\\le0$.",
+      "hint": "上下两个二次式都要先因式分解：$x^{2}-3x+2=(x-1)(x-2)$、$x^{2}-2x-3=(x-3)(x+1)$。四个零点排好后，取每个区间的测试值定符号——注意分母的零点 $x=-1$、$x=3$ 不能取等，分子的零点 $x=1$、$x=2$ 可以。",
+      "hintEn": "Factor both quadratics first: $x^{2}-3x+2=(x-1)(x-2)$ and $x^{2}-2x-3=(x-3)(x+1)$. Order the four critical points, then test a value in each interval for the sign — the denominator's zeros $x=-1$ and $x=3$ are excluded, while the numerator's zeros $x=1$ and $x=2$ are allowed.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "因式分解：分子 $(x-1)(x-2)$，分母 $(x-3)(x+1)$，故原式即 $\\dfrac{(x-1)(x-2)}{(x-3)(x+1)}\\le0$，定义域 $x\\ne-1,\\ x\\ne3$。",
+          "textEn": "Factor: the numerator is $(x-1)(x-2)$ and the denominator $(x-3)(x+1)$, so the inequality is $\\dfrac{(x-1)(x-2)}{(x-3)(x+1)}\\le0$ with $x\\ne-1,\\ x\\ne3$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "四个零点排序：$-1<1<2<3$，分五个区间，各取一个测试值定符号：$x=-2$ 得 $+$、$x=0$ 得 $-$、$x=\\tfrac32$ 得 $+$、$x=\\tfrac52$ 得 $-$、$x=4$ 得 $+$。",
+          "textEn": "The four critical points in order are $-1<1<2<3$, giving five intervals; testing $x=-2$ gives $+$, $x=0$ gives $-$, $x=\\tfrac32$ gives $+$, $x=\\tfrac52$ gives $-$ and $x=4$ gives $+$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "取 $\\le0$ 的区间：$(-1,1]$ 与 $[2,3)$——分子零点 $1$、$2$ 取等号，分母零点 $-1$、$3$ 不取。",
+          "textEn": "Take the intervals where the quotient is $\\le0$: $(-1,1]$ and $[2,3)$ — the numerator's zeros $1$ and $2$ are included, the denominator's zeros $-1$ and $3$ are not."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "即 $-1<x\\le1$ 或 $2\\le x<3$，选 **A**。",
+          "textEn": "That is $-1<x\\le1$ or $2\\le x<3$, answer **A**."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷分母印的是 $x^{2}-2x-3$（印刷体），老师用笔把它划掉、改写为 $(x-3)(x+1)$ 后再列数轴，两者等价，本站按因式分解后的形式呈现。原稿数轴标出五个区间的符号，并在 A 打勾，结论与本站一致。",
+          "textEn": "The printed denominator is $x^{2}-2x-3$; the teacher struck it out and rewrote it as $(x-3)(x+1)$ before drawing the sign chart — the two are equal, and the site presents the factorised form. The original sign chart marks all five intervals with alternating signs and ticks A; the conclusion agrees."
+        }
+      ],
+      "opts": [
+        "$-1<x\\le1,\\ 2\\le x<3$",
+        "$-1\\le x<1,\\ 2\\le x<3$",
+        "$1\\le x\\le2$",
+        "$2\\le x<3$"
+      ],
+      "ans": "A"
+    },
+    {
+      "no": "15",
+      "date": "2025-07-30",
+      "page": 4,
+      "file": "2025-07-30-p04-15.webp",
+      "nq": "notes/q/ch06/2025-07-30-p04-15.webp",
+      "topicZh": "同分母分式不等式",
+      "topicEn": "A rational inequality with a common denominator",
+      "zh": "解不等式 $\\dfrac{(3x-2)(x-2)}{(x-4)^{2}}<\\dfrac{(2x+2)(x-2)}{(x-4)^{2}}$。",
+      "en": "Solve the inequality $\\dfrac{(3x-2)(x-2)}{(x-4)^{2}}<\\dfrac{(2x+2)(x-2)}{(x-4)^{2}}$.",
+      "hint": "两边分母完全相同、且 $(x-4)^{2}>0$（$x\\ne4$），可以直接去分母把分式不等式变成多项式不等式；移项后 $(x-2)$ 是公因式，提出来只剩两个零点。",
+      "hintEn": "Both sides share the same denominator and $(x-4)^{2}>0$ for $x\\ne4$, so the denominators can be cleared and the inequality becomes polynomial; after moving everything to one side, $(x-2)$ is a common factor and only two critical points remain.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$(x-4)^{2}>0$（$x\\ne4$），两边同乘 $(x-4)^{2}$ 不改变不等号方向：$(3x-2)(x-2)<(2x+2)(x-2)$。",
+          "textEn": "Since $(x-4)^{2}>0$ for $x\\ne4$, multiplying by it preserves the direction: $(3x-2)(x-2)<(2x+2)(x-2)$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "移项并提公因式：$(x-2)\\left[(3x-2)-(2x+2)\\right]<0$，即 $(x-2)(x-4)<0$。",
+          "textEn": "Move everything to one side and factor out $(x-2)$: $(x-2)\\left[(3x-2)-(2x+2)\\right]<0$, i.e. $(x-2)(x-4)<0$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "开口向上的二次式小于零，解在两根之间：$2<x<4$，选 **A**。",
+          "textEn": "An upward parabola is negative only between its roots: $2<x<4$, answer **A**."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿把两边相减、通分得 $\\dfrac{(x-2)(3x-2-2x-2)}{(x-4)^{2}}<0$，化简为 $\\dfrac{x-2}{x-4}<0$，再列数轴得 $2<x<4$，并在 A 打勾，过程与本站一致。注意 $x=4$ 本就不在定义域内，所以结果不需要额外剔除。",
+          "textEn": "The original working subtracts the two sides, combines them as $\\dfrac{(x-2)(3x-2-2x-2)}{(x-4)^{2}}<0$, simplifies to $\\dfrac{x-2}{x-4}<0$ and reads off $2<x<4$, ticking A — the same as here. Since $x=4$ is outside the domain anyway, no extra exclusion is needed."
+        }
+      ],
+      "opts": [
+        "$2<x<4$",
+        "$x<2$",
+        "$x<2$ 或 $x>4$",
+        "$-4<x<2$"
+      ],
+      "ans": "A"
+    },
+    {
+      "no": "16",
+      "date": "2025-07-30",
+      "page": 4,
+      "file": "2025-07-30-p04-16.webp",
+      "nq": "notes/q/ch06/2025-07-30-p04-16.webp",
+      "topicZh": "偶次幂因子的不等式",
+      "topicEn": "An inequality with even-power factors",
+      "zh": "解不等式 $(3-2x)(x+1)^{2}(x-5)^{2}>0$。",
+      "en": "Solve the inequality $(3-2x)(x+1)^{2}(x-5)^{2}>0$.",
+      "hint": "两个平方因子 $(x+1)^{2}$、$(x-5)^{2}$ 永远非负，只要不为零就不影响符号；所以整式的正负完全由 $(3-2x)$ 一个因子决定。最后把让平方因子为零的两点剔掉。",
+      "hintEn": "The squared factors $(x+1)^{2}$ and $(x-5)^{2}$ are never negative and, as long as they are non-zero, do not affect the sign; the sign of the product is therefore decided by $(3-2x)$ alone. Finally remove the two points where a squared factor vanishes.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "$(x+1)^{2}\\ge0$、$(x-5)^{2}\\ge0$，当 $x\\ne-1$ 且 $x\\ne5$ 时两者都严格为正。",
+          "textEn": "$(x+1)^{2}\\ge0$ and $(x-5)^{2}\\ge0$, both strictly positive when $x\\ne-1$ and $x\\ne5$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "于是原不等式等价于 $3-2x>0$，即 $x<\\dfrac32$。",
+          "textEn": "The inequality is therefore equivalent to $3-2x>0$, i.e. $x<\\dfrac32$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "再剔除使平方因子为零的 $x=-1$（$x=5$ 已不满足 $x<\\frac32$）：解集为 $x<-1$ 或 $-1<x<\\dfrac32$，选 **B**。",
+          "textEn": "Remove $x=-1$, where a squared factor vanishes ($x=5$ already fails $x<\\frac32$): the solution set is $x<-1$ or $-1<x<\\dfrac32$, answer **B**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "把 $(3-2x)$ 写成 $-(2x-3)$，原式变 $-(2x-3)(x+1)^{2}(x-5)^{2}>0$，即 $(2x-3)(x+1)^{2}(x-5)^{2}<0$；平方因子取正后只剩 $2x-3<0$，同样得 $x<\\frac32$（$x\\ne-1$）。这也是原稿的写法。",
+          "textEn": "Write $(3-2x)=-(2x-3)$; the inequality becomes $-(2x-3)(x+1)^{2}(x-5)^{2}>0$, i.e. $(2x-3)(x+1)^{2}(x-5)^{2}<0$. With the squared factors positive, only $2x-3<0$ remains, again giving $x<\\frac32$ with $x\\ne-1$ — this is the original route too."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿把式子改写成 $(2x-3)(x+1)(x-5)<0$ 后列数轴（$-1$、$\\frac32$、$5$ 三点），得 $(-\\infty,-1)\\cup(-1,\\frac32)$，并在 B 打勾。把 $(x+1)^{2}$、$(x-5)^{2}$ 直接写成一次因式只影响「偶次重根不变号」的说明，若严格按一次因式列数轴会把 $x=5$ 右侧的符号判错——原稿的数轴只画到 $\\frac32$ 与 $5$ 之间，结论未受影响。",
+          "textEn": "The original rewrites the expression as $(2x-3)(x+1)(x-5)<0$ and draws a sign chart at $-1$, $\\frac32$, $5$, obtaining $(-\\infty,-1)\\cup(-1,\\frac32)$ and ticking B. Replacing $(x+1)^{2}$ and $(x-5)^{2}$ by single factors is only shorthand for \"an even multiplicity root does not change the sign\"; read literally as simple factors it would flip the sign to the right of $x=5$ — the chart stops between $\\frac32$ and $5$, so the conclusion is unaffected."
+        }
+      ],
+      "opts": [
+        "$x<-1$ 或 $x>\\dfrac32$",
+        "$x<-1$ 或 $-1<x<\\dfrac32$",
+        "$x<-1$ 或 $\\dfrac32<x<5$",
+        "$x>\\dfrac32$"
+      ],
+      "ans": "B"
+    },
+    {
+      "no": "13",
+      "date": "2025-07-30",
+      "page": 3,
+      "file": "2025-07-30-p03-13.webp",
+      "nq": "notes/q/ch06/2025-07-30-p03-13.webp",
+      "topicZh": "绝对值二次不等式（拆成两段取交集）",
+      "topicEn": "An absolute-value quadratic inequality split into two",
+      "zh": "解不等式 $|x^{2}-5x+5|<1$。",
+      "en": "Solve the inequality $|x^{2}-5x+5|<1$.",
+      "hint": "$|u|<1$ 等价于 $-1<u<1$，所以先把绝对值拆成两条二次不等式，各自解完再取交集——「小于找中间」拆出来的两段，一个开口向上要「两根之外」，一个要「两根之间」。",
+      "hintEn": "Since $|u|<1$ means $-1<u<1$, split the absolute value into two quadratic inequalities, solve each and then intersect — one is an upward parabola that must be positive (outside its roots), the other negative (between its roots).",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "拆绝对值：$-1<x^{2}-5x+5<1$，即同时满足 ① $x^{2}-5x+5>-1$ 与 ② $x^{2}-5x+5<1$。",
+          "textEn": "Remove the absolute value: $-1<x^{2}-5x+5<1$, i.e. ① $x^{2}-5x+5>-1$ and ② $x^{2}-5x+5<1$ simultaneously."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "① 化为 $x^{2}-5x+6>0$，即 $(x-2)(x-3)>0$，得 $x<2$ 或 $x>3$。",
+          "textEn": "① becomes $x^{2}-5x+6>0$, i.e. $(x-2)(x-3)>0$, giving $x<2$ or $x>3$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "② 化为 $x^{2}-5x+4<0$，即 $(x-1)(x-4)<0$，得 $1<x<4$。",
+          "textEn": "② becomes $x^{2}-5x+4<0$, i.e. $(x-1)(x-4)<0$, giving $1<x<4$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "取交集：$1<x<2$ 或 $3<x<4$，选 **D**。",
+          "textEn": "Intersecting: $1<x<2$ or $3<x<4$, answer **D**."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "看图更快：$y=x^{2}-5x+5=\\left(x-\\tfrac52\\right)^{2}-\\tfrac54$ 是顶点 $\\left(\\tfrac52,-\\tfrac54\\right)$、开口向上的抛物线，与直线 $y=1$ 交于 $x=1$、$x=4$，与 $y=-1$ 交于 $x=2$、$x=3$。抛物线要落在两条水平线 $y=-1$ 与 $y=1$ 之间，正是 $1<x<2$ 或 $3<x<4$ 这两段「碗边」。",
+          "textEn": "A graph settles it faster: $y=x^{2}-5x+5=\\left(x-\\tfrac52\\right)^{2}-\\tfrac54$ is an upward parabola with vertex $\\left(\\tfrac52,-\\tfrac54\\right)$; it meets $y=1$ at $x=1,4$ and $y=-1$ at $x=2,3$. The curve lies between the two horizontal lines exactly on the two outer strips $1<x<2$ and $3<x<4$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿按「大于找两边、小于找中间」拆成 ① ②，分别列数轴得 $x<2$ 或 $x>3$、$1<x<4$，再在合并数轴上取交，标出 $1<x<2$、$3<x<4$，圈 D，与本站一致。",
+          "textEn": "The original splits it into ① and ②, solves each on a number line ($x<2$ or $x>3$; $1<x<4$) and intersects them on a combined line, marking $1<x<2$ and $3<x<4$ and circling D — the same result."
+        }
+      ],
+      "opts": [
+        "$1<x<4$",
+        "$2<x<3$",
+        "$x<1$ 或 $x>4$",
+        "$1<x<2$ 或 $3<x<4$"
+      ],
+      "ans": "D"
+    },
+    {
+      "no": "4",
+      "date": "2026-05-13",
+      "page": 4,
+      "file": "2026-05-13-p04-4.webp",
+      "nq": "notes/q/ch06/2026-05-13-p04-4.webp",
+      "topicZh": "异分母分式不等式",
+      "topicEn": "A rational inequality with different denominators",
+      "zh": "解不等式 $\\dfrac{1}{x^{2}+1}\\ge\\dfrac{1}{x+3}$。",
+      "en": "Solve the inequality $\\dfrac{1}{x^{2}+1}\\ge\\dfrac{1}{x+3}$.",
+      "hint": "不要直接交叉相乘——两边乘的分母符号未定可能翻向。先全部移到一边通分，让右边成为 0；再找出恒为正的因子（$x^{2}+1$）划掉，剩下的三次式用数轴定号。",
+      "hintEn": "Do not cross-multiply — the sign of the denominator is unknown and may reverse the inequality. Move everything to one side and combine into a single fraction, then delete the factor that is always positive ($x^{2}+1$) and read the sign of what remains from a number line.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "移项通分：$\\dfrac{1}{x^{2}+1}-\\dfrac{1}{x+3}\\ge0$，得 $\\dfrac{(x+3)-(x^{2}+1)}{(x^{2}+1)(x+3)}\\ge0$，即 $\\dfrac{-x^{2}+x+2}{(x^{2}+1)(x+3)}\\ge0$。",
+          "textEn": "Move everything to one side: $\\dfrac{1}{x^{2}+1}-\\dfrac{1}{x+3}\\ge0$, giving $\\dfrac{(x+3)-(x^{2}+1)}{(x^{2}+1)(x+3)}\\ge0$, i.e. $\\dfrac{-x^{2}+x+2}{(x^{2}+1)(x+3)}\\ge0$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "两边乘 $-1$ 改变方向，并把分子因式分解：$\\dfrac{x^{2}-x-2}{(x^{2}+1)(x+3)}\\le0$，即 $\\dfrac{(x-2)(x+1)}{(x^{2}+1)(x+3)}\\le0$；定义域 $x\\ne-3$。",
+          "textEn": "Multiply by $-1$ to reverse the inequality and factor the numerator: $\\dfrac{x^{2}-x-2}{(x^{2}+1)(x+3)}\\le0$, i.e. $\\dfrac{(x-2)(x+1)}{(x^{2}+1)(x+3)}\\le0$; the domain excludes $x=-3$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "因为 $x^{2}+1>0$ 对一切 $x$ 成立，它不影响符号，可约去：只需解 $\\dfrac{(x-2)(x+1)}{x+3}\\le0$。",
+          "textEn": "Since $x^{2}+1>0$ for every $x$, it never affects the sign and can be dropped: solve $\\dfrac{(x-2)(x+1)}{x+3}\\le0$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "零点 $-3$、$-1$、$2$ 分四段，符号依次 $+,-,+,-$：取 $\\le0$ 且注意 $x\\ne-3$（$-1$、$2$ 可取等），得 $x<-3$ 或 $-1\\le x\\le2$。",
+          "textEn": "The critical points $-3,-1,2$ give the sign pattern $+,-,+,-$; taking the non-positive parts with $x\\ne-3$ (while $-1$ and $2$ are allowed) gives $x<-3$ or $-1\\le x\\le2$."
+        },
+        {
+          "label": "另解",
+          "labelEn": "Alt",
+          "text": "按 $x+3$ 的正负分两类，可免通分：若 $x<-3$，则 $x+3<0$ 而左边 $\\dfrac{1}{x^{2}+1}>0$，正数总大于负数，全部成立；若 $x>-3$，两边同乘 $(x^{2}+1)(x+3)>0$ 不翻向，得 $x+3\\ge x^{2}+1$，即 $x^{2}-x-2\\le0$，$(x-2)(x+1)\\le0$，$-1\\le x\\le2$。合起来同样是 $x<-3$ 或 $-1\\le x\\le2$。",
+          "textEn": "Splitting on the sign of $x+3$ avoids the algebra: if $x<-3$ then $x+3<0$ while the left side $\\dfrac{1}{x^{2}+1}>0$, and a positive number always exceeds a negative one, so every such $x$ works. If $x>-3$, multiplying by $(x^{2}+1)(x+3)>0$ keeps the direction: $x+3\\ge x^{2}+1$, i.e. $x^{2}-x-2\\le0$, $(x-2)(x+1)\\le0$, $-1\\le x\\le2$. Together: $x<-3$ or $-1\\le x\\le2$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿通分后写 $\\dfrac{-x^{2}+x+2}{(x^{2}+1)(x+3)}\\ge0$，再乘 $-1$ 变 $\\dfrac{x^{2}-x-2}{(x^{2}+1)(x+3)}\\le0$，接着用「$\\because x^{2}+1>0$」约去该因子，数轴得 $x<-3$、$-1\\le x\\le2$，与本站一致。",
+          "textEn": "The original combines the fractions as $\\dfrac{-x^{2}+x+2}{(x^{2}+1)(x+3)}\\ge0$, multiplies by $-1$ to get $\\dfrac{x^{2}-x-2}{(x^{2}+1)(x+3)}\\le0$, cancels the factor justified by \"$\\because x^{2}+1>0$\" and reads $x<-3$, $-1\\le x\\le2$ off the number line — the same."
+        }
+      ]
+    },
+    {
+      "no": "4.2",
+      "date": "2026-05-13",
+      "page": 5,
+      "file": "2026-05-13-p05-4_2.webp",
+      "nq": "notes/q/ch06/2026-05-13-p05-4_2.webp",
+      "topicZh": "双边绝对值不等式",
+      "topicEn": "A double absolute-value inequality",
+      "zh": "解不等式 $1\\le|x+1|<3$。",
+      "en": "Solve the inequality $1\\le|x+1|<3$.",
+      "hint": "「大于找两边、小于找中间」：$|x+1|\\ge1$ 拆成 $x+1\\le-1$ 或 $x+1\\ge1$（两条外向的射线），$|x+1|<3$ 拆成 $-3<x+1<3$（一条中间的线段），最后取两者的公共部分。",
+      "hintEn": "\"Greater than goes to the two outer rays, less than stays in the middle\": $|x+1|\\ge1$ splits into $x+1\\le-1$ or $x+1\\ge1$ (two outward rays), while $|x+1|<3$ gives $-3<x+1<3$ (one middle segment); finally intersect the two.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "拆成两条：① $|x+1|\\ge1$、② $|x+1|<3$，取交集。",
+          "textEn": "Split into ① $|x+1|\\ge1$ and ② $|x+1|<3$, then intersect."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "① 大于取两边：$x+1\\le-1$ 或 $x+1\\ge1$，得 $x\\le-2$ 或 $x\\ge0$。",
+          "textEn": "① is \"greater, take both sides\": $x+1\\le-1$ or $x+1\\ge1$, giving $x\\le-2$ or $x\\ge0$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "② 小于取中间：$-3<x+1<3$，三边同减 1 得 $-4<x<2$。",
+          "textEn": "② is \"less, take the middle\": $-3<x+1<3$; subtracting 1 throughout gives $-4<x<2$."
+        },
+        {
+          "label": "4",
+          "labelEn": "4",
+          "text": "在数轴上取公共部分：$-4<x\\le-2$ 或 $0\\le x<2$。端点 $-2$、$0$ 来自 $\\ge$ 取等，$-4$、$2$ 来自 $<$ 不取。",
+          "textEn": "On the number line the overlap is $-4<x\\le-2$ or $0\\le x<2$. The endpoints $-2$ and $0$ come from $\\ge$ and are included; $-4$ and $2$ come from $<$ and are not."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原稿在两支数轴上分别画出 $-4<x<2$ 与 $x\\le-2$、$x\\ge0$，再把阴影叠在合并数轴上，得 $-4<x\\le-2$、$0\\le x<2$，与本站一致。",
+          "textEn": "The original marks $-4<x<2$ and $x\\le-2$, $x\\ge0$ on separate number lines, overlays the shading on a combined line and reads $-4<x\\le-2$, $0\\le x<2$ — the same."
+        }
+      ]
+    },
+    {
+      "no": "18",
+      "date": "2026-05-13",
+      "page": 5,
+      "file": "2026-05-13-p05-18.webp",
+      "nq": "notes/q/ch06/2026-05-13-p05-18.webp",
+      "topicZh": "等差数列前三项求参数",
+      "topicEn": "Finding the parameter from three consecutive terms",
+      "zh": "已知一等差数列的首三项是 $x^{2}-6x+8$，$x$，$x^{2}-2x-8$，求 $x$ 的值。",
+      "en": "The first three terms of an arithmetic sequence are $x^{2}-6x+8$, $x$ and $x^{2}-2x-8$. Find $x$.",
+      "hint": "三项成等差，中间项的 2 倍等于首末两项之和（等差中项）。列这个等式会得到一个二次方程——注意别先约掉 $x$，两解都要留下再代回检验。",
+      "hintEn": "Three consecutive terms of an arithmetic sequence satisfy \"twice the middle equals the sum of the outer two\". That gives a quadratic — do not divide by $x$ before solving, and check both roots by substituting back.",
+      "sol": [
+        {
+          "label": "1",
+          "labelEn": "1",
+          "text": "等差中项：$2x=\\left(x^{2}-6x+8\\right)+\\left(x^{2}-2x-8\\right)$。",
+          "textEn": "Arithmetic mean condition: $2x=\\left(x^{2}-6x+8\\right)+\\left(x^{2}-2x-8\\right)$."
+        },
+        {
+          "label": "2",
+          "labelEn": "2",
+          "text": "右边合并得 $2x^{2}-8x$，于是 $2x=2x^{2}-8x$，即 $2x^{2}-10x=0$，$2x(x-5)=0$，$x=0$ 或 $x=5$。",
+          "textEn": "The right side is $2x^{2}-8x$, so $2x=2x^{2}-8x$, i.e. $2x^{2}-10x=0$, $2x(x-5)=0$, giving $x=0$ or $x=5$."
+        },
+        {
+          "label": "3",
+          "labelEn": "3",
+          "text": "检验：$x=0$ 时三项为 $8,\\ 0,\\ -8$，公差 $-8$，成立；$x=5$ 时三项为 $25-30+8=3$、$5$、$25-10-8=7$，公差 $2$，也成立。故 $x=0$ 或 $x=5$。",
+          "textEn": "Check: for $x=0$ the terms are $8,\\ 0,\\ -8$ with common difference $-8$, valid; for $x=5$ they are $25-30+8=3$, $5$, $25-10-8=7$ with common difference $2$, also valid. Hence $x=0$ or $x=5$."
+        },
+        {
+          "label": "备注",
+          "labelEn": "Note",
+          "text": "原卷题干只写「已知一等差数列的首三项是……」，没有写所求，本页到此结束、原稿也没给演算。本站按常规补成「求 $x$ 的值」，并验算两个解都成立——若题目原本只要正整数解，则应取 $x=5$（此时公差 $2$，三项全正）。",
+          "textEn": "The printed question only states the three terms and stops there — the page ends with no working. The site completes it as \"find $x$\" and verifies that both roots work; if the original intended a positive-integer answer only, then $x=5$ (common difference $2$, all terms positive) is the one."
+        }
+      ]
     }
   ],
   "8": [
