@@ -16441,6 +16441,70 @@
      "textEn": "The original writes $f(4\\times2)=f(4)+f(2)=f(2\\times2)+f(2)=f(2)+f(2)+f(2)=3+3+3=9$ and, on a separate line, $f(\\sqrt2\\cdot\\sqrt2)=2f(\\sqrt2)$, $3=2f(\\sqrt2)$, $f(\\sqrt2)=\\dfrac32$ — the same. Worth noting that the functions obeying this rule are exactly $f(x)=3\\log_2 x$, which checks out: $f(8)=3\\log_2 8=9$ and $f(\\sqrt2)=3\\log_2\\sqrt2=\\dfrac32$."
     }
    ]
+  },
+  {
+   "no": "3",
+   "date": "2026-05-06",
+   "page": 5,
+   "file": "2026-05-06-p05-3.webp",
+   "nq": "notes/q/ch24/2026-05-06-p05-3.webp",
+   "topicZh": "复合函数不等式：先解里层区间",
+   "topicEn": "A composite inequality: solve the inner range first",
+   "zh": "设 $f(x)=x^{2}-3x+2$，$g(x)=2x+1$，则不等式 $f(g(x))<0$ 的解集是",
+   "en": "Let $f(x)=x^{2}-3x+2$ and $g(x)=2x+1$. The solution set of $f(g(x))<0$ is",
+   "opts": [
+    {
+     "zh": "$(-1,0)$",
+     "en": "$(-1,0)$"
+    },
+    {
+     "zh": "$(-2,-1)$",
+     "en": "$(-2,-1)$"
+    },
+    {
+     "zh": "$\\left(0,\\dfrac12\\right)$",
+     "en": "$\\left(0,\\dfrac12\\right)$"
+    },
+    {
+     "zh": "$(-\\infty,-1)\\cup(0,\\infty)$",
+     "en": "$(-\\infty,-1)\\cup(0,\\infty)$"
+    }
+   ],
+   "ans": "C",
+   "hint": "$f(g(x))$ 的里层是二次、外层是一次，硬展开也行，但先解「里层落在哪一段」更快：$f(y)<0$ 的区间是两根之间。",
+   "hintEn": "$f(g(x))$ has a linear inside and a quadratic outside. Expanding works, but it is faster to ask which range the inner value must fall in: $f(y)<0$ exactly between the two roots.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$f(y)=y^{2}-3y+2=(y-1)(y-2)$，开口向上，故 $f(y)<0\\iff 1<y<2$。",
+     "textEn": "$f(y)=y^{2}-3y+2=(y-1)(y-2)$ opens upwards, so $f(y)<0\\iff 1<y<2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "把 $y=g(x)=2x+1$ 落到这段：$1<2x+1<2$，两边减 $1$ 得 $0<2x<1$，即 $0<x<\\dfrac12$。",
+     "textEn": "Put $y=g(x)=2x+1$ in that range: $1<2x+1<2$; subtracting 1 gives $0<2x<1$, i.e. $0<x<\\dfrac12$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故选 C：$\\left(0,\\dfrac12\\right)$。",
+     "textEn": "Hence C: $\\left(0,\\dfrac12\\right)$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "直接展开也不慢，而且形式极干净：$f(g(x))=(2x+1)^{2}-3(2x+1)+2=4x^{2}+4x+1-6x-3+2=4x^{2}-2x=2x(2x-1)<0$，得 $0<x<\\dfrac12$。里外两层都是二次以内时，展开往往比套区间更省心。",
+     "textEn": "Expanding is also quick and remarkably clean: $f(g(x))=(2x+1)^{2}-3(2x+1)+2=4x^{2}+4x+1-6x-3+2=4x^{2}-2x=2x(2x-1)<0$, so $0<x<\\dfrac12$. When both layers are quadratic or simpler, expanding often beats interval chasing."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿只有题目，老师在下方写了「自己做」，没有留下演算；本卡的解由本站补写。选 A、B 相当于把 $f(y)<0$ 的区间记错，选 D 是解反了不等号方向。",
+     "textEn": "The scan holds only the question; the teacher wrote \\\"do it yourself\\\" and left no working, so the solution here is written for this site. Choices A and B come from mis-remembering the interval of $f(y)<0$, and D is the wrong direction of the inequality."
+    }
+   ]
   }
  ],
  "7": [
@@ -24738,6 +24802,134 @@
     "$\\sqrt{p^{2}-1}$"
    ],
    "ans": "A"
+  },
+  {
+   "no": "4",
+   "date": "2026-05-06",
+   "page": 5,
+   "file": "2026-05-06-p05-4.webp",
+   "nq": "notes/q/ch24/2026-05-06-p05-4.webp",
+   "topicZh": "诱导公式化简四项乘积",
+   "topicEn": "Reduction formulae on a four-factor product",
+   "zh": "化简 $\\sin(3\\pi+\\theta)\\cos\\left(\\dfrac{\\pi}{2}-\\theta\\right)+\\cos(2\\pi-\\theta)\\sin\\left(\\dfrac{3\\pi}{2}+\\theta\\right)$，结果是",
+   "en": "Simplify $\\sin(3\\pi+\\theta)\\cos\\left(\\dfrac{\\pi}{2}-\\theta\\right)+\\cos(2\\pi-\\theta)\\sin\\left(\\dfrac{3\\pi}{2}+\\theta\\right)$. The result is",
+   "opts": [
+    {
+     "zh": "$0$",
+     "en": "$0$"
+    },
+    {
+     "zh": "$-1$",
+     "en": "$-1$"
+    },
+    {
+     "zh": "$\\sin\\theta$",
+     "en": "$\\sin\\theta$"
+    },
+    {
+     "zh": "$-\\sin\\theta$",
+     "en": "$-\\sin\\theta$"
+    }
+   ],
+   "ans": "B",
+   "hint": "四个角里，$\\pi$、$2\\pi$ 是「偶」、$\\dfrac{\\pi}{2}$、$\\dfrac{3\\pi}{2}$ 是「奇」——奇变偶不变，符号看象限。四个因子逐个化，不要跳步。",
+   "hintEn": "Among the four angles, $\\pi$ and $2\\pi$ are even multiples of $\\dfrac{\\pi}{2}$ while $\\dfrac{\\pi}{2}$ and $\\dfrac{3\\pi}{2}$ are odd: odd changes the function, even keeps it, and the sign follows the quadrant. Convert factor by factor.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "四个因子各化一步：$\\sin(3\\pi+\\theta)=-\\sin\\theta$；$\\cos\\left(\\dfrac{\\pi}{2}-\\theta\\right)=\\sin\\theta$；$\\cos(2\\pi-\\theta)=\\cos\\theta$；$\\sin\\left(\\dfrac{3\\pi}{2}+\\theta\\right)=-\\cos\\theta$。",
+     "textEn": "One step each: $\\sin(3\\pi+\\theta)=-\\sin\\theta$, $\\cos\\left(\\dfrac{\\pi}{2}-\\theta\\right)=\\sin\\theta$, $\\cos(2\\pi-\\theta)=\\cos\\theta$, $\\sin\\left(\\dfrac{3\\pi}{2}+\\theta\\right)=-\\cos\\theta$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "代回原式：$(-\\sin\\theta)(\\sin\\theta)+(\\cos\\theta)(-\\cos\\theta)=-\\sin^{2}\\theta-\\cos^{2}\\theta$。",
+     "textEn": "Substitute back: $(-\\sin\\theta)(\\sin\\theta)+(\\cos\\theta)(-\\cos\\theta)=-\\sin^{2}\\theta-\\cos^{2}\\theta$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "提负号：$-(\\sin^{2}\\theta+\\cos^{2}\\theta)=-1$，故选 B。",
+     "textEn": "Factor out the minus: $-(\\sin^{2}\\theta+\\cos^{2}\\theta)=-1$, so B."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在四个角下方分别标了化简后的式子，并把结果写成 $[-\\sin\\theta][\\sin\\theta]+[\\cos\\theta][-\\cos\\theta]$；第二项的负号最容易漏——$\\sin\\left(\\dfrac{3\\pi}{2}+\\theta\\right)=-\\cos\\theta$，不是 $+\\cos\\theta$。",
+     "textEn": "The teacher wrote the converted factors under each angle, giving $[-\\sin\\theta][\\sin\\theta]+[\\cos\\theta][-\\cos\\theta]$. The sign on the second factor is the usual slip: $\\sin\\left(\\dfrac{3\\pi}{2}+\\theta\\right)=-\\cos\\theta$, not $+\\cos\\theta$."
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2026-05-06",
+   "page": 5,
+   "file": "2026-05-06-p05-5.webp",
+   "nq": "notes/q/ch24/2026-05-06-p05-5.webp",
+   "topicZh": "已知正弦与余弦之和，求 tan² 与 cot² 之和",
+   "topicEn": "Given $\\sin\\theta+\\cos\\theta$, find $\\tan^{2}\\theta+\\cot^{2}\\theta$",
+   "zh": "若 $\\sin\\theta+\\cos\\theta=\\dfrac13$，则 $\\tan^{2}\\theta+\\cot^{2}\\theta=$",
+   "en": "If $\\sin\\theta+\\cos\\theta=\\dfrac13$, then $\\tan^{2}\\theta+\\cot^{2}\\theta=$",
+   "opts": [
+    {
+     "zh": "$\\dfrac{49}{16}$",
+     "en": "$\\dfrac{49}{16}$"
+    },
+    {
+     "zh": "$\\dfrac{81}{16}$",
+     "en": "$\\dfrac{81}{16}$"
+    },
+    {
+     "zh": "$\\dfrac{83}{36}$",
+     "en": "$\\dfrac{83}{36}$"
+    },
+    {
+     "zh": "$\\dfrac{85}{36}$",
+     "en": "$\\dfrac{85}{36}$"
+    }
+   ],
+   "ans": "A",
+   "hint": "平方一次就能挖出 $\\sin\\theta\\cos\\theta$；$\\tan^{2}+\\cot^{2}$ 的分母正是 $(\\sin\\theta\\cos\\theta)^{2}$，两处用的是同一个量。",
+   "hintEn": "One squaring extracts $\\sin\\theta\\cos\\theta$; the denominator of $\\tan^{2}+\\cot^{2}$ is exactly $(\\sin\\theta\\cos\\theta)^{2}$, so both parts hinge on the same quantity.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "两边平方：$(\\sin\\theta+\\cos\\theta)^{2}=\\dfrac19$，即 $1+2\\sin\\theta\\cos\\theta=\\dfrac19$，故 $\\sin\\theta\\cos\\theta=-\\dfrac49$。",
+     "textEn": "Square both sides: $(\\sin\\theta+\\cos\\theta)^{2}=\\dfrac19$, i.e. $1+2\\sin\\theta\\cos\\theta=\\dfrac19$, so $\\sin\\theta\\cos\\theta=-\\dfrac49$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "通分：$\\tan^{2}\\theta+\\cot^{2}\\theta=\\dfrac{\\sin^{2}\\theta}{\\cos^{2}\\theta}+\\dfrac{\\cos^{2}\\theta}{\\sin^{2}\\theta}=\\dfrac{\\sin^{4}\\theta+\\cos^{4}\\theta}{\\sin^{2}\\theta\\cos^{2}\\theta}$。",
+     "textEn": "Common denominator: $\\tan^{2}\\theta+\\cot^{2}\\theta=\\dfrac{\\sin^{2}\\theta}{\\cos^{2}\\theta}+\\dfrac{\\cos^{2}\\theta}{\\sin^{2}\\theta}=\\dfrac{\\sin^{4}\\theta+\\cos^{4}\\theta}{\\sin^{2}\\theta\\cos^{2}\\theta}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "分子降次：$\\sin^{4}\\theta+\\cos^{4}\\theta=(\\sin^{2}\\theta+\\cos^{2}\\theta)^{2}-2\\sin^{2}\\theta\\cos^{2}\\theta=1-2\\left(\\dfrac{16}{81}\\right)=\\dfrac{49}{81}$。",
+     "textEn": "Reduce the numerator: $\\sin^{4}\\theta+\\cos^{4}\\theta=(\\sin^{2}\\theta+\\cos^{2}\\theta)^{2}-2\\sin^{2}\\theta\\cos^{2}\\theta=1-2\\left(\\dfrac{16}{81}\\right)=\\dfrac{49}{81}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "分母 $\\sin^{2}\\theta\\cos^{2}\\theta=\\dfrac{16}{81}$，故原式 $=\\dfrac{49/81}{16/81}=\\dfrac{49}{16}$，选 A。",
+     "textEn": "The denominator is $\\sin^{2}\\theta\\cos^{2}\\theta=\\dfrac{16}{81}$, so the expression is $\\dfrac{49/81}{16/81}=\\dfrac{49}{16}$, i.e. A."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "换一条更短的路：$\\tan\\theta+\\cot\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}+\\dfrac{\\cos\\theta}{\\sin\\theta}=\\dfrac{1}{\\sin\\theta\\cos\\theta}=-\\dfrac94$，而 $\\tan^{2}+\\cot^{2}=(\\tan+\\cot)^{2}-2=\\dfrac{81}{16}-2=\\dfrac{49}{16}$。只要 $\\sin\\theta\\cos\\theta$，连四次方都不用碰。",
+     "textEn": "A shorter route: $\\tan\\theta+\\cot\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}+\\dfrac{\\cos\\theta}{\\sin\\theta}=\\dfrac{1}{\\sin\\theta\\cos\\theta}=-\\dfrac94$, and $\\tan^{2}+\\cot^{2}=(\\tan+\\cot)^{2}-2=\\dfrac{81}{16}-2=\\dfrac{49}{16}$. Only $\\sin\\theta\\cos\\theta$ is needed, with no fourth powers at all."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$\\sin\\theta\\cos\\theta=-\\dfrac49<0$ 而 $\\sin\\theta+\\cos\\theta=\\dfrac13>0$，说明 $\\sin\\theta$、$\\cos\\theta$ 一正一负，$\\theta$ 在第二或第四象限；这限制了 $\\theta$ 的位置，但不影响所求的值。原稿沿 $(\\sin^{4}+\\cos^{4})/(\\sin^{2}\\cos^{2})$ 一路算到底，答案 A。",
+     "textEn": "Since $\\sin\\theta\\cos\\theta=-\\dfrac49<0$ while $\\sin\\theta+\\cos\\theta=\\dfrac13>0$, the two have opposite signs and $\\theta$ lies in the second or fourth quadrant. That pins down $\\theta$ but does not change the value asked for. The teacher followed $(\\sin^{4}+\\cos^{4})/(\\sin^{2}\\cos^{2})$ through; the answer is A."
+    }
+   ]
   }
  ],
  "12": [
@@ -27458,6 +27650,76 @@
      "labelEn": "Note",
      "text": "检验：$9-5^{0}=8$ ✓；$3^{1}+5^{1}=3+5=8$ ✓。原稿写「(3) − (1)」，其实是 (3) 与 (1) 相减消掉 $a$；注意原稿把 (3) 写成 $a+75b=24$ 时 (1) 的右端 $8$ 也要跟着乘 $3$——这一步漏乘是这类题最常见的错。",
      "textEn": "Check: $9-5^{0}=8$ ✓; $3^{1}+5^{1}=3+5=8$ ✓. The manuscript writes (3) $-$ (1), subtracting to eliminate $a$; note that when (2) is multiplied by $3$ the right-hand side $8$ must be tripled as well — forgetting that is the usual slip in this type."
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "date": "2026-05-06",
+   "page": 6,
+   "file": "2026-05-06-p06-6.webp",
+   "nq": "notes/q/ch24/2026-05-06-p06-6.webp",
+   "topicZh": "对数方程：解出来还要查真数",
+   "topicEn": "A log equation: check the arguments after solving",
+   "zh": "方程 $\\log_{2}(2^{x}-1)+\\log_{\\frac12}(2^{x+1}-2)=2$ 的所有解之和为",
+   "en": "The sum of all solutions of the equation $\\log_{2}(2^{x}-1)+\\log_{\\frac12}(2^{x+1}-2)=2$ is",
+   "opts": [
+    {
+     "zh": "$1$",
+     "en": "$1$"
+    },
+    {
+     "zh": "$2$",
+     "en": "$2$"
+    },
+    {
+     "zh": "$3$",
+     "en": "$3$"
+    },
+    {
+     "zh": "$0$",
+     "en": "$0$"
+    }
+   ],
+   "ans": "D",
+   "hint": "底数一个是 $2$、一个是 $\\dfrac12$，先换到同底；化成单项对数后再去对数。解完一定要回代看真数是否为正。",
+   "hintEn": "The bases are $2$ and $\\dfrac12$, so unify them first, then combine into a single logarithm. After solving, substitute back and check that every argument is positive.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "换底：$\\log_{\\frac12}(2^{x+1}-2)=\\dfrac{\\log_{2}(2^{x+1}-2)}{\\log_{2}\\frac12}=-\\log_{2}(2^{x+1}-2)$，方程化为 $\\log_{2}\\dfrac{2^{x}-1}{2^{x+1}-2}=2$。",
+     "textEn": "Change the base: $\\log_{\\frac12}(2^{x+1}-2)=\\dfrac{\\log_{2}(2^{x+1}-2)}{\\log_{2}\\frac12}=-\\log_{2}(2^{x+1}-2)$, so the equation becomes $\\log_{2}\\dfrac{2^{x}-1}{2^{x+1}-2}=2$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "去对数：$\\dfrac{2^{x}-1}{2^{x+1}-2}=4$，即 $2^{x}-1=4(2\\cdot2^{x}-2)=8\\cdot2^{x}-8$。",
+     "textEn": "Drop the logarithm: $\\dfrac{2^{x}-1}{2^{x+1}-2}=4$, i.e. $2^{x}-1=4(2\\cdot2^{x}-2)=8\\cdot2^{x}-8$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "移项：$7\\cdot2^{x}=7$，得 $2^{x}=1$，$x=0$。",
+     "textEn": "Collect terms: $7\\cdot2^{x}=7$, so $2^{x}=1$ and $x=0$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "回代查真数：$x=0$ 时 $2^{x}-1=0$、$2^{x+1}-2=0$，两个对数都失去意义，故原方程**无解**。解集为空，所有解之和记为 $0$，选 D。",
+     "textEn": "Check the arguments: at $x=0$, $2^{x}-1=0$ and $2^{x+1}-2=0$, so both logarithms are undefined and the equation has **no solution**. The solution set is empty, its sum is $0$, so D."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "令 $y=2^{x}$（需 $y>1$）看得更清楚：$\\dfrac{y-1}{2y-2}=\\dfrac{y-1}{2(y-1)}=\\dfrac12$，与右边要求的 $2$ 相差甚远，方程根本不可能成立——不用解就知道无解。原稿令 $y$ 后直接去分母，漏掉了「分子分母含同一因子」这一步。",
+     "textEn": "With $y=2^{x}$ (and $y>1$) it is obvious: $\\dfrac{y-1}{2y-2}=\\dfrac{y-1}{2(y-1)}=\\dfrac12$, nowhere near the required $2$, so the equation cannot hold at all. The teacher's script let $y=2^{x}$ but cleared denominators without noticing the common factor $y-1$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿解到 $x=0$ 并圈了 D，但没有回代查真数；$x=0$ 使两个真数同时为 $0$，严格说原方程无解。「所有解之和」按空和为 $0$，所以 D 仍然成立。若原卷的真数与此处抄录不同（例如第二项为 $2^{x+1}-1$），方程会有实解，需按原卷核对。",
+     "textEn": "The teacher reached $x=0$ and circled D without checking the arguments; at $x=0$ both arguments vanish, so strictly the equation has no solution. The sum of an empty solution set is $0$, so D still holds. If the printed arguments differ from this transcription (say $2^{x+1}-1$ for the second), real solutions would appear, so compare against the paper."
     }
    ]
   }
@@ -35587,6 +35849,573 @@
   }
  ],
  "17": [
+  {
+   "no": "2c",
+   "date": "2026-08-19",
+   "page": 5,
+   "file": "2026-08-19-p05-2.webp",
+   "nq": "notes/q/ch25/2026-08-19-p05-2.webp",
+   "topicZh": "复习 · 向量的模与线性组合",
+   "topicEn": "Revision: magnitude and linear combinations",
+   "zh": "已知 $\\mathbf a=3\\mathbf i+5\\mathbf j$，$\\mathbf b=\\begin{pmatrix}-2\\\\4\\end{pmatrix}$，求：(a) $|\\mathbf a|$；(b) $3\\mathbf a-4\\mathbf b$；(c) $|\\mathbf a+5\\mathbf b|$。",
+   "en": "Given $\\mathbf a=3\\mathbf i+5\\mathbf j$ and $\\mathbf b=\\begin{pmatrix}-2\\\\4\\end{pmatrix}$, find (a) $|\\mathbf a|$; (b) $3\\mathbf a-4\\mathbf b$; (c) $|\\mathbf a+5\\mathbf b|$.",
+   "hint": "$\\mathbf a$ 先写成列向量 $(3,5)$，才能和 $\\mathbf b$ 同格式相加减；模长只看分量，方向不影响它。",
+   "hintEn": "Write $\\mathbf a$ as the column vector $(3,5)$ first so it can be combined with $\\mathbf b$; magnitude depends only on the components, not on direction.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "统一格式：$\\mathbf a=\\begin{pmatrix}3\\\\5\\end{pmatrix}$，$\\mathbf b=\\begin{pmatrix}-2\\\\4\\end{pmatrix}$。",
+     "textEn": "Put both in the same form: $\\mathbf a=\\begin{pmatrix}3\\\\5\\end{pmatrix}$, $\\mathbf b=\\begin{pmatrix}-2\\\\4\\end{pmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "(a) $|\\mathbf a|=\\sqrt{3^2+5^2}=\\sqrt{34}$。",
+     "textEn": "(a) $|\\mathbf a|=\\sqrt{3^2+5^2}=\\sqrt{34}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "(b) $3\\mathbf a-4\\mathbf b=3\\begin{pmatrix}3\\\\5\\end{pmatrix}-4\\begin{pmatrix}-2\\\\4\\end{pmatrix}=\\begin{pmatrix}9+8\\\\15-16\\end{pmatrix}=\\begin{pmatrix}17\\\\-1\\end{pmatrix}$，即 $17\\mathbf i-\\mathbf j$。",
+     "textEn": "(b) $3\\mathbf a-4\\mathbf b=3\\begin{pmatrix}3\\\\5\\end{pmatrix}-4\\begin{pmatrix}-2\\\\4\\end{pmatrix}=\\begin{pmatrix}9+8\\\\15-16\\end{pmatrix}=\\begin{pmatrix}17\\\\-1\\end{pmatrix}$, i.e. $17\\mathbf i-\\mathbf j$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "(c) $\\mathbf a+5\\mathbf b=\\begin{pmatrix}3-10\\\\5+20\\end{pmatrix}=\\begin{pmatrix}-7\\\\25\\end{pmatrix}$，故 $|\\mathbf a+5\\mathbf b|=\\sqrt{49+625}=\\sqrt{674}$。",
+     "textEn": "(c) $\\mathbf a+5\\mathbf b=\\begin{pmatrix}3-10\\\\5+20\\end{pmatrix}=\\begin{pmatrix}-7\\\\25\\end{pmatrix}$, so $|\\mathbf a+5\\mathbf b|=\\sqrt{49+625}=\\sqrt{674}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "求模长可以不先求坐标：$|\\mathbf a+5\\mathbf b|^2=|\\mathbf a|^2+10\\,\\mathbf a\\cdot\\mathbf b+25|\\mathbf b|^2$。其中 $\\mathbf a\\cdot\\mathbf b=3(-2)+5(4)=14$、$|\\mathbf b|^2=20$，得 $34+140+500=674$，同样 $\\sqrt{674}$。先算模长平方，比先算坐标少一步开方。",
+     "textEn": "You need not find the vector first: $|\\mathbf a+5\\mathbf b|^2=|\\mathbf a|^2+10\\,\\mathbf a\\cdot\\mathbf b+25|\\mathbf b|^2$. With $\\mathbf a\\cdot\\mathbf b=3(-2)+5(4)=14$ and $|\\mathbf b|^2=20$ this gives $34+140+500=674$, so again $\\sqrt{674}$. Squaring first saves a square root at the end."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿 (b) 直接写出 $(17,-1)$、(c) 写 $\\mathbf a+5\\mathbf b=(-7,25)$，与本解一致。$674=2\\times337$ 无平方因子，答案保留 $\\sqrt{674}$ 即可。",
+     "textEn": "The teacher wrote $(17,-1)$ for (b) and $\\mathbf a+5\\mathbf b=(-7,25)$ for (c), matching this solution. Since $674=2\\times337$ has no square factor, $\\sqrt{674}$ stays as it is."
+    }
+   ]
+  },
+  {
+   "no": "3b",
+   "date": "2026-08-19",
+   "page": 5,
+   "file": "2026-08-19-p05-3.webp",
+   "nq": "notes/q/ch25/2026-08-19-p05-3.webp",
+   "topicZh": "复习 · 用两个已知向量表示第三个",
+   "topicEn": "Revision: expressing one vector in two given vectors",
+   "zh": "已知向量 $\\mathbf a=3\\mathbf i-\\mathbf j$，$\\mathbf b=\\mathbf i+2\\mathbf j$ 及 $\\mathbf c=7\\mathbf i-4\\mathbf j$，求常数 $m$ 和 $n$ 使得 $\\mathbf c=m\\mathbf a+n\\mathbf b$。",
+   "en": "Given vectors $\\mathbf a=3\\mathbf i-\\mathbf j$, $\\mathbf b=\\mathbf i+2\\mathbf j$ and $\\mathbf c=7\\mathbf i-4\\mathbf j$, find constants $m$ and $n$ such that $\\mathbf c=m\\mathbf a+n\\mathbf b$.",
+   "hint": "比较分量就把向量式变成二元一次方程组：两个分量两个方程，$m$、$n$ 一定解得出来（除非 $\\mathbf a$、$\\mathbf b$ 平行）。",
+   "hintEn": "Comparing components turns the vector equation into two linear equations in $m$ and $n$, which have a unique solution unless $\\mathbf a$ and $\\mathbf b$ are parallel.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "写成列向量：$\\begin{pmatrix}7\\\\-4\\end{pmatrix}=m\\begin{pmatrix}3\\\\-1\\end{pmatrix}+n\\begin{pmatrix}1\\\\2\\end{pmatrix}$。",
+     "textEn": "As columns: $\\begin{pmatrix}7\\\\-4\\end{pmatrix}=m\\begin{pmatrix}3\\\\-1\\end{pmatrix}+n\\begin{pmatrix}1\\\\2\\end{pmatrix}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "比较分量：$\\begin{cases}3m+n=7\\\\-m+2n=-4\\end{cases}$。",
+     "textEn": "Compare components: $\\begin{cases}3m+n=7\\\\-m+2n=-4\\end{cases}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "由第一式 $n=7-3m$，代入第二式：$-m+2(7-3m)=-4$，即 $-7m+14=-4$，得 $m=\\dfrac{18}{7}$。",
+     "textEn": "From the first equation $n=7-3m$; substituting into the second gives $-m+2(7-3m)=-4$, i.e. $-7m+14=-4$, so $m=\\dfrac{18}{7}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$n=7-3\\cdot\\dfrac{18}{7}=7-\\dfrac{54}{7}=-\\dfrac57$。",
+     "textEn": "$n=7-3\\cdot\\dfrac{18}{7}=7-\\dfrac{54}{7}=-\\dfrac57$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "用行列式一次读出：系数行列式 $D=3(2)-1(-1)=7$，$D_m=7(2)-1(-4)=18$，$D_n=3(-4)-7(-1)=-5$，故 $m=\\dfrac{18}{7}$、$n=-\\dfrac57$。回代验算：$\\dfrac{18}{7}(3,-1)-\\dfrac57(1,2)=\\left(\\dfrac{54-5}{7},\\dfrac{-18-10}{7}\\right)=(7,-4)$ ✓。",
+     "textEn": "Cramer's rule gives both at once: $D=3(2)-1(-1)=7$, $D_m=7(2)-1(-4)=18$, $D_n=3(-4)-7(-1)=-5$, hence $m=\\dfrac{18}{7}$, $n=-\\dfrac57$. Check: $\\dfrac{18}{7}(3,-1)-\\dfrac57(1,2)=\\left(\\dfrac{54-5}{7},\\dfrac{-18-10}{7}\\right)=(7,-4)$ ✓."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "系数是分数完全正常；只要回代能还原 $\\mathbf c$，答案就对。",
+     "textEn": "Fractional coefficients are normal here; the answer is right as long as substituting back returns $\\mathbf c$."
+    }
+   ]
+  },
+  {
+   "no": "4b",
+   "date": "2026-08-19",
+   "page": 5,
+   "file": "2026-08-19-p05-4.webp",
+   "files": [
+    "2026-08-19-p05-5.webp"
+   ],
+   "nq": "notes/q/ch25/2026-08-19-p05-4.webp",
+   "topicZh": "复习 · 两点向量的线性组合",
+   "topicEn": "Revision: linear combinations of two-point vectors",
+   "zh": "已知点 $A(1,2)$、$B(-3,4)$ 和 $C(5,-1)$，求向量 $2\\vec{AB}+3\\vec{BC}$。",
+   "en": "Given points $A(1,2)$, $B(-3,4)$ and $C(5,-1)$, find the vector $2\\vec{AB}+3\\vec{BC}$.",
+   "hint": "两点向量一律「终点减起点」；先把 $\\vec{AB}$、$\\vec{BC}$ 各自算成列向量，再乘系数相加。",
+   "hintEn": "Every two-point vector is end minus start: work out $\\vec{AB}$ and $\\vec{BC}$ as columns, then multiply and add.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\vec{AB}=B-A=(-3-1,\\;4-2)=(-4,2)$。",
+     "textEn": "$\\vec{AB}=B-A=(-3-1,\\;4-2)=(-4,2)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\vec{BC}=C-B=(5+3,\\;-1-4)=(8,-5)$。",
+     "textEn": "$\\vec{BC}=C-B=(5+3,\\;-1-4)=(8,-5)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$2\\vec{AB}+3\\vec{BC}=(-8,4)+(24,-15)=(16,-11)$。",
+     "textEn": "$2\\vec{AB}+3\\vec{BC}=(-8,4)+(24,-15)=(16,-11)$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "直接用位置向量展开，连边都不必逐条算：$2(B-A)+3(C-B)=-2A-B+3C$。代入三点得 $(-2+3+15,\\;-4-4-3)=(16,-11)$。三个点以上的线性组合，这条更省。",
+     "textEn": "Expand in position vectors and skip the individual sides: $2(B-A)+3(C-B)=-2A-B+3C$. Substituting the three points gives $(-2+3+15,\\;-4-4-3)=(16,-11)$. For three or more points this route is shorter."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把结果的末行 $-11$ 写到下一行，被切成另一片（p05-5），本卡两片合一；答案为 $16\\mathbf i-11\\mathbf j$。",
+     "textEn": "The teacher's last line $-11$ sits on a separate crop (p05-5); both crops are used for this card. The answer is $16\\mathbf i-11\\mathbf j$."
+    }
+   ]
+  },
+  {
+   "no": "5b",
+   "date": "2026-08-19",
+   "page": 6,
+   "file": "2026-08-19-p06-5.webp",
+   "nq": "notes/q/ch25/2026-08-19-p06-5.webp",
+   "topicZh": "复习 · 由和差向量反求两个向量",
+   "topicEn": "Revision: recovering two vectors from their sum and difference",
+   "zh": "已知 $2\\mathbf a+3\\mathbf b=\\begin{pmatrix}5\\\\-1\\end{pmatrix}$，$\\mathbf a-\\mathbf b=\\begin{pmatrix}2\\\\3\\end{pmatrix}$，求向量 $\\mathbf a$ 和 $\\mathbf b$。",
+   "en": "Given $2\\mathbf a+3\\mathbf b=\\begin{pmatrix}5\\\\-1\\end{pmatrix}$ and $\\mathbf a-\\mathbf b=\\begin{pmatrix}2\\\\3\\end{pmatrix}$, find the vectors $\\mathbf a$ and $\\mathbf b$.",
+   "hint": "两个方程、两个未知向量，就照二元一次方程组做：挑一个未知向量消掉，解出另一个再代回。",
+   "hintEn": "Two equations, two unknown vectors — treat it as a 2×2 system: eliminate one unknown vector, solve the other, substitute back.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "记 ① $2\\mathbf a+3\\mathbf b=(5,-1)$，② $\\mathbf a-\\mathbf b=(2,3)$。",
+     "textEn": "Label ① $2\\mathbf a+3\\mathbf b=(5,-1)$ and ② $\\mathbf a-\\mathbf b=(2,3)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "②$\\times3$：$3\\mathbf a-3\\mathbf b=(6,9)$。①$+$②$\\times3$ 消去 $\\mathbf b$：$5\\mathbf a=(11,8)$，即 $\\mathbf a=\\left(\\dfrac{11}{5},\\dfrac85\\right)$。",
+     "textEn": "②$\\times3$: $3\\mathbf a-3\\mathbf b=(6,9)$. Adding ① and ②$\\times3$ removes $\\mathbf b$: $5\\mathbf a=(11,8)$, so $\\mathbf a=\\left(\\dfrac{11}{5},\\dfrac85\\right)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代回 ②：$\\mathbf b=\\mathbf a-(2,3)=\\left(\\dfrac{11}{5}-2,\\;\\dfrac85-3\\right)=\\left(\\dfrac15,-\\dfrac75\\right)$。",
+     "textEn": "Back into ②: $\\mathbf b=\\mathbf a-(2,3)=\\left(\\dfrac{11}{5}-2,\\;\\dfrac85-3\\right)=\\left(\\dfrac15,-\\dfrac75\\right)$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "改消 $\\mathbf a$：①$-2\\times$② 得 $5\\mathbf b=(1,-7)$，直接 $\\mathbf b=\\left(\\dfrac15,-\\dfrac75\\right)$，再由 ② 得 $\\mathbf a=\\mathbf b+(2,3)=\\left(\\dfrac{11}{5},\\dfrac85\\right)$。先消系数小的那个未知向量，数字更好看。",
+     "textEn": "Eliminate $\\mathbf a$ instead: ①$-2\\times$② gives $5\\mathbf b=(1,-7)$, so $\\mathbf b=\\left(\\dfrac15,-\\dfrac75\\right)$, then ② gives $\\mathbf a=\\mathbf b+(2,3)=\\left(\\dfrac{11}{5},\\dfrac85\\right)$. Eliminating the smaller coefficient keeps the numbers nicer."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿中间式写得较挤（②$\\times3$ 那一行的分量上下、左右混排），核对后结论一致：$\\mathbf a=\\left(\\dfrac{11}{5},\\dfrac85\\right)$、$\\mathbf b=\\left(\\dfrac15,-\\dfrac75\\right)$。",
+     "textEn": "The teacher's middle line is cramped (the components of ②$\\times3$ are written loosely), but the result agrees: $\\mathbf a=\\left(\\dfrac{11}{5},\\dfrac85\\right)$, $\\mathbf b=\\left(\\dfrac15,-\\dfrac75\\right)$."
+    }
+   ]
+  },
+  {
+   "no": "6b",
+   "date": "2026-08-19",
+   "page": 6,
+   "file": "2026-08-19-p06-6.webp",
+   "nq": "notes/q/ch25/2026-08-19-p06-6.webp",
+   "topicZh": "复习 · 由边向量反求顶点坐标",
+   "topicEn": "Revision: vertex coordinates from side vectors",
+   "zh": "已知 $\\vec{AB}=4\\mathbf i+\\mathbf j$，$\\vec{BC}=-2\\mathbf i+5\\mathbf j$，点 $B$ 的坐标为 $(3,-2)$，求点 $A$ 和点 $C$ 的坐标，并求向量 $\\vec{AC}$。",
+   "en": "Given $\\vec{AB}=4\\mathbf i+\\mathbf j$ and $\\vec{BC}=-2\\mathbf i+5\\mathbf j$, and the coordinates of $B$ being $(3,-2)$, find the coordinates of $A$ and $C$, and the vector $\\vec{AC}$.",
+   "hint": "$\\vec{AB}=B-A$：已知 $B$ 就反解 $A$；$\\vec{BC}=C-B$：已知 $B$ 就正解 $C$。方向别弄反。",
+   "hintEn": "$\\vec{AB}=B-A$ gives $A$ by subtraction since $B$ is known; $\\vec{BC}=C-B$ gives $C$ by addition. Keep the direction straight.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\vec{AB}=(4,1)=B-A$，故 $A=B-(4,1)=(3-4,\\;-2-1)=(-1,-3)$。",
+     "textEn": "$\\vec{AB}=(4,1)=B-A$, so $A=B-(4,1)=(3-4,\\;-2-1)=(-1,-3)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\vec{BC}=(-2,5)=C-B$，故 $C=B+(-2,5)=(3-2,\\;-2+5)=(1,3)$。",
+     "textEn": "$\\vec{BC}=(-2,5)=C-B$, so $C=B+(-2,5)=(3-2,\\;-2+5)=(1,3)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$\\vec{AC}=C-A=(1+1,\\;3+3)=(2,6)$。",
+     "textEn": "$\\vec{AC}=C-A=(1+1,\\;3+3)=(2,6)$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "$\\vec{AC}=\\vec{AB}+\\vec{BC}=(4,1)+(-2,5)=(2,6)$，完全不碰坐标。题面点名要 $A$、$C$ 的坐标才先反求；若只问 $\\vec{AC}$，一步就完。",
+     "textEn": "$\\vec{AC}=\\vec{AB}+\\vec{BC}=(4,1)+(-2,5)=(2,6)$ without touching coordinates. The question names $A$ and $C$, so they must be found; if only $\\vec{AC}$ were asked, this would be one line."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "答案：$A(-1,-3)$、$C(1,3)$、$\\vec{AC}=2\\mathbf i+6\\mathbf j$，与原稿一致。",
+     "textEn": "Answers: $A(-1,-3)$, $C(1,3)$, $\\vec{AC}=2\\mathbf i+6\\mathbf j$, matching the teacher's work."
+    }
+   ]
+  },
+  {
+   "no": "7b",
+   "date": "2026-08-19",
+   "page": 6,
+   "file": "2026-08-19-p06-7.webp",
+   "nq": "notes/q/ch25/2026-08-19-p06-7.webp",
+   "topicZh": "复习 · 向量方程定分点坐标",
+   "topicEn": "Revision: a vector equation fixes a point",
+   "zh": "已知点 $A(1,-2)$、$B(3,1)$、$C(-2,4)$，若点 $P$ 满足 $2\\vec{AP}+3\\vec{BP}=\\vec{CP}$，求点 $P$ 的坐标。",
+   "en": "Given points $A(1,-2)$, $B(3,1)$ and $C(-2,4)$, and a point $P$ satisfying $2\\vec{AP}+3\\vec{BP}=\\vec{CP}$, find the coordinates of $P$.",
+   "hint": "把三个向量都写成「终点减起点」，未知量就只剩 $P$ 的 $x$、$y$；横纵分开各解一条一次方程。",
+   "hintEn": "Write all three vectors as end minus start, leaving only the coordinates of $P$ unknown; then solve the horizontal and vertical parts separately.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设 $P(x,y)$，则 $\\vec{AP}=(x-1,y+2)$、$\\vec{BP}=(x-3,y-1)$、$\\vec{CP}=(x+2,y-4)$。",
+     "textEn": "Let $P(x,y)$; then $\\vec{AP}=(x-1,y+2)$, $\\vec{BP}=(x-3,y-1)$, $\\vec{CP}=(x+2,y-4)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "横分量：$2(x-1)+3(x-3)=x+2$，即 $5x-11=x+2$，得 $x=\\dfrac{13}{4}$。",
+     "textEn": "Horizontal part: $2(x-1)+3(x-3)=x+2$, i.e. $5x-11=x+2$, so $x=\\dfrac{13}{4}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "纵分量：$2(y+2)+3(y-1)=y-4$，即 $5y+1=y-4$，得 $y=-\\dfrac54$。",
+     "textEn": "Vertical part: $2(y+2)+3(y-1)=y-4$, i.e. $5y+1=y-4$, so $y=-\\dfrac54$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "所以 $P\\left(\\dfrac{13}{4},-\\dfrac54\\right)$。",
+     "textEn": "Hence $P\\left(\\dfrac{13}{4},-\\dfrac54\\right)$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "整式整理更快：$2(P-A)+3(P-B)=P-C$，左边 $P$ 的系数是 $2+3=5$，右边那个 $P$ 移过来得 $4P=2A+3B-C$，故 $P=\\dfrac{2A+3B-C}{4}=\\left(\\dfrac{2+9+2}{4},\\dfrac{-4+3-4}{4}\\right)=\\left(\\dfrac{13}{4},-\\dfrac54\\right)$。不用逐分量列方程。",
+     "textEn": "Cleaner in one go: expanding $2(P-A)+3(P-B)=P-C$ gives $5P$ on the left, and moving the single $P$ from the right gives $4P=2A+3B-C$, hence $P=\\dfrac{2A+3B-C}{4}=\\left(\\dfrac{2+9+2}{4},\\dfrac{-4+3-4}{4}\\right)=\\left(\\dfrac{13}{4},-\\dfrac54\\right)$, with no component equations."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿逐分量写了两条一次方程，与本解同路；$P\\left(\\dfrac{13}{4},-\\dfrac54\\right)$。",
+     "textEn": "The teacher also split the equation into horizontal and vertical lines; $P\\left(\\dfrac{13}{4},-\\dfrac54\\right)$."
+    }
+   ]
+  },
+  {
+   "no": "8",
+   "date": "2026-08-19",
+   "page": 7,
+   "file": "2026-08-19-p07-8.webp",
+   "nq": "notes/q/ch25/2026-08-19-p07-8.webp",
+   "topicZh": "复习 · 平行条件定参数与模长比",
+   "topicEn": "Revision: parallelism gives the parameter and the ratio of magnitudes",
+   "zh": "若向量 $\\mathbf a=3\\mathbf i+m\\mathbf j$ 与 $\\mathbf b=(m+1)\\mathbf i+4\\mathbf j$ 平行，求 $m$ 的值，并求 $|\\mathbf a|:|\\mathbf b|$。",
+   "en": "If the vector $\\mathbf a=3\\mathbf i+m\\mathbf j$ is parallel to $\\mathbf b=(m+1)\\mathbf i+4\\mathbf j$, find the value of $m$ and the ratio $|\\mathbf a|:|\\mathbf b|$.",
+   "hint": "平行就是存在 $k$ 使 $\\mathbf a=k\\mathbf b$；两行分量给两个方程，消去 $k$ 只剩 $m$ 的二次方程。别忘了二次方程可能有两个根。",
+   "hintEn": "Parallel means some $k$ with $\\mathbf a=k\\mathbf b$; the two components give two equations, and eliminating $k$ leaves a quadratic in $m$. Expect two roots.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "平行：$(3,m)=k(m+1,4)$，即 $3=k(m+1)$、$m=4k$。",
+     "textEn": "Parallel: $(3,m)=k(m+1,4)$, i.e. $3=k(m+1)$ and $m=4k$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "消去 $k=\\dfrac m4$：$3=\\dfrac{m(m+1)}{4}$，即 $m^2+m-12=0$，$(m+4)(m-3)=0$，得 $m=-4$ 或 $m=3$。",
+     "textEn": "Eliminate $k=\\dfrac m4$: $3=\\dfrac{m(m+1)}{4}$, i.e. $m^2+m-12=0$, so $(m+4)(m-3)=0$ and $m=-4$ or $m=3$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$m=-4$：$\\mathbf a=(3,-4)$、$\\mathbf b=(-3,4)$，$|\\mathbf a|=|\\mathbf b|=5$，故 $|\\mathbf a|:|\\mathbf b|=1:1$。",
+     "textEn": "$m=-4$: $\\mathbf a=(3,-4)$, $\\mathbf b=(-3,4)$, $|\\mathbf a|=|\\mathbf b|=5$, so $|\\mathbf a|:|\\mathbf b|=1:1$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "$m=3$：$\\mathbf a=(3,3)$、$\\mathbf b=(4,4)$，$|\\mathbf a|=3\\sqrt2$、$|\\mathbf b|=4\\sqrt2$，故 $|\\mathbf a|:|\\mathbf b|=3:4$。",
+     "textEn": "$m=3$: $\\mathbf a=(3,3)$, $\\mathbf b=(4,4)$, $|\\mathbf a|=3\\sqrt2$, $|\\mathbf b|=4\\sqrt2$, so $|\\mathbf a|:|\\mathbf b|=3:4$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "平行等价于行列式为零：$3\\times4-m(m+1)=0$，一步就是 $m^2+m-12=0$，不必设 $k$。比值也能跳过开方：$\\mathbf a=k\\mathbf b$ 时 $|\\mathbf a|:|\\mathbf b|=|k|$，$m=-4$ 给 $k=-1$、$m=3$ 给 $k=\\dfrac34$，直接读出 $1:1$ 与 $3:4$。",
+     "textEn": "Parallelism is a zero determinant: $3\\times4-m(m+1)=0$, giving $m^2+m-12=0$ in one line, no $k$ needed. The ratio also skips the square roots: if $\\mathbf a=k\\mathbf b$ then $|\\mathbf a|:|\\mathbf b|=|k|$, so $m=-4$ gives $k=-1$ and $m=3$ gives $k=\\dfrac34$, i.e. $1:1$ and $3:4$ directly."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "两解都要保留，原稿分「when $m=-4$」「when $m=3$」两段算。$m=-4$ 时两向量反向，但模长比仍是 $1:1$——比值只看大小，不看方向。",
+     "textEn": "Both values must be kept; the teacher works them as two cases. When $m=-4$ the vectors point in opposite directions, yet the ratio of magnitudes is still $1:1$ — a ratio compares sizes, not directions."
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "date": "2026-08-19",
+   "page": 7,
+   "file": "2026-08-19-p07-9.webp",
+   "nq": "notes/q/ch25/2026-08-19-p07-9.webp",
+   "topicZh": "复习 · 与 j 平行定参数",
+   "topicEn": "Revision: parallel to $\\mathbf j$ fixes the parameter",
+   "zh": "已知向量 $\\mathbf a=2\\mathbf i-\\mathbf j$，$\\mathbf b=\\mathbf i+3\\mathbf j$，$\\mathbf c=m\\mathbf a+(2m-1)\\mathbf b$。若 $\\mathbf c$ 与 $\\mathbf j$ 平行，求 $m$ 的值。",
+   "en": "Given vectors $\\mathbf a=2\\mathbf i-\\mathbf j$, $\\mathbf b=\\mathbf i+3\\mathbf j$ and $\\mathbf c=m\\mathbf a+(2m-1)\\mathbf b$. If $\\mathbf c$ is parallel to $\\mathbf j$, find the value of $m$.",
+   "hint": "与 $\\mathbf j$ 平行的向量横分量必为 0：先把 $\\mathbf c$ 的横分量写成 $m$ 的式子，再令它等于 0。",
+   "hintEn": "A vector parallel to $\\mathbf j$ has zero horizontal component: write the horizontal component of $\\mathbf c$ in terms of $m$ and set it to zero.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\mathbf c=m(2,-1)+(2m-1)(1,3)=(2m+2m-1,\\;-m+6m-3)=(4m-1,\\,5m-3)$。",
+     "textEn": "$\\mathbf c=m(2,-1)+(2m-1)(1,3)=(2m+2m-1,\\;-m+6m-3)=(4m-1,\\,5m-3)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\mathbf c\\parallel\\mathbf j=(0,1)$，故横分量为 0：$4m-1=0$，$m=\\dfrac14$。",
+     "textEn": "$\\mathbf c\\parallel\\mathbf j=(0,1)$, so the horizontal component vanishes: $4m-1=0$, $m=\\dfrac14$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "此时 $\\mathbf c=\\left(0,-\\dfrac74\\right)=-\\dfrac74\\,\\mathbf j$。",
+     "textEn": "Then $\\mathbf c=\\left(0,-\\dfrac74\\right)=-\\dfrac74\\,\\mathbf j$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿另设 $\\mathbf c=k\\mathbf j$，比系数得 $\\begin{cases}4m-1=0\\\\5m-3=k\\end{cases}$，$m=\\dfrac14$、$k=-\\dfrac74$。$k$ 为负只说明 $\\mathbf c$ 与 $\\mathbf j$ 反向，平行不看方向，所以 $m$ 只有 $\\dfrac14$ 一个值。",
+     "textEn": "The teacher set $\\mathbf c=k\\mathbf j$ and compared components, getting $\\begin{cases}4m-1=0\\\\5m-3=k\\end{cases}$, so $m=\\dfrac14$ and $k=-\\dfrac74$. A negative $k$ only means $\\mathbf c$ points opposite to $\\mathbf j$; parallelism ignores direction, so $m=\\dfrac14$ is the only value."
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "date": "2026-08-19",
+   "page": 7,
+   "file": "2026-08-19-p07-10.webp",
+   "nq": "notes/q/ch25/2026-08-19-p07-10.webp",
+   "topicZh": "复习 · 由向量方程求模",
+   "topicEn": "Revision: magnitude from a vector equation",
+   "zh": "已知向量 $\\mathbf u=-\\mathbf i+4\\mathbf j$，$\\mathbf v=3\\mathbf i-\\mathbf j$，且 $3\\mathbf a-2\\mathbf u+\\mathbf v=\\mathbf 0$，求 $|\\mathbf a|$。",
+   "en": "Given vectors $\\mathbf u=-\\mathbf i+4\\mathbf j$, $\\mathbf v=3\\mathbf i-\\mathbf j$, and $3\\mathbf a-2\\mathbf u+\\mathbf v=\\mathbf 0$, find $|\\mathbf a|$.",
+   "hint": "先把 $\\mathbf a$ 单独解出来（这次未知的是向量，不是数），再取模；也可以先求 $2\\mathbf u-\\mathbf v$ 的模再除以 3。",
+   "hintEn": "Isolate $\\mathbf a$ first (the unknown here is a vector, not a number), then take the magnitude; alternatively find $|2\\mathbf u-\\mathbf v|$ and divide by 3.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$3\\mathbf a=2\\mathbf u-\\mathbf v=2(-1,4)-(3,-1)=(-2-3,\\;8+1)=(-5,9)$。",
+     "textEn": "$3\\mathbf a=2\\mathbf u-\\mathbf v=2(-1,4)-(3,-1)=(-2-3,\\;8+1)=(-5,9)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\mathbf a=\\left(-\\dfrac53,3\\right)$。",
+     "textEn": "$\\mathbf a=\\left(-\\dfrac53,3\\right)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$|\\mathbf a|=\\sqrt{\\dfrac{25}{9}+9}=\\sqrt{\\dfrac{106}{9}}=\\dfrac{\\sqrt{106}}{3}$。",
+     "textEn": "$|\\mathbf a|=\\sqrt{\\dfrac{25}{9}+9}=\\sqrt{\\dfrac{106}{9}}=\\dfrac{\\sqrt{106}}{3}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不必求 $\\mathbf a$ 的坐标：$|\\mathbf a|=\\dfrac{|2\\mathbf u-\\mathbf v|}{3}$，而 $|2\\mathbf u-\\mathbf v|=\\sqrt{(-5)^2+9^2}=\\sqrt{106}$，直接得 $\\dfrac{\\sqrt{106}}{3}$。分数分量在这里最容易算错，先开方再除 3 更稳。",
+     "textEn": "No coordinates needed: $|\\mathbf a|=\\dfrac{|2\\mathbf u-\\mathbf v|}{3}$ and $|2\\mathbf u-\\mathbf v|=\\sqrt{(-5)^2+9^2}=\\sqrt{106}$, so $|\\mathbf a|=\\dfrac{\\sqrt{106}}{3}$ at once. Fractional components are easy to mishandle, so taking the root before dividing by 3 is safer."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "$106=2\\times53$，根号不能化简；原稿写 $\\sqrt{\\dfrac{25}{9}+9}=\\dfrac{\\sqrt{106}}{3}$，与本解一致。",
+     "textEn": "$106=2\\times53$ does not simplify; the teacher also wrote $\\sqrt{\\dfrac{25}{9}+9}=\\dfrac{\\sqrt{106}}{3}$."
+    }
+   ]
+  },
+  {
+   "no": "11",
+   "date": "2026-08-19",
+   "page": 8,
+   "file": "2026-08-19-p08-11.webp",
+   "nq": "notes/q/ch25/2026-08-19-p08-11.webp",
+   "topicZh": "复习 · 单位向量与指定长度",
+   "topicEn": "Revision: unit vectors and a required length",
+   "zh": "已知向量 $\\mathbf a=4\\mathbf i-3\\mathbf j$。(a) 求与 $\\mathbf a$ 方向相同的单位向量；(b) 求与 $\\mathbf a$ 方向相同、长度等于 12 的向量；(c) 求与 $\\mathbf a$ 方向相反、长度等于 6 的向量。",
+   "en": "Given the vector $\\mathbf a=4\\mathbf i-3\\mathbf j$: (a) find the unit vector in the same direction as $\\mathbf a$; (b) find a vector in the same direction as $\\mathbf a$ with length 12; (c) find a vector in the opposite direction to $\\mathbf a$ with length 6.",
+   "hint": "先算 $|\\mathbf a|$，把 $\\mathbf a$ 压成单位向量；之后「同向加长」「反向缩短」都只是乘一个数：系数定长度与方向。",
+   "hintEn": "Compute $|\\mathbf a|$ and shrink $\\mathbf a$ to a unit vector; scaling up in the same direction or down in the opposite direction is then just multiplying by a number.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$|\\mathbf a|=\\sqrt{4^2+(-3)^2}=5$。",
+     "textEn": "$|\\mathbf a|=\\sqrt{4^2+(-3)^2}=5$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "(a) $\\dfrac{\\mathbf a}{|\\mathbf a|}=\\dfrac15(4\\mathbf i-3\\mathbf j)=\\dfrac45\\mathbf i-\\dfrac35\\mathbf j$。",
+     "textEn": "(a) $\\dfrac{\\mathbf a}{|\\mathbf a|}=\\dfrac15(4\\mathbf i-3\\mathbf j)=\\dfrac45\\mathbf i-\\dfrac35\\mathbf j$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "(b) $12\\cdot\\dfrac15(4\\mathbf i-3\\mathbf j)=\\dfrac{48}{5}\\mathbf i-\\dfrac{36}{5}\\mathbf j$。",
+     "textEn": "(b) $12\\cdot\\dfrac15(4\\mathbf i-3\\mathbf j)=\\dfrac{48}{5}\\mathbf i-\\dfrac{36}{5}\\mathbf j$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "(c) $-6\\cdot\\dfrac15(4\\mathbf i-3\\mathbf j)=-\\dfrac{24}{5}\\mathbf i+\\dfrac{18}{5}\\mathbf j$。",
+     "textEn": "(c) $-6\\cdot\\dfrac15(4\\mathbf i-3\\mathbf j)=-\\dfrac{24}{5}\\mathbf i+\\dfrac{18}{5}\\mathbf j$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "三小问其实互为倍数：(c) 的长度是 (b) 的一半、方向相反，所以 (c) $=-\\dfrac12$(b) $=-\\dfrac12\\left(\\dfrac{48}{5},-\\dfrac{36}{5}\\right)=\\left(-\\dfrac{24}{5},\\dfrac{18}{5}\\right)$。只算一次乘数，其余按比例缩。",
+     "textEn": "The three parts are multiples of one another: (c) is half as long as (b) and reversed, so (c) $=-\\dfrac12$(b) $=-\\dfrac12\\left(\\dfrac{48}{5},-\\dfrac{36}{5}\\right)=\\left(-\\dfrac{24}{5},\\dfrac{18}{5}\\right)$. Multiply once and scale the rest by ratios."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "三小问都是 $\\mathbf a$ 的倍数：系数正负定方向，系数的绝对值定长度。(b)(c) 的系数是分数，留分数比化小数准确。",
+     "textEn": "All three are multiples of $\\mathbf a$: the sign of the multiplier sets the direction and its size sets the length. Keep the fractional multipliers in (b) and (c) rather than decimals."
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "date": "2026-08-19",
+   "page": 8,
+   "file": "2026-08-19-p08-12.webp",
+   "nq": "notes/q/ch25/2026-08-19-p08-12.webp",
+   "topicZh": "复习 · 取指定方向与模长的向量",
+   "topicEn": "Revision: a vector of given direction and magnitude",
+   "zh": "已知点 $A(1,2)$、$B(4,6)$，求一个向量，其方向与 $\\vec{AB}$ 相同，且模长为 10。",
+   "en": "Given points $A(1,2)$ and $B(4,6)$, find a vector that has the same direction as $\\vec{AB}$ and magnitude 10.",
+   "hint": "先求 $\\vec{AB}$ 与 $|\\vec{AB}|$，把它压成单位向量再放大到 10；也可先看目标长度是原长的几倍。",
+   "hintEn": "Find $\\vec{AB}$ and $|\\vec{AB}|$, shrink to a unit vector and scale to 10 — or first check how many times the target length exceeds the original.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\vec{AB}=(4-1,\\;6-2)=(3,4)$，$|\\vec{AB}|=\\sqrt{9+16}=5$。",
+     "textEn": "$\\vec{AB}=(4-1,\\;6-2)=(3,4)$, $|\\vec{AB}|=\\sqrt{9+16}=5$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "单位向量 $\\dfrac15(3\\mathbf i+4\\mathbf j)$。",
+     "textEn": "Unit vector $\\dfrac15(3\\mathbf i+4\\mathbf j)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "$10\\cdot\\dfrac15(3\\mathbf i+4\\mathbf j)=6\\mathbf i+8\\mathbf j$。",
+     "textEn": "$10\\cdot\\dfrac15(3\\mathbf i+4\\mathbf j)=6\\mathbf i+8\\mathbf j$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "看清倍率就省一步：$10=2\\times5=2|\\vec{AB}|$，所以所求就是 $2\\vec{AB}=(6,8)$，单位向量根本不用求。这类题先比「目标长度 $\\div$ 原长」，是整数就直接乘。",
+     "textEn": "Spotting the multiplier saves a step: $10=2\\times5=2|\\vec{AB}|$, so the answer is simply $2\\vec{AB}=(6,8)$ — no unit vector needed. Always compare target length $\\div$ original length first; if it is a whole number, just multiply."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "方向相同且模长 10 的向量唯一，即 $6\\mathbf i+8\\mathbf j$；若题目改成「方向相反」，答案就是 $-6\\mathbf i-8\\mathbf j$。",
+     "textEn": "With the same direction and magnitude 10 the vector is unique: $6\\mathbf i+8\\mathbf j$. If the direction were reversed the answer would be $-6\\mathbf i-8\\mathbf j$."
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "date": "2026-08-19",
+   "page": 8,
+   "file": "2026-08-19-p08-13.webp",
+   "nq": "notes/q/ch25/2026-08-19-p08-13.webp",
+   "topicZh": "复习 · 平行四边形定参数",
+   "topicEn": "Revision: a parallelogram fixes the parameters",
+   "zh": "已知平行四边形 $PQRS$ 的顶点为 $P(2,h)$、$Q(5,1)$、$R(3,4)$、$S(k,6)$，求 $h$ 和 $k$ 的值。",
+   "en": "Given the vertices $P(2,h)$, $Q(5,1)$, $R(3,4)$, $S(k,6)$ of the parallelogram $PQRS$, find the values of $h$ and $k$.",
+   "hint": "平行四边形对边平行且相等，取一组对边写成「向量相等」；也可以用对角线互相平分。先把顶点顺序 $P\\to Q\\to R\\to S$ 画出来再挑边。",
+   "hintEn": "Opposite sides of a parallelogram are equal and parallel: write one pair as equal vectors; or use the fact that the diagonals bisect each other. Sketch the order $P\\to Q\\to R\\to S$ before choosing sides.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "顶点按 $P\\to Q\\to R\\to S$ 排，一组对边是 $PQ$ 与 $SR$：$\\vec{PQ}=Q-P=(3,\\;1-h)$，$\\vec{SR}=R-S=(3-k,\\;-2)$。",
+     "textEn": "Going round $P\\to Q\\to R\\to S$, one pair of opposite sides is $PQ$ and $SR$: $\\vec{PQ}=Q-P=(3,\\;1-h)$ and $\\vec{SR}=R-S=(3-k,\\;-2)$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "两向量相等：横 $3=3-k$ 得 $k=0$；纵 $1-h=-2$ 得 $h=3$。",
+     "textEn": "Equal vectors: horizontally $3=3-k$ so $k=0$; vertically $1-h=-2$ so $h=3$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代回检验：$P(2,3)$、$Q(5,1)$、$R(3,4)$、$S(0,6)$，则 $\\vec{QR}=R-Q=(-2,3)$、$\\vec{PS}=S-P=(-2,3)$，另一组对边也平行且相等 ✓。",
+     "textEn": "Check: with $P(2,3)$, $Q(5,1)$, $R(3,4)$, $S(0,6)$ we get $\\vec{QR}=R-Q=(-2,3)$ and $\\vec{PS}=S-P=(-2,3)$, so the other pair matches too ✓."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "用「对角线互相平分」：$PR$ 与 $QS$ 的中点相同，$\\left(\\dfrac{2+3}{2},\\dfrac{h+4}{2}\\right)=\\left(\\dfrac{5+k}{2},\\dfrac72\\right)$，比较得 $5=5+k$、$h+4=7$，同样 $k=0$、$h=3$。这条不用挑对边，顶点顺序记错也能算。",
+     "textEn": "Use the bisecting diagonals: $PR$ and $QS$ share a midpoint, $\\left(\\dfrac{2+3}{2},\\dfrac{h+4}{2}\\right)=\\left(\\dfrac{5+k}{2},\\dfrac72\\right)$, so $5=5+k$ and $h+4=7$, again $k=0$ and $h=3$. This route needs no choice of sides, so a shaky vertex order still works."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "老师原稿把 $\\vec{SR}$ 写成 $\\begin{pmatrix}3-6\\\\4-k\\end{pmatrix}$，横纵分量错位（纵位应是 $4-6$、横位应是 $3-k$），于是配出 $1-h=-3$ 与 $5-2=4-k$，解成 $h=4$、$k=1$——**这两值代回不成平行四边形**，正确答案是 $h=3$、$k=0$。",
+     "textEn": "The teacher's script wrote $\\vec{SR}$ as $\\begin{pmatrix}3-6\\\\4-k\\end{pmatrix}$, with the horizontal and vertical entries swapped (the vertical entry should be $4-6$ and the horizontal one $3-k$). That produced $1-h=-3$ and $5-2=4-k$, hence $h=4$, $k=1$ — **these values do not form a parallelogram**. The correct values are $h=3$, $k=0$."
+    }
+   ]
+  },
   {
    "no": "17",
    "date": "2026-08-26",
