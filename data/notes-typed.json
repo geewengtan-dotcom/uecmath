@@ -54256,5 +54256,1461 @@
     }
    ]
   }
+ ],
+ "28": [
+  {
+   "no": "1",
+   "date": "2026-10-28",
+   "page": 1,
+   "file": "2026-10-28-p01-1.webp",
+   "nq": "notes/q/ch28/2026-10-28-p01-1.webp",
+   "topicZh": "隐函数求导·一般步骤",
+   "topicEn": "Implicit differentiation: the general steps",
+   "zh": "已知方程 $x^{2}-xy+y^{2}=7$，求 $\\dfrac{dy}{dx}$。",
+   "en": "Given the equation $x^{2}-xy+y^{2}=7$, find $\\dfrac{dy}{dx}$.",
+   "hint": "把 $y$ 看成 $x$ 的函数，两边同时对 $x$ 求导：$xy$ 用乘积法则，$y^{2}$ 用链式法则，每求一次 $y$ 就多乘一个 $\\dfrac{dy}{dx}$。",
+   "hintEn": "Treat $y$ as a function of $x$ and differentiate both sides with respect to $x$: use the product rule on $xy$ and the chain rule on $y^{2}$ — every derivative of $y$ brings out an extra factor $\\dfrac{dy}{dx}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "逐项求导：$(x^{2})'=2x$，$(xy)'=y+x\\dfrac{dy}{dx}$，$(y^{2})'=2y\\dfrac{dy}{dx}$，常数 $7$ 的导数为 $0$。",
+     "textEn": "Differentiate term by term: $(x^{2})'=2x$, $(xy)'=y+x\\dfrac{dy}{dx}$, $(y^{2})'=2y\\dfrac{dy}{dx}$, and the constant $7$ has derivative $0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "代回原式：$2x-\\left(y+x\\dfrac{dy}{dx}\\right)+2y\\dfrac{dy}{dx}=0$。",
+     "textEn": "Substitute back: $2x-\\left(y+x\\dfrac{dy}{dx}\\right)+2y\\dfrac{dy}{dx}=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "把含 $\\dfrac{dy}{dx}$ 的项归并：$\\dfrac{dy}{dx}(2y-x)=y-2x$。",
+     "textEn": "Collect the terms containing $\\dfrac{dy}{dx}$: $\\dfrac{dy}{dx}(2y-x)=y-2x$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故 $\\dfrac{dy}{dx}=\\dfrac{y-2x}{2y-x}$（$2y\\ne x$ 处）。",
+     "textEn": "Hence $\\dfrac{dy}{dx}=\\dfrac{y-2x}{2y-x}$ wherever $2y\\ne x$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "原方程关于 $x,y$ 对称（把 $x,y$ 互换方程不变），所以 $\\dfrac{dx}{dy}$ 就是把结果里的 $x,y$ 互换：$\\dfrac{dx}{dy}=\\dfrac{x-2y}{2x-y}$。两者相乘应等于 $1$，可作为自检。",
+     "textEn": "The equation is symmetric in $x$ and $y$ (swapping them changes nothing), so $\\dfrac{dx}{dy}$ is the same formula with $x,y$ exchanged: $\\dfrac{dx}{dy}=\\dfrac{x-2y}{2x-y}$. Their product must be $1$, which gives a quick self-check."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿右上角把 $y$ 简写成 $y=y(x)$ 的样子并标了 $u$、$v$，是在提醒「$y$ 随 $x$ 变」，这一步是本题的关键；老师另起一行写的 $x^{2}+xy-2xy+y^{2}=3$ 是草稿，与本题的 $7$ 无关，未采用。",
+     "textEn": "The teacher's shorthand $y=y(x)$ with the marks $u$, $v$ on the right of the page is a reminder that $y$ depends on $x$ — that is the point of the question. The line $x^{2}+xy-2xy+y^{2}=3$ is scratch work and does not belong to this equation, so it is not used here."
+    }
+   ]
+  },
+  {
+   "no": "2",
+   "date": "2026-10-28",
+   "page": 1,
+   "file": "2026-10-28-p01-2.webp",
+   "nq": "notes/q/ch28/2026-10-28-p01-2.webp",
+   "topicZh": "隐函数求导·乘积法则",
+   "topicEn": "Implicit differentiation with the product rule",
+   "zh": "已知方程 $x^{2}y+xy^{2}=6$，求 $\\dfrac{dy}{dx}$。",
+   "en": "Given the equation $x^{2}y+xy^{2}=6$, find $\\dfrac{dy}{dx}$.",
+   "hint": "两项都是 $x$ 与 $y$ 的乘积，各用一次乘积法则；提出 $\\dfrac{dy}{dx}$ 后即可解出。",
+   "hintEn": "Both terms are products of $x$ and $y$, so apply the product rule to each; then factor out $\\dfrac{dy}{dx}$ and solve.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "第一项：$(x^{2}y)'=2xy+x^{2}\\dfrac{dy}{dx}$；第二项：$(xy^{2})'=y^{2}+x\\cdot2y\\dfrac{dy}{dx}$。",
+     "textEn": "First term: $(x^{2}y)'=2xy+x^{2}\\dfrac{dy}{dx}$; second term: $(xy^{2})'=y^{2}+x\\cdot2y\\dfrac{dy}{dx}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "相加等于 $0$：$2xy+x^{2}\\dfrac{dy}{dx}+y^{2}+2xy\\dfrac{dy}{dx}=0$。",
+     "textEn": "Adding gives $0$: $2xy+x^{2}\\dfrac{dy}{dx}+y^{2}+2xy\\dfrac{dy}{dx}=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "提取 $\\dfrac{dy}{dx}$：$\\dfrac{dy}{dx}(x^{2}+2xy)=-(2xy+y^{2})$。",
+     "textEn": "Factor out $\\dfrac{dy}{dx}$: $\\dfrac{dy}{dx}(x^{2}+2xy)=-(2xy+y^{2})$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故 $\\dfrac{dy}{dx}=-\\dfrac{2xy+y^{2}}{x^{2}+2xy}=-\\dfrac{y(2x+y)}{x(x+2y)}$。",
+     "textEn": "Thus $\\dfrac{dy}{dx}=-\\dfrac{2xy+y^{2}}{x^{2}+2xy}=-\\dfrac{y(2x+y)}{x(x+2y)}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "左边是 $xy(x+y)$。令 $s=x+y$、$p=xy$，则 $sp=6$，两边求导得 $s'p+sp'=0$，即 $(1+y')p+(x+y)(y+xy')=0$。展开：$p+py'+sy+sxy'=0$，所以 $y'=-\\dfrac{p+sy}{p+sx}=-\\dfrac{xy+y(x+y)}{xy+x(x+y)}=-\\dfrac{2xy+y^{2}}{x^{2}+2xy}$，与上面一致。",
+     "textEn": "The left side is $xy(x+y)$. Put $s=x+y$ and $p=xy$, so $sp=6$; differentiating gives $s'p+sp'=0$, that is $(1+y')p+(x+y)(y+xy')=0$. Expanding, $p+py'+sy+sxy'=0$, hence $y'=-\\dfrac{p+sy}{p+sx}=-\\dfrac{xy+y(x+y)}{xy+x(x+y)}=-\\dfrac{2xy+y^{2}}{x^{2}+2xy}$, as before."
+    }
+   ]
+  },
+  {
+   "no": "3",
+   "date": "2026-10-28",
+   "page": 1,
+   "file": "2026-10-28-p01-3.webp",
+   "nq": "notes/q/ch28/2026-10-28-p01-3.webp",
+   "topicZh": "隐函数求导·根式",
+   "topicEn": "Implicit differentiation with square roots",
+   "zh": "已知方程 $\\sqrt{x}+\\sqrt{y}=5$，求 $\\dfrac{dy}{dx}$。",
+   "en": "Given the equation $\\sqrt{x}+\\sqrt{y}=5$, find $\\dfrac{dy}{dx}$.",
+   "hint": "先把根式写成 $x^{\\frac12}$、$y^{\\frac12}$，再按幂函数求导。",
+   "hintEn": "Rewrite the roots as $x^{\\frac12}$ and $y^{\\frac12}$ and then use the power rule.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "改写：$x^{\\frac12}+y^{\\frac12}=5$。",
+     "textEn": "Rewrite: $x^{\\frac12}+y^{\\frac12}=5$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "求导：$\\dfrac12x^{-\\frac12}+\\dfrac12y^{-\\frac12}\\dfrac{dy}{dx}=0$。",
+     "textEn": "Differentiate: $\\dfrac12x^{-\\frac12}+\\dfrac12y^{-\\frac12}\\dfrac{dy}{dx}=0$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "移项：$\\dfrac{1}{\\sqrt{y}}\\dfrac{dy}{dx}=-\\dfrac{1}{\\sqrt{x}}$。",
+     "textEn": "Rearrange: $\\dfrac{1}{\\sqrt{y}}\\dfrac{dy}{dx}=-\\dfrac{1}{\\sqrt{x}}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故 $\\dfrac{dy}{dx}=-\\dfrac{\\sqrt{y}}{\\sqrt{x}}=-\\sqrt{\\dfrac{y}{x}}$。",
+     "textEn": "Hence $\\dfrac{dy}{dx}=-\\dfrac{\\sqrt{y}}{\\sqrt{x}}=-\\sqrt{\\dfrac{y}{x}}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "把 $y$ 解出来：$\\sqrt{y}=5-\\sqrt{x}$，$y=(5-\\sqrt{x})^{2}$。于是 $\\dfrac{dy}{dx}=2(5-\\sqrt{x})\\cdot\\left(-\\dfrac{1}{2\\sqrt{x}}\\right)=-\\dfrac{5-\\sqrt{x}}{\\sqrt{x}}=-\\dfrac{\\sqrt{y}}{\\sqrt{x}}$，结果相同，而且不必用隐函数技巧。",
+     "textEn": "Solve for $y$: $\\sqrt{y}=5-\\sqrt{x}$, so $y=(5-\\sqrt{x})^{2}$. Then $\\dfrac{dy}{dx}=2(5-\\sqrt{x})\\cdot\\left(-\\dfrac{1}{2\\sqrt{x}}\\right)=-\\dfrac{5-\\sqrt{x}}{\\sqrt{x}}=-\\dfrac{\\sqrt{y}}{\\sqrt{x}}$ — same answer, without any implicit-differentiation machinery."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿把第一步的 $-\\frac12$ 上标写得比较小，容易误看成 $\\frac12$；注意 $x^{-\\frac12}$ 是分母带根号，不是分子带根号。",
+     "textEn": "The exponent $-\\frac12$ in the teacher's first line is written small and is easy to misread as $+\\frac12$; note that $x^{-\\frac12}$ puts the root in the denominator, not the numerator."
+    }
+   ]
+  },
+  {
+   "no": "4",
+   "date": "2026-10-28",
+   "page": 2,
+   "file": "2026-10-28-p02-4.webp",
+   "nq": "notes/q/ch28/2026-10-28-p02-4.webp",
+   "topicZh": "隐函数求导·分式（两边同乘）",
+   "topicEn": "Implicit differentiation of a quotient by clearing denominators",
+   "zh": "已知方程 $\\dfrac{x}{y}+\\dfrac{y}{x}=10$，求 $\\dfrac{dy}{dx}$。",
+   "en": "Given the equation $\\dfrac{x}{y}+\\dfrac{y}{x}=10$, find $\\dfrac{dy}{dx}$.",
+   "hint": "直接对分式用商法则会很啰嗦；两边先同乘 $xy$ 把分式清掉，再求导。",
+   "hintEn": "Applying the quotient rule to the fractions straight away is messy; multiply both sides by $xy$ first to clear the fractions, then differentiate.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "两边同乘 $xy$：$x^{2}+y^{2}=10xy$。",
+     "textEn": "Multiply both sides by $xy$: $x^{2}+y^{2}=10xy$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "两边对 $x$ 求导：$2x+2y\\dfrac{dy}{dx}=10\\left(y+x\\dfrac{dy}{dx}\\right)$。",
+     "textEn": "Differentiate both sides with respect to $x$: $2x+2y\\dfrac{dy}{dx}=10\\left(y+x\\dfrac{dy}{dx}\\right)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "整理：$\\dfrac{dy}{dx}(2y-10x)=10y-2x$。",
+     "textEn": "Collect: $\\dfrac{dy}{dx}(2y-10x)=10y-2x$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故 $\\dfrac{dy}{dx}=\\dfrac{10y-2x}{2y-10x}=\\dfrac{5y-x}{y-5x}$。",
+     "textEn": "Hence $\\dfrac{dy}{dx}=\\dfrac{10y-2x}{2y-10x}=\\dfrac{5y-x}{y-5x}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不乘 $xy$、直接对两个分式用商法则也做得出：$\\dfrac{y-xy'}{y^{2}}+\\dfrac{xy'-y}{x^{2}}=0$。两边乘 $x^{2}y^{2}$ 得 $x^{2}(y-xy')+y^{2}(xy'-y)=0$，即 $x^{2}y-y^{3}+y'(xy^{2}-x^{3})=0$，所以 $y'=\\dfrac{y^{3}-x^{2}y}{xy^{2}-x^{3}}=\\dfrac{y(y^{2}-x^{2})}{x(y^{2}-x^{2})}=\\dfrac{y}{x}$。再由 $x^{2}+y^{2}=10xy$ 知 $\\dfrac{y}{x}$ 满足 $k^{2}-10k+1=0$，与 $\\dfrac{5y-x}{y-5x}$ 是同一个值（令 $k=\\frac yx$，$\\frac{5k-1}{k-5}=k\\iff k^{2}-10k+1=0$）。",
+     "textEn": "Without clearing denominators, the quotient rule also works: $\\dfrac{y-xy'}{y^{2}}+\\dfrac{xy'-y}{x^{2}}=0$. Multiplying by $x^{2}y^{2}$ gives $x^{2}(y-xy')+y^{2}(xy'-y)=0$, i.e. $x^{2}y-y^{3}+y'(xy^{2}-x^{3})=0$, so $y'=\\dfrac{y^{3}-x^{2}y}{xy^{2}-x^{3}}=\\dfrac{y(y^{2}-x^{2})}{x(y^{2}-x^{2})}=\\dfrac{y}{x}$. From $x^{2}+y^{2}=10xy$ the ratio $k=\\frac yx$ satisfies $k^{2}-10k+1=0$, and $\\frac{5k-1}{k-5}=k$ is the same condition, so both forms agree."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿左侧先试了商法则，把 $\\left(\\dfrac{x}{y}\\right)'$ 写成 $\\dfrac{(1)y-x(1)y'}{y^{2}}$、把 $\\left(\\dfrac{y}{x}\\right)'$ 写成 $\\dfrac{y'x-y}{x^{2}}$，符号没理清就卡住了，随后改走「两边同乘 $xy$」。商法则这条路的完整推导见上面的「另解」，两条路结果相同。",
+     "textEn": "On the left the teacher first tried the quotient rule, writing $\\left(\\dfrac{x}{y}\\right)'=\\dfrac{(1)y-x(1)y'}{y^{2}}$ and $\\left(\\dfrac{y}{x}\\right)'=\\dfrac{y'x-y}{x^{2}}$, then got stuck on the signs and switched to multiplying by $xy$. The quotient-rule route is finished in Another way above, and both routes agree."
+    }
+   ]
+  },
+  {
+   "no": "5",
+   "date": "2026-10-28",
+   "page": 2,
+   "file": "2026-10-28-p02-5.webp",
+   "nq": "notes/q/ch28/2026-10-28-p02-5.webp",
+   "topicZh": "隐函数求导·根式与乘积",
+   "topicEn": "Implicit differentiation with mixed radicals",
+   "zh": "已知方程 $x\\sqrt{y}+y\\sqrt{x}=12$，求 $\\dfrac{dy}{dx}$。",
+   "en": "Given the equation $x\\sqrt{y}+y\\sqrt{x}=12$, find $\\dfrac{dy}{dx}$.",
+   "hint": "两项都要用乘积法则，$\\sqrt{y}$ 求导时还要再乘 $\\dfrac{dy}{dx}$；整理后把分子分母同乘 $2\\sqrt{xy}$ 化简。",
+   "hintEn": "Both terms need the product rule, and differentiating $\\sqrt{y}$ brings an extra $\\dfrac{dy}{dx}$; when simplifying, multiply numerator and denominator by $2\\sqrt{xy}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "求导：$\\sqrt{y}+x\\cdot\\dfrac{1}{2\\sqrt{y}}\\dfrac{dy}{dx}+\\sqrt{x}+y\\cdot\\dfrac{1}{2\\sqrt{x}}=0$。",
+     "textEn": "Differentiate: $\\sqrt{y}+x\\cdot\\dfrac{1}{2\\sqrt{y}}\\dfrac{dy}{dx}+\\sqrt{x}+y\\cdot\\dfrac{1}{2\\sqrt{x}}=0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "归并：$\\dfrac{dy}{dx}\\left(\\dfrac{x}{2\\sqrt{y}}+\\sqrt{x}\\right)=-\\sqrt{y}-\\dfrac{y}{2\\sqrt{x}}$。",
+     "textEn": "Collect: $\\dfrac{dy}{dx}\\left(\\dfrac{x}{2\\sqrt{y}}+\\sqrt{x}\\right)=-\\sqrt{y}-\\dfrac{y}{2\\sqrt{x}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "分子分母同乘 $2\\sqrt{xy}$：$\\dfrac{dy}{dx}=-\\dfrac{y(\\sqrt{y}+2\\sqrt{x})}{x(\\sqrt{x}+2\\sqrt{y})}$。",
+     "textEn": "Multiply numerator and denominator by $2\\sqrt{xy}$: $\\dfrac{dy}{dx}=-\\dfrac{y(\\sqrt{y}+2\\sqrt{x})}{x(\\sqrt{x}+2\\sqrt{y})}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "方程对 $x,y$ 互换不变（$x\\sqrt y+y\\sqrt x$ 变成 $y\\sqrt x+x\\sqrt y$，形式相同），所以换一个角度求 $\\dfrac{dx}{dy}$ 只需把上式里的 $x,y$ 对调：$\\dfrac{dx}{dy}=-\\dfrac{x(\\sqrt{x}+2\\sqrt{y})}{y(\\sqrt{y}+2\\sqrt{x})}$，正好是 $\\dfrac{dy}{dx}$ 的倒数，可用来自检符号有没有抄反。",
+     "textEn": "The equation is unchanged when $x$ and $y$ are swapped ($x\\sqrt y+y\\sqrt x$ becomes $y\\sqrt x+x\\sqrt y$, the same expression), so $\\dfrac{dx}{dy}$ is the formula above with $x,y$ exchanged: $\\dfrac{dx}{dy}=-\\dfrac{x(\\sqrt{x}+2\\sqrt{y})}{y(\\sqrt{y}+2\\sqrt{x})}$, which is exactly the reciprocal of $\\dfrac{dy}{dx}$ and is a quick check on the signs."
+    }
+   ]
+  },
+  {
+   "no": "6",
+   "date": "2026-10-28",
+   "page": 2,
+   "file": "2026-10-28-p02-6.webp",
+   "nq": "notes/q/ch28/2026-10-28-p02-6.webp",
+   "topicZh": "隐函数求导·立方展开",
+   "topicEn": "Implicit differentiation of a cube",
+   "zh": "已知方程 $(x+y)^{3}=x^{3}+y^{3}$，求 $\\dfrac{dy}{dx}$。",
+   "en": "Given the equation $(x+y)^{3}=x^{3}+y^{3}$, find $\\dfrac{dy}{dx}$.",
+   "hint": "先想一件事：展开左边之后，消掉 $x^{3}$、$y^{3}$，剩下的式子能不能直接告诉你 $x$ 与 $y$ 的关系？",
+   "hintEn": "Think first: after expanding the left side and cancelling $x^{3}$ and $y^{3}$, does the remaining equation tell you the relation between $x$ and $y$ outright?",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "直接求导（原稿写的「直接做」）：$3(x+y)^{2}\\left(1+\\dfrac{dy}{dx}\\right)=3x^{2}+3y^{2}\\dfrac{dy}{dx}$。",
+     "textEn": "Differentiate directly (the teacher's 「直接做」): $3(x+y)^{2}\\left(1+\\dfrac{dy}{dx}\\right)=3x^{2}+3y^{2}\\dfrac{dy}{dx}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "除以 $3$ 并展开左边：$x^{2}+2xy+y^{2}+\\dfrac{dy}{dx}(x^{2}+2xy+y^{2})=x^{2}+y^{2}\\dfrac{dy}{dx}$。",
+     "textEn": "Divide by $3$ and expand: $x^{2}+2xy+y^{2}+\\dfrac{dy}{dx}(x^{2}+2xy+y^{2})=x^{2}+y^{2}\\dfrac{dy}{dx}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "两边消去 $x^{2}$，把含 $\\dfrac{dy}{dx}$ 的项归并：$2xy+y^{2}+\\dfrac{dy}{dx}(x^{2}+2xy)=0$，得 $\\dfrac{dy}{dx}=-\\dfrac{2xy+y^{2}}{x^{2}+2xy}$。",
+     "textEn": "Cancel $x^{2}$ and collect the $\\dfrac{dy}{dx}$ terms: $2xy+y^{2}+\\dfrac{dy}{dx}(x^{2}+2xy)=0$, so $\\dfrac{dy}{dx}=-\\dfrac{2xy+y^{2}}{x^{2}+2xy}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "再看曲线本身：$(x+y)^{3}=x^{3}+3x^{2}y+3xy^{2}+y^{3}$，与原式比较得 $3xy(x+y)=0$。在 $xy\\ne0$ 的曲线点上必有 $y=-x$，代入上式得 $\\dfrac{dy}{dx}=-\\dfrac{-2x^{2}+x^{2}}{x^{2}-2x^{2}}=-1$。",
+     "textEn": "Now look at the curve itself: $(x+y)^{3}=x^{3}+3x^{2}y+3xy^{2}+y^{3}$, so comparing with the given equation gives $3xy(x+y)=0$. At any point of the curve with $xy\\ne0$ we must have $y=-x$, and substituting gives $\\dfrac{dy}{dx}=-\\dfrac{-2x^{2}+x^{2}}{x^{2}-2x^{2}}=-1$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "完全不走求导：展开比较直接得到 $xy(x+y)=0$，去掉 $x=0$、$y=0$ 两条退化情形，曲线就是直线 $y=-x$，切线斜率处处为 $-1$。这比隐函数求导快得多，也说明了为什么一般式里那个分式最后会化简成常数。",
+     "textEn": "No differentiation at all: expanding and comparing gives $xy(x+y)=0$; apart from the degenerate lines $x=0$ and $y=0$, the curve is just the straight line $y=-x$, whose slope is $-1$ everywhere. This is much faster than implicit differentiation and explains why the general fraction collapses to a constant on the curve."
+    }
+   ]
+  },
+  {
+   "no": "7",
+   "date": "2026-10-28",
+   "page": 2,
+   "file": "2026-10-28-p02-7.webp",
+   "nq": "notes/q/ch28/2026-10-28-p02-7.webp",
+   "topicZh": "隐函数求导·分式（同乘）",
+   "topicEn": "Implicit differentiation by clearing denominators",
+   "zh": "已知方程 $\\dfrac{x^{2}}{y}+\\dfrac{y^{2}}{x}=9$，求 $\\dfrac{dy}{dx}$。",
+   "en": "Given the equation $\\dfrac{x^{2}}{y}+\\dfrac{y^{2}}{x}=9$, find $\\dfrac{dy}{dx}$.",
+   "hint": "与上一页的题 4 同一个套路：两边先同乘 $xy$。",
+   "hintEn": "Same trick as question 4 on the previous page: multiply both sides by $xy$ first.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "两边同乘 $xy$：$x^{3}+y^{3}=9xy$（原稿本页只写到这一步，求导在下一页完成）。",
+     "textEn": "Multiply both sides by $xy$: $x^{3}+y^{3}=9xy$ — the teacher stopped here on this page and finished on the next one."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "求导：$3x^{2}+3y^{2}\\dfrac{dy}{dx}=9\\left(y+x\\dfrac{dy}{dx}\\right)$。",
+     "textEn": "Differentiate: $3x^{2}+3y^{2}\\dfrac{dy}{dx}=9\\left(y+x\\dfrac{dy}{dx}\\right)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "整理：$\\dfrac{dy}{dx}(3y^{2}-9x)=9y-3x^{2}$，约去 $3$ 得 $\\dfrac{dy}{dx}(y^{2}-3x)=3y-x^{2}$。",
+     "textEn": "Collect: $\\dfrac{dy}{dx}(3y^{2}-9x)=9y-3x^{2}$; dividing by $3$ gives $\\dfrac{dy}{dx}(y^{2}-3x)=3y-x^{2}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故 $\\dfrac{dy}{dx}=\\dfrac{3y-x^{2}}{y^{2}-3x}$。",
+     "textEn": "Hence $\\dfrac{dy}{dx}=\\dfrac{3y-x^{2}}{y^{2}-3x}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不求导也能先看出结构：$x^{3}+y^{3}=9xy$ 关于 $x,y$ 对称，所以 $\\dfrac{dx}{dy}$ 与 $\\dfrac{dy}{dx}$ 是同一个公式互换 $x,y$。用来自检：把答案里 $x,y$ 对调得 $\\dfrac{3x-y^{2}}{x^{2}-3y}$，取曲线上一组值（如 $x=y$ 时由 $2x^{3}=9x^{2}$ 得 $x=y=4.5$）代入，两者都等于 $1$，与对称性相符。",
+     "textEn": "Before differentiating, note the structure: $x^{3}+y^{3}=9xy$ is symmetric in $x,y$, so $\\dfrac{dx}{dy}$ is the same formula with $x$ and $y$ swapped. Check: exchanging $x,y$ in the answer gives $\\dfrac{3x-y^{2}}{x^{2}-3y}$; on the curve with $x=y$ (where $2x^{3}=9x^{2}$ forces $x=y=4.5$) both expressions equal $1$, as symmetry demands."
+    }
+   ]
+  },
+  {
+   "no": "20",
+   "date": "2026-10-28",
+   "page": 3,
+   "file": "2026-10-28-p03-20.webp",
+   "nq": "notes/q/ch28/2026-10-28-p03-20.webp",
+   "topicZh": "三角求导·和式",
+   "topicEn": "Derivative of a trigonometric sum",
+   "zh": "求导数：$y=\\sin 2x+3\\cos x$。",
+   "en": "Find the derivative: $y=\\sin 2x+3\\cos x$.",
+   "hint": "逐项求导，$\\sin 2x$ 的内层是 $2x$，链式法则要多乘一个 $2$。",
+   "hintEn": "Differentiate term by term; the inner function of $\\sin 2x$ is $2x$, so the chain rule contributes a factor $2$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$(\\sin 2x)'=\\cos 2x\\cdot 2=2\\cos 2x$。",
+     "textEn": "$(\\sin 2x)'=\\cos 2x\\cdot 2=2\\cos 2x$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$(3\\cos x)'=3(-\\sin x)=-3\\sin x$。",
+     "textEn": "$(3\\cos x)'=3(-\\sin x)=-3\\sin x$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故 $\\dfrac{dy}{dx}=2\\cos 2x-3\\sin x$。",
+     "textEn": "Hence $\\dfrac{dy}{dx}=2\\cos 2x-3\\sin x$."
+    }
+   ]
+  },
+  {
+   "no": "21",
+   "date": "2026-10-28",
+   "page": 3,
+   "file": "2026-10-28-p03-21.webp",
+   "nq": "notes/q/ch28/2026-10-28-p03-21.webp",
+   "topicZh": "三角求导·正切",
+   "topicEn": "Derivative of a tangent",
+   "zh": "求导数：$y=4\\tan 3x$。",
+   "en": "Find the derivative: $y=4\\tan 3x$.",
+   "hint": "$(\\tan u)'=\\sec^{2}u\\cdot u'$，别漏了内层的 $3$。",
+   "hintEn": "$(\\tan u)'=\\sec^{2}u\\cdot u'$ — do not drop the inner factor $3$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$(\\tan 3x)'=\\sec^{2}3x\\cdot 3$。",
+     "textEn": "$(\\tan 3x)'=\\sec^{2}3x\\cdot 3$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "乘上系数 $4$：$\\dfrac{dy}{dx}=4\\cdot 3\\sec^{2}3x=12\\sec^{2}3x$。",
+     "textEn": "Multiply by the coefficient $4$: $\\dfrac{dy}{dx}=4\\cdot 3\\sec^{2}3x=12\\sec^{2}3x$."
+    }
+   ]
+  },
+  {
+   "no": "23",
+   "date": "2026-10-28",
+   "page": 3,
+   "file": "2026-10-28-p03-23.webp",
+   "nq": "notes/q/ch28/2026-10-28-p03-23.webp",
+   "topicZh": "三角求导·平方",
+   "topicEn": "Derivative of a squared cosine",
+   "zh": "求导数：$y=\\cos^{2}5x$。",
+   "en": "Find the derivative: $y=\\cos^{2}5x$.",
+   "hint": "外层是平方、中间是 $\\cos$、内层是 $5x$，三层链式法则。",
+   "hintEn": "Three layers: the square outside, $\\cos$ in the middle, $5x$ inside — apply the chain rule three times.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "把 $y$ 看成 $u^{2}$，$u=\\cos 5x$：$\\dfrac{dy}{dx}=2\\cos 5x\\cdot(\\cos 5x)'$。",
+     "textEn": "View $y$ as $u^{2}$ with $u=\\cos 5x$: $\\dfrac{dy}{dx}=2\\cos 5x\\cdot(\\cos 5x)'$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$(\\cos 5x)'=-\\sin 5x\\cdot 5=-5\\sin 5x$。",
+     "textEn": "$(\\cos 5x)'=-\\sin 5x\\cdot 5=-5\\sin 5x$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故 $\\dfrac{dy}{dx}=2\\cos 5x\\cdot(-5\\sin 5x)=-10\\cos 5x\\sin 5x$。",
+     "textEn": "Hence $\\dfrac{dy}{dx}=2\\cos 5x\\cdot(-5\\sin 5x)=-10\\cos 5x\\sin 5x$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "用倍角 $\\sin 10x=2\\sin 5x\\cos 5x$，可写成更紧凑的 $\\dfrac{dy}{dx}=-5\\sin 10x$。",
+     "textEn": "With the double-angle identity $\\sin 10x=2\\sin 5x\\cos 5x$ this becomes the neater $\\dfrac{dy}{dx}=-5\\sin 10x$."
+    }
+   ]
+  },
+  {
+   "no": "24",
+   "date": "2026-10-28",
+   "page": 3,
+   "file": "2026-10-28-p03-24.webp",
+   "nq": "notes/q/ch28/2026-10-28-p03-24.webp",
+   "topicZh": "三角求导·复合",
+   "topicEn": "Derivative of a composite tangent",
+   "zh": "求导数：$y=\\tan(\\cos x)$。",
+   "en": "Find the derivative: $y=\\tan(\\cos x)$.",
+   "hint": "外层 $\\tan$，内层 $\\cos x$；$(\\tan u)'=\\sec^{2}u$。",
+   "hintEn": "The outer function is $\\tan$ and the inner one is $\\cos x$; use $(\\tan u)'=\\sec^{2}u$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac{dy}{dx}=\\sec^{2}(\\cos x)\\cdot(\\cos x)'$。",
+     "textEn": "$\\dfrac{dy}{dx}=\\sec^{2}(\\cos x)\\cdot(\\cos x)'$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$(\\cos x)'=-\\sin x$，故 $\\dfrac{dy}{dx}=-\\sin x\\,\\sec^{2}(\\cos x)$。",
+     "textEn": "$(\\cos x)'=-\\sin x$, so $\\dfrac{dy}{dx}=-\\sin x\\,\\sec^{2}(\\cos x)$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "注意 $\\sec^{2}$ 的自变量是 $\\cos x$ 整体，不是 $x$；如果写成 $\\sec^{2}x$ 就错了。",
+     "textEn": "Note the argument of $\\sec^{2}$ is the whole $\\cos x$, not $x$; writing $\\sec^{2}x$ would be wrong."
+    }
+   ]
+  },
+  {
+   "no": "26",
+   "date": "2026-10-28",
+   "page": 3,
+   "file": "2026-10-28-p03-26.webp",
+   "nq": "notes/q/ch28/2026-10-28-p03-26.webp",
+   "topicZh": "三角求导·根式复合",
+   "topicEn": "Derivative of a radical of a tangent",
+   "zh": "求导数：$y=\\sqrt{\\tan(x^{2}+1)}$。",
+   "en": "Find the derivative: $y=\\sqrt{\\tan(x^{2}+1)}$.",
+   "hint": "三层：根号 → $\\tan$ → $x^{2}+1$。先把根号写成 $\\frac12$ 次方。",
+   "hintEn": "Three layers: the square root, then $\\tan$, then $x^{2}+1$. Start by writing the root as a power $\\frac12$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$y=\\left[\\tan(x^{2}+1)\\right]^{\\frac12}$，故 $\\dfrac{dy}{dx}=\\dfrac12\\left[\\tan(x^{2}+1)\\right]^{-\\frac12}\\cdot\\left[\\tan(x^{2}+1)\\right]'$。",
+     "textEn": "$y=\\left[\\tan(x^{2}+1)\\right]^{\\frac12}$, so $\\dfrac{dy}{dx}=\\dfrac12\\left[\\tan(x^{2}+1)\\right]^{-\\frac12}\\cdot\\left[\\tan(x^{2}+1)\\right]'$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\left[\\tan(x^{2}+1)\\right]'=\\sec^{2}(x^{2}+1)\\cdot 2x$。",
+     "textEn": "$\\left[\\tan(x^{2}+1)\\right]'=\\sec^{2}(x^{2}+1)\\cdot 2x$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "相乘化简：$\\dfrac{dy}{dx}=\\dfrac{2x\\sec^{2}(x^{2}+1)}{2\\sqrt{\\tan(x^{2}+1)}}=\\dfrac{x\\sec^{2}(x^{2}+1)}{\\sqrt{\\tan(x^{2}+1)}}$。",
+     "textEn": "Multiply and simplify: $\\dfrac{dy}{dx}=\\dfrac{2x\\sec^{2}(x^{2}+1)}{2\\sqrt{\\tan(x^{2}+1)}}=\\dfrac{x\\sec^{2}(x^{2}+1)}{\\sqrt{\\tan(x^{2}+1)}}$."
+    }
+   ]
+  },
+  {
+   "no": "27",
+   "date": "2026-10-28",
+   "page": 4,
+   "file": "2026-10-28-p04-27.webp",
+   "nq": "notes/q/ch28/2026-10-28-p04-27.webp",
+   "topicZh": "三角求导·根号内嵌正弦",
+   "topicEn": "Derivative of a cosine of a radical",
+   "zh": "求导数：$y=\\cos\\left(\\sqrt{\\sin 2x}\\right)$。",
+   "en": "Find the derivative: $y=\\cos\\left(\\sqrt{\\sin 2x}\\right)$.",
+   "hint": "由外到内：$\\cos$ → 根号 → $\\sin$ → $2x$。",
+   "hintEn": "Work from outside in: $\\cos$, then the root, then $\\sin$, then $2x$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac{dy}{dx}=-\\sin\\left(\\sqrt{\\sin 2x}\\right)\\cdot\\left(\\sqrt{\\sin 2x}\\right)'$。",
+     "textEn": "$\\dfrac{dy}{dx}=-\\sin\\left(\\sqrt{\\sin 2x}\\right)\\cdot\\left(\\sqrt{\\sin 2x}\\right)'$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\left(\\sqrt{\\sin 2x}\\right)'=\\dfrac{1}{2\\sqrt{\\sin 2x}}\\cdot\\cos 2x\\cdot 2=\\dfrac{\\cos 2x}{\\sqrt{\\sin 2x}}$。",
+     "textEn": "$\\left(\\sqrt{\\sin 2x}\\right)'=\\dfrac{1}{2\\sqrt{\\sin 2x}}\\cdot\\cos 2x\\cdot 2=\\dfrac{\\cos 2x}{\\sqrt{\\sin 2x}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故 $\\dfrac{dy}{dx}=-\\dfrac{\\sin\\left(\\sqrt{\\sin 2x}\\right)\\cos 2x}{\\sqrt{\\sin 2x}}$。",
+     "textEn": "Hence $\\dfrac{dy}{dx}=-\\dfrac{\\sin\\left(\\sqrt{\\sin 2x}\\right)\\cos 2x}{\\sqrt{\\sin 2x}}$."
+    }
+   ]
+  },
+  {
+   "no": "28",
+   "date": "2026-10-28",
+   "page": 4,
+   "file": "2026-10-28-p04-28.webp",
+   "nq": "notes/q/ch28/2026-10-28-p04-28.webp",
+   "topicZh": "乘积法则",
+   "topicEn": "The product rule",
+   "zh": "求导数：$y=x^{2}\\sin x$。",
+   "en": "Find the derivative: $y=x^{2}\\sin x$.",
+   "hint": "前导后不导，加前不导后导。",
+   "hintEn": "First times the derivative of the second, plus the derivative of the first times the second.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$(x^{2})'\\sin x=2x\\sin x$。",
+     "textEn": "$(x^{2})'\\sin x=2x\\sin x$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$x^{2}(\\sin x)'=x^{2}\\cos x$。",
+     "textEn": "$x^{2}(\\sin x)'=x^{2}\\cos x$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "相加：$\\dfrac{dy}{dx}=2x\\sin x+x^{2}\\cos x$。",
+     "textEn": "Adding: $\\dfrac{dy}{dx}=2x\\sin x+x^{2}\\cos x$."
+    }
+   ]
+  },
+  {
+   "no": "29",
+   "date": "2026-10-28",
+   "page": 4,
+   "file": "2026-10-28-p04-29.webp",
+   "nq": "notes/q/ch28/2026-10-28-p04-29.webp",
+   "topicZh": "商法则",
+   "topicEn": "The quotient rule",
+   "zh": "求导数：$y=\\dfrac{\\tan x}{x}$。",
+   "en": "Find the derivative: $y=\\dfrac{\\tan x}{x}$.",
+   "hint": "商法则：分母平方，分子是「上导下不导减上不导下导」。",
+   "hintEn": "Quotient rule: denominator squared, numerator is (top' times bottom) minus (top times bottom').",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$(\\tan x)'=\\sec^{2}x$，$(x)'=1$。",
+     "textEn": "$(\\tan x)'=\\sec^{2}x$ and $(x)'=1$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$\\dfrac{dy}{dx}=\\dfrac{x\\sec^{2}x\\cdot 1-\\tan x\\cdot 1}{x^{2}}$。",
+     "textEn": "$\\dfrac{dy}{dx}=\\dfrac{x\\sec^{2}x\\cdot 1-\\tan x\\cdot 1}{x^{2}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "即 $\\dfrac{dy}{dx}=\\dfrac{x\\sec^{2}x-\\tan x}{x^{2}}$。",
+     "textEn": "That is $\\dfrac{dy}{dx}=\\dfrac{x\\sec^{2}x-\\tan x}{x^{2}}$."
+    }
+   ]
+  },
+  {
+   "no": "30",
+   "date": "2026-10-28",
+   "page": 4,
+   "file": "2026-10-28-p04-30.webp",
+   "nq": "notes/q/ch28/2026-10-28-p04-30.webp",
+   "topicZh": "商式立方求导",
+   "topicEn": "Derivative of a cubed quotient",
+   "zh": "求导数：$y=\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)^{3}$。",
+   "en": "Find the derivative: $y=\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)^{3}$.",
+   "hint": "外层立方，内层是商；算内层导数时 $\\cos x(1+\\cos x)+\\sin^{2}x$ 会化简成 $1+\\cos x$。",
+   "hintEn": "The outer layer is a cube and the inner one is a quotient; when differentiating the inside, $\\cos x(1+\\cos x)+\\sin^{2}x$ collapses to $1+\\cos x$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac{dy}{dx}=3\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)^{2}\\cdot\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)'$。",
+     "textEn": "$\\dfrac{dy}{dx}=3\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)^{2}\\cdot\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)'$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "内层：$\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)'=\\dfrac{\\cos x(1+\\cos x)-\\sin x(-\\sin x)}{(1+\\cos x)^{2}}=\\dfrac{\\cos x+\\cos^{2}x+\\sin^{2}x}{(1+\\cos x)^{2}}$。",
+     "textEn": "Inside: $\\left(\\dfrac{\\sin x}{1+\\cos x}\\right)'=\\dfrac{\\cos x(1+\\cos x)-\\sin x(-\\sin x)}{(1+\\cos x)^{2}}=\\dfrac{\\cos x+\\cos^{2}x+\\sin^{2}x}{(1+\\cos x)^{2}}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "用 $\\sin^{2}x+\\cos^{2}x=1$：分子 $=\\cos x+1$，故内层导数 $=\\dfrac{1+\\cos x}{(1+\\cos x)^{2}}=\\dfrac{1}{1+\\cos x}$。",
+     "textEn": "Using $\\sin^{2}x+\\cos^{2}x=1$ the numerator is $\\cos x+1$, so the inner derivative is $\\dfrac{1+\\cos x}{(1+\\cos x)^{2}}=\\dfrac{1}{1+\\cos x}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "代回：$\\dfrac{dy}{dx}=3\\cdot\\dfrac{\\sin^{2}x}{(1+\\cos x)^{2}}\\cdot\\dfrac{1}{1+\\cos x}=\\dfrac{3\\sin^{2}x}{(1+\\cos x)^{3}}$。",
+     "textEn": "Substituting back: $\\dfrac{dy}{dx}=3\\cdot\\dfrac{\\sin^{2}x}{(1+\\cos x)^{2}}\\cdot\\dfrac{1}{1+\\cos x}=\\dfrac{3\\sin^{2}x}{(1+\\cos x)^{3}}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "先化简再求导：由半角公式 $\\dfrac{\\sin x}{1+\\cos x}=\\tan\\dfrac{x}{2}$，所以 $y=\\tan^{3}\\dfrac{x}{2}$，$\\dfrac{dy}{dx}=3\\tan^{2}\\dfrac{x}{2}\\cdot\\dfrac12\\sec^{2}\\dfrac{x}{2}=\\dfrac32\\tan^{2}\\dfrac{x}{2}\\sec^{2}\\dfrac{x}{2}$。用 $\\sin x=2\\sin\\frac x2\\cos\\frac x2$、$1+\\cos x=2\\cos^{2}\\frac x2$ 可验证它与 $\\dfrac{3\\sin^{2}x}{(1+\\cos x)^{3}}$ 恒等。",
+     "textEn": "Simplify first: by the half-angle identity $\\dfrac{\\sin x}{1+\\cos x}=\\tan\\dfrac{x}{2}$, so $y=\\tan^{3}\\dfrac{x}{2}$ and $\\dfrac{dy}{dx}=3\\tan^{2}\\dfrac{x}{2}\\cdot\\dfrac12\\sec^{2}\\dfrac{x}{2}=\\dfrac32\\tan^{2}\\dfrac{x}{2}\\sec^{2}\\dfrac{x}{2}$. With $\\sin x=2\\sin\\frac x2\\cos\\frac x2$ and $1+\\cos x=2\\cos^{2}\\frac x2$ this is identical to $\\dfrac{3\\sin^{2}x}{(1+\\cos x)^{3}}$."
+    }
+   ]
+  },
+  {
+   "no": "9",
+   "date": "2026-10-28",
+   "page": 5,
+   "file": "2026-10-28-p05-9.webp",
+   "nq": "notes/q/ch28/2026-10-28-p05-9.webp",
+   "files": [
+    "2026-10-28-p05-9.webp",
+    "2026-10-28-p05-9_2.webp"
+   ],
+   "topicZh": "洛必达法则·零比零型",
+   "topicEn": "L’Hopital’s rule: the zero-over-zero form",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}\\dfrac{\\sin^{3}3x}{3x}$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}\\dfrac{\\sin^{3}3x}{3x}$.",
+   "hint": "先看分子是几次：三次的分子配一次的分母，结果会带一个 $x^{2}$，所以极限不会是有限的正数。",
+   "hintEn": "Count the powers: a cubic numerator over a linear denominator leaves a factor $x^{2}$, so the limit cannot be a finite positive number.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入 $x=0$ 得 $\\dfrac{0}{0}$ 型，可用洛必达或等价无穷小。",
+     "textEn": "Substituting $x=0$ gives the form $\\dfrac{0}{0}$, so we may use L'Hopital's rule or equivalent infinitesimals."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "等价无穷小：$\\sin 3x\\sim 3x$，于是 $\\sin^{3}3x\\sim(3x)^{3}=27x^{3}$，原式 $\\sim\\dfrac{27x^{3}}{3x}=9x^{2}$。",
+     "textEn": "Equivalent infinitesimals: $\\sin 3x\\sim 3x$, so $\\sin^{3}3x\\sim(3x)^{3}=27x^{3}$ and the expression behaves like $\\dfrac{27x^{3}}{3x}=9x^{2}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故 $\\lim\\limits_{x\\to0}\\dfrac{\\sin^{3}3x}{3x}=0$。",
+     "textEn": "Therefore $\\lim\\limits_{x\\to0}\\dfrac{\\sin^{3}3x}{3x}=0$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "用洛必达校验：分子求导得 $3\\sin^{2}3x\\cos 3x\\cdot3$，分母求导得 $3$，故原式 $=\\lim\\limits_{x\\to0}3\\sin^{2}3x\\cos 3x=3\\cdot0\\cdot1=0$，与上面一致。",
+     "textEn": "Check with L'Hopital: the numerator differentiates to $3\\sin^{2}3x\\cos 3x\\cdot3$ and the denominator to $3$, so the limit equals $\\lim\\limits_{x\\to0}3\\sin^{2}3x\\cos 3x=3\\cdot0\\cdot1=0$, in agreement."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿这道题老师写出的答案是 $\\dfrac12$，两条演算都对应「$\\lim\\limits_{x\\to0}\\dfrac{\\sin 3x}{6x}$」：洛必达得 $\\dfrac{3\\cos0}{6}=\\dfrac12$，另一法 $\\dfrac12\\lim\\limits_{x\\to0}\\dfrac{\\sin 3x}{3x}=\\dfrac12$。由此判断原卷分母应是 $6x$、分子应是 $\\sin 3x$（原稿上标那个「3」疑为题号或抄写多写）。本站按原稿字面 $\\dfrac{\\sin^{3}3x}{3x}$ 给出 $0$；若对照原卷确认是 $\\dfrac{\\sin 3x}{6x}$，答案取 $\\dfrac12$。这一条请以原卷为准。",
+     "textEn": "The teacher's answer on the scan is $\\dfrac12$, and both of his routes belong to $\\lim\\limits_{x\\to0}\\dfrac{\\sin 3x}{6x}$: L'Hopital gives $\\dfrac{3\\cos0}{6}=\\dfrac12$, and the other route gives $\\dfrac12\\lim\\limits_{x\\to0}\\dfrac{\\sin 3x}{3x}=\\dfrac12$. The original paper therefore most likely reads $\\dfrac{\\sin 3x}{6x}$, the raised 「3」 being a question number or a slip. As written, $\\dfrac{\\sin^{3}3x}{3x}$ tends to $0$, which is what we give here; if the paper is confirmed to be $\\dfrac{\\sin 3x}{6x}$, the answer is $\\dfrac12$."
+    }
+   ]
+  },
+  {
+   "no": "10",
+   "date": "2026-10-28",
+   "page": 5,
+   "file": "2026-10-28-p05-10.webp",
+   "nq": "notes/q/ch28/2026-10-28-p05-10.webp",
+   "topicZh": "洛必达法则·零比零型",
+   "topicEn": "L’Hopital’s rule: the zero-over-zero form",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}\\dfrac{x\\cos x}{\\sin 3x}$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}\\dfrac{x\\cos x}{\\sin 3x}$.",
+   "hint": "$\\dfrac{x}{\\sin 3x}$ 可以凑成 $\\dfrac{3x}{\\sin 3x}$ 的样子，剩下的 $\\cos x$ 直接代入。",
+   "hintEn": "$\\dfrac{x}{\\sin 3x}$ can be shaped into $\\dfrac{3x}{\\sin 3x}$; the remaining $\\cos x$ can be substituted directly.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入得 $\\dfrac00$ 型。用洛必达：分子求导 $\\cos x-x\\sin x$，分母求导 $3\\cos 3x$。",
+     "textEn": "Substituting gives $\\dfrac00$. By L'Hopital the numerator differentiates to $\\cos x-x\\sin x$ and the denominator to $3\\cos 3x$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "故原式 $=\\lim\\limits_{x\\to0}\\dfrac{\\cos x-x\\sin x}{3\\cos 3x}=\\dfrac{1-0}{3\\cdot1}=\\dfrac13$。",
+     "textEn": "So the limit is $\\lim\\limits_{x\\to0}\\dfrac{\\cos x-x\\sin x}{3\\cos 3x}=\\dfrac{1-0}{3\\cdot1}=\\dfrac13$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "不用洛必达：拆成 $\\dfrac{x}{\\sin 3x}\\cdot\\cos x=\\dfrac13\\cdot\\dfrac{3x}{\\sin 3x}\\cdot\\cos x$。当 $x\\to0$ 时 $\\dfrac{3x}{\\sin 3x}\\to1$、$\\cos x\\to1$，故极限 $=\\dfrac13$。",
+     "textEn": "Without L'Hopital: split as $\\dfrac{x}{\\sin 3x}\\cdot\\cos x=\\dfrac13\\cdot\\dfrac{3x}{\\sin 3x}\\cdot\\cos x$. As $x\\to0$, $\\dfrac{3x}{\\sin 3x}\\to1$ and $\\cos x\\to1$, so the limit is $\\dfrac13$."
+    }
+   ]
+  },
+  {
+   "no": "32",
+   "date": "2026-10-28",
+   "page": 5,
+   "file": "2026-10-28-p05-32.webp",
+   "nq": "notes/q/ch28/2026-10-28-p05-32.webp",
+   "topicZh": "复合三角求导",
+   "topicEn": "Derivative of a composite trigonometric function",
+   "zh": "求导数：$y=\\sin(x\\sin x)$。",
+   "en": "Find the derivative: $y=\\sin(x\\sin x)$.",
+   "hint": "外层 $\\sin$，内层 $x\\sin x$ 要用乘积法则。",
+   "hintEn": "The outer function is $\\sin$; the inner $x\\sin x$ needs the product rule.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac{dy}{dx}=\\cos(x\\sin x)\\cdot(x\\sin x)'$。",
+     "textEn": "$\\dfrac{dy}{dx}=\\cos(x\\sin x)\\cdot(x\\sin x)'$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "$(x\\sin x)'=1\\cdot\\sin x+x\\cos x=\\sin x+x\\cos x$。",
+     "textEn": "$(x\\sin x)'=1\\cdot\\sin x+x\\cos x=\\sin x+x\\cos x$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "故 $\\dfrac{dy}{dx}=\\cos(x\\sin x)\\left(\\sin x+x\\cos x\\right)$。",
+     "textEn": "Hence $\\dfrac{dy}{dx}=\\cos(x\\sin x)\\left(\\sin x+x\\cos x\\right)$."
+    }
+   ]
+  },
+  {
+   "no": "11",
+   "date": "2026-10-28",
+   "page": 6,
+   "file": "2026-10-28-p06-11.webp",
+   "nq": "notes/q/ch28/2026-10-28-p06-11.webp",
+   "topicZh": "极限·平方与 $4x$ 配凑",
+   "topicEn": "Limits: matching the $4x$ pattern",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}\\dfrac{x^{2}}{\\sin^{2}4x}$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}\\dfrac{x^{2}}{\\sin^{2}4x}$.",
+   "hint": "把分子也凑成 $(4x)^{2}$，凑出来的倍数要补回去。",
+   "hintEn": "Force the numerator into $(4x)^{2}$ and compensate for the factor you introduced.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入得 $\\dfrac00$ 型。凑形：$\\dfrac{x^{2}}{\\sin^{2}4x}=\\dfrac{(4x)^{2}}{\\sin^{2}4x}\\cdot\\dfrac{x^{2}}{(4x)^{2}}$。",
+     "textEn": "Substituting gives $\\dfrac00$. Match the pattern: $\\dfrac{x^{2}}{\\sin^{2}4x}=\\dfrac{(4x)^{2}}{\\sin^{2}4x}\\cdot\\dfrac{x^{2}}{(4x)^{2}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "第一因子 $\\to1$，第二因子 $=\\dfrac{1}{16}$，故原式 $=1\\cdot\\dfrac{1}{16}=\\dfrac{1}{16}$。",
+     "textEn": "The first factor tends to $1$ and the second equals $\\dfrac{1}{16}$, so the limit is $1\\cdot\\dfrac{1}{16}=\\dfrac{1}{16}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "洛必达两轮也可验证：第一轮得 $\\dfrac{2x}{2\\sin 4x\\cos 4x\\cdot4}=\\dfrac{x}{4\\sin 4x\\cos 4x}=\\dfrac{x}{2\\sin 8x}$，第二轮得 $\\dfrac{1}{16\\cos 8x}\\to\\dfrac{1}{16}$。",
+     "textEn": "Two rounds of L'Hopital confirm it: the first gives $\\dfrac{2x}{2\\sin 4x\\cos 4x\\cdot4}=\\dfrac{x}{4\\sin 4x\\cos 4x}=\\dfrac{x}{2\\sin 8x}$ and the second gives $\\dfrac{1}{16\\cos 8x}\\to\\dfrac{1}{16}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "等价无穷小一步到位：$\\sin 4x\\sim 4x$，故 $\\dfrac{x^{2}}{\\sin^{2}4x}\\sim\\dfrac{x^{2}}{16x^{2}}=\\dfrac{1}{16}$。",
+     "textEn": "Equivalent infinitesimals settle it in one line: $\\sin 4x\\sim 4x$, so $\\dfrac{x^{2}}{\\sin^{2}4x}\\sim\\dfrac{x^{2}}{16x^{2}}=\\dfrac{1}{16}$."
+    }
+   ]
+  },
+  {
+   "no": "13",
+   "date": "2026-10-28",
+   "page": 6,
+   "file": "2026-10-28-p06-13.webp",
+   "nq": "notes/q/ch28/2026-10-28-p06-13.webp",
+   "topicZh": "极限·正弦与正切",
+   "topicEn": "Limits with sine over tangent",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}\\dfrac{\\sin 4x}{\\tan 5x}$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}\\dfrac{\\sin 4x}{\\tan 5x}$.",
+   "hint": "把 $\\tan 5x$ 拆成 $\\dfrac{\\sin 5x}{\\cos 5x}$，再把 $\\sin 4x$、$\\sin 5x$ 分别配成 $4x$、$5x$。",
+   "hintEn": "Write $\\tan 5x$ as $\\dfrac{\\sin 5x}{\\cos 5x}$, then match $\\sin 4x$ and $\\sin 5x$ with $4x$ and $5x$ respectively.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "$\\dfrac{\\sin 4x}{\\tan 5x}=\\dfrac{\\sin 4x}{1}\\cdot\\dfrac{\\cos 5x}{\\sin 5x}$。",
+     "textEn": "$\\dfrac{\\sin 4x}{\\tan 5x}=\\dfrac{\\sin 4x}{1}\\cdot\\dfrac{\\cos 5x}{\\sin 5x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "凑形：$=\\dfrac{\\sin 4x}{4x}\\cdot\\dfrac{5x}{\\sin 5x}\\cdot\\cos 5x\\cdot\\dfrac{4}{5}$。",
+     "textEn": "Match the patterns: $=\\dfrac{\\sin 4x}{4x}\\cdot\\dfrac{5x}{\\sin 5x}\\cdot\\cos 5x\\cdot\\dfrac{4}{5}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "三个因子都趋于 $1$（$\\cos 5x\\to1$），故原式 $=\\dfrac45$。",
+     "textEn": "The three factors all tend to $1$ (in particular $\\cos 5x\\to1$), so the limit is $\\dfrac45$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "洛必达亦可：$\\dfrac{4\\cos 4x}{5\\sec^{2}5x}\\to\\dfrac{4\\cdot1}{5\\cdot1}=\\dfrac45$，与上面一致。",
+     "textEn": "L'Hopital gives $\\dfrac{4\\cos 4x}{5\\sec^{2}5x}\\to\\dfrac{4\\cdot1}{5\\cdot1}=\\dfrac45$, in agreement."
+    }
+   ]
+  },
+  {
+   "no": "14",
+   "date": "2026-10-28",
+   "page": 6,
+   "file": "2026-10-28-p06-14.webp",
+   "nq": "notes/q/ch28/2026-10-28-p06-14.webp",
+   "topicZh": "极限·余切",
+   "topicEn": "Limits with cotangent",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}x\\cot 2x$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}x\\cot 2x$.",
+   "hint": "$\\cot 2x=\\dfrac{\\cos 2x}{\\sin 2x}$，再把 $\\dfrac{x}{\\sin 2x}$ 配成 $\\dfrac{2x}{\\sin 2x}$。",
+   "hintEn": "$\\cot 2x=\\dfrac{\\cos 2x}{\\sin 2x}$; then shape $\\dfrac{x}{\\sin 2x}$ into $\\dfrac{2x}{\\sin 2x}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "改写：$x\\cot 2x=x\\cdot\\dfrac{\\cos 2x}{\\sin 2x}$。",
+     "textEn": "Rewrite: $x\\cot 2x=x\\cdot\\dfrac{\\cos 2x}{\\sin 2x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "凑形：$=\\dfrac12\\cdot\\dfrac{2x}{\\sin 2x}\\cdot\\cos 2x$。",
+     "textEn": "Match the pattern: $=\\dfrac12\\cdot\\dfrac{2x}{\\sin 2x}\\cdot\\cos 2x$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "当 $x\\to0$，$\\dfrac{2x}{\\sin 2x}\\to1$、$\\cos 2x\\to1$，故极限 $=\\dfrac12\\cdot1\\cdot1=\\dfrac12$。",
+     "textEn": "As $x\\to0$, $\\dfrac{2x}{\\sin 2x}\\to1$ and $\\cos 2x\\to1$, so the limit is $\\dfrac12\\cdot1\\cdot1=\\dfrac12$."
+    }
+   ]
+  },
+  {
+   "no": "15",
+   "date": "2026-10-28",
+   "page": 7,
+   "file": "2026-10-28-p07-15.webp",
+   "nq": "notes/q/ch28/2026-10-28-p07-15.webp",
+   "topicZh": "极限·根式差",
+   "topicEn": "Limits with a radical difference",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}\\dfrac{\\sqrt{1+\\sin x}-1}{x}$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}\\dfrac{\\sqrt{1+\\sin x}-1}{x}$.",
+   "hint": "两种办法：洛必达直接做，或分子有理化后借 $\\dfrac{\\sin x}{x}$。",
+   "hintEn": "Two ways: L'Hopital directly, or rationalise the numerator and borrow $\\dfrac{\\sin x}{x}$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入得 $\\dfrac00$ 型。洛必达：分子求导 $\\dfrac12(1+\\sin x)^{-\\frac12}\\cos x$，分母求导 $1$。",
+     "textEn": "Substituting gives $\\dfrac00$. By L'Hopital the numerator differentiates to $\\dfrac12(1+\\sin x)^{-\\frac12}\\cos x$ and the denominator to $1$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "故原式 $=\\dfrac12(1+0)^{-\\frac12}\\cdot\\cos 0=\\dfrac12\\cdot1\\cdot1=\\dfrac12$。",
+     "textEn": "So the limit is $\\dfrac12(1+0)^{-\\frac12}\\cdot\\cos 0=\\dfrac12\\cdot1\\cdot1=\\dfrac12$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "有理化更快：$\\dfrac{\\sqrt{1+\\sin x}-1}{x}=\\dfrac{\\sin x}{x\\left(\\sqrt{1+\\sin x}+1\\right)}$。第一因子 $\\dfrac{\\sin x}{x}\\to1$，第二因子 $\\to\\dfrac{1}{1+1}=\\dfrac12$，故极限 $=\\dfrac12$。",
+     "textEn": "Rationalising is quicker: $\\dfrac{\\sqrt{1+\\sin x}-1}{x}=\\dfrac{\\sin x}{x\\left(\\sqrt{1+\\sin x}+1\\right)}$. The first factor $\\dfrac{\\sin x}{x}\\to1$ and the second tends to $\\dfrac{1}{1+1}=\\dfrac12$, so the limit is $\\dfrac12$."
+    }
+   ]
+  },
+  {
+   "no": "16",
+   "date": "2026-10-28",
+   "page": 7,
+   "file": "2026-10-28-p07-16.webp",
+   "nq": "notes/q/ch28/2026-10-28-p07-16.webp",
+   "topicZh": "极限·零比零型（连用洛必达）",
+   "topicEn": "A zero-over-zero limit needing two rounds",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}\\dfrac{\\sin(x^{2})}{1-\\cos x}$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}\\dfrac{\\sin(x^{2})}{1-\\cos x}$.",
+   "hint": "分母 $1-\\cos x$ 可以换成 $2\\sin^{2}\\dfrac{x}{2}$，这条路上分母变成二次，很好配。",
+   "hintEn": "The denominator $1-\\cos x$ can be turned into $2\\sin^{2}\\dfrac{x}{2}$, which is quadratic — a very convenient shape.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入得 $\\dfrac00$ 型。第一轮洛必达：$\\dfrac{\\cos(x^{2})\\cdot 2x}{\\sin x}$，仍是 $\\dfrac00$。",
+     "textEn": "Substituting gives $\\dfrac00$. First round of L'Hopital: $\\dfrac{\\cos(x^{2})\\cdot 2x}{\\sin x}$, still $\\dfrac00$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "第二轮洛必达：$\\dfrac{-\\sin(x^{2})\\cdot2x\\cdot2x+\\cos(x^{2})\\cdot2}{\\cos x}$。",
+     "textEn": "Second round: $\\dfrac{-\\sin(x^{2})\\cdot2x\\cdot2x+\\cos(x^{2})\\cdot2}{\\cos x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代入 $x=0$：$\\dfrac{0+2}{1}=2$，故原式 $=2$。",
+     "textEn": "Putting $x=0$ gives $\\dfrac{0+2}{1}=2$, so the limit is $2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "换分母再看：$1-\\cos x=2\\sin^{2}\\dfrac{x}{2}\\sim 2\\cdot\\dfrac{x^{2}}{4}=\\dfrac{x^{2}}{2}$，而 $\\sin(x^{2})\\sim x^{2}$，故原式 $\\sim\\dfrac{x^{2}}{x^{2}/2}=2$。",
+     "textEn": "Replace the denominator: $1-\\cos x=2\\sin^{2}\\dfrac{x}{2}\\sim 2\\cdot\\dfrac{x^{2}}{4}=\\dfrac{x^{2}}{2}$ while $\\sin(x^{2})\\sim x^{2}$, so the expression behaves like $\\dfrac{x^{2}}{x^{2}/2}=2$."
+    }
+   ]
+  },
+  {
+   "no": "17",
+   "date": "2026-10-28",
+   "page": 7,
+   "file": "2026-10-28-p07-17.webp",
+   "nq": "notes/q/ch28/2026-10-28-p07-17.webp",
+   "topicZh": "极限·连用洛必达",
+   "topicEn": "A limit needing repeated L'Hopital",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}\\dfrac{x\\sin 4x}{1-\\cos 2x}$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}\\dfrac{x\\sin 4x}{1-\\cos 2x}$.",
+   "hint": "$1-\\cos 2x=2\\sin^{2}x$，分母是二次的；分子的 $x\\sin 4x$ 也是二次量级，两边量级对得上。",
+   "hintEn": "$1-\\cos 2x=2\\sin^{2}x$ makes the denominator quadratic, and $x\\sin 4x$ in the numerator is quadratic too — the orders match.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "代入得 $\\dfrac00$ 型。第一轮洛必达：$\\dfrac{\\sin 4x+4x\\cos 4x}{2\\sin 2x}$，仍是 $\\dfrac00$。",
+     "textEn": "Substituting gives $\\dfrac00$. First round: $\\dfrac{\\sin 4x+4x\\cos 4x}{2\\sin 2x}$, still $\\dfrac00$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "第二轮洛必达：$\\dfrac{4\\cos 4x+4\\cos 4x-16x\\sin 4x}{4\\cos 2x}=\\dfrac{8\\cos 4x-16x\\sin 4x}{4\\cos 2x}$。",
+     "textEn": "Second round: $\\dfrac{4\\cos 4x+4\\cos 4x-16x\\sin 4x}{4\\cos 2x}=\\dfrac{8\\cos 4x-16x\\sin 4x}{4\\cos 2x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代入 $x=0$：$\\dfrac{8-0}{4}=2$，故原式 $=2$。",
+     "textEn": "Putting $x=0$ gives $\\dfrac{8-0}{4}=2$, so the limit is $2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "等价无穷小：$1-\\cos 2x\\sim\\dfrac{(2x)^{2}}{2}=2x^{2}$，$x\\sin 4x\\sim x\\cdot 4x=4x^{2}$，故原式 $\\sim\\dfrac{4x^{2}}{2x^{2}}=2$。一步就出来，比连用洛必达稳得多。",
+     "textEn": "Equivalent infinitesimals: $1-\\cos 2x\\sim\\dfrac{(2x)^{2}}{2}=2x^{2}$ and $x\\sin 4x\\sim x\\cdot4x=4x^{2}$, so the limit behaves like $\\dfrac{4x^{2}}{2x^{2}}=2$ — one line, and far safer than repeated L'Hopital."
+    }
+   ]
+  },
+  {
+   "no": "18",
+   "date": "2026-10-28",
+   "page": 7,
+   "file": "2026-10-28-p07-18.webp",
+   "nq": "notes/q/ch28/2026-10-28-p07-18.webp",
+   "topicZh": "极限·三角配凑",
+   "topicEn": "Limits by matching trigonometric patterns",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}\\dfrac{\\tan 2x\\sin 4x}{1-\\cos 6x}$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}\\dfrac{\\tan 2x\\sin 4x}{1-\\cos 6x}$.",
+   "hint": "$1-\\cos 6x=2\\sin^{2}3x$；再把 $\\tan 2x$、$\\sin 4x$、$\\sin 3x$ 分别配成 $2x$、$4x$、$3x$。",
+   "hintEn": "$1-\\cos 6x=2\\sin^{2}3x$; then match $\\tan 2x$, $\\sin 4x$ and $\\sin 3x$ with $2x$, $4x$ and $3x$.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "分母换元：$1-\\cos 6x=1-(1-2\\sin^{2}3x)=2\\sin^{2}3x$，原式 $=\\dfrac{\\tan 2x\\sin 4x}{2\\sin^{2}3x}$。",
+     "textEn": "Rewrite the denominator: $1-\\cos 6x=1-(1-2\\sin^{2}3x)=2\\sin^{2}3x$, so the expression is $\\dfrac{\\tan 2x\\sin 4x}{2\\sin^{2}3x}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "配凑：$=\\dfrac{\\tan 2x}{2x}\\cdot\\dfrac{\\sin 4x}{4x}\\cdot\\dfrac{(2x)(4x)}{2\\sin^{2}3x}$。",
+     "textEn": "Match the patterns: $=\\dfrac{\\tan 2x}{2x}\\cdot\\dfrac{\\sin 4x}{4x}\\cdot\\dfrac{(2x)(4x)}{2\\sin^{2}3x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "前两个因子 $\\to1$；第三个写成 $\\dfrac{8x^{2}}{2\\sin^{2}3x}=\\dfrac{4}{9}\\cdot\\dfrac{(3x)^{2}}{\\sin^{2}3x}\\to\\dfrac49$。",
+     "textEn": "The first two factors tend to $1$; the third becomes $\\dfrac{8x^{2}}{2\\sin^{2}3x}=\\dfrac{4}{9}\\cdot\\dfrac{(3x)^{2}}{\\sin^{2}3x}\\to\\dfrac49$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故原式 $=1\\cdot1\\cdot\\dfrac49=\\dfrac49$。",
+     "textEn": "Therefore the limit is $1\\cdot1\\cdot\\dfrac49=\\dfrac49$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "纯等价无穷小：$\\tan 2x\\sim 2x$，$\\sin 4x\\sim 4x$，$1-\\cos 6x\\sim\\dfrac{(6x)^{2}}{2}=18x^{2}$，故原式 $\\sim\\dfrac{8x^{2}}{18x^{2}}=\\dfrac49$。",
+     "textEn": "Purely with equivalents: $\\tan 2x\\sim 2x$, $\\sin 4x\\sim 4x$ and $1-\\cos 6x\\sim\\dfrac{(6x)^{2}}{2}=18x^{2}$, so the expression behaves like $\\dfrac{8x^{2}}{18x^{2}}=\\dfrac49$."
+    }
+   ]
+  },
+  {
+   "no": "19",
+   "date": "2026-10-28",
+   "page": 8,
+   "file": "2026-10-28-p08-19.webp",
+   "nq": "notes/q/ch28/2026-10-28-p08-19.webp",
+   "topicZh": "极限·正弦乘正切",
+   "topicEn": "Limits with sine times tangent",
+   "zh": "求极限：$\\lim\\limits_{x\\to0}\\dfrac{\\sin 2x\\tan 3x}{x^{2}}$。",
+   "en": "Find the limit: $\\lim\\limits_{x\\to0}\\dfrac{\\sin 2x\\tan 3x}{x^{2}}$.",
+   "hint": "分母是 $x^{2}$，把分子凑出 $(2x)(3x)$ 正好供给分母。",
+   "hintEn": "The denominator is $x^{2}$; make the numerator produce $(2x)(3x)$ to feed it.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "配凑：$\\dfrac{\\sin 2x\\tan 3x}{x^{2}}=\\dfrac{\\sin 2x}{2x}\\cdot\\dfrac{\\tan 3x}{3x}\\cdot\\dfrac{(2x)(3x)}{x^{2}}$。",
+     "textEn": "Match the patterns: $\\dfrac{\\sin 2x\\tan 3x}{x^{2}}=\\dfrac{\\sin 2x}{2x}\\cdot\\dfrac{\\tan 3x}{3x}\\cdot\\dfrac{(2x)(3x)}{x^{2}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "前两因子 $\\to1$，第三因子 $=6$，故原式 $=1\\cdot1\\cdot6=6$。",
+     "textEn": "The first two factors tend to $1$ and the third equals $6$, so the limit is $1\\cdot1\\cdot6=6$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "等价无穷小一步：$\\sin 2x\\sim 2x$，$\\tan 3x\\sim 3x$，故原式 $\\sim\\dfrac{(2x)(3x)}{x^{2}}=6$。",
+     "textEn": "One line with equivalents: $\\sin 2x\\sim 2x$ and $\\tan 3x\\sim 3x$, so the expression behaves like $\\dfrac{(2x)(3x)}{x^{2}}=6$."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "同一页中部还有一道没有题号的命题题（不是选择题，是证明型小问）：「判断命题『对一切 $x\\in\\mathbb R$，都有 $2x<3x$』的真假，并写出其否定」。原稿标 False，否定为「$\\exists\\,x\\in\\mathbb R,\\ 2x\\ge 3x$」，取 $x=-1$ 即 $-2>-3$ 即可看出原命题不成立。该题在原稿上与题 19、题 35 挤在同一页且没有独立编号，按站内惯例不单独建卡，附记于此。",
+     "textEn": "The middle of the same page carries one more item without a number: decide whether the statement 「for all $x\\in\\mathbb R$, $2x<3x$」 is true or false and write down its negation. The teacher marked it False; the negation is 「$\\exists\\,x\\in\\mathbb R$ with $2x\\ge 3x$」, and $x=-1$ (giving $-2>-3$) already refutes the original. As it shares the page with questions 19 and 35 and carries no number of its own, it is recorded here rather than as a separate card."
+    }
+   ]
+  },
+  {
+   "no": "35",
+   "date": "2026-10-28",
+   "page": 8,
+   "file": "2026-10-28-p08-35.webp",
+   "nq": "notes/q/ch28/2026-10-28-p08-35.webp",
+   "topicZh": "二阶导数·参数代入",
+   "topicEn": "Second derivative at a point",
+   "zh": "若 $r=\\sin 2t\\cos 3t$，求当 $t=\\dfrac{\\pi}{6}$ 时 $\\dfrac{d^{2}r}{dt^{2}}$ 之值。",
+   "en": "If $r=\\sin 2t\\cos 3t$, find the value of $\\dfrac{d^{2}r}{dt^{2}}$ when $t=\\dfrac{\\pi}{6}$.",
+   "hint": "先用乘积法则求一阶导，再对两项各用一次乘积法则求二阶导；代值前不要急着化简整式。",
+   "hintEn": "Use the product rule once for the first derivative, then once more on each term for the second; do not rush to simplify the whole expression before substituting.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "一阶导：$\\dfrac{dr}{dt}=2\\cos 2t\\cos 3t+\\sin 2t\\cdot(-3\\sin 3t)=2\\cos 2t\\cos 3t-3\\sin 2t\\sin 3t$。",
+     "textEn": "First derivative: $\\dfrac{dr}{dt}=2\\cos 2t\\cos 3t+\\sin 2t\\cdot(-3\\sin 3t)=2\\cos 2t\\cos 3t-3\\sin 2t\\sin 3t$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "二阶导（两项各再求一次导）：$\\dfrac{d^{2}r}{dt^{2}}=-4\\sin 2t\\cos 3t-6\\cos 2t\\sin 3t-6\\cos 2t\\sin 3t-9\\sin 2t\\cos 3t$。",
+     "textEn": "Second derivative (differentiate each term again): $\\dfrac{d^{2}r}{dt^{2}}=-4\\sin 2t\\cos 3t-6\\cos 2t\\sin 3t-6\\cos 2t\\sin 3t-9\\sin 2t\\cos 3t$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "合并同类项：$\\dfrac{d^{2}r}{dt^{2}}=-13\\sin 2t\\cos 3t-12\\cos 2t\\sin 3t$。",
+     "textEn": "Collecting like terms: $\\dfrac{d^{2}r}{dt^{2}}=-13\\sin 2t\\cos 3t-12\\cos 2t\\sin 3t$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "代入 $t=\\dfrac{\\pi}{6}$：$2t=\\dfrac{\\pi}{3}$，$3t=\\dfrac{\\pi}{2}$，$\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}$，$\\cos\\dfrac{\\pi}{2}=0$，$\\cos\\dfrac{\\pi}{3}=\\dfrac12$，$\\sin\\dfrac{\\pi}{2}=1$。故 $\\dfrac{d^{2}r}{dt^{2}}=-13\\cdot\\dfrac{\\sqrt3}{2}\\cdot0-12\\cdot\\dfrac12\\cdot1=-6$。",
+     "textEn": "Substituting $t=\\dfrac{\\pi}{6}$: $2t=\\dfrac{\\pi}{3}$, $3t=\\dfrac{\\pi}{2}$, so $\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}$, $\\cos\\dfrac{\\pi}{2}=0$, $\\cos\\dfrac{\\pi}{3}=\\dfrac12$, $\\sin\\dfrac{\\pi}{2}=1$. Hence $\\dfrac{d^{2}r}{dt^{2}}=-13\\cdot\\dfrac{\\sqrt3}{2}\\cdot0-12\\cdot\\dfrac12\\cdot1=-6$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "先用积化和差把 $r$ 化成单项之和：$r=\\sin 2t\\cos 3t=\\dfrac12[\\sin 5t+\\sin(-t)]=\\dfrac12(\\sin 5t-\\sin t)$。于是 $r''=\\dfrac12(-25\\sin 5t+\\sin t)$，代 $t=\\dfrac{\\pi}{6}$ 得 $\\dfrac12\\left(-25\\cdot\\dfrac12+\\dfrac12\\right)=\\dfrac12(-12)=-6$。这样避开了二阶导的四个交叉项，出错机会小很多。",
+     "textEn": "Turn $r$ into a sum of single sines with the product-to-sum formula: $r=\\sin 2t\\cos 3t=\\dfrac12[\\sin 5t+\\sin(-t)]=\\dfrac12(\\sin 5t-\\sin t)$. Then $r''=\\dfrac12(-25\\sin 5t+\\sin t)$, and at $t=\\dfrac{\\pi}{6}$ this is $\\dfrac12\\left(-25\\cdot\\dfrac12+\\dfrac12\\right)=\\dfrac12(-12)=-6$. This avoids the four cross terms altogether."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿最后一行把第一项的系数写成了 $-12$，与前一行化简得的 $-13\\sin 2t\\cos 3t$ 不一致；因为 $\\cos\\dfrac{\\pi}{2}=0$，这一项乘 $0$ 后不影响结果，代入所得 $-6$ 正确。上面第 3 步按 $-13$ 记录。",
+     "textEn": "The teacher's last line writes the coefficient of the first term as $-12$, inconsistent with the $-13\\sin 2t\\cos 3t$ obtained on the line above. Since $\\cos\\dfrac{\\pi}{2}=0$ that term vanishes anyway, so the value $-6$ is still right. Step 3 above keeps the coefficient $-13$."
+    }
+   ]
+  },
+  {
+   "no": "1b",
+   "date": "2026-10-28",
+   "page": 9,
+   "file": "2026-10-28-p09-1.webp",
+   "nq": "notes/q/ch28/2026-10-28-p09-1.webp",
+   "topicZh": "多项式·由根反求函数值",
+   "topicEn": "Polynomials: value from known roots",
+   "zh": "已知 $f(x)$ 是一个三次多项式，且 $f(1)=f(2)=f(3)=0$，求 $f(0)$。",
+   "en": "Given that $f(x)$ is a cubic polynomial with $f(1)=f(2)=f(3)=0$, find $f(0)$.",
+   "opts": [
+    {
+     "zh": "$-6$",
+     "en": "$-6$"
+    },
+    {
+     "zh": "$0$",
+     "en": "$0$"
+    },
+    {
+     "zh": "$6$",
+     "en": "$6$"
+    },
+    {
+     "zh": "资料不足",
+     "en": "Insufficient information"
+    }
+   ],
+   "ans": "D",
+   "hint": "三个根只能确定 $f(x)=a(x-1)(x-2)(x-3)$，还有哪个量没有给定？",
+   "hintEn": "Three roots only give $f(x)=a(x-1)(x-2)(x-3)$; which quantity is still missing?",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "由因式定理，$f(x)=a(x-1)(x-2)(x-3)$，其中 $a\\ne0$ 是三次项系数。",
+     "textEn": "By the factor theorem $f(x)=a(x-1)(x-2)(x-3)$, where $a\\ne0$ is the leading coefficient."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "代 $x=0$：$f(0)=a(-1)(-2)(-3)=-6a$。",
+     "textEn": "Putting $x=0$: $f(0)=a(-1)(-2)(-3)=-6a$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "题目没有给出 $a$，所以 $f(0)$ 的值随 $a$ 而变（$a=1$ 时 $-6$，$a=-1$ 时 $6$，$a=\\frac12$ 时 $-3$），无法确定。",
+     "textEn": "The question says nothing about $a$, so $f(0)$ varies with it ($-6$ when $a=1$, $6$ when $a=-1$, $-3$ when $a=\\frac12$). It is not determined."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "故选 D：资料不足。",
+     "textEn": "The answer is D: insufficient information."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "换一种写法验证同一件事：设 $f(x)=x^{3}+bx^{2}+cx+d$。由 $f(1)=f(2)=f(3)=0$ 解得 $b=-6$、$c=11$、$d=-6$，于是 $f(0)=d=-6$。但这一步默认了三次项系数为 $1$；把 $f$ 换成 $af$，三个根不变而 $f(0)$ 变成 $-6a$，说明 $-6$ 只是一个特例，不是唯一答案。",
+     "textEn": "An equivalent check: write $f(x)=x^{3}+bx^{2}+cx+d$. From $f(1)=f(2)=f(3)=0$ we get $b=-6$, $c=11$, $d=-6$, hence $f(0)=d=-6$. But that assumes the leading coefficient is $1$; replacing $f$ by $af$ keeps the three roots and changes $f(0)$ to $-6a$, so $-6$ is only one special case."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿圈的是 D，与上面的分析一致。若原卷另有「首项系数为 $1$」或「$f$ 是首一整系数多项式」这类条件，则应改选 A（$-6$）；条件的有无会改变答案，这一点值得在课堂上追问。",
+     "textEn": "The teacher circled D, matching the analysis above. If the paper also states that the leading coefficient is $1$ (or that $f$ is monic), the answer would become A ($-6$); whether that condition is present decides the question, so it is worth asking in class."
+    }
+   ]
+  },
+  {
+   "no": "36",
+   "date": "2026-10-28",
+   "page": 9,
+   "file": "2026-10-28-p09-36.webp",
+   "nq": "notes/q/ch28/2026-10-28-p09-36.webp",
+   "topicZh": "证明题·对数微分",
+   "topicEn": "Proof by logarithmic differentiation",
+   "zh": "已知 $y=x^{2}\\sin x$，证明 $\\dfrac{1}{y}\\dfrac{dy}{dx}=\\dfrac{2}{x}+\\cot x$。",
+   "en": "Given $y=x^{2}\\sin x$, prove that $\\dfrac{1}{y}\\dfrac{dy}{dx}=\\dfrac{2}{x}+\\cot x$.",
+   "hint": "先把 $\\dfrac{dy}{dx}$ 用乘积法则求出来，再整体除以 $y$，逐项约分。",
+   "hintEn": "First get $\\dfrac{dy}{dx}$ by the product rule, then divide the whole thing by $y$ and cancel term by term.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "用乘积法则：$\\dfrac{dy}{dx}=2x\\sin x+x^{2}\\cos x$。",
+     "textEn": "By the product rule: $\\dfrac{dy}{dx}=2x\\sin x+x^{2}\\cos x$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "两边除以 $y=x^{2}\\sin x$：$\\dfrac{1}{y}\\dfrac{dy}{dx}=\\dfrac{2x\\sin x+x^{2}\\cos x}{x^{2}\\sin x}$。",
+     "textEn": "Divide by $y=x^{2}\\sin x$: $\\dfrac{1}{y}\\dfrac{dy}{dx}=\\dfrac{2x\\sin x+x^{2}\\cos x}{x^{2}\\sin x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "拆成两项约分：$\\dfrac{2x\\sin x}{x^{2}\\sin x}=\\dfrac{2}{x}$，$\\dfrac{x^{2}\\cos x}{x^{2}\\sin x}=\\dfrac{\\cos x}{\\sin x}=\\cot x$。",
+     "textEn": "Split and cancel: $\\dfrac{2x\\sin x}{x^{2}\\sin x}=\\dfrac{2}{x}$ and $\\dfrac{x^{2}\\cos x}{x^{2}\\sin x}=\\dfrac{\\cos x}{\\sin x}=\\cot x$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "相加即得 $\\dfrac{1}{y}\\dfrac{dy}{dx}=\\dfrac{2}{x}+\\cot x$，证毕。",
+     "textEn": "Adding gives $\\dfrac{1}{y}\\dfrac{dy}{dx}=\\dfrac{2}{x}+\\cot x$, as required."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "对数微分一步到位（$y\\ne0$ 时）：$\\ln|y|=2\\ln|x|+\\ln|\\sin x|$，两边对 $x$ 求导得 $\\dfrac{y'}{y}=\\dfrac{2}{x}+\\cot x$，无需先展开 $\\dfrac{dy}{dx}$。这也说明为什么题目要证的是 $\\dfrac{y'}{y}$ 的形式。",
+     "textEn": "Logarithmic differentiation does it in one line (for $y\\ne0$): $\\ln|y|=2\\ln|x|+\\ln|\\sin x|$, and differentiating gives $\\dfrac{y'}{y}=\\dfrac{2}{x}+\\cot x$ without ever expanding $\\dfrac{dy}{dx}$. It also explains why the question asks for $\\dfrac{y'}{y}$ rather than $y'$."
+    }
+   ]
+  },
+  {
+   "no": "37",
+   "date": "2026-10-28",
+   "page": 9,
+   "file": "2026-10-28-p09-37.webp",
+   "nq": "notes/q/ch28/2026-10-28-p09-37.webp",
+   "topicZh": "切线斜率·商式化简",
+   "topicEn": "Tangent slope of a quotient",
+   "zh": "求曲线 $y=\\dfrac{\\sin x}{1+\\cos x}$ 在 $x=\\dfrac{\\pi}{4}$ 处的切线斜率。",
+   "en": "Find the slope of the tangent to the curve $y=\\dfrac{\\sin x}{1+\\cos x}$ at $x=\\dfrac{\\pi}{4}$.",
+   "hint": "商法则求导后，分子 $\\cos x+\\cos^{2}x+\\sin^{2}x$ 会化成 $1+\\cos x$，整式大幅简化。",
+   "hintEn": "After the quotient rule the numerator $\\cos x+\\cos^{2}x+\\sin^{2}x$ collapses to $1+\\cos x$, which simplifies the whole expression.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "商法则：$\\dfrac{dy}{dx}=\\dfrac{\\cos x(1+\\cos x)-\\sin x(-\\sin x)}{(1+\\cos x)^{2}}=\\dfrac{\\cos x+\\cos^{2}x+\\sin^{2}x}{(1+\\cos x)^{2}}$。",
+     "textEn": "Quotient rule: $\\dfrac{dy}{dx}=\\dfrac{\\cos x(1+\\cos x)-\\sin x(-\\sin x)}{(1+\\cos x)^{2}}=\\dfrac{\\cos x+\\cos^{2}x+\\sin^{2}x}{(1+\\cos x)^{2}}$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "用 $\\sin^{2}x+\\cos^{2}x=1$：$\\dfrac{dy}{dx}=\\dfrac{1+\\cos x}{(1+\\cos x)^{2}}=\\dfrac{1}{1+\\cos x}$。",
+     "textEn": "Using $\\sin^{2}x+\\cos^{2}x=1$: $\\dfrac{dy}{dx}=\\dfrac{1+\\cos x}{(1+\\cos x)^{2}}=\\dfrac{1}{1+\\cos x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "代入 $x=\\dfrac{\\pi}{4}$：$\\cos\\dfrac{\\pi}{4}=\\dfrac{\\sqrt2}{2}$，$\\dfrac{dy}{dx}=\\dfrac{1}{1+\\frac{\\sqrt2}{2}}=\\dfrac{2}{2+\\sqrt2}$。",
+     "textEn": "Put $x=\\dfrac{\\pi}{4}$: $\\cos\\dfrac{\\pi}{4}=\\dfrac{\\sqrt2}{2}$, so $\\dfrac{dy}{dx}=\\dfrac{1}{1+\\frac{\\sqrt2}{2}}=\\dfrac{2}{2+\\sqrt2}$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "分母有理化：$\\dfrac{2}{2+\\sqrt2}\\cdot\\dfrac{2-\\sqrt2}{2-\\sqrt2}=\\dfrac{2(2-\\sqrt2)}{4-2}=2-\\sqrt2$。故切线斜率 $m=2-\\sqrt2$。",
+     "textEn": "Rationalise: $\\dfrac{2}{2+\\sqrt2}\\cdot\\dfrac{2-\\sqrt2}{2-\\sqrt2}=\\dfrac{2(2-\\sqrt2)}{4-2}=2-\\sqrt2$. The tangent slope is $m=2-\\sqrt2$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "半角公式先化简：$\\dfrac{\\sin x}{1+\\cos x}=\\tan\\dfrac{x}{2}$，故 $y=\\tan\\dfrac{x}{2}$，$\\dfrac{dy}{dx}=\\dfrac12\\sec^{2}\\dfrac{x}{2}$。代 $x=\\dfrac{\\pi}{4}$：$\\dfrac12\\cdot\\dfrac{1}{\\cos^{2}\\frac{\\pi}{8}}$，而 $\\cos^{2}\\dfrac{\\pi}{8}=\\dfrac{1+\\cos\\frac{\\pi}{4}}{2}=\\dfrac{2+\\sqrt2}{4}$，所以斜率为 $\\dfrac12\\cdot\\dfrac{4}{2+\\sqrt2}=\\dfrac{2}{2+\\sqrt2}=2-\\sqrt2$，与上面一致。",
+     "textEn": "Simplify with the half-angle identity first: $\\dfrac{\\sin x}{1+\\cos x}=\\tan\\dfrac{x}{2}$, so $y=\\tan\\dfrac{x}{2}$ and $\\dfrac{dy}{dx}=\\dfrac12\\sec^{2}\\dfrac{x}{2}$. At $x=\\dfrac{\\pi}{4}$ this is $\\dfrac12\\cdot\\dfrac{1}{\\cos^{2}\\frac{\\pi}{8}}$, and $\\cos^{2}\\dfrac{\\pi}{8}=\\dfrac{1+\\cos\\frac{\\pi}{4}}{2}=\\dfrac{2+\\sqrt2}{4}$, so the slope is $\\dfrac12\\cdot\\dfrac{4}{2+\\sqrt2}=2-\\sqrt2$ — the same value."
+    }
+   ]
+  },
+  {
+   "no": "4b",
+   "date": "2026-10-28",
+   "page": 9,
+   "file": "2026-10-28-p09-4.webp",
+   "nq": "notes/q/ch28/2026-10-28-p09-4.webp",
+   "topicZh": "切线存在性·反证",
+   "topicEn": "Nonexistence of a horizontal tangent",
+   "zh": "证明曲线 $4xy-3x^{2}+4=0$ 没有水平切线。",
+   "en": "Prove that the curve $4xy-3x^{2}+4=0$ has no horizontal tangent.",
+   "hint": "水平切线就是斜率为 $0$：先求 $\\dfrac{dy}{dx}$，令它等于 $0$，再看这个条件能不能与曲线方程同时成立。",
+   "hintEn": "A horizontal tangent simply means slope $0$: find $\\dfrac{dy}{dx}$, set it to $0$, and see whether that condition can coexist with the equation of the curve.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "两边对 $x$ 求导（$4xy$ 用乘积法则）：$4y+4x\\dfrac{dy}{dx}-6x+0=0$。",
+     "textEn": "Differentiate both sides (product rule on $4xy$): $4y+4x\\dfrac{dy}{dx}-6x+0=0$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "解出 $\\dfrac{dy}{dx}=\\dfrac{6x-4y}{4x}=\\dfrac{3x-2y}{2x}$。",
+     "textEn": "Solve for $\\dfrac{dy}{dx}=\\dfrac{6x-4y}{4x}=\\dfrac{3x-2y}{2x}$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "若存在水平切线，则 $\\dfrac{dy}{dx}=0$，得 $3x-2y=0$，即 $y=\\dfrac32x$。",
+     "textEn": "A horizontal tangent would need $\\dfrac{dy}{dx}=0$, so $3x-2y=0$, i.e. $y=\\dfrac32x$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "把 $y=\\dfrac32x$ 代回曲线：$4x\\cdot\\dfrac32x-3x^{2}+4=6x^{2}-3x^{2}+4=3x^{2}+4=0$，即 $x^{2}=-\\dfrac43$，无实数解。",
+     "textEn": "Substituting $y=\\dfrac32x$ back into the curve: $4x\\cdot\\dfrac32x-3x^{2}+4=6x^{2}-3x^{2}+4=3x^{2}+4=0$, i.e. $x^{2}=-\\dfrac43$, which has no real solution."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "故这样的点不存在：曲线上处处 $\\dfrac{dy}{dx}\\ne0$，没有水平切线。",
+     "textEn": "Such a point therefore does not exist: $\\dfrac{dy}{dx}\\ne0$ everywhere on the curve, so there is no horizontal tangent."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "先把 $y$ 解出来会更一目了然：$y=\\dfrac{3x^{2}-4}{4x}=\\dfrac34x-\\dfrac{1}{x}$，于是 $\\dfrac{dy}{dx}=\\dfrac34+\\dfrac{1}{x^{2}}$。由于 $\\dfrac{1}{x^{2}}>0$，斜率恒大于 $\\dfrac34$，根本不可能等于 $0$ —— 连「解方程」都不必做。",
+     "textEn": "Solving for $y$ first makes it obvious: $y=\\dfrac{3x^{2}-4}{4x}=\\dfrac34x-\\dfrac{1}{x}$, hence $\\dfrac{dy}{dx}=\\dfrac34+\\dfrac{1}{x^{2}}$. Since $\\dfrac{1}{x^{2}}>0$ the slope always exceeds $\\dfrac34$ and can never be $0$ — no equation solving is even needed."
+    }
+   ]
+  },
+  {
+   "no": "2b",
+   "date": "2026-10-28",
+   "page": 10,
+   "file": "2026-10-28-p10-2.webp",
+   "nq": "notes/q/ch28/2026-10-28-p10-2.webp",
+   "topicZh": "奇偶函数·复合",
+   "topicEn": "Parity of a composite function",
+   "zh": "已知 $f$ 是奇函数，$g$ 是偶函数，以下关于它们的合成函数的叙述，哪一个是对的？",
+   "en": "Given that $f$ is an odd function and $g$ is an even function, which statement about their composite is correct?",
+   "opts": [
+    {
+     "zh": "$f\\circ g$ 是奇函数",
+     "en": "$f\\circ g$ is odd"
+    },
+    {
+     "zh": "$f\\circ g$ 是偶函数",
+     "en": "$f\\circ g$ is even"
+    },
+    {
+     "zh": "$f\\circ g$ 是奇函数也是偶函数",
+     "en": "$f\\circ g$ is both odd and even"
+    },
+    {
+     "zh": "$f\\circ g$ 不是奇函数也不是偶函数",
+     "en": "$f\\circ g$ is neither odd nor even"
+    }
+   ],
+   "ans": "B",
+   "hint": "直接按定义算 $(f\\circ g)(-x)$，看看 $g$ 的偶性先把负号吃掉、$f$ 的奇性还起不起作用。",
+   "hintEn": "Just compute $(f\\circ g)(-x)$ from the definition: the evenness of $g$ kills the minus sign first, and then ask whether the oddness of $f$ still does anything.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "设 $h(x)=(f\\circ g)(x)=f(g(x))$。",
+     "textEn": "Let $h(x)=(f\\circ g)(x)=f(g(x))$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "算 $h(-x)=f(g(-x))$。因 $g$ 是偶函数，$g(-x)=g(x)$，故 $h(-x)=f(g(x))=h(x)$。",
+     "textEn": "Compute $h(-x)=f(g(-x))$. Since $g$ is even, $g(-x)=g(x)$, so $h(-x)=f(g(x))=h(x)$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "由定义 $f\\circ g$ 是偶函数，选 B。注意 $f$ 的奇性在这里没有出场：内层先把负号消除了。",
+     "textEn": "By definition $f\\circ g$ is even, so B. Note the oddness of $f$ never enters: the inner function has already removed the minus sign."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "举例核验：取 $f(x)=x^{3}$（奇）、$g(x)=x^{2}$（偶），则 $(f\\circ g)(x)=x^{6}$ 是偶函数；再取 $f(x)=x$、$g(x)=\\cos x$，得 $(f\\circ g)(x)=\\cos x$，仍是偶函数。两个例子都落在 B。",
+     "textEn": "Test with examples: take $f(x)=x^{3}$ (odd) and $g(x)=x^{2}$ (even), then $(f\\circ g)(x)=x^{6}$, which is even; take $f(x)=x$ and $g(x)=\\cos x$, then $(f\\circ g)(x)=\\cos x$, again even. Both examples land on B."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿在选项上方标了 odd / even 并圈 B。补充一条容易混的：反过来的 $g\\circ f$ 也是偶函数（$g(f(-x))=g(-f(x))=g(f(x))$）；只有 $g$ 是奇函数时，$f\\circ g$ 才会是奇函数。所以「奇数复合偶数一定是偶」这句话对两个方向都成立，但结论的方向取决于哪个函数在里层。",
+     "textEn": "The teacher wrote odd / even above the options and circled B. One nearby fact worth keeping: the other order $g\\circ f$ is even as well, since $g(f(-x))=g(-f(x))=g(f(x))$; $f\\circ g$ becomes odd only when $g$ is odd. So the parity of the composite is decided by the inner function."
+    }
+   ]
+  },
+  {
+   "no": "12",
+   "date": "2026-10-28",
+   "page": 10,
+   "file": "2026-10-28-p10-12.webp",
+   "nq": "notes/q/ch28/2026-10-28-p10-12.webp",
+   "figs": [
+    {
+     "src": "notes/q/ch28/2026-10-28-p10-12-fig.svg",
+     "alt": "T 与 E 的格点图",
+     "caption": "格点：矩形 $T$ 与圆 $E$（深色点在 $T\\cap E$ 内，金色点在 $E$ 而不在 $T$ 内）",
+     "captionEn": "Lattice points of the rectangle $T$ and the disc $E$ (dark: inside $T\\cap E$; gold: in $E$ but outside $T$)"
+    }
+   ],
+   "topicZh": "集合与概率·格点计数",
+   "topicEn": "Sets and probability: counting lattice points",
+   "zh": "令 $T=\\{(x,y)\\mid -2\\le x\\le 2,\\ -3\\le y\\le 4,\\ x\\in\\mathbb Z,\\ y\\in\\mathbb Z\\}$，$E=\\{(x,y)\\mid x^{2}+y^{2}-2x+3y-4\\le 0,\\ x\\in\\mathbb Z,\\ y\\in\\mathbb Z\\}$。(a) 求集合 $T$ 的元素个数。(b) 作图，求集合 $E$ 的元素个数。(c) 设样本空间为 $T\\cup E$，且假设其中的每个点都有相等的概率被抽取，求 $P(E\\mid T)$ 及 $P(T\\mid E)$。",
+   "en": "Let $T=\\{(x,y)\\mid -2\\le x\\le 2,\\ -3\\le y\\le 4,\\ x\\in\\mathbb Z,\\ y\\in\\mathbb Z\\}$ and $E=\\{(x,y)\\mid x^{2}+y^{2}-2x+3y-4\\le 0,\\ x\\in\\mathbb Z,\\ y\\in\\mathbb Z\\}$. (a) Find the number of elements of $T$. (b) By drawing a diagram, find the number of elements of $E$. (c) Take $T\\cup E$ as the sample space and assume every point in it is equally likely; find $P(E\\mid T)$ and $P(T\\mid E)$.",
+   "hint": "$T$ 是矩形里的格点，直接乘；$E$ 先把不等式配方成圆，再按每一列 $x$ 数有几个整数 $y$ 落在圆内。",
+   "hintEn": "$T$ is the lattice points in a rectangle, so multiply; for $E$ complete the square into a disc, then count, column by column, how many integer $y$ lie inside it.",
+   "sol": [
+    {
+     "label": "1",
+     "labelEn": "1",
+     "text": "(a) $x$ 可取 $-2,-1,0,1,2$ 共 $5$ 个值，$y$ 可取 $-3$ 至 $4$ 共 $8$ 个值，故 $|T|=5\\times8=40$。",
+     "textEn": "(a) $x$ takes the $5$ values $-2,-1,0,1,2$ and $y$ takes the $8$ values from $-3$ to $4$, so $|T|=5\\times8=40$."
+    },
+    {
+     "label": "2",
+     "labelEn": "2",
+     "text": "(b) 配方：$x^{2}-2x+y^{2}+3y-4\\le0\\iff(x-1)^{2}+\\left(y+\\dfrac32\\right)^{2}\\le 1+\\dfrac94+4=\\dfrac{29}{4}$。圆心 $\\left(1,-\\dfrac32\\right)$，半径 $\\dfrac{\\sqrt{29}}{2}\\approx2.69$。",
+     "textEn": "(b) Complete the square: $x^{2}-2x+y^{2}+3y-4\\le0\\iff(x-1)^{2}+\\left(y+\\dfrac32\\right)^{2}\\le 1+\\dfrac94+4=\\dfrac{29}{4}$. The centre is $\\left(1,-\\dfrac32\\right)$ and the radius $\\dfrac{\\sqrt{29}}{2}\\approx2.69$."
+    },
+    {
+     "label": "3",
+     "labelEn": "3",
+     "text": "逐列数整数点：令 $d=x-1$。$d=0,\\pm1$ 时 $\\left|y+\\dfrac32\\right|\\le2.5$ 给出 $y=-4,-3,-2,-1,0,1$ 共 $6$ 点；$d=\\pm2$ 时 $\\left|y+\\dfrac32\\right|\\le1.8$ 给出 $y=-3,-2,-1,0$ 共 $4$ 点；$|d|\\ge3$ 无点。故 $|E|=6+6+6+4+4=26$。",
+     "textEn": "Count column by column, writing $d=x-1$. For $d=0,\\pm1$ the bound $\\left|y+\\dfrac32\\right|\\le2.5$ gives $y=-4,-3,-2,-1,0,1$, six points; for $d=\\pm2$ the bound $\\left|y+\\dfrac32\\right|\\le1.8$ gives $y=-3,-2,-1,0$, four points; for $|d|\\ge3$ there is none. Hence $|E|=6+6+6+4+4=26$."
+    },
+    {
+     "label": "4",
+     "labelEn": "4",
+     "text": "(c) 先数 $T\\cap E$：$x=0,1,2$ 三列各 $5$ 点（$y=-4$ 已出 $T$ 的下界），$x=-1$ 一列 $4$ 点，$x=-2$ 无点，故 $|T\\cap E|=5+5+5+4=19$。",
+     "textEn": "(c) Count $T\\cap E$ first: the columns $x=0,1,2$ each give $5$ points ($y=-4$ lies below the range of $T$), the column $x=-1$ gives $4$, and $x=-2$ gives none, so $|T\\cap E|=5+5+5+4=19$."
+    },
+    {
+     "label": "5",
+     "labelEn": "5",
+     "text": "于是 $|T\\cup E|=|T|+|E|-|T\\cap E|=40+26-19=47$。",
+     "textEn": "Thus $|T\\cup E|=|T|+|E|-|T\\cap E|=40+26-19=47$."
+    },
+    {
+     "label": "6",
+     "labelEn": "6",
+     "text": "按条件概率定义：$P(E\\mid T)=\\dfrac{|T\\cap E|}{|T|}=\\dfrac{19}{40}$，$P(T\\mid E)=\\dfrac{|T\\cap E|}{|E|}=\\dfrac{19}{26}$。",
+     "textEn": "By the definition of conditional probability, $P(E\\mid T)=\\dfrac{|T\\cap E|}{|T|}=\\dfrac{19}{40}$ and $P(T\\mid E)=\\dfrac{|T\\cap E|}{|E|}=\\dfrac{19}{26}$."
+    },
+    {
+     "label": "另解",
+     "labelEn": "Another way",
+     "text": "也可以用 $T\\cup E$ 作分母交叉验证：$P(T)=\\dfrac{40}{47}$、$P(E)=\\dfrac{26}{47}$、$P(T\\cap E)=\\dfrac{19}{47}$，于是 $P(E\\mid T)=\\dfrac{19/47}{40/47}=\\dfrac{19}{40}$、$P(T\\mid E)=\\dfrac{19/47}{26/47}=\\dfrac{19}{26}$，两者互为校验。顺带一提 $P(E\\mid T)+P(T\\mid E)\\ne1$：条件概率的两个方向分母不同，不能相加当互补。",
+     "textEn": "A cross-check with $T\\cup E$ as denominator: $P(T)=\\dfrac{40}{47}$, $P(E)=\\dfrac{26}{47}$ and $P(T\\cap E)=\\dfrac{19}{47}$, so $P(E\\mid T)=\\dfrac{19/47}{40/47}=\\dfrac{19}{40}$ and $P(T\\mid E)=\\dfrac{19/47}{26/47}=\\dfrac{19}{26}$. Note also that $P(E\\mid T)+P(T\\mid E)\\ne1$: the two conditional probabilities have different denominators and are not complementary."
+    },
+    {
+     "label": "备注",
+     "labelEn": "Note",
+     "text": "原稿这道题只抄了题干与配分（$1\\%$、$5\\%$、$4\\%$），没有写出答案，本站补算如上。「作图」一项已按 $T$ 的矩形、$E$ 的圆以及 $26$ 个整数点补出图形（见题干下方图）。$E$ 不受 $T$ 的范围限制，所以 $y=-4$ 那一排与 $x=3$ 那一列虽然出了 $T$，仍属于 $E$ —— 这是 $(b)$ 与 $(a)$ 数字不能互套的原因。",
+     "textEn": "The teacher only copied the wording and the marks ($1\\%$, $5\\%$, $4\\%$) and wrote no answer, so the working above is ours. The 「draw a diagram」 part is supplied under the question. Note that $E$ is not confined to the range of $T$: the row $y=-4$ and the column $x=3$ lie outside $T$ but still belong to $E$, which is why the counts in (a) and (b) cannot be reused for each other."
+    }
+   ]
+  }
  ]
 }
