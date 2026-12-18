@@ -153,7 +153,7 @@
     }
     const items = q
       ? idxCache.filter((x) => (x.t + " " + x.s).toLowerCase().includes(q)).slice(0, 24)
-      : idxCache.filter((x) => x.k === "ch" || x.k === "p").slice(0, 14);
+      : idxCache.filter((x) => x.k === "ch" || x.k === "p");
     curHits = items;
     activeIdx = 0;
     if (!items.length) {
