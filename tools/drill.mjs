@@ -53,13 +53,16 @@ const html = `<!DOCTYPE html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/drill.css?v=${VER}">
+<style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script>
 </head><body data-lang="zh">
 <header class="topbar"><div class="wrap">
-  <a class="brand" href="index.html"><i>μ</i>uecmath<small>Papers</small></a>
+  <a class="brand" href="index.html"><i>μ</i>uecmath<small data-zh="题库" data-en="Papers">题库</small></a>
   <nav class="nav">
-    <a href="index.html">题库</a><a href="index.html#chapters">章节</a>
-    <a href="drill.html" aria-current="page">组卷</a><a href="chapters/practice-01.html">笔记</a>
+    <a href="index.html" data-zh="题库" data-en="Papers">题库</a><a href="chapters/index.html" data-zh="章节" data-en="Chapters">章节</a>
+    <a href="drill.html" aria-current="page" data-zh="组卷" data-en="Drill">组卷</a><a href="chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="about.html" data-zh="说明" data-en="About">说明</a>
   </nav>
+  <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)"><span>⌘K</span></button>
   <div class="lang"><button data-lang-btn="zh" aria-pressed="true">ZH</button><button data-lang-btn="en" aria-pressed="false">EN</button></div>
 </div></header>
 
@@ -97,6 +100,7 @@ const html = `<!DOCTYPE html>
 <script src="assets/katex/katex.min.js"></script>
 <script src="data/drill.js"></script>
 <script src="assets/drill.js?v=${VER}"></script>
+<script>(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";document.head.appendChild(s);})();</script>
 </body></html>`;
 
 fs.writeFileSync(path.join(ROOT, "drill.html"), html, "utf8");

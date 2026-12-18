@@ -54,6 +54,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -395,7 +396,8 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="巴生滨华中学" data-en="Pin Hwa High School">巴生滨华中学</small></a>
@@ -429,7 +431,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q1" data-mk-label="1" data-mk-ch="CH 10" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q1" data-mk-stem="如果一个三角形的三个角之比为 4:5:6，其周长为 100 cm，试求其最大的边与最小的边的和。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q1" data-mk-label="1" data-mk-ch="CH 10" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q1" data-mk-stem="如果一个三角形的三个角之比为 $4:5:6$，其周长为 $100$ cm，试求其最大的边与最小的边的和。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -498,7 +500,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q2" data-mk-label="2" data-mk-ch="CH 10" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q2" data-mk-stem="图 1 所示是一锐角三角形 ABC，其中 BC=2，AC=1 及 AB=c，下列哪项是正确的？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q2" data-mk-label="2" data-mk-ch="CH 10" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q2" data-mk-stem="图 1 所示是一锐角三角形 $ABC$，其中 $BC=2$，$AC=1$ 及 $AB=c$，下列哪项是正确的？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -716,7 +718,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q3" data-mk-label="3" data-mk-ch="CH 09" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q3" data-mk-stem="\cos^{2}2x+2\sin^{2}x 的最小值是" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q3" data-mk-label="3" data-mk-ch="CH 09" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q3" data-mk-stem="$\cos^{2}2x+2\sin^{2}x$ 的最小值是" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -785,7 +787,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q4" data-mk-label="4" data-mk-ch="CH 09" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q4" data-mk-stem="若 \tan^{-1}x+\tan^{-1}\dfrac{2(1-x)}{3}=\dfrac{\pi}{4}，则 x=?" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q4" data-mk-label="4" data-mk-ch="CH 09" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q4" data-mk-stem="若 $\tan^{-1}x+\tan^{-1}\dfrac{2(1-x)}{3}=\dfrac{\pi}{4}$，则 $x=?$" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -854,7 +856,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q5" data-mk-label="5" data-mk-ch="CH 33" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q5" data-mk-stem="若抛物线 y=ax^{2}+bx+c 的图像通过所有 4 个象限，则其系数的关系是什么？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q5" data-mk-label="5" data-mk-ch="CH 33" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q5" data-mk-stem="若抛物线 $y=ax^{2}+bx+c$ 的图像通过所有 4 个象限，则其系数的关系是什么？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -923,7 +925,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q6" data-mk-label="6" data-mk-ch="CH 03" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q6" data-mk-stem="设 f(x)=x^{3}+3x^{2}+ax+2，g(x)=x^{2}+bx+1，式中 a,b\in\mathbf{R}。若 f(x) 能被 g(x) 整除，则" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q6" data-mk-label="6" data-mk-ch="CH 03" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q6" data-mk-stem="设 $f(x)=x^{3}+3x^{2}+ax+2$，$g(x)=x^{2}+bx+1$，式中 $a,b\in\mathbf{R}$。若 $f(x)$ 能被 $g(x)$ 整除，则" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -992,7 +994,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q7" data-mk-label="7" data-mk-ch="CH 12" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q7" data-mk-stem="已知 \log_{2}3=p 及 \log_{5}2=q，求 \log_{10}9 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q7" data-mk-label="7" data-mk-ch="CH 12" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q7" data-mk-stem="已知 $\log_{2}3=p$ 及 $\log_{5}2=q$，求 $\log_{10}9$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1130,7 +1132,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q9" data-mk-label="9" data-mk-ch="CH 17" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q9" data-mk-stem="已知 \overrightarrow{PQ}=\begin{pmatrix}3\\-2\end{pmatrix} 及 \overrightarrow{QR}=\begin{pmatrix}a\\b\end{pmatrix}。若 P、Q、R " aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q9" data-mk-label="9" data-mk-ch="CH 17" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q9" data-mk-stem="已知 $\overrightarrow{PQ}=\begin{pmatrix}3\\-2\end{pmatrix}$ 及 $\overrightarrow{QR}=\begin{pmatrix}a\\b\end{pmatrix}$。若 $P$、$Q$、$R$ 共线，则" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1243,7 +1245,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q10" data-mk-label="10" data-mk-ch="CH 34" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q10" data-mk-stem="i^{1923}+i^{1924}+i^{1925}+\cdots+i^{2023}=?" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q10" data-mk-label="10" data-mk-ch="CH 34" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q10" data-mk-stem="$i^{1923}+i^{1924}+i^{1925}+\cdots+i^{2023}=?$" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1312,7 +1314,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q11" data-mk-label="11" data-mk-ch="CH 16" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q11" data-mk-stem="已知两圆 x^{2}+y^{2}+kx-6y+5=0 与 x^{2}+y^{2}+2x+y-1=0 正交，求 k 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q11" data-mk-label="11" data-mk-ch="CH 16" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q11" data-mk-stem="已知两圆 $x^{2}+y^{2}+kx-6y+5=0$ 与 $x^{2}+y^{2}+2x+y-1=0$ 正交，求 $k$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1381,7 +1383,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q12" data-mk-label="12" data-mk-ch="CH 32" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q12" data-mk-stem="应用移轴，将方程式 xy+4x+5y+4=0 变换为 x'y'=16，试求新原点的原坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q12" data-mk-label="12" data-mk-ch="CH 32" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q12" data-mk-stem="应用移轴，将方程式 $xy+4x+5y+4=0$ 变换为 $x'y'=16$，试求新原点的原坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1450,7 +1452,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q13" data-mk-label="13" data-mk-ch="CH 01" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q13" data-mk-stem="下列哪一个曲线与直线 x+y=0 恰有两个交点？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q13" data-mk-label="13" data-mk-ch="CH 01" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q13" data-mk-stem="下列哪一个曲线与直线 $x+y=0$ 恰有两个交点？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -1519,7 +1521,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q14" data-mk-label="14" data-mk-ch="CH 33" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q14" data-mk-stem="求椭圆 \dfrac{(x+2)^{2}}{25}+\dfrac{(y-3)^{2}}{16}=1 的两个焦点的距离。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q14" data-mk-label="14" data-mk-ch="CH 33" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q14" data-mk-stem="求椭圆 $\dfrac{(x+2)^{2}}{25}+\dfrac{(y-3)^{2}}{16}=1$ 的两个焦点的距离。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -1606,7 +1608,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q15" data-mk-label="15" data-mk-ch="CH 28" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q15" data-mk-stem="一曲线的方程式为 \dfrac{y}{1+y}+\dfrac{x}{1+x}-x^{2}y^{3}=0。求该曲线在点 (1,1) 处的切线方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q15" data-mk-label="15" data-mk-ch="CH 28" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q15" data-mk-stem="一曲线的方程式为 $\dfrac{y}{1+y}+\dfrac{x}{1+x}-x^{2}y^{3}=0$。求该曲线在点 $(1,1)$ 处的切线方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -1675,7 +1677,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q16" data-mk-label="16" data-mk-ch="CH 23" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q16" data-mk-stem="\displaystyle\int_{0}^{2}\dfrac{x\,dx}{\sqrt{4x^{2}+9}}=" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q16" data-mk-label="16" data-mk-ch="CH 23" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q16" data-mk-stem="$\displaystyle\int_{0}^{2}\dfrac{x\,dx}{\sqrt{4x^{2}+9}}=$" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -1788,7 +1790,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q17" data-mk-label="17" data-mk-ch="CH 23" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q17" data-mk-stem="已知 f(x)=x^{2}+x+1，求 \displaystyle\int_{0}^{2}f'(1-x)\,dx 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q17" data-mk-label="17" data-mk-ch="CH 23" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q17" data-mk-stem="已知 $f(x)=x^{2}+x+1$，求 $\displaystyle\int_{0}^{2}f'(1-x)\,dx$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -1857,7 +1859,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q18" data-mk-label="18" data-mk-ch="CH 22" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q18" data-mk-stem="已知 y=x\cos^{-1}x-\sqrt{1-x^{2}}。求 x=0 时 \dfrac{dy}{dx} 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q18" data-mk-label="18" data-mk-ch="CH 22" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q18" data-mk-stem="已知 $y=x\cos^{-1}x-\sqrt{1-x^{2}}$。求 $x=0$ 时 $\dfrac{dy}{dx}$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -2010,7 +2012,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q19" data-mk-label="19" data-mk-ch="CH 24" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q19" data-mk-stem="图 2 所示为极坐标方程式 r=\cos3\theta，0\le\theta\le\pi 所代表的曲线，求此曲线所包围区域的面积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q19" data-mk-label="19" data-mk-ch="CH 24" data-mk-src="2024 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2024-pinhua-II.html#q19" data-mk-stem="图 2 所示为极坐标方程式 $r=\cos3\theta$，$0\le\theta\le\pi$ 所代表的曲线，求此曲线所包围区域的面积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p08.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.8 ↗" data-en="p.8 ↗">原页 p.8 ↗</a>
             </div>
           </div>
@@ -2085,7 +2087,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q20" data-mk-label="20" data-mk-ch="CH 30" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q20" data-mk-stem="求方程式 y''-11y'+30y=0 的通解。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pinhua-II:q20" data-mk-label="20" data-mk-ch="CH 30" data-mk-src="2024 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2024-pinhua-II.html#q20" data-mk-stem="求方程式 $y''-11y'+30y=0$ 的通解。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pinhua-II/p08.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.8 ↗" data-en="p.8 ↗">原页 p.8 ↗</a>
             </div>
           </div>
@@ -3895,6 +3897,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

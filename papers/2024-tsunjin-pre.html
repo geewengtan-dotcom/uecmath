@@ -54,6 +54,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -395,7 +396,8 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="吉隆坡循人中学" data-en="Tsun Jin High School">吉隆坡循人中学</small></a>
@@ -429,7 +431,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q1" data-mk-label="1" data-mk-ch="CH 02" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q1" data-mk-stem="若方程式 2x^{2}+mx-3=0 的两个根是 \alpha 和 \beta，且 \alpha^{2}+\beta^{2}=7，求 m 的可能值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q1" data-mk-label="1" data-mk-ch="CH 02" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q1" data-mk-stem="若方程式 $2x^{2}+mx-3=0$ 的两个根是 $\alpha$ 和 $\beta$，且 $\alpha^{2}+\beta^{2}=7$，求 $m$ 的可能值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -498,7 +500,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q2" data-mk-label="2" data-mk-ch="CH 02" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q2" data-mk-stem="已知曲线 y=9kx^{2}+x^{2}+3kx+x+\dfrac14 与 x 轴不相交，求 k 的取值范围。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q2" data-mk-label="2" data-mk-ch="CH 02" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q2" data-mk-stem="已知曲线 $y=9kx^{2}+x^{2}+3kx+x+\dfrac14$ 与 $x$ 轴不相交，求 $k$ 的取值范围。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -567,7 +569,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q3" data-mk-label="3" data-mk-ch="CH 05" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q3" data-mk-stem="已知函数 f(x)=\dfrac{30}{ax+b}，x\neq-\dfrac{b}{a}。若 f(1)=-30，f(3)=6，求 a^{2}+b^{2} 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q3" data-mk-label="3" data-mk-ch="CH 05" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q3" data-mk-stem="已知函数 $f(x)=\dfrac{30}{ax+b}$，$x\neq-\dfrac{b}{a}$。若 $f(1)=-30$，$f(3)=6$，求 $a^{2}+b^{2}$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -636,7 +638,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q4" data-mk-label="4" data-mk-ch="CH 04" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q4" data-mk-stem="已知 \sqrt{36-16\sqrt2}=m\sqrt2-n，其中 m 与 n 为整数。求 m 与 n 的乘积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q4" data-mk-label="4" data-mk-ch="CH 04" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q4" data-mk-stem="已知 $\sqrt{36-16\sqrt2}=m\sqrt2-n$，其中 $m$ 与 $n$ 为整数。求 $m$ 与 $n$ 的乘积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -769,7 +771,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q5" data-mk-label="5" data-mk-ch="CH 20" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q5" data-mk-stem="若 \left(\dfrac{x}{k}+\dfrac{1}{2\sqrt x}\right)^{6} 展开式中的常数项是 \dfrac{5}{48}，求 k 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q5" data-mk-label="5" data-mk-ch="CH 20" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q5" data-mk-stem="若 $\left(\dfrac{x}{k}+\dfrac{1}{2\sqrt x}\right)^{6}$ 展开式中的常数项是 $\dfrac{5}{48}$，求 $k$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -944,7 +946,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q7" data-mk-label="7" data-mk-ch="CH 05" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q7" data-mk-stem="已知函数 f:x\mapsto\dfrac{x+9}{x-5}，x\neq5。求 f^{-1}(3)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q7" data-mk-label="7" data-mk-ch="CH 05" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q7" data-mk-stem="已知函数 $f:x\mapsto\dfrac{x+9}{x-5}$，$x\neq5$。求 $f^{-1}(3)$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1078,7 +1080,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q9" data-mk-label="9" data-mk-ch="CH 11" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q9" data-mk-stem="方程式 2\cos\theta=\cot\theta 在区间 \left[\dfrac{\pi}{2},\dfrac{3\pi}{2}\right] 上有几个解？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q9" data-mk-label="9" data-mk-ch="CH 11" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q9" data-mk-stem="方程式 $2\cos\theta=\cot\theta$ 在区间 $\left[\dfrac{\pi}{2},\dfrac{3\pi}{2}\right]$ 上有几个解？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1147,7 +1149,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q10" data-mk-label="10" data-mk-ch="CH 11" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q10" data-mk-stem="若 2\sec\theta=3，且 \sin\theta&lt;0，则 \operatorname{cosec}\theta\cot\theta= ？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q10" data-mk-label="10" data-mk-ch="CH 11" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q10" data-mk-stem="若 $2\sec\theta=3$，且 $\sin\theta&lt;0$，则 $\operatorname{cosec}\theta\cot\theta=$ ？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1260,7 +1262,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q11" data-mk-label="11" data-mk-ch="CH 18" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q11" data-mk-stem="右图所示一个直棱锥，其底部为一长方形 ABCD 且 V 为顶点。已知 AB=12 cm，BC=10 cm，侧棱 VC=15 cm。求平面 VBC 与底部 ABCD 所成的角。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q11" data-mk-label="11" data-mk-ch="CH 18" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q11" data-mk-stem="右图所示一个直棱锥，其底部为一长方形 $ABCD$ 且 $V$ 为顶点。已知 $AB=12$ cm，$BC=10$ cm，侧棱 $VC=15$ cm。求平面 $VBC$ 与底部 $ABCD$ 所成的角。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1445,7 +1447,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q12" data-mk-label="12" data-mk-ch="CH 08" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q12" data-mk-stem="右图以 O 为圆心的半圆中，半径 OC 与直径 AB 互相垂直。以 B 为圆心，BC 为半径，作弧 AB 交于 D。若半圆 OACB 的半径为 4 cm，求阴影部分的面积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q12" data-mk-label="12" data-mk-ch="CH 08" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q12" data-mk-stem="右图以 $O$ 为圆心的半圆中，半径 $OC$ 与直径 $AB$ 互相垂直。以 $B$ 为圆心，$BC$ 为半径，作弧 $AB$ 交于 $D$。若半圆 $OACB$ 的半径为 4 cm，求阴影部分的面积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1606,7 +1608,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q13" data-mk-label="13" data-mk-ch="CH 01" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q13" data-mk-stem="直线 x-4y+8=0 与 2x-8y-24=0 互相平行。求两平行线的最短距离。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q13" data-mk-label="13" data-mk-ch="CH 01" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q13" data-mk-stem="直线 $x-4y+8=0$ 与 $2x-8y-24=0$ 互相平行。求两平行线的最短距离。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1770,7 +1772,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q14" data-mk-label="14" data-mk-ch="CH 01" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q14" data-mk-stem="若 P(k-10,k-4)、Q(-2,2k-3)、R(k,2k+1) 三点共线，求 k 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q14" data-mk-label="14" data-mk-ch="CH 01" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q14" data-mk-stem="若 $P(k-10,k-4)$、$Q(-2,2k-3)$、$R(k,2k+1)$ 三点共线，求 $k$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1839,7 +1841,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q15" data-mk-label="15" data-mk-ch="CH 19" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q15" data-mk-stem="由数字 0、1、2、3、4、5、6 可组成多少个数字不重复的四位偶数？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q15" data-mk-label="15" data-mk-ch="CH 19" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q15" data-mk-stem="由数字 $0$、$1$、$2$、$3$、$4$、$5$、$6$ 可组成多少个数字不重复的四位偶数？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1908,7 +1910,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q16" data-mk-label="16" data-mk-ch="CH 26" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q16" data-mk-stem="一位篮球选手的罚球命中率是 0.65。若该选手连续罚球 6 次，求至少命中 4 次的概率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q16" data-mk-label="16" data-mk-ch="CH 26" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q16" data-mk-stem="一位篮球选手的罚球命中率是 $0.65$。若该选手连续罚球 6 次，求至少命中 4 次的概率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -1977,7 +1979,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q17" data-mk-label="17" data-mk-ch="CH 22" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q17" data-mk-stem="已知 f(x)=\dfrac{\cos x}{1+\sin x}，求 f'\left(\dfrac{\pi}{2}\right)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q17" data-mk-label="17" data-mk-ch="CH 22" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q17" data-mk-stem="已知 $f(x)=\dfrac{\cos x}{1+\sin x}$，求 $f'\left(\dfrac{\pi}{2}\right)$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -2042,7 +2044,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q18" data-mk-label="18" data-mk-ch="CH 21" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q18" data-mk-stem="求 \displaystyle\lim_{x\to0}\dfrac{1-\cos2x}{5x^{2}} 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q18" data-mk-label="18" data-mk-ch="CH 21" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q18" data-mk-stem="求 $\displaystyle\lim_{x\to0}\dfrac{1-\cos2x}{5x^{2}}$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -2107,7 +2109,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q19" data-mk-label="19" data-mk-ch="CH 22" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q19" data-mk-stem="一半球体的体积每秒增加 6\pi 个立方单位，当体积为 \dfrac{128}{3}\pi 时，求半径的变率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q19" data-mk-label="19" data-mk-ch="CH 22" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L3" data-mk-url="papers/2024-tsunjin-pre.html#q19" data-mk-stem="一半球体的体积每秒增加 $6\pi$ 个立方单位，当体积为 $\dfrac{128}{3}\pi$ 时，求半径的变率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -2172,7 +2174,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q20" data-mk-label="20" data-mk-ch="CH 24" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q20" data-mk-stem="下图所示阴影区域是由曲线 y=-\left(\dfrac12x-k\right)^{2}+9，直线 y=\dfrac12x+1、x=2 及 x=8 所围成。已知阴影区域的面积是 27 平方单位，求 k 的可能值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:q20" data-mk-label="20" data-mk-ch="CH 24" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#q20" data-mk-stem="下图所示阴影区域是由曲线 $y=-\left(\dfrac12x-k\right)^{2}+9$，直线 $y=\dfrac12x+1$、$x=2$ 及 $x=8$ 所围成。已知阴影区域的面积是 27 平方单位，求 $k$ 的可能值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -2247,7 +2249,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:qp2jia-1" data-mk-label="1" data-mk-ch="CH 02" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#qp2jia-1" data-mk-stem="若一元二次方程式 2x^{2}-mx+4=0 与 x^{2}-2x-8=0 有一个相等的正根，求 m 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:qp2jia-1" data-mk-label="1" data-mk-ch="CH 02" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#qp2jia-1" data-mk-stem="若一元二次方程式 $2x^{2}-mx+4=0$ 与 $x^{2}-2x-8=0$ 有一个相等的正根，求 $m$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2296,7 +2298,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:qp2jia-2" data-mk-label="2" data-mk-ch="CH 09" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#qp2jia-2" data-mk-stem="若 \sin\theta=\dfrac{5}{13}，\tan\theta&lt;0，不使用计算机，试求 \dfrac{\sin\theta}{1-\cot\theta}+\dfrac{\cos\theta}{1-\tan\theta} 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:qp2jia-2" data-mk-label="2" data-mk-ch="CH 09" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#qp2jia-2" data-mk-stem="若 $\sin\theta=\dfrac{5}{13}$，$\tan\theta&lt;0$，不使用计算机，试求 $\dfrac{\sin\theta}{1-\cot\theta}+\dfrac{\cos\theta}{1-\tan\theta}$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2355,7 +2357,7 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:qp2jia-3" data-mk-label="3" data-mk-ch="CH 01" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#qp2jia-3" data-mk-stem="已知两点 A(6,0) 及 B(-3,6)，若点 P 在 BA 的延长线上，且 \dfrac{AP}{PB}=\dfrac25，求点 P 的坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-tsunjin-pre:qp2jia-3" data-mk-label="3" data-mk-ch="CH 01" data-mk-src="2024 吉隆坡循人中学" data-mk-lv="L2" data-mk-url="papers/2024-tsunjin-pre.html#qp2jia-3" data-mk-stem="已知两点 $A(6,0)$ 及 $B(-3,6)$，若点 $P$ 在 $BA$ 的延长线上，且 $\dfrac{AP}{PB}=\dfrac25$，求点 $P$ 的坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-tsunjin-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -3048,7 +3050,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
           <div class="qcolophon">
             <span class="col-topic" data-zh="物价指数与常态分布" data-en="Index numbers and the normal distribution">物价指数与常态分布</span>
             <span>·</span><a href="../chapters/22.html">CH 22</a>
-            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高级数学 · L4" data-en="Adv Maths · L4">高级数学 · L4</span>
             <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
@@ -3058,7 +3060,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
           
           <div class="part">
             <span class="plabel">(a)(i)</span>
-            <a class="cchip" href="../chapters/22.html">22</a>
+            <a class="cchip" href="../chapters/25.html">25</a>
             <div class="pbody">
               <p class="stem" data-lang="en">With 2021 as base, the 2022 price index is 109.8; find <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span>.</p>
               <p class="stem" data-lang="zh">以 2021 年为基期，2022 年的物价指数为 109.8，求 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的值。</p>
@@ -3307,6 +3309,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

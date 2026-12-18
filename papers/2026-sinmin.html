@@ -54,6 +54,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -395,7 +396,8 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="双溪大年新民独立中学" data-en="Sin Min High School">双溪大年新民独立中学</small></a>
@@ -429,7 +431,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q1" data-mk-label="1" data-mk-ch="CH 02" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q1" data-mk-stem="已知 g(x)=kx^{2}+2kx+1，其中 k 为常数。若 g(1)+g(-3)=20，求 k 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q1" data-mk-label="1" data-mk-ch="CH 02" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q1" data-mk-stem="已知 $g(x)=kx^{2}+2kx+1$，其中 $k$ 为常数。若 $g(1)+g(-3)=20$，求 $k$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -505,7 +507,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q2" data-mk-label="2" data-mk-ch="CH 02" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q2" data-mk-stem="图 2 所示为函数 f(x)=2x^{2}-3x+k 的图像，求 k 的取值范围。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q2" data-mk-label="2" data-mk-ch="CH 02" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q2" data-mk-stem="图 2 所示为函数 $f(x)=2x^{2}-3x+k$ 的图像，求 $k$ 的取值范围。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -580,7 +582,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q3" data-mk-label="3" data-mk-ch="CH 01" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q3" data-mk-stem="已知直线 ax+by=3 的斜率为 \dfrac{2}{3} 且经过点 (-6,-5)，求 a 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q3" data-mk-label="3" data-mk-ch="CH 01" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q3" data-mk-stem="已知直线 $ax+by=3$ 的斜率为 $\dfrac{2}{3}$ 且经过点 $(-6,-5)$，求 $a$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -649,7 +651,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q4" data-mk-label="4" data-mk-ch="CH 02" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q4" data-mk-stem="已知曲线 y=2x^{2}+5x+k 与直线 y=x 相切，求 k 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q4" data-mk-label="4" data-mk-ch="CH 02" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q4" data-mk-stem="已知曲线 $y=2x^{2}+5x+k$ 与直线 $y=x$ 相切，求 $k$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -718,7 +720,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q5" data-mk-label="5" data-mk-ch="CH 01" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q5" data-mk-stem="已知两点 A(0,2) 及 B(3,4)。若点 P 在 AB 的延长线上使得 AP:BP=3:2，求点 P 的坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q5" data-mk-label="5" data-mk-ch="CH 01" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q5" data-mk-stem="已知两点 $A(0,2)$ 及 $B(3,4)$。若点 $P$ 在 $AB$ 的延长线上使得 $AP:BP=3:2$，求点 $P$ 的坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -911,7 +913,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q6" data-mk-label="6" data-mk-ch="CH 20" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q6" data-mk-stem="求 \left(2x^{3}-\dfrac{1}{2x^{2}}\right)^{10} 的常数项。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q6" data-mk-label="6" data-mk-ch="CH 20" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q6" data-mk-stem="求 $\left(2x^{3}-\dfrac{1}{2x^{2}}\right)^{10}$ 的常数项。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -984,7 +986,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q7" data-mk-label="7" data-mk-ch="CH 06" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q7" data-mk-stem="解不等式 \dfrac{x^{2}+4x-5}{x^{2}-5x+6}\le 0。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q7" data-mk-label="7" data-mk-ch="CH 06" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q7" data-mk-stem="解不等式 $\dfrac{x^{2}+4x-5}{x^{2}-5x+6}\le 0$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1056,7 +1058,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q8" data-mk-label="8" data-mk-ch="CH 16" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q8" data-mk-stem="求圆 C: x^{2}+y^{2}-8x+2y+8=0 的半径。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q8" data-mk-label="8" data-mk-ch="CH 16" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q8" data-mk-stem="求圆 $C: x^{2}+y^{2}-8x+2y+8=0$ 的半径。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1144,7 +1146,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q9" data-mk-label="9" data-mk-ch="CH 18" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q9" data-mk-stem="图 1 表示一个正四棱锥体 VABCD，其底是矩形。点 A、B、C 和 D 是棱锥的角，其中 AD=BC=24 cm，AB=CD=18 cm。棱锥的顶点位于 V 点，对角线相交于点 O。若棱锥的四条斜棱各长 17 cm，求棱锥体的高度。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q9" data-mk-label="9" data-mk-ch="CH 18" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q9" data-mk-stem="图 1 表示一个正四棱锥体 $VABCD$，其底是矩形。点 $A$、$B$、$C$ 和 $D$ 是棱锥的角，其中 $AD=BC=24$ cm，$AB=CD=18$ cm。棱锥的顶点位于 $V$ 点，对角线相交于点 $O$。若棱锥的四条斜棱各长 17 cm，求棱锥体的高度。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1263,7 +1265,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q10" data-mk-label="10" data-mk-ch="CH 12" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q10" data-mk-stem="化简 \dfrac{5^{2n+3}-4\times 25^{n}}{25^{n}}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q10" data-mk-label="10" data-mk-ch="CH 12" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q10" data-mk-stem="化简 $\dfrac{5^{2n+3}-4\times 25^{n}}{25^{n}}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1332,7 +1334,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q11" data-mk-label="11" data-mk-ch="CH 13" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q11" data-mk-stem="一等差数列的前三项为 x+4、4x-2、2x+7，求 x 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q11" data-mk-label="11" data-mk-ch="CH 13" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q11" data-mk-stem="一等差数列的前三项为 $x+4$、$4x-2$、$2x+7$，求 $x$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1401,7 +1403,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q12" data-mk-label="12" data-mk-ch="CH 14" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q12" data-mk-stem="已知 \begin{vmatrix} a &amp; b\\ c &amp; d\end{vmatrix}=3，求 \begin{vmatrix} -4a &amp; -4b\\ 3c &amp; 3d\end{vmatrix} 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q12" data-mk-label="12" data-mk-ch="CH 14" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q12" data-mk-stem="已知 $\begin{vmatrix} a &amp; b\\ c &amp; d\end{vmatrix}=3$，求 $\begin{vmatrix} -4a &amp; -4b\\ 3c &amp; 3d\end{vmatrix}$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1521,7 +1523,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q13" data-mk-label="13" data-mk-ch="CH 09" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q13" data-mk-stem="以下哪一个是 y=1-2\cos x 的图像？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q13" data-mk-label="13" data-mk-ch="CH 09" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q13" data-mk-stem="以下哪一个是 $y=1-2\cos x$ 的图像？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1596,7 +1598,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q14" data-mk-label="14" data-mk-ch="CH 11" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q14" data-mk-stem="已知 \alpha 为第二象限角且 \tan\alpha=k，求 \cos(\pi-\alpha) 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q14" data-mk-label="14" data-mk-ch="CH 11" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q14" data-mk-stem="已知 $\alpha$ 为第二象限角且 $\tan\alpha=k$，求 $\cos(\pi-\alpha)$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1906,7 +1908,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q16" data-mk-label="16" data-mk-ch="CH 26" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q16" data-mk-stem="甲、乙及丙三位学生的留级概率分别为 \dfrac{1}{8}、\dfrac{1}{4} 及 \dfrac{1}{3}，问明年他们三人还会在同一班级的概率是多少？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q16" data-mk-label="16" data-mk-ch="CH 26" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q16" data-mk-stem="甲、乙及丙三位学生的留级概率分别为 $\dfrac{1}{8}$、$\dfrac{1}{4}$ 及 $\dfrac{1}{3}$，问明年他们三人还会在同一班级的概率是多少？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -1975,7 +1977,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q17" data-mk-label="17" data-mk-ch="CH 21" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q17" data-mk-stem="求 \displaystyle\lim_{x\to -3}\frac{\sqrt{x+7}-2}{x+3}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q17" data-mk-label="17" data-mk-ch="CH 21" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q17" data-mk-stem="求 $\displaystyle\lim_{x\to -3}\frac{\sqrt{x+7}-2}{x+3}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -2242,7 +2244,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q18" data-mk-label="18" data-mk-ch="CH 22" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q18" data-mk-stem="求曲线 y=x^{2}-2x+3 在 x=2 处的法线斜率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q18" data-mk-label="18" data-mk-ch="CH 22" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#q18" data-mk-stem="求曲线 $y=x^{2}-2x+3$ 在 $x=2$ 处的法线斜率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -2311,7 +2313,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q19" data-mk-label="19" data-mk-ch="CH 23" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q19" data-mk-stem="求 \displaystyle\int \frac{4}{x\sqrt{x}}\,dx。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q19" data-mk-label="19" data-mk-ch="CH 23" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q19" data-mk-stem="求 $\displaystyle\int \frac{4}{x\sqrt{x}}\,dx$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -2578,7 +2580,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q20" data-mk-label="20" data-mk-ch="CH 24" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q20" data-mk-stem="已知 \displaystyle\int_{0}^{1}f(x)\,dx=2 及 \displaystyle\int_{0}^{2}f(x)\,dx=12，求 \displaystyle\int_{0}^{1}f(2x)\,dx。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:q20" data-mk-label="20" data-mk-ch="CH 24" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#q20" data-mk-stem="已知 $\displaystyle\int_{0}^{1}f(x)\,dx=2$ 及 $\displaystyle\int_{0}^{2}f(x)\,dx=12$，求 $\displaystyle\int_{0}^{1}f(2x)\,dx$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -2647,7 +2649,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-21" data-mk-label="1" data-mk-ch="CH 15" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#qp2a-21" data-mk-stem="已知两直线 L_{1}:(k-1)x+5y=2k 及 L_{2}:x+(k+3)y=6。若 L_{1} 与 L_{2} 没有交点，求 k 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-21" data-mk-label="1" data-mk-ch="CH 15" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#qp2a-21" data-mk-stem="已知两直线 $L_{1}:(k-1)x+5y=2k$ 及 $L_{2}:x+(k+3)y=6$。若 $L_{1}$ 与 $L_{2}$ 没有交点，求 $k$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2700,7 +2702,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-22" data-mk-label="2" data-mk-ch="CH 05" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#qp2a-22" data-mk-stem="已知函数 f 和函数 g 定义为 f(x)=2x-3 及 g(x)=\dfrac{2}{x}，x\ne0。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-22" data-mk-label="2" data-mk-ch="CH 05" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#qp2a-22" data-mk-stem="已知函数 $f$ 和函数 $g$ 定义为 $f(x)=2x-3$ 及 $g(x)=\dfrac{2}{x}$，$x\ne0$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2861,7 +2863,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-23" data-mk-label="3" data-mk-ch="CH 22" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#qp2a-23" data-mk-stem="已知函数 f(x)=\dfrac{1}{3}x^{3}-\dfrac{1}{2}x^{2}-2x+2。问 f(x) 在哪个区间上是增函数，哪个区间上是减函数？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-23" data-mk-label="3" data-mk-ch="CH 22" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L3" data-mk-url="papers/2026-sinmin.html#qp2a-23" data-mk-stem="已知函数 $f(x)=\dfrac{1}{3}x^{3}-\dfrac{1}{2}x^{2}-2x+2$。问 $f(x)$ 在哪个区间上是增函数，哪个区间上是减函数？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2910,7 +2912,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-24" data-mk-label="4" data-mk-ch="CH 15" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#qp2a-24" data-mk-stem="已知 A=\begin{pmatrix} 3 &amp; 4\\ 2 &amp; -3\end{pmatrix}，求 A^{-1}。据此，解方程组 3x+4y=-1，2x-3y=5。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-24" data-mk-label="4" data-mk-ch="CH 15" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#qp2a-24" data-mk-stem="已知 $A=\begin{pmatrix} 3 &amp; 4\\ 2 &amp; -3\end{pmatrix}$，求 $A^{-1}$。据此，解方程组 $3x+4y=-1$，$2x-3y=5$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2963,7 +2965,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-25" data-mk-label="5" data-mk-ch="CH 12" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#qp2a-25" data-mk-stem="化简 \log_{\sqrt{3}}9+\dfrac{1}{2}\log 25+\log 2-\log_{4}9\times\log_{3}8。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2a-25" data-mk-label="5" data-mk-ch="CH 12" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L2" data-mk-url="papers/2026-sinmin.html#qp2a-25" data-mk-stem="化简 $\log_{\sqrt{3}}9+\dfrac{1}{2}\log 25+\log 2-\log_{4}9\times\log_{3}8$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -3306,7 +3308,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">10%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2b-28" data-mk-label="8" data-mk-ch="" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L4" data-mk-url="papers/2026-sinmin.html#qp2b-28" data-mk-stem="(a) 一个篮子里有 8 个苹果、5 个橙及 7 个梨。随机抽取 3 个水果。(b) 解方程式 2\cos x=-\cos(270^{\circ}+x)，0^{\circ}&lt;x\le 360^{\circ}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2b-28" data-mk-label="8" data-mk-ch="" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L4" data-mk-url="papers/2026-sinmin.html#qp2b-28" data-mk-stem="(a) 一个篮子里有 8 个苹果、5 个橙及 7 个梨。随机抽取 3 个水果。(b) 解方程式 $2\cos x=-\cos(270^{\circ}+x)$，$0^{\circ}&lt;x\le 360^{\circ}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -3397,7 +3399,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">10%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2b-29" data-mk-label="9" data-mk-ch="CH 18" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L5" data-mk-url="papers/2026-sinmin.html#qp2b-29" data-mk-stem="(a) 图 1 中，TABCD 是正棱锥，O 是边长为 4 cm 的正方形 ABCD 的中心，且四个侧面都是等边三角形。(b) 设 f(x)=4x^{3}+kx^{2}-x-2。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2b-29" data-mk-label="9" data-mk-ch="CH 18" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L5" data-mk-url="papers/2026-sinmin.html#qp2b-29" data-mk-stem="(a) 图 1 中，$TABCD$ 是正棱锥，$O$ 是边长为 4 cm 的正方形 $ABCD$ 的中心，且四个侧面都是等边三角形。(b) 设 $f(x)=4x^{3}+kx^{2}-x-2$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -3698,7 +3700,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">10%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2b-30" data-mk-label="10" data-mk-ch="CH 19" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L4" data-mk-url="papers/2026-sinmin.html#qp2b-30" data-mk-stem="(a) 有 3 位老师及 4 名学生排成一排照相。(b) 天天书店有三类漫画：科幻、爱情和热血，该店有 5 本不同的科幻漫画、4 本不同的爱情漫画和 6 本不同的热血漫画。(c) 小美第一次存入银行 RM600，从第二个月开始，每个月比上个" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2b-30" data-mk-label="10" data-mk-ch="CH 19" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L4" data-mk-url="papers/2026-sinmin.html#qp2b-30" data-mk-stem="(a) 有 3 位老师及 4 名学生排成一排照相。(b) 天天书店有三类漫画：科幻、爱情和热血，该店有 5 本不同的科幻漫画、4 本不同的爱情漫画和 6 本不同的热血漫画。(c) 小美第一次存入银行 RM600，从第二个月开始，每个月比上个月多存 RM75。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p08.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.8 ↗" data-en="p.8 ↗">原页 p.8 ↗</a>
             </div>
           </div>
@@ -3843,7 +3845,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">10%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2b-31" data-mk-label="11" data-mk-ch="" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L4" data-mk-url="papers/2026-sinmin.html#qp2b-31" data-mk-stem="(a) 若 \dfrac{d}{dx}\left(\dfrac{x^{2}+2x-5}{x-1}\right)=2f(x)，求 \displaystyle\int_{0}^{2}f(x)\,dx。(b) 已知半径为 r 的球体的体积 V=\" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-sinmin:qp2b-31" data-mk-label="11" data-mk-ch="" data-mk-src="2026 双溪大年新民独立中学" data-mk-lv="L4" data-mk-url="papers/2026-sinmin.html#qp2b-31" data-mk-stem="(a) 若 $\dfrac{d}{dx}\left(\dfrac{x^{2}+2x-5}{x-1}\right)=2f(x)$，求 $\displaystyle\int_{0}^{2}f(x)\,dx$。(b) 已知半径为 $r$ 的球体的体积 $V=\dfrac{4}{3}\pi r^{3}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-sinmin/p08.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.8 ↗" data-en="p.8 ↗">原页 p.8 ↗</a>
             </div>
           </div>
@@ -4044,6 +4046,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

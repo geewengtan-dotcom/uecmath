@@ -54,6 +54,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -395,7 +396,8 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="巴生兴华中学" data-en="Hin Hua High School">巴生兴华中学</small></a>
@@ -429,7 +431,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q1" data-mk-label="1" data-mk-ch="CH 05" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q1" data-mk-stem="下列有关函数 f(x)=\log\left(x+\sqrt{x^{2}+1}\right) 的叙述，何者正确？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q1" data-mk-label="1" data-mk-ch="CH 05" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q1" data-mk-stem="下列有关函数 $f(x)=\log\left(x+\sqrt{x^{2}+1}\right)$ 的叙述，何者正确？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -688,7 +690,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q2" data-mk-label="2" data-mk-ch="CH 20" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q2" data-mk-stem="已知分式 \dfrac{1+x}{(1-x)^{2}}，当 |x|&lt;1 时，其展开式中 x^{n} 的系数为下列哪一项？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q2" data-mk-label="2" data-mk-ch="CH 20" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q2" data-mk-stem="已知分式 $\dfrac{1+x}{(1-x)^{2}}$，当 $|x|&lt;1$ 时，其展开式中 $x^{n}$ 的系数为下列哪一项？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -757,7 +759,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q3" data-mk-label="3" data-mk-ch="CH 07" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q3" data-mk-stem="已知命题 p 和 q，若命题「p\lor q」及命题「\sim p」都是真命题，则下列哪个命题必为假命题？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q3" data-mk-label="3" data-mk-ch="CH 07" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q3" data-mk-stem="已知命题 $p$ 和 $q$，若命题「$p\lor q$」及命题「$\sim p$」都是真命题，则下列哪个命题必为假命题？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -826,7 +828,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q4" data-mk-label="4" data-mk-ch="CH 14" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q4" data-mk-stem="求行列式 \begin{vmatrix}a-b&amp;b-c&amp;c-a\\ b-c&amp;c-a&amp;a-b\\ c-a&amp;a-b&amp;b-c\end{vmatrix} 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q4" data-mk-label="4" data-mk-ch="CH 14" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q4" data-mk-stem="求行列式 $\begin{vmatrix}a-b&amp;b-c&amp;c-a\\ b-c&amp;c-a&amp;a-b\\ c-a&amp;a-b&amp;b-c\end{vmatrix}$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -902,7 +904,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v2400 v585 h43z"/></svg></span></span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q5" data-mk-label="5" data-mk-ch="CH 09" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q5" data-mk-stem="已知函数 f(x)=a\sin(\pi x+\alpha)+b\cos(\pi x-\beta)+2，其中 a,b,\alpha,\beta 均为非零实数。若 f(4)=3，求 f(7) 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q5" data-mk-label="5" data-mk-ch="CH 09" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q5" data-mk-stem="已知函数 $f(x)=a\sin(\pi x+\alpha)+b\cos(\pi x-\beta)+2$，其中 $a,b,\alpha,\beta$ 均为非零实数。若 $f(4)=3$，求 $f(7)$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -974,7 +976,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v2400 v585 h43z"/></svg></span></span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q6" data-mk-label="6" data-mk-ch="CH 08" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q6" data-mk-stem="已知一扇形的周长为 20\text{ cm}。当该扇形的面积达到最大值时，求其圆心角的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q6" data-mk-label="6" data-mk-ch="CH 08" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q6" data-mk-stem="已知一扇形的周长为 $20\text{ cm}$。当该扇形的面积达到最大值时，求其圆心角的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1043,14 +1045,14 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v2400 v585 h43z"/></svg></span></span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q7" data-mk-label="7" data-mk-ch="CH 17" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q7" data-mk-stem="已知向量 \underline{a}=\begin{pmatrix}2\\-1\\3\end{pmatrix}，\underline{b}=\begin{pmatrix}1\\2\\-1\end{pmatrix}，\underline{c}" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q7" data-mk-label="7" data-mk-ch="CH 35" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q7" data-mk-stem="已知向量 $\underline{a}=\begin{pmatrix}2\\-1\\3\end{pmatrix}$，$\underline{b}=\begin{pmatrix}1\\2\\-1\end{pmatrix}$，$\underline{c}=\begin{pmatrix}1\\x\\-2\end{pmatrix}$，设向量…" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
           <div class="qcolophon">
             <span class="col-topic" data-zh="向量叉积" data-en="Cross product">向量叉积</span>
-            <span>·</span><a href="../chapters/17.html">CH 17</a>
-            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><a href="../chapters/35.html">CH 35</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
             <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
@@ -1202,7 +1204,7 @@ l0,-144c-2,-159.3,-10,-310.7,-24,-454c-53.3,-528,-210,-949.7,
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q8" data-mk-label="8" data-mk-ch="CH 18" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q8" data-mk-stem="图（一）是一个长方体，M 为边长 HG 上一点。已知 BF=3\text{ cm}，GF=5\text{ cm}，EF=13\text{ cm}，GM=4\text{ cm}，求 AM 与平面 ADHE 所成的角。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q8" data-mk-label="8" data-mk-ch="CH 18" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q8" data-mk-stem="图（一）是一个长方体，$M$ 为边长 $HG$ 上一点。已知 $BF=3\text{ cm}$，$GF=5\text{ cm}$，$EF=13\text{ cm}$，$GM=4\text{ cm}$，求 $AM$ 与平面 $ADHE$ 所成的角。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1372,7 +1374,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q9" data-mk-label="9" data-mk-ch="CH 33" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q9" data-mk-stem="抛物线 C_{1}:x^{2}=4ay\ (a&gt;0) 的焦点 F 与另一曲线 C_{2}:x^{2}+y^{2}+10y+24=0 上的点的最小距离为 6。求 a 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q9" data-mk-label="9" data-mk-ch="CH 33" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q9" data-mk-stem="抛物线 $C_{1}:x^{2}=4ay\ (a&gt;0)$ 的焦点 $F$ 与另一曲线 $C_{2}:x^{2}+y^{2}+10y+24=0$ 上的点的最小距离为 $6$。求 $a$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1509,7 +1511,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q11" data-mk-label="11" data-mk-ch="CH 25" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q11" data-mk-stem="已知某组样本数据 x_{1},x_{2},\dots,x_{n} 的平均数 \bar{x}=60，标准差 \sigma_{x}=5。现各数据按公式 y_{i}=-3x_{i}+185 进行变换，得到新数据 y_{1},\dots,y_{n}" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q11" data-mk-label="11" data-mk-ch="CH 25" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q11" data-mk-stem="已知某组样本数据 $x_{1},x_{2},\dots,x_{n}$ 的平均数 $\bar{x}=60$，标准差 $\sigma_{x}=5$。现各数据按公式 $y_{i}=-3x_{i}+185$ 进行变换，得到新数据 $y_{1},\dots,y_{n}$。求新数据的平均数 $\bar{y}$ 与标准差 $\sigma_{y}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1578,7 +1580,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q12" data-mk-label="12" data-mk-ch="CH 21" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q12" data-mk-stem="已知 \displaystyle\lim_{x\to\infty}\left(\sqrt{x^{2}-2x+4}+ax-b\right)=0，求 a 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q12" data-mk-label="12" data-mk-ch="CH 21" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q12" data-mk-stem="已知 $\displaystyle\lim_{x\to\infty}\left(\sqrt{x^{2}-2x+4}+ax-b\right)=0$，求 $a$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1709,14 +1711,14 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q13" data-mk-label="13" data-mk-ch="CH 04" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q13" data-mk-stem="已知 \displaystyle\int_{0}^{\log_{e}e}f(x)\,dx=6，求 \displaystyle\int_{1}^{e}\dfrac{1}{x}f(\log x)\,dx 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q13" data-mk-label="13" data-mk-ch="CH 29" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q13" data-mk-stem="已知 $\displaystyle\int_{0}^{\log_{e}e}f(x)\,dx=6$，求 $\displaystyle\int_{1}^{e}\dfrac{1}{x}f(\log x)\,dx$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
           <div class="qcolophon">
             <span class="col-topic" data-zh="换元积分" data-en="Integration by substitution">换元积分</span>
-            <span>·</span><a href="../chapters/04.html">CH 04</a>
-            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><a href="../chapters/29.html">CH 29</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
             <span>·</span><span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
           </div>
         </header>
@@ -1781,7 +1783,7 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q14" data-mk-label="14" data-mk-ch="CH 30" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q14" data-mk-stem="已知一曲线 y=f(x) 过点 (0,-3)，且其在任意点 (x,y) 处的切线斜率为 \dfrac{dy}{dx}=3y+e^{4x}。此曲线与 x 轴交于点 (k,0)，求 k 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q14" data-mk-label="14" data-mk-ch="CH 30" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#q14" data-mk-stem="已知一曲线 $y=f(x)$ 过点 $(0,-3)$，且其在任意点 $(x,y)$ 处的切线斜率为 $\dfrac{dy}{dx}=3y+e^{4x}$。此曲线与 $x$ 轴交于点 $(k,0)$，求 $k$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1850,7 +1852,7 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q15" data-mk-label="15" data-mk-ch="CH 02" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q15" data-mk-stem="设二次函数 f(x)=a(x-2)^{2}+b，其中 a&lt;0，b\in\mathbb{R}，其图像过 (-4,0) 与 (8,0) 二点。下列有关 f(x) 的叙述，哪个是错误的？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:q15" data-mk-label="15" data-mk-ch="CH 02" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#q15" data-mk-stem="设二次函数 $f(x)=a(x-2)^{2}+b$，其中 $a&lt;0$，$b\in\mathbb{R}$，其图像过 $(-4,0)$ 与 $(8,0)$ 二点。下列有关 $f(x)$ 的叙述，哪个是错误的？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1919,7 +1921,7 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-16" data-mk-label="1" data-mk-ch="CH 06" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#qp2-16" data-mk-stem="求不等式组 \dfrac{x^{2}}{(x-3)(x+2)}\le 1，|3-x|\le 2 的解。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-16" data-mk-label="1" data-mk-ch="CH 06" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#qp2-16" data-mk-stem="求不等式组 $\dfrac{x^{2}}{(x-3)(x+2)}\le 1$，$|3-x|\le 2$ 的解。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -1968,7 +1970,7 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-17" data-mk-label="2" data-mk-ch="CH 22" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#qp2-17" data-mk-stem="求 y=2\sin(30^{\circ}+x)-2\cos x-5 的最大值与最小值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-17" data-mk-label="2" data-mk-ch="CH 22" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#qp2-17" data-mk-stem="求 $y=2\sin(30^{\circ}+x)-2\cos x-5$ 的最大值与最小值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2148,7 +2150,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-19" data-mk-label="4" data-mk-ch="CH 16" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#qp2-19" data-mk-stem="证明直线 y=x+2 与圆 x^{2}+y^{2}+2y-8=0 交于 A,B 两个点，并求 |AB|。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-19" data-mk-label="4" data-mk-ch="CH 16" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#qp2-19" data-mk-stem="证明直线 $y=x+2$ 与圆 $x^{2}+y^{2}+2y-8=0$ 交于 $A,B$ 两个点，并求 $|AB|$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2237,7 +2239,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-20" data-mk-label="5" data-mk-ch="CH 21" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#qp2-20" data-mk-stem="已知函数 f(x)=\begin{cases}\dfrac{x^{2}+x-12}{x-3}, &amp; x\ne3\\ 2x-a, &amp; x=3\end{cases} 在 x=3 处连续，求实数 a 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-20" data-mk-label="5" data-mk-ch="CH 21" data-mk-src="2026 巴生兴华中学" data-mk-lv="L2" data-mk-url="papers/2026-hinhua-II.html#qp2-20" data-mk-stem="已知函数 $f(x)=\begin{cases}\dfrac{x^{2}+x-12}{x-3}, &amp; x\ne3\\ 2x-a, &amp; x=3\end{cases}$ 在 $x=3$ 处连续，求实数 $a$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2282,7 +2284,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">6%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-21" data-mk-label="6" data-mk-ch="" data-mk-src="2026 巴生兴华中学" data-mk-lv="L4" data-mk-url="papers/2026-hinhua-II.html#qp2-21" data-mk-stem="设 \omega=-\dfrac{1}{2}+\dfrac{\sqrt3}{2}i 为 1 的立方虚根，满足 \omega^{3}=1。定义 2\times2 矩阵 C=\begin{pmatrix}1&amp;\omega\\ \omega^{2" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-21" data-mk-label="6" data-mk-ch="" data-mk-src="2026 巴生兴华中学" data-mk-lv="L4" data-mk-url="papers/2026-hinhua-II.html#qp2-21" data-mk-stem="设 $\omega=-\dfrac{1}{2}+\dfrac{\sqrt3}{2}i$ 为 $1$ 的立方虚根，满足 $\omega^{3}=1$。定义 $2\times2$ 矩阵 $C=\begin{pmatrix}1&amp;\omega\\ \omega^{2}&amp;1\end{pmatrix}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2438,14 +2440,14 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">6%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-23" data-mk-label="8" data-mk-ch="CH 17" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#qp2-23" data-mk-stem="已知 A(-1,3,5)，B(-1,2,1)，C(-1,0,-7)，D(3,2,-1) 四点。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-23" data-mk-label="8" data-mk-ch="CH 17" data-mk-src="2026 巴生兴华中学" data-mk-lv="L4" data-mk-url="papers/2026-hinhua-II.html#qp2-23" data-mk-stem="已知 $A(-1,3,5)$，$B(-1,2,1)$，$C(-1,0,-7)$，$D(3,2,-1)$ 四点。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
           <div class="qcolophon">
             <span class="col-topic" data-zh="空间向量" data-en="Vectors in space">空间向量</span>
             <span>·</span><a href="../chapters/17.html">CH 17</a>
-            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
             <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
@@ -2456,7 +2458,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
           
           <div class="part">
             <span class="plabel">(i)</span>
-            <a class="cchip" href="../chapters/17.html">17</a>
+            <a class="cchip" href="../chapters/35.html">35</a>
             <div class="pbody">
               <p class="stem" data-lang="en">Prove that <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span></span> are collinear;</p>
               <p class="stem" data-lang="zh">证明 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">A</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span></span> 三点共线；</p>
@@ -2739,7 +2741,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">6%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-24" data-mk-label="9" data-mk-ch="CH 25" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#qp2-24" data-mk-stem="下表为三种生活用品 X,Y,Z 在 2020 年与 2026 年的比价及权数资料，其中 2020 年为基期：X：25 → 37.5，价比 a，权数 10；Y：40 → b，价比 150，权数 d；Z：c → 75，价比 125，权数 3。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-hinhua-II:qp2-24" data-mk-label="9" data-mk-ch="CH 25" data-mk-src="2026 巴生兴华中学" data-mk-lv="L3" data-mk-url="papers/2026-hinhua-II.html#qp2-24" data-mk-stem="下表为三种生活用品 $X,Y,Z$ 在 2020 年与 2026 年的比价及权数资料，其中 2020 年为基期：$X$：25 → 37.5，价比 $a$，权数 10；$Y$：40 → $b$，价比 150，权数 $d$；$Z$：$c$ → 75，价比 125，权数 3。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-hinhua-II/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -3262,6 +3264,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

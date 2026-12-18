@@ -92,13 +92,15 @@
     const lvMatch = String(q.bz || "").match(/L(\d)/);
     const lvNum = lvMatch ? Number(lvMatch[1]) : 0;
     const lvTag = lvNum ? `L${lvNum}` : "";
-    const stemPlain = String(q.zh || q.en || "").replace(/\$+/g, "").slice(0, 120);
+    const stemSrc = String(q.zh || q.en || "");
+    let stemPlain = stemSrc.slice(0, 200);
+    if ((stemPlain.match(/\$/g) || []).length % 2) stemPlain = stemPlain.slice(0, stemPlain.lastIndexOf("$")).trim() + "…";
     return `<article class="tpqcard" id="q-${i}" data-i="${i}" data-lv="${lvNum}" data-done="${done ? "1" : "0"}">
       <div class="tpqhead">
         <div class="qhead-top">
           <div class="tpqno-inline">
             <span class="qno-idx">${String(i + 1).padStart(2, "0")}/${DATA.length}</span>
-            <b>${esc(q.lb)}${q.pl ? `<small>${esc(q.pl)}</small>` : ""}</b>
+            <b><span class="qno-tag">Q</span>${esc(q.lb)}${q.pl ? `<small>${esc(q.pl)}</small>` : ""}</b>
             ${q.mk ? `<em class="qmarks-inline">${esc(q.mk)}</em>` : ""}
           </div>
           <div class="tpqmeta">
@@ -267,9 +269,15 @@
       cnt.dataset.en = `${DATA.length} questions · ${done} done`;
       cnt.textContent = document.body.dataset.lang === "en" ? cnt.dataset.en : cnt.dataset.zh;
     }
-    try {
-      LS.set("uec-last", JSON.stringify({ id: CUR.id, no: CUR.no, zh: CUR.zh, en: CUR.en, left }));
-    } catch {}
+    /* 预渲染页（Speculation Rules）会先跑脚本但用户还没真进来：
+       此时不能把该章记成「上次浏览」，等真正激活再写。 */
+    const markLast = () => {
+      try {
+        LS.set("uec-last", JSON.stringify({ id: CUR.id, no: CUR.no, zh: CUR.zh, en: CUR.en, left }));
+      } catch {}
+    };
+    if (document.prerendering) document.addEventListener("prerenderingchange", markLast, { once: true });
+    else markLast();
   };
 
   renderMain();

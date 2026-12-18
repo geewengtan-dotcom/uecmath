@@ -54,6 +54,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -395,7 +396,8 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="笨珍培群独立中学" data-en="Pei Chun High School">笨珍培群独立中学</small></a>
@@ -429,7 +431,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q1" data-mk-label="1" data-mk-ch="CH 05" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q1" data-mk-stem="已知函数 f(x)=x\sin x，那么以下哪个选项是正确的？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q1" data-mk-label="1" data-mk-ch="CH 05" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q1" data-mk-stem="已知函数 $f(x)=x\sin x$，那么以下哪个选项是正确的？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -494,7 +496,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q2" data-mk-label="2" data-mk-ch="CH 12" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q2" data-mk-stem="求函数 f(x)=\ln\dfrac{x+3}{x-1} 的定义域。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q2" data-mk-label="2" data-mk-ch="CH 12" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q2" data-mk-stem="求函数 $f(x)=\ln\dfrac{x+3}{x-1}$ 的定义域。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -563,7 +565,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q3" data-mk-label="3" data-mk-ch="CH 02" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q3" data-mk-stem="已知方程式 x^{2}-5x+c=0 的两根之积比两根之和的平方小 6，求 c 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q3" data-mk-label="3" data-mk-ch="CH 02" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q3" data-mk-stem="已知方程式 $x^{2}-5x+c=0$ 的两根之积比两根之和的平方小 $6$，求 $c$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -628,7 +630,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q4" data-mk-label="4" data-mk-ch="CH 20" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q4" data-mk-stem="求 \dfrac{2}{\sqrt[3]{1-3x}} 展开式中 x^{2} 的系数。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q4" data-mk-label="4" data-mk-ch="CH 20" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q4" data-mk-stem="求 $\dfrac{2}{\sqrt[3]{1-3x}}$ 展开式中 $x^{2}$ 的系数。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -752,7 +754,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q5" data-mk-label="5" data-mk-ch="CH 20" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q5" data-mk-stem="一独中的新进老师在一后年继续留在学校的概率为 0.85。若新进老师一年后是否继续留在学校是独立事件，在 10 位新进老师中，求至少 7 位在一年后继续留在学校的概率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q5" data-mk-label="5" data-mk-ch="CH 20" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q5" data-mk-stem="一独中的新进老师在一后年继续留在学校的概率为 $0.85$。若新进老师一年后是否继续留在学校是独立事件，在 $10$ 位新进老师中，求至少 $7$ 位在一年后继续留在学校的概率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -817,7 +819,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q6" data-mk-label="6" data-mk-ch="CH 06" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q6" data-mk-stem="解不等式 \left|\sqrt{4+x}-2\right|&lt;3。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q6" data-mk-label="6" data-mk-ch="CH 06" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q6" data-mk-stem="解不等式 $\left|\sqrt{4+x}-2\right|&lt;3$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1026,7 +1028,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q7" data-mk-label="7" data-mk-ch="CH 17" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q7" data-mk-stem="已知 |\mathbf{u}|=5，|\mathbf{v}|=7，|\mathbf{w}|=\sqrt{21}，且 \mathbf{u}+\mathbf{v}+2\mathbf{w}=\mathbf{0}，求 \mathbf{u} 与 \m" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q7" data-mk-label="7" data-mk-ch="CH 17" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q7" data-mk-stem="已知 $|\mathbf{u}|=5$，$|\mathbf{v}|=7$，$|\mathbf{w}|=\sqrt{21}$，且 $\mathbf{u}+\mathbf{v}+2\mathbf{w}=\mathbf{0}$，求 $\mathbf{u}$ 与 $\mathbf{v}$ 的夹角。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1161,7 +1163,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q8" data-mk-label="8" data-mk-ch="CH 09" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q8" data-mk-stem="设 y=\sin^{-1}x+\sin^{-1}\sqrt{1-x^{2}}，求 y 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q8" data-mk-label="8" data-mk-ch="CH 09" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q8" data-mk-stem="设 $y=\sin^{-1}x+\sin^{-1}\sqrt{1-x^{2}}$，求 $y$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1296,7 +1298,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q9" data-mk-label="9" data-mk-ch="CH 09" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q9" data-mk-stem="已知 15\sin A-7\sin B=4，15\cos A+7\cos B=9，求 \cos(A+B) 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q9" data-mk-label="9" data-mk-ch="CH 09" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q9" data-mk-stem="已知 $15\sin A-7\sin B=4$，$15\cos A+7\cos B=9$，求 $\cos(A+B)$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1365,7 +1367,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q10" data-mk-label="10" data-mk-ch="CH 10" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q10" data-mk-stem="在 \triangle ABC 中，\sin A:\sin B:\sin C=5:6:4。求 \cos C 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q10" data-mk-label="10" data-mk-ch="CH 10" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q10" data-mk-stem="在 $\triangle ABC$ 中，$\sin A:\sin B:\sin C=5:6:4$。求 $\cos C$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1430,7 +1432,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q11" data-mk-label="11" data-mk-ch="CH 02" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q11" data-mk-stem="已知 f(x)=\sin^{2}x+3\cos x-1 的值域是 [a,b]，求 2a-b。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q11" data-mk-label="11" data-mk-ch="CH 02" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q11" data-mk-stem="已知 $f(x)=\sin^{2}x+3\cos x-1$ 的值域是 $[a,b]$，求 $2a-b$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1499,7 +1501,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q12" data-mk-label="12" data-mk-ch="CH 01" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q12" data-mk-stem="求函数 f(x)=2^{x} 的图像与函数 g(x)=x^{2}-2x+3 的图像的交点的个数。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q12" data-mk-label="12" data-mk-ch="CH 01" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q12" data-mk-stem="求函数 $f(x)=2^{x}$ 的图像与函数 $g(x)=x^{2}-2x+3$ 的图像的交点的个数。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1568,7 +1570,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q13" data-mk-label="13" data-mk-ch="CH 33" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q13" data-mk-stem="已知一抛物线的焦点为 (3,-12)，准线为 y+a=0，a&gt;0。若点 (7,-15) 在此抛物线上，求 a 的可能值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q13" data-mk-label="13" data-mk-ch="CH 33" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q13" data-mk-stem="已知一抛物线的焦点为 $(3,-12)$，准线为 $y+a=0$，$a&gt;0$。若点 $(7,-15)$ 在此抛物线上，求 $a$ 的可能值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1668,7 +1670,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q14" data-mk-label="14" data-mk-ch="CH 32" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q14" data-mk-stem="将坐标轴按逆时针方向旋转 \dfrac{\pi}{4} 后，求点 P(\sqrt{2},-\sqrt{2}) 在新坐标系中的坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q14" data-mk-label="14" data-mk-ch="CH 32" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q14" data-mk-stem="将坐标轴按逆时针方向旋转 $\dfrac{\pi}{4}$ 后，求点 $P(\sqrt{2},-\sqrt{2})$ 在新坐标系中的坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1909,7 +1911,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q15" data-mk-label="15" data-mk-ch="CH 16" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q15" data-mk-stem="求圆心为 (-3,5) 且与直线 7x-24y+41=0 相切的圆的方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q15" data-mk-label="15" data-mk-ch="CH 16" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q15" data-mk-stem="求圆心为 $(-3,5)$ 且与直线 $7x-24y+41=0$ 相切的圆的方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -2007,7 +2009,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q16" data-mk-label="16" data-mk-ch="CH 22" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q16" data-mk-stem="已知 f(x)=x^{2}-x+1，求 \lim\limits_{x\to3}\dfrac{f(3)-f(x)}{x-3}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q16" data-mk-label="16" data-mk-ch="CH 22" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q16" data-mk-stem="已知 $f(x)=x^{2}-x+1$，求 $\lim\limits_{x\to3}\dfrac{f(3)-f(x)}{x-3}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -2072,7 +2074,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q17" data-mk-label="17" data-mk-ch="CH 22" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q17" data-mk-stem="已知 f'(x)=(x-4)(x-3)x(x+1)^{2}(x+2)^{2}。下列哪些正确？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q17" data-mk-label="17" data-mk-ch="CH 22" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q17" data-mk-stem="已知 $f'(x)=(x-4)(x-3)x(x+1)^{2}(x+2)^{2}$。下列哪些正确？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -2141,7 +2143,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q18" data-mk-label="18" data-mk-ch="CH 22" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q18" data-mk-stem="已知 \begin{cases}x=2+\sin\theta\\ y=\theta\sin\theta\end{cases}，其中 \theta 为参数。求当 \theta=0 时 \dfrac{d^{2}y}{dx^{2}} 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q18" data-mk-label="18" data-mk-ch="CH 22" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L3" data-mk-url="papers/2024-pei-chun-II.html#q18" data-mk-stem="已知 $\begin{cases}x=2+\sin\theta\\ y=\theta\sin\theta\end{cases}$，其中 $\theta$ 为参数。求当 $\theta=0$ 时 $\dfrac{d^{2}y}{dx^{2}}$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -2206,7 +2208,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q19" data-mk-label="19" data-mk-ch="CH 24" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q19" data-mk-stem="已知 f(x)=\displaystyle\int_{1}^{x}t\sqrt{t+1}\,dt，x\ge-1，求 f'(8)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q19" data-mk-label="19" data-mk-ch="CH 24" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q19" data-mk-stem="已知 $f(x)=\displaystyle\int_{1}^{x}t\sqrt{t+1}\,dt$，$x\ge-1$，求 $f'(8)$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -2326,7 +2328,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q20" data-mk-label="20" data-mk-ch="CH 24" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q20" data-mk-stem="图 1 所示为极坐标方程式 r=3\sin2\theta 所代表的曲线。求此曲线所包围的区域的面积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:q20" data-mk-label="20" data-mk-ch="CH 24" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L2" data-mk-url="papers/2024-pei-chun-II.html#q20" data-mk-stem="图 1 所示为极坐标方程式 $r=3\sin2\theta$ 所代表的曲线。求此曲线所包围的区域的面积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -2401,7 +2403,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">10%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:qp2t-1" data-mk-label="1" data-mk-ch="CH 18" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L4" data-mk-url="papers/2024-pei-chun-II.html#qp2t-1" data-mk-stem="图 1 显示一长方体。已知 AB=4，BC=3，AE=2，求：" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2024-pei-chun-II:qp2t-1" data-mk-label="1" data-mk-ch="CH 18" data-mk-src="2024 笨珍培群独立中学" data-mk-lv="L4" data-mk-url="papers/2024-pei-chun-II.html#qp2t-1" data-mk-stem="图 1 显示一长方体。已知 $AB=4$，$BC=3$，$AE=2$，求：" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2024-pei-chun-II/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -5330,6 +5332,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

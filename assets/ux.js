@@ -88,6 +88,37 @@
   syncMistakeBtns();
   window.uecSyncMistakes = syncMistakeBtns;
 
+  /* ---------- 2b. Mistake stem typesetting ---------- */
+  /* data-mk-stem 存的是带 $ 的原文；老记录（已去掉 $、残留 ^{2}）退化成可读文本 */
+  const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹", SUB = "₀₁₂₃₄₅₆₇₈₉";
+  const lightTex = (s) => String(s)
+    .replace(/\^\{([^{}]{1,10})\}/g, (m, g) => (/^\d+$/.test(g) ? g.replace(/\d/g, (d) => SUP[d]) : m))
+    .replace(/_\{([^{}]{1,10})\}/g, (m, g) => (/^\d+$/.test(g) ? g.replace(/\d/g, (d) => SUB[d]) : m))
+    .replace(/\\[dt]frac\{([^{}]*)\}\{([^{}]*)\}/g, "$1/$2")
+    .replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, "$1/$2")
+    .replace(/\\sqrt\{([^{}]*)\}/g, "√($1)")
+    .replace(/\\(pi|triangle|alpha|beta|theta|lambda|mu|infty)/g, (m, g) => ({ pi: "π", triangle: "△", alpha: "α", beta: "β", theta: "θ", lambda: "λ", mu: "μ", infty: "∞" }[g]))
+    .replace(/\\(ln|log|sin|cos|tan|sec|csc|cot|lim)/g, "$1")
+    .replace(/\\(left|right|displaystyle)/g, "")
+    .replace(/\\cdot/g, "·").replace(/\\[,;! ]/g, " ").replace(/[{}]/g, "").replace(/\$/g, "");
+
+  window.uecTypesetStem = (root) => {
+    if (!root) return;
+    root.querySelectorAll(".mkcard-stem").forEach((el) => {
+      if (el.dataset.ts) return;
+      el.dataset.ts = "1";
+      const raw = el.textContent || "";
+      if (!/\$/.test(raw) || typeof katex === "undefined") { el.innerHTML = esc(lightTex(raw)); return; }
+      el.innerHTML = raw.split(/(\$[^$]+\$)/).map((seg, i) => {
+        if (i % 2 === 1 && seg.length > 2) {
+          try { return katex.renderToString(seg.slice(1, -1), { throwOnError: false, displayMode: false, strict: "ignore" }); }
+          catch { return esc(lightTex(seg)); }
+        }
+        return esc(lightTex(seg));
+      }).join("");
+    });
+  };
+
   /* ---------- 3. Global ⌘K Search Palette ---------- */
   let cmdk = null, idxCache = null, activeIdx = 0, curHits = [];
 
@@ -98,7 +129,7 @@
     cmdk.innerHTML = `<div class="cmdk-box">
       <div class="cmdk-in-wrap">
         <span class="cmdk-ico">⌘K</span>
-        <input type="search" class="cmdk-input" autocomplete="off" spellcheck="false" placeholder="搜索章节、年份、学校、考点或页码… / Search chapters, papers, topics…">
+        <input type="search" class="cmdk-input" autocomplete="off" spellcheck="false" placeholder="搜索章节、学校、考点… / Search chapters, schools, topics…">
         <button type="button" class="cmdk-esc">ESC</button>
       </div>
       <div class="cmdk-list" role="listbox"></div>

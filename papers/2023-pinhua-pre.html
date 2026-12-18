@@ -54,6 +54,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -395,7 +396,8 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="巴生滨华中学" data-en="Pin Hwa High School">巴生滨华中学</small></a>
@@ -429,7 +431,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q1" data-mk-label="1" data-mk-ch="CH 03" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q1" data-mk-stem="已知多项式 f(x)=x^{3}+2x^{2}+ax+11 除以 x+2 所得的余数是 3，求 a 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q1" data-mk-label="1" data-mk-ch="CH 03" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q1" data-mk-stem="已知多项式 $f(x)=x^{3}+2x^{2}+ax+11$ 除以 $x+2$ 所得的余数是 3，求 $a$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -490,7 +492,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q2" data-mk-label="2" data-mk-ch="CH 02" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q2" data-mk-stem="若 \alpha 及 \beta 是方程式 x^{2}-x-3=0 的两个根，求 \alpha^{3}+\beta^{3} 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q2" data-mk-label="2" data-mk-ch="CH 02" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q2" data-mk-stem="若 $\alpha$ 及 $\beta$ 是方程式 $x^{2}-x-3=0$ 的两个根，求 $\alpha^{3}+\beta^{3}$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -551,7 +553,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q3" data-mk-label="3" data-mk-ch="CH 06" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q3" data-mk-stem="解不等式 (3+x)(1-2x)\le\dfrac15(x+3)(x-6)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q3" data-mk-label="3" data-mk-ch="CH 06" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q3" data-mk-stem="解不等式 $(3+x)(1-2x)\le\dfrac15(x+3)(x-6)$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -612,7 +614,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q4" data-mk-label="4" data-mk-ch="CH 12" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q4" data-mk-stem="已知 \log_{2}3=a，\log_{3}10=b，则 \log_{3}5=" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q4" data-mk-label="4" data-mk-ch="CH 12" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q4" data-mk-stem="已知 $\log_{2}3=a$，$\log_{3}10=b$，则 $\log_{3}5=$" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -673,7 +675,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q5" data-mk-label="5" data-mk-ch="CH 13" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q5" data-mk-stem="一数列 \{a_{n}\} 前 n 项的和是 S_{n}=3n^{2}-4n，求 a_{5}+a_{6}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q5" data-mk-label="5" data-mk-ch="CH 13" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q5" data-mk-stem="一数列 $\{a_{n}\}$ 前 $n$ 项的和是 $S_{n}=3n^{2}-4n$，求 $a_{5}+a_{6}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -734,7 +736,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q6" data-mk-label="6" data-mk-ch="CH 04" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q6" data-mk-stem="已知 \sqrt{7+\sqrt{48}}=m+\sqrt{n}，其中 m，n 为整数，求 2m+n 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q6" data-mk-label="6" data-mk-ch="CH 04" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q6" data-mk-stem="已知 $\sqrt{7+\sqrt{48}}=m+\sqrt{n}$，其中 $m$，$n$ 为整数，求 $2m+n$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -1040,7 +1042,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q8" data-mk-label="8" data-mk-ch="CH 25" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q8" data-mk-stem="已知数据 4,5,7,4x 的标准差是 \sqrt{\dfrac52}，求整数 x 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q8" data-mk-label="8" data-mk-ch="CH 25" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q8" data-mk-stem="已知数据 $4,5,7,4x$ 的标准差是 $\sqrt{\dfrac52}$，求整数 $x$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -1121,14 +1123,14 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q9" data-mk-label="9" data-mk-ch="CH 22" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q9" data-mk-stem="已知 Z\sim N(0,1)，P(Z&gt;0.3)=0.3821，P(Z&gt;1.6)=0.0548，求 P(0.3\le Z\le1.6)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q9" data-mk-label="9" data-mk-ch="CH 26" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q9" data-mk-stem="已知 $Z\sim N(0,1)$，$P(Z&gt;0.3)=0.3821$，$P(Z&gt;1.6)=0.0548$，求 $P(0.3\le Z\le1.6)$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
           <div class="qcolophon">
             <span class="col-topic" data-zh="标准常态分布" data-en="Standard normal distribution">标准常态分布</span>
-            <span>·</span><a href="../chapters/22.html">CH 22</a>
-            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><a href="../chapters/26.html">CH 26</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
             <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
@@ -1182,7 +1184,7 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q10" data-mk-label="10" data-mk-ch="CH 01" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q10" data-mk-stem="设直线 x-3y=12 与两坐标轴的交点为 P 及 Q，求 PQ 中点的坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q10" data-mk-label="10" data-mk-ch="CH 01" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q10" data-mk-stem="设直线 $x-3y=12$ 与两坐标轴的交点为 $P$ 及 $Q$，求 $PQ$ 中点的坐标。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1243,7 +1245,7 @@ h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q11" data-mk-label="11" data-mk-ch="CH 16" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q11" data-mk-stem="求由点 A(7,5) 到圆 x^{2}+y^{2}-6x-4y+9=0 的最长距离。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q11" data-mk-label="11" data-mk-ch="CH 16" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q11" data-mk-stem="求由点 $A(7,5)$ 到圆 $x^{2}+y^{2}-6x-4y+9=0$ 的最长距离。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1314,7 +1316,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q12" data-mk-label="12" data-mk-ch="CH 11" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q12" data-mk-stem="求方程式 \tan x=2\sin x 在区间 (0,2\pi] 内的解的个数。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q12" data-mk-label="12" data-mk-ch="CH 11" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q12" data-mk-stem="求方程式 $\tan x=2\sin x$ 在区间 $(0,2\pi]$ 内的解的个数。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1375,7 +1377,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q13" data-mk-label="13" data-mk-ch="CH 10" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q13" data-mk-stem="在 \triangle ABC 中，若 a:b:c=2:3:4，求 \cos A 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q13" data-mk-label="13" data-mk-ch="CH 10" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q13" data-mk-stem="在 $\triangle ABC$ 中，若 $a:b:c=2:3:4$，求 $\cos A$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1436,7 +1438,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q14" data-mk-label="14" data-mk-ch="CH 10" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q14" data-mk-stem="一架飞机沿着纬线从 K(35^{\circ}\text{N},37^{\circ}\text{W}) 向东飞行至 L(35^{\circ}\text{N},33^{\circ}\text{E})，求其飞行距离。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q14" data-mk-label="14" data-mk-ch="CH 10" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q14" data-mk-stem="一架飞机沿着纬线从 $K(35^{\circ}\text{N},37^{\circ}\text{W})$ 向东飞行至 $L(35^{\circ}\text{N},33^{\circ}\text{E})$，求其飞行距离。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1497,7 +1499,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q15" data-mk-label="15" data-mk-ch="CH 11" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q15" data-mk-stem="若 \sin x:\sin\dfrac{x}{2}=6:5，求 \sin x 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q15" data-mk-label="15" data-mk-ch="CH 11" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q15" data-mk-stem="若 $\sin x:\sin\dfrac{x}{2}=6:5$，求 $\sin x$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1558,7 +1560,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q16" data-mk-label="16" data-mk-ch="CH 21" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q16" data-mk-stem="求 \lim\limits_{x\to\infty}\dfrac{5x^{3}+8}{(x^{2}-1)(x+2)}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q16" data-mk-label="16" data-mk-ch="CH 21" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q16" data-mk-stem="求 $\lim\limits_{x\to\infty}\dfrac{5x^{3}+8}{(x^{2}-1)(x+2)}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -1619,7 +1621,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q17" data-mk-label="17" data-mk-ch="CH 22" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q17" data-mk-stem="求函数 f(x)=x+\dfrac9x 的极小值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q17" data-mk-label="17" data-mk-ch="CH 22" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q17" data-mk-stem="求函数 $f(x)=x+\dfrac9x$ 的极小值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -1680,7 +1682,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q18" data-mk-label="18" data-mk-ch="CH 22" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q18" data-mk-stem="求曲线 2x^{2}y+xy^{2}=3 在点 (1,1) 处的法线斜率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q18" data-mk-label="18" data-mk-ch="CH 22" data-mk-src="2023 巴生滨华中学" data-mk-lv="L3" data-mk-url="papers/2023-pinhua-pre.html#q18" data-mk-stem="求曲线 $2x^{2}y+xy^{2}=3$ 在点 $(1,1)$ 处的法线斜率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -1741,7 +1743,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q19" data-mk-label="19" data-mk-ch="CH 23" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q19" data-mk-stem="已知 \int_{1}^{5}f(x)\,dx=8，\int_{1}^{2}f(x)\,dx=3，求 \int_{2}^{5}f(x)\,dx。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q19" data-mk-label="19" data-mk-ch="CH 23" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q19" data-mk-stem="已知 $\int_{1}^{5}f(x)\,dx=8$，$\int_{1}^{2}f(x)\,dx=3$，求 $\int_{2}^{5}f(x)\,dx$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -1802,7 +1804,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q20" data-mk-label="20" data-mk-ch="CH 23" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q20" data-mk-stem="已知 f(x)=\dfrac{d}{dx}\left(\dfrac{\cos x}{1+\sin x}\right)，求 \int_{0}^{\pi}f(x)\,dx。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2023-pinhua-pre:q20" data-mk-label="20" data-mk-ch="CH 23" data-mk-src="2023 巴生滨华中学" data-mk-lv="L2" data-mk-url="papers/2023-pinhua-pre.html#q20" data-mk-stem="已知 $f(x)=\dfrac{d}{dx}\left(\dfrac{\cos x}{1+\sin x}\right)$，求 $\int_{0}^{\pi}f(x)\,dx$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2023-pinhua-pre/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -3260,6 +3262,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

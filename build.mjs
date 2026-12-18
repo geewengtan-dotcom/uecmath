@@ -146,6 +146,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -506,7 +507,7 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>`;
 
 /* ---------- 首页 ---------- */
@@ -581,9 +582,9 @@ ${header("题库", "", "Papers")}
   <div class="wrap">
     <details class="paperfold" id="papers">
     <summary class="modehead">
-      <span class="kicker" data-zh="历年试卷 · 折叠" data-en="Past papers · collapsed">历年试卷 · 折叠</span>
+      <span class="kicker" data-zh="历年试卷 · ${papers.length} 份" data-en="Past papers · ${papers.length}">历年试卷 · ${papers.length} 份</span>
       <h2 class="mh" data-zh="整卷，从第一题做到最后一题" data-en="A whole paper, start to finish">整卷，从第一题做到最后一题</h2>
-      <span class="pfhint" data-zh="${papers.length} 份 · 点开选年份与卷别" data-en="${papers.length} papers · open to filter">${papers.length} 份 · 点开选年份与卷别</span>
+      <span class="pfhint" data-zh="点开可按年份与卷别筛选" data-en="open to filter by year and paper">点开可按年份与卷别筛选</span>
     </summary>
     <div class="filters">
       <div class="grp"><span class="lbl" data-zh="年份" data-en="Year">年份</span>
@@ -687,7 +688,9 @@ const qcard = (q, p) => {
   const qAnchor = `${q.section ? `q${q.section}-` : "q"}${q.no}`;
   const d = diffOf(q, p.slug, qAnchor);
   const mkKey = `p:${p.slug}:${qAnchor}`;
-  const stemPlain = String(q.zh || q.en || "").replace(/\$+/g, "").slice(0, 120);
+  const stemSrc = String(q.zh || q.en || "");
+  let stemPlain = stemSrc.slice(0, 200);
+  if ((stemPlain.match(/\$/g) || []).length % 2) stemPlain = stemPlain.slice(0, stemPlain.lastIndexOf("$")).trim() + "…";
   const pageHref = p.pagesFiles && p.pagesFiles[q.page - 1] ? `../${p.pagesFiles[q.page - 1]}` : "";
   return `
       <article class="qcard" id="${qAnchor}">
@@ -1247,7 +1250,9 @@ const nqCard = (q, chId = "") => {
   const nqAnchor = `nq-${esc(q.date)}-p${q.page}-${esc(q.no)}`;
   const cid = chId || String(q.ch || "").padStart(2, "0");
   const mkKey = `n:${cid}:${q.date}:${q.page}:${q.no}`;
-  const stemPlain = String(q.zh || q.en || "").replace(/\$+/g, "").slice(0, 120);
+  const stemSrc = String(q.zh || q.en || "");
+  let stemPlain = stemSrc.slice(0, 200);
+  if ((stemPlain.match(/\$/g) || []).length % 2) stemPlain = stemPlain.slice(0, stemPlain.lastIndexOf("$")).trim() + "…";
   return `<article class="qcard nqtyped" id="${nqAnchor}">
         <header class="qhead">
           <div class="qhead-top">
@@ -1440,6 +1445,14 @@ const TP_CSS = `
 .tpq.done::after{content:"✓";margin-left:3px}
 .tpmain{padding:22px 0 80px;min-width:0}
 .tpqhead{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap;margin-bottom:12px}
+.tpqno-inline{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.tpqno-inline .qno-idx{font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.04em}
+.tpqno-inline .qno-idx::after{content:"·";margin-left:8px;color:var(--faint)}
+.tpqno-inline b{font-family:var(--serif);font-size:22px;font-weight:400;line-height:1.1;color:var(--ink)}
+.tpqno-inline b small{font-size:14px;color:var(--muted);margin-left:2px}
+.tpqno-inline .qno-tag{font-family:var(--mono);font-size:11px;color:var(--faint);margin-right:2px}
+.tpqno-inline .qmarks-inline{font-family:var(--mono);font-size:11px;font-style:normal;color:var(--faint)}
+.tpqno-inline .qmarks-inline::before{content:"·";margin-right:6px;color:var(--faint)}
 .tpqno span{font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.04em}
 .tpqno b{display:block;font-family:var(--serif);font-size:30px;font-weight:400;line-height:1.15;margin-top:2px}
 .tpqno b small{font-size:15px;color:var(--muted);margin-left:6px}
@@ -1544,7 +1557,7 @@ ${header(c.zh, "../", c.en)}
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
 <script id="q-data" type="application/json">${data}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js?v=3"></script>
+<script src="../assets/topical.js?v=5"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
 ${LANGJS}
@@ -1555,6 +1568,7 @@ const mistakesHtml = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mistakes · uecmath</title>
 ${FONTLINK}
+<link rel="stylesheet" href="assets/katex/katex.min.css">
 <style>${CSS}${THEME_CSS}</style></head>
 <body data-lang="en">
 ${header("错题本", "", "Mistakes")}
@@ -1571,6 +1585,7 @@ ${header("错题本", "", "Mistakes")}
   <div id="mkList"></div>
 </div></main>
 <footer><div class="wrap" data-zh="错题记录保存在本机浏览器 localStorage，清除浏览器数据会重置。" data-en="Saved locally in your browser's localStorage.">错题记录保存在本机浏览器 localStorage，清除浏览器数据会重置。</div></footer>
+<script defer src="assets/katex/katex.min.js"></script>
 ${LANGJS}
 <script>
 window.addEventListener("DOMContentLoaded",()=>{
@@ -1592,6 +1607,8 @@ window.addEventListener("DOMContentLoaded",()=>{
         <button type="button" class="mkbtn on" data-rm="\${it.key}" data-zh="移除" data-en="Remove">移除</button>
       </div>
     </article>\`).join("");
+    if(window.uecTypesetStem)window.uecTypesetStem(listEl);
+    else document.addEventListener("uec:ux-ready",()=>{if(window.uecTypesetStem)window.uecTypesetStem(listEl);},{once:true});
   };
   let started=false;
   const start=()=>{
@@ -1697,6 +1714,18 @@ if (process.env.ONLY) {
 
 /* 站点图标：内联 SVG data URI。有 <link rel="icon"> 后浏览器不再自动请求 /favicon.ico，
    避免 headless 检查脚本把 favicon 404 记成 FAIL；子目录页也无需相对路径。 */
+/* 跨页体感：预渲染 + 跨文档视图转场。
+   1) Speculation Rules：鼠标按下那一刻才开始预渲染目标页（conservative，不悬停乱抓，省流量），
+      点击生效时目标页通常已渲染完，跳过白屏与字体/公式重排。
+      Safari / Firefox 不认这条规则，会当普通内联脚本忽略，退化为原来的整页跳转。
+   2) @view-transition：Chrome 126+ 整页跳转走淡入淡出，不再硬切；尊重 reduce-motion。
+   幂等：每次 build 先剥掉旧的一段再按需插回，改规则后重建即可全站更新。 */
+const PERF = `<style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script>`;
+const stripPerf = (h) =>
+  h
+    .replace(/<style>@view-transition\{navigation:auto\}[^<]*<\/style>\s*/g, "")
+    .replace(/<script type="speculationrules">[\s\S]*?<\/script>\s*/g, "");
 const FAVICON = `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E">`;
 {
   let n = 0;
@@ -1704,13 +1733,17 @@ const FAVICON = `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,
     if (!existsSync(dir)) continue;
     for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_"))) {
       const p = join(dir, f);
-      const h = readFileSync(p, "utf8");
-      if (/rel=["']icon["']/.test(h) || !h.includes("</head>")) continue;
-      writeFileSync(p, h.replace("</head>", FAVICON + "</head>"), "utf8");
+      let h = readFileSync(p, "utf8");
+      if (!h.includes("</head>")) continue;
+      h = stripPerf(h);
+      let add = "";
+      if (!/rel=["']icon["']/.test(h)) add += FAVICON;
+      add += PERF;
+      writeFileSync(p, h.replace("</head>", add + "</head>"), "utf8");
       n++;
     }
   }
-  console.log(`favicon: ${n} pages`);
+  console.log(`head hints: ${n} pages`);
 }
 
 console.log(`built: index.html, about.html, ${papers.length} paper pages, ${CHAPTERS.length} chapter pages, ${rows.length - 1} questions`);

@@ -54,6 +54,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -395,7 +396,8 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="吉隆坡尊孔独立中学" data-en="Confucian Private Secondary School">吉隆坡尊孔独立中学</small></a>
@@ -429,7 +431,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q1" data-mk-label="1" data-mk-ch="CH 02" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q1" data-mk-stem="若方程式 ax^{2}-bx-c=0 的两个根为 2 及 3，求 ax^{2}+bx+c=0 的两个根。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q1" data-mk-label="1" data-mk-ch="CH 02" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q1" data-mk-stem="若方程式 $ax^{2}-bx-c=0$ 的两个根为 $2$ 及 $3$，求 $ax^{2}+bx+c=0$ 的两个根。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -498,7 +500,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q2" data-mk-label="2" data-mk-ch="CH 04" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q2" data-mk-stem="若 \sqrt{a+2\sqrt{24}}=2+\sqrt{6}，求 a 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q2" data-mk-label="2" data-mk-ch="CH 04" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q2" data-mk-stem="若 $\sqrt{a+2\sqrt{24}}=2+\sqrt{6}$，求 $a$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -741,7 +743,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q3" data-mk-label="3" data-mk-ch="CH 05" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q3" data-mk-stem="若函数 f 及 g 的定义如下：f:x\mapsto 2-\sqrt{2}\sin x，0\le x\le 2\pi；g:x\mapsto \dfrac{x}{2}，0\le x\le 2\pi。解方程式 fg(x)=1。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q3" data-mk-label="3" data-mk-ch="CH 05" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q3" data-mk-stem="若函数 $f$ 及 $g$ 的定义如下：$f:x\mapsto 2-\sqrt{2}\sin x$，$0\le x\le 2\pi$；$g:x\mapsto \dfrac{x}{2}$，$0\le x\le 2\pi$。解方程式 $fg(x)=1$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -868,7 +870,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q4" data-mk-label="4" data-mk-ch="CH 20" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#q4" data-mk-stem="求 \left(4x+\dfrac{10}{x^{2}}\right)^{3} 的展开式中的常数项。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q4" data-mk-label="4" data-mk-ch="CH 20" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#q4" data-mk-stem="求 $\left(4x+\dfrac{10}{x^{2}}\right)^{3}$ 的展开式中的常数项。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -937,7 +939,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q5" data-mk-label="5" data-mk-ch="CH 06" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q5" data-mk-stem="若不等式 \dfrac{(x-a)(x-b)}{x+1}\ge 0 的解为 (-1,2]\cup[3,\infty)，其中 a&lt;b，求 a-b 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q5" data-mk-label="5" data-mk-ch="CH 06" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q5" data-mk-stem="若不等式 $\dfrac{(x-a)(x-b)}{x+1}\ge 0$ 的解为 $(-1,2]\cup[3,\infty)$，其中 $a&lt;b$，求 $a-b$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1002,7 +1004,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q6" data-mk-label="6" data-mk-ch="CH 16" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#q6" data-mk-stem="已知一动点 P 到 x 轴的距离等于它到点 (2,-3) 的距离的两倍，求 P 的轨迹方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q6" data-mk-label="6" data-mk-ch="CH 16" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#q6" data-mk-stem="已知一动点 $P$ 到 $x$ 轴的距离等于它到点 $(2,-3)$ 的距离的两倍，求 $P$ 的轨迹方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1101,7 +1103,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q7" data-mk-label="7" data-mk-ch="CH 09" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q7" data-mk-stem="已知 \cos\theta\cot\theta&gt;0，那么角 \theta 在哪一个象限？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q7" data-mk-label="7" data-mk-ch="CH 09" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q7" data-mk-stem="已知 $\cos\theta\cot\theta&gt;0$，那么角 $\theta$ 在哪一个象限？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1166,7 +1168,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q8" data-mk-label="8" data-mk-ch="CH 26" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q8" data-mk-stem="某城市每天的天气要么是晴天，要么是雨天。若某天是晴天，则下一天也是晴天的概率为 0.7；若某天是雨天，则下一天也是雨天的概率为 0.8。若 9 月 1 日是晴天的概率为 0.4，求 9 月 3 日是晴天的概率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q8" data-mk-label="8" data-mk-ch="CH 26" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q8" data-mk-stem="某城市每天的天气要么是晴天，要么是雨天。若某天是晴天，则下一天也是晴天的概率为 $0.7$；若某天是雨天，则下一天也是雨天的概率为 $0.8$。若 9 月 1 日是晴天的概率为 $0.4$，求 9 月 3 日是晴天的概率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1235,7 +1237,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q9" data-mk-label="9" data-mk-ch="CH 10" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q9" data-mk-stem="三角形的三边为 4 cm、5 cm 及 6 cm，求其外接圆的半径（cm）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q9" data-mk-label="9" data-mk-ch="CH 10" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q9" data-mk-stem="三角形的三边为 $4$ cm、$5$ cm 及 $6$ cm，求其外接圆的半径（cm）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1326,7 +1328,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q10" data-mk-label="10" data-mk-ch="CH 18" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#q10" data-mk-stem="图 1 所示一长方体，AB=10 cm，\angle CBG=45^{\circ} 及 \angle CAG=30^{\circ}。求此长方体的体积（cm^{3}）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q10" data-mk-label="10" data-mk-ch="CH 18" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#q10" data-mk-stem="图 1 所示一长方体，$AB=10$ cm，$\angle CBG=45^{\circ}$ 及 $\angle CAG=30^{\circ}$。求此长方体的体积（cm$^{3}$）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1427,7 +1429,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q11" data-mk-label="11" data-mk-ch="CH 16" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#q11" data-mk-stem="求点 (1,2) 至圆 2x^{2}+2y^{2}-4x+8y+2=0 的切距。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q11" data-mk-label="11" data-mk-ch="CH 16" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#q11" data-mk-stem="求点 $(1,2)$ 至圆 $2x^{2}+2y^{2}-4x+8y+2=0$ 的切距。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1606,7 +1608,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q12" data-mk-label="12" data-mk-ch="CH 01" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q12" data-mk-stem="已知三点 A(1,h)、B(k,5) 及 C(13,9)。若 C 点外分 AB 成 4:1，求 k-h 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q12" data-mk-label="12" data-mk-ch="CH 01" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q12" data-mk-stem="已知三点 $A(1,h)$、$B(k,5)$ 及 $C(13,9)$。若 $C$ 点外分 $AB$ 成 $4:1$，求 $k-h$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1675,7 +1677,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q13" data-mk-label="13" data-mk-ch="CH 01" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q13" data-mk-stem="若由点 (m,-3) 至直线 5x-12y+6=0 的距离是 4，求 m 的其中一个值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q13" data-mk-label="13" data-mk-ch="CH 01" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q13" data-mk-stem="若由点 $(m,-3)$ 至直线 $5x-12y+6=0$ 的距离是 $4$，求 $m$ 的其中一个值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -1755,7 +1757,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q14" data-mk-label="14" data-mk-ch="CH 21" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q14" data-mk-stem="已知 \lim\limits_{x\to 0}\dfrac{6x-5x^{2}}{px+4x^{2}}=2，求 p 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:q14" data-mk-label="14" data-mk-ch="CH 21" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#q14" data-mk-stem="已知 $\lim\limits_{x\to 0}\dfrac{6x-5x^{2}}{px+4x^{2}}=2$，求 $p$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
             </div>
           </div>
@@ -1895,7 +1897,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-1" data-mk-label="1" data-mk-ch="CH 12" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#qp2-1" data-mk-stem="解对数方程式 \log_{2}(x+1)-4\log_{(x+1)}2=3。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-1" data-mk-label="1" data-mk-ch="CH 12" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#qp2-1" data-mk-stem="解对数方程式 $\log_{2}(x+1)-4\log_{(x+1)}2=3$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -1948,7 +1950,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-2" data-mk-label="2" data-mk-ch="CH 10" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#qp2-2" data-mk-stem="图 1 显示 \triangle ABC，且 AB=\sqrt{3}，\angle BAC=60^{\circ} 及 \angle ABC=75^{\circ}。若 \triangle ABC 的面积为 \dfrac{3+\sqrt{3}}" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-2" data-mk-label="2" data-mk-ch="CH 10" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L2" data-mk-url="papers/2026-chungkwo-I.html#qp2-2" data-mk-stem="图 1 显示 $\triangle ABC$，且 $AB=\sqrt{3}$，$\angle BAC=60^{\circ}$ 及 $\angle ABC=75^{\circ}$。若 $\triangle ABC$ 的面积为 $\dfrac{3+\sqrt{3}}{4}$，证明 $\sin75^{\circ}=\dfrac{\sqrt{6}+\sqrt{2}}{6}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2425,7 +2427,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-3" data-mk-label="3" data-mk-ch="CH 01" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-3" data-mk-stem="已知四点的坐标为 A(a,2a+1)、B(2a,4a+3)、C(3a,6a+5) 及 D(4a,m)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-3" data-mk-label="3" data-mk-ch="CH 01" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-3" data-mk-stem="已知四点的坐标为 $A(a,2a+1)$、$B(2a,4a+3)$、$C(3a,6a+5)$ 及 $D(4a,m)$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2623,7 +2625,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-5" data-mk-label="5" data-mk-ch="CH 29" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-5" data-mk-stem="已知 f(x)=\dfrac{1}{(x-3)(x-4)}=\dfrac{A}{x-3}+\dfrac{B}{x-4}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-5" data-mk-label="5" data-mk-ch="CH 29" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-5" data-mk-stem="已知 $f(x)=\dfrac{1}{(x-3)(x-4)}=\dfrac{A}{x-3}+\dfrac{B}{x-4}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
             </div>
           </div>
@@ -2692,7 +2694,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">6%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-6" data-mk-label="6" data-mk-ch="CH 17" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-6" data-mk-stem="已知向量 \underline{a}=\dbinom{2}{-3}、\underline{b}=\dbinom{0}{4}、\underline{c}=\dbinom{8}{5} 及 \underline{d}=\dbinom{2}{k}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-6" data-mk-label="6" data-mk-ch="CH 17" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-6" data-mk-stem="已知向量 $\underline{a}=\dbinom{2}{-3}$、$\underline{b}=\dbinom{0}{4}$、$\underline{c}=\dbinom{8}{5}$ 及 $\underline{d}=\dbinom{2}{k}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -2959,7 +2961,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">6%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-7" data-mk-label="7" data-mk-ch="CH 05" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-7" data-mk-stem="已知 f(x)=3x+2 及 g(x)=4x-12。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-7" data-mk-label="7" data-mk-ch="CH 05" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-7" data-mk-stem="已知 $f(x)=3x+2$ 及 $g(x)=4x-12$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -3032,7 +3034,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">6%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-8" data-mk-label="8" data-mk-ch="CH 08" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-8" data-mk-stem="图 2 显示一个以点 O 为中心、半径为 6 cm 的圆。直线 AB 与圆相切于点 B，点 C 是圆上一点，且 AOC 是一条直线。（答案准确至 0.1）" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-8" data-mk-label="8" data-mk-ch="CH 08" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L3" data-mk-url="papers/2026-chungkwo-I.html#qp2-8" data-mk-stem="图 2 显示一个以点 $O$ 为中心、半径为 $6$ cm 的圆。直线 $AB$ 与圆相切于点 $B$，点 $C$ 是圆上一点，且 $AOC$ 是一条直线。（答案准确至 $0.1$）" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
             </div>
           </div>
@@ -3341,7 +3343,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">10%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-11" data-mk-label="11" data-mk-ch="CH 23" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L4" data-mk-url="papers/2026-chungkwo-I.html#qp2-11" data-mk-stem="已知 y=4x^{5}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-11" data-mk-label="11" data-mk-ch="CH 23" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L4" data-mk-url="papers/2026-chungkwo-I.html#qp2-11" data-mk-stem="已知 $y=4x^{5}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -3434,7 +3436,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">10%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-12" data-mk-label="12" data-mk-ch="" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L4" data-mk-url="papers/2026-chungkwo-I.html#qp2-12" data-mk-stem="一函数 f 定义成 f(x)=6x^{2}+k（x&lt;2）、f(x)=3+kx^{3}（x\ge2）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-chungkwo-I:qp2-12" data-mk-label="12" data-mk-ch="" data-mk-src="2026 吉隆坡尊孔独立中学" data-mk-lv="L4" data-mk-url="papers/2026-chungkwo-I.html#qp2-12" data-mk-stem="一函数 $f$ 定义成 $f(x)=6x^{2}+k$（$x&lt;2$）、$f(x)=3+kx^{3}$（$x\ge2$）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-chungkwo-I/p07.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.7 ↗" data-en="p.7 ↗">原页 p.7 ↗</a>
             </div>
           </div>
@@ -3559,6 +3561,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

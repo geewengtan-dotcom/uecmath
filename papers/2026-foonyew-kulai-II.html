@@ -54,6 +54,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -395,7 +396,8 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="宽柔中学古来分校" data-en="Foon Yew High School - Kulai">宽柔中学古来分校</small></a>
@@ -429,7 +431,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q1" data-mk-label="1" data-mk-ch="CH 11" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#q1" data-mk-stem="方程式 \sin 5x+\sin x=0（x\in[0,\pi]）共有几组解？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q1" data-mk-label="1" data-mk-ch="CH 11" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#q1" data-mk-stem="方程式 $\sin 5x+\sin x=0$（$x\in[0,\pi]$）共有几组解？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -502,7 +504,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q2" data-mk-label="2" data-mk-ch="CH 11" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#q2" data-mk-stem="已知 12\sin A-5\cos B=9 且 12\cos A+5\sin B=2，求 \sin(A-B) 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q2" data-mk-label="2" data-mk-ch="CH 11" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#q2" data-mk-stem="已知 $12\sin A-5\cos B=9$ 且 $12\cos A+5\sin B=2$，求 $\sin(A-B)$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -571,7 +573,7 @@ body{background-image:none}
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q3" data-mk-label="3" data-mk-ch="CH 34" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#q3" data-mk-stem="求复数 \dfrac{\sqrt{2}}{1-i} 的三角形式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q3" data-mk-label="3" data-mk-ch="CH 34" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#q3" data-mk-stem="求复数 $\dfrac{\sqrt{2}}{1-i}$ 的三角形式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -812,7 +814,7 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q4" data-mk-label="4" data-mk-ch="CH 17" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q4" data-mk-stem="已知 \vec{a} 与 \vec{b} 为非零向量。若 |\vec{a}-\vec{b}|=|\vec{a}|=|\vec{b}|，求 \vec{a} 与 \vec{b} 的夹角。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q4" data-mk-label="4" data-mk-ch="CH 17" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q4" data-mk-stem="已知 $\vec{a}$ 与 $\vec{b}$ 为非零向量。若 $|\vec{a}-\vec{b}|=|\vec{a}|=|\vec{b}|$，求 $\vec{a}$ 与 $\vec{b}$ 的夹角。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -1169,7 +1171,7 @@ c-16-25.333-24-45-24-59z"/></svg></span></span></span></span></span></span></spa
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q5" data-mk-label="5" data-mk-ch="CH 03" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q5" data-mk-stem="已知 x+1 是多项式 f(x) 的因式。当 f(x) 除以 (x-2)(x^2+1) 时，余式为 2x^2+3x-2。求 f(x) 除以 (x+1)(x-2) 时的余式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q5" data-mk-label="5" data-mk-ch="CH 03" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q5" data-mk-stem="已知 $x+1$ 是多项式 $f(x)$ 的因式。当 $f(x)$ 除以 $(x-2)(x^2+1)$ 时，余式为 $2x^2+3x-2$。求 $f(x)$ 除以 $(x+1)(x-2)$ 时的余式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -1242,7 +1244,7 @@ c-16-25.333-24-45-24-59z"/></svg></span></span></span></span></span></span></spa
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q6" data-mk-label="6" data-mk-ch="CH 25" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q6" data-mk-stem="某农户记录连续五天的每日产奶量（单位：升）为 16、18、20、22、24。求产奶量的总体标准差。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q6" data-mk-label="6" data-mk-ch="CH 25" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q6" data-mk-stem="某农户记录连续五天的每日产奶量（单位：升）为 $16$、$18$、$20$、$22$、$24$。求产奶量的总体标准差。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -1333,7 +1335,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q7" data-mk-label="7" data-mk-ch="CH 32" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q7" data-mk-stem="坐标轴旋转后，点 (8,-1) 在新坐标系中的坐标为 (4,n)。求 n 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q7" data-mk-label="7" data-mk-ch="CH 32" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q7" data-mk-stem="坐标轴旋转后，点 $(8,-1)$ 在新坐标系中的坐标为 $(4,n)$。求 $n$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -1398,7 +1400,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q8" data-mk-label="8" data-mk-ch="CH 01" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q8" data-mk-stem="下列何者是直角坐标 (-\sqrt{3},-1) 的极坐标？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q8" data-mk-label="8" data-mk-ch="CH 01" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q8" data-mk-stem="下列何者是直角坐标 $(-\sqrt{3},-1)$ 的极坐标？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
             </div>
           </div>
@@ -1589,7 +1591,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q9" data-mk-label="9" data-mk-ch="CH 22" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#q9" data-mk-stem="下列哪一区间上 f(x)=8x^4+4x^2-2 为增函数？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q9" data-mk-label="9" data-mk-ch="CH 22" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#q9" data-mk-stem="下列哪一区间上 $f(x)=8x^4+4x^2-2$ 为增函数？" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1654,7 +1656,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q10" data-mk-label="10" data-mk-ch="CH 26" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q10" data-mk-stem="一盒内有 9 颗球，其中 5 颗红色，其余为蓝色。随机取出 3 颗球，求这 3 颗球中至少有一颗是蓝色的概率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:q10" data-mk-label="10" data-mk-ch="CH 26" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#q10" data-mk-stem="一盒内有 $9$ 颗球，其中 $5$ 颗红色，其余为蓝色。随机取出 $3$ 颗球，求这 $3$ 颗球中至少有一颗是蓝色的概率。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1723,7 +1725,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-11" data-mk-label="1" data-mk-ch="CH 11" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-11" data-mk-stem="解方程式 \sin x-\sqrt{3}\cos x=1，其中 -\pi\le x\le\pi。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-11" data-mk-label="1" data-mk-ch="CH 11" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-11" data-mk-stem="解方程式 $\sin x-\sqrt{3}\cos x=1$，其中 $-\pi\le x\le\pi$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1912,7 +1914,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-12" data-mk-label="2" data-mk-ch="CH 06" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-12" data-mk-stem="求满足 \left|\dfrac{x+2}{x}\right|&gt;\dfrac{1}{2} 的 x 的范围。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-12" data-mk-label="2" data-mk-ch="CH 06" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-12" data-mk-stem="求满足 $\left|\dfrac{x+2}{x}\right|&gt;\dfrac{1}{2}$ 的 $x$ 的范围。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -1977,7 +1979,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-13" data-mk-label="3" data-mk-ch="CH 14" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-13" data-mk-stem="已知 \begin{vmatrix}1&amp;-1&amp;0\\-3&amp;x-2&amp;2\\0&amp;-2&amp;x+1\end{vmatrix}=-5，求 x 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-13" data-mk-label="3" data-mk-ch="CH 14" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-13" data-mk-stem="已知 $\begin{vmatrix}1&amp;-1&amp;0\\-3&amp;x-2&amp;2\\0&amp;-2&amp;x+1\end{vmatrix}=-5$，求 $x$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -2054,7 +2056,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-14" data-mk-label="4" data-mk-ch="CH 05" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-14" data-mk-stem="已知函数 g:\mathbb{R}\to\mathbb{R}，g(x)=x-2，以及函数 f:[0,\infty)\to(-\infty,3]，且 (g\circ f^{-1})(x)=\dfrac{x^2-6x+1}{4}，求 f(9) " aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-14" data-mk-label="4" data-mk-ch="CH 05" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-14" data-mk-stem="已知函数 $g:\mathbb{R}\to\mathbb{R}$，$g(x)=x-2$，以及函数 $f:[0,\infty)\to(-\infty,3]$，且 $(g\circ f^{-1})(x)=\dfrac{x^2-6x+1}{4}$，求 $f(9)$ 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -2107,7 +2109,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span
               <span class="qmarks-inline">4%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-15" data-mk-label="5" data-mk-ch="CH 24" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-15" data-mk-stem="求由 y=\sqrt{x} 与 8y=x^2 所围成的区域绕 y 轴旋转 360^\circ 所得立体的体积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-15" data-mk-label="5" data-mk-ch="CH 24" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L2" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-15" data-mk-stem="求由 $y=\sqrt{x}$ 与 $8y=x^2$ 所围成的区域绕 $y$ 轴旋转 $360^\circ$ 所得立体的体积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -2395,8 +2397,8 @@ M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">6%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-17" data-mk-label="7" data-mk-ch="CH 31" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L4" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-17" data-mk-stem="以数学归纳法证明：对所有 n\in\mathbb{N}，
-\frac{3}{1^2\cdot2^2}+\frac{5}{2^2\cdot3^2}+\frac{7}{3^2\cdot4^2}+\cdots+\frac{2n+1}{n^2\cd" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-17" data-mk-label="7" data-mk-ch="CH 31" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L4" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-17" data-mk-stem="以数学归纳法证明：对所有 $n\in\mathbb{N}$，
+$$\frac{3}{1^2\cdot2^2}+\frac{5}{2^2\cdot3^2}+\frac{7}{3^2\cdot4^2}+\cdots+\frac{2n+1}{n^2\cdot(n+1)^2}=\frac{n(n+2)}{(n+1)^2}.$$" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
             </div>
           </div>
@@ -2713,7 +2715,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">6%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-19" data-mk-label="9" data-mk-ch="CH 27" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-19" data-mk-stem="某生物学家假设番茄植株所施肥料量与所得产量之间存在线性关系。随机选取八株同品种番茄，每周以把 x 克肥料溶于固定量水中所得的溶液处理，记录番茄产量 y（公斤）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-19" data-mk-label="9" data-mk-ch="CH 27" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-19" data-mk-stem="某生物学家假设番茄植株所施肥料量与所得产量之间存在线性关系。随机选取八株同品种番茄，每周以把 $x$ 克肥料溶于固定量水中所得的溶液处理，记录番茄产量 $y$（公斤）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -2794,7 +2796,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">6%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-20" data-mk-label="10" data-mk-ch="CH 24" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-20" data-mk-stem="一质点由静止开始沿直线运动。t 秒后质点的速度为 v\ \mathrm{m\,s^{-1}}，其中 v=t^3-10t^2+25t。求：" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-20" data-mk-label="10" data-mk-ch="CH 24" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L3" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-20" data-mk-stem="一质点由静止开始沿直线运动。$t$ 秒后质点的速度为 $v\ \mathrm{m\,s^{-1}}$，其中 $v=t^3-10t^2+25t$。求：" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -2965,7 +2967,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
               <span class="qmarks-inline">10%</span>
             </div>
             <div class="right">
-              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-22" data-mk-label="12" data-mk-ch="CH 28" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L5" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-22" data-mk-stem="已知曲线方程式为 y=\dfrac{1}{(x-1)(x-4)}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <button type="button" class="mkbtn" data-mk-key="p:2026-foonyew-kulai-II:qp2-22" data-mk-label="12" data-mk-ch="CH 28" data-mk-src="2026 宽柔中学古来分校" data-mk-lv="L5" data-mk-url="papers/2026-foonyew-kulai-II.html#qp2-22" data-mk-stem="已知曲线方程式为 $y=\dfrac{1}{(x-1)(x-4)}$。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               <a href="../assets/papers/2026-foonyew-kulai-II/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
             </div>
           </div>
@@ -3113,6 +3115,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

@@ -54,6 +54,7 @@ a{color:inherit;text-decoration:none}
 .mode.off{opacity:.5;border-left-style:dotted}
 .homehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
 .recentbar{margin:18px 0 0;max-width:860px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border:1px dashed var(--border-strong);border-radius:4px}
+.recentbar[hidden]{display:none}
 .recentbar .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
 .recentbar .rtitle{font-family:var(--serif);font-size:17px;color:var(--ink);margin:0}
 .recentbar .rsub{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -469,7 +470,8 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="微分方程式" data-en="Differential Equations">微分方程式</small></a>
@@ -487,8 +489,8 @@ body{background-image:none}
     <div class="m" data-zh="Differential Equations" data-en="微分方程式">Differential Equations</div>
     <p style="max-width:62ch;font-size:14.5px;line-height:1.9;color:var(--ink-2,#4a463f)" data-zh="可分离变量与一阶线性方程，及其在衰变、增长等情境的应用。" data-en="Separable and first-order linear differential equations, with applications to decay and growth.">可分离变量与一阶线性方程，及其在衰变、增长等情境的应用。</p>
     <div class="pmeta">
-      <div><b>22</b><span data-zh="题" data-en="questions">题</span></div>
-      <div><b>10</b><span data-zh="所学校" data-en="schools">所学校</span></div>
+      <div><b>23</b><span data-zh="题" data-en="questions">题</span></div>
+      <div><b>11</b><span data-zh="所学校" data-en="schools">所学校</span></div>
       <div><b>4</b><span data-zh="个年份" data-en="years">个年份</span></div>
     </div>
     <a class="btn primary" href="practice-30.html" style="display:inline-block;margin-top:14px;text-decoration:none" data-zh="开始练习 →" data-en="Start practising →">开始练习 →</a>
@@ -571,6 +573,10 @@ body{background-image:none}
           <span class="sid"></span>
           <span class="tx">The gradient of the tangent at any point of a curve is dydx=3x2+x, and the curve passes through (2,3). Find the equation…</span>
           <span class="mt"><span class="dlv" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span> · 2025 · 巴生中华独立中学 · 试卷一 · 选择题 · 20 ↗</span>
+        </a><a class="qrow" href="../papers/2025-kuen-cheng-pre.html#qp2a-5" data-school="吉隆坡坤成中学">
+          <span class="sid"></span>
+          <span class="tx">If y=ex x, prove that d2ydx2-2 dydx+2y=0.</span>
+          <span class="mt"><span class="dlv" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span> · 2025 · 吉隆坡坤成中学 · 试卷二 · A 组（必答，五题全做） · 5 ↗</span>
         </a><a class="qrow" href="../papers/2024-pinhua-II.html#q20" data-school="巴生滨华中学">
           <span class="sid"></span>
           <span class="tx">Find the general solution of y''-11y'+30y=0.</span>
@@ -603,6 +609,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=2";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>
