@@ -1,0 +1,12 @@
+# /_headers —— Cloudflare Pages / Workers 静态资源响应头
+# 说明：只影响浏览器缓存策略。HTML 不在这里设，保持默认「每次回源验证」，
+# 这样改了页面立刻可见；图片/字体这类大文件让浏览器存 7 天，重复刷题不必再下载。
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/notes/*
+  Cache-Control: public, max-age=604800
+
+/notes2x/*
+  Cache-Control: public, max-age=604800
