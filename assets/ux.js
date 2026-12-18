@@ -1,0 +1,195 @@
+/* Shared editorial UX: ⌘K Spotlight Search, Confirmation Dialog, Mistake Book (uec-mistakes-v1) */
+(() => {
+  const pre = document.body.dataset.pre || "";
+  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const lang = () => (document.body.dataset.lang === "zh" ? "zh" : "en");
+
+  /* ---------- 1. Mistake Book Store ---------- */
+  const MK_KEY = "uec-mistakes-v1";
+  const readMk = () => { try { return JSON.parse(localStorage.getItem(MK_KEY) || "{}"); } catch { return {}; } };
+  const writeMk = (m) => { try { localStorage.setItem(MK_KEY, JSON.stringify(m)); } catch {} };
+
+  const uecMistakes = {
+    all: () => Object.values(readMk()).sort((a, b) => (b.at || 0) - (a.at || 0)),
+    has: (k) => !!readMk()[k],
+    toggle: (item) => {
+      const m = readMk();
+      if (m[item.key]) { delete m[item.key]; writeMk(m); return false; }
+      m[item.key] = { ...item, at: Date.now() };
+      writeMk(m);
+      return true;
+    },
+    remove: (k) => { const m = readMk(); delete m[k]; writeMk(m); },
+    clear: () => { writeMk({}); },
+  };
+  window.uecMistakes = uecMistakes;
+
+  /* ---------- 2. Confirmation Dialog ---------- */
+  let dlg = null;
+  function ensureDlg() {
+    if (dlg) return dlg;
+    dlg = document.createElement("dialog");
+    dlg.className = "uec-dlg";
+    dlg.innerHTML = `<div class="dlg-box">
+      <h3 class="dlg-title"></h3>
+      <p class="dlg-body"></p>
+      <div class="dlg-actions">
+        <button type="button" class="dlg-cancel"></button>
+        <button type="button" class="dlg-ok"></button>
+      </div>
+    </div>`;
+    document.body.appendChild(dlg);
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+    return dlg;
+  }
+
+  window.uecConfirm = ({ zhTitle, enTitle, zhBody, enBody, zhOk = "确认", enOk = "Confirm", danger = false, onOk }) => {
+    const d = ensureDlg();
+    const zh = lang() === "zh";
+    d.querySelector(".dlg-title").textContent = zh ? zhTitle : (enTitle || zhTitle);
+    d.querySelector(".dlg-body").textContent = zh ? zhBody : (enBody || zhBody);
+    const ok = d.querySelector(".dlg-ok");
+    const cancel = d.querySelector(".dlg-cancel");
+    ok.textContent = zh ? zhOk : enOk;
+    cancel.textContent = zh ? "取消" : "Cancel";
+    ok.className = "dlg-ok" + (danger ? " danger" : "");
+    const cleanOk = ok.cloneNode(true);
+    const cleanCancel = cancel.cloneNode(true);
+    ok.replaceWith(cleanOk);
+    cancel.replaceWith(cleanCancel);
+    cleanCancel.addEventListener("click", () => d.close());
+    cleanOk.addEventListener("click", () => { d.close(); if (onOk) onOk(); });
+    d.showModal();
+  };
+
+  /* Wire paper/note card mistake buttons */
+  function syncMistakeBtns() {
+    document.querySelectorAll("[data-mk-key]").forEach((btn) => {
+      const on = uecMistakes.has(btn.dataset.mkKey);
+      btn.classList.toggle("on", on);
+      btn.setAttribute("aria-pressed", String(on));
+    });
+  }
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-mk-key]");
+    if (!btn) return;
+    const on = uecMistakes.toggle({
+      key: btn.dataset.mkKey,
+      label: btn.dataset.mkLabel || "",
+      ch: btn.dataset.mkCh || "",
+      src: btn.dataset.mkSrc || "",
+      lv: btn.dataset.mkLv || "",
+      url: btn.dataset.mkUrl || location.pathname + location.hash,
+      stem: btn.dataset.mkStem || "",
+    });
+    btn.classList.toggle("on", on);
+    btn.setAttribute("aria-pressed", String(on));
+  });
+  syncMistakeBtns();
+  window.uecSyncMistakes = syncMistakeBtns;
+
+  /* ---------- 3. Global ⌘K Search Palette ---------- */
+  let cmdk = null, idxCache = null, activeIdx = 0, curHits = [];
+
+  function ensureCmdk() {
+    if (cmdk) return cmdk;
+    cmdk = document.createElement("dialog");
+    cmdk.className = "cmdk-dlg";
+    cmdk.innerHTML = `<div class="cmdk-box">
+      <div class="cmdk-in-wrap">
+        <span class="cmdk-ico">⌘K</span>
+        <input type="search" class="cmdk-input" autocomplete="off" spellcheck="false" placeholder="搜索章节、年份、学校、考点或页码… / Search chapters, papers, topics…">
+        <button type="button" class="cmdk-esc">ESC</button>
+      </div>
+      <div class="cmdk-list" role="listbox"></div>
+      <div class="cmdk-foot"><span data-zh="↑↓ 选择 · Enter 跳转 · Esc 关闭" data-en="↑↓ navigate · Enter open · Esc close">↑↓ 选择 · Enter 跳转 · Esc 关闭</span></div>
+    </div>`;
+    document.body.appendChild(cmdk);
+    const inp = cmdk.querySelector(".cmdk-input");
+    const list = cmdk.querySelector(".cmdk-list");
+    cmdk.querySelector(".cmdk-esc").addEventListener("click", () => cmdk.close());
+    cmdk.addEventListener("click", (e) => { if (e.target === cmdk) cmdk.close(); });
+    inp.addEventListener("input", () => renderHits(inp.value));
+    inp.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowDown") { e.preventDefault(); move(1); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); move(-1); }
+      else if (e.key === "Enter" && curHits[activeIdx]) {
+        e.preventDefault();
+        location.href = pre + curHits[activeIdx].u;
+        cmdk.close();
+      }
+    });
+    list.addEventListener("click", (e) => {
+      const a = e.target.closest("a");
+      if (a) cmdk.close();
+    });
+    return cmdk;
+  }
+
+  function move(d) {
+    if (!curHits.length) return;
+    activeIdx = (activeIdx + d + curHits.length) % curHits.length;
+    cmdk.querySelectorAll(".cmdk-item").forEach((el, i) => {
+      el.classList.toggle("on", i === activeIdx);
+      if (i === activeIdx) el.scrollIntoView({ block: "nearest" });
+    });
+  }
+
+  async function loadIdx() {
+    if (idxCache) return idxCache;
+    try {
+      const r = await fetch(pre + "assets/search-index.json");
+      if (r.ok) idxCache = await r.json();
+    } catch {}
+    return idxCache || [];
+  }
+
+  function renderHits(raw) {
+    const q = raw.trim().toLowerCase();
+    const list = cmdk.querySelector(".cmdk-list");
+    if (!idxCache) {
+      list.innerHTML = `<div class="cmdk-empty">${lang() === "zh" ? "正在加载索引…" : "Loading index…"}</div>`;
+      return;
+    }
+    const items = q
+      ? idxCache.filter((x) => (x.t + " " + x.s).toLowerCase().includes(q)).slice(0, 24)
+      : idxCache.filter((x) => x.k === "ch" || x.k === "p").slice(0, 14);
+    curHits = items;
+    activeIdx = 0;
+    if (!items.length) {
+      list.innerHTML = `<div class="cmdk-empty">${lang() === "zh" ? "没有找到匹配内容" : "No matches found"}</div>`;
+      return;
+    }
+    list.innerHTML = items.map((x, i) => `
+      <a class="cmdk-item${i === 0 ? " on" : ""}" href="${pre}${esc(x.u)}">
+        <span class="cmdk-tag">${esc(x.k.toUpperCase())}</span>
+        <span class="cmdk-main"><b>${esc(x.t)}</b>${x.s ? `<small>${esc(x.s)}</small>` : ""}</span>
+      </a>`).join("");
+  }
+
+  async function openCmdk() {
+    const d = ensureCmdk();
+    d.showModal();
+    const inp = d.querySelector(".cmdk-input");
+    inp.value = "";
+    renderHits("");
+    inp.focus();
+    await loadIdx();
+    renderHits(inp.value);
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      if (cmdk && cmdk.open) cmdk.close();
+      else openCmdk();
+    }
+  });
+  document.addEventListener("click", (e) => {
+    if (e.target.closest("#cmdkBtn")) openCmdk();
+  });
+
+  /* 本文件由 LANGJS 动态异步插入（defer 对动态脚本无效），加载时机常晚于 DOMContentLoaded：
+     就绪后广播一次，让错题本等页面等待 window.uecMistakes 再渲染。 */
+  document.dispatchEvent(new CustomEvent("uec:ux-ready", { detail: { mistakes: true, confirm: true } }));
+})();

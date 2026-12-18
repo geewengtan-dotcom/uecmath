@@ -167,8 +167,8 @@
    "topic": "determinant",
    "topicZh": "行列式的性质",
    "topicEn": "Properties of determinants",
-   "zh": "已知 $\\begin{vmatrix}a&b\\c&d\\end{vmatrix}=2$，求 $\\begin{vmatrix}3b&3a\\\\3d&3c\\end{vmatrix}$ 的值。",
-   "en": "Given $\\begin{vmatrix}a&b\\c&d\\end{vmatrix}=2$, find the value of $\\begin{vmatrix}3b&3a\\\\3d&3c\\end{vmatrix}$.",
+   "zh": "已知 $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=2$，求 $\\begin{vmatrix}3b&3a\\\\3d&3c\\end{vmatrix}$ 的值。",
+   "en": "Given $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=2$, find the value of $\\begin{vmatrix}3b&3a\\\\3d&3c\\end{vmatrix}$.",
    "options": [
     {
      "zh": "$-18$",
@@ -195,14 +195,14 @@
     {
      "label": "提公因子",
      "labelEn": "Take out factors",
-     "text": "$\\begin{vmatrix}3b&3a\\\\3d&3c\\end{vmatrix}=9\\begin{vmatrix}b&a\\d&c\\end{vmatrix}$。",
-     "textEn": "$\\begin{vmatrix}3b&3a\\\\3d&3c\\end{vmatrix}=9\\begin{vmatrix}b&a\\d&c\\end{vmatrix}$."
+     "text": "$\\begin{vmatrix}3b&3a\\\\3d&3c\\end{vmatrix}=9\\begin{vmatrix}b&a\\\\d&c\\end{vmatrix}$。",
+     "textEn": "$\\begin{vmatrix}3b&3a\\\\3d&3c\\end{vmatrix}=9\\begin{vmatrix}b&a\\\\d&c\\end{vmatrix}$."
     },
     {
      "label": "换列变号",
      "labelEn": "Swap the columns",
-     "text": "$\\begin{vmatrix}b&a\\d&c\\end{vmatrix}=-\\begin{vmatrix}a&b\\c&d\\end{vmatrix}=-2$。",
-     "textEn": "$\\begin{vmatrix}b&a\\d&c\\end{vmatrix}=-\\begin{vmatrix}a&b\\c&d\\end{vmatrix}=-2$."
+     "text": "$\\begin{vmatrix}b&a\\\\d&c\\end{vmatrix}=-\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=-2$。",
+     "textEn": "$\\begin{vmatrix}b&a\\\\d&c\\end{vmatrix}=-\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=-2$."
     },
     {
      "label": "结论",

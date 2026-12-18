@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>组卷练习 · uecmath</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/drill.css?v=20261218f">
+</head><body data-lang="zh">
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="index.html"><i>μ</i>uecmath<small>Papers</small></a>
+  <nav class="nav">
+    <a href="index.html">题库</a><a href="index.html#chapters">章节</a>
+    <a href="drill.html" aria-current="page">组卷</a><a href="chapters/practice-01.html">笔记</a>
+  </nav>
+  <div class="lang"><button data-lang-btn="zh" aria-pressed="true">ZH</button><button data-lang-btn="en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<div class="bar"><div class="wrap bar-in">
+  <div class="bar-scroll">
+  <button class="cfg" id="btnCh" aria-expanded="false"><b>章节</b><span id="chSummary">全部 35 章</span><i class="chev" aria-hidden="true">▾</i></button>
+  <div class="cfg-group" id="pGroup"><b>卷别</b><button data-p="all" class="on">全部</button><button data-p="p1">试卷一</button><button data-p="p2">试卷二</button></div>
+  <div class="cfg-group" id="nGroup"><b>题量</b><button data-n="10" class="on">10</button><button data-n="20">20</button><button data-n="27">27</button></div>
+  <div class="cfg-group" id="dGroup"><b>难度</b><button data-d="all" class="on">全部</button><button data-d="12">L1–2</button><button data-d="3">L3</button><button data-d="45">L4–5</button></div>
+  <div class="cfg-group" id="tGroup"><b>限时</b><button data-t="0" class="on">不限</button><button data-t="30">30′</button><button data-t="45">45′</button><button data-t="60">60′</button></div>
+  </div>
+  <button class="btn-run" id="btnRun">抽题开始 <span>↻</span></button>
+</div>
+<div class="chpanel" id="chPanel" hidden><div class="wrap">
+  <div class="chpanel-hd"><b>选择章节</b><span id="chCount"></span><button id="chAll">全选</button><button id="chNone">清空</button><button id="chClose">收起</button></div>
+  <div class="chgrid" id="chGrid"></div>
+</div></div>
+</div>
+
+<main class="wrap main">
+  <section class="col-q" id="qcol"><p class="empty" id="qEmpty">选好条件，按「抽题开始」。默认从全站 1401 道试卷题里随机取 10 道。</p></section>
+  <aside class="col-s" id="sheetCol">
+    <div class="sheet" id="sheet">
+      <div class="timer" id="timer"><span id="clock">--:--</span><small id="timerNote">不限时</small></div>
+      <div class="matrix" id="matrix"></div>
+      <div class="legend"><i class="lg-done"></i>已答<i class="lg-flag"></i>存疑<i class="lg-none"></i>未答</div>
+      <button class="btn-submit" id="btnSubmit" disabled>交卷并批改</button>
+      <button class="btn-again" id="btnAgain" hidden>再来一组</button>
+      <p class="sheet-note">选择题自动批改；主观题按「自评」计数。作答只存在本机浏览器。</p>
+    </div>
+  </aside>
+</main>
+
+<script id="ch-list" type="application/json">[{"no":1,"id":"01","zh":"直角坐标系与直线","en":"Rectangular Coordinates and Straight Lines","n":82},{"no":2,"id":"02","zh":"一元二次方程式与二次函数","en":"Quadratic Equations and Quadratic Functions","n":58},{"no":3,"id":"03","zh":"多项式","en":"Polynomials","n":44},{"no":4,"id":"04","zh":"无理式","en":"Irrational Expressions and Surds","n":27},{"no":5,"id":"05","zh":"函数","en":"Functions","n":52},{"no":6,"id":"06","zh":"不等式","en":"Inequalities","n":55},{"no":7,"id":"07","zh":"逻辑","en":"Logic","n":9},{"no":8,"id":"08","zh":"角度与弧度","en":"Angles and Radian Measure","n":18},{"no":9,"id":"09","zh":"任意角的三角函数","en":"Trigonometric Functions of Any Angle","n":63},{"no":10,"id":"10","zh":"三角学的应用","en":"Applications of Trigonometry","n":71},{"no":11,"id":"11","zh":"三角恒等式与三角方程式","en":"Trigonometric Identities and Trigonometric Equations","n":62},{"no":12,"id":"12","zh":"指数与对数","en":"Indices and Logarithms","n":63},{"no":13,"id":"13","zh":"数列与级数","en":"Sequences and Series","n":54},{"no":14,"id":"14","zh":"行列式","en":"Determinants","n":23},{"no":15,"id":"15","zh":"矩阵","en":"Matrices","n":32},{"no":16,"id":"16","zh":"圆","en":"Circles","n":80},{"no":17,"id":"17","zh":"平面向量","en":"Plane Vectors","n":31},{"no":18,"id":"18","zh":"立体几何","en":"Solid Geometry","n":30},{"no":19,"id":"19","zh":"排列组合","en":"Permutations and Combinations","n":69},{"no":20,"id":"20","zh":"二项式定理","en":"Binomial Theorem","n":55},{"no":21,"id":"21","zh":"极限","en":"Limits","n":50},{"no":22,"id":"22","zh":"微分及其应用（一）","en":"Differentiation and Its Applications (I)","n":135},{"no":23,"id":"23","zh":"不定积分及其应用","en":"Indefinite Integrals and Their Applications","n":56},{"no":24,"id":"24","zh":"定积分及其应用","en":"Definite Integrals and Their Applications","n":73},{"no":25,"id":"25","zh":"统计学","en":"Statistics","n":62},{"no":26,"id":"26","zh":"概率","en":"Probability","n":69},{"no":27,"id":"27","zh":"线性回归","en":"Linear Regression","n":4},{"no":28,"id":"28","zh":"微分及其应用（二）","en":"Differentiation and Its Applications (II)","n":46},{"no":29,"id":"29","zh":"积分法","en":"Techniques of Integration","n":29},{"no":30,"id":"30","zh":"微分方程式","en":"Differential Equations","n":22},{"no":31,"id":"31","zh":"数学方法","en":"Mathematical Methods","n":26},{"no":32,"id":"32","zh":"坐标变换","en":"Transformation of Coordinates","n":14},{"no":33,"id":"33","zh":"圆锥曲线","en":"Conic Sections","n":44},{"no":34,"id":"34","zh":"复数","en":"Complex Numbers","n":26},{"no":35,"id":"35","zh":"空间向量","en":"Space Vectors","n":2}]</script>
+<script src="assets/katex/katex.min.js"></script>
+<script src="data/drill.js"></script>
+<script src="assets/drill.js?v=20261218f"></script>
+</body></html>

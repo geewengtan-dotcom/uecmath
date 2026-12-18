@@ -1189,19 +1189,19 @@
    "solution": [
     {
      "label": "求 tan x tan y",
-     "labelEn": "Find $\tan x\tan y$",
+     "labelEn": "Find $\\tan x\\tan y$",
      "text": "$\\cot x+\\cot y=\\dfrac{\\sin(x+y)}{\\sin x\\sin y}=20$，$\\tan x+\\tan y=\\dfrac{\\sin(x+y)}{\\cos x\\cos y}=12$，相除得 $\\cot x\\cot y=\\dfrac53$，即 $\\tan x\\tan y=\\dfrac35$。",
      "textEn": "$\\cot x+\\cot y=\\dfrac{\\sin(x+y)}{\\sin x\\sin y}=20$ and $\\tan x+\\tan y=\\dfrac{\\sin(x+y)}{\\cos x\\cos y}=12$; dividing gives $\\cot x\\cot y=\\dfrac53$, so $\\tan x\\tan y=\\dfrac35$."
     },
     {
      "label": "tan(x+y)",
-     "labelEn": "$\tan(x+y)$",
+     "labelEn": "$\\tan(x+y)$",
      "text": "$\\tan(x+y)=\\dfrac{12}{1-\\frac35}=30$。",
      "textEn": "$\\tan(x+y)=\\dfrac{12}{1-\\frac35}=30$."
     },
     {
      "label": "tan(2x+2y)",
-     "labelEn": "$\tan(2x+2y)$",
+     "labelEn": "$\\tan(2x+2y)$",
      "text": "$\\tan 2(x+y)=\\dfrac{2(30)}{1-900}=\\dfrac{60}{-899}=-\\dfrac{60}{899}$。",
      "textEn": "$\\tan 2(x+y)=\\dfrac{2(30)}{1-900}=\\dfrac{60}{-899}=-\\dfrac{60}{899}$."
     }

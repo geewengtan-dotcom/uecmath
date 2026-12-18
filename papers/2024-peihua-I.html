@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2024 Pei Hwa High School · Advanced Maths I · uecmath</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../assets/katex/katex.min.css"><style>
@@ -17,8 +17,8 @@
   --radius:4px;
 }
 *{box-sizing:border-box}
-html{background:var(--bg);overflow-x:hidden;overscroll-behavior-x:none}
-body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100%;
+html{background:var(--bg);overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none;scroll-padding-top:74px}
+body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip;max-width:100%;
   background-image:linear-gradient(rgba(28,26,23,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(28,26,23,.035) 1px,transparent 1px);
   background-size:24px 24px;background-attachment:fixed}
 a{color:inherit;text-decoration:none}
@@ -29,6 +29,7 @@ a{color:inherit;text-decoration:none}
 .brand i{width:20px;height:20px;border-radius:3px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 11px var(--mono);font-style:normal}
 .brand small{font-weight:400;color:var(--faint);font-size:12px;margin-left:5px;font-family:var(--serif);font-style:italic}
 .nav{display:flex;gap:18px;font-size:13.5px;color:var(--muted)}
+.navwrap{display:flex;align-items:center;gap:18px;min-width:0}
 .nav a:hover{color:var(--ink)}
 .lang{display:flex;gap:0;border:1px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;background:var(--card)}
 .lang button{border:0;background:transparent;font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--muted);padding:5px 10px;cursor:pointer}
@@ -153,7 +154,7 @@ a{color:inherit;text-decoration:none}
 .opt-body{flex:1;min-width:0;overflow-x:auto}
 .opt.is-answer{border-color:rgba(30,127,75,.45)}
 .opt.is-answer .mark{color:var(--ok);font-weight:700}
-.tag-ans{font-size:10px;color:var(--ok);background:var(--sheet);border:1px solid rgba(30,127,75,.4);border-radius:2px;padding:0 6px;flex:none;font-family:var(--mono)}
+.tag-ans{font-size:10px;line-height:1.5;color:var(--ok);background:var(--sheet);border:1px solid rgba(30,127,75,.4);border-radius:3px;padding:0 5px;flex:none;font-family:var(--mono);white-space:nowrap;align-self:center;letter-spacing:0;text-transform:none}
 .conj{margin:0 .3em;color:var(--muted);font-size:.94em}
 .katex-display{overflow-x:auto;overflow-y:hidden;padding:3px 0}
 .katex-display>.katex{white-space:normal}
@@ -223,6 +224,12 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   .brand small{display:none}
   .brand{gap:7px;font-size:14.5px}
   .nav{gap:13px;font-size:12.5px}
+  /* 手机：链接横向滑动，语言开关始终留在右边 */
+  .navwrap{flex:1 1 auto;min-width:0;gap:10px;justify-content:flex-end}
+  .nav{flex:0 1 auto;min-width:0;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 0}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{flex:none}
+  .lang{flex:none}
   .lang button{padding:4px 8px;font-size:11px}
   .hero{padding-top:30px;padding-bottom:6px}
   .hero h1{font-size:27px;letter-spacing:-.6px}
@@ -287,10 +294,10 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   }
 }
 body{background-image:none}
-.topbar{background:color-mix(in srgb,var(--bg) 92%,transparent)}
+.topbar{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px)}
 .hero h1 .mk{background:none;padding:0}
 .mkick{background:var(--subtle);color:var(--muted)}
-.mode,.rcard,.phead,.qcard,.chcard,.recentbar{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:none}
+.mode,.rcard,.phead,.qcard,.chcard,.recentbar{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:none;transition:border-color .15s ease}
 .mode{border-left:1px solid var(--line)}
 .mode:hover{box-shadow:none;transform:none;border-color:var(--line-strong)}
 .mode.primary{border-color:var(--accent)}
@@ -298,7 +305,63 @@ body{background-image:none}
 .mode:hover .arrow{color:var(--accent)}
 .mode.off{display:none}
 .stats,.pmeta{border-top:1px solid var(--line)}
-.qhead{border-bottom:1px solid var(--line);background:transparent}
+.qhead{border-bottom:1px solid var(--line);background:transparent;display:flex;flex-direction:column;gap:6px;align-items:stretch;padding:12px 16px 10px}
+.qhead-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.qcolophon{font:400 12px/1.5 var(--mono);color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}
+.qmarks-inline{font-family:var(--mono);font-size:12px;color:var(--muted);font-style:normal}
+.qlink-pg{font:500 11.5px var(--mono);color:var(--accent);text-decoration:none;border-bottom:1px dashed var(--accent-line);padding:1px 0;white-space:nowrap}
+.qlink-pg:hover{border-bottom-color:var(--accent)}
+.dlv-tag{font-weight:500;color:var(--muted)}
+.dlv-tag[data-lv="3"]{color:var(--ink)}
+.dlv-tag[data-lv="4"],.dlv-tag[data-lv="5"]{color:var(--accent);font-weight:600}
+.col-warn{color:var(--warn);font-weight:500}
+.qcard.nqtyped,.nqcard{background:color-mix(in srgb,var(--bg) 55%,var(--surface));border:1px solid var(--line);border-left:3px solid var(--warn)}
+.npg.is-target{outline:2px solid var(--accent);outline-offset:3px;border-radius:var(--r-sm)}
+.npg-jumps{display:inline-flex;flex-wrap:wrap;gap:4px;margin-left:4px}
+.npg-qjump{font:500 11px var(--mono);color:var(--accent);text-decoration:none;border:1px solid var(--accent-line);border-radius:4px;padding:1px 5px;background:var(--accent-soft)}
+.npg-qjump:hover{border-color:var(--accent)}
+.mkbtn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:var(--r-sm);padding:2px 8px;font:500 11.5px var(--sans);cursor:pointer;transition:border-color .15s ease,background .15s ease,color .15s ease,transform .12s ease}
+.mkbtn:hover{border-color:var(--line-strong);color:var(--ink)}
+.mkbtn:active{transform:scale(.97)}
+.mkbtn.on{background:var(--warn-soft);border-color:var(--warn-line);color:var(--warn)}
+.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:var(--r-sm);padding:7px 14px;font:500 13px var(--sans);cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .12s ease}
+.btn:hover{border-color:var(--ink)}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cmdk-btn{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:var(--r-sm);padding:3px 8px;font:500 11.5px var(--mono);cursor:pointer;transition:border-color .15s ease,color .15s ease,transform .12s ease}
+.cmdk-btn:hover{border-color:var(--line-strong);color:var(--ink)}
+.cmdk-btn:active{transform:scale(.97)}
+.tpfilters{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 18px}
+.tpfilters .fbtn{font-size:12.5px;min-height:28px;padding:3px 10px}
+.tpreset{margin-left:auto;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:var(--r-sm);padding:3px 10px;font:400 12px var(--sans);cursor:pointer}
+.tpreset:hover{border-color:var(--warn-line);color:var(--warn)}
+.uec-dlg,.cmdk-dlg{border:1px solid var(--line-strong);border-radius:12px;padding:0;background:var(--surface);color:var(--ink);max-width:520px;width:calc(100vw - 32px);box-shadow:0 18px 48px rgba(0,0,0,.14)}
+.uec-dlg::backdrop,.cmdk-dlg::backdrop{background:rgba(18,18,20,.32);backdrop-filter:blur(4px)}
+.dlg-box{padding:20px 22px}
+.dlg-title{margin:0 0 8px;font-family:var(--serif);font-size:19px;font-weight:500}
+.dlg-body{margin:0 0 18px;font-size:14px;color:var(--muted);line-height:1.65}
+.dlg-actions{display:flex;justify-content:flex-end;gap:8px}
+.dlg-cancel,.dlg-ok{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:var(--r-sm);padding:6px 14px;font:500 13px var(--sans);cursor:pointer}
+.dlg-ok{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dlg-ok.danger{background:var(--warn);border-color:var(--warn);color:#fff}
+.cmdk-in-wrap{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.cmdk-ico{font:600 11.5px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px}
+.cmdk-input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:400 14.5px var(--sans)}
+.cmdk-esc{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:4px;padding:2px 6px;font:500 10.5px var(--mono);cursor:pointer}
+.cmdk-list{max-height:340px;overflow:auto;padding:6px}
+.cmdk-item{display:flex;align-items:baseline;gap:10px;padding:8px 10px;border-radius:var(--r-sm);color:var(--body);text-decoration:none}
+.cmdk-item.on,.cmdk-item:hover{background:var(--subtle);color:var(--ink)}
+.cmdk-tag{font:500 10px var(--mono);color:var(--accent);min-width:34px}
+.cmdk-main{display:flex;flex-direction:column;min-width:0}
+.cmdk-main b{font-weight:500;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cmdk-main small{font:400 11.5px var(--mono);color:var(--muted)}
+.cmdk-empty{padding:24px;text-align:center;font-size:13px;color:var(--muted)}
+.cmdk-foot{padding:8px 14px;border-top:1px solid var(--line);font:400 11px var(--mono);color:var(--muted)}
+.mkcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.mkcard-main{min-width:0}
+.mkcard-meta{font:400 12px var(--mono);color:var(--muted);margin-bottom:4px}
+.mkcard-stem{font-size:14.5px;color:var(--ink);line-height:1.6}
+.mkcard-act{display:flex;gap:8px;flex:none;align-items:center}
 .note{background:var(--subtle);border:1px solid var(--line);border-left:1px solid var(--line);border-radius:var(--r-sm)}
 .plist{display:block;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:var(--surface)}
 .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:12px 16px}
@@ -311,7 +374,7 @@ body{background-image:none}
 .lang{background:transparent;border-color:var(--line);border-radius:var(--r-sm)}
 .lang button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
 .brand i{border-radius:var(--r-sm)}
-.chip,.badge,.cchip,.tag-ans{border-radius:999px;padding:1px 8px}
+.chip,.badge,.cchip{border-radius:999px;padding:1px 8px}
 .chip{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-line)}
 .badge{color:var(--muted);border-color:var(--line)}
 .badge.ok{color:var(--ok);background:var(--ok-soft);border-color:var(--ok-line)}
@@ -324,7 +387,7 @@ body{background-image:none}
 .fold .fico{background:transparent;border-color:var(--line-strong);color:var(--muted)}
 .fold.hint .fico,.fold.alt .fico{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-line)}
 .gallery a,.figbox img{border-radius:var(--r-sm);background:#fff}
-.kicker,.stat span,.pcard .row1,.filters .lbl,.pmeta span,.recentbar .lbl,.mkick,.crumbs,.badge,.chip,.cchip,.qmarks,.gallery span,.figcap,.opt .mark,.tag-ans,.chcard .cnt,.qrow .sid,.qrow .mt,.slabel,.plabel{font-size:12px;letter-spacing:.01em;text-transform:none;color:var(--muted)}
+.kicker,.stat span,.pcard .row1,.filters .lbl,.pmeta span,.recentbar .lbl,.mkick,.crumbs,.badge,.chip,.cchip,.qmarks,.gallery span,.figcap,.opt .mark,.chcard .cnt,.qrow .sid,.qrow .mt,.slabel,.plabel{font-size:12px;letter-spacing:.01em;text-transform:none;color:var(--muted)}
 .chip,.cchip{color:var(--accent)}
 .badge.ok,.tag-ans{color:var(--ok)} .badge.wait{color:var(--warn)}
 .stem{font-size:16px}
@@ -332,12 +395,13 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="利丰港培华独立中学" data-en="Pei Hwa High School">利丰港培华独立中学</small></a>
-  <div style="display:flex;align-items:center;gap:18px">
-    <nav class="nav"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="../chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="../about.html" data-zh="说明" data-en="About">说明</a></nav>
+  <div class="navwrap">
+    <nav class="nav"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="../drill.html" data-zh="组卷" data-en="Drill">组卷</a><a href="../chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="../mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="../about.html" data-zh="说明" data-en="About">说明</a></nav>
+    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)"><span>⌘K</span></button>
     <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
   </div>
 </div></div>
@@ -359,14 +423,21 @@ body{background-image:none}
       <h2 class="sech" data-zh="试卷一 · 选择题" data-en="Paper 1 · Multiple choice">试卷一 · 选择题</h2>
       <article class="qcard" id="q1">
         <header class="qhead">
-          <span class="qno">1</span>
-          <span class="chip" data-zh="根与系数的关系" data-en="Sum and product of roots">根与系数的关系</span>
-          <a class="chip ch" href="../chapters/02.html" title="第 2 章">第 2 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">1</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q1" data-mk-label="1" data-mk-ch="CH 02" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q1" data-mk-stem="已知 \alpha 和 \beta 是一元二次方程式 3x^{2}+5x=10 的两根，且 k\alpha^{4}\beta+k\alpha\beta^{4}=\dfrac{250}{81}，则 k=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="根与系数的关系" data-en="Sum and product of roots">根与系数的关系</span>
+            <span>·</span><a href="../chapters/02.html">CH 02</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -417,14 +488,21 @@ body{background-image:none}
       </article>
       <article class="qcard" id="q2">
         <header class="qhead">
-          <span class="qno">2</span>
-          <span class="chip" data-zh="定积分" data-en="Definite integrals">定积分</span>
-          <a class="chip ch" href="../chapters/23.html" title="第 23 章">第 23 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">2</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q2" data-mk-label="2" data-mk-ch="CH 23" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q2" data-mk-stem="\displaystyle\int_{1}^{4}\dfrac{6x\sqrt{x}+3x+2}{\sqrt{x}}\,dx=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="定积分" data-en="Definite integrals">定积分</span>
+            <span>·</span><a href="../chapters/23.html">CH 23</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -651,14 +729,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q3">
         <header class="qhead">
-          <span class="qno">3</span>
-          <span class="chip" data-zh="曲线与坐标轴围成的面积" data-en="Area bounded by a curve">曲线与坐标轴围成的面积</span>
-          <a class="chip ch" href="../chapters/24.html" title="第 24 章">第 24 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">3</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q3" data-mk-label="3" data-mk-ch="CH 24" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q3" data-mk-stem="由曲线 x=10+3y-y^{2} 和 y 轴围起来的面积为（　）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="曲线与坐标轴围成的面积" data-en="Area bounded by a curve">曲线与坐标轴围成的面积</span>
+            <span>·</span><a href="../chapters/24.html">CH 24</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -709,14 +794,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q4">
         <header class="qhead">
-          <span class="qno">4</span>
-          <span class="chip" data-zh="二阶导数" data-en="Second derivative">二阶导数</span>
-          <a class="chip ch" href="../chapters/22.html" title="第 22 章">第 22 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">4</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q4" data-mk-label="4" data-mk-ch="CH 22" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q4" data-mk-stem="已知 y=(\sin 2x+\cos 2x)^{2}，则 \dfrac{d^{2}y}{dx^{2}}=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="二阶导数" data-en="Second derivative">二阶导数</span>
+            <span>·</span><a href="../chapters/22.html">CH 22</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -767,14 +859,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q5">
         <header class="qhead">
-          <span class="qno">5</span>
-          <span class="chip" data-zh="极限" data-en="Limits">极限</span>
-          <a class="chip ch" href="../chapters/21.html" title="第 21 章">第 21 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">5</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q5" data-mk-label="5" data-mk-ch="CH 21" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q5" data-mk-stem="\displaystyle\lim_{x\to 2}\dfrac{2x^{3}-16}{3x-6}=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="极限" data-en="Limits">极限</span>
+            <span>·</span><a href="../chapters/21.html">CH 21</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -821,14 +920,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q6">
         <header class="qhead">
-          <span class="qno">6</span>
-          <span class="chip" data-zh="根式代数" data-en="Radical algebra">根式代数</span>
-          <a class="chip ch" href="../chapters/04.html" title="第 4 章">第 4 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">6</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q6" data-mk-label="6" data-mk-ch="CH 04" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q6" data-mk-stem="已知 \sqrt{x}+\dfrac{1}{\sqrt{x}}=8，则 x^{3/2}+x^{-3/2}=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="根式代数" data-en="Radical algebra">根式代数</span>
+            <span>·</span><a href="../chapters/04.html">CH 04</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -941,14 +1047,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q7">
         <header class="qhead">
-          <span class="qno">7</span>
-          <span class="chip" data-zh="极小值" data-en="Minimum value">极小值</span>
-          <a class="chip ch" href="../chapters/22.html" title="第 22 章">第 22 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">7</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q7" data-mk-label="7" data-mk-ch="CH 22" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q7" data-mk-stem="如果 x-y=9，则 x^{2}y 的极小值是（　）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="极小值" data-en="Minimum value">极小值</span>
+            <span>·</span><a href="../chapters/22.html">CH 22</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -999,14 +1112,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q8">
         <header class="qhead">
-          <span class="qno">8</span>
-          <span class="chip" data-zh="排列与不相邻" data-en="Permutations with no adjacent items">排列与不相邻</span>
-          <a class="chip ch" href="../chapters/19.html" title="第 19 章">第 19 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">8</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q8" data-mk-label="8" data-mk-ch="CH 19" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q8" data-mk-stem="将「BLUETOOTH」全排列，所有元音都不相邻的排列数为（　）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="排列与不相邻" data-en="Permutations with no adjacent items">排列与不相邻</span>
+            <span>·</span><a href="../chapters/19.html">CH 19</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1057,14 +1177,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q9">
         <header class="qhead">
-          <span class="qno">9</span>
-          <span class="chip" data-zh="分点公式" data-en="Division of a line segment">分点公式</span>
-          <a class="chip ch" href="../chapters/01.html" title="第 1 章">第 1 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">9</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q9" data-mk-label="9" data-mk-ch="CH 01" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q9" data-mk-stem="点 A 的坐标 (-3,-5)，点 B 在直线 y=x-5 上。如果 P(12,2k-3) 外分 AB 成 5:2，则 k=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="分点公式" data-en="Division of a line segment">分点公式</span>
+            <span>·</span><a href="../chapters/01.html">CH 01</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1115,14 +1242,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q10">
         <header class="qhead">
-          <span class="qno">10</span>
-          <span class="chip" data-zh="二项式定理" data-en="Binomial theorem">二项式定理</span>
-          <a class="chip ch" href="../chapters/20.html" title="第 20 章">第 20 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">10</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q10" data-mk-label="10" data-mk-ch="CH 20" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q10" data-mk-stem="(x^{2}-\dfrac{1}{2x^{7}})^{9} 展开式中的常数项是（　）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="二项式定理" data-en="Binomial theorem">二项式定理</span>
+            <span>·</span><a href="../chapters/20.html">CH 20</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1173,14 +1307,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q11">
         <header class="qhead">
-          <span class="qno">11</span>
-          <span class="chip" data-zh="三角恒等式" data-en="Trigonometric identities">三角恒等式</span>
-          <a class="chip ch" href="../chapters/09.html" title="第 9 章">第 9 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">11</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q11" data-mk-label="11" data-mk-ch="CH 09" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q11" data-mk-stem="已知 \sin A=\dfrac35，\cos B=-\dfrac{15}{17}，且 A 和 B 在同一象限，不用计算机，则 \sin(2A-B)=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="三角恒等式" data-en="Trigonometric identities">三角恒等式</span>
+            <span>·</span><a href="../chapters/09.html">CH 09</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1231,14 +1372,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q12">
         <header class="qhead">
-          <span class="qno">12</span>
-          <span class="chip" data-zh="行列式与导数" data-en="Determinants and derivatives">行列式与导数</span>
-          <a class="chip ch" href="../chapters/14.html" title="第 14 章">第 14 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">12</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q12" data-mk-label="12" data-mk-ch="CH 14" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q12" data-mk-stem="已知 \begin{vmatrix}-3&amp;0&amp;2a+1\\ 8&amp;4&amp;-2\\ 5&amp;9&amp;16\end{vmatrix}=118，f(x)=\sqrt{8x+1}，则 f'(a)=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="行列式与导数" data-en="Determinants and derivatives">行列式与导数</span>
+            <span>·</span><a href="../chapters/14.html">CH 14</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1341,14 +1489,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q13">
         <header class="qhead">
-          <span class="qno">13</span>
-          <span class="chip" data-zh="切线的斜率" data-en="Slope of a tangent">切线的斜率</span>
-          <a class="chip ch" href="../chapters/22.html" title="第 22 章">第 22 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">13</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q13" data-mk-label="13" data-mk-ch="CH 22" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q13" data-mk-stem="已知曲线 y=(4x-5)^{4} 在点 A 处的斜率为 4，则点 A 的坐标为（　）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="切线的斜率" data-en="Slope of a tangent">切线的斜率</span>
+            <span>·</span><a href="../chapters/22.html">CH 22</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1399,14 +1554,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q14">
         <header class="qhead">
-          <span class="qno">14</span>
-          <span class="chip" data-zh="反函数与复合函数" data-en="Inverse and composite functions">反函数与复合函数</span>
-          <a class="chip ch" href="../chapters/05.html" title="第 5 章">第 5 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">14</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q14" data-mk-label="14" data-mk-ch="CH 05" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q14" data-mk-stem="已知 f:x\mapsto 4x+7，g:x\mapsto\dfrac{2x+3}{x-4}，则 g^{-1}\circ f^{-1}(3)=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="反函数与复合函数" data-en="Inverse and composite functions">反函数与复合函数</span>
+            <span>·</span><a href="../chapters/05.html">CH 05</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1457,14 +1619,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q15">
         <header class="qhead">
-          <span class="qno">15</span>
-          <span class="chip" data-zh="加权指数" data-en="Weighted index numbers">加权指数</span>
-          <a class="chip ch" href="../chapters/25.html" title="第 25 章">第 25 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">15</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q15" data-mk-label="15" data-mk-ch="CH 25" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q15" data-mk-stem="下表所示各项开销的资料，下列成本的增长率 =(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="加权指数" data-en="Weighted index numbers">加权指数</span>
+            <span>·</span><a href="../chapters/25.html">CH 25</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1519,14 +1688,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q16">
         <header class="qhead">
-          <span class="qno">16</span>
-          <span class="chip" data-zh="根式化简" data-en="Simplifying surds">根式化简</span>
-          <a class="chip ch" href="../chapters/04.html" title="第 4 章">第 4 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">16</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q16" data-mk-label="16" data-mk-ch="CH 04" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q16" data-mk-stem="已知 a=\sqrt{6+4\sqrt2}，b=\sqrt{3+\sqrt8}，则 \dfrac{a}{b}=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="根式化简" data-en="Simplifying surds">根式化简</span>
+            <span>·</span><a href="../chapters/04.html">CH 04</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1936,14 +2112,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q17">
         <header class="qhead">
-          <span class="qno">17</span>
-          <span class="chip" data-zh="等差数列的和" data-en="Sum of an arithmetic series">等差数列的和</span>
-          <a class="chip ch" href="../chapters/13.html" title="第 13 章">第 13 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">17</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q17" data-mk-label="17" data-mk-ch="CH 13" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q17" data-mk-stem="已知一数列为 2023,2019,2015,\dots，当前 n 项的和为负数，n 的最小值是（　）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="等差数列的和" data-en="Sum of an arithmetic series">等差数列的和</span>
+            <span>·</span><a href="../chapters/13.html">CH 13</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1994,14 +2177,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q18">
         <header class="qhead">
-          <span class="qno">18</span>
-          <span class="chip" data-zh="不等式组" data-en="Simultaneous inequalities">不等式组</span>
-          <a class="chip ch" href="../chapters/06.html" title="第 6 章">第 6 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">18</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q18" data-mk-label="18" data-mk-ch="CH 06" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q18" data-mk-stem="不等式组 \begin{cases}x(x-5)&gt;6\\ 12+x-x^{2}&gt;0\end{cases} 的解集为（　）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="不等式组" data-en="Simultaneous inequalities">不等式组</span>
+            <span>·</span><a href="../chapters/06.html">CH 06</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2052,14 +2242,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q19">
         <header class="qhead">
-          <span class="qno">19</span>
-          <span class="chip" data-zh="正弦定理与面积" data-en="Sine rule and area">正弦定理与面积</span>
-          <a class="chip ch" href="../chapters/10.html" title="第 10 章">第 10 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">19</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q19" data-mk-label="19" data-mk-ch="CH 10" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q19" data-mk-stem="在 \triangle ABC 中，AC=3\sqrt2 cm，\angle A=105^{\circ}，\angle B=30^{\circ}，则 \triangle ABC 的面积为（　）。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="正弦定理与面积" data-en="Sine rule and area">正弦定理与面积</span>
+            <span>·</span><a href="../chapters/10.html">CH 10</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2176,14 +2373,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q20">
         <header class="qhead">
-          <span class="qno">20</span>
-          <span class="chip" data-zh="定积分" data-en="Definite integrals">定积分</span>
-          <a class="chip ch" href="../chapters/23.html" title="第 23 章">第 23 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">2%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">20</span>
+              <span class="qmarks-inline">2%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:q20" data-mk-label="20" data-mk-ch="CH 23" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#q20" data-mk-stem="\displaystyle\int_{0}^{\pi/6}\sin^{3}3x\cos 3x\,dx=(\quad)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="定积分" data-en="Definite integrals">定积分</span>
+            <span>·</span><a href="../chapters/23.html">CH 23</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2230,14 +2434,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article><h2 class="sech" data-zh="试卷二 · 甲组（必答，五题全做）" data-en="Paper 2 · Group A (compulsory, all five)">试卷二 · 甲组（必答，五题全做）</h2>
       <article class="qcard" id="qp2jia-1">
         <header class="qhead">
-          <span class="qno">1</span>
-          <span class="chip" data-zh="隐函数的切线" data-en="Tangent to an implicit curve">隐函数的切线</span>
-          <a class="chip ch" href="../chapters/22.html" title="第 22 章">第 22 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.5" data-en="page 5">原页 p.5</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">1</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2jia-1" data-mk-label="1" data-mk-ch="CH 22" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L3" data-mk-url="papers/2024-peihua-I.html#qp2jia-1" data-mk-stem="求曲线 x^{2}-xy+y^{2}=13 上点 (-1,3) 的切线方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="隐函数的切线" data-en="Tangent to an implicit curve">隐函数的切线</span>
+            <span>·</span><a href="../chapters/22.html">CH 22</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2268,14 +2479,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2jia-2">
         <header class="qhead">
-          <span class="qno">2</span>
-          <span class="chip" data-zh="定积分的性质" data-en="Properties of definite integrals">定积分的性质</span>
-          <a class="chip ch" href="../chapters/24.html" title="第 24 章">第 24 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.5" data-en="page 5">原页 p.5</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">2</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2jia-2" data-mk-label="2" data-mk-ch="CH 24" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#qp2jia-2" data-mk-stem="已知 \displaystyle\int_{3}^{5}f(x)\,dx=6，\displaystyle\int_{5}^{9}f(x)\,dx=28，\displaystyle\int_{1}^{4}g(x)\,dx=5，\display" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="定积分的性质" data-en="Properties of definite integrals">定积分的性质</span>
+            <span>·</span><a href="../chapters/24.html">CH 24</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2310,14 +2528,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2jia-3">
         <header class="qhead">
-          <span class="qno">3</span>
-          <span class="chip" data-zh="组合与矩阵" data-en="Combinations and matrices">组合与矩阵</span>
-          
-          <span class="badge diff" data-zh="高数一 · L3" data-en="AM I · L3">高数一 · L3</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.5" data-en="page 5">原页 p.5</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">3</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2jia-3" data-mk-label="3" data-mk-ch="" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L3" data-mk-url="papers/2024-peihua-I.html#qp2jia-3" data-mk-stem="" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="组合与矩阵" data-en="Combinations and matrices">组合与矩阵</span>
+            
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数一 · L3" data-en="AM I · L3">高数一 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2371,14 +2596,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2jia-4">
         <header class="qhead">
-          <span class="qno">4</span>
-          <span class="chip" data-zh="圆与切线长" data-en="Circles and tangent lengths">圆与切线长</span>
-          <a class="chip ch" href="../chapters/16.html" title="第 16 章">第 16 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.5" data-en="page 5">原页 p.5</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">4</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2jia-4" data-mk-label="4" data-mk-ch="CH 16" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L3" data-mk-url="papers/2024-peihua-I.html#qp2jia-4" data-mk-stem="求圆 5x^{2}+5y^{2}-32x-24y+75=0 的圆心和半径，并求点 (-5,20) 到圆的切线长。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="圆与切线长" data-en="Circles and tangent lengths">圆与切线长</span>
+            <span>·</span><a href="../chapters/16.html">CH 16</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2475,14 +2707,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2jia-5">
         <header class="qhead">
-          <span class="qno">5</span>
-          <span class="chip" data-zh="和角公式" data-en="Compound angle formulae">和角公式</span>
-          <a class="chip ch" href="../chapters/09.html" title="第 9 章">第 9 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.5" data-en="page 5">原页 p.5</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">5</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2jia-5" data-mk-label="5" data-mk-ch="CH 09" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L2" data-mk-url="papers/2024-peihua-I.html#qp2jia-5" data-mk-stem="已知 \cot x+\cot y=20 和 \tan x+\tan y=12，求 \tan(x+y) 和 \tan(2x+2y)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="和角公式" data-en="Compound angle formulae">和角公式</span>
+            <span>·</span><a href="../chapters/09.html">CH 09</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2501,15 +2740,15 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
             <summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span><span class="fchev"></span></summary>
             <div class="fold-body">
             <div class="srow">
-              <span class="slabel"><span data-lang="zh">求 tan x tan y</span><span data-lang="en">Find <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">an</span><span class="mord mathnormal">x</span><span class="mord mathnormal">an</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span></span></span>
+              <span class="slabel"><span data-lang="zh">求 tan x tan y</span><span data-lang="en">Find <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span></span></span>
               <div class="stext"><span data-lang="zh"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6984em;vertical-align:-0.0833em;"></span><span class="mop">cot</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">cot</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.3074em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop">sin</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span>，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6984em;vertical-align:-0.0833em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.3074em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop">sin</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">12</span></span></span></span>，相除得 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">cot</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cot</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">5</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>，即 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">5</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>。</span><span data-lang="en"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6984em;vertical-align:-0.0833em;"></span><span class="mop">cot</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">cot</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.3074em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop">sin</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span> and <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6984em;vertical-align:-0.0833em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.3074em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop">sin</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">12</span></span></span></span>; dividing gives <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">cot</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cot</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">5</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>, so <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">5</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>.</span></div>
             </div>
             <div class="srow">
-              <span class="slabel"><span data-lang="zh">tan(x+y)</span><span data-lang="en"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">an</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span></span></span>
+              <span class="slabel"><span data-lang="zh">tan(x+y)</span><span data-lang="en"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">tan</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span></span></span>
               <div class="stext"><span data-lang="zh"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">tan</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4015em;vertical-align:-1.0801em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.2649em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">12</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.0801em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">30</span></span></span></span>。</span><span data-lang="en"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">tan</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4015em;vertical-align:-1.0801em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.2649em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">12</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.0801em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">30</span></span></span></span>.</span></div>
             </div>
             <div class="srow">
-              <span class="slabel"><span data-lang="zh">tan(2x+2y)</span><span data-lang="en"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">an</span><span class="mopen">(</span><span class="mord">2</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span></span></span>
+              <span class="slabel"><span data-lang="zh">tan(2x+2y)</span><span data-lang="en"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">tan</span><span class="mopen">(</span><span class="mord">2</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span></span></span>
               <div class="stext"><span data-lang="zh"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.1963em;vertical-align:-0.7693em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">900</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mopen">(</span><span class="mord">30</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0908em;vertical-align:-0.7693em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">−</span><span class="mord">899</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">60</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">899</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">60</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>。</span><span data-lang="en"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.1963em;vertical-align:-0.7693em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">900</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mopen">(</span><span class="mord">30</span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0908em;vertical-align:-0.7693em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">−</span><span class="mord">899</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">60</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">899</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">60</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>.</span></div>
             </div></div>
           </details>
@@ -2517,14 +2756,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article><h2 class="sech" data-zh="试卷二 · 乙组（七选四，每题十分）" data-en="Paper 2 · Group B (any four of seven, 10 marks each)">试卷二 · 乙组（七选四，每题十分）</h2>
       <article class="qcard" id="qp2yi4-6">
         <header class="qhead">
-          <span class="qno">6</span>
-          <span class="chip" data-zh="判别式与积分" data-en="Discriminants and integrals">判别式与积分</span>
-          
-          <span class="badge diff" data-zh="高级数学 · L4" data-en="Adv Maths · L4">高级数学 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.5" data-en="page 5">原页 p.5</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">6</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2yi4-6" data-mk-label="6" data-mk-ch="" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L4" data-mk-url="papers/2024-peihua-I.html#qp2yi4-6" data-mk-stem="" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="判别式与积分" data-en="Discriminants and integrals">判别式与积分</span>
+            
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高级数学 · L4" data-en="Adv Maths · L4">高级数学 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2867,14 +3113,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi4-7">
         <header class="qhead">
-          <span class="qno">7</span>
-          <span class="chip" data-zh="根与系数、对数、圆" data-en="Roots, logarithms and circles">根与系数、对数、圆</span>
-          
-          <span class="badge diff" data-zh="高级数学 · L4" data-en="Adv Maths · L4">高级数学 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.5" data-en="page 5">原页 p.5</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">7</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2yi4-7" data-mk-label="7" data-mk-ch="" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L4" data-mk-url="papers/2024-peihua-I.html#qp2yi4-7" data-mk-stem="" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="根与系数、对数、圆" data-en="Roots, logarithms and circles">根与系数、对数、圆</span>
+            
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高级数学 · L4" data-en="Adv Maths · L4">高级数学 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2985,14 +3238,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi4-8">
         <header class="qhead">
-          <span class="qno">8</span>
-          <span class="chip" data-zh="多项式与极值" data-en="Polynomials and extrema">多项式与极值</span>
-          <a class="chip ch" href="../chapters/03.html" title="第 3 章">第 3 章</a>
-          <span class="badge diff" data-zh="高数一 · L4" data-en="AM I · L4">高数一 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.5" data-en="page 5">原页 p.5</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">8</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2yi4-8" data-mk-label="8" data-mk-ch="CH 03" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L4" data-mk-url="papers/2024-peihua-I.html#qp2yi4-8" data-mk-stem="" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p05.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.5 ↗" data-en="p.5 ↗">原页 p.5 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="多项式与极值" data-en="Polynomials and extrema">多项式与极值</span>
+            <span>·</span><a href="../chapters/03.html">CH 03</a>
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数一 · L4" data-en="AM I · L4">高数一 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -3064,14 +3324,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi4-9">
         <header class="qhead">
-          <span class="qno">9</span>
-          <span class="chip"><span data-lang="zh">旋转体体积与 Rcos 形式</span><span data-lang="en">Volumes of revolution and the <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cos</span></span></span></span> form</span></span>
-          
-          <span class="badge diff" data-zh="高数二 · L5" data-en="AM II · L5">高数二 · L5</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p06.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.6" data-en="page 6">原页 p.6</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">9</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2yi4-9" data-mk-label="9" data-mk-ch="" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L5" data-mk-url="papers/2024-peihua-I.html#qp2yi4-9" data-mk-stem="" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic"><span data-lang="zh">旋转体体积与 Rcos 形式</span><span data-lang="en">Volumes of revolution and the <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cos</span></span></span></span> form</span></span>
+            
+            <span>·</span><span class="dlv-tag" data-lv="5" data-zh="高数二 · L5" data-en="AM II · L5">高数二 · L5</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -3296,14 +3563,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi4-10">
         <header class="qhead">
-          <span class="qno">10</span>
-          <span class="chip" data-zh="相关变化率与统计" data-en="Related rates and statistics">相关变化率与统计</span>
-          <a class="chip ch" href="../chapters/22.html" title="第 22 章">第 22 章</a>
-          <span class="badge diff" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p06.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.6" data-en="page 6">原页 p.6</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">10</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2yi4-10" data-mk-label="10" data-mk-ch="CH 22" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L4" data-mk-url="papers/2024-peihua-I.html#qp2yi4-10" data-mk-stem="" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="相关变化率与统计" data-en="Related rates and statistics">相关变化率与统计</span>
+            <span>·</span><a href="../chapters/22.html">CH 22</a>
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -3361,14 +3635,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi4-11">
         <header class="qhead">
-          <span class="qno">11</span>
-          <span class="chip" data-zh="球面几何与三角化简" data-en="Spherical geometry and trigonometric simplification">球面几何与三角化简</span>
-          <a class="chip ch" href="../chapters/10.html" title="第 10 章">第 10 章</a>
-          <span class="badge diff" data-zh="高数二 · L5" data-en="AM II · L5">高数二 · L5</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p06.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.6" data-en="page 6">原页 p.6</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">11</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2yi4-11" data-mk-label="11" data-mk-ch="CH 10" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L5" data-mk-url="papers/2024-peihua-I.html#qp2yi4-11" data-mk-stem="已知地球上三点 P(50^{\circ}N,40^{\circ}E)、Q(50^{\circ}N,100^{\circ}E) 和 R，QR 是 50^{\circ}N 纬圈的直径。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="球面几何与三角化简" data-en="Spherical geometry and trigonometric simplification">球面几何与三角化简</span>
+            <span>·</span><a href="../chapters/10.html">CH 10</a>
+            <span>·</span><span class="dlv-tag" data-lv="5" data-zh="高数二 · L5" data-en="AM II · L5">高数二 · L5</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -3461,14 +3742,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi4-12">
         <header class="qhead">
-          <span class="qno">12</span>
-          <span class="chip" data-zh="高阶导数与面积比" data-en="Higher derivatives and area ratios">高阶导数与面积比</span>
-          <a class="chip ch" href="../chapters/22.html" title="第 22 章">第 22 章</a>
-          <span class="badge diff" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2024-peihua-I/p06.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.6" data-en="page 6">原页 p.6</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">12</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2024-peihua-I:qp2yi4-12" data-mk-label="12" data-mk-ch="CH 22" data-mk-src="2024 利丰港培华独立中学" data-mk-lv="L4" data-mk-url="papers/2024-peihua-I.html#qp2yi4-12" data-mk-stem="" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2024-peihua-I/p06.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.6 ↗" data-en="p.6 ↗">原页 p.6 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="高阶导数与面积比" data-en="Higher derivatives and area ratios">高阶导数与面积比</span>
+            <span>·</span><a href="../chapters/22.html">CH 22</a>
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -3700,16 +3988,19 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
     document.querySelectorAll("details.fold").forEach((d) => (d.open = true));
   window.addEventListener("load", () => {
     const h = location.hash;
-    if (!h) return;
-    const t = document.querySelector(h);
-    if (t) setTimeout(() => t.scrollIntoView(), 350);
+    if (!h || h.length < 2) return;
+    let id = h.slice(1);
+    try { id = decodeURIComponent(id); } catch {}
+    const t = document.getElementById(id);
+    if (t) setTimeout(() => t.scrollIntoView({ block: "center" }), 350);
   });
 </script>
 <script>
-const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
-document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));
-document.querySelectorAll("[data-zh][data-en]").forEach(el=>{el.textContent=el.dataset.zh?el.dataset[l]:el.dataset[l];});};
-document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);localStorage.setItem("uecmath-lang",b.dataset.setLang);}));
-const ql=new URLSearchParams(location.search).get("lang");const saved=localStorage.getItem("uecmath-lang");setLang(ql||saved||"en");
+const setLang=(l)=>{const lang=l==="zh"?"zh":"en";document.body.dataset.lang=lang;document.documentElement.lang=lang==="zh"?"zh-CN":"en";
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===lang)));
+document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
+const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=1";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2023 Jit Sin Independent High School · Advanced Maths · uecmath</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../assets/katex/katex.min.css"><style>
@@ -17,8 +17,8 @@
   --radius:4px;
 }
 *{box-sizing:border-box}
-html{background:var(--bg);overflow-x:hidden;overscroll-behavior-x:none}
-body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100%;
+html{background:var(--bg);overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none;scroll-padding-top:74px}
+body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip;max-width:100%;
   background-image:linear-gradient(rgba(28,26,23,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(28,26,23,.035) 1px,transparent 1px);
   background-size:24px 24px;background-attachment:fixed}
 a{color:inherit;text-decoration:none}
@@ -29,6 +29,7 @@ a{color:inherit;text-decoration:none}
 .brand i{width:20px;height:20px;border-radius:3px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 11px var(--mono);font-style:normal}
 .brand small{font-weight:400;color:var(--faint);font-size:12px;margin-left:5px;font-family:var(--serif);font-style:italic}
 .nav{display:flex;gap:18px;font-size:13.5px;color:var(--muted)}
+.navwrap{display:flex;align-items:center;gap:18px;min-width:0}
 .nav a:hover{color:var(--ink)}
 .lang{display:flex;gap:0;border:1px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;background:var(--card)}
 .lang button{border:0;background:transparent;font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--muted);padding:5px 10px;cursor:pointer}
@@ -153,7 +154,7 @@ a{color:inherit;text-decoration:none}
 .opt-body{flex:1;min-width:0;overflow-x:auto}
 .opt.is-answer{border-color:rgba(30,127,75,.45)}
 .opt.is-answer .mark{color:var(--ok);font-weight:700}
-.tag-ans{font-size:10px;color:var(--ok);background:var(--sheet);border:1px solid rgba(30,127,75,.4);border-radius:2px;padding:0 6px;flex:none;font-family:var(--mono)}
+.tag-ans{font-size:10px;line-height:1.5;color:var(--ok);background:var(--sheet);border:1px solid rgba(30,127,75,.4);border-radius:3px;padding:0 5px;flex:none;font-family:var(--mono);white-space:nowrap;align-self:center;letter-spacing:0;text-transform:none}
 .conj{margin:0 .3em;color:var(--muted);font-size:.94em}
 .katex-display{overflow-x:auto;overflow-y:hidden;padding:3px 0}
 .katex-display>.katex{white-space:normal}
@@ -223,6 +224,12 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   .brand small{display:none}
   .brand{gap:7px;font-size:14.5px}
   .nav{gap:13px;font-size:12.5px}
+  /* 手机：链接横向滑动，语言开关始终留在右边 */
+  .navwrap{flex:1 1 auto;min-width:0;gap:10px;justify-content:flex-end}
+  .nav{flex:0 1 auto;min-width:0;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 0}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{flex:none}
+  .lang{flex:none}
   .lang button{padding:4px 8px;font-size:11px}
   .hero{padding-top:30px;padding-bottom:6px}
   .hero h1{font-size:27px;letter-spacing:-.6px}
@@ -287,10 +294,10 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   }
 }
 body{background-image:none}
-.topbar{background:color-mix(in srgb,var(--bg) 92%,transparent)}
+.topbar{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px)}
 .hero h1 .mk{background:none;padding:0}
 .mkick{background:var(--subtle);color:var(--muted)}
-.mode,.rcard,.phead,.qcard,.chcard,.recentbar{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:none}
+.mode,.rcard,.phead,.qcard,.chcard,.recentbar{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:none;transition:border-color .15s ease}
 .mode{border-left:1px solid var(--line)}
 .mode:hover{box-shadow:none;transform:none;border-color:var(--line-strong)}
 .mode.primary{border-color:var(--accent)}
@@ -298,7 +305,63 @@ body{background-image:none}
 .mode:hover .arrow{color:var(--accent)}
 .mode.off{display:none}
 .stats,.pmeta{border-top:1px solid var(--line)}
-.qhead{border-bottom:1px solid var(--line);background:transparent}
+.qhead{border-bottom:1px solid var(--line);background:transparent;display:flex;flex-direction:column;gap:6px;align-items:stretch;padding:12px 16px 10px}
+.qhead-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.qcolophon{font:400 12px/1.5 var(--mono);color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}
+.qmarks-inline{font-family:var(--mono);font-size:12px;color:var(--muted);font-style:normal}
+.qlink-pg{font:500 11.5px var(--mono);color:var(--accent);text-decoration:none;border-bottom:1px dashed var(--accent-line);padding:1px 0;white-space:nowrap}
+.qlink-pg:hover{border-bottom-color:var(--accent)}
+.dlv-tag{font-weight:500;color:var(--muted)}
+.dlv-tag[data-lv="3"]{color:var(--ink)}
+.dlv-tag[data-lv="4"],.dlv-tag[data-lv="5"]{color:var(--accent);font-weight:600}
+.col-warn{color:var(--warn);font-weight:500}
+.qcard.nqtyped,.nqcard{background:color-mix(in srgb,var(--bg) 55%,var(--surface));border:1px solid var(--line);border-left:3px solid var(--warn)}
+.npg.is-target{outline:2px solid var(--accent);outline-offset:3px;border-radius:var(--r-sm)}
+.npg-jumps{display:inline-flex;flex-wrap:wrap;gap:4px;margin-left:4px}
+.npg-qjump{font:500 11px var(--mono);color:var(--accent);text-decoration:none;border:1px solid var(--accent-line);border-radius:4px;padding:1px 5px;background:var(--accent-soft)}
+.npg-qjump:hover{border-color:var(--accent)}
+.mkbtn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:var(--r-sm);padding:2px 8px;font:500 11.5px var(--sans);cursor:pointer;transition:border-color .15s ease,background .15s ease,color .15s ease,transform .12s ease}
+.mkbtn:hover{border-color:var(--line-strong);color:var(--ink)}
+.mkbtn:active{transform:scale(.97)}
+.mkbtn.on{background:var(--warn-soft);border-color:var(--warn-line);color:var(--warn)}
+.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:var(--r-sm);padding:7px 14px;font:500 13px var(--sans);cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .12s ease}
+.btn:hover{border-color:var(--ink)}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cmdk-btn{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:var(--r-sm);padding:3px 8px;font:500 11.5px var(--mono);cursor:pointer;transition:border-color .15s ease,color .15s ease,transform .12s ease}
+.cmdk-btn:hover{border-color:var(--line-strong);color:var(--ink)}
+.cmdk-btn:active{transform:scale(.97)}
+.tpfilters{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 18px}
+.tpfilters .fbtn{font-size:12.5px;min-height:28px;padding:3px 10px}
+.tpreset{margin-left:auto;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:var(--r-sm);padding:3px 10px;font:400 12px var(--sans);cursor:pointer}
+.tpreset:hover{border-color:var(--warn-line);color:var(--warn)}
+.uec-dlg,.cmdk-dlg{border:1px solid var(--line-strong);border-radius:12px;padding:0;background:var(--surface);color:var(--ink);max-width:520px;width:calc(100vw - 32px);box-shadow:0 18px 48px rgba(0,0,0,.14)}
+.uec-dlg::backdrop,.cmdk-dlg::backdrop{background:rgba(18,18,20,.32);backdrop-filter:blur(4px)}
+.dlg-box{padding:20px 22px}
+.dlg-title{margin:0 0 8px;font-family:var(--serif);font-size:19px;font-weight:500}
+.dlg-body{margin:0 0 18px;font-size:14px;color:var(--muted);line-height:1.65}
+.dlg-actions{display:flex;justify-content:flex-end;gap:8px}
+.dlg-cancel,.dlg-ok{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:var(--r-sm);padding:6px 14px;font:500 13px var(--sans);cursor:pointer}
+.dlg-ok{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dlg-ok.danger{background:var(--warn);border-color:var(--warn);color:#fff}
+.cmdk-in-wrap{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.cmdk-ico{font:600 11.5px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px}
+.cmdk-input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:400 14.5px var(--sans)}
+.cmdk-esc{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:4px;padding:2px 6px;font:500 10.5px var(--mono);cursor:pointer}
+.cmdk-list{max-height:340px;overflow:auto;padding:6px}
+.cmdk-item{display:flex;align-items:baseline;gap:10px;padding:8px 10px;border-radius:var(--r-sm);color:var(--body);text-decoration:none}
+.cmdk-item.on,.cmdk-item:hover{background:var(--subtle);color:var(--ink)}
+.cmdk-tag{font:500 10px var(--mono);color:var(--accent);min-width:34px}
+.cmdk-main{display:flex;flex-direction:column;min-width:0}
+.cmdk-main b{font-weight:500;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cmdk-main small{font:400 11.5px var(--mono);color:var(--muted)}
+.cmdk-empty{padding:24px;text-align:center;font-size:13px;color:var(--muted)}
+.cmdk-foot{padding:8px 14px;border-top:1px solid var(--line);font:400 11px var(--mono);color:var(--muted)}
+.mkcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.mkcard-main{min-width:0}
+.mkcard-meta{font:400 12px var(--mono);color:var(--muted);margin-bottom:4px}
+.mkcard-stem{font-size:14.5px;color:var(--ink);line-height:1.6}
+.mkcard-act{display:flex;gap:8px;flex:none;align-items:center}
 .note{background:var(--subtle);border:1px solid var(--line);border-left:1px solid var(--line);border-radius:var(--r-sm)}
 .plist{display:block;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:var(--surface)}
 .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:12px 16px}
@@ -311,7 +374,7 @@ body{background-image:none}
 .lang{background:transparent;border-color:var(--line);border-radius:var(--r-sm)}
 .lang button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
 .brand i{border-radius:var(--r-sm)}
-.chip,.badge,.cchip,.tag-ans{border-radius:999px;padding:1px 8px}
+.chip,.badge,.cchip{border-radius:999px;padding:1px 8px}
 .chip{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-line)}
 .badge{color:var(--muted);border-color:var(--line)}
 .badge.ok{color:var(--ok);background:var(--ok-soft);border-color:var(--ok-line)}
@@ -324,7 +387,7 @@ body{background-image:none}
 .fold .fico{background:transparent;border-color:var(--line-strong);color:var(--muted)}
 .fold.hint .fico,.fold.alt .fico{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-line)}
 .gallery a,.figbox img{border-radius:var(--r-sm);background:#fff}
-.kicker,.stat span,.pcard .row1,.filters .lbl,.pmeta span,.recentbar .lbl,.mkick,.crumbs,.badge,.chip,.cchip,.qmarks,.gallery span,.figcap,.opt .mark,.tag-ans,.chcard .cnt,.qrow .sid,.qrow .mt,.slabel,.plabel{font-size:12px;letter-spacing:.01em;text-transform:none;color:var(--muted)}
+.kicker,.stat span,.pcard .row1,.filters .lbl,.pmeta span,.recentbar .lbl,.mkick,.crumbs,.badge,.chip,.cchip,.qmarks,.gallery span,.figcap,.opt .mark,.chcard .cnt,.qrow .sid,.qrow .mt,.slabel,.plabel{font-size:12px;letter-spacing:.01em;text-transform:none;color:var(--muted)}
 .chip,.cchip{color:var(--accent)}
 .badge.ok,.tag-ans{color:var(--ok)} .badge.wait{color:var(--warn)}
 .stem{font-size:16px}
@@ -332,12 +395,13 @@ body{background-image:none}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style></head>
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="大山脚日新独立中学" data-en="Jit Sin Independent High School">大山脚日新独立中学</small></a>
-  <div style="display:flex;align-items:center;gap:18px">
-    <nav class="nav"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="../chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="../about.html" data-zh="说明" data-en="About">说明</a></nav>
+  <div class="navwrap">
+    <nav class="nav"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="../drill.html" data-zh="组卷" data-en="Drill">组卷</a><a href="../chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="../mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="../about.html" data-zh="说明" data-en="About">说明</a></nav>
+    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)"><span>⌘K</span></button>
     <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
   </div>
 </div></div>
@@ -359,14 +423,21 @@ body{background-image:none}
       <h2 class="sech" data-zh="试卷一 · 选择题" data-en="Paper 1 · Multiple choice">试卷一 · 选择题</h2>
       <article class="qcard" id="q1">
         <header class="qhead">
-          <span class="qno">1</span>
-          <span class="chip" data-zh="余式定理" data-en="Remainder theorem">余式定理</span>
-          <a class="chip ch" href="../chapters/03.html" title="第 3 章">第 3 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">1</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q1" data-mk-label="1" data-mk-ch="CH 03" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q1" data-mk-stem="若 m=-4，求 f(x)=x^{3}+mx^{2}+9x-43 除以 x-5 所得的余式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="余式定理" data-en="Remainder theorem">余式定理</span>
+            <span>·</span><a href="../chapters/03.html">CH 03</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -421,14 +492,21 @@ body{background-image:none}
       </article>
       <article class="qcard" id="q2">
         <header class="qhead">
-          <span class="qno">2</span>
-          <span class="chip" data-zh="根与系数的关系" data-en="Sum and product of roots">根与系数的关系</span>
-          <a class="chip ch" href="../chapters/02.html" title="第 2 章">第 2 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">2</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q2" data-mk-label="2" data-mk-ch="CH 02" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q2" data-mk-stem="已知 4\alpha 与 4\beta 是方程式 x^{2}-4x+8=0 的二根，求以 \dfrac{2\alpha}{\beta} 与 \dfrac{2\beta}{\alpha} 为二根的方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="根与系数的关系" data-en="Sum and product of roots">根与系数的关系</span>
+            <span>·</span><a href="../chapters/02.html">CH 02</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
           </div>
         </header>
         <div class="qbody">
@@ -486,14 +564,21 @@ body{background-image:none}
       </article>
       <article class="qcard" id="q3">
         <header class="qhead">
-          <span class="qno">3</span>
-          <span class="chip" data-zh="行列式" data-en="Determinant">行列式</span>
-          <a class="chip ch" href="../chapters/14.html" title="第 14 章">第 14 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">3</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q3" data-mk-label="3" data-mk-ch="CH 14" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q3" data-mk-stem="若行列式 \begin{vmatrix}x-2&amp;0&amp;1\\ -1&amp;1&amp;2\\ x-1&amp;2&amp;-1\end{vmatrix}=-9，求 x 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="行列式" data-en="Determinant">行列式</span>
+            <span>·</span><a href="../chapters/14.html">CH 14</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -572,14 +657,21 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span
       </article>
       <article class="qcard" id="q4">
         <header class="qhead">
-          <span class="qno">4</span>
-          <span class="chip" data-zh="矩阵与逆矩阵" data-en="Matrices and inverse">矩阵与逆矩阵</span>
-          <a class="chip ch" href="../chapters/15.html" title="第 15 章">第 15 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">4</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q4" data-mk-label="4" data-mk-ch="CH 15" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q4" data-mk-stem="设 \begin{pmatrix}2&amp;3\\ 1&amp;2\end{pmatrix}B=\begin{pmatrix}3&amp;13\\ 1&amp;8\end{pmatrix}，求矩阵 B。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="矩阵与逆矩阵" data-en="Matrices and inverse">矩阵与逆矩阵</span>
+            <span>·</span><a href="../chapters/15.html">CH 15</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -634,14 +726,21 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span
       </article>
       <article class="qcard" id="q5">
         <header class="qhead">
-          <span class="qno">5</span>
-          <span class="chip" data-zh="二项式展开" data-en="Binomial expansion">二项式展开</span>
-          <a class="chip ch" href="../chapters/20.html" title="第 20 章">第 20 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">5</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q5" data-mk-label="5" data-mk-ch="CH 20" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L3" data-mk-url="papers/2023-jitsin.html#q5" data-mk-stem="求 \left(\sqrt{x}-\dfrac{1}{\sqrt{x}}\right)^{6} 展开式中常数项的系数。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="二项式展开" data-en="Binomial expansion">二项式展开</span>
+            <span>·</span><a href="../chapters/20.html">CH 20</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -784,14 +883,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q6">
         <header class="qhead">
-          <span class="qno">6</span>
-          <span class="chip" data-zh="等差数列" data-en="Arithmetic progression">等差数列</span>
-          <a class="chip ch" href="../chapters/13.html" title="第 13 章">第 13 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">6</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q6" data-mk-label="6" data-mk-ch="CH 13" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q6" data-mk-stem="一等差数列的首项与第 13 项的和是 28，求它的第 7 项。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="等差数列" data-en="Arithmetic progression">等差数列</span>
+            <span>·</span><a href="../chapters/13.html">CH 13</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -842,14 +948,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q7">
         <header class="qhead">
-          <span class="qno">7</span>
-          <span class="chip" data-zh="分式不等式" data-en="Rational inequality">分式不等式</span>
-          <a class="chip ch" href="../chapters/06.html" title="第 6 章">第 6 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">7</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q7" data-mk-label="7" data-mk-ch="CH 06" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q7" data-mk-stem="解不等式 \dfrac{5}{x^{2}-2x-3}&gt;\dfrac{x}{x^{2}-2x-3}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="分式不等式" data-en="Rational inequality">分式不等式</span>
+            <span>·</span><a href="../chapters/06.html">CH 06</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -904,14 +1017,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q8">
         <header class="qhead">
-          <span class="qno">8</span>
-          <span class="chip" data-zh="函数值与换元" data-en="Function values">函数值与换元</span>
-          <a class="chip ch" href="../chapters/05.html" title="第 5 章">第 5 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">8</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q8" data-mk-label="8" data-mk-ch="CH 05" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q8" data-mk-stem="设 f(x+3)=x^{3}-2x^{2}+4x+5，求 f(2) 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="函数值与换元" data-en="Function values">函数值与换元</span>
+            <span>·</span><a href="../chapters/05.html">CH 05</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -966,14 +1086,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q9">
         <header class="qhead">
-          <span class="qno">9</span>
-          <span class="chip" data-zh="对数换底" data-en="Change of base">对数换底</span>
-          <a class="chip ch" href="../chapters/12.html" title="第 12 章">第 12 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">9</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q9" data-mk-label="9" data-mk-ch="CH 12" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q9" data-mk-stem="若 \log_{2}y=p 及 \log_{5}y=q，求 \log_{10}\left(10y^{2}\right) 之值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="对数换底" data-en="Change of base">对数换底</span>
+            <span>·</span><a href="../chapters/12.html">CH 12</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
           </div>
         </header>
         <div class="qbody">
@@ -1031,14 +1158,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q10">
         <header class="qhead">
-          <span class="qno">10</span>
-          <span class="chip" data-zh="三点共线" data-en="Collinear points">三点共线</span>
-          <a class="chip ch" href="../chapters/01.html" title="第 1 章">第 1 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">10</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q10" data-mk-label="10" data-mk-ch="CH 01" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q10" data-mk-stem="已知 A(2a-1,\,2a+1)、B(5,7) 与 C(-3,-1) 三点共线，求 3a+1 之值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="三点共线" data-en="Collinear points">三点共线</span>
+            <span>·</span><a href="../chapters/01.html">CH 01</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
           </div>
         </header>
         <div class="qbody">
@@ -1096,14 +1230,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q11">
         <header class="qhead">
-          <span class="qno">11</span>
-          <span class="chip" data-zh="圆与距离" data-en="Circle and distance">圆与距离</span>
-          <a class="chip ch" href="../chapters/16.html" title="第 16 章">第 16 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">11</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q11" data-mk-label="11" data-mk-ch="CH 16" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L3" data-mk-url="papers/2023-jitsin.html#q11" data-mk-stem="求从一定点 B(8,18) 到圆 x^{2}+y^{2}-6x-12y+29=0 的最长距离。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="圆与距离" data-en="Circle and distance">圆与距离</span>
+            <span>·</span><a href="../chapters/16.html">CH 16</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1180,14 +1321,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q12">
         <header class="qhead">
-          <span class="qno">12</span>
-          <span class="chip" data-zh="点到直线的距离" data-en="Distance from a point to a line">点到直线的距离</span>
-          <a class="chip ch" href="../chapters/01.html" title="第 1 章">第 1 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">12</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q12" data-mk-label="12" data-mk-ch="CH 01" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q12" data-mk-stem="若由点 (2,k) 到直线 12y=5x+6 的距离是 4，其中 k&gt;0，求 k 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="点到直线的距离" data-en="Distance from a point to a line">点到直线的距离</span>
+            <span>·</span><a href="../chapters/01.html">CH 01</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1253,14 +1401,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q13">
         <header class="qhead">
-          <span class="qno">13</span>
-          <span class="chip" data-zh="余弦定理" data-en="Cosine rule">余弦定理</span>
-          <a class="chip ch" href="../chapters/10.html" title="第 10 章">第 10 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">13</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q13" data-mk-label="13" data-mk-ch="CH 10" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q13" data-mk-stem="在 \triangle ABC 中，各边长为 12\text{ cm}、24\text{ cm}、18\text{ cm}，求三角形最大的内角。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="余弦定理" data-en="Cosine rule">余弦定理</span>
+            <span>·</span><a href="../chapters/10.html">CH 10</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1311,14 +1466,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q14">
         <header class="qhead">
-          <span class="qno">14</span>
-          <span class="chip" data-zh="两角和的正切" data-en="Tangent of a sum">两角和的正切</span>
-          <a class="chip ch" href="../chapters/11.html" title="第 11 章">第 11 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">14</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q14" data-mk-label="14" data-mk-ch="CH 11" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L3" data-mk-url="papers/2023-jitsin.html#q14" data-mk-stem="已知 \tan\alpha 及 \tan\beta 为方程式 3x^{2}-2x+6=0 的两根，求 \tan(\alpha+\beta) 之值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="两角和的正切" data-en="Tangent of a sum">两角和的正切</span>
+            <span>·</span><a href="../chapters/11.html">CH 11</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1373,14 +1535,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q15">
         <header class="qhead">
-          <span class="qno">15</span>
-          <span class="chip" data-zh="三角恒等式" data-en="Trigonometric identities">三角恒等式</span>
-          <a class="chip ch" href="../chapters/11.html" title="第 11 章">第 11 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.1" data-en="page 1">原页 p.1</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">15</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q15" data-mk-label="15" data-mk-ch="CH 11" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L3" data-mk-url="papers/2023-jitsin.html#q15" data-mk-stem="若 \cos\theta-\sin\theta=\dfrac13，求 \cos^{3}\theta-\sin^{3}\theta 之值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p01.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.1 ↗" data-en="p.1 ↗">原页 p.1 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="三角恒等式" data-en="Trigonometric identities">三角恒等式</span>
+            <span>·</span><a href="../chapters/11.html">CH 11</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1435,14 +1604,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q16">
         <header class="qhead">
-          <span class="qno">16</span>
-          <span class="chip" data-zh="重要极限" data-en="Standard limit">重要极限</span>
-          <a class="chip ch" href="../chapters/21.html" title="第 21 章">第 21 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">16</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q16" data-mk-label="16" data-mk-ch="CH 21" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q16" data-mk-stem="求 \lim\limits_{x\to\infty}\left(\dfrac{3x}{3x+2}\right)^{3x} 之值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="重要极限" data-en="Standard limit">重要极限</span>
+            <span>·</span><a href="../chapters/21.html">CH 21</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1497,14 +1673,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q17">
         <header class="qhead">
-          <span class="qno">17</span>
-          <span class="chip" data-zh="切线方程" data-en="Equation of tangent">切线方程</span>
-          <a class="chip ch" href="../chapters/22.html" title="第 22 章">第 22 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">17</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q17" data-mk-label="17" data-mk-ch="CH 22" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L3" data-mk-url="papers/2023-jitsin.html#q17" data-mk-stem="已知一曲线方程式为 y=e^{3x}+3x，求 x=1 时的切线方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="切线方程" data-en="Equation of tangent">切线方程</span>
+            <span>·</span><a href="../chapters/22.html">CH 22</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1559,14 +1742,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q18">
         <header class="qhead">
-          <span class="qno">18</span>
-          <span class="chip" data-zh="定积分" data-en="Definite integral">定积分</span>
-          <a class="chip ch" href="../chapters/24.html" title="第 24 章">第 24 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">18</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q18" data-mk-label="18" data-mk-ch="CH 24" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q18" data-mk-stem="求定积分 \displaystyle\int_{0}^{4}\dfrac{2x}{\sqrt{x^{2}+4}}\,dx。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="定积分" data-en="Definite integral">定积分</span>
+            <span>·</span><a href="../chapters/24.html">CH 24</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1852,14 +2042,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q19">
         <header class="qhead">
-          <span class="qno">19</span>
-          <span class="chip" data-zh="曲线与直线围成的面积" data-en="Area between curve and line">曲线与直线围成的面积</span>
-          <a class="chip ch" href="../chapters/24.html" title="第 24 章">第 24 章</a>
-          <span class="badge diff" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">19</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q19" data-mk-label="19" data-mk-ch="CH 24" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#q19" data-mk-stem="如图 1 所示，求曲线 y=2x^{2} 与直线 y=2x 所围成的阴影部分面积。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="曲线与直线围成的面积" data-en="Area between curve and line">曲线与直线围成的面积</span>
+            <span>·</span><a href="../chapters/24.html">CH 24</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数二 · L2" data-en="AM II · L2">高数二 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1920,14 +2117,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="q20">
         <header class="qhead">
-          <span class="qno">20</span>
-          <span class="chip" data-zh="由导数求原函数" data-en="Recovering a function from its derivative">由导数求原函数</span>
-          <a class="chip ch" href="../chapters/30.html" title="第 30 章">第 30 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.2" data-en="page 2">原页 p.2</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">20</span>
+              
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:q20" data-mk-label="20" data-mk-ch="CH 30" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L3" data-mk-url="papers/2023-jitsin.html#q20" data-mk-stem="已知 \dfrac{dy}{dx}=3x^{2}-8x-5，若当 x=1 时 y=-2，试以 x 表示 y。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p02.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.2 ↗" data-en="p.2 ↗">原页 p.2 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="由导数求原函数" data-en="Recovering a function from its derivative">由导数求原函数</span>
+            <span>·</span><a href="../chapters/30.html">CH 30</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -1982,14 +2186,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article><h2 class="sech" data-zh="试卷二 · 甲组（必答，五题全做）" data-en="Paper 2 · Group A (compulsory, all five)">试卷二 · 甲组（必答，五题全做）</h2>
       <article class="qcard" id="qp2jia-21">
         <header class="qhead">
-          <span class="qno">1</span>
-          <span class="chip" data-zh="复合函数与反函数" data-en="Composite and inverse functions">复合函数与反函数</span>
-          <a class="chip ch" href="../chapters/05.html" title="第 5 章">第 5 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">1</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2jia-21" data-mk-label="1" data-mk-ch="CH 05" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#qp2jia-21" data-mk-stem="已知函数 g 定义成 g:x\mapsto 2x+1，及函数 f 定义成 f:x\mapsto\dfrac{x-1}{2x+3}，x\ne-\dfrac32，求 \left(f\circ g\right)^{-1}(1)。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="复合函数与反函数" data-en="Composite and inverse functions">复合函数与反函数</span>
+            <span>·</span><a href="../chapters/05.html">CH 05</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2024,14 +2235,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2jia-22">
         <header class="qhead">
-          <span class="qno">2</span>
-          <span class="chip" data-zh="指数方程式" data-en="Indicial equation">指数方程式</span>
-          <a class="chip ch" href="../chapters/12.html" title="第 12 章">第 12 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">2</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2jia-22" data-mk-label="2" data-mk-ch="CH 12" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#qp2jia-22" data-mk-stem="解方程式 3^{2x+1}+11\cdot 3^{x}=5-3^{0}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="指数方程式" data-en="Indicial equation">指数方程式</span>
+            <span>·</span><a href="../chapters/12.html">CH 12</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2066,14 +2284,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2jia-23">
         <header class="qhead">
-          <span class="qno">3</span>
-          <span class="chip" data-zh="克拉曼法则" data-en="Cramer's rule">克拉曼法则</span>
-          <a class="chip ch" href="../chapters/14.html" title="第 14 章">第 14 章</a>
-          <span class="badge diff" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">3</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2jia-23" data-mk-label="3" data-mk-ch="CH 14" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L2" data-mk-url="papers/2023-jitsin.html#qp2jia-23" data-mk-stem="试以克拉曼法则解联立方程式 \begin{cases}2y+z=7\\ x+3y-2z=1\\ 2x+2y+z=9\end{cases}。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="克拉曼法则" data-en="Cramer's rule">克拉曼法则</span>
+            <span>·</span><a href="../chapters/14.html">CH 14</a>
+            <span>·</span><span class="dlv-tag" data-lv="2" data-zh="高数一 · L2" data-en="AM I · L2">高数一 · L2</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2128,14 +2353,21 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v2400 v585 h43z"/></svg></span></span
       </article>
       <article class="qcard" id="qp2jia-24">
         <header class="qhead">
-          <span class="qno">4</span>
-          <span class="chip" data-zh="半角公式" data-en="Half-angle formulae">半角公式</span>
-          <a class="chip ch" href="../chapters/11.html" title="第 11 章">第 11 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">4</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2jia-24" data-mk-label="4" data-mk-ch="CH 11" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L3" data-mk-url="papers/2023-jitsin.html#qp2jia-24" data-mk-stem="已知 \cos\alpha=\dfrac{5}{13}，且 \dfrac{3\pi}{2}&lt;\alpha&lt;2\pi，求 \cos\dfrac{\alpha}{2}-\sin\dfrac{\alpha}{2} 的值。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="半角公式" data-en="Half-angle formulae">半角公式</span>
+            <span>·</span><a href="../chapters/11.html">CH 11</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2192,14 +2424,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2jia-25">
         <header class="qhead">
-          <span class="qno">5</span>
-          <span class="chip" data-zh="隐函数求导与切线" data-en="Implicit differentiation and tangent">隐函数求导与切线</span>
-          <a class="chip ch" href="../chapters/28.html" title="第 28 章">第 28 章</a>
-          <span class="badge diff" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
-          <span class="qmarks">4%</span>
-          <div class="right">
-            <span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">5</span>
+              <span class="qmarks-inline">4%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2jia-25" data-mk-label="5" data-mk-ch="CH 28" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L3" data-mk-url="papers/2023-jitsin.html#qp2jia-25" data-mk-stem="试求曲线 x^{2}+xy-y^{3}=1 在点 (2,3) 的切线方程式。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="隐函数求导与切线" data-en="Implicit differentiation and tangent">隐函数求导与切线</span>
+            <span>·</span><a href="../chapters/28.html">CH 28</a>
+            <span>·</span><span class="dlv-tag" data-lv="3" data-zh="高数二 · L3" data-en="AM II · L3">高数二 · L3</span>
+            <span>·</span><span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
           </div>
         </header>
         <div class="qbody">
@@ -2239,14 +2478,21 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v0 v585 h43z"/></svg></span></span></
       </article><h2 class="sech" data-zh="试卷二 · 乙组（七选四，共 40%）" data-en="Paper 2 · Group B (any four of seven, 40% in total)">试卷二 · 乙组（七选四，共 40%）</h2>
       <article class="qcard" id="qp2yi7-26">
         <header class="qhead">
-          <span class="qno">6</span>
-          <span class="chip" data-zh="多项式、等比数列与部分分式" data-en="Polynomials, geometric progression and partial fractions">多项式、等比数列与部分分式</span>
-          <a class="chip ch" href="../chapters/29.html" title="第 29 章">第 29 章</a>
-          <span class="badge diff" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">6</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2yi7-26" data-mk-label="6" data-mk-ch="CH 29" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L4" data-mk-url="papers/2023-jitsin.html#qp2yi7-26" data-mk-stem="试回答下列各小题，各小题各自独立。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="多项式、等比数列与部分分式" data-en="Polynomials, geometric progression and partial fractions">多项式、等比数列与部分分式</span>
+            <span>·</span><a href="../chapters/29.html">CH 29</a>
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2311,14 +2557,21 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v0 v585 h43z"/></svg></span></span></
       </article>
       <article class="qcard" id="qp2yi7-27">
         <header class="qhead">
-          <span class="qno">7</span>
-          <span class="chip" data-zh="不等式、二项式与根的恒等式" data-en="Inequalities, binomial expansion and root identities">不等式、二项式与根的恒等式</span>
-          
-          <span class="badge diff" data-zh="高级数学 · L4" data-en="Adv Maths · L4">高级数学 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">7</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2yi7-27" data-mk-label="7" data-mk-ch="" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L4" data-mk-url="papers/2023-jitsin.html#qp2yi7-27" data-mk-stem="试回答下列各小题，各小题各自独立。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="不等式、二项式与根的恒等式" data-en="Inequalities, binomial expansion and root identities">不等式、二项式与根的恒等式</span>
+            
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高级数学 · L4" data-en="Adv Maths · L4">高级数学 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2383,14 +2636,21 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v0 v585 h43z"/></svg></span></span></
       </article>
       <article class="qcard" id="qp2yi7-28">
         <header class="qhead">
-          <span class="qno">8</span>
-          <span class="chip" data-zh="三角恒等式与合成" data-en="Trigonometric identities and harmonic form">三角恒等式与合成</span>
-          <a class="chip ch" href="../chapters/11.html" title="第 11 章">第 11 章</a>
-          <span class="badge diff" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
-          <span class="qmarks">7%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">8</span>
+              <span class="qmarks-inline">7%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2yi7-28" data-mk-label="8" data-mk-ch="CH 11" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L4" data-mk-url="papers/2023-jitsin.html#qp2yi7-28" data-mk-stem="试回答下列各小题，各小题各自独立。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="三角恒等式与合成" data-en="Trigonometric identities and harmonic form">三角恒等式与合成</span>
+            <span>·</span><a href="../chapters/11.html">CH 11</a>
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2456,14 +2716,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi7-29">
         <header class="qhead">
-          <span class="qno">9</span>
-          <span class="chip" data-zh="解析几何：中垂线与圆" data-en="Coordinate geometry: perpendicular bisector and circle">解析几何：中垂线与圆</span>
-          
-          <span class="badge diff" data-zh="高级数学 · L4" data-en="Adv Maths · L4">高级数学 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">9</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2yi7-29" data-mk-label="9" data-mk-ch="" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L4" data-mk-url="papers/2023-jitsin.html#qp2yi7-29" data-mk-stem="试回答下列各小题，各小题各自独立。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="解析几何：中垂线与圆" data-en="Coordinate geometry: perpendicular bisector and circle">解析几何：中垂线与圆</span>
+            
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高级数学 · L4" data-en="Adv Maths · L4">高级数学 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2668,14 +2935,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi7-30">
         <header class="qhead">
-          <span class="qno">10</span>
-          <span class="chip" data-zh="近似值与旋转体体积" data-en="Approximation and volume of revolution">近似值与旋转体体积</span>
-          
-          <span class="badge diff" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
-            <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.3" data-en="page 3">原页 p.3</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">10</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2yi7-30" data-mk-label="10" data-mk-ch="" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L4" data-mk-url="papers/2023-jitsin.html#qp2yi7-30" data-mk-stem="试回答下列各小题，各小题各自独立。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p03.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.3 ↗" data-en="p.3 ↗">原页 p.3 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="近似值与旋转体体积" data-en="Approximation and volume of revolution">近似值与旋转体体积</span>
+            
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
+            <span>·</span><span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>
           </div>
         </header>
         <div class="qbody">
@@ -2864,14 +3138,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi7-31">
         <header class="qhead">
-          <span class="qno">11</span>
-          <span class="chip" data-zh="统计、概率与排列组合" data-en="Statistics, probability and counting">统计、概率与排列组合</span>
-          
-          <span class="badge diff" data-zh="高数一 · L4" data-en="AM I · L4">高数一 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p04.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.4" data-en="page 4">原页 p.4</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">11</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2yi7-31" data-mk-label="11" data-mk-ch="" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L4" data-mk-url="papers/2023-jitsin.html#qp2yi7-31" data-mk-stem="试回答下列各小题，各小题各自独立。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="统计、概率与排列组合" data-en="Statistics, probability and counting">统计、概率与排列组合</span>
+            
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数一 · L4" data-en="AM I · L4">高数一 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -2944,14 +3225,21 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
       </article>
       <article class="qcard" id="qp2yi7-32">
         <header class="qhead">
-          <span class="qno">12</span>
-          <span class="chip" data-zh="求导与相关变率" data-en="Differentiation and rates of change">求导与相关变率</span>
-          <a class="chip ch" href="../chapters/22.html" title="第 22 章">第 22 章</a>
-          <span class="badge diff" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
-          <span class="qmarks">10%</span>
-          <div class="right">
-            <span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
-            <a href="../assets/papers/2023-jitsin/p04.webp" target="_blank" rel="noopener" class="badge" data-zh="原页 p.4" data-en="page 4">原页 p.4</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">12</span>
+              <span class="qmarks-inline">10%</span>
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="p:2023-jitsin:qp2yi7-32" data-mk-label="12" data-mk-ch="CH 22" data-mk-src="2023 大山脚日新独立中学" data-mk-lv="L4" data-mk-url="papers/2023-jitsin.html#qp2yi7-32" data-mk-stem="试回答下列各小题，各小题各自独立。" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              <a href="../assets/papers/2023-jitsin/p04.webp" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.4 ↗" data-en="p.4 ↗">原页 p.4 ↗</a>
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span class="col-topic" data-zh="求导与相关变率" data-en="Differentiation and rates of change">求导与相关变率</span>
+            <span>·</span><a href="../chapters/22.html">CH 22</a>
+            <span>·</span><span class="dlv-tag" data-lv="4" data-zh="高数二 · L4" data-en="AM II · L4">高数二 · L4</span>
+            <span>·</span><span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>
           </div>
         </header>
         <div class="qbody">
@@ -3233,16 +3521,19 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
     document.querySelectorAll("details.fold").forEach((d) => (d.open = true));
   window.addEventListener("load", () => {
     const h = location.hash;
-    if (!h) return;
-    const t = document.querySelector(h);
-    if (t) setTimeout(() => t.scrollIntoView(), 350);
+    if (!h || h.length < 2) return;
+    let id = h.slice(1);
+    try { id = decodeURIComponent(id); } catch {}
+    const t = document.getElementById(id);
+    if (t) setTimeout(() => t.scrollIntoView({ block: "center" }), 350);
   });
 </script>
 <script>
-const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
-document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));
-document.querySelectorAll("[data-zh][data-en]").forEach(el=>{el.textContent=el.dataset.zh?el.dataset[l]:el.dataset[l];});};
-document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);localStorage.setItem("uecmath-lang",b.dataset.setLang);}));
-const ql=new URLSearchParams(location.search).get("lang");const saved=localStorage.getItem("uecmath-lang");setLang(ql||saved||"en");
+const setLang=(l)=>{const lang=l==="zh"?"zh":"en";document.body.dataset.lang=lang;document.documentElement.lang=lang==="zh"?"zh-CN":"en";
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===lang)));
+document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
+const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=1";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

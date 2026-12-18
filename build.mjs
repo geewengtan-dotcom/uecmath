@@ -1,16 +1,16 @@
 // 站点构建：data/papers.json + data/questions-*.json → index.html + papers/*.html
 // 用法: node build.mjs
 import katex from "katex";
-import { readFileSync, writeFileSync, mkdirSync, existsSync, writeFileSync as wf } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = new URL(".", import.meta.url).pathname.replace(/^\//, "").replace(/%20/g, " ");
+const ROOT = fileURLToPath(new URL(".", import.meta.url));
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 
 const papers = read("data/papers.json")
   .slice()
   .sort((a, b) => b.year - a.year || a.school.localeCompare(b.school, "zh") || a.slug.localeCompare(b.slug));
-import { readdirSync } from "node:fs";
 const qfiles = readdirSync(join(ROOT, "data"))
   .filter((f) => /^questions-.*\.json$/.test(f))
   .map((f) => "data/" + f);
@@ -43,30 +43,47 @@ const CONJ = `<span class="conj" data-zh="或" data-en="or">或</span>`;
 const tex = (s, display = false) =>
   katex.renderToString(s, { displayMode: display, throwOnError: false, strict: false, output: "html" });
 
-const renderText = (s) =>
-  String(s)
-    .replace(/@@\s*或\s*/g, "@@")                 // 源里 @@ 后还留着「或」时去掉，避免重复
-    .split("@@")
-    .join("\u0000")                                  // 保护连接词
-    .replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => tex(m, true))
-    .replace(/\$([^$]+?)\$/g, (_, m) => tex(m))
-    .split("\u0000").join(CONJ)
-    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");   // 笔记题卡里的 **强调** 走粗体，不再原样露出星号
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const renderPlain = (s) =>
+  esc(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+
+const renderText = (s) => {
+  if (s == null) return "";
+  const src = String(s).replace(/@@\s*或\s*/g, "@@");
+  return src
+    .split("@@")
+    .map((part) => {
+      let out = "";
+      let last = 0;
+      const re = /\$\$([\s\S]+?)\$\$|\$([^$]+?)\$/g;
+      let m;
+      while ((m = re.exec(part))) {
+        out += renderPlain(part.slice(last, m.index));
+        out += m[1] != null ? tex(m[1], true) : tex(m[2], false);
+        last = m.index + m[0].length;
+      }
+      out += renderPlain(part.slice(last));
+      return out;
+    })
+    .join(CONJ);
+};
 
 /* 提示/另解：中英各一段，按 data-lang 切换；只给中文时两边都显示中文 */
-const biText = (zh, en) =>
-  en && en !== zh
-    ? `<span data-lang="zh">${renderText(zh)}</span><span data-lang="en">${renderText(en)}</span>`
-    : renderText(zh);
+const biText = (zh, en) => {
+  const z = zh == null ? "" : String(zh);
+  return en && en !== z
+    ? `<span data-lang="zh">${renderText(z)}</span><span data-lang="en">${renderText(en)}</span>`
+    : renderText(z);
+};
 /* 小标签（解答行首、考点胶囊）：切语言靠 data-zh/data-en 的纯文本；
-   若文案里有 $...$，属性里不能放 LaTeX，改成内部两个 data-lang 片段 */
+   若文案里有 $...$ 或 **...**，属性里不能放富文本，改成内部两个 data-lang 片段 */
 const biSpan = (cls, zh, en) => {
-  if (!en || en === zh) return `<span class="${cls}">${renderText(zh)}</span>`;
-  if (/\$/.test(zh) || /\$/.test(en))
-    return `<span class="${cls}"><span data-lang="zh">${renderText(zh)}</span><span data-lang="en">${renderText(en)}</span></span>`;
-  return `<span class="${cls}" data-zh="${esc(zh)}" data-en="${esc(en)}">${renderText(zh)}</span>`;
+  const z = zh == null ? "" : String(zh);
+  if (!en || en === z) return `<span class="${cls}">${renderText(z)}</span>`;
+  if (/\$|\*\*/.test(z) || /\$|\*\*/.test(en))
+    return `<span class="${cls}"><span data-lang="zh">${renderText(z)}</span><span data-lang="en">${renderText(en)}</span></span>`;
+  return `<span class="${cls}" data-zh="${esc(z)}" data-en="${esc(en)}">${renderText(z)}</span>`;
 };
 const altTitle = (alt, lang) =>
   typeof alt === "string" ? "" : " · " + (lang === "zh" ? alt.title || "" : alt.titleEn || alt.title || "");
@@ -92,8 +109,8 @@ const CSS = `
   --radius:4px;
 }
 *{box-sizing:border-box}
-html{background:var(--bg);overflow-x:hidden;overscroll-behavior-x:none}
-body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100%;
+html{background:var(--bg);overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none;scroll-padding-top:74px}
+body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip;max-width:100%;
   background-image:linear-gradient(rgba(28,26,23,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(28,26,23,.035) 1px,transparent 1px);
   background-size:24px 24px;background-attachment:fixed}
 a{color:inherit;text-decoration:none}
@@ -104,6 +121,7 @@ a{color:inherit;text-decoration:none}
 .brand i{width:20px;height:20px;border-radius:3px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 11px var(--mono);font-style:normal}
 .brand small{font-weight:400;color:var(--faint);font-size:12px;margin-left:5px;font-family:var(--serif);font-style:italic}
 .nav{display:flex;gap:18px;font-size:13.5px;color:var(--muted)}
+.navwrap{display:flex;align-items:center;gap:18px;min-width:0}
 .nav a:hover{color:var(--ink)}
 .lang{display:flex;gap:0;border:1px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;background:var(--card)}
 .lang button{border:0;background:transparent;font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--muted);padding:5px 10px;cursor:pointer}
@@ -228,7 +246,7 @@ a{color:inherit;text-decoration:none}
 .opt-body{flex:1;min-width:0;overflow-x:auto}
 .opt.is-answer{border-color:rgba(30,127,75,.45)}
 .opt.is-answer .mark{color:var(--ok);font-weight:700}
-.tag-ans{font-size:10px;color:var(--ok);background:var(--sheet);border:1px solid rgba(30,127,75,.4);border-radius:2px;padding:0 6px;flex:none;font-family:var(--mono)}
+.tag-ans{font-size:10px;line-height:1.5;color:var(--ok);background:var(--sheet);border:1px solid rgba(30,127,75,.4);border-radius:3px;padding:0 5px;flex:none;font-family:var(--mono);white-space:nowrap;align-self:center;letter-spacing:0;text-transform:none}
 .conj{margin:0 .3em;color:var(--muted);font-size:.94em}
 .katex-display{overflow-x:auto;overflow-y:hidden;padding:3px 0}
 .katex-display>.katex{white-space:normal}
@@ -298,6 +316,12 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   .brand small{display:none}
   .brand{gap:7px;font-size:14.5px}
   .nav{gap:13px;font-size:12.5px}
+  /* 手机：链接横向滑动，语言开关始终留在右边 */
+  .navwrap{flex:1 1 auto;min-width:0;gap:10px;justify-content:flex-end}
+  .nav{flex:0 1 auto;min-width:0;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 0}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{flex:none}
+  .lang{flex:none}
   .lang button{padding:4px 8px;font-size:11px}
   .hero{padding-top:30px;padding-bottom:6px}
   .hero h1{font-size:27px;letter-spacing:-.6px}
@@ -364,10 +388,10 @@ const THEME_CSS = `
   }
 }
 body{background-image:none}
-.topbar{background:color-mix(in srgb,var(--bg) 92%,transparent)}
+.topbar{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px)}
 .hero h1 .mk{background:none;padding:0}
 .mkick{background:var(--subtle);color:var(--muted)}
-.mode,.rcard,.phead,.qcard,.chcard,.recentbar{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:none}
+.mode,.rcard,.phead,.qcard,.chcard,.recentbar{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:none;transition:border-color .15s ease}
 .mode{border-left:1px solid var(--line)}
 .mode:hover{box-shadow:none;transform:none;border-color:var(--line-strong)}
 .mode.primary{border-color:var(--accent)}
@@ -375,7 +399,63 @@ body{background-image:none}
 .mode:hover .arrow{color:var(--accent)}
 .mode.off{display:none}
 .stats,.pmeta{border-top:1px solid var(--line)}
-.qhead{border-bottom:1px solid var(--line);background:transparent}
+.qhead{border-bottom:1px solid var(--line);background:transparent;display:flex;flex-direction:column;gap:6px;align-items:stretch;padding:12px 16px 10px}
+.qhead-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.qcolophon{font:400 12px/1.5 var(--mono);color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}
+.qmarks-inline{font-family:var(--mono);font-size:12px;color:var(--muted);font-style:normal}
+.qlink-pg{font:500 11.5px var(--mono);color:var(--accent);text-decoration:none;border-bottom:1px dashed var(--accent-line);padding:1px 0;white-space:nowrap}
+.qlink-pg:hover{border-bottom-color:var(--accent)}
+.dlv-tag{font-weight:500;color:var(--muted)}
+.dlv-tag[data-lv="3"]{color:var(--ink)}
+.dlv-tag[data-lv="4"],.dlv-tag[data-lv="5"]{color:var(--accent);font-weight:600}
+.col-warn{color:var(--warn);font-weight:500}
+.qcard.nqtyped,.nqcard{background:color-mix(in srgb,var(--bg) 55%,var(--surface));border:1px solid var(--line);border-left:3px solid var(--warn)}
+.npg.is-target{outline:2px solid var(--accent);outline-offset:3px;border-radius:var(--r-sm)}
+.npg-jumps{display:inline-flex;flex-wrap:wrap;gap:4px;margin-left:4px}
+.npg-qjump{font:500 11px var(--mono);color:var(--accent);text-decoration:none;border:1px solid var(--accent-line);border-radius:4px;padding:1px 5px;background:var(--accent-soft)}
+.npg-qjump:hover{border-color:var(--accent)}
+.mkbtn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:var(--r-sm);padding:2px 8px;font:500 11.5px var(--sans);cursor:pointer;transition:border-color .15s ease,background .15s ease,color .15s ease,transform .12s ease}
+.mkbtn:hover{border-color:var(--line-strong);color:var(--ink)}
+.mkbtn:active{transform:scale(.97)}
+.mkbtn.on{background:var(--warn-soft);border-color:var(--warn-line);color:var(--warn)}
+.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:var(--r-sm);padding:7px 14px;font:500 13px var(--sans);cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .12s ease}
+.btn:hover{border-color:var(--ink)}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cmdk-btn{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:var(--r-sm);padding:3px 8px;font:500 11.5px var(--mono);cursor:pointer;transition:border-color .15s ease,color .15s ease,transform .12s ease}
+.cmdk-btn:hover{border-color:var(--line-strong);color:var(--ink)}
+.cmdk-btn:active{transform:scale(.97)}
+.tpfilters{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 18px}
+.tpfilters .fbtn{font-size:12.5px;min-height:28px;padding:3px 10px}
+.tpreset{margin-left:auto;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:var(--r-sm);padding:3px 10px;font:400 12px var(--sans);cursor:pointer}
+.tpreset:hover{border-color:var(--warn-line);color:var(--warn)}
+.uec-dlg,.cmdk-dlg{border:1px solid var(--line-strong);border-radius:12px;padding:0;background:var(--surface);color:var(--ink);max-width:520px;width:calc(100vw - 32px);box-shadow:0 18px 48px rgba(0,0,0,.14)}
+.uec-dlg::backdrop,.cmdk-dlg::backdrop{background:rgba(18,18,20,.32);backdrop-filter:blur(4px)}
+.dlg-box{padding:20px 22px}
+.dlg-title{margin:0 0 8px;font-family:var(--serif);font-size:19px;font-weight:500}
+.dlg-body{margin:0 0 18px;font-size:14px;color:var(--muted);line-height:1.65}
+.dlg-actions{display:flex;justify-content:flex-end;gap:8px}
+.dlg-cancel,.dlg-ok{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:var(--r-sm);padding:6px 14px;font:500 13px var(--sans);cursor:pointer}
+.dlg-ok{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dlg-ok.danger{background:var(--warn);border-color:var(--warn);color:#fff}
+.cmdk-in-wrap{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.cmdk-ico{font:600 11.5px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px}
+.cmdk-input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:400 14.5px var(--sans)}
+.cmdk-esc{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:4px;padding:2px 6px;font:500 10.5px var(--mono);cursor:pointer}
+.cmdk-list{max-height:340px;overflow:auto;padding:6px}
+.cmdk-item{display:flex;align-items:baseline;gap:10px;padding:8px 10px;border-radius:var(--r-sm);color:var(--body);text-decoration:none}
+.cmdk-item.on,.cmdk-item:hover{background:var(--subtle);color:var(--ink)}
+.cmdk-tag{font:500 10px var(--mono);color:var(--accent);min-width:34px}
+.cmdk-main{display:flex;flex-direction:column;min-width:0}
+.cmdk-main b{font-weight:500;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cmdk-main small{font:400 11.5px var(--mono);color:var(--muted)}
+.cmdk-empty{padding:24px;text-align:center;font-size:13px;color:var(--muted)}
+.cmdk-foot{padding:8px 14px;border-top:1px solid var(--line);font:400 11px var(--mono);color:var(--muted)}
+.mkcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.mkcard-main{min-width:0}
+.mkcard-meta{font:400 12px var(--mono);color:var(--muted);margin-bottom:4px}
+.mkcard-stem{font-size:14.5px;color:var(--ink);line-height:1.6}
+.mkcard-act{display:flex;gap:8px;flex:none;align-items:center}
 .note{background:var(--subtle);border:1px solid var(--line);border-left:1px solid var(--line);border-radius:var(--r-sm)}
 .plist{display:block;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:var(--surface)}
 .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:12px 16px}
@@ -388,7 +468,7 @@ body{background-image:none}
 .lang{background:transparent;border-color:var(--line);border-radius:var(--r-sm)}
 .lang button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
 .brand i{border-radius:var(--r-sm)}
-.chip,.badge,.cchip,.tag-ans{border-radius:999px;padding:1px 8px}
+.chip,.badge,.cchip{border-radius:999px;padding:1px 8px}
 .chip{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-line)}
 .badge{color:var(--muted);border-color:var(--line)}
 .badge.ok{color:var(--ok);background:var(--ok-soft);border-color:var(--ok-line)}
@@ -401,7 +481,7 @@ body{background-image:none}
 .fold .fico{background:transparent;border-color:var(--line-strong);color:var(--muted)}
 .fold.hint .fico,.fold.alt .fico{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-line)}
 .gallery a,.figbox img{border-radius:var(--r-sm);background:#fff}
-.kicker,.stat span,.pcard .row1,.filters .lbl,.pmeta span,.recentbar .lbl,.mkick,.crumbs,.badge,.chip,.cchip,.qmarks,.gallery span,.figcap,.opt .mark,.tag-ans,.chcard .cnt,.qrow .sid,.qrow .mt,.slabel,.plabel{font-size:12px;letter-spacing:.01em;text-transform:none;color:var(--muted)}
+.kicker,.stat span,.pcard .row1,.filters .lbl,.pmeta span,.recentbar .lbl,.mkick,.crumbs,.badge,.chip,.cchip,.qmarks,.gallery span,.figcap,.opt .mark,.chcard .cnt,.qrow .sid,.qrow .mt,.slabel,.plabel{font-size:12px;letter-spacing:.01em;text-transform:none;color:var(--muted)}
 .chip,.cchip{color:var(--accent)}
 .badge.ok,.tag-ans{color:var(--ok)} .badge.wait{color:var(--warn)}
 .stem{font-size:16px}
@@ -413,18 +493,20 @@ body{background-image:none}
 
 const header = (sub, pre = "", subEn = "") => `<div class="topbar"><div class="wrap">
   <a class="brand" href="${pre}index.html"><i>μ</i>uecmath<small${subEn ? ` data-zh="${esc(sub)}" data-en="${esc(subEn)}"` : ""}>${esc(sub)}</small></a>
-  <div style="display:flex;align-items:center;gap:18px">
-    <nav class="nav"><a href="${pre}index.html" data-zh="题库" data-en="Papers">题库</a><a href="${pre}chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="${pre}chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="${pre}about.html" data-zh="说明" data-en="About">说明</a></nav>
+  <div class="navwrap">
+    <nav class="nav"><a href="${pre}index.html" data-zh="题库" data-en="Papers">题库</a><a href="${pre}chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="${pre}drill.html" data-zh="组卷" data-en="Drill">组卷</a><a href="${pre}chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="${pre}mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="${pre}about.html" data-zh="说明" data-en="About">说明</a></nav>
+    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)"><span>⌘K</span></button>
     <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
   </div>
 </div></div>`;
 
 const LANGJS = `<script>
-const setLang=(l)=>{document.body.dataset.lang=l;document.documentElement.lang=l==="zh"?"zh-CN":"en";
-document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===l)));
-document.querySelectorAll("[data-zh][data-en]").forEach(el=>{el.textContent=el.dataset.zh?el.dataset[l]:el.dataset[l];});};
-document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);localStorage.setItem("uecmath-lang",b.dataset.setLang);}));
-const ql=new URLSearchParams(location.search).get("lang");const saved=localStorage.getItem("uecmath-lang");setLang(ql||saved||"en");
+const setLang=(l)=>{const lang=l==="zh"?"zh":"en";document.body.dataset.lang=lang;document.documentElement.lang=lang==="zh"?"zh-CN":"en";
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===lang)));
+document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
+const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=1";s.defer=true;document.head.appendChild(s);})();
 </script>`;
 
 /* ---------- 首页 ---------- */
@@ -455,8 +537,11 @@ const card = (p) => `
 
 const FONTLINK = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">`;
 
+const TOTAL_Q = [...qmap.values()].reduce((s, d) => s + d.questions.length, 0);
+const TOTAL_SCHOOLS = new Set(papers.map((p) => p.school)).size;
+
 const indexHtml = `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>uecmath · UEC Advanced Maths by topic</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
@@ -475,7 +560,7 @@ ${header("题库", "", "Papers")}
       <a class="btn-primary" href="chapters/index.html"><span data-zh="按章节刷题" data-en="Start practising">按章节刷题</span><span aria-hidden="true">→</span></a>
       <a class="cta-alt" href="#papers" data-zh="或直接做整卷 ↓" data-en="or sit a whole paper ↓">或直接做整卷 ↓</a>
     </div>
-    <p class="statsline" data-zh="35 章 · 1401 题 · 48 份整卷 · 19 所学校" data-en="35 chapters · 1401 questions · 48 papers · 19 schools">35 章 · 1401 题 · 48 份整卷 · 19 所学校</p>
+    <p class="statsline" data-zh="${CHAPTERS.length} 章 · ${TOTAL_Q} 题 · ${papers.length} 份整卷 · ${TOTAL_SCHOOLS} 所学校" data-en="${CHAPTERS.length} chapters · ${TOTAL_Q} questions · ${papers.length} papers · ${TOTAL_SCHOOLS} schools">${CHAPTERS.length} 章 · ${TOTAL_Q} 题 · ${papers.length} 份整卷 · ${TOTAL_SCHOOLS} 所学校</p>
     <div class="howto">
       <span><b>1</b><span data-zh="挑一章" data-en="Pick a chapter">挑一章</span></span>
       <span><b>2</b><span data-zh="先自己想，卡住点提示" data-en="Try it, then the hint">先自己想，卡住点提示</span></span>
@@ -498,7 +583,7 @@ ${header("题库", "", "Papers")}
     <summary class="modehead">
       <span class="kicker" data-zh="历年试卷 · 折叠" data-en="Past papers · collapsed">历年试卷 · 折叠</span>
       <h2 class="mh" data-zh="整卷，从第一题做到最后一题" data-en="A whole paper, start to finish">整卷，从第一题做到最后一题</h2>
-      <span class="pfhint" data-zh="48 份 · 点开选年份与卷别" data-en="48 papers · open to filter">48 份 · 点开选年份与卷别</span>
+      <span class="pfhint" data-zh="${papers.length} 份 · 点开选年份与卷别" data-en="${papers.length} papers · open to filter">${papers.length} 份 · 点开选年份与卷别</span>
     </summary>
     <div class="filters">
       <div class="grp"><span class="lbl" data-zh="年份" data-en="Year">年份</span>
@@ -512,11 +597,9 @@ ${header("题库", "", "Papers")}
         <button class="fbtn" data-filter="level" data-value="II" aria-pressed="false" data-zh="卷 II" data-en="Paper II">卷 II</button>
       </div>
     </div>
-  </div>
-
-  <div class="wrap"><div class="plist">${papers.map(card).join("")}</div>
-    <div class="note" data-zh="已录入 ${papers.filter((p) => qCount(p) > 0).length} 份卷、共 ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} 题${papers.filter((p) => !qCount(p)).length ? `；另有 ${papers.filter((p) => !qCount(p)).length} 份暂放扫描件` : ""}。题目逐字重排并对照原卷核对，附提示、另解与参考解。"
-      data-en="${papers.filter((p) => qCount(p) > 0).length} of ${papers.length} papers catalogued, ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} questions in total${papers.filter((p) => !qCount(p)).length ? `; the rest have scans only` : ""}. Every question is re-typeset and checked against the scan, with hints, alt solutions and worked answers.">已录入 ${papers.filter((p) => qCount(p) > 0).length} 份卷、共 ${[...qmap.values()].reduce((s, d) => s + d.questions.length, 0)} 题。题目逐字重排并对照原卷核对，附提示、另解与参考解。</div>
+    <div class="plist">${papers.map(card).join("")}</div>
+    <div class="note" data-zh="已录入 ${papers.filter((p) => qCount(p) > 0).length} 份卷、共 ${TOTAL_Q} 题${papers.filter((p) => !qCount(p)).length ? `；另有 ${papers.filter((p) => !qCount(p)).length} 份暂放扫描件` : ""}。题目逐字重排并对照原卷核对，附提示、另解与参考解。"
+      data-en="${papers.filter((p) => qCount(p) > 0).length} of ${papers.length} papers catalogued, ${TOTAL_Q} questions in total${papers.filter((p) => !qCount(p)).length ? `; the rest have scans only` : ""}. Every question is re-typeset and checked against the scan, with hints, alt solutions and worked answers.">已录入 ${papers.filter((p) => qCount(p) > 0).length} 份卷、共 ${TOTAL_Q} 题。题目逐字重排并对照原卷核对，附提示、另解与参考解。</div>
     </details>
   </div>
 </main>
@@ -601,17 +684,29 @@ const qcard = (q, p) => {
     : q.status === "checked"
     ? `<span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>`
     : `<span class="badge wait" data-zh="待核对" data-en="Needs review">待核对</span>`;
+  const qAnchor = `${q.section ? `q${q.section}-` : "q"}${q.no}`;
+  const d = diffOf(q, p.slug, qAnchor);
+  const mkKey = `p:${p.slug}:${qAnchor}`;
+  const stemPlain = String(q.zh || q.en || "").replace(/\$+/g, "").slice(0, 120);
+  const pageHref = p.pagesFiles && p.pagesFiles[q.page - 1] ? `../${p.pagesFiles[q.page - 1]}` : "";
   return `
-      <article class="qcard" id="${q.section ? `q${q.section}-` : "q"}${q.no}">
+      <article class="qcard" id="${qAnchor}">
         <header class="qhead">
-          <span class="qno">${q.label ?? q.no}</span>
-          ${biSpan("chip", q.topicZh, q.topicEn)}
-          ${q.ch ? chChip(q.ch, `第 ${q.ch} 章`) : ""}
-          ${(() => { const d = diffOf(q, p.slug, `${q.section ? `q${q.section}-` : "q"}${q.no}`); return `<span class="badge diff" data-zh="${d.zh}" data-en="${d.en}">${d.zh}</span>`; })()}
-          ${q.marks ? `<span class="qmarks">${q.marks}</span>` : ""}
-          <div class="right">
-            ${badge}
-            <a href="../${p.pagesFiles[q.page - 1]}" target="_blank" rel="noopener" class="badge" data-zh="原页 p.${q.page}" data-en="page ${q.page}">原页 p.${q.page}</a>
+          <div class="qhead-top">
+            <div style="display:flex;align-items:baseline;gap:8px">
+              <span class="qno">${q.label ?? q.no}</span>
+              ${q.marks ? `<span class="qmarks-inline">${esc(q.marks)}</span>` : ""}
+            </div>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="${esc(mkKey)}" data-mk-label="${esc(q.label ?? q.no)}" data-mk-ch="${q.ch ? `CH ${String(q.ch).padStart(2, "0")}` : ""}" data-mk-src="${esc(p.year + " " + p.school)}" data-mk-lv="L${d.level}" data-mk-url="papers/${p.slug}.html#${qAnchor}" data-mk-stem="${esc(stemPlain)}" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              ${pageHref ? `<a href="${pageHref}" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.${q.page} ↗" data-en="p.${q.page} ↗">原页 p.${q.page} ↗</a>` : ""}
+            </div>
+          </div>
+          <div class="qcolophon">
+            ${biSpan("col-topic", q.topicZh, q.topicEn)}
+            ${q.ch ? `<span>·</span><a href="../chapters/${CH.get(q.ch)?.id || String(q.ch).padStart(2, "0")}.html">CH ${String(q.ch).padStart(2, "0")}</a>` : ""}
+            <span>·</span><span class="dlv-tag" data-lv="${d.level}" data-zh="${d.zh}" data-en="${d.en}">${d.zh}</span>
+            <span>·</span>${badge}
           </div>
         </header>
         <div class="qbody">
@@ -670,7 +765,7 @@ const withSections = (qs, p) => {
     if (key !== cur) {
       cur = key;
       const s = SECTIONS[key] || { zh: key, en: key };
-      out += `<h2 class="sech" data-zh="${s.zh}" data-en="${s.en}">${s.zh}</h2>`;
+      out += `<h2 class="sech" data-zh="${esc(s.zh)}" data-en="${esc(s.en)}">${esc(s.zh)}</h2>`;
     }
     out += qcard(q, p);
   }
@@ -682,7 +777,7 @@ const paperHtml = (p) => {
   const gallery = p.pagesFiles.map((f, i) => `
       <a href="../${f}" target="_blank" rel="noopener"><img src="../${f}" alt="第 ${i + 1} 页" loading="lazy"><span>p.${i + 1}</span></a>`).join("");
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
@@ -715,9 +810,11 @@ ${header(p.school, "../", p.schoolEn || p.school)}
     document.querySelectorAll("details.fold").forEach((d) => (d.open = true));
   window.addEventListener("load", () => {
     const h = location.hash;
-    if (!h) return;
-    const t = document.querySelector(h);
-    if (t) setTimeout(() => t.scrollIntoView(), 350);
+    if (!h || h.length < 2) return;
+    let id = h.slice(1);
+    try { id = decodeURIComponent(id); } catch {}
+    const t = document.getElementById(id);
+    if (t) setTimeout(() => t.scrollIntoView({ block: "center" }), 350);
   });
 </script>
 ${LANGJS}
@@ -726,7 +823,7 @@ ${LANGJS}
 
 /* ---------- 说明页 ---------- */
 const aboutHtml = `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
@@ -831,7 +928,14 @@ const noteIndexHtml = (no, f) => {
 /* 章页的笔记区：以页缩图为主体，题号缩成缩图下方的小字按钮 */
 const notePagesHtml = (no, f, o) => {
   const pre = `../notes/ch${String(no).padStart(2, "0")}`;
+  const cid = String(no).padStart(2, "0");
   const pmap = new Map(((o && o.pages) || []).map((p) => [p.page, p.anchors]));
+  const typedMap = new Map();
+  for (const t of noteTypedOf(no)) {
+    const k = `${t.date}|${t.page}`;
+    if (!typedMap.has(k)) typedMap.set(k, []);
+    typedMap.get(k).push(t);
+  }
   return `<div class="notegrid">${f.pages.map((pg) => {
     const m = /-p(\d+)\.webp$/.exec(pg);
     const pn = m ? Number(m[1]) : 0;
@@ -841,7 +945,10 @@ const notePagesHtml = (no, f, o) => {
       const isPage = a.y == null || (o && o.collage);
       return `<button class="nq${isPage ? " pageonly" : ""}" data-full="${pre}/${pg}" data-cap="${esc(f.date)} · ${esc(a.no)}"${isPage ? "" : ` data-y="${a.y}" data-y2="${y2of(list, k)}"`} title="${isPage ? "该题在此页（不裁图）" : "看该题"}">${esc(label)}</button>`;
     }).join("");
-    return `<figure class="npg"><button class="nthumb" data-full="${pre}/${pg}" data-cap="${esc(f.date)} · ${pn}/${f.pages.length}"><img loading="lazy" src="${pre}/${pg}" alt="${esc(f.date)} p${pn}"></button><figcaption class="npgb"><span class="npgn">p${pn}</span><span class="nqs">${chips}</span></figcaption></figure>`;
+    const qJumps = (typedMap.get(`${f.date}|${pn}`) || []).map((t) =>
+      `<a class="npg-qjump" href="practice-${cid}.html#nq-${esc(t.date)}-p${t.page}-${esc(t.no)}" title="跳到对应考题 / Jump to question">→ ${esc(t.no)}</a>`
+    ).join("");
+    return `<figure class="npg" id="note-${esc(f.date)}-p${pn}"><button class="nthumb" data-full="${pre}/${pg}" data-cap="${esc(f.date)} · ${pn}/${f.pages.length}"><img loading="lazy" src="${pre}/${pg}" alt="${esc(f.date)} p${pn}"></button><figcaption class="npgb"><span class="npgn">p${pn}</span><span class="nqs">${chips}${qJumps ? `<span class="npg-jumps">${qJumps}</span>` : ""}</span></figcaption></figure>`;
   }).join("")}</div>`;
 };
 
@@ -976,7 +1083,7 @@ const CH_CSS = `
 const chHead = (sub, subEn, pre) => header(sub, pre, subEn);
 
 const chaptersIndexHtml = () => `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chapters · uecmath</title>
 ${FONTLINK}
 <style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
@@ -1041,7 +1148,7 @@ const mixCropHtml = () => {
 
 /* 综合复习页：三份跨章综合卷的笔记，独立成页（页图 notes/mix/） */
 const mixedHtml = () => `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mixed revision · uecmath</title>
 ${FONTLINK}
 <style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
@@ -1068,7 +1175,7 @@ ${chHead("综合复习", "Mixed revision", "../")}
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
 <div class="nmark" id="nmark"></div>
-<script src="../assets/notes.js?v=11" defer></script>
+<script src="../assets/notes.js?v=12" defer></script>
 ${LANGJS}
 </body></html>`;
 
@@ -1087,7 +1194,7 @@ const notesIndexHtml = () => {
     return `<a class="chcard" href="${c.id}.html#notes"><span class="no">CH ${String(c.no).padStart(2, "0")}</span><h3>${esc(c.zh)}</h3><div class="en">${esc(c.en)}</div><div class="cnt">${list.length} <span data-zh="份" data-en="${list.length > 1 ? "sets" : "set"}">份</span> · ${pages} <span data-zh="页" data-en="${pages > 1 ? "pages" : "page"}">页</span> →</div><div class="nds">${ds}</div></a>`;
   }).join("");
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Notes · uecmath</title>
 ${FONTLINK}
 <style>${CSS}${CH_CSS}${THEME_CSS}
@@ -1114,7 +1221,7 @@ ${LANGJS}
 };
 
 /* 笔记题（已排版）：题目在上，解区依次是 原稿图 / hint / 参考解 */
-const nqCard = (q) => {
+const nqCard = (q, chId = "") => {
   const sol = (q.sol || []).map((s) => `
             <div class="srow">
               ${s.label ? biSpan("slabel", s.label, s.labelEn || "") : ""}
@@ -1137,12 +1244,24 @@ const nqCard = (q) => {
   const opts = (q.opts || []).length ? `<ol class="opts">${q.opts.map((o, i) => `
             <li class="opt${i === ansIdx ? " is-answer" : ""}"><span class="mark">${"ABCDE"[i] || i + 1}</span><span class="opt-body">${typeof o === "string" ? renderText(o) : biText(o.zh, o.en)}</span>${i === ansIdx ? '<span class="tag-ans" data-zh="答案" data-en="Key">答案</span>' : ""}</li>`).join("")}
           </ol>` : "";
-  return `<article class="qcard nqtyped">
+  const nqAnchor = `nq-${esc(q.date)}-p${q.page}-${esc(q.no)}`;
+  const cid = chId || String(q.ch || "").padStart(2, "0");
+  const mkKey = `n:${cid}:${q.date}:${q.page}:${q.no}`;
+  const stemPlain = String(q.zh || q.en || "").replace(/\$+/g, "").slice(0, 120);
+  return `<article class="qcard nqtyped" id="${nqAnchor}">
         <header class="qhead">
-          <span class="qno">${esc(q.no)}</span>
-          ${q.topicZh ? biSpan("chip", q.topicZh, q.topicEn || "") : ""}
-          <span class="badge" data-zh="笔记 · ${esc(q.date)} p.${q.page}" data-en="Notes · ${esc(q.date)} p.${q.page}">笔记 · ${esc(q.date)} p.${q.page}</span>
-          <div class="right"></div>
+          <div class="qhead-top">
+            <span class="qno">${esc(q.no)}</span>
+            <div class="right">
+              <button type="button" class="mkbtn" data-mk-key="${esc(mkKey)}" data-mk-label="${esc(q.no)}" data-mk-ch="${cid ? `CH ${cid}` : ""}" data-mk-src="笔记 ${esc(q.date)} p.${q.page}" data-mk-lv="" data-mk-url="chapters/practice-${cid}.html#${nqAnchor}" data-mk-stem="${esc(stemPlain)}" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
+              ${cid ? `<a class="qlink-pg" href="${cid}.html#note-${esc(q.date)}-p${q.page}" data-zh="笔记 p.${q.page} ↗" data-en="Notes p.${q.page} ↗">笔记 p.${q.page} ↗</a>` : ""}
+            </div>
+          </div>
+          <div class="qcolophon">
+            <span data-zh="手写笔记" data-en="Handwritten Notes">手写笔记</span>
+            <span>·</span><span>${esc(q.date)} · p.${q.page}</span>
+            ${q.topicZh ? `<span>·</span>${biSpan("col-topic", q.topicZh, q.topicEn || "")}` : ""}
+          </div>
         </header>
         <div class="qbody">
           <p class="stem" data-lang="en">${renderText(q.en)}</p>
@@ -1150,7 +1269,7 @@ const nqCard = (q) => {
           ${opts}
           ${q.nq ? `<details class="fold nqimg">
             <summary><span class="fico">▣</span><span class="ftitle" data-zh="老师原稿 · 展开看整段演算" data-en="Teacher's scan · the whole stretch">老师原稿 · 展开看整段演算</span><span class="fchev"></span></summary>
-            <div class="fold-body figbox"><img src="../${q.nq}" alt="${esc(q.date)} p${q.page} 原稿" loading="eager" decoding="async"></div>
+            <div class="fold-body figbox"><button type="button" class="nthumb" data-full="../${q.nq}" data-cap="${esc(q.date)} p.${q.page}"><img src="../${q.nq}" alt="${esc(q.date)} p${q.page} 原稿" loading="eager" decoding="async"></button><span class="zoomhint" data-zh="点图放大 · 滚轮或双指缩放" data-en="Click the scan to zoom">点图放大 · 滚轮或双指缩放</span></div>
           </details>` : ""}
           ${q.hint ? `<details class="fold hint">
             <summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint · open only if stuck">提示 · 卡住了再看</span><span class="fchev"></span></summary>
@@ -1183,7 +1302,7 @@ const noteQHtml = (c) => {
     <h2 class="chsec"><b>NOTES</b><span data-zh="笔记题" data-en="From the notes">笔记题</span>
       <span style="font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);margin-left:auto">${typed.length + list.length} <span data-zh="道" data-en="items">道</span>${typed.length ? ` · ${typed.length} <span data-zh="已排版" data-en="typeset">已排版</span>` : ""}</span></h2>
     <div class="note" data-zh="老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。" data-en="Questions your teacher worked through in class. Typeset ones come first: open Teacher's scan for the handwriting. The rest are still the original crops.">老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。</div>
-    ${typed.map((t) => nqCard(t)).join("")}
+    ${typed.map((t) => nqCard(t, c.id)).join("")}
     ${list.length ? `<div class="nqgrid">${list.map((it) => {
       const src = `../notes/q/ch${String(it.ch || c.no).padStart(2, "0")}`;
       const tag = it.ch && String(it.ch) !== String(c.no)
@@ -1237,7 +1356,7 @@ const chapterHtml = (c) => {
   </section>` : "";
 
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CH ${c.no} ${esc(c.en)} · uecmath</title>
 ${FONTLINK}
 <style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
@@ -1269,7 +1388,7 @@ ${chHead(c.zh, c.en, "../")}
 <script>
 document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
 </script>
-<script src="../assets/notes.js?v=11" defer></script>
+<script src="../assets/notes.js?v=12" defer></script>
 ${LANGJS}
 </body></html>`;
 };
@@ -1328,7 +1447,7 @@ const TP_CSS = `
 .tpqmeta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .tpdone{cursor:pointer;background:none;font:inherit}
 .tpdone.on{border-color:var(--ink);color:var(--ink);background:var(--hi)}
-.tpcard{background:var(--card);border:1px solid var(--border);border-radius:4px;padding:22px 22px 18px;box-shadow:3px 3px 0 var(--border)}
+.tpcard{background:var(--card);border:1px solid var(--border);border-radius:var(--r-md,10px);padding:22px 22px 18px;box-shadow:none}
 .tpstem{font-size:15px;line-height:1.95;color:var(--ink);margin:0 0 12px}
 .tpopts{list-style:none;padding:0;margin:14px 0 0}
 .tpo{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--border);border-radius:3px;margin-bottom:6px;font-size:14px;line-height:1.8}
@@ -1346,12 +1465,22 @@ const TP_CSS = `
 .tpbtns .btn:disabled,.tpnav .btn:disabled{opacity:.38;cursor:default}
 .tpnav{display:flex;justify-content:space-between;margin-top:20px;gap:10px}
 .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.tpblock{margin:0 0 34px;scroll-margin-top:14px}
+.tpblock{margin:0 0 34px;scroll-margin-top:74px}
 .tpblock+.tpblock{border-top:1px solid var(--border);padding-top:26px}
 .tpsechd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--ink);font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink)}
 .tpsechd b{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:500}
 .tpsechd i{font-family:var(--mono);font-size:11px;font-style:normal;color:var(--faint);margin-left:auto}
-.tpqcard{scroll-margin-top:14px}
+.tpqcard{scroll-margin-top:74px}
+.nlb{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;overflow:hidden;background:#000;display:none;z-index:90;align-items:center;justify-content:center;padding:0;box-sizing:border-box;touch-action:none}
+.nlb.on{display:flex}
+.nlb img{max-width:100%;max-height:100%;background:#fff;display:block;transform-origin:0 0;touch-action:none;user-select:none;-webkit-user-drag:none}
+.nlb .nbar{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:12px;align-items:center;color:#ddd;font-family:var(--mono);font-size:12px;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:5px 12px;opacity:.35;transition:opacity .2s}
+.nlb:hover .nbar,.nlb:active .nbar{opacity:1}
+.nlb button{background:none;border:0;color:#e8e6e0;border-radius:999px;padding:3px 9px;cursor:pointer;font-family:var(--mono);font-size:12px}
+.nlb button:hover{background:rgba(255,255,255,.16)}
+.nthumb{padding:0;border:0;background:none;display:block;width:100%;line-height:0;cursor:zoom-in}
+.nthumb img{width:100%;height:auto;display:block}
+.zoomhint{display:block;margin-top:7px;text-align:right;font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.02em}
 .tpqcard+.tpqcard{margin-top:18px}
 .tpqsrc{display:block;font-family:var(--mono);font-size:11px;font-style:normal;color:var(--faint);margin-top:5px}
 .tpo.ans{border-color:var(--ink);background:var(--hi)}
@@ -1380,7 +1509,7 @@ const practiceHtml = (c) => {
   });
   const data = JSON.stringify(chData.get(c.no)).replace(/</g, "\\u003c");
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css"><style>${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}</style></head>
@@ -1390,9 +1519,17 @@ ${header(c.zh, "../", c.en)}
   <div class="tpwrap">
     <div class="tpheadbar"><a class="tpback" href="index.html" data-zh="← 章节总览" data-en="← All chapters">← 章节总览</a><span class="tpcnt"></span></div>
     <div class="tpmain">
-      <div id="tpch" style="margin-bottom:18px">
+      <div id="tpch" style="margin-bottom:14px">
         <span class="kicker">CH ${String(c.no).padStart(2, "0")} · ${c.sections.length} <span data-zh="小节" data-en="sections">小节</span> · ${chData.get(c.no).length} <span data-zh="题" data-en="questions">题</span></span>
         <h1><span data-lang="zh">${esc(c.zh)}</span><span data-lang="en">${esc(c.en)}</span></h1>
+      </div>
+      <div class="tpfilters" id="tpFilters">
+        <button type="button" class="fbtn" data-tf="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
+        <button type="button" class="fbtn" data-tf="12" aria-pressed="false">L1–L2</button>
+        <button type="button" class="fbtn" data-tf="3" aria-pressed="false">L3</button>
+        <button type="button" class="fbtn" data-tf="45" aria-pressed="false">L4–L5</button>
+        <button type="button" class="fbtn" data-tf="todo" aria-pressed="false" data-zh="未完成" data-en="To do">未完成</button>
+        <button type="button" class="tpreset" id="tpReset" data-zh="重置本章进度" data-en="Reset chapter">重置本章进度</button>
       </div>
       <div id="tpmain"></div>
       ${notePageCount(c.no) ? `<div class="tpnb">
@@ -1407,16 +1544,86 @@ ${header(c.zh, "../", c.en)}
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
 <script id="q-data" type="application/json">${data}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js"></script>
+<script src="../assets/topical.js?v=3"></script>
+<div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
+<script src="../assets/notes.js?v=12" defer></script>
 ${LANGJS}
 </body></html>`;
 };
+
+const mistakesHtml = `<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mistakes · uecmath</title>
+${FONTLINK}
+<style>${CSS}${THEME_CSS}</style></head>
+<body data-lang="en">
+${header("错题本", "", "Mistakes")}
+<main><div class="wrap" style="padding-top:26px;padding-bottom:60px">
+  <div class="phead">
+    <span class="kicker" data-zh="本地错题本 · 不上传云端" data-en="Local Mistake Book · Browser Only">本地错题本 · 不上传云端</span>
+    <h1 data-zh="错题本" data-en="Mistake Book">错题本</h1>
+    <div class="m" data-zh="你在试卷页、按章练习或笔记题中标记的「错题本」都会集中在这里，方便考前按章回刷。" data-en="Questions you bookmarked across papers, chapter practice, and handwritten notes are collected here for focused review.">你在试卷页、按章练习或笔记题中标记的「错题本」都会集中在这里，方便考前按章回刷。</div>
+    <div class="pmeta">
+      <div><b id="mkCount">0</b><span data-zh="道待复习" data-en="saved">道待复习</span></div>
+      <button type="button" class="tpreset" id="mkClearBtn" data-zh="清空错题本" data-en="Clear all">清空错题本</button>
+    </div>
+  </div>
+  <div id="mkList"></div>
+</div></main>
+<footer><div class="wrap" data-zh="错题记录保存在本机浏览器 localStorage，清除浏览器数据会重置。" data-en="Saved locally in your browser's localStorage.">错题记录保存在本机浏览器 localStorage，清除浏览器数据会重置。</div></footer>
+${LANGJS}
+<script>
+window.addEventListener("DOMContentLoaded",()=>{
+  const listEl=document.getElementById("mkList"),cntEl=document.getElementById("mkCount"),clrBtn=document.getElementById("mkClearBtn");
+  const render=()=>{
+    const items=(window.uecMistakes?window.uecMistakes.all():[]);
+    cntEl.textContent=String(items.length);
+    if(!items.length){
+      listEl.innerHTML='<div class="note" data-zh="还没有加入错题本的题目。在任意题目右上角点「错题本」即可收藏。" data-en="No saved mistakes yet. Click Mistake on any question card to add it here.">还没有加入错题本的题目。在任意题目右上角点「错题本」即可收藏。</div>';
+      return;
+    }
+    listEl.innerHTML=items.map(it=>\`<article class="mkcard">
+      <div class="mkcard-main">
+        <div class="mkcard-meta">\${[it.ch,it.label,it.src,it.lv].filter(Boolean).join(" · ")}</div>
+        <div class="mkcard-stem">\${(it.stem||"").replace(/</g,"&lt;")}</div>
+      </div>
+      <div class="mkcard-act">
+        <a class="btn" href="\${it.url||"#"}" data-zh="回原题 →" data-en="Open →">回原题 →</a>
+        <button type="button" class="mkbtn on" data-rm="\${it.key}" data-zh="移除" data-en="Remove">移除</button>
+      </div>
+    </article>\`).join("");
+  };
+  let started=false;
+  const start=()=>{
+    if(started)return;started=true;
+    listEl.addEventListener("click",(e)=>{
+      const b=e.target.closest("[data-rm]");if(!b)return;
+      window.uecMistakes.remove(b.dataset.rm);render();
+    });
+    clrBtn.addEventListener("click",()=>{
+      const go=()=>{window.uecMistakes.clear();render();};
+      if(window.uecConfirm)window.uecConfirm({zhTitle:"清空错题本？",enTitle:"Clear Mistake Book?",zhBody:"将移除所有已收藏的错题记录，此操作不可撤销。",enBody:"All saved mistakes will be removed.",zhOk:"确认清空",enOk:"Clear",danger:true,onOk:go});
+      else go();
+    });
+    render();
+  };
+  /* ux.js 由 LANGJS 动态异步插入（defer 对动态脚本无效），常晚于 DOMContentLoaded：
+     等 window.uecMistakes 就绪再渲染，否则 saved 会读成 0 */
+  if(window.uecMistakes){start();}
+  else{
+    document.addEventListener("uec:ux-ready",start,{once:true});
+    let n=0;const tick=setInterval(()=>{if(window.uecMistakes){clearInterval(tick);start();}else if(++n>=120){clearInterval(tick);start();}},40);
+  }
+});
+</script>
+</body></html>`;
 
 /* ---------- 输出 ---------- */
 mkdirSync(join(ROOT, "papers"), { recursive: true });
 mkdirSync(join(ROOT, "chapters"), { recursive: true });
 writeFileSync(join(ROOT, "index.html"), indexHtml, "utf8");
 writeFileSync(join(ROOT, "about.html"), aboutHtml, "utf8");
+writeFileSync(join(ROOT, "mistakes.html"), mistakesHtml, "utf8");
 writeFileSync(join(ROOT, "chapters", "index.html"), chaptersIndexHtml(), "utf8");
 if (MIXED.length) writeFileSync(join(ROOT, "chapters", "mixed.html"), mixedHtml(), "utf8");
 if (Object.keys(NOTES).length) writeFileSync(join(ROOT, "chapters", "notes.html"), notesIndexHtml(), "utf8");
@@ -1433,6 +1640,25 @@ for (const [slug, d] of qmap) {
   }
 }
 writeFileSync(join(ROOT, "data", "review.csv"), "\ufeff" + rows.map((r) => r.map((c) => `"${String(c).replace(/"/g, '""')}"`).join(",")).join("\n"), "utf8");
+
+/* 全局 ⌘K 搜索索引 */
+const searchIdx = [
+  ...CHAPTERS.map((c) => ({ k: "ch", t: `CH ${String(c.no).padStart(2, "0")} ${c.zh}`, s: `${c.en} · ${(chData.get(c.no) || []).length} 题`, u: `chapters/practice-${c.id}.html` })),
+  ...papers.map((p) => ({ k: "p", t: `${p.year} ${p.school}`, s: `${p.schoolEn || ""} · ${p.paper} · ${p.pages}p`, u: `papers/${p.slug}.html` })),
+];
+for (const c of CHAPTERS) {
+  for (const t of noteTypedOf(c.no)) {
+    searchIdx.push({ k: "note", t: `${t.no} · ${t.topicZh || c.zh}`, s: `CH ${c.id} · ${t.date} p.${t.page}`, u: `chapters/practice-${c.id}.html#nq-${t.date}-p${t.page}-${t.no}` });
+  }
+}
+for (const [slug, d] of qmap) {
+  const p = papers.find((x) => x.slug === slug);
+  for (const q of d.questions) {
+    const qAnchor = `${q.section ? `q${q.section}-` : "q"}${q.no}`;
+    searchIdx.push({ k: "q", t: `${p ? p.year + " " + p.school : slug} · ${q.label || q.no} · ${q.topicZh || ""}`, s: `p.${q.page} · ${String(q.zh || q.en || "").replace(/\$+/g, "").slice(0, 60)}`, u: `papers/${slug}.html#${qAnchor}` });
+  }
+}
+writeFileSync(join(ROOT, "assets", "search-index.json"), JSON.stringify(searchIdx), "utf8");
 
 /* 只渲染某一组题的预览页：ONLY=p2a,p2b node build.mjs → _preview.html */
 if (process.env.ONLY) {
@@ -1467,6 +1693,24 @@ if (process.env.ONLY) {
   scan(join(ROOT, "chapters"));
   scan(join(ROOT, "papers"));
   if (bad.length) console.warn(`!! 双语属性含标签 ${bad.length} 处\n  ` + bad.slice(0, 5).join("\n  "));
+}
+
+/* 站点图标：内联 SVG data URI。有 <link rel="icon"> 后浏览器不再自动请求 /favicon.ico，
+   避免 headless 检查脚本把 favicon 404 记成 FAIL；子目录页也无需相对路径。 */
+const FAVICON = `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E">`;
+{
+  let n = 0;
+  for (const dir of [ROOT, join(ROOT, "chapters"), join(ROOT, "papers")]) {
+    if (!existsSync(dir)) continue;
+    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_"))) {
+      const p = join(dir, f);
+      const h = readFileSync(p, "utf8");
+      if (/rel=["']icon["']/.test(h) || !h.includes("</head>")) continue;
+      writeFileSync(p, h.replace("</head>", FAVICON + "</head>"), "utf8");
+      n++;
+    }
+  }
+  console.log(`favicon: ${n} pages`);
 }
 
 console.log(`built: index.html, about.html, ${papers.length} paper pages, ${CHAPTERS.length} chapter pages, ${rows.length - 1} questions`);

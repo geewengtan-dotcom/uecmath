@@ -1,7 +1,12 @@
 (function () {
-  var th = [].slice.call(document.querySelectorAll(".nthumb"));
+  var th = [];
+  function scan() {
+    th = [].slice.call(document.querySelectorAll(".nthumb[data-full]"));
+    return th;
+  }
+  scan();
   var lb = document.getElementById("nlb");
-  if (!lb || !th.length) return;
+  if (!lb) return;
   var im = lb.querySelector("img"),
     cap = lb.querySelector(".ncap"),
     mk = document.getElementById("nmark"),
@@ -107,6 +112,8 @@
     if (mk) mk.style.display = "none";
   }
   function show(k) {
+    scan();
+    if (!th.length) return;
     i = (k + th.length) % th.length;
     var u = th[i].dataset.full;
     if (USE_HD) {
@@ -176,10 +183,22 @@
     };
     probe.src = USE_HD ? hdOf(full) : full;
   }
-  th.forEach(function (b, k) {
-    b.addEventListener("click", function () {
+  /* 缩略图点击：走事件委托，章练习页的题卡是分批插进来的，绑定时机不固定 */
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".nthumb[data-full]");
+    if (!b) return;
+    e.preventDefault();
+    scan();
+    var k = th.indexOf(b);
+    if (k >= 0) {
       show(k);
-    });
+      return;
+    }
+    im.onerror = null;
+    im.src = b.dataset.full;
+    cap.textContent = b.dataset.cap || "";
+    if (lbZoom) lbZoom.reset();
+    lb.classList.add("on");
   });
   [].slice.call(document.querySelectorAll(".nq")).forEach(function (b) {
     b.addEventListener("click", function () {
@@ -200,11 +219,12 @@
       mark(b.dataset.y);
     });
   });
-  lb.querySelector(".nprev").addEventListener("click", function (e) {
+  var nprev = lb.querySelector(".nprev"), nnext = lb.querySelector(".nnext");
+  if (nprev) nprev.addEventListener("click", function (e) {
     e.stopPropagation();
     show(i - 1);
   });
-  lb.querySelector(".nnext").addEventListener("click", function (e) {
+  if (nnext) nnext.addEventListener("click", function (e) {
     e.stopPropagation();
     show(i + 1);
   });
@@ -247,4 +267,16 @@
     } else if (e.key === "ArrowRight") show(i + 1);
     else if (e.key === "ArrowLeft") show(i - 1);
   });
+
+  function highlightNoteHash() {
+    var h = location.hash;
+    if (!h || h.indexOf("#note-") !== 0) return;
+    var el = document.getElementById(h.slice(1));
+    if (!el) return;
+    el.scrollIntoView({ behavior: "smooth", block: "center" });
+    el.classList.add("is-target");
+    setTimeout(function () { el.classList.remove("is-target"); }, 2200);
+  }
+  window.addEventListener("hashchange", highlightNoteHash);
+  setTimeout(highlightNoteHash, 250);
 })();

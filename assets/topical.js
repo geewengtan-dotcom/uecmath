@@ -6,6 +6,10 @@
   const BY_NO = new Map(META.map((c) => [c.no, c]));
   const CUR = BY_NO.get(CHNO) || META[0];
   const K = window.katex;
+  /* 统计：每调用一次 KaTeX 渲染就 +1（性能诊断用） */
+  let KTEX = 0;
+  const __rs = K.renderToString.bind(K);
+  K.renderToString = (s, o) => { KTEX++; return __rs(s, o); };
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
   /* 选项里用 @@ 表示「或 / or」的连接词，单独包一层，避免被当成普通文字显示 */
@@ -83,36 +87,67 @@
 
   function qCard(q, i) {
     const done = isDone(q);
-    return `<article class="tpqcard" id="q-${i}" data-i="${i}">
+    const mkKey = `p:${q.s}:${q.a}${q.pl ? ":" + q.pl : ""}`;
+    const mkOn = window.uecMistakes ? window.uecMistakes.has(mkKey) : false;
+    const lvMatch = String(q.bz || "").match(/L(\d)/);
+    const lvNum = lvMatch ? Number(lvMatch[1]) : 0;
+    const lvTag = lvNum ? `L${lvNum}` : "";
+    const stemPlain = String(q.zh || q.en || "").replace(/\$+/g, "").slice(0, 120);
+    return `<article class="tpqcard" id="q-${i}" data-i="${i}" data-lv="${lvNum}" data-done="${done ? "1" : "0"}">
       <div class="tpqhead">
-        <div class="tpqno"><span>${String(i + 1).padStart(2, "0")} / ${DATA.length}</span>
-          <b>${esc(q.lb)}${q.pl ? `<small>${esc(q.pl)}</small>` : ""}</b>
-          ${q.mk ? `<em>${esc(q.mk)}</em>` : ""}
-          <em class="tpqsrc">${esc(q.y)} · ${esc(q.sc)}${q.lv ? " " + esc(q.lv) : ""} · ${esc(q.pp || "")}</em>
+        <div class="qhead-top">
+          <div class="tpqno-inline">
+            <span class="qno-idx">${String(i + 1).padStart(2, "0")}/${DATA.length}</span>
+            <b>${esc(q.lb)}${q.pl ? `<small>${esc(q.pl)}</small>` : ""}</b>
+            ${q.mk ? `<em class="qmarks-inline">${esc(q.mk)}</em>` : ""}
+          </div>
+          <div class="tpqmeta">
+            <a class="qlink-pg" href="../papers/${q.s}.html#${q.a}" data-zh="原卷 p.${q.pg} ↗" data-en="p.${q.pg} ↗">原卷 p.${q.pg} ↗</a>
+            <button type="button" class="mkbtn${mkOn ? " on" : ""}" data-mk-key="${esc(mkKey)}" data-mk-label="${esc(q.lb)}" data-mk-ch="CH ${String(CHNO).padStart(2, "0")}" data-mk-src="${esc(q.y + " " + q.sc)}" data-mk-lv="${esc(lvTag)}" data-mk-url="chapters/practice-${CUR.id}.html#q-${i}" data-mk-stem="${esc(stemPlain)}" aria-pressed="${mkOn}" title="加入错题本 / Mistake book" data-zh="错题本" data-en="Mistake">错题本</button>
+            <button type="button" class="tpdone${done ? " on" : ""}" data-act="done" title="标记已做 / Mark done" aria-label="标记已做 / Mark done" aria-pressed="${done}"></button>
+          </div>
         </div>
-        <div class="tpqmeta">
-          ${q.iss ? '<span class="badge flag" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>' : ""}
-          <a class="badge" href="../papers/${q.s}.html#${q.a}" data-zh="原卷 p.${q.pg}" data-en="page ${q.pg}">原卷 p.${q.pg}</a>
-          <span class="badge" data-zh="${esc(q.tz)}" data-en="${esc(q.te)}">${esc(q.tz)}</span>
-          ${q.bz ? `<span class="badge diff" data-zh="${esc(q.bz)}" data-en="${esc(q.be)}">${esc(q.bz)}</span>` : ""}
-          <button type="button" class="badge tpdone${done ? " on" : ""}" data-act="done" title="标记已做 / Mark done" aria-label="标记已做 / Mark done" aria-pressed="${done}"></button>
+        <div class="qcolophon">
+          <span>${esc(q.y)} · ${esc(q.sc)}${q.lv ? " " + esc(q.lv) : ""}${q.pp ? " · " + esc(q.pp) : ""}</span>
+          <span>·</span>
+          <span data-zh="${esc(q.tz)}" data-en="${esc(q.te)}">${esc(q.tz)}</span>
+          ${q.bz ? `<span>·</span><span class="dlv-tag" data-lv="${lvNum}" data-zh="${esc(q.bz)}" data-en="${esc(q.be)}">${esc(q.bz)}</span>` : ""}
+          ${q.iss ? `<span>·</span><span class="col-warn" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>` : ""}
         </div>
       </div>
       <div class="tpcard">
         <p class="tpstem"><span data-lang="zh">${tex(q.zh || q.en)}</span><span data-lang="en">${tex(q.en)}</span></p>
-        ${q.iss ? `<details class="fold issue" data-k="issue"><summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span></summary><div class="fold-body">${bi(q.iss, q.issEn)}</div></details>` : ""}
+        ${q.iss ? `<details class="fold issue" data-k="issue" data-lazy="1"><summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span></summary><div class="fold-body"></div></details>` : ""}
         ${tableHtml(q.tbl)}
         ${partHtml(q)}
         ${q.op.length ? `<ol class="opts tpopts">${optHtml(q)}</ol>` : ""}
         ${q.fig ? `<figure class="tpfig"><img src="../assets/papers/${q.s}/${esc(q.fig.src)}" alt="${esc(q.fig.alt || "题图")}" loading="lazy">${q.fig.caption ? `<figcaption>${bi(q.fig.caption, q.fig.captionEn)}</figcaption>` : ""}</figure>` : ""}
         ${q.op.length ? `<div class="tpkeyrow"><button type="button" class="tplink" data-act="key" data-zh="对答案" data-en="Show key">对答案</button></div>` : ""}
-        ${q.hint ? `<details class="fold hint" data-k="hint"><summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint">提示 · 卡住了再看</span></summary><div class="fold-body">${bi(q.hint, q.hintEn)}</div></details>` : ""}
-        ${(q.sol.length || q.alt) ? `<details class="fold sol" data-k="sol"><summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span></summary><div class="fold-body">${solHtml(q)}</div></details>` : ""}
+        ${q.hint ? `<details class="fold hint" data-k="hint" data-lazy="1"><summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint">提示 · 卡住了再看</span></summary><div class="fold-body"></div></details>` : ""}
+        ${(q.sol.length || q.alt) ? `<details class="fold sol" data-k="sol" data-lazy="1"><summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span></summary><div class="fold-body"></div></details>` : ""}
       </div>
     </article>`;
   }
 
-  /* ---------- 正文：一页到底 ---------- */
+  /* ---------- 正文：一页到底（先出前几题，其余空闲时分批补） ---------- */
+  const FIRST_BATCH = 6;   // 首批同步渲染的题数（够铺满一屏）
+  const SLICE_MS = 12;     // 之后每片最多占主线程 12ms，再让出
+
+  function foldBody(kind, q) {
+    if (kind === "sol") return solHtml(q);
+    if (kind === "hint") return q.hint ? bi(q.hint, q.hintEn) : "";
+    if (kind === "issue") return q.iss ? bi(q.iss, q.issEn) : "";
+    return "";
+  }
+
+  /* 折叠区展开时才渲染公式：首屏只有摘要条，正文留空 */
+  function fillFold(d, q) {
+    if (d.dataset.filled === "1") return;
+    const body = d.querySelector(".fold-body");
+    if (body) body.innerHTML = foldBody(d.dataset.k, q);
+    d.dataset.filled = "1";
+  }
+
   function renderMain() {
     const main = document.getElementById("tpmain");
     if (!DATA.length) {
@@ -122,20 +157,67 @@
     main.innerHTML = groups.map((g) => `
       <section class="tpblock" id="sec-${esc(g.no || "x")}">
         <h2 class="tpsechd"><b>${esc(g.no || "—")}</b><span data-zh="${esc(g.zh)}" data-en="${esc(g.en)}">${esc(g.zh)}</span><i>${g.items.length}</i></h2>
-        ${g.items.map((q) => qCard(q, DATA.indexOf(q))).join("")}
+        <div class="tpfill"></div>
       </section>`).join("");
+    const fill = [...main.querySelectorAll(".tpfill")];
+
+    const flat = [];
+    groups.forEach((g, gi) => g.items.forEach((q) => flat.push({ q, gi })));
+    let pos = 0;
+    const append = ({ q, gi }) => fill[gi].insertAdjacentHTML("beforeend", qCard(q, DATA.indexOf(q)));
+
+    const t0 = performance.now();
+    while (pos < FIRST_BATCH && pos < flat.length) append(flat[pos++]);
+    window.__FIRST_BATCH_MS = performance.now() - t0;
+
+    /* 等目标题渲出来再跳（不阻塞：渲到哪就跳到哪） */
+    let pendingId = null;
+    const pendingJump = () => {
+      if (!pendingId) return;
+      const el = document.getElementById(pendingId);
+      if (!el) return;
+      pendingId = null;
+      el.scrollIntoView({ behavior: "auto", block: "start" });
+    };
+
+    /* 剩余题目分片渲染：每片最多占 12ms 主线程，然后让出去处理点击/滚动 */
+    (function drain() {
+      if (pos >= flat.length) { window.__KTEX = KTEX; pendingJump(); return; }
+      const t = performance.now();
+      while (pos < flat.length && performance.now() - t < SLICE_MS) append(flat[pos++]);
+      pendingJump();
+      setTimeout(drain, 0);
+    })();
+
+    const idxOf = (card) => Number(card.dataset.i);
 
     main.addEventListener("click", (ev) => {
       const btn = ev.target.closest("[data-act]");
       if (!btn) return;
       const card = btn.closest(".tpqcard");
-      const q = DATA[Number(card.dataset.i)];
+      const q = DATA[idxOf(card)];
       if (btn.dataset.act === "done") {
         const on = isDone(q);
-        LS.set(doneKey(q), on ? "" : "1");
-        btn.classList.toggle("on", !on);
-        btn.setAttribute("aria-pressed", String(!on));
-        refreshCount();
+        const applyToggle = () => {
+          LS.set(doneKey(q), on ? "" : "1");
+          btn.classList.toggle("on", !on);
+          btn.setAttribute("aria-pressed", String(!on));
+          card.dataset.done = !on ? "1" : "0";
+          refreshCount();
+        };
+        if (on && window.uecConfirm) {
+          window.uecConfirm({
+            zhTitle: "取消「已完成」标记？",
+            enTitle: "Unmark as done?",
+            zhBody: "取消后该题将重新计入本章未完成题量。",
+            enBody: "This question will be counted as uncompleted again.",
+            zhOk: "确认取消",
+            enOk: "Unmark",
+            onOk: applyToggle,
+          });
+        } else {
+          applyToggle();
+        }
       } else if (btn.dataset.act === "key") {
         const on = card.querySelectorAll(".tpo.ans").length === 0;
         card.querySelectorAll(".tpo").forEach((li, i) => li.classList.toggle("ans", on && i === q.an));
@@ -143,7 +225,28 @@
       }
     });
 
-    if (location.hash) jump(location.hash.slice(1), false);
+    /* toggle 不冒泡，用捕获阶段接住：展开哪一块就现渲染哪一块 */
+    main.addEventListener("toggle", (ev) => {
+      const d = ev.target;
+      if (!d || d.tagName !== "DETAILS" || !d.open || d.dataset.lazy !== "1") return;
+      const card = d.closest(".tpqcard");
+      if (!card) return;
+      fillFold(d, DATA[idxOf(card)]);
+    }, true);
+
+    /* 带 #题号 进来时不能把整章同步渲完（那是几秒的卡顿）：
+       先补渲染到目标题出现，剩下的交给分片队列，渲到哪就跳到哪 */
+    if (location.hash) {
+      const want = location.hash.slice(1);
+      if (document.getElementById(want)) {
+        jump(want, false);
+      } else {
+        pendingId = want;
+        let guard = 0;
+        while (pos < flat.length && !document.getElementById(want) && guard < 12) { append(flat[pos++]); guard++; }
+        pendingJump();
+      }
+    }
   }
 
   /* 侧栏锚点跳转 */
@@ -171,4 +274,64 @@
 
   renderMain();
   refreshCount();
+
+  /* 难度/状态筛选 & 重置本章进度（需二次确认） */
+  const fbar = document.getElementById("tpFilters");
+  if (fbar) {
+    let curFilter = "all";
+    const applyFilter = () => {
+      document.querySelectorAll(".tpqcard").forEach((c) => {
+        const lv = Number(c.dataset.lv || 0);
+        const dn = c.dataset.done === "1";
+        let show = true;
+        if (curFilter === "12") show = lv >= 1 && lv <= 2;
+        else if (curFilter === "3") show = lv === 3;
+        else if (curFilter === "45") show = lv >= 4;
+        else if (curFilter === "todo") show = !dn;
+        c.hidden = !show;
+      });
+      document.querySelectorAll(".tpblock").forEach((b) => {
+        const any = b.querySelector(".tpqcard:not([hidden])");
+        b.hidden = !any;
+      });
+    };
+    fbar.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-tf]");
+      if (!b) return;
+      curFilter = b.dataset.tf;
+      fbar.querySelectorAll("[data-tf]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      applyFilter();
+    });
+  }
+  const resetBtn = document.getElementById("tpReset");
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      const doReset = () => {
+        DATA.forEach((q) => LS.set(doneKey(q), ""));
+        document.querySelectorAll(".tpdone.on").forEach((b) => {
+          b.classList.remove("on");
+          b.setAttribute("aria-pressed", "false");
+        });
+        document.querySelectorAll(".tpqcard").forEach((c) => { c.dataset.done = "0"; });
+        refreshCount();
+      };
+      if (window.uecConfirm) {
+        window.uecConfirm({
+          zhTitle: "重置本章做题进度？",
+          enTitle: "Reset chapter progress?",
+          zhBody: "将清空本章所有题目的「已做」勾选记录，此操作不可撤销。",
+          enBody: "This will clear all completed checkmarks for this chapter.",
+          zhOk: "确认重置",
+          enOk: "Reset",
+          danger: true,
+          onOk: doReset,
+        });
+      } else {
+        doReset();
+      }
+    });
+  }
+
+  window.__RENDER_MS = Math.round(performance.now());
+  window.__KTEX = KTEX;
 })();

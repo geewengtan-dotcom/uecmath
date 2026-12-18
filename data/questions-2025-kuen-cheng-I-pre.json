@@ -462,8 +462,8 @@
      "textEn": "$\\cos\\left(\\dfrac{\\pi}{2}+\\theta\\right)=-\\sin\\theta$."
     },
     {
-     "label": "求 $\\sin\theta$",
-     "labelEn": "Find $\\sin\theta$",
+     "label": "求 $\\sin\\theta$",
+     "labelEn": "Find $\\sin\\theta$",
      "text": "$\\sin^{2}\\theta=1-\\cos^{2}\\theta=1-\\dfrac{k^{2}}{4}=\\dfrac{4-k^{2}}{4}$；$\\theta$ 在第三象限，$\\sin\\theta<0$，故 $\\sin\\theta=-\\dfrac{\\sqrt{4-k^{2}}}{2}$。",
      "textEn": "$\\sin^{2}\\theta=1-\\cos^{2}\\theta=1-\\dfrac{k^{2}}{4}=\\dfrac{4-k^{2}}{4}$. Since $\\theta$ is in the third quadrant, $\\sin\\theta<0$, so $\\sin\\theta=-\\dfrac{\\sqrt{4-k^{2}}}{2}$."
     },
@@ -1520,8 +1520,8 @@
      "textEn": "The denominator is $1$ and the numerator is $\\cos2x$, so the left side equals $\\cos2x$, as required."
     },
     {
-     "label": "(b) 求 $\\cos\u0007lpha\\cos\beta$",
-     "labelEn": "(b) Find $\\cos\u0007lpha\\cos\beta$",
+     "label": "(b) 求 $\\cos\\alpha\\cos\\beta$",
+     "labelEn": "(b) Find $\\cos\\alpha\\cos\\beta$",
      "text": "$\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=-\\dfrac{33}{65}$，而 $\\sin\\alpha\\sin\\beta=-\\dfrac{3}{13}=-\\dfrac{15}{65}$，故 $\\cos\\alpha\\cos\\beta=-\\dfrac{33}{65}-\\dfrac{15}{65}=-\\dfrac{48}{65}$。",
      "textEn": "$\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=-\\dfrac{33}{65}$ and $\\sin\\alpha\\sin\\beta=-\\dfrac{3}{13}=-\\dfrac{15}{65}$, so $\\cos\\alpha\\cos\\beta=-\\dfrac{33}{65}-\\dfrac{15}{65}=-\\dfrac{48}{65}$."
     },
@@ -1532,8 +1532,8 @@
      "textEn": "$\\dfrac{1}{\\cot\\alpha\\cot\\beta}=\\tan\\alpha\\tan\\beta=\\dfrac{\\sin\\alpha\\sin\\beta}{\\cos\\alpha\\cos\\beta}=\\dfrac{-3/13}{-48/65}=\\dfrac{3}{13}\\times\\dfrac{65}{48}=\\dfrac{5}{16}$."
     },
     {
-     "label": "(c) 化 $R\\sin(x+\theta)$",
-     "labelEn": "(c) Express as $R\\sin(x+\theta)$",
+     "label": "(c) 化 $R\\sin(x+\\theta)$",
+     "labelEn": "(c) Express as $R\\sin(x+\\theta)$",
      "text": "$R\\sin(x+\\theta)=R\\sin x\\cos\\theta+R\\cos x\\sin\\theta$。比较系数：$R\\cos\\theta=\\sqrt3$、$R\\sin\\theta=1$，故 $R=\\sqrt{3+1}=2$，$\\tan\\theta=\\dfrac{1}{\\sqrt3}\\Rightarrow\\theta=30^{\\circ}$。",
      "textEn": "$R\\sin(x+\\theta)=R\\sin x\\cos\\theta+R\\cos x\\sin\\theta$. Comparing coefficients, $R\\cos\\theta=\\sqrt3$ and $R\\sin\\theta=1$, so $R=\\sqrt{3+1}=2$ and $\\tan\\theta=\\dfrac{1}{\\sqrt3}$, giving $\\theta=30^{\\circ}$."
     },
