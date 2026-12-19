@@ -406,6 +406,11 @@ body{background-image:none}
 .qmarks-inline{font-family:var(--mono);font-size:12px;color:var(--muted);font-style:normal}
 .qlink-pg{font:500 11.5px var(--mono);color:var(--accent);text-decoration:none;border-bottom:1px dashed var(--accent-line);padding:1px 0;white-space:nowrap}
 .qlink-pg:hover{border-bottom-color:var(--accent)}
+.qhead-top{flex-wrap:wrap;row-gap:4px}
+.qhead .right{flex-wrap:wrap;justify-content:flex-end;row-gap:4px}
+/* 单题页固定链接：¶ 是排版界的传统 permalink 记号，比 🔗 更合纸感 */
+.perm{display:inline-grid;place-items:center;width:24px;height:22px;border:1px solid var(--line);border-radius:var(--r-sm);font:500 12px/1 var(--mono);color:var(--muted);text-decoration:none;flex:0 0 auto}
+.perm:hover{border-color:var(--accent-line);color:var(--ink);background:var(--accent-soft)}
 .dlv-tag{font-weight:500;color:var(--muted)}
 .dlv-tag[data-lv="3"]{color:var(--ink)}
 .dlv-tag[data-lv="4"],.dlv-tag[data-lv="5"]{color:var(--accent);font-weight:600}

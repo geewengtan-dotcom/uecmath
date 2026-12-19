@@ -432,6 +432,11 @@ body{background-image:none}
 .qmarks-inline{font-family:var(--mono);font-size:12px;color:var(--muted);font-style:normal}
 .qlink-pg{font:500 11.5px var(--mono);color:var(--accent);text-decoration:none;border-bottom:1px dashed var(--accent-line);padding:1px 0;white-space:nowrap}
 .qlink-pg:hover{border-bottom-color:var(--accent)}
+.qhead-top{flex-wrap:wrap;row-gap:4px}
+.qhead .right{flex-wrap:wrap;justify-content:flex-end;row-gap:4px}
+/* 单题页固定链接：¶ 是排版界的传统 permalink 记号，比 🔗 更合纸感 */
+.perm{display:inline-grid;place-items:center;width:24px;height:22px;border:1px solid var(--line);border-radius:var(--r-sm);font:500 12px/1 var(--mono);color:var(--muted);text-decoration:none;flex:0 0 auto}
+.perm:hover{border-color:var(--accent-line);color:var(--ink);background:var(--accent-soft)}
 .dlv-tag{font-weight:500;color:var(--muted)}
 .dlv-tag[data-lv="3"]{color:var(--ink)}
 .dlv-tag[data-lv="4"],.dlv-tag[data-lv="5"]{color:var(--accent);font-weight:600}
@@ -672,7 +677,18 @@ const optBody = (o) =>
   typeof o === "string"
     ? renderText(o)
     : biText(o.zh, o.en);
-const qcard = (q, p) => {
+
+/* ---------- 单题的规范地址：全站唯一来源 ----------
+   题目身份只由 data/ 决定：<paper-slug>[-<section>]-q<no>。
+   任何地方要指向一道题，都走 qIdOf / qPathOf / qUrlOf，
+   不要拼 <某个页面>#<某个锚点>——那等于让网址跟着 UI 结构走：
+   换版式、改锚点名、把题挪到别的容器，都会连带断链。 */
+const SITE = "https://uecmath.geeweng-tan.workers.dev";
+const qIdOf = (p, q) => `${p.slug}-${q.section ? `${q.section}-` : ""}q${q.no}`;
+const qPathOf = (p, q) => `q/${qIdOf(p, q)}.html`;
+const qUrlOf = (p, q) => `${SITE}/${qPathOf(p, q)}`;
+
+const qcard = (q, p, opt = {}) => {
   const ans = q.answer;
   const opts = (q.options || []).map((o, i) => `
         <li class="opt${i === ans ? " is-answer" : ""}">
@@ -712,6 +728,7 @@ const qcard = (q, p) => {
     ? `<span class="badge ok" data-zh="已算过 · 待复核" data-en="Computed · to verify">已算过 · 待复核</span>`
     : `<span class="badge wait" data-zh="待核对" data-en="Needs review">待核对</span>`;
   const qAnchor = `${q.section ? `q${q.section}-` : "q"}${q.no}`;
+  const qid = qIdOf(p, q);
   const d = diffOf(q, p.slug, qAnchor);
   const mkKey = `p:${p.slug}:${qAnchor}`;
   const stemSrc = String(q.zh || q.en || "");
@@ -719,7 +736,7 @@ const qcard = (q, p) => {
   if ((stemPlain.match(/\$/g) || []).length % 2) stemPlain = stemPlain.slice(0, stemPlain.lastIndexOf("$")).trim() + "…";
   const pageHref = p.pagesFiles && p.pagesFiles[q.page - 1] ? `../${p.pagesFiles[q.page - 1]}` : "";
   return `
-      <article class="qcard" id="${qAnchor}">
+      <article class="qcard" id="${qAnchor}" data-qid="${qid}">
         <header class="qhead">
           <div class="qhead-top">
             <div style="display:flex;align-items:baseline;gap:8px">
@@ -729,6 +746,7 @@ const qcard = (q, p) => {
             <div class="right">
               <button type="button" class="mkbtn" data-mk-key="${esc(mkKey)}" data-mk-label="${esc(q.label ?? q.no)}" data-mk-ch="${q.ch ? `CH ${String(q.ch).padStart(2, "0")}` : ""}" data-mk-src="${esc(p.year + " " + p.school)}" data-mk-lv="L${d.level}" data-mk-url="papers/${p.slug}.html#${qAnchor}" data-mk-stem="${esc(stemPlain)}" aria-pressed="false" data-zh="错题本" data-en="Mistake">错题本</button>
               ${pageHref ? `<a href="${pageHref}" target="_blank" rel="noopener" class="qlink-pg" data-zh="原页 p.${q.page} ↗" data-en="p.${q.page} ↗">原页 p.${q.page} ↗</a>` : ""}
+              ${opt.perm === false ? "" : `<a class="perm" href="../${qPathOf(p, q)}" data-qid="${qid}" title="单题页 · 固定链接" aria-label="单题页 · 固定链接">¶</a>`}
             </div>
           </div>
           <div class="qcolophon">
@@ -1378,7 +1396,7 @@ const chapterHtml = (c) => {
         const noteKey = `${e.p.slug}/${e.anchor}${e.part ? "--" + String(e.part.label || "").replace(/[^\w]+/g, "") : ""}`;
         const hasNote = noteIndex.has(noteKey) || noteIndex.has(`${e.p.slug}/${e.anchor}`);
         const prev = clip(e.text || "（题面见原卷）");
-        return `<a class="qrow" href="../papers/${e.p.slug}.html#${e.anchor}" data-school="${esc(e.p.school)}">
+        return `<a class="qrow" href="../${qPathOf(e.p, e.q)}" data-qid="${qIdOf(e.p, e.q)}" data-school="${esc(e.p.school)}">
           <span class="sid">${esc(e.sec || "")}</span>
           <span class="tx">${esc(prev)}${e.q.issue ? '<span class="qflag" data-zh="原卷存疑" data-en="scan unclear">原卷存疑</span>' : ""}${hasNote ? ' <span class="note">· 笔记</span>' : ""}</span>
           <span class="mt"><span class="dlv" data-zh="${esc(diffOf(e.q, e.p.slug, e.anchor).zh)}" data-en="${esc(diffOf(e.q, e.p.slug, e.anchor).en)}">${esc(diffOf(e.q, e.p.slug, e.anchor).zh)}</span> · ${esc(e.meta)} ↗</span>
@@ -1571,10 +1589,10 @@ const cssGroup = (src, frozenBytes, frozenHash) => {
   }
   return { src, bytes, hash, file: `base.${hash}.css`, link: (pre = "") => `<link rel="stylesheet" href="${pre}assets/base.${hash}.css">` };
 };
-const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 31719, "0088c0dd"); // 根页 + 试卷页
-const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 38399, "667ed58c"); // 章节页
-const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 38618, "07f0833d"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 46462, "9bbf3d47"); // 练习页（含 TP_CSS）
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 32219, "093ccbbe"); // 根页 + 试卷页
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 38899, "a46f0b70"); // 章节页
+const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 39118, "cd0fe557"); // 笔记总页（多 219 B 专属规则）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 46962, "07d56878"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */
@@ -1748,10 +1766,9 @@ for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `practice-${c.id}
 for (const p of papers) writeFileSync(join(ROOT, "papers", `${p.slug}.html`), paperHtml(p), "utf8");
 
 /* ---------- 单题页 q/<id>.html ----------
-   id = <paper-slug>[-<section>]-q<no>；section 为空（试卷一选择题）时省略。
+   id 规则见文件上方的 qIdOf；这里不再重复定义。
    1,401 页逐字节复用 qcard()，只把三处 <details class="fold"> 改成默认展开（open），
    这样搜索引擎能直接抓到解答，视觉与章节页完全一致，不新增任何 CSS。 */
-const qIdOf = (p, q) => `${p.slug}-${q.section ? `${q.section}-` : ""}q${q.no}`;
 const QSINGLE = [];
 for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSINGLE.push({ p, q });
 {
@@ -1769,7 +1786,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
     const prev = QSINGLE[i - 1], next = QSINGLE[i + 1];
     const stem = String(q.zh || q.en || "").replace(/\$[^$]*\$/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim().slice(0, 150);
     const label = q.label ?? q.no;
-    const body = qcard(q, p)
+    const body = qcard(q, p, { perm: false })
       .replace(/<details class="fold/g, '<details open class="fold')
       .replace(/data-mk-url="papers\//g, 'data-mk-url="../papers/');
     const navLink = (t, sub) => (t
@@ -1796,6 +1813,31 @@ ${LANGJS}
   };
   QSINGLE.forEach(({ p, q }, i) => writeFileSync(join(ROOT, "q", `${qIdOf(p, q)}.html`), qPage(p, q, i), "utf8"));
   console.log(`q pages: ${QSINGLE.length} → q/（${new Set(QSINGLE.map(({ p, q }) => qIdOf(p, q))).size} 个唯一 id）`);
+}
+
+/* ---------- 题目注册表：assets/q-index.json ----------
+   这是"内容层"的唯一答案：一道题在站点上的规范身份是什么、它的规范地址是什么。
+   发布它有三个用处：
+   1) 任何新界面（错题本、组卷、分享面板、以后的 App）都查这张表拿地址，不再从 DOM
+      或 current location 反推；页面版式怎么改都与它无关。
+   2) 构建期用它断言"sitemap 里的单题页集合 == 注册表集合"，防漏写/多写。
+   3) 外站或脚本要批量取题，有一份机器可读清单。
+   它只依赖 data/，不依赖任何页面结构，所以可以无条件重建。 */
+{
+  const rows = QSINGLE.map(({ p, q }) => ({
+    id: qIdOf(p, q),
+    path: qPathOf(p, q),
+    no: q.no,
+    ...(q.section ? { sec: q.section } : {}),
+    ...(q.label != null && String(q.label) !== String(q.no) ? { label: q.label } : {}),
+    ...(q.ch ? { ch: `CH${String(q.ch).padStart(2, "0")}` } : {}),
+    y: p.year,
+    sch: p.school,
+  }));
+  if (rows.length !== TOTAL_Q) throw new Error(`注册表 ${rows.length} 条 ≠ 总题数 ${TOTAL_Q}`);
+  const json = JSON.stringify({ site: SITE, count: rows.length, items: rows });
+  writeFileSync(join(ROOT, "assets", "q-index.json"), json, "utf8");
+  console.log(`q-index: ${rows.length} 题 / ${json.length} B`);
 }
 
 /* ---------- 按需取数桶：api/<chNN>/b<KK>.json ----------
@@ -1876,7 +1918,6 @@ writeFileSync(join(ROOT, "assets", "search-index.json"), JSON.stringify(searchId
    只列 HTML 静态页，不列 api/ 与 assets/。根目录的 index.html 折成 /，其余按目录顺序。
    q/ 的 1,401 个单题页是本轮主要收录对象；不写 lastmod，避免每次构建变化引起反复抓取。 */
 {
-  const SITE = "https://uecmath.geeweng-tan.workers.dev";
   const paths = [];
   const scan = (pre, dir) => {
     if (!existsSync(dir)) return;
@@ -1888,6 +1929,14 @@ writeFileSync(join(ROOT, "assets", "search-index.json"), JSON.stringify(searchId
   scan("chapters/", join(ROOT, "chapters"));
   scan("papers/", join(ROOT, "papers"));
   scan("q/", join(ROOT, "q"));
+  /* 断言：sitemap 的单题页集合必须与题目注册表逐条对齐（不重不漏） */
+  {
+    const inMap = new Set(paths.filter((u) => u.startsWith("/q/")).map((u) => u.slice(1)));
+    const reg = QSINGLE.map(({ p, q }) => qPathOf(p, q));
+    const missing = reg.filter((u) => !inMap.has(u));
+    const extra = [...inMap].filter((u) => !reg.includes(u));
+    if (missing.length || extra.length) throw new Error(`sitemap ≠ 题目注册表：缺 ${missing.length}（${missing.slice(0, 3)}）多 ${extra.length}（${extra.slice(0, 3)}）`);
+  }
   writeFileSync(
     join(ROOT, "sitemap.xml"),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`,
