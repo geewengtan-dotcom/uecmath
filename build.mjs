@@ -1,7 +1,9 @@
 // 站点构建：data/papers.json + data/questions-*.json → index.html + papers/*.html
 // 用法: node build.mjs
 import katex from "katex";
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from "node:fs";
+import { gzipSync } from "node:zlib";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -541,11 +543,11 @@ const FONTLINK = `<link rel="preconnect" href="https://fonts.googleapis.com"><li
 const TOTAL_Q = [...qmap.values()].reduce((s, d) => s + d.questions.length, 0);
 const TOTAL_SCHOOLS = new Set(papers.map((p) => p.school)).size;
 
-const indexHtml = `<!DOCTYPE html>
+const indexHtml = () => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>uecmath · UEC Advanced Maths by topic</title>
 ${FONTLINK}
-<link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
+<link rel="stylesheet" href="assets/katex/katex.min.css">${G_PAGE.link()}</head>
 <body data-lang="en">
 ${header("题库", "", "Papers")}
 <main>
@@ -783,7 +785,7 @@ const paperHtml = (p) => {
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}</head>
 <body data-lang="en">
 ${header(p.school, "../", p.schoolEn || p.school)}
 <main>
@@ -825,11 +827,11 @@ ${LANGJS}
 };
 
 /* ---------- 说明页 ---------- */
-const aboutHtml = `<!DOCTYPE html>
+const aboutHtml = () => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About · uecmath</title>
 ${FONTLINK}
-<link rel="stylesheet" href="assets/katex/katex.min.css"><style>${CSS}${THEME_CSS}</style></head>
+<link rel="stylesheet" href="assets/katex/katex.min.css">${G_PAGE.link()}</head>
 <body data-lang="en">
 ${header("说明", "", "About")}
 <main><div class="wrap">
@@ -1089,7 +1091,7 @@ const chaptersIndexHtml = () => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chapters · uecmath</title>
 ${FONTLINK}
-<style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
+${G_CHAPTER.link("../")}</head>
 <body data-lang="en">
 ${chHead("章节", "Chapters", "../")}
 <main><div class="wrap">
@@ -1154,7 +1156,7 @@ const mixedHtml = () => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mixed revision · uecmath</title>
 ${FONTLINK}
-<style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
+${G_CHAPTER.link("../")}</head>
 <body data-lang="en">
 ${chHead("综合复习", "Mixed revision", "../")}
 <main><div class="wrap">
@@ -1200,11 +1202,7 @@ const notesIndexHtml = () => {
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Notes · uecmath</title>
 ${FONTLINK}
-<style>${CSS}${CH_CSS}${THEME_CSS}
-.chcard.nnone{opacity:.5;cursor:default}
-.chcard.nnone:hover{border-color:var(--border)}
-.nds{display:flex;flex-wrap:wrap;gap:3px 9px;margin:9px 0 0;font-family:var(--mono);font-size:10.5px;color:var(--muted,#7b766c)}
-</style></head>
+${G_NOTES.link("../")}</head>
 <body data-lang="en">
 ${chHead("笔记", "Handwritten notes", "../")}
 <main><div class="wrap">
@@ -1223,13 +1221,30 @@ ${LANGJS}
 </body></html>`;
 };
 
-/* 笔记题（已排版）：题目在上，解区依次是 原稿图 / hint / 参考解 */
-const nqCard = (q, chId = "") => {
+/* 笔记题三个折叠区的正文：原稿图 / 提示 / 参考解。
+   构建期就把 KaTeX 排好（renderText），运行时只注入 HTML 片段，不在客户端排版。
+   骨架页拿它生成 api/<ch>/b<KK>.json；非骨架页直接内联进页面。 */
+const nqFoldHtml = (q) => {
   const sol = (q.sol || []).map((s) => `
             <div class="srow">
               ${s.label ? biSpan("slabel", s.label, s.labelEn || "") : ""}
               <div class="stext">${biText(s.text, s.textEn)}</div>
             </div>`).join("");
+  const nqimg = q.nq ? `<button type="button" class="nthumb" data-full="../${q.nq}" data-cap="${esc(q.date)} p.${q.page}"><img src="../${q.nq}" alt="${esc(q.date)} p${q.page} 原稿" loading="eager" decoding="async"></button><span class="zoomhint" data-zh="点图放大 · 滚轮或双指缩放" data-en="Click the scan to zoom">点图放大 · 滚轮或双指缩放</span>` : "";
+  return { nqimg, hint: q.hint ? biText(q.hint, q.hintEn) : "", sol };
+};
+
+/* 笔记题（已排版）：题目在上，解区依次是 原稿图 / hint / 参考解 */
+const nqCard = (q, chId = "", idx = 0) => {
+  /* 阶段 2：三个 <details> 正文剥成空骨架（保留 summary 与 .fold-body 结构），
+     正文按需从 api/ 桶里取。data-skel="1" 标记空 body；data-lz 给出桶坐标（可反推）。 */
+  const skel = SKELETON_CH.has(String(chId));
+  const foldBody = (cls, inner) => skel
+    ? `<div class="fold-body${cls}" data-skel="1"></div>`
+    : `<div class="fold-body${cls}">${inner}</div>`;
+  const hasSol = (q.sol || []).length > 0;
+  const F = nqFoldHtml(q);
+  const lz = skel && chId ? `ch${chId}/${bucketName(idx)}` : "";
   /* 选择题：选项排成两列方框，与试卷题卡同一套 .opts / .opt 样式；ans 有值时给正确项加绿框 + 「答案」chip */
   /* 图形题：笔记题卡也支持 figs（站内 svg），题干下方直接内联展示，不必点开原稿 */
   const figs = (q.figs || []).map((f) => `
@@ -1272,17 +1287,17 @@ const nqCard = (q, chId = "") => {
           <p class="stem" data-lang="en">${renderText(q.en)}</p>
           <p class="stem" data-lang="zh">${renderText(q.zh || q.en)}</p>${figs}${nqTab}
           ${opts}
-          ${q.nq ? `<details class="fold nqimg">
+          ${q.nq ? `<details class="fold nqimg"${skel ? ` data-lz="${lz}" data-nq="${nqAnchor}"` : ""}>
             <summary><span class="fico">▣</span><span class="ftitle" data-zh="老师原稿 · 展开看整段演算" data-en="Teacher's scan · the whole stretch">老师原稿 · 展开看整段演算</span><span class="fchev"></span></summary>
-            <div class="fold-body figbox"><button type="button" class="nthumb" data-full="../${q.nq}" data-cap="${esc(q.date)} p.${q.page}"><img src="../${q.nq}" alt="${esc(q.date)} p${q.page} 原稿" loading="eager" decoding="async"></button><span class="zoomhint" data-zh="点图放大 · 滚轮或双指缩放" data-en="Click the scan to zoom">点图放大 · 滚轮或双指缩放</span></div>
+            ${foldBody(" figbox", F.nqimg)}
           </details>` : ""}
-          ${q.hint ? `<details class="fold hint">
+          ${q.hint ? `<details class="fold hint"${skel ? ` data-lz="${lz}" data-nq="${nqAnchor}"` : ""}>
             <summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint · open only if stuck">提示 · 卡住了再看</span><span class="fchev"></span></summary>
-            <div class="fold-body">${biText(q.hint, q.hintEn)}</div>
+            ${foldBody("", F.hint)}
           </details>` : ""}
-          ${sol ? `<details class="fold sol">
+          ${hasSol ? `<details class="fold sol"${skel ? ` data-lz="${lz}" data-nq="${nqAnchor}"` : ""}>
             <summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span><span class="fchev"></span></summary>
-            <div class="fold-body">${sol}</div>
+            ${foldBody("", F.sol)}
           </details>` : ""}
         </div>
       </article>`;
@@ -1307,7 +1322,7 @@ const noteQHtml = (c) => {
     <h2 class="chsec"><b>NOTES</b><span data-zh="笔记题" data-en="From the notes">笔记题</span>
       <span style="font-family:var(--mono);font-size:11.5px;color:var(--muted,#7b766c);margin-left:auto">${typed.length + list.length} <span data-zh="道" data-en="items">道</span>${typed.length ? ` · ${typed.length} <span data-zh="已排版" data-en="typeset">已排版</span>` : ""}</span></h2>
     <div class="note" data-zh="老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。" data-en="Questions your teacher worked through in class. Typeset ones come first: open Teacher's scan for the handwriting. The rest are still the original crops.">老师上课讲过、并且留下演算的题。已排版的题目在上，点开「老师原稿」看整段手写；还没排版的保留原件切图，点开摊开看。</div>
-    ${typed.map((t) => nqCard(t, c.id)).join("")}
+    ${typed.map((t, i) => nqCard(t, c.id, i)).join("")}
     ${list.length ? `<div class="nqgrid">${list.map((it) => {
       const src = `../notes/q/ch${String(it.ch || c.no).padStart(2, "0")}`;
       const tag = it.ch && String(it.ch) !== String(c.no)
@@ -1364,7 +1379,7 @@ const chapterHtml = (c) => {
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CH ${c.no} ${esc(c.en)} · uecmath</title>
 ${FONTLINK}
-<style>${CSS}${CH_CSS}${THEME_CSS}</style></head>
+${G_CHAPTER.link("../")}</head>
 <body data-lang="en">
 ${chHead(c.zh, c.en, "../")}
 <main><div class="wrap">
@@ -1514,6 +1529,39 @@ const TP_CSS = `
 .tpnbs a:hover img{border-color:var(--ink)}
 `;
 
+/* ---------- CSS 外链（阶段 3 · 全站） ----------
+   每页的主样式原来是 <style>…</style> 内联在 head 里。按页面实际用到的常量组合分四组，
+   各组抽成 assets/base.<sha256 前 8 位>.css；**内容必须逐字节相同**（视觉冻结：只搬位置，不改任何值）。
+   文件名带内容哈希，配合 _headers 的 /assets/* 长缓存；同组页面共享同一份缓存。 */
+const NOTES_CSS_EXTRA = `
+.chcard.nnone{opacity:.5;cursor:default}
+.chcard.nnone:hover{border-color:var(--border)}
+.nds{display:flex;flex-wrap:wrap;gap:3px 9px;margin:9px 0 0;font-family:var(--mono);font-size:10.5px;color:var(--muted,#7b766c)}
+`;
+/* 冻结值来自改前快照：字节数与 sha256 前 8 位都对不上就说明样式被改过，直接中断构建 */
+const cssGroup = (src, frozenBytes, frozenHash) => {
+  const bytes = Buffer.byteLength(src, "utf8");
+  const hash = createHash("sha256").update(src, "utf8").digest("hex").slice(0, 8);
+  if (bytes !== frozenBytes || hash !== frozenHash) {
+    throw new Error(`CSS 组内容漂移：期望 ${frozenBytes} B / ${frozenHash}，实际 ${bytes} B / ${hash}`);
+  }
+  return { src, bytes, hash, file: `base.${hash}.css`, link: (pre = "") => `<link rel="stylesheet" href="${pre}assets/base.${hash}.css">` };
+};
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 29933, "c8fc865e"); // 根页 + 试卷页
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 36613, "11f4a975"); // 章节页
+const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 36832, "e5ce5481"); // 笔记总页（多 219 B 专属规则）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 44676, "7c0e3579"); // 练习页（含 TP_CSS）
+const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
+/* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
+   data-skel="1" 标记空 body，供取数脚本定位。 */
+const SKELETON_CH = new Set(CHAPTERS.map((c) => String(c.id)));
+/* 按需取数的桶：按卡在 typed 数组里的顺序每 BUCKET_SIZE 张一桶，桶号从 b00 起两位。
+   桶名可反推：卡下标 i → b<floor(i/N)>，桶内键是题锚 nq-<date>-p<page>-<no>。
+   N=10 依据：单桶预渲染 HTML p50 约 18 KB ≈ 一个 4G RTT（ADR-5），最大 22 KB。 */
+const BUCKET_SIZE = 10;
+const bucketName = (i) => `b${String(Math.floor(i / BUCKET_SIZE)).padStart(2, "0")}`;
+
+
 const practiceHtml = (c) => {
   const meta = CHAPTERS.map((x) => {
     const list = chData.get(x.no) || [];
@@ -1525,7 +1573,7 @@ const practiceHtml = (c) => {
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css"><style>${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}</style></head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css"></head>
 <body data-lang="en" data-ch="${c.no}">
 ${header(c.zh, "../", c.en)}
 <main>
@@ -1560,16 +1608,17 @@ ${header(c.zh, "../", c.en)}
 <script src="../assets/topical.js?v=5"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
+<script src="../assets/fold-lazy.js?v=1" defer></script>
 ${LANGJS}
 </body></html>`;
 };
 
-const mistakesHtml = `<!DOCTYPE html>
+const mistakesHtml = () => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mistakes · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css">
-<style>${CSS}${THEME_CSS}</style></head>
+${G_PAGE.link()}</head>
 <body data-lang="en">
 ${header("错题本", "", "Mistakes")}
 <main><div class="wrap" style="padding-top:26px;padding-bottom:60px">
@@ -1635,18 +1684,89 @@ window.addEventListener("DOMContentLoaded",()=>{
 </script>
 </body></html>`;
 
+/* ---------- CSS 外链落盘（四组各一份；断言文件内容 == 原内联 <style> 逐字节相同） ---------- */
+{
+  mkdirSync(join(ROOT, "assets"), { recursive: true });
+  const seen = new Set();
+  for (const g of CSS_GROUPS) {
+    if (seen.has(g.file)) throw new Error(`CSS 组文件名冲突：${g.file}`);
+    seen.add(g.file);
+    const dst = join(ROOT, "assets", g.file);
+    const srcBuf = Buffer.from(g.src, "utf8");
+    writeFileSync(dst, srcBuf);
+    const got = readFileSync(dst);
+    if (got.length !== g.bytes || Buffer.compare(got, srcBuf) !== 0) {
+      throw new Error(`CSS 外链内容与源常量不一致：${dst}（${got.length} B / 期望 ${g.bytes} B）`);
+    }
+    console.log(`base css: assets/${g.file} ${g.bytes} B sha256:${g.hash}`);
+  }
+  /* 按需取数的两个源文件不进 base 组（那四组有字节冻结），但要确保真的在盘上 */
+  for (const f of ["fold-skel.css", "fold-lazy.js"]) {
+    const p = join(ROOT, "assets", f);
+    if (!existsSync(p)) throw new Error(`缺少按需取数源文件：assets/${f}`);
+    const n = readFileSync(p).length;
+    if (n < 200) throw new Error(`assets/${f} 内容过短（${n} B）`);
+    console.log(`asset: assets/${f} ${n} B`);
+  }
+}
+
 /* ---------- 输出 ---------- */
 mkdirSync(join(ROOT, "papers"), { recursive: true });
 mkdirSync(join(ROOT, "chapters"), { recursive: true });
-writeFileSync(join(ROOT, "index.html"), indexHtml, "utf8");
-writeFileSync(join(ROOT, "about.html"), aboutHtml, "utf8");
-writeFileSync(join(ROOT, "mistakes.html"), mistakesHtml, "utf8");
+writeFileSync(join(ROOT, "index.html"), indexHtml(), "utf8");
+writeFileSync(join(ROOT, "about.html"), aboutHtml(), "utf8");
+writeFileSync(join(ROOT, "mistakes.html"), mistakesHtml(), "utf8");
 writeFileSync(join(ROOT, "chapters", "index.html"), chaptersIndexHtml(), "utf8");
 if (MIXED.length) writeFileSync(join(ROOT, "chapters", "mixed.html"), mixedHtml(), "utf8");
 if (Object.keys(NOTES).length) writeFileSync(join(ROOT, "chapters", "notes.html"), notesIndexHtml(), "utf8");
 for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `${c.id}.html`), chapterHtml(c), "utf8");
 for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `practice-${c.id}.html`), practiceHtml(c), "utf8");
 for (const p of papers) writeFileSync(join(ROOT, "papers", `${p.slug}.html`), paperHtml(p), "utf8");
+
+/* ---------- 按需取数桶：api/<chNN>/b<KK>.json ----------
+   每桶是 { "<题锚>": { nqimg, hint, sol } }，值为构建期排好版的 HTML 片段。
+   构建期硬断言：每章桶内题锚集合 == 该章笔记卡题锚集合（不重不漏），全局合计对得上卡数。 */
+{
+  const apiRoot = join(ROOT, "api");
+  rmSync(apiRoot, { recursive: true, force: true });
+  const total = { chapters: 0, cards: 0, buckets: 0, bytes: 0, gz: 0 };
+  const sizes = [];
+  for (const c of CHAPTERS) {
+    const typed = noteTypedOf(c.no);
+    if (!typed.length) continue;
+    const dir = join(apiRoot, `ch${c.id}`);
+    mkdirSync(dir, { recursive: true });
+    const seen = new Set();
+    for (let i = 0; i < typed.length; i += BUCKET_SIZE) {
+      const slice = typed.slice(i, i + BUCKET_SIZE);
+      const out = {};
+      for (const q of slice) {
+        const key = `nq-${q.date}-p${q.page}-${q.no}`;
+        if (seen.has(key)) throw new Error(`桶键重复：ch${c.id} ${key}`);
+        seen.add(key);
+        const F = nqFoldHtml(q);
+        out[key] = { nqimg: F.nqimg, hint: F.hint, sol: F.sol };
+      }
+      const name = bucketName(i);
+      const buf = Buffer.from(JSON.stringify(out), "utf8");
+      writeFileSync(join(dir, `${name}.json`), buf);
+      total.buckets++; total.bytes += buf.length; total.gz += gzipSync(buf, { level: 6 }).length;
+      sizes.push({ ch: c.id, name, n: slice.length, bytes: buf.length });
+    }
+    /* 反查：桶内题锚必须恰好覆盖该章 typed，缺一题或串章都中断构建 */
+    const want = new Set(typed.map((q) => `nq-${q.date}-p${q.page}-${q.no}`));
+    if (want.size !== typed.length) throw new Error(`ch${c.id} 题锚自身重复：${typed.length} 卡 / ${want.size} 个锚`);
+    if (seen.size !== want.size || [...want].some((k) => !seen.has(k))) {
+      const miss = [...want].filter((k) => !seen.has(k));
+      throw new Error(`ch${c.id} 桶未覆盖全部笔记卡：缺 ${miss.length} 个（${miss.slice(0, 3).join(", ")}）`);
+    }
+    total.chapters++; total.cards += typed.length;
+  }
+  sizes.sort((a, b) => b.bytes - a.bytes);
+  const med = sizes.length ? sizes[Math.floor(sizes.length / 2)].bytes : 0;
+  console.log(`[api] buckets=${total.buckets} chapters=${total.chapters} cards=${total.cards} bytes=${total.bytes} gzip=${total.gz} p50=${med} max=${sizes[0]?.bytes ?? 0} (${sizes[0]?.ch ?? "-"}/${sizes[0]?.name ?? "-"})`);
+  if (total.cards !== [...CHAPTERS].reduce((s, c) => s + noteTypedOf(c.no).length, 0)) throw new Error("桶卡数合计与 noteTypedOf 不一致");
+}
 
 /* 校对用 CSV */
 const rows = [["paper", "no", "topic", "answer", "studentMark", "status", "issue"]];
@@ -1744,6 +1864,36 @@ const FAVICON = `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,
     }
   }
   console.log(`head hints: ${n} pages`);
+}
+
+/* 构建日志：逐页列出命中的 CSS 外链 hash（按内容 sha256 前 8 位），并核对分组页数。
+   自有样式的两张页面（drill.html 自带 <style>、chapters/_svgt.html 无主样式）单独标注。 */
+{
+  const lines = [];
+  const byHash = new Map();
+  for (const [pre, dir] of [["", ROOT], ["chapters/", join(ROOT, "chapters")], ["papers/", join(ROOT, "papers")]]) {
+    if (!existsSync(dir)) continue;
+    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && x !== "_preview.html").sort()) {
+      const h = readFileSync(join(dir, f), "utf8");
+      const m = h.match(/<link rel="stylesheet" href="(?:\.\.\/)*assets\/base\.([0-9a-f]{8})\.css">/);
+      const page = pre + f;
+      if (!m) {
+        if (page === "drill.html" || page === "chapters/_svgt.html") { lines.push(`[css] ${page} 自有样式`); continue; }
+        throw new Error(`页面未命中 base.<hash>.css 外链：${page}`);
+      }
+      const hash = m[1];
+      if (!CSS_GROUPS.some((g) => g.hash === hash)) throw new Error(`页面引用了未登记的 CSS hash：${page} → ${hash}`);
+      byHash.set(hash, (byHash.get(hash) || 0) + 1);
+      lines.push(`[css] ${page} ${hash}`);
+    }
+  }
+  console.log(lines.join("\n"));
+  const total = lines.length;
+  for (const g of CSS_GROUPS) {
+    const n = byHash.get(g.hash) || 0;
+    console.log(`[css-group] ${g.file} ${g.bytes} B pages=${n} share=${(n / total * 100).toFixed(1)}%`);
+  }
+  console.log(`[css-summary] pages=${total} groups=${byHash.size} own=2`);
 }
 
 console.log(`built: index.html, about.html, ${papers.length} paper pages, ${CHAPTERS.length} chapter pages, ${rows.length - 1} questions`);

@@ -5,6 +5,9 @@
 /assets/*
   Cache-Control: public, max-age=604800
 
+/api/*
+  Cache-Control: public, max-age=0, must-revalidate
+
 /notes/*
   Cache-Control: public, max-age=604800
 
