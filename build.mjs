@@ -351,10 +351,34 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   .plist{grid-template-columns:1fr}
   .filters{flex-direction:column;align-items:stretch;gap:6px}
   .filters .grp{margin-right:0}
+  /* 顶栏：窄屏拆两行，导航独占第二行，整条不吸附（读长解答时不占版面）。
+     原来 6 项挤在约 110px 的横滑区里，只能看见 2 项，Drill 被切成 Dri。 */
+  .topbar{position:static}
+  .topbar.topbar{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .topbar .wrap{flex-wrap:wrap;height:auto;align-items:center;row-gap:0}
+  .brand{order:1;height:46px}
+  .navwrap{display:contents}
+  .cmdk-btn{order:2;margin-left:auto}
+  .lang{order:3;margin-left:8px;flex:none}
+  .nav{order:4;flex:1 0 100%;width:100%;display:flex;justify-content:space-between;gap:0;
+       height:35px;align-items:center;border-top:1px solid var(--line);
+       overflow-x:auto;overflow-y:hidden;font-size:12.5px;padding:0}
+  .nav a{padding:0 1px}
+  /* 真值表：右缘渐隐，提示右边还有列（末端只吃右内边距，正文不受伤）。 */
+  .ftab{-webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 24px),rgba(0,0,0,.28) 100%);mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 24px),rgba(0,0,0,.28) 100%)}
+}
+/* 小问：左栏竖排「(a) / 章号 / 分值」，正文独占右栏。
+   原来是四列 flex（标签 / 章号 chip / 正文 / 分值），375 下正文只剩 206px。 */
+@media(max-width:720px){
+  .qcard .part{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:7px;row-gap:1px;align-items:start}
+  .qcard .part>.plabel{grid-column:1;grid-row:1;min-width:0;padding-top:0;font-size:11.5px;line-height:1.35}
+  .qcard .part>.cchip{grid-column:1;grid-row:2;justify-self:start;font-size:9.5px;line-height:1.3;padding:0 3px}
+  .qcard .part>.pm{grid-column:1;grid-row:3;font-size:10px;line-height:1.35;padding-top:0;color:var(--faint)}
+  .qcard .part>.pbody{grid-column:2;grid-row:1/span 3;min-width:0}
 }
 @media(max-width:360px){
   .wrap{padding:0 13px}
-  .nav{gap:10px;font-size:12px}
+  .nav{gap:0;font-size:12px}
   .hero h1{font-size:22px}
   .brand{font-size:14px}
 }
@@ -1547,10 +1571,10 @@ const cssGroup = (src, frozenBytes, frozenHash) => {
   }
   return { src, bytes, hash, file: `base.${hash}.css`, link: (pre = "") => `<link rel="stylesheet" href="${pre}assets/base.${hash}.css">` };
 };
-const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 29933, "c8fc865e"); // 根页 + 试卷页
-const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 36613, "11f4a975"); // 章节页
-const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 36832, "e5ce5481"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 44676, "7c0e3579"); // 练习页（含 TP_CSS）
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 31719, "0088c0dd"); // 根页 + 试卷页
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 38399, "667ed58c"); // 章节页
+const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 38618, "07f0833d"); // 笔记总页（多 219 B 专属规则）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 46462, "9bbf3d47"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */

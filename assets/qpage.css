@@ -1,5 +1,5 @@
 /* 单题页专用：只处理窄屏下"标签挤占正文"和"正文意外居中"两个问题。
-   宽屏不动；4 组 base.*.css 一个字节都没改。 */
+   宽屏不动；顶栏 / 小问栅格 / 真值表渐隐已上提到 build.mjs 的 CSS 常量，全站统一。 */
 @media (max-width:720px){
   .srow{display:block}
   .srow .slabel{display:block;min-width:0;padding-top:0;margin-bottom:1px}
