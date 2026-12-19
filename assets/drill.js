@@ -232,7 +232,21 @@
     btnSubmit.disabled = !S.items.length || S.submitted;
     btnSubmit.textContent = S.submitted ? "已交卷" : (mcTotal ? `交卷并批改（${answered}/${S.items.length}）` : "交卷对答案");
     btnAgain.hidden = !S.submitted;
+    syncSheetSpace();
   }
+
+  /* 窄屏答题卡是 position:fixed 贴在底部，高度随题量涨（10 题 2 行、27 题 6 行）。
+     把实测高度写进 --sheet-h，让 .main 的 padding-bottom 跟着变，否则最后一题的尾部
+     会被那张卡永久压住——滚到底也露不出来。 */
+  function syncSheetSpace() {
+    const s = document.querySelector(".col-s");
+    if (!s) return;
+    const fixed = getComputedStyle(s).position === "fixed";
+    const h = fixed ? Math.round(s.getBoundingClientRect().height) : 0;
+    document.documentElement.style.setProperty("--sheet-h", h + "px");
+  }
+  syncSheetSpace();
+  addEventListener("resize", syncSheetSpace);
 
   function paperHead() {
     const n = S.items.length;
