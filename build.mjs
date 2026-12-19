@@ -1856,7 +1856,7 @@ writeFileSync(join(ROOT, "assets", "search-index.json"), JSON.stringify(searchId
   const paths = [];
   const scan = (pre, dir) => {
     if (!existsSync(dir)) return;
-    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_")).sort()) {
+    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_") && !/^google[0-9a-z]+\.html$/i.test(x)).sort()) {
       paths.push(pre === "" && f === "index.html" ? "/" : `/${pre}${f}`);
     }
   };
@@ -1927,7 +1927,7 @@ const FAVICON = `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,
   let n = 0;
   for (const dir of [ROOT, join(ROOT, "chapters"), join(ROOT, "papers"), join(ROOT, "q")]) {
     if (!existsSync(dir)) continue;
-    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_"))) {
+    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_") && !/^google[0-9a-z]+\.html$/i.test(x))) {
       const p = join(dir, f);
       let h = readFileSync(p, "utf8");
       if (!h.includes("</head>")) continue;
@@ -1949,7 +1949,7 @@ const FAVICON = `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,
   const byHash = new Map();
   for (const [pre, dir] of [["", ROOT], ["chapters/", join(ROOT, "chapters")], ["papers/", join(ROOT, "papers")], ["q/", join(ROOT, "q")]]) {
     if (!existsSync(dir)) continue;
-    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && x !== "_preview.html").sort()) {
+    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && x !== "_preview.html" && !/^google[0-9a-z]+\.html$/i.test(x)).sort()) {
       const h = readFileSync(join(dir, f), "utf8");
       const m = h.match(/<link rel="stylesheet" href="(?:\.\.\/)*assets\/base\.([0-9a-f]{8})\.css">/);
       const page = pre + f;
