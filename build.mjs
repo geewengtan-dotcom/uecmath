@@ -1723,6 +1723,57 @@ for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `${c.id}.html`), 
 for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `practice-${c.id}.html`), practiceHtml(c), "utf8");
 for (const p of papers) writeFileSync(join(ROOT, "papers", `${p.slug}.html`), paperHtml(p), "utf8");
 
+/* ---------- 单题页 q/<id>.html ----------
+   id = <paper-slug>[-<section>]-q<no>；section 为空（试卷一选择题）时省略。
+   1,401 页逐字节复用 qcard()，只把三处 <details class="fold"> 改成默认展开（open），
+   这样搜索引擎能直接抓到解答，视觉与章节页完全一致，不新增任何 CSS。 */
+const qIdOf = (p, q) => `${p.slug}-${q.section ? `${q.section}-` : ""}q${q.no}`;
+const QSINGLE = [];
+for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSINGLE.push({ p, q });
+{
+  const seen = new Map();
+  for (const { p, q } of QSINGLE) {
+    const id = qIdOf(p, q);
+    if (seen.has(id)) throw new Error(`单题 id 冲突：${id}（${seen.get(id)} 与 ${p.slug}）`);
+    seen.set(id, p.slug);
+  }
+  if (QSINGLE.length !== TOTAL_Q) throw new Error(`单题总数 ${QSINGLE.length} ≠ ${TOTAL_Q}`);
+  mkdirSync(join(ROOT, "q"), { recursive: true });
+  const NAVS = `display:flex;justify-content:space-between;gap:12px;margin:34px 0 40px;padding-top:16px;border-top:1px solid rgba(31,43,37,.14);font-size:14px`;
+  const qPage = (p, q, i) => {
+    const id = qIdOf(p, q);
+    const prev = QSINGLE[i - 1], next = QSINGLE[i + 1];
+    const stem = String(q.zh || q.en || "").replace(/\$[^$]*\$/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim().slice(0, 150);
+    const label = q.label ?? q.no;
+    const body = qcard(q, p)
+      .replace(/<details class="fold/g, '<details open class="fold')
+      .replace(/data-mk-url="papers\//g, 'data-mk-url="../papers/');
+    const navLink = (t, sub) => (t
+      ? `<a href="${qIdOf(t.p, t.q)}.html" style="text-decoration:none;color:inherit;max-width:46%"><span style="display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(31,43,37,.5)">${sub}</span><span style="display:block;margin-top:3px">${esc(t.p.year)} ${esc(t.p.school)} · Q${esc(String(t.q.label ?? t.q.no))}</span></a>`
+      : `<span style="max-width:46%"></span>`);
+    return `<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(String(label))} · ${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
+<meta name="description" content="${esc(stem)}">
+<link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
+${FONTLINK}
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css"></head>
+<body data-lang="en">
+${header(p.school, "../", p.schoolEn || p.school)}
+<main>
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a> / <a href="../papers/${p.slug}.html">${esc(p.year)} ${esc(p.school)}</a> / <span>Q${esc(String(label))}</span></div>
+    ${body}
+    <nav style="${NAVS}">${navLink(prev, "上一题")}${navLink(next, "下一题")}</nav>
+  </div>
+</main>
+${LANGJS}
+</body></html>`;
+  };
+  QSINGLE.forEach(({ p, q }, i) => writeFileSync(join(ROOT, "q", `${qIdOf(p, q)}.html`), qPage(p, q, i), "utf8"));
+  console.log(`q pages: ${QSINGLE.length} → q/（${new Set(QSINGLE.map(({ p, q }) => qIdOf(p, q))).size} 个唯一 id）`);
+}
+
 /* ---------- 按需取数桶：api/<chNN>/b<KK>.json ----------
    每桶是 { "<题锚>": { nqimg, hint, sol } }，值为构建期排好版的 HTML 片段。
    构建期硬断言：每章桶内题锚集合 == 该章笔记卡题锚集合（不重不漏），全局合计对得上卡数。 */
@@ -1849,7 +1900,7 @@ const stripPerf = (h) =>
 const FAVICON = `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E">`;
 {
   let n = 0;
-  for (const dir of [ROOT, join(ROOT, "chapters"), join(ROOT, "papers")]) {
+  for (const dir of [ROOT, join(ROOT, "chapters"), join(ROOT, "papers"), join(ROOT, "q")]) {
     if (!existsSync(dir)) continue;
     for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_"))) {
       const p = join(dir, f);
@@ -1871,7 +1922,7 @@ const FAVICON = `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,
 {
   const lines = [];
   const byHash = new Map();
-  for (const [pre, dir] of [["", ROOT], ["chapters/", join(ROOT, "chapters")], ["papers/", join(ROOT, "papers")]]) {
+  for (const [pre, dir] of [["", ROOT], ["chapters/", join(ROOT, "chapters")], ["papers/", join(ROOT, "papers")], ["q/", join(ROOT, "q")]]) {
     if (!existsSync(dir)) continue;
     for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && x !== "_preview.html").sort()) {
       const h = readFileSync(join(dir, f), "utf8");

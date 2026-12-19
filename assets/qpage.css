@@ -1,0 +1,11 @@
+/* 单题页专用：只处理窄屏下"标签挤占正文"和"正文意外居中"两个问题。
+   宽屏不动；4 组 base.*.css 一个字节都没改。 */
+@media (max-width:720px){
+  .srow{display:block}
+  .srow .slabel{display:block;min-width:0;padding-top:0;margin-bottom:1px}
+  .srow .stext{display:block}
+  .fold-body{padding-left:16px;padding-right:14px}
+  .qcard .stem,.qcard .stext,.qcard .pbody,.qcard .part .stem{text-align:left}
+  .part .pbody{text-align:left}
+  .ftab{max-width:100%}
+}
