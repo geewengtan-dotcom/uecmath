@@ -212,6 +212,28 @@ details.fold[data-k="sol"]>summary .fico{color:var(--accent);border-color:var(--
   .opts{grid-template-columns:1fr}
 }
 
+/* 窄屏顶栏与全站统一：品牌/⌘K/语言一行，导航独占第二行。
+   drill 有自己的 drill.css、不加载 base.*.css，所以这套规则要在这里再写一遍——
+   否则 360px 下 6 个导航项会被挤成一字一行。
+   顶栏改为 static（不再吸附），配置条改从 0 吸附，这样滚动时只吃 48px。 */
+@media (max-width:640px){
+  .topbar{position:static}
+  .topbar .wrap{height:auto;flex-wrap:wrap;row-gap:6px;padding:8px 16px}
+  .brand{order:1}
+  .cmdk-btn{order:2;margin-left:auto}
+  .lang{order:3}
+  .nav{order:4;flex:1 0 100%;gap:0;font-size:13px;justify-content:space-between;flex-wrap:nowrap}
+  .nav a{white-space:nowrap}
+  /* 配置条：窄屏改成换行铺开 + 按钮独占一行，不做横滑。
+     横滑没有提示，390 下「题量 / 难度 / 限时」三组全在屏幕外，等于看不见。 */
+  .bar{position:static}
+  .bar-in{flex-wrap:wrap;row-gap:8px}
+  .bar-scroll{flex:1 0 100%;flex-wrap:wrap;overflow:visible;gap:8px 10px}
+  .btn-run{width:100%;justify-content:center;margin-left:0}
+  /* 窄屏没有任何吸附元素了，跳转只需留一点缝 */
+  .qcard{scroll-margin-top:12px}
+}
+
 /* 打印：只留卷面，去掉导航、配置条、答题卡与批注控件 */
 @media print{
   html,body{background:#fff}
