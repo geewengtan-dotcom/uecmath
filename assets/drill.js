@@ -324,7 +324,10 @@
   matrix.addEventListener("click", (e) => {
     const b = e.target.closest("[data-jump]"); if (!b) return;
     const el = document.getElementById(`qc-${b.dataset.jump}`);
-    if (el) el.scrollIntoView({ block: "center" });
+    /* 用 start + .qcard 的 scroll-margin-top 落位，不用 center：
+       卡片比视口高时，center 会把题头推到 sticky 顶栏后面（顶栏 57+bar ~57=114px），
+       而 start + scroll-margin 无论卡多高都停在顶栏下沿之内。 */
+    if (el) el.scrollIntoView({ block: "start" });
   });
 
   function submit() {
