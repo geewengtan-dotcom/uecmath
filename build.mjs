@@ -1843,10 +1843,35 @@ for (const [slug, d] of qmap) {
   const p = papers.find((x) => x.slug === slug);
   for (const q of d.questions) {
     const qAnchor = `${q.section ? `q${q.section}-` : "q"}${q.no}`;
-    searchIdx.push({ k: "q", t: `${p ? p.year + " " + p.school : slug} · ${q.label || q.no} · ${q.topicZh || ""}`, s: `p.${q.page} · ${String(q.zh || q.en || "").replace(/\$+/g, "").slice(0, 60)}`, u: `papers/${slug}.html#${qAnchor}` });
+    searchIdx.push({ k: "q", t: `${p ? p.year + " " + p.school : slug} · ${q.label || q.no} · ${q.topicZh || ""}`, s: `p.${q.page} · ${String(q.zh || q.en || "").replace(/\$+/g, "").slice(0, 60)}`, u: p ? `q/${qIdOf(p, q)}.html` : `papers/${slug}.html#${qAnchor}` });
   }
 }
 writeFileSync(join(ROOT, "assets", "search-index.json"), JSON.stringify(searchIdx), "utf8");
+
+/* ---------- sitemap.xml + robots.txt ----------
+   只列 HTML 静态页，不列 api/ 与 assets/。根目录的 index.html 折成 /，其余按目录顺序。
+   q/ 的 1,401 个单题页是本轮主要收录对象；不写 lastmod，避免每次构建变化引起反复抓取。 */
+{
+  const SITE = "https://uecmath.geeweng-tan.workers.dev";
+  const paths = [];
+  const scan = (pre, dir) => {
+    if (!existsSync(dir)) return;
+    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_")).sort()) {
+      paths.push(pre === "" && f === "index.html" ? "/" : `/${pre}${f}`);
+    }
+  };
+  scan("", ROOT);
+  scan("chapters/", join(ROOT, "chapters"));
+  scan("papers/", join(ROOT, "papers"));
+  scan("q/", join(ROOT, "q"));
+  writeFileSync(
+    join(ROOT, "sitemap.xml"),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`,
+    "utf8",
+  );
+  writeFileSync(join(ROOT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`, "utf8");
+  console.log(`sitemap: ${paths.length} urls · robots.txt`);
+}
 
 /* 只渲染某一组题的预览页：ONLY=p2a,p2b node build.mjs → _preview.html */
 if (process.env.ONLY) {
