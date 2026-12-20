@@ -1,7 +1,7 @@
 /* 组卷工作区 —— 与站点同一套纸感变量，只新增布局与交互件 */
 :root{
   color-scheme:light dark;
-  --bg:#f4f3ef; --card:#fff; --surface:#fff; --sheet:#faf9f5; --subtle:#f2f1ed;
+  --bg:#f4f3ef; --card:#fff; --surface:#fff; --sheet:#faf9f5; --subtle:#f2f1ed; --seg-on:#fff;
   --ink:#1b1a17; --body:#3b3934; --muted:#66635b; --faint:#8a8578;
   --line:#e8e6e0; --line-strong:#d3d0c7;
   --accent:#2c4788; --accent-soft:rgba(44,71,136,.08); --on-accent:#fff;
@@ -13,13 +13,25 @@
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#121214; --card:#1a1a1d; --surface:#1a1a1d; --sheet:#222226; --subtle:#222226;
+    --bg:#121214; --card:#1a1a1d; --surface:#1a1a1d; --sheet:#222226; --subtle:#222226; --seg-on:#34343b;
     --ink:#f0efec; --body:#d2d0ca; --muted:#a19e96; --faint:#848078;
     --line:#2b2b30; --line-strong:#3d3d44;
     --accent:#9db4ff; --accent-soft:rgba(157,180,255,.12); --on-accent:#121214;
     --ok:#6fcf97; --ok-soft:rgba(111,207,151,.12); --warn:#e3a86b; --warn-soft:rgba(227,168,107,.14);
     --hi:color-mix(in srgb,#ffd84d 30%,transparent);
   }
+}
+/* 手动切换（顶栏 浅色/深色/跟随系统）：跟随系统 = 不写 data-theme；深色要单独一份，
+   因为媒体查询管不到「系统是浅色、用户选深色」。与 build.mjs 的 THEME_CSS 同名块保持一致。 */
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#121214; --card:#1a1a1d; --surface:#1a1a1d; --sheet:#222226; --subtle:#222226; --seg-on:#34343b;
+  --ink:#f0efec; --body:#d2d0ca; --muted:#a19e96; --faint:#848078;
+  --line:#2b2b30; --line-strong:#3d3d44;
+  --accent:#9db4ff; --accent-soft:rgba(157,180,255,.12); --on-accent:#121214;
+  --ok:#6fcf97; --ok-soft:rgba(111,207,151,.12); --warn:#e3a86b; --warn-soft:rgba(227,168,107,.14);
+  --hi:color-mix(in srgb,#ffd84d 30%,transparent);
 }
 *{box-sizing:border-box}
 html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
@@ -32,20 +44,70 @@ body [data-lang]{display:none}
 body[data-lang="zh"] [data-lang="zh"],body[data-lang="en"] [data-lang="en"]{display:revert}
 
 /* 顶栏 */
-.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
-.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
-.navwrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--ink);font-size:15px}
-.brand i{width:20px;height:20px;border-radius:var(--radius);background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 11px var(--mono);font-style:normal}
-.brand small{font-weight:400;color:var(--faint);font-size:12px;margin-left:5px;font-family:var(--serif);font-style:italic}
-.nav{display:flex;gap:16px;font-size:13.5px;color:var(--muted)}
-.nav a[aria-current]{color:var(--ink);font-weight:600}
-.cmdk-btn{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:var(--radius);padding:4px 9px;font:500 11.5px var(--mono);cursor:pointer;transition:border-color .15s ease,color .15s ease,transform .12s ease}
-.cmdk-btn:hover{border-color:var(--line-strong);color:var(--ink)}
-.cmdk-btn:active{transform:scale(.97)}
-.lang{display:flex;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:transparent}
-.lang button{border:0;background:transparent;font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--muted);padding:5px 10px;cursor:pointer;transition:background .15s ease,color .15s ease}
-.lang button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+/* ===== topbar v3：白底细边顶栏（对标 100milionseek）=====
+   高度固定 56px：assets/.bar{top:56px} 吸在它下面，改高度要连带改这里。
+   与 build.mjs 里 THEME_CSS 的同名块保持一致（drill 不加载 base.*.css，所以这里再放一份）。 */
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.brand{display:flex;align-items:center;gap:9px;flex:none;font-weight:700;font-size:16.5px;letter-spacing:-.02em;color:var(--ink)}
+.brand i{width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 14px var(--mono);font-style:normal}
+.brand small{display:none}
+.navwrap{display:flex;align-items:center;gap:8px;min-width:0}
+.nav{display:flex;align-items:center;gap:2px;margin-right:6px;font-size:14px;color:var(--muted)}
+.nav a{padding:6px 11px;border-radius:8px;white-space:nowrap;transition:background .15s ease,color .15s ease}
+.nav a:hover{color:var(--ink);background:var(--subtle)}
+.nav a[aria-current]{color:var(--ink);background:var(--subtle);font-weight:500}
+.nav .nav-drill{display:none}
+.topbar .cmdk-btn{height:32px;padding:0 10px;border-radius:8px}
+.lang{display:flex;align-items:center;gap:2px;height:32px;padding:0 3px 0 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted)}
+.lang button{height:24px;min-width:28px;padding:0 6px;border:0;border-radius:6px;background:transparent;font:500 11.5px var(--mono);letter-spacing:.04em;color:var(--muted);cursor:pointer;transition:background .15s ease,color .15s ease}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed="true"]{background:var(--subtle);color:var(--ink)}
+.theme{display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:var(--subtle)}
+.theme button{display:grid;place-items:center;width:26px;height:26px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer;transition:background .15s ease,color .15s ease}
+.theme button:hover{color:var(--ink)}
+:root[data-theme="light"] .theme [data-set-theme="light"],:root[data-theme="dark"] .theme [data-set-theme="dark"],:root:not([data-theme]) .theme [data-set-theme="system"]{background:var(--seg-on);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 1px 2px rgba(0,0,0,.08)}
+.lang::before,.theme button::before{content:"";flex:none;width:14px;height:14px;background:currentColor;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+.lang::before{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18'/%3E%3C/svg%3E");margin-right:3px}
+.theme [data-set-theme="light"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.theme [data-set-theme="dark"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z'/%3E%3C/svg%3E")}
+.theme [data-set-theme="system"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='12' rx='2'/%3E%3Cpath d='M8 20h8M12 16v4'/%3E%3C/svg%3E")}
+.nav-cta{display:inline-flex;align-items:center;height:34px;padding:0 16px;border-radius:10px;background:var(--ink);color:var(--bg);font:600 13.5px var(--sans);white-space:nowrap;transition:opacity .15s ease,transform .12s ease}
+.nav-cta:hover{opacity:.86}
+.nav-cta:active{transform:scale(.97)}
+/* 窄屏：品牌 / ⌘K / 语言 / 主题 一行，导航独占第二行，整条不吸附（读长解答时不占版面）。
+   主按钮「组卷」在窄屏退回导航里的普通链接。
+   断点 860 与 build.mjs 的 THEME_CSS 一致：761–823 桌面版排不下，会把黑色主按钮挤出右缘。 */
+@media(max-width:860px){
+  .topbar{position:static;background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none}
+  .topbar .wrap{flex-wrap:wrap;height:auto;gap:0 8px;padding:0 16px}
+  .brand{order:1;height:48px}
+  .navwrap{display:contents}
+  .cmdk-btn{order:2;margin-left:auto}
+  .lang{order:3}
+  .theme{order:4}
+  .nav{order:5;flex:1 0 100%;width:100%;height:38px;margin:0;justify-content:space-between;border-top:1px solid var(--line);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;font-size:13px}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{padding:5px 8px}
+  .nav .nav-drill{display:inline-block}
+  .nav-cta{display:none}
+}
+@media(max-width:560px){
+  .lang{padding-left:3px}
+  .lang::before{display:none}
+  .nav{font-size:12.5px}
+  .nav a{padding:5px 6px}
+}
+@media(max-width:360px){
+  .topbar .wrap{gap:0 6px;padding:0 13px}
+  .brand{gap:7px;font-size:15px}
+  .brand i{width:24px;height:24px;border-radius:7px;font-size:12px}
+  .topbar .cmdk-btn{padding:0 7px}
+  .lang button{min-width:24px;padding:0 4px}
+  .theme button{width:24px;height:24px}
+  .nav{font-size:12px}
+  .nav a{padding:5px 3px}
+}
 
 /* 配置条 */
 .bar{position:sticky;top:56px;z-index:25;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line)}
@@ -189,8 +251,6 @@ details.fold[data-k="sol"]>summary .fico{color:var(--accent);border-color:var(--
 .result button{margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:var(--radius);padding:5px 12px;font:500 12.5px var(--sans);cursor:pointer}
 
 @media (max-width:960px){
-  .brand small{display:none}
-  .nav{gap:11px;font-size:12.5px}
   .main{grid-template-columns:1fr;gap:0;padding-bottom:calc(var(--sheet-h,110px) + 24px)}
   .col-s{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:28;padding:0 12px 12px}
   .sheet{border-radius:10px;padding:10px 12px 12px;border:1px solid var(--line-strong)}
@@ -212,18 +272,10 @@ details.fold[data-k="sol"]>summary .fico{color:var(--accent);border-color:var(--
   .opts{grid-template-columns:1fr}
 }
 
-/* 窄屏顶栏与全站统一：品牌/⌘K/语言一行，导航独占第二行。
-   drill 有自己的 drill.css、不加载 base.*.css，所以这套规则要在这里再写一遍——
-   否则 360px 下 6 个导航项会被挤成一字一行。
-   顶栏改为 static（不再吸附），配置条改从 0 吸附，这样滚动时只吃 48px。 */
-@media (max-width:640px){
-  .topbar{position:static}
-  .topbar .wrap{height:auto;flex-wrap:wrap;row-gap:6px;padding:8px 16px}
-  .brand{order:1}
-  .cmdk-btn{order:2;margin-left:auto}
-  .lang{order:3}
-  .nav{order:4;flex:1 0 100%;gap:0;font-size:13px;justify-content:space-between;flex-wrap:nowrap}
-  .nav a{white-space:nowrap}
+/* 窄屏：顶栏已在上面的 topbar v3 块里于 ≤860px 拆成两行并改为 static（不再吸附），
+   断点必须与那里一致——顶栏一旦不吸附，配置条就不能再 top:56px 吸在它下面，
+   所以这里同一断点把配置条也改成 static，滚动时不会留出一条空隙。 */
+@media (max-width:860px){
   /* 配置条：窄屏改成换行铺开 + 按钮独占一行，不做横滑。
      横滑没有提示，390 下「题量 / 难度 / 限时」三组全在屏幕外，等于看不见。 */
   .bar{position:static}

@@ -117,18 +117,6 @@ body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);fon
   background-size:24px 24px;background-attachment:fixed}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1000px;margin:0 auto;padding:0 26px}
-.topbar{position:sticky;top:0;z-index:20;background:rgba(244,243,239,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
-.brand{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--ink);font-size:15px;letter-spacing:-.01em}
-.brand i{width:20px;height:20px;border-radius:3px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 11px var(--mono);font-style:normal}
-.brand small{font-weight:400;color:var(--faint);font-size:12px;margin-left:5px;font-family:var(--serif);font-style:italic}
-.nav{display:flex;gap:18px;font-size:13.5px;color:var(--muted)}
-.navwrap{display:flex;align-items:center;gap:18px;min-width:0}
-.nav a:hover{color:var(--ink)}
-.lang{display:flex;gap:0;border:1px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;background:var(--card)}
-.lang button{border:0;background:transparent;font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--muted);padding:5px 10px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--accent);color:#fff}
-
 .hero{padding-top:52px;padding-bottom:10px}
 .kicker{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
 .hero h1{font-family:var(--serif);font-weight:400;font-size:42px;color:var(--ink);margin:14px 0 10px;letter-spacing:-1px;line-height:1.06}
@@ -315,17 +303,6 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 @media(max-width:820px){.opts{grid-template-columns:1fr}.hero h1{font-size:32px}}
 @media(max-width:640px){
   .wrap{padding:0 16px}
-  .topbar .wrap{height:50px;gap:10px}
-  .brand small{display:none}
-  .brand{gap:7px;font-size:14.5px}
-  .nav{gap:13px;font-size:12.5px}
-  /* 手机：链接横向滑动，语言开关始终留在右边 */
-  .navwrap{flex:1 1 auto;min-width:0;gap:10px;justify-content:flex-end}
-  .nav{flex:0 1 auto;min-width:0;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 0}
-  .nav::-webkit-scrollbar{display:none}
-  .nav a{flex:none}
-  .lang{flex:none}
-  .lang button{padding:4px 8px;font-size:11px}
   .hero{padding-top:30px;padding-bottom:6px}
   .hero h1{font-size:27px;letter-spacing:-.6px}
   .stats{gap:0;row-gap:12px}
@@ -351,19 +328,6 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
   .plist{grid-template-columns:1fr}
   .filters{flex-direction:column;align-items:stretch;gap:6px}
   .filters .grp{margin-right:0}
-  /* 顶栏：窄屏拆两行，导航独占第二行，整条不吸附（读长解答时不占版面）。
-     原来 6 项挤在约 110px 的横滑区里，只能看见 2 项，Drill 被切成 Dri。 */
-  .topbar{position:static}
-  .topbar.topbar{backdrop-filter:none;-webkit-backdrop-filter:none}
-  .topbar .wrap{flex-wrap:wrap;height:auto;align-items:center;row-gap:0}
-  .brand{order:1;height:46px}
-  .navwrap{display:contents}
-  .cmdk-btn{order:2;margin-left:auto}
-  .lang{order:3;margin-left:8px;flex:none}
-  .nav{order:4;flex:1 0 100%;width:100%;display:flex;justify-content:space-between;gap:0;
-       height:35px;align-items:center;border-top:1px solid var(--line);
-       overflow-x:auto;overflow-y:hidden;font-size:12.5px;padding:0}
-  .nav a{padding:0 1px}
   /* 真值表：右缘渐隐，提示右边还有列（末端只吃右内边距，正文不受伤）。 */
   .ftab{-webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 24px),rgba(0,0,0,.28) 100%);mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 24px),rgba(0,0,0,.28) 100%)}
 }
@@ -378,9 +342,7 @@ body[data-lang="en"] [data-lang="zh"]{display:none}
 }
 @media(max-width:360px){
   .wrap{padding:0 13px}
-  .nav{gap:0;font-size:12px}
   .hero h1{font-size:22px}
-  .brand{font-size:14px}
 }
 `;
 
@@ -388,7 +350,7 @@ const THEME_CSS = `
 /* ===== theme v2：简约覆盖层 ===== */
 :root{
   color-scheme:light dark;
-  --bg:#f4f3ef; --surface:#fff; --subtle:#f2f1ed;
+  --bg:#f4f3ef; --surface:#fff; --subtle:#f2f1ed; --seg-on:#fff;
   --line:#e8e6e0; --line-strong:#d3d0c7;
   --ink:#1b1a17; --body:#3b3934; --muted:#66635b;
   --accent:#2c4788; --ok:#1f7a4a; --warn:#8a5426; --on-accent:#fff;
@@ -407,15 +369,90 @@ const THEME_CSS = `
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#121214; --surface:#1a1a1d; --subtle:#222226;
+    --bg:#121214; --surface:#1a1a1d; --subtle:#222226; --seg-on:#34343b;
     --line:#2b2b30; --line-strong:#3d3d44;
     --ink:#f0efec; --body:#d2d0ca; --muted:#a19e96;
     --accent:#9db4ff; --ok:#6fcf97; --warn:#e3a86b; --on-accent:#121214;
     --hi:color-mix(in srgb,#ffd84d 30%,transparent);
   }
 }
+/* 手动切换：顶栏的 浅色 / 深色 / 跟随系统。跟随系统 = 不写 data-theme，由上面的媒体查询接管；
+   深色要单独一份，因为媒体查询管不到「系统是浅色、用户选深色」。 */
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#121214; --surface:#1a1a1d; --subtle:#222226; --seg-on:#34343b;
+  --line:#2b2b30; --line-strong:#3d3d44;
+  --ink:#f0efec; --body:#d2d0ca; --muted:#a19e96;
+  --accent:#9db4ff; --ok:#6fcf97; --warn:#e3a86b; --on-accent:#121214;
+  --hi:color-mix(in srgb,#ffd84d 30%,transparent);
+}
 body{background-image:none}
-.topbar{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px)}
+/* ===== topbar v3：白底细边顶栏（对标 100milionseek）=====
+   高度固定 56px：assets/drill.css 的 .bar{top:56px} 吸在它下面，改高度要连带改那边。
+   图标用 mask 内嵌在这份共享 CSS 里，每页 HTML 不再各带一份 <svg>。 */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.brand{display:flex;align-items:center;gap:9px;flex:none;font-weight:700;font-size:16.5px;letter-spacing:-.02em;color:var(--ink)}
+.brand i{width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 14px var(--mono);font-style:normal}
+.brand small{display:none}
+.navwrap{display:flex;align-items:center;gap:8px;min-width:0}
+.nav{display:flex;align-items:center;gap:2px;margin-right:6px;font-size:14px;color:var(--muted)}
+.nav a{padding:6px 11px;border-radius:8px;white-space:nowrap;transition:background .15s ease,color .15s ease}
+.nav a:hover{color:var(--ink);background:var(--subtle)}
+.nav a[aria-current]{color:var(--ink);background:var(--subtle);font-weight:500}
+.nav .nav-drill{display:none}
+.topbar .cmdk-btn{height:32px;padding:0 10px;border-radius:8px}
+.lang{display:flex;align-items:center;gap:2px;height:32px;padding:0 3px 0 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted)}
+.lang button{height:24px;min-width:28px;padding:0 6px;border:0;border-radius:6px;background:transparent;font:500 11.5px var(--mono);letter-spacing:.04em;color:var(--muted);cursor:pointer;transition:background .15s ease,color .15s ease}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed="true"]{background:var(--subtle);color:var(--ink)}
+.theme{display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:var(--subtle)}
+.theme button{display:grid;place-items:center;width:26px;height:26px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer;transition:background .15s ease,color .15s ease}
+.theme button:hover{color:var(--ink)}
+:root[data-theme="light"] .theme [data-set-theme="light"],:root[data-theme="dark"] .theme [data-set-theme="dark"],:root:not([data-theme]) .theme [data-set-theme="system"]{background:var(--seg-on);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 1px 2px rgba(0,0,0,.08)}
+.lang::before,.theme button::before{content:"";flex:none;width:14px;height:14px;background:currentColor;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+.lang::before{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18'/%3E%3C/svg%3E");margin-right:3px}
+.theme [data-set-theme="light"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E")}
+.theme [data-set-theme="dark"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z'/%3E%3C/svg%3E")}
+.theme [data-set-theme="system"]{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='12' rx='2'/%3E%3Cpath d='M8 20h8M12 16v4'/%3E%3C/svg%3E")}
+.nav-cta{display:inline-flex;align-items:center;height:34px;padding:0 16px;border-radius:10px;background:var(--ink);color:var(--bg);font:600 13.5px var(--sans);white-space:nowrap;transition:opacity .15s ease,transform .12s ease}
+.nav-cta:hover{opacity:.86}
+.nav-cta:active{transform:scale(.97)}
+/* 窄屏：品牌 / ⌘K / 语言 / 主题 一行，导航独占第二行，整条不吸附（读长解答时不占版面）。
+   主按钮「组卷」在窄屏退回导航里的普通链接。
+   断点 860：桌面版一行排开需要约 772px 内容宽（≈824 视口），761–823 之间会把黑色主按钮挤出右缘、
+   被裁掉一半（768 的 iPad 竖屏正是这一段）。860 留 36px 余量。drill.css 的同名断点必须一致。 */
+@media(max-width:860px){
+  .topbar{position:static;background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none}
+  .topbar .wrap{flex-wrap:wrap;height:auto;gap:0 8px}
+  .brand{order:1;height:48px}
+  .navwrap{display:contents}
+  .cmdk-btn{order:2;margin-left:auto}
+  .lang{order:3}
+  .theme{order:4}
+  .nav{order:5;flex:1 0 100%;width:100%;height:38px;margin:0;justify-content:space-between;border-top:1px solid var(--line);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;font-size:13px}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{padding:5px 8px}
+  .nav .nav-drill{display:inline-block}
+  .nav-cta{display:none}
+}
+@media(max-width:560px){
+  .lang{padding-left:3px}
+  .lang::before{display:none}
+  .nav{font-size:12.5px}
+  .nav a{padding:5px 6px}
+}
+@media(max-width:360px){
+  .topbar .wrap{gap:0 6px}
+  .brand{gap:7px;font-size:15px}
+  .brand i{width:24px;height:24px;border-radius:7px;font-size:12px}
+  .topbar .cmdk-btn{padding:0 7px}
+  .lang button{min-width:24px;padding:0 4px}
+  .theme button{width:24px;height:24px}
+  .nav{font-size:12px}
+  .nav a{padding:5px 3px}
+}
 .hero h1 .mk{background:none;padding:0}
 .mkick{background:var(--subtle);color:var(--muted)}
 .mode,.rcard,.phead,.qcard,.chcard,.recentbar{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:none;transition:border-color .15s ease}
@@ -497,9 +534,6 @@ body{background-image:none}
 .fbtn{background:transparent;border-color:var(--line);border-radius:var(--r-sm);min-height:32px;padding:4px 12px}
 .fbtn:hover{background:var(--subtle)}
 .fbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.lang{background:transparent;border-color:var(--line);border-radius:var(--r-sm)}
-.lang button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
-.brand i{border-radius:var(--r-sm)}
 .chip,.badge,.cchip{border-radius:999px;padding:1px 8px}
 .chip{color:var(--accent);background:var(--accent-soft);border-color:var(--accent-line)}
 .badge{color:var(--muted);border-color:var(--line)}
@@ -523,12 +557,28 @@ body{background-image:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 `;
 
-const header = (sub, pre = "", subEn = "") => `<div class="topbar"><div class="wrap">
+/* 顶栏导航：[当前页键, 路径, 中文, 英文]。cur 由各页面生成处在构建期传入，
+   当前页直接带 aria-current，不靠运行时 JS 判断，所以首屏就是对的、不会闪。
+   「组卷」出现两次：桌面端是最右侧的黑色主按钮（.nav-cta），窄屏退回导航里的普通链接（.nav-drill），
+   两份里只有一份显示（display:none 同时把另一份移出无障碍树）。 */
+const NAV = [
+  ["papers", "index.html", "题库", "Papers"],
+  ["chapters", "chapters/index.html", "章节", "Chapters"],
+  ["drill", "drill.html", "组卷", "Drill"],
+  ["notes", "chapters/notes.html", "笔记", "Notes"],
+  ["mistakes", "mistakes.html", "错题本", "Mistakes"],
+  ["about", "about.html", "说明", "About"],
+];
+const navA = (pre, cur, [k, href, zh, en], cls = "") =>
+  `<a${cls ? ` class="${cls}"` : ""} href="${pre}${href}"${cur === k ? ' aria-current="page"' : ""} data-zh="${zh}" data-en="${en}">${zh}</a>`;
+const header = (sub, pre = "", subEn = "", cur = "") => `<div class="topbar"><div class="wrap">
   <a class="brand" href="${pre}index.html"><i>μ</i>uecmath<small${subEn ? ` data-zh="${esc(sub)}" data-en="${esc(subEn)}"` : ""}>${esc(sub)}</small></a>
   <div class="navwrap">
-    <nav class="nav"><a href="${pre}index.html" data-zh="题库" data-en="Papers">题库</a><a href="${pre}chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="${pre}drill.html" data-zh="组卷" data-en="Drill">组卷</a><a href="${pre}chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="${pre}mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="${pre}about.html" data-zh="说明" data-en="About">说明</a></nav>
-    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)"><span>⌘K</span></button>
+    <nav class="nav" aria-label="Main">${NAV.map((n) => navA(pre, cur, n, n[0] === "drill" ? "nav-drill" : "")).join("")}</nav>
+    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)" aria-label="Search"><span>⌘K</span></button>
     <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
+    <div class="theme" role="group" aria-label="Theme · 主题"><button type="button" data-set-theme="light" aria-pressed="false" aria-label="Light · 浅色" title="Light · 浅色"></button><button type="button" data-set-theme="dark" aria-pressed="false" aria-label="Dark · 深色" title="Dark · 深色"></button><button type="button" data-set-theme="system" aria-pressed="true" aria-label="System · 跟随系统" title="System · 跟随系统"></button></div>
+    ${navA(pre, cur, NAV[2], "nav-cta")}
   </div>
 </div></div>`;
 
@@ -538,7 +588,7 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=4";s.defer=true;document.head.appendChild(s);})();
 </script>`;
 
 /* ---------- 首页 ---------- */
@@ -578,7 +628,7 @@ const indexHtml = () => `<!DOCTYPE html>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css">${G_PAGE.link()}</head>
 <body data-lang="en">
-${header("题库", "", "Papers")}
+${header("题库", "", "Papers", "papers")}
 <main>
   <div class="wrap hero" style="padding-bottom:2px">
     <span class="kicker" data-zh="UEC 高级数学 · 复习站" data-en="UEC Advanced Maths · Study">UEC 高级数学 · 复习站</span>
@@ -829,7 +879,7 @@ const paperHtml = (p) => {
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}</head>
 <body data-lang="en">
-${header(p.school, "../", p.schoolEn || p.school)}
+${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
   <div class="wrap">
     <div class="crumbs"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a> / ${p.year} / <span data-zh="${esc(p.school)}" data-en="${esc(p.schoolEn || p.school)}">${esc(p.school)}</span></div>
@@ -875,7 +925,7 @@ const aboutHtml = () => `<!DOCTYPE html>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css">${G_PAGE.link()}</head>
 <body data-lang="en">
-${header("说明", "", "About")}
+${header("说明", "", "About", "about")}
 <main><div class="wrap">
   <div class="hero"><span class="kicker">About</span><h1 data-zh="这个站是怎么做的" data-en="How this site is made">这个站是怎么做的</h1></div>
   <div class="note" style="font-size:14.5px;line-height:2">
@@ -1127,7 +1177,7 @@ const CH_CSS = `
 @media(max-width:640px){.qrow{grid-template-columns:1fr;gap:4px}.qrow .mt{text-align:left}}
 `;
 
-const chHead = (sub, subEn, pre) => header(sub, pre, subEn);
+const chHead = (sub, subEn, pre, cur = "chapters") => header(sub, pre, subEn, cur);
 
 const chaptersIndexHtml = () => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -1246,7 +1296,7 @@ const notesIndexHtml = () => {
 ${FONTLINK}
 ${G_NOTES.link("../")}</head>
 <body data-lang="en">
-${chHead("笔记", "Handwritten notes", "../")}
+${chHead("笔记", "Handwritten notes", "../", "notes")}
 <main><div class="wrap">
   <div class="crumbs"><a href="index.html" data-zh="章节" data-en="Chapters">章节</a> / <span data-zh="手写笔记" data-en="Handwritten notes">手写笔记</span></div>
   <div class="phead">
@@ -1580,6 +1630,10 @@ const NOTES_CSS_EXTRA = `
 .chcard.nnone:hover{border-color:var(--border)}
 .nds{display:flex;flex-wrap:wrap;gap:3px 9px;margin:9px 0 0;font-family:var(--mono);font-size:10.5px;color:var(--muted,#7b766c)}
 `;
+/* 主题启动脚本：必须在 <head> 里、样式表之前同步执行，把用户上次选的浅色/深色写到 <html data-theme>，
+   否则刷新时会先闪一下系统主题。「跟随系统」= 不写属性。挂在 link() 上是因为全站每页都有且只有一次。
+   只用 ES5 语法；localStorage 被禁用时 try 吞掉，退回跟随系统。 */
+const THEME_BOOT = `<script>try{var t=localStorage.getItem("uecmath-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>`;
 /* 冻结值来自改前快照：字节数与 sha256 前 8 位都对不上就说明样式被改过，直接中断构建 */
 const cssGroup = (src, frozenBytes, frozenHash) => {
   const bytes = Buffer.byteLength(src, "utf8");
@@ -1587,12 +1641,12 @@ const cssGroup = (src, frozenBytes, frozenHash) => {
   if (bytes !== frozenBytes || hash !== frozenHash) {
     throw new Error(`CSS 组内容漂移：期望 ${frozenBytes} B / ${frozenHash}，实际 ${bytes} B / ${hash}`);
   }
-  return { src, bytes, hash, file: `base.${hash}.css`, link: (pre = "") => `<link rel="stylesheet" href="${pre}assets/base.${hash}.css">` };
+  return { src, bytes, hash, file: `base.${hash}.css`, link: (pre = "") => `${THEME_BOOT}<link rel="stylesheet" href="${pre}assets/base.${hash}.css">` };
 };
-const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 32219, "093ccbbe"); // 根页 + 试卷页
-const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 38899, "a46f0b70"); // 章节页
-const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 39118, "cd0fe557"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 46962, "07d56878"); // 练习页（含 TP_CSS）
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 35937, "db24b28e"); // 根页 + 试卷页
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42617, "146e8e9a"); // 章节页
+const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 42836, "632be198"); // 笔记总页（多 219 B 专属规则）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 50680, "a8656e30"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */
@@ -1617,7 +1671,7 @@ const practiceHtml = (c) => {
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css"></head>
 <body data-lang="en" data-ch="${c.no}">
-${header(c.zh, "../", c.en)}
+${header(c.zh, "../", c.en, "chapters")}
 <main>
   <div class="tpwrap">
     <div class="tpheadbar"><a class="tpback" href="index.html" data-zh="← 章节总览" data-en="← All chapters">← 章节总览</a><span class="tpcnt"></span></div>
@@ -1662,7 +1716,7 @@ ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 ${G_PAGE.link()}</head>
 <body data-lang="en">
-${header("错题本", "", "Mistakes")}
+${header("错题本", "", "Mistakes", "mistakes")}
 <main><div class="wrap" style="padding-top:26px;padding-bottom:60px">
   <div class="phead">
     <span class="kicker" data-zh="本地错题本 · 不上传云端" data-en="Local Mistake Book · Browser Only">本地错题本 · 不上传云端</span>
@@ -1800,7 +1854,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css"></head>
 <body data-lang="en">
-${header(p.school, "../", p.schoolEn || p.school)}
+${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
   <div class="wrap">
     <div class="crumbs"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a> / <a href="../papers/${p.slug}.html">${esc(p.year)} ${esc(p.school)}</a> / <span>Q${esc(String(label))}</span></div>

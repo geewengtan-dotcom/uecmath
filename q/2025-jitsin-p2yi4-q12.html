@@ -4,15 +4,17 @@
 <meta name="description" content="已知函数 。图 1 中的阴影区域由曲线 与直线 围成。(a)、(b) 两小题各自独立。">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/2025-jitsin-p2yi4-q12.html">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/katex/katex.min.css"><link rel="stylesheet" href="../assets/base.093ccbbe.css"><link rel="stylesheet" href="../assets/qpage.css"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+<link rel="stylesheet" href="../assets/katex/katex.min.css"><script>try{var t=localStorage.getItem("uecmath-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script><link rel="stylesheet" href="../assets/base.db24b28e.css"><link rel="stylesheet" href="../assets/qpage.css"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E"><style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script></head>
 <body data-lang="en">
 <div class="topbar"><div class="wrap">
   <a class="brand" href="../index.html"><i>μ</i>uecmath<small data-zh="大山脚日新独立中学" data-en="Jit Sin Independent High School">大山脚日新独立中学</small></a>
   <div class="navwrap">
-    <nav class="nav"><a href="../index.html" data-zh="题库" data-en="Papers">题库</a><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a href="../drill.html" data-zh="组卷" data-en="Drill">组卷</a><a href="../chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="../mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="../about.html" data-zh="说明" data-en="About">说明</a></nav>
-    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)"><span>⌘K</span></button>
+    <nav class="nav" aria-label="Main"><a href="../index.html" aria-current="page" data-zh="题库" data-en="Papers">题库</a><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a><a class="nav-drill" href="../drill.html" data-zh="组卷" data-en="Drill">组卷</a><a href="../chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="../mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="../about.html" data-zh="说明" data-en="About">说明</a></nav>
+    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)" aria-label="Search"><span>⌘K</span></button>
     <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
+    <div class="theme" role="group" aria-label="Theme · 主题"><button type="button" data-set-theme="light" aria-pressed="false" aria-label="Light · 浅色" title="Light · 浅色"></button><button type="button" data-set-theme="dark" aria-pressed="false" aria-label="Dark · 深色" title="Dark · 深色"></button><button type="button" data-set-theme="system" aria-pressed="true" aria-label="System · 跟随系统" title="System · 跟随系统"></button></div>
+    <a class="nav-cta" href="../drill.html" data-zh="组卷" data-en="Drill">组卷</a>
   </div>
 </div></div>
 <main>
@@ -136,6 +138,6 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=4";s.defer=true;document.head.appendChild(s);})();
 </script>
 </body></html>

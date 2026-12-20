@@ -44,13 +44,14 @@ console.log("drill.json", (size / 1048576).toFixed(2), "MB");
 
 const chList = metas.map((m) => ({ no: m.no, id: m.id, zh: m.zh, en: m.en, n: byCh[m.no] || 0 }));
 
-const VER = process.env.DRILL_VER || "20261219c";
+const VER = process.env.DRILL_VER || "20261220a";
 const html = `<!DOCTYPE html>
 <html lang="zh"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>组卷练习 · uecmath</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script>try{var t=localStorage.getItem("uecmath-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/drill.css?v=${VER}">
 <style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
@@ -58,12 +59,16 @@ const html = `<!DOCTYPE html>
 </head><body data-lang="zh">
 <header class="topbar"><div class="wrap">
   <a class="brand" href="index.html"><i>μ</i>uecmath<small data-zh="题库" data-en="Papers">题库</small></a>
-  <nav class="nav">
-    <a href="index.html" data-zh="题库" data-en="Papers">题库</a><a href="chapters/index.html" data-zh="章节" data-en="Chapters">章节</a>
-    <a href="drill.html" aria-current="page" data-zh="组卷" data-en="Drill">组卷</a><a href="chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="about.html" data-zh="说明" data-en="About">说明</a>
-  </nav>
-  <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)"><span>⌘K</span></button>
-  <div class="lang"><button data-lang-btn="zh" aria-pressed="true">ZH</button><button data-lang-btn="en" aria-pressed="false">EN</button></div>
+  <div class="navwrap">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" data-zh="题库" data-en="Papers">题库</a><a href="chapters/index.html" data-zh="章节" data-en="Chapters">章节</a>
+      <a class="nav-drill" href="drill.html" aria-current="page" data-zh="组卷" data-en="Drill">组卷</a><a href="chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="about.html" data-zh="说明" data-en="About">说明</a>
+    </nav>
+    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)" aria-label="Search"><span>⌘K</span></button>
+    <div class="lang"><button data-lang-btn="zh" aria-pressed="true">ZH</button><button data-lang-btn="en" aria-pressed="false">EN</button></div>
+    <div class="theme" role="group" aria-label="Theme · 主题"><button type="button" data-set-theme="light" aria-pressed="false" aria-label="Light · 浅色" title="Light · 浅色"></button><button type="button" data-set-theme="dark" aria-pressed="false" aria-label="Dark · 深色" title="Dark · 深色"></button><button type="button" data-set-theme="system" aria-pressed="true" aria-label="System · 跟随系统" title="System · 跟随系统"></button></div>
+    <a class="nav-cta" href="drill.html" aria-current="page" data-zh="组卷" data-en="Drill">组卷</a>
+  </div>
 </div></header>
 
 <div class="bar"><div class="wrap bar-in">
@@ -100,7 +105,7 @@ const html = `<!DOCTYPE html>
 <script src="assets/katex/katex.min.js"></script>
 <script src="data/drill.js"></script>
 <script src="assets/drill.js?v=${VER}"></script>
-<script>(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=3";document.head.appendChild(s);})();</script>
+<script>(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=4";document.head.appendChild(s);})();</script>
 </body></html>`;
 
 fs.writeFileSync(path.join(ROOT, "drill.html"), html, "utf8");

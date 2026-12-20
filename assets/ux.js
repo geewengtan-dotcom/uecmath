@@ -220,6 +220,29 @@
     if (e.target.closest("#cmdkBtn")) openCmdk();
   });
 
+  /* ---------- 5. 主题切换：浅色 / 深色 / 跟随系统 ----------
+     「跟随系统」= <html> 上不写 data-theme（由 CSS 的 prefers-color-scheme 接管），所以存储里也不留值。
+     首屏的 data-theme 由 <head> 里的启动脚本同步写好（避免闪色）；这里只负责点击与 aria-pressed 同步。 */
+  const THEME_KEY = "uecmath-theme";
+  const themeNow = () => {
+    const t = document.documentElement.getAttribute("data-theme");
+    return t === "light" || t === "dark" ? t : "system";
+  };
+  const syncTheme = () => {
+    const cur = themeNow();
+    document.querySelectorAll("[data-set-theme]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.setTheme === cur)));
+  };
+  syncTheme();
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-set-theme]");
+    if (!b) return;
+    const t = b.dataset.setTheme;
+    if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    else document.documentElement.removeAttribute("data-theme");
+    try { if (t === "system") localStorage.removeItem(THEME_KEY); else localStorage.setItem(THEME_KEY, t); } catch (err) {}
+    syncTheme();
+  });
+
   /* 本文件由 LANGJS 动态异步插入（defer 对动态脚本无效），加载时机常晚于 DOMContentLoaded：
      就绪后广播一次，让错题本等页面等待 window.uecMistakes 再渲染。 */
   document.dispatchEvent(new CustomEvent("uec:ux-ready", { detail: { mistakes: true, confirm: true } }));
