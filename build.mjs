@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync
 import { gzipSync } from "node:zlib";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { applyHead } from "./tools/head-hints.mjs";
 
 const ROOT = fileURLToPath(new URL(".", import.meta.url));
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
@@ -2036,34 +2037,19 @@ if (process.env.ONLY) {
   if (bad.length) console.warn(`!! 双语属性含标签 ${bad.length} 处\n  ` + bad.slice(0, 5).join("\n  "));
 }
 
-/* 站点图标：内联 SVG data URI。有 <link rel="icon"> 后浏览器不再自动请求 /favicon.ico，
-   避免 headless 检查脚本把 favicon 404 记成 FAIL；子目录页也无需相对路径。 */
-/* 跨页体感：预渲染 + 跨文档视图转场。
-   1) Speculation Rules：鼠标按下那一刻才开始预渲染目标页（conservative，不悬停乱抓，省流量），
-      点击生效时目标页通常已渲染完，跳过白屏与字体/公式重排。
-      Safari / Firefox 不认这条规则，会当普通内联脚本忽略，退化为原来的整页跳转。
-   2) @view-transition：Chrome 126+ 整页跳转走淡入淡出，不再硬切；尊重 reduce-motion。
-   幂等：每次 build 先剥掉旧的一段再按需插回，改规则后重建即可全站更新。 */
-const PERF = `<style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
-<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script>`;
-const stripPerf = (h) =>
-  h
-    .replace(/<style>@view-transition\{navigation:auto\}[^<]*<\/style>\s*/g, "")
-    .replace(/<script type="speculationrules">[\s\S]*?<\/script>\s*/g, "");
-const FAVICON = `<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231f6b4a'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' font-style='italic' text-anchor='middle' fill='%23f7f2e7'%3E%CE%BC%3C/text%3E%3C/svg%3E">`;
+/* 站点图标 + 跨页体感（预渲染 / 视图转场）的常量与幂等补丁，统一放在
+   tools/head-hints.mjs：tools/drill.mjs 也 import 同一份，两边写出的字节才一致，
+   否则 build 与 drill 谁后跑谁就把 drill.html 改掉（曾经差一个换行）。 */
 {
   let n = 0;
   for (const dir of [ROOT, join(ROOT, "chapters"), join(ROOT, "papers"), join(ROOT, "q")]) {
     if (!existsSync(dir)) continue;
     for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_") && !/^google[0-9a-z]+\.html$/i.test(x))) {
       const p = join(dir, f);
-      let h = readFileSync(p, "utf8");
+      const h = readFileSync(p, "utf8");
       if (!h.includes("</head>")) continue;
-      h = stripPerf(h);
-      let add = "";
-      if (!/rel=["']icon["']/.test(h)) add += FAVICON;
-      add += PERF;
-      writeFileSync(p, h.replace("</head>", add + "</head>"), "utf8");
+      const nh = applyHead(h);
+      if (nh !== h) writeFileSync(p, nh, "utf8");
       n++;
     }
   }

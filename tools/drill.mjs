@@ -3,6 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { applyHead } from "./head-hints.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CH_DIR = path.join(ROOT, "chapters");
@@ -55,8 +56,6 @@ const html = `<!DOCTYPE html>
 <script>try{var t=localStorage.getItem("uecmath-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/drill.css?v=${VER}">
-<style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
-<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.{pdf,webp,png,jpg,jpeg,svg,json,js,css}"}}]},"eagerness":"conservative"}]}</script>
 </head><body data-lang="zh">
 <header class="topbar"><div class="wrap">
   <a class="brand" href="index.html"><i>μ</i>uecmath<small data-zh="题库" data-en="Papers">题库</small></a>
@@ -109,5 +108,5 @@ const html = `<!DOCTYPE html>
 <script>(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=4";document.head.appendChild(s);})();</script>
 </body></html>`;
 
-fs.writeFileSync(path.join(ROOT, "drill.html"), html, "utf8");
+fs.writeFileSync(path.join(ROOT, "drill.html"), applyHead(html), "utf8");
 console.log("wrote drill.html");
