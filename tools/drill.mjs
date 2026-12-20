@@ -2,8 +2,9 @@
 // 只写 drill 相关文件，不动任何既有页面。
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname).replace(/^\/([A-Za-z]:)/, "$1"), "..");
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CH_DIR = path.join(ROOT, "chapters");
 
 const metas = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "chapters.json"), "utf8"));
