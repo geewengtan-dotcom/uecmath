@@ -1,5 +1,4 @@
 node_modules/
-package-lock.json
 .DS_Store
 Thumbs.db
 
@@ -17,3 +16,8 @@ _*.html
 .env
 .env.local
 
+# archive/ 里只入库验收脚本，一次性探针与截图不入库
+archive/_*
+archive/ui-probe/
+archive/*.png
+archive/*.html

@@ -15,6 +15,7 @@ const papers = read("data/papers.json")
   .sort((a, b) => b.year - a.year || a.school.localeCompare(b.school, "zh") || a.slug.localeCompare(b.slug));
 const qfiles = readdirSync(join(ROOT, "data"))
   .filter((f) => /^questions-.*\.json$/.test(f))
+  .sort() /* 显式排序：Windows 的 readdir 本来按字母序，Linux 不保证；不排会让题的顺序随机器变 */
   .map((f) => "data/" + f);
 const qmap = new Map();
 for (const f of qfiles) {
