@@ -1,0 +1,65 @@
+# PR 校验流水线：只做检查，不碰发布链路。写错了最坏结果是 PR 红灯，线上不受影响。
+# 触发：PR 与手动触发；直推 main 不跑（避免与发布流水线抢跑），所以 main 需要分支保护兜住。
+# 耗时约 4–5 分钟：npm ci 15s + build 150s + drill 15s + 三件套 60s。
+name: verify
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+# 只读：这一步只构建与校验，不写回仓库、不碰 Cloudflare。
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: 取代码
+        uses: actions/checkout@v4
+
+      - name: 装 Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # 必须 npm ci 而不是 npm install：ci 只认 package-lock.json，装出来的 katex
+      # 一定是 0.19.1。用 install 会按 ^ 规则升到 0.20.x，KaTeX 排版一变，
+      # build.mjs 里四个 CSS 字节数断言就会全红。
+      - name: 按锁文件装依赖
+        run: npm ci
+
+      - name: 构建站点
+        run: node build.mjs
+
+      # 顺序：build 必须在前，drill 读的是 build 产出的 chapters/practice-NN.html 里的 q-data。
+      # 反向依赖（build 给 drill.html 补 head hints）已经消除：两边都走
+      # tools/head-hints.mjs 的同一个 applyHead()，谁先谁后写出的字节都一样。
+      - name: 生成组卷页
+        run: node tools/drill.mjs
+
+      - name: 三件套验收
+        run: |
+          node archive/verify-buckets.mjs
+          node archive/qlink-check.mjs
+          node archive/q4-check.mjs
+
+      # 过渡期的保险丝：CI 构建出的东西必须与仓库里提交的完全一致。
+      # 用 git status --porcelain 而不是 git diff --exit-code：后者漏掉新增的
+      # 未跟踪文件（例如改了 CSS 会新生成一个带新 hash 的 base.*.css）。
+      - name: 产物必须与提交内容一致
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::构建产物与仓库内容不一致，以下是差异："
+            git status --porcelain
+            git diff --stat
+            exit 1
+          fi
+          echo "产物与提交内容一致"
