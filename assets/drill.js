@@ -203,7 +203,7 @@
       ${partsHtml(q)}
       ${q.op && q.op.length ? optHtml(q, i) : ""}
       ${q.op && q.op.length ? "" : `<div class="workspace"><span data-lang="zh">作答区 · 在纸上写</span><span data-lang="en">Working space · write on paper</span></div>`}
-      ${q.fig ? `<figure class="qfig"><img src="assets/papers/${esc(q.s)}/${esc(q.fig.src)}" alt="${t("题图", "Question figure")}" loading="lazy">${q.fig.caption ? `<figcaption>${bi(q.fig.caption, q.fig.captionEn)}</figcaption>` : ""}</figure>` : ""}
+      ${q.fig ? `<figure class="qfig"><img src="assets/papers/${esc(q.s)}/${esc(q.fig.src)}" alt="${t("题图", "Question figure")}" loading="lazy">${q.fig.caption ? `<figcaption>${bi(q.fig.captionZh || q.fig.caption, q.fig.captionEn || (q.fig.captionZh ? q.fig.caption : ""))}</figcaption>` : ""}</figure>` : ""}
       ${verdictHtml(q, i)}
       ${(() => {
         const hasSol = !!((q.sol && q.sol.length) || q.alt);
