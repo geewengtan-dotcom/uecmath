@@ -39,6 +39,13 @@
   const doneKey = (q) => `uec-done-${q.s}-${q.a}${q.pl ? "-" + q.pl.replace(/\W+/g, "") : ""}`;
   const draftKey = (q) => `uec-draft-${q.s}-${q.a}${q.pl ? "-" + q.pl.replace(/\W+/g, "") : ""}`;
   const isDone = (q) => LS.get(doneKey(q), "") === "1";
+  /* 「对答案」展开状态：键与 doneKey 同款，筛选重渲染后保留 */
+  const REVEAL = new Set();
+  const revKey = (q) => `uec-rev-${q.s}-${q.a}${q.pl ? "-" + q.pl.replace(/\W+/g, "") : ""}`;
+  /* 图注两套键名并存：captionZh+caption / caption+captionEn，中文槽绝不回落到英文 */
+  const figZh = (f) => (f && (f.captionZh || f.caption)) || "";
+  const figEn = (f) => (f && (f.captionEn || (f.captionZh ? f.caption : ""))) || "";
+  const isEN = () => document.documentElement.lang === "en" || document.body.dataset.lang === "en";
 
   /* ---------- 按小节分组 ---------- */
   const groups = (() => {
@@ -51,10 +58,12 @@
   })();
 
   /* ---------- 题目卡 ---------- */
-  function optHtml(q) {
+  function optHtml(q, rev) {
     return (q.op || []).map((o, i) => {
       const body = typeof o === "string" ? tex(o) : bi(o.zh, o.en);
-      return `<li class="tpo${q.an === i ? " keyed" : ""}"><span class="tpk">${"ABCD"[i]}</span><span>${body}</span>${q.an === i ? '<em class="tag-ans" data-zh="答案" data-en="Key">答案</em>' : ""}</li>`;
+      const hit = q.an === i;
+      /* 答案不在渲染时预标：li 只带 data-ans，绿色边框与「答案」角标全部靠 .revealed 打开 */
+      return `<li class="tpo${hit && rev ? " ans" : ""}" data-ans="${hit ? 1 : 0}"><span class="tpk">${"ABCD"[i]}</span><span>${body}</span><em class="tag-ans" data-zh="答案" data-en="Key"${hit && rev ? "" : " hidden"}>答案</em></li>`;
     }).join("");
   }
 
@@ -68,7 +77,7 @@
   function partHtml(q) {
     if (!q.parts || !q.parts.length) return "";
     return q.parts
-      .map((p) => `<div class="tppart">
+      .map((p) => `<div class="part tppart">
         <span class="plabel">${esc(p.l)}</span>
         <div class="pbody">
           <p class="stem"><span data-lang="zh">${tex(p.zh || p.en)}</span><span data-lang="en">${tex(p.en)}</span></p>
@@ -87,6 +96,7 @@
 
   function qCard(q, i) {
     const done = isDone(q);
+    const rev = REVEAL.has(revKey(q));
     const mkKey = `p:${q.s}:${q.a}${q.pl ? ":" + q.pl : ""}`;
     const mkOn = window.uecMistakes ? window.uecMistakes.has(mkKey) : false;
     const lvMatch = String(q.bz || "").match(/L(\d)/);
@@ -95,7 +105,7 @@
     const stemSrc = String(q.zh || q.en || "");
     let stemPlain = stemSrc.slice(0, 200);
     if ((stemPlain.match(/\$/g) || []).length % 2) stemPlain = stemPlain.slice(0, stemPlain.lastIndexOf("$")).trim() + "…";
-    return `<article class="tpqcard" id="q-${i}" data-i="${i}" data-lv="${lvNum}" data-done="${done ? "1" : "0"}">
+    return `<article class="tpqcard${rev ? " revealed" : ""}" id="q-${i}" data-i="${i}" data-lv="${lvNum}" data-done="${done ? "1" : "0"}">
       <div class="tpqhead">
         <div class="qhead-top">
           <div class="tpqno-inline">
@@ -120,11 +130,11 @@
       <div class="tpcard">
         <p class="tpstem"><span data-lang="zh">${tex(q.zh || q.en)}</span><span data-lang="en">${tex(q.en)}</span></p>
         ${q.iss ? `<details class="fold issue" data-k="issue" data-lazy="1"><summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span></summary><div class="fold-body"></div></details>` : ""}
+        ${q.fig ? `<figure class="tpfig"><img src="../assets/papers/${q.s}/${esc(q.fig.src)}" alt="${esc(q.fig.alt || "题图")}"${q.fig.w && q.fig.h ? ` width="${q.fig.w}" height="${q.fig.h}"` : ""} loading="lazy">${(figZh(q.fig) || figEn(q.fig)) ? `<figcaption>${bi(figZh(q.fig), figEn(q.fig))}</figcaption>` : ""}</figure>` : ""}
         ${tableHtml(q.tbl)}
         ${partHtml(q)}
-        ${q.op.length ? `<ol class="opts tpopts">${optHtml(q)}</ol>` : ""}
-        ${q.fig ? `<figure class="tpfig"><img src="../assets/papers/${q.s}/${esc(q.fig.src)}" alt="${esc(q.fig.alt || "题图")}" loading="lazy">${q.fig.caption ? `<figcaption>${bi(q.fig.caption, q.fig.captionEn)}</figcaption>` : ""}</figure>` : ""}
-        ${q.op.length ? `<div class="tpkeyrow"><button type="button" class="tplink" data-act="key" data-zh="对答案" data-en="Show key">对答案</button></div>` : ""}
+        ${q.op.length ? `<ol class="opts tpopts">${optHtml(q, rev)}</ol>` : ""}
+        ${q.op.length ? `<div class="tpkeyrow"><button type="button" class="tplink" data-act="key" data-zh="${rev ? "收起答案" : "对答案"}" data-en="${rev ? "Hide key" : "Show key"}" aria-expanded="${rev}">${rev ? "收起答案" : "对答案"}</button></div>` : ""}
         ${q.hint ? `<details class="fold hint" data-k="hint" data-lazy="1"><summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint">提示 · 卡住了再看</span></summary><div class="fold-body"></div></details>` : ""}
         ${(q.sol.length || q.alt) ? `<details class="fold sol" data-k="sol" data-lazy="1"><summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span></summary><div class="fold-body"></div></details>` : ""}
       </div>
@@ -221,9 +231,20 @@
           applyToggle();
         }
       } else if (btn.dataset.act === "key") {
-        const on = card.querySelectorAll(".tpo.ans").length === 0;
-        card.querySelectorAll(".tpo").forEach((li, i) => li.classList.toggle("ans", on && i === q.an));
+        const on = !card.classList.contains("revealed");
+        card.classList.toggle("revealed", on);
+        card.querySelectorAll(".tpo").forEach((li) => {
+          const hit = li.dataset.ans === "1";
+          li.classList.toggle("ans", on && hit);
+          const tag = li.querySelector(".tag-ans");
+          if (tag) tag.hidden = !(on && hit);
+        });
+        if (on) REVEAL.add(revKey(q)); else REVEAL.delete(revKey(q));
         btn.setAttribute("aria-expanded", String(on));
+        const zh = on ? "收起答案" : "对答案";
+        const en = on ? "Hide key" : "Show key";
+        btn.dataset.zh = zh; btn.dataset.en = en;
+        btn.textContent = isEN() ? en : zh;
       }
     });
 

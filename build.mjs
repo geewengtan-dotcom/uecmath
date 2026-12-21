@@ -12,6 +12,30 @@ import { figZh, figEn, hasCaption } from "./tools/figcap.mjs";
 const ROOT = fileURLToPath(new URL(".", import.meta.url));
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 
+/* 题图尺寸：从 SVG 的 width/height 或 viewBox 取，写进 <img width height>，
+   让浏览器在图片到达前就按比例留出高度（消掉 CLS）。读不到就返回 null，不猜。 */
+const FIGDIMS = new Map();
+const figDims = (slug, src) => {
+  if (!slug || !src) return null;
+  const key = slug + "/" + src;
+  if (FIGDIMS.has(key)) return FIGDIMS.get(key);
+  let out = null;
+  try {
+    const p = join(ROOT, "assets", "papers", slug, src);
+    if (existsSync(p)) {
+      const head = readFileSync(p, "utf8").slice(0, 2000);
+      const wAttr = head.match(/<svg[^>]*\bwidth="([\d.]+)(?:px)?"/i);
+      const hAttr = head.match(/<svg[^>]*\bheight="([\d.]+)(?:px)?"/i);
+      const vb = head.match(/viewBox="([-\d.]+)[ ,]+([-\d.]+)[ ,]+([\d.]+)[ ,]+([\d.]+)"/i);
+      const w = wAttr ? Number(wAttr[1]) : vb ? Number(vb[3]) : 0;
+      const h = hAttr ? Number(hAttr[1]) : vb ? Number(vb[4]) : 0;
+      if (w > 0 && h > 0) out = { w: Math.round(w), h: Math.round(h) };
+    }
+  } catch {}
+  FIGDIMS.set(key, out);
+  return out;
+};
+
 const papers = read("data/papers.json")
   .slice()
   .sort((a, b) => b.year - a.year || a.school.localeCompare(b.school, "zh") || a.slug.localeCompare(b.slug));
@@ -109,7 +133,7 @@ const CSS = `
   --hi:#ffe483; --ok:#1f7a4a; --ok-soft:rgba(31,122,74,.10); --warn:#8a5426; --warn-soft:rgba(138,84,38,.10);
   --sans:"Hanken Grotesk","Inter","Noto Sans SC","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;
   --serif:"Newsreader","Noto Serif SC","Songti SC",Georgia,serif;
-  --mono:"IBM Plex Mono","JetBrains Mono","Cascadia Code",Consolas,monospace;
+  --mono:"IBM Plex Mono","JetBrains Mono","Cascadia Code",Consolas,"Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2",monospace;
   --shadow-hard:2px 2px 0 var(--line-strong);
   --radius:4px;
 }
@@ -591,7 +615,7 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"zh"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=4";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=5";s.defer=true;document.head.appendChild(s);})();
 </script>`;
 
 /* ---------- 首页 ---------- */
@@ -821,7 +845,7 @@ const qcard = (q, p, opt = {}) => {
           ${q.figure ? `<details class="fold fig">
             <summary><span class="fico">▣</span><span class="ftitle" data-zh="图 · 展开看题图" data-en="Figure">图 · 展开看题图</span><span class="fchev"></span></summary>
             <div class="fold-body figbox">
-              <img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}" loading="lazy">
+              <img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}"${(() => { const d = figDims(p.slug, q.figure.src); return d ? ` width="${d.w}" height="${d.h}"` : ""; })()} loading="lazy">
               ${hasCaption(q.figure) ? `<span class="figcap">${biText(figZh(q.figure), figEn(q.figure))}</span>` : ""}
             </div>
           </details>` : ""}
@@ -1518,7 +1542,8 @@ for (const [ch, list] of entriesByCh) {
       lv: e.p.level || "", pp: e.p.paper, sec: e.sec || "", lb: q.label ?? q.no, pl: pt ? pt.label : "",
       tz: q.topicZh, te: q.topicEn, mk: (pt && pt.marks) || q.marks || "", pg: q.page,
       en: q.en || "", zh: q.zh || "", op: q.options || [], an: q.options ? q.answer : null,
-      tbl: q.table || null, fig: q.figure || null,
+      tbl: q.table || null,
+      fig: q.figure ? { ...q.figure, ...(figDims(e.p.slug, q.figure.src) || {}) } : null,
       parts: (q.parts || []).map((x) => ({ l: x.label, en: x.en || "", zh: x.zh || "", mk: x.marks || "", ch: x.ch || null, sec: x.sec || "", tbl: x.table || null })),
       hint: q.hint || "", hintEn: q.hintEn || "", alt: q.alt || null, sol: q.solution || [],
       st: q.status || "", iss: q.issue || "", issEn: q.issueEn || "",
@@ -1575,9 +1600,12 @@ const TP_CSS = `
 .tpopts{list-style:none;padding:0;margin:14px 0 0}
 .tpo{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--border);border-radius:3px;margin-bottom:6px;font-size:14px;line-height:1.8}
 .tpo .tpk{font-family:var(--mono);font-size:11px;color:var(--faint)}
-.tpo.ans{border-color:var(--ink);background:var(--hi)}
-.tpfig{margin:14px 0 4px;text-align:center}
-.tpfig img{max-width:100%;background:var(--sheet);border:1px solid var(--border);border-radius:3px}
+.tpo.ans{border-color:var(--ok-line);background:var(--hi)}
+.tpqcard.revealed .tpo.ans{border-color:var(--ok-line)}
+.tpo .tag-ans[hidden]{display:none}
+.tppart{margin:4px 0 8px}
+.tpfig{margin:10px 0 6px;text-align:center}
+.tpfig img{max-width:100%;height:auto;background:var(--sheet);border:1px solid var(--border);border-radius:3px}
 .tpfig figcaption{font-size:12px;color:var(--faint);margin-top:6px}
 .tpask{margin:18px 0 10px}
 .tpask label{display:block;font-family:var(--mono);font-size:10.5px;color:var(--faint);margin-bottom:5px;letter-spacing:.03em}
@@ -1606,7 +1634,6 @@ const TP_CSS = `
 .zoomhint{display:block;margin-top:7px;text-align:right;font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.02em}
 .tpqcard+.tpqcard{margin-top:18px}
 .tpqsrc{display:block;font-family:var(--mono);font-size:11px;font-style:normal;color:var(--faint);margin-top:5px}
-.tpo.ans{border-color:var(--ink);background:var(--hi)}
 .tpkeyrow{display:flex;justify-content:flex-end;margin:10px 0 0}
 .tplink{background:none;border:0;border-bottom:1px dashed var(--accent-line);padding:1px 0;font-size:12px;color:var(--accent);cursor:pointer;font-family:inherit}
 .tplink:hover{border-bottom-color:var(--accent)}
@@ -1650,10 +1677,10 @@ const cssGroup = (src, frozenBytes, frozenHash, name = "") => {
   }
   return { src, bytes, hash, file: `base.${hash}.css`, link: (pre = "") => `${THEME_BOOT}<link rel="stylesheet" href="${pre}assets/base.${hash}.css">` };
 };
-const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 35937, "db24b28e", "G_PAGE"); // 根页 + 试卷页
-const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42617, "146e8e9a", "G_CHAPTER"); // 章节页
-const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 42836, "632be198", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 50680, "a8656e30", "G_PRACTICE"); // 练习页（含 TP_CSS）
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 35993, "66739175", "G_PAGE"); // 根页 + 试卷页
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42673, "07408a8d", "G_CHAPTER"); // 章节页
+const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 42892, "8eb5b417", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 50815, "81f47a81", "G_PRACTICE"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */
@@ -1708,7 +1735,7 @@ ${header(c.zh, "../", c.en, "chapters")}
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
 <script id="q-data" type="application/json">${data}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js?v=5"></script>
+<script src="../assets/topical.js?v=6"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
 <script src="../assets/fold-lazy.js?v=1" defer></script>

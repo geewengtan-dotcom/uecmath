@@ -8,7 +8,7 @@
   --hi:color-mix(in srgb,#ffd84d 55%,transparent); --ok:#1f7a4a; --ok-soft:rgba(31,122,74,.10); --warn:#8a5426; --warn-soft:rgba(138,84,38,.12);
   --sans:"Hanken Grotesk","Inter","Noto Sans SC","Microsoft YaHei UI",system-ui,sans-serif;
   --serif:"Newsreader","Noto Serif SC","Songti SC",Georgia,serif;
-  --mono:"IBM Plex Mono","JetBrains Mono","Cascadia Code",Consolas,monospace;
+  --mono:"IBM Plex Mono","JetBrains Mono","Cascadia Code",Consolas,"Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2",monospace;
   --radius:6px;
 }
 @media (prefers-color-scheme:dark){
@@ -204,7 +204,7 @@ body[data-lang="en"] .ph-l > span{display:none}
 .opt .cross{margin-left:auto;font:600 10.5px var(--mono);color:var(--warn)}
 .opts.locked .opt{cursor:default}
 .qfig{margin:0 0 12px}
-.qfig img{max-width:100%;border:1px solid var(--line);border-radius:6px;background:#fff}
+.qfig img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 .qfig figcaption{font-size:12px;color:var(--faint);margin-top:4px}
 
 /* 折叠 */
@@ -241,7 +241,10 @@ details.fold[data-k="sol"]>summary .fico{color:var(--accent);border-color:var(--
 .cell.bad{background:var(--warn);border-color:var(--warn);color:#fff}
 .legend{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--faint);margin-bottom:12px;flex-wrap:wrap}
 .legend i{width:9px;height:9px;border-radius:2px;display:inline-block}
-.lg-done{background:var(--accent)}.lg-flag{background:var(--warn)}.lg-none{background:var(--bg);border:1px solid var(--line-strong)}
+.lg-done{background:var(--accent)}.lg-ok{background:var(--ok)}.lg-bad{background:var(--warn)}
+.lg-flag{background:var(--bg);border:1px solid var(--line-strong);position:relative}
+.lg-flag::after{content:"";position:absolute;top:-1px;right:-1px;width:4px;height:4px;background:var(--warn);border-radius:0 2px 0 2px}
+.lg-none{background:var(--bg);border:1px solid var(--line-strong)}
 .btn-submit{width:100%;background:var(--ok);color:#fff;border:0;border-radius:var(--radius);padding:10px;font:600 14px var(--sans);cursor:pointer}
 .btn-submit:disabled{background:#cfd4c9;color:#fff;cursor:default}
 .btn-again{width:100%;margin-top:8px;background:var(--ink);color:#fff;border:0;border-radius:var(--radius);padding:10px;font:600 14px var(--sans);cursor:pointer}

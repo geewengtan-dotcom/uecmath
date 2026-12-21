@@ -81,7 +81,7 @@ ok(/data-qid="2025-peimin-q13"/.test(one), "article 带 data-qid");
 console.log("\n[6] assets/base.*.css");
 // 期望值不再手抄，直接取 build.mjs 里 G_* 的冻结值，免得改了 CSS 这份检查先失效。
 const bsrc = rd("build.mjs");
-const want = [...bsrc.matchAll(/cssGroup\(`[^`]*`,\s*(\d+),\s*"([0-9a-f]{8})"\)/g)].map((m) => ({
+const want = [...bsrc.matchAll(/cssGroup\(`[^`]*`,\s*(\d+),\s*"([0-9a-f]{8})"[^)]*\)/g)].map((m) => ({
   file: `base.${m[2]}.css`,
   bytes: Number(m[1]),
   hash: m[2],
