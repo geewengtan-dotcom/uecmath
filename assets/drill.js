@@ -398,10 +398,13 @@
     });
   });
   const savedLang = (() => { try { return localStorage.getItem("uecmath-lang"); } catch { return null; } })();
-  if (savedLang === "en") {
-    document.body.dataset.lang = "en";
-    document.querySelectorAll("[data-lang-btn]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.langBtn === "en")));
-  }
+  /* 取值顺序与全站 LANGJS 一致：?lang= > 存档 > 默认（默认 zh）。?lang= 只对本次生效，不写回存档。 */
+  const qLang = new URLSearchParams(location.search).get("lang");
+  const pickLang = qLang === "zh" || qLang === "en" ? qLang
+    : (savedLang === "zh" || savedLang === "en" ? savedLang : "zh");
+  if (pickLang === "en") document.body.dataset.lang = "en";
+  document.querySelectorAll("[data-lang-btn]").forEach((x) =>
+    x.setAttribute("aria-pressed", String(x.dataset.langBtn === pickLang)));
   applyLang();
 
   /* ---------- 布局诊断（?diag=1） ---------- */
