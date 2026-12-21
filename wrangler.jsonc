@@ -11,7 +11,12 @@
     "enabled": true
   },
   "assets": {
-    "directory": "."
+    "directory": ".",
+    // 全站是 .html 形态：sitemap 1,526 条、站内链接、已提交 GSC 的网址都是。
+    // 默认 auto-trailing-slash 会把每个 .html 307 到无后缀地址，每次点击多一跳。
+    // none = 原样返回；代价是 / 与 /chapters/ 不再自动解析 index.html，
+    // 由 _redirects 的两条 200 反代补回。
+    "html_handling": "none"
   },
   "previews": {}
 }

@@ -1,0 +1,5 @@
+# html_handling 设为 none 之后，Workers 不再自动把 / 解析到 index.html、
+# 也不再解析目录首页。这两条用 200 反代补回来（内容 200 直出，不产生跳转）。
+# 注意：Workers 静态资源的 _redirects 不支持 404 之类的改写，只支持 3xx 与 200 反代。
+/ /index.html 200
+/chapters/ /chapters/index.html 200
