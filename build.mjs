@@ -637,7 +637,7 @@ const card = (p) => `
       <div class="row2">
         <span data-zh="${esc(p.paper)}" data-en="${esc(paperEn(p))}">${esc(p.paper)}</span>
         ${p.isAnswer ? `<span>·</span><span data-zh="含答案" data-en="with answers">含答案</span>` : ""}
-        ${onlyPaperTwo(p) ? `<span>·</span><span data-zh="仅试卷二" data-en="Paper II only">仅试卷二</span>` : ""}
+        ${onlyPaperTwo(p) ? `<span>·</span><span data-zh="仅试卷二" data-en="Paper 2 only">仅试卷二</span>` : ""}
         <span>·</span><span data-zh="${p.pages} 页" data-en="${p.pages} pages">${p.pages} 页</span>
         ${qCount(p) ? `<span class="badge ok" data-zh="已录入 ${qCount(p)} 题" data-en="${qCount(p)} questions">已录入 ${qCount(p)} 题</span>`
                     : `<span class="badge wait" data-zh="题目待录入" data-en="Not catalogued">题目待录入</span>`}
@@ -702,8 +702,8 @@ ${header("题库", "", "Papers", "papers")}
       <div class="grp"><span class="lbl" data-zh="卷别" data-en="Paper">卷别</span>
         <button class="fbtn" data-filter="level" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
         <button class="fbtn" data-filter="level" data-value="AM" aria-pressed="false" data-zh="高级数学" data-en="Adv. Maths">高级数学</button>
-        <button class="fbtn" data-filter="level" data-value="I" aria-pressed="false" data-zh="卷 I" data-en="Paper I">卷 I</button>
-        <button class="fbtn" data-filter="level" data-value="II" aria-pressed="false" data-zh="卷 II" data-en="Paper II">卷 II</button>
+        <button class="fbtn" data-filter="level" data-value="I" aria-pressed="false" data-zh="试卷一" data-en="Paper 1">试卷一</button>
+        <button class="fbtn" data-filter="level" data-value="II" aria-pressed="false" data-zh="试卷二" data-en="Paper 2">试卷二</button>
       </div>
     </div>
     <div class="plist">${papers.map(card).join("")}</div>
@@ -917,7 +917,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
       <div class="pmeta">
         <div><b>${p.pages}</b><span data-zh="页扫描" data-en="pages">页扫描</span></div>
         <div><b>${qd ? qd.questions.length : 0}</b><span data-zh="题已录入" data-en="questions">题已录入</span></div>
-        ${onlyPaperTwo(p) ? `<div><b>II</b><span data-zh="仅试卷二" data-en="Paper II only">仅试卷二</span></div>` : ""}
+        ${onlyPaperTwo(p) ? `<div><b>II</b><span data-zh="仅试卷二" data-en="Paper 2 only">仅试卷二</span></div>` : ""}
       </div>
     </div>
     ${qd ? `<div class="note"><b data-zh="已录入 ${qd.questions.length} 题" data-en="${qd.questions.length} questions catalogued">已录入 ${qd.questions.length} 题</b>
