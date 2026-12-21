@@ -589,7 +589,7 @@ const setLang=(l)=>{const lang=l==="zh"?"zh":"en";document.body.dataset.lang=lan
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.setLang===lang)));
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
-const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"en"));
+const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"zh"));
 (()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=4";s.defer=true;document.head.appendChild(s);})();
 </script>`;
 
@@ -625,11 +625,11 @@ const TOTAL_Q = [...qmap.values()].reduce((s, d) => s + d.questions.length, 0);
 const TOTAL_SCHOOLS = new Set(papers.map((p) => p.school)).size;
 
 const indexHtml = () => `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>uecmath · UEC Advanced Maths by topic</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css">${G_PAGE.link()}</head>
-<body data-lang="en">
+<body data-lang="zh">
 ${header("题库", "", "Papers", "papers")}
 <main>
   <div class="wrap hero" style="padding-bottom:2px">
@@ -876,11 +876,11 @@ const paperHtml = (p) => {
   const gallery = p.pagesFiles.map((f, i) => `
       <a href="../${f}" target="_blank" rel="noopener"><img src="../${f}" alt="第 ${i + 1} 页" loading="lazy"><span>p.${i + 1}</span></a>`).join("");
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}</head>
-<body data-lang="en">
+<body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
   <div class="wrap">
@@ -922,11 +922,11 @@ ${LANGJS}
 
 /* ---------- 说明页 ---------- */
 const aboutHtml = () => `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css">${G_PAGE.link()}</head>
-<body data-lang="en">
+<body data-lang="zh">
 ${header("说明", "", "About", "about")}
 <main><div class="wrap">
   <div class="hero"><span class="kicker">About</span><h1 data-zh="这个站是怎么做的" data-en="How this site is made">这个站是怎么做的</h1></div>
@@ -1182,11 +1182,11 @@ const CH_CSS = `
 const chHead = (sub, subEn, pre, cur = "chapters") => header(sub, pre, subEn, cur);
 
 const chaptersIndexHtml = () => `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chapters · uecmath</title>
 ${FONTLINK}
 ${G_CHAPTER.link("../")}</head>
-<body data-lang="en">
+<body data-lang="zh">
 ${chHead("章节", "Chapters", "../")}
 <main><div class="wrap">
   <div class="hero" style="padding-bottom:8px">
@@ -1247,11 +1247,11 @@ const mixCropHtml = () => {
 
 /* 综合复习页：三份跨章综合卷的笔记，独立成页（页图 notes/mix/） */
 const mixedHtml = () => `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mixed revision · uecmath</title>
 ${FONTLINK}
 ${G_CHAPTER.link("../")}</head>
-<body data-lang="en">
+<body data-lang="zh">
 ${chHead("综合复习", "Mixed revision", "../")}
 <main><div class="wrap">
   <div class="crumbs"><a href="index.html" data-zh="章节" data-en="Chapters">章节</a> / <span data-zh="综合复习" data-en="Mixed revision">综合复习</span></div>
@@ -1293,11 +1293,11 @@ const notesIndexHtml = () => {
     return `<a class="chcard" href="${c.id}.html#notes"><span class="no">CH ${String(c.no).padStart(2, "0")}</span><h3>${esc(c.zh)}</h3><div class="en">${esc(c.en)}</div><div class="cnt">${list.length} <span data-zh="份" data-en="${list.length > 1 ? "sets" : "set"}">份</span> · ${pages} <span data-zh="页" data-en="${pages > 1 ? "pages" : "page"}">页</span> →</div><div class="nds">${ds}</div></a>`;
   }).join("");
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Notes · uecmath</title>
 ${FONTLINK}
 ${G_NOTES.link("../")}</head>
-<body data-lang="en">
+<body data-lang="zh">
 ${chHead("笔记", "Handwritten notes", "../", "notes")}
 <main><div class="wrap">
   <div class="crumbs"><a href="index.html" data-zh="章节" data-en="Chapters">章节</a> / <span data-zh="手写笔记" data-en="Handwritten notes">手写笔记</span></div>
@@ -1470,11 +1470,11 @@ const chapterHtml = (c) => {
   </section>` : "";
 
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CH ${c.no} ${esc(c.en)} · uecmath</title>
 ${FONTLINK}
 ${G_CHAPTER.link("../")}</head>
-<body data-lang="en">
+<body data-lang="zh">
 ${chHead(c.zh, c.en, "../")}
 <main><div class="wrap">
   <div class="crumbs"><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a> / CH ${c.no}</div>
@@ -1668,11 +1668,11 @@ const practiceHtml = (c) => {
   });
   const data = JSON.stringify(chData.get(c.no)).replace(/</g, "\\u003c");
   return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css"></head>
-<body data-lang="en" data-ch="${c.no}">
+<body data-lang="zh" data-ch="${c.no}">
 ${header(c.zh, "../", c.en, "chapters")}
 <main>
   <div class="tpwrap">
@@ -1712,12 +1712,12 @@ ${LANGJS}
 };
 
 const mistakesHtml = () => `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mistakes · uecmath</title>
 ${FONTLINK}
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 ${G_PAGE.link()}</head>
-<body data-lang="en">
+<body data-lang="zh">
 ${header("错题本", "", "Mistakes", "mistakes")}
 <main><div class="wrap" style="padding-top:26px;padding-bottom:60px">
   <div class="phead">
@@ -1849,13 +1849,13 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
       ? `<a href="${qIdOf(t.p, t.q)}.html" style="text-decoration:none;color:inherit;max-width:46%"><span style="display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(31,43,37,.5)">${sub}</span><span style="display:block;margin-top:3px">${esc(t.p.year)} ${esc(t.p.school)} · Q${esc(String(t.q.label ?? t.q.no))}</span></a>`
       : `<span style="max-width:46%"></span>`);
     return `<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(String(label))} · ${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css"></head>
-<body data-lang="en">
+<body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
   <div class="wrap">
