@@ -134,10 +134,11 @@ body[data-lang="zh"] [data-lang="zh"],body[data-lang="en"] [data-lang="en"]{disp
 /* 章节面板 */
 .chpanel{border-bottom:1px solid var(--line);background:var(--sheet)}
 .chpanel .wrap{padding:14px 24px 18px}
-.chpanel-hd{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);margin-bottom:10px}
-.chpanel-hd b{color:var(--ink);font-size:13px}
-.chpanel-hd span{font-family:var(--mono);margin-right:auto}
-.chpanel-hd button{background:transparent;border:1px solid var(--line-strong);border-radius:var(--radius);padding:2px 8px;font:500 12px var(--sans);color:var(--muted);cursor:pointer}
+.chpanel-hd{display:flex;align-items:center;gap:10px;row-gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:10px}
+.chpanel-hd b{color:var(--ink);font-size:13px;white-space:nowrap}
+.chpanel-hd span{font-family:var(--mono);margin-right:auto;white-space:nowrap}
+.chpanel-hd button{background:transparent;border:1px solid var(--line-strong);border-radius:var(--radius);padding:2px 8px;font:500 12px var(--sans);color:var(--muted);cursor:pointer;white-space:nowrap;flex:0 0 auto}
+.chpanel-hd .chacts{display:flex;gap:6px;flex:0 0 auto;margin-left:auto;align-items:center}
 .chgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-height:46vh;overflow:auto}
 .chip{display:flex;align-items:baseline;gap:6px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:6px 9px;font-size:12.5px;color:var(--body);cursor:pointer;text-align:left}
 .chip i{font:500 10.5px var(--mono);color:var(--faint);font-style:normal}

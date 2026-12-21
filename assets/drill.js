@@ -384,6 +384,7 @@
   const applyLang = () => {
     const l = document.body.dataset.lang === "en" ? "en" : "zh";
     document.documentElement.lang = l === "zh" ? "zh-CN" : "en";
+    document.title = l === "en" ? "Drill · uecmath" : "组卷练习 · uecmath";
     document.querySelectorAll("[data-zh][data-en]").forEach((el) => {
       const v = el.dataset[l];
       if (v != null) el.textContent = v;

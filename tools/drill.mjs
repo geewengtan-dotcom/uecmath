@@ -46,7 +46,7 @@ console.log("drill.json", (size / 1048576).toFixed(2), "MB");
 
 const chList = metas.map((m) => ({ no: m.no, id: m.id, zh: m.zh, en: m.en, n: byCh[m.no] || 0 }));
 
-const VER = process.env.DRILL_VER || "20261221c";
+const VER = process.env.DRILL_VER || "20261221e";
 const html = `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>组卷练习 · uecmath</title>
@@ -73,30 +73,30 @@ const html = `<!DOCTYPE html>
 
 <div class="bar"><div class="wrap bar-in">
   <div class="bar-scroll">
-  <button class="cfg" id="btnCh" aria-expanded="false"><b>章节</b><span id="chSummary">全部 35 章</span><i class="chev" aria-hidden="true">▾</i></button>
-  <div class="cfg-group" id="pGroup"><b>卷别</b><button data-p="all" class="on">全部</button><button data-p="p1">试卷一</button><button data-p="p2">试卷二</button></div>
-  <div class="cfg-group" id="nGroup"><b>题量</b><button data-n="10" class="on">10</button><button data-n="20">20</button><button data-n="27">27</button></div>
-  <div class="cfg-group" id="dGroup"><b>难度</b><button data-d="all" class="on">全部</button><button data-d="12">L1–2</button><button data-d="3">L3</button><button data-d="45">L4–5</button></div>
-  <div class="cfg-group" id="tGroup"><b>限时</b><button data-t="0" class="on">不限</button><button data-t="30">30′</button><button data-t="45">45′</button><button data-t="60">60′</button></div>
+  <button class="cfg" id="btnCh" aria-expanded="false"><b><span data-lang="zh">章节</span><span data-lang="en">Chapters</span></b><span id="chSummary">全部 35 章</span><i class="chev" aria-hidden="true">▾</i></button>
+  <div class="cfg-group" id="pGroup"><b><span data-lang="zh">卷别</span><span data-lang="en">Paper</span></b><button data-p="all" class="on"><span data-lang="zh">全部</span><span data-lang="en">All</span></button><button data-p="p1"><span data-lang="zh">试卷一</span><span data-lang="en">Paper 1</span></button><button data-p="p2"><span data-lang="zh">试卷二</span><span data-lang="en">Paper 2</span></button></div>
+  <div class="cfg-group" id="nGroup"><b><span data-lang="zh">题量</span><span data-lang="en">Questions</span></b><button data-n="10" class="on">10</button><button data-n="20">20</button><button data-n="27">27</button></div>
+  <div class="cfg-group" id="dGroup"><b><span data-lang="zh">难度</span><span data-lang="en">Level</span></b><button data-d="all" class="on"><span data-lang="zh">全部</span><span data-lang="en">All</span></button><button data-d="12">L1–2</button><button data-d="3">L3</button><button data-d="45">L4–5</button></div>
+  <div class="cfg-group" id="tGroup"><b><span data-lang="zh">限时</span><span data-lang="en">Time</span></b><button data-t="0" class="on"><span data-lang="zh">不限</span><span data-lang="en">No limit</span></button><button data-t="30">30′</button><button data-t="45">45′</button><button data-t="60">60′</button></div>
   </div>
-  <button class="btn-run" id="btnRun">抽题开始 <span>↻</span></button>
+  <button class="btn-run" id="btnRun"><span data-lang="zh">抽题开始</span><span data-lang="en">Start</span> <span>↻</span></button>
 </div>
 <div class="chpanel" id="chPanel" hidden><div class="wrap">
-  <div class="chpanel-hd"><b>选择章节</b><span id="chCount"></span><button id="chAll">全选</button><button id="chNone">清空</button><button id="chClose">收起</button></div>
+  <div class="chpanel-hd"><b><span data-lang="zh">选择章节</span><span data-lang="en">Select chapters</span></b><span id="chCount"></span><div class="chacts"><button id="chAll"><span data-lang="zh">全选</span><span data-lang="en">All</span></button><button id="chNone"><span data-lang="zh">清空</span><span data-lang="en">Clear</span></button><button id="chClose"><span data-lang="zh">收起</span><span data-lang="en">Close</span></button></div></div>
   <div class="chgrid" id="chGrid"></div>
 </div></div>
 </div>
 
 <main class="wrap main">
-  <section class="col-q" id="qcol"><p class="empty" id="qEmpty">选好条件，按「抽题开始」。默认从全站 1401 道试卷题里随机取 10 道。</p></section>
+  <section class="col-q" id="qcol"><p class="empty" id="qEmpty"><span data-lang="zh">选好条件，按「抽题开始」。默认从全站 1401 道试卷题里随机取 10 道。</span><span data-lang="en">Pick your filters, then press Start. By default it draws 10 random questions from all 1401 paper questions.</span></p></section>
   <aside class="col-s" id="sheetCol">
     <div class="sheet" id="sheet">
-      <div class="timer" id="timer"><span id="clock">--:--</span><small id="timerNote">不限时</small></div>
+      <div class="timer" id="timer"><span id="clock">--:--</span><small id="timerNote"><span data-lang="zh">不限时</span><span data-lang="en">No limit</span></small></div>
       <div class="matrix" id="matrix"></div>
-      <div class="legend"><i class="lg-done"></i>已答<i class="lg-flag"></i>存疑<i class="lg-none"></i>未答</div>
-      <button class="btn-submit" id="btnSubmit" disabled>交卷并批改</button>
-      <button class="btn-again" id="btnAgain" hidden>再来一组</button>
-      <p class="sheet-note">选择题自动批改；主观题按「自评」计数。作答只存在本机浏览器。</p>
+      <div class="legend"><i class="lg-done"></i><span data-lang="zh">已答</span><span data-lang="en">Done</span><i class="lg-flag"></i><span data-lang="zh">存疑</span><span data-lang="en">Flagged</span><i class="lg-none"></i><span data-lang="zh">未答</span><span data-lang="en">To do</span></div>
+      <button class="btn-submit" id="btnSubmit" disabled><span data-lang="zh">交卷并批改</span><span data-lang="en">Hand in &amp; mark</span></button>
+      <button class="btn-again" id="btnAgain" hidden><span data-lang="zh">再来一组</span><span data-lang="en">Another set</span></button>
+      <p class="sheet-note"><span data-lang="zh">选择题自动批改；主观题按「自评」计数。作答只存在本机浏览器。</span><span data-lang="en">Multiple choice is marked automatically; written answers count by your self-grade. Answers stay in this browser.</span></p>
     </div>
   </aside>
 </main>
