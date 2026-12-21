@@ -1637,19 +1637,23 @@ const NOTES_CSS_EXTRA = `
    否则刷新时会先闪一下系统主题。「跟随系统」= 不写属性。挂在 link() 上是因为全站每页都有且只有一次。
    只用 ES5 语法；localStorage 被禁用时 try 吞掉，退回跟随系统。 */
 const THEME_BOOT = `<script>try{var t=localStorage.getItem("uecmath-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>`;
-/* 冻结值来自改前快照：字节数与 sha256 前 8 位都对不上就说明样式被改过，直接中断构建 */
-const cssGroup = (src, frozenBytes, frozenHash) => {
+/* 冻结值来自改前快照：字节数与 sha256 前 8 位都对不上就说明样式被改过，直接中断构建。
+   有意改样式时用 CSS_UNFREEZE=1 node build.mjs 先拿到四组新值，写回常量后再正常构建；
+   这个开关只影响本地开发，CI 不带该变量，所以仍然严格。 */
+const CSS_UNFREEZE = process.env.CSS_UNFREEZE === "1";
+const cssGroup = (src, frozenBytes, frozenHash, name = "") => {
   const bytes = Buffer.byteLength(src, "utf8");
   const hash = createHash("sha256").update(src, "utf8").digest("hex").slice(0, 8);
   if (bytes !== frozenBytes || hash !== frozenHash) {
-    throw new Error(`CSS 组内容漂移：期望 ${frozenBytes} B / ${frozenHash}，实际 ${bytes} B / ${hash}`);
+    if (!CSS_UNFREEZE) throw new Error(`CSS 组内容漂移：期望 ${frozenBytes} B / ${frozenHash}，实际 ${bytes} B / ${hash}`);
+    console.warn(`[css-unfreeze] ${name || "组"} 新值：${bytes} B / ${hash}（旧 ${frozenBytes} / ${frozenHash}）`);
   }
   return { src, bytes, hash, file: `base.${hash}.css`, link: (pre = "") => `${THEME_BOOT}<link rel="stylesheet" href="${pre}assets/base.${hash}.css">` };
 };
-const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 35937, "db24b28e"); // 根页 + 试卷页
-const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42617, "146e8e9a"); // 章节页
-const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 42836, "632be198"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 50680, "a8656e30"); // 练习页（含 TP_CSS）
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 35937, "db24b28e", "G_PAGE"); // 根页 + 试卷页
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42617, "146e8e9a", "G_CHAPTER"); // 章节页
+const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 42836, "632be198", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 50680, "a8656e30", "G_PRACTICE"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */
