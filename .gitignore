@@ -21,3 +21,21 @@ archive/_*
 archive/ui-probe/
 archive/*.png
 archive/*.html
+
+# 构建产物：由 CI / Cloudflare 构建生成，不入库
+/index.html
+/about.html
+/mistakes.html
+/drill.html
+/sitemap.xml
+/robots.txt
+/chapters/
+/papers/
+/q/
+/api/
+/assets/base.*.css
+/assets/q-index.json
+/assets/search-index.json
+/data/drill.js
+/data/drill.json
+/data/review.csv

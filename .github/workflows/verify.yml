@@ -51,15 +51,15 @@ jobs:
           node archive/qlink-check.mjs
           node archive/q4-check.mjs
 
-      # 过渡期的保险丝：CI 构建出的东西必须与仓库里提交的完全一致。
-      # 用 git status --porcelain 而不是 git diff --exit-code：后者漏掉新增的
-      # 未跟踪文件（例如改了 CSS 会新生成一个带新 hash 的 base.*.css）。
-      - name: 产物必须与提交内容一致
+      # 产物已进 .gitignore，不再要求「产物与提交一致」；这一步现在守的是别的东西：
+      # 构建不该改动任何已跟踪的源文件，也不该生成没被忽略的新文件。
+      # 用 git status --porcelain 而不是 git diff --exit-code：后者看不到未跟踪文件。
+      - name: 构建不应弄脏源码树
         run: |
           if [ -n "$(git status --porcelain)" ]; then
-            echo "::error::构建产物与仓库内容不一致，以下是差异："
+            echo "::error::构建改动了已跟踪的文件或生成了未被忽略的新文件，以下是差异："
             git status --porcelain
             git diff --stat
             exit 1
           fi
-          echo "产物与提交内容一致"
+          echo "构建没有弄脏源码树"
