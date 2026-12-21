@@ -692,14 +692,14 @@ ${header("题库", "", "Papers", "papers")}
     <summary class="modehead">
       <span class="kicker" data-zh="历年试卷 · ${papers.length} 份" data-en="Past papers · ${papers.length}">历年试卷 · ${papers.length} 份</span>
       <h2 class="mh" data-zh="整卷，从第一题做到最后一题" data-en="A whole paper, start to finish">整卷，从第一题做到最后一题</h2>
-      <span class="pfhint" data-zh="点开可按年份与卷别筛选" data-en="open to filter by year and paper">点开可按年份与卷别筛选</span>
+      <span class="pfhint" data-zh="点开可按年份与科目筛选" data-en="open to filter by year and subject">点开可按年份与科目筛选</span>
     </summary>
     <div class="filters">
       <div class="grp"><span class="lbl" data-zh="年份" data-en="Year">年份</span>
         <button class="fbtn" data-filter="year" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
         ${[...new Set(papers.map((p) => p.year))].sort((a, b) => b - a).map((y) => `<button class="fbtn" data-filter="year" data-value="${y}" aria-pressed="false">${y}</button>`).join("")}
       </div>
-      <div class="grp"><span class="lbl" data-zh="卷别" data-en="Paper">卷别</span>
+      <div class="grp"><span class="lbl" data-zh="科目" data-en="Subject">科目</span>
         <button class="fbtn" data-filter="level" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
         <button class="fbtn" data-filter="level" data-value="AM" aria-pressed="false" data-zh="高级数学" data-en="Adv. Maths">高级数学</button>
         <button class="fbtn" data-filter="level" data-value="I" aria-pressed="false" data-zh="高级数学 I" data-en="Adv. Maths I">高级数学 I</button>
