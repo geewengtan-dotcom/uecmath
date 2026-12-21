@@ -702,8 +702,8 @@ ${header("题库", "", "Papers", "papers")}
       <div class="grp"><span class="lbl" data-zh="卷别" data-en="Paper">卷别</span>
         <button class="fbtn" data-filter="level" data-value="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
         <button class="fbtn" data-filter="level" data-value="AM" aria-pressed="false" data-zh="高级数学" data-en="Adv. Maths">高级数学</button>
-        <button class="fbtn" data-filter="level" data-value="I" aria-pressed="false" data-zh="试卷一" data-en="Paper 1">试卷一</button>
-        <button class="fbtn" data-filter="level" data-value="II" aria-pressed="false" data-zh="试卷二" data-en="Paper 2">试卷二</button>
+        <button class="fbtn" data-filter="level" data-value="I" aria-pressed="false" data-zh="高级数学 I" data-en="Adv. Maths I">高级数学 I</button>
+        <button class="fbtn" data-filter="level" data-value="II" aria-pressed="false" data-zh="高级数学 II" data-en="Adv. Maths II">高级数学 II</button>
       </div>
     </div>
     <div class="plist">${papers.map(card).join("")}</div>
