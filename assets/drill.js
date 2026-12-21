@@ -379,10 +379,21 @@
   }
 
   /* ---------- 语言 ---------- */
+  /* 顶栏等 data-zh/data-en 元素：与 build.mjs 的 LANGJS 同一套做法。
+     内容区仍走 [data-lang] 片段（drill.css 的 display 规则），这里只负责属性式文案。 */
+  const applyLang = () => {
+    const l = document.body.dataset.lang === "en" ? "en" : "zh";
+    document.documentElement.lang = l === "zh" ? "zh-CN" : "en";
+    document.querySelectorAll("[data-zh][data-en]").forEach((el) => {
+      const v = el.dataset[l];
+      if (v != null) el.textContent = v;
+    });
+  };
   document.querySelectorAll("[data-lang-btn]").forEach((b) => {
     b.addEventListener("click", () => {
       document.body.dataset.lang = b.dataset.langBtn;
       document.querySelectorAll("[data-lang-btn]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      applyLang();
       try { localStorage.setItem("uecmath-lang", b.dataset.langBtn); } catch {}
     });
   });
@@ -391,6 +402,7 @@
     document.body.dataset.lang = "en";
     document.querySelectorAll("[data-lang-btn]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.langBtn === "en")));
   }
+  applyLang();
 
   /* ---------- 布局诊断（?diag=1） ---------- */
   if (new URLSearchParams(location.search).has("diag")) {
