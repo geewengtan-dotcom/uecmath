@@ -24,10 +24,10 @@ jobs:
       - name: 取代码
         uses: actions/checkout@v4
 
-      - name: 装 Node 22
+      - name: 装 Node（版本取自 .node-version，与 Cloudflare 构建环境同一份）
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version-file: .node-version
           cache: npm
 
       # 必须 npm ci 而不是 npm install：ci 只认 package-lock.json，装出来的 katex
