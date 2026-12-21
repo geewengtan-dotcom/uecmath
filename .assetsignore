@@ -1,0 +1,44 @@
+# 只做一件事：把不该对外的东西挡在静态资源之外。
+# wrangler 上传静态资源时读这个文件（预览构建与正式构建都读）。
+# 本地已实测：wrangler 4.176.0 的 deploy 确实按此文件过滤，负向规则（!）有效。
+
+# 构建脚本与工具链
+build.mjs
+tools/
+archive/
+docs/
+
+# 依赖与包元数据
+# node_modules/ 这一行是硬需求：wrangler 进了 devDependencies 之后，
+# npm ci 会装进 workerd（node_modules/workerd/bin/workerd 约 146 MiB），
+# 而 assets.directory 是 "."，不排除就报 Asset too large（上限 25 MiB）。
+node_modules/
+package.json
+package-lock.json
+
+# 录入源料：只放行组卷页运行时要的两个文件
+# 注意是 data/* 不是 data/ —— 剪掉整个目录后下面的 ! 规则拉不回来
+data/*
+!data/drill.js
+!data/drill.json
+
+# 调试残留截图
+preview-*.png
+live-*.png
+m320*.png
+*-screenshot.png
+
+# 仓库杂项
+# .git/ 必须排除：本地 .git/objects/pack 有 383 MB，超过单文件 25 MiB 上限，
+# 留着会让 deploy 直接报 "Asset too large"
+.git/
+.github/
+.gitignore
+.env.example
+.wrangler/
+wrangler.jsonc
+*.md
+
+# 绝不能排除（只做注释留档，防以后手滑）：
+# _headers  _redirects  robots.txt  sitemap.xml  .nojekyll
+# googlead028c3a42847a23.html  LICENSE
