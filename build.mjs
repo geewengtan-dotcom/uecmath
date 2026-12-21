@@ -1600,8 +1600,8 @@ const TP_CSS = `
 .tpopts{list-style:none;padding:0;margin:14px 0 0}
 .tpo{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--border);border-radius:3px;margin-bottom:6px;font-size:14px;line-height:1.8}
 .tpo .tpk{font-family:var(--mono);font-size:11px;color:var(--faint)}
-.tpo.ans{border-color:var(--ok-line);background:var(--hi)}
-.tpqcard.revealed .tpo.ans{border-color:var(--ok-line)}
+.tpo.ans{border-color:var(--ok);background:var(--ok-soft)}
+.tpqcard.revealed .tpo.ans{border-color:var(--ok)}
 .tpo .tag-ans[hidden]{display:none}
 .tppart{margin:4px 0 8px}
 .tpfig{margin:10px 0 6px;text-align:center}
@@ -1680,7 +1680,7 @@ const cssGroup = (src, frozenBytes, frozenHash, name = "") => {
 const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 35993, "66739175", "G_PAGE"); // 根页 + 试卷页
 const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42673, "07408a8d", "G_CHAPTER"); // 章节页
 const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 42892, "8eb5b417", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 50815, "81f47a81", "G_PRACTICE"); // 练习页（含 TP_CSS）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 50810, "a63e13ce", "G_PRACTICE"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */
