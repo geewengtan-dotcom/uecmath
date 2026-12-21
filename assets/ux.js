@@ -120,7 +120,7 @@
   };
 
   /* ---------- 3. Global ⌘K Search Palette ---------- */
-  let cmdk = null, idxCache = null, activeIdx = 0, curHits = [];
+  let cmdk = null, idxCache = null, activeIdx = -1, curHits = [];
 
   function ensureCmdk() {
     if (cmdk) return cmdk;
@@ -144,7 +144,7 @@
     inp.addEventListener("keydown", (e) => {
       if (e.key === "ArrowDown") { e.preventDefault(); move(1); }
       else if (e.key === "ArrowUp") { e.preventDefault(); move(-1); }
-      else if (e.key === "Enter" && curHits[activeIdx]) {
+      else if (e.key === "Enter" && activeIdx >= 0 && curHits[activeIdx]) {
         e.preventDefault();
         location.href = pre + curHits[activeIdx].u;
         cmdk.close();
@@ -159,7 +159,7 @@
 
   function move(d) {
     if (!curHits.length) return;
-    activeIdx = (activeIdx + d + curHits.length) % curHits.length;
+    activeIdx = activeIdx < 0 ? (d > 0 ? 0 : curHits.length - 1) : (activeIdx + d + curHits.length) % curHits.length;
     cmdk.querySelectorAll(".cmdk-item").forEach((el, i) => {
       el.classList.toggle("on", i === activeIdx);
       if (i === activeIdx) el.scrollIntoView({ block: "nearest" });
@@ -186,13 +186,13 @@
       ? idxCache.filter((x) => (x.t + " " + x.s).toLowerCase().includes(q)).slice(0, 24)
       : idxCache.filter((x) => x.k === "ch" || x.k === "p");
     curHits = items;
-    activeIdx = 0;
+    activeIdx = -1;
     if (!items.length) {
       list.innerHTML = `<div class="cmdk-empty">${lang() === "zh" ? "没有找到匹配内容" : "No matches found"}</div>`;
       return;
     }
     list.innerHTML = items.map((x, i) => `
-      <a class="cmdk-item${i === 0 ? " on" : ""}" href="${pre}${esc(x.u)}">
+      <a class="cmdk-item" href="${pre}${esc(x.u)}">
         <span class="cmdk-tag">${esc(x.k.toUpperCase())}</span>
         <span class="cmdk-main"><b>${esc(x.t)}</b>${x.s ? `<small>${esc(x.s)}</small>` : ""}</span>
       </a>`).join("");

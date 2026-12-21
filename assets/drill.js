@@ -218,11 +218,11 @@
         <div class="qmeta"><button class="flagbtn${S.flags.has(i) ? " on" : ""}" data-flag="${i}" title="${t("标记存疑", "Flag for review")}">◆</button></div>
       </div>
       <p class="stem">${bi(q.zh || q.en, q.en)}</p>
+      ${q.fig ? `<figure class="qfig"><img src="assets/papers/${esc(q.s)}/${esc(q.fig.src)}" alt="${t("题图", "Question figure")}"${q.fig.w && q.fig.h ? ` width="${q.fig.w}" height="${q.fig.h}"` : ""} loading="lazy">${hasCaption(q.fig) ? `<figcaption>${bi(figZh(q.fig), figEn(q.fig))}</figcaption>` : ""}</figure>` : ""}
       ${tableHtml(q.tbl)}
       ${partsHtml(q)}
       ${q.op && q.op.length ? optHtml(q, i) : ""}
       ${q.op && q.op.length ? "" : `<div class="workspace"><span data-lang="zh">作答区 · 在纸上写</span><span data-lang="en">Working space · write on paper</span></div>`}
-      ${q.fig ? `<figure class="qfig"><img src="assets/papers/${esc(q.s)}/${esc(q.fig.src)}" alt="${t("题图", "Question figure")}" loading="lazy">${hasCaption(q.fig) ? `<figcaption>${bi(figZh(q.fig), figEn(q.fig))}</figcaption>` : ""}</figure>` : ""}
       ${verdictHtml(q, i)}
       ${(() => {
         const hasSol = !!((q.sol && q.sol.length) || q.alt);
@@ -373,8 +373,21 @@
 
   function submit() {
     if (!S.items.length || S.submitted) return;
-    S.submitted = true;
-    renderAll(); save();
+    const blank = S.items.filter((q, i) => (q.op && q.op.length ? S.answers[i] == null : S.self[i] == null)).length;
+    const doSubmit = () => { S.submitted = true; renderAll(); save(); };
+    if (!window.uecConfirm) { doSubmit(); return; }
+    window.uecConfirm({
+      zhTitle: blank ? `还有 ${blank} 题未作答，确认交卷？` : "确认交卷并批改？",
+      enTitle: blank ? `${blank} question${blank > 1 ? "s" : ""} still blank — hand in anyway?` : "Hand in and mark?",
+      zhBody: blank
+        ? "未作答的题会按「未答」计入结果，交卷后不能改答案。"
+        : "交卷后答案锁定，不能再修改。",
+      enBody: blank
+        ? "Blank answers are counted as unanswered. You cannot change answers after handing in."
+        : "Answers lock after you hand in and can no longer be changed.",
+      zhOk: "交卷", enOk: "Hand in",
+      onOk: doSubmit,
+    });
   }
   btnSubmit.addEventListener("click", submit);
   btnAgain.addEventListener("click", () => run(false));

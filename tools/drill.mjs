@@ -33,6 +33,30 @@ for (const m of metas) {
 }
 
 const items = [...all.values()];
+/* 题图尺寸：从 SVG 的 viewBox/width/height 取，写进数据，让 <img> 在下载前就留出高度 */
+const dimCache = new Map();
+for (const q of items) {
+  if (!q.fig || !q.fig.src) continue;
+  const key = q.s + "/" + q.fig.src;
+  if (!dimCache.has(key)) {
+    let d = null;
+    try {
+      const p = path.join(ROOT, "assets", "papers", q.s, q.fig.src);
+      if (fs.existsSync(p)) {
+        const head = fs.readFileSync(p, "utf8").slice(0, 2000);
+        const wA = head.match(/<svg[^>]*\bwidth="([\d.]+)(?:px)?"/i);
+        const hA = head.match(/<svg[^>]*\bheight="([\d.]+)(?:px)?"/i);
+        const vb = head.match(/viewBox="([-\d.]+)[ ,]+([-\d.]+)[ ,]+([\d.]+)[ ,]+([\d.]+)"/i);
+        const w = wA ? Number(wA[1]) : vb ? Number(vb[3]) : 0;
+        const h = hA ? Number(hA[1]) : vb ? Number(vb[4]) : 0;
+        if (w > 0 && h > 0) d = { w: Math.round(w), h: Math.round(h) };
+      }
+    } catch {}
+    dimCache.set(key, d);
+  }
+  const d = dimCache.get(key);
+  if (d) { q.fig.w = d.w; q.fig.h = d.h; }
+}
 const byCh = {};
 for (const q of items) byCh[q.ch] = (byCh[q.ch] || 0) + 1;
 console.log("total questions:", items.length);
@@ -46,7 +70,7 @@ console.log("drill.json", (size / 1048576).toFixed(2), "MB");
 
 const chList = metas.map((m) => ({ no: m.no, id: m.id, zh: m.zh, en: m.en, n: byCh[m.no] || 0 }));
 
-const VER = process.env.DRILL_VER || "20261221h";
+const VER = process.env.DRILL_VER || "20261222a";
 const html = `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>组卷练习 · uecmath</title>
@@ -93,7 +117,7 @@ const html = `<!DOCTYPE html>
     <div class="sheet" id="sheet">
       <div class="timer" id="timer"><span id="clock">--:--</span><small id="timerNote"><span data-lang="zh">不限时</span><span data-lang="en">No limit</span></small></div>
       <div class="matrix" id="matrix"></div>
-      <div class="legend"><i class="lg-done"></i><span data-lang="zh">已答</span><span data-lang="en">Done</span><i class="lg-flag"></i><span data-lang="zh">存疑</span><span data-lang="en">Flagged</span><i class="lg-none"></i><span data-lang="zh">未答</span><span data-lang="en">To do</span></div>
+      <div class="legend"><i class="lg-ok"></i><span data-lang="zh">对</span><span data-lang="en">Right</span><i class="lg-bad"></i><span data-lang="zh">错</span><span data-lang="en">Wrong</span><i class="lg-done"></i><span data-lang="zh">已答</span><span data-lang="en">Done</span><i class="lg-flag"></i><span data-lang="zh">存疑（角标）</span><span data-lang="en">Flagged (corner)</span><i class="lg-none"></i><span data-lang="zh">未答</span><span data-lang="en">To do</span></div>
       <button class="btn-submit" id="btnSubmit" disabled><span data-lang="zh">交卷并批改</span><span data-lang="en">Hand in &amp; mark</span></button>
       <button class="btn-again" id="btnAgain" hidden><span data-lang="zh">再来一组</span><span data-lang="en">Another set</span></button>
       <p class="sheet-note"><span data-lang="zh">选择题自动批改；主观题按「自评」计数。作答只存在本机浏览器。</span><span data-lang="en">Multiple choice is marked automatically; written answers count by your self-grade. Answers stay in this browser.</span></p>
@@ -105,7 +129,7 @@ const html = `<!DOCTYPE html>
 <script src="assets/katex/katex.min.js"></script>
 <script src="data/drill.js"></script>
 <script src="assets/drill.js?v=${VER}"></script>
-<script>(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=4";document.head.appendChild(s);})();</script>
+<script>(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=5";document.head.appendChild(s);})();</script>
 </body></html>`;
 
 fs.writeFileSync(path.join(ROOT, "drill.html"), applyHead(html), "utf8");

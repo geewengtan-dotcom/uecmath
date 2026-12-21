@@ -15,7 +15,9 @@ const CJK = /[\u4e00-\u9fff]/;
 
 export const hasCJK = (s) => CJK.test(String(s ?? ""));
 
-export const FIG_KEYS = new Set(["src", "alt", "caption", "captionZh", "captionEn"]);
+/* w/h 不是录入字段：build.mjs 与 tools/drill.mjs 从 SVG 的 viewBox 现算出来写进产物，
+   用来给 <img> 预留高度。白名单放行，但要求是正整数，别让脏值混进来。 */
+export const FIG_KEYS = new Set(["src", "alt", "caption", "captionZh", "captionEn", "w", "h"]);
 
 /** 中文槽：优先 captionZh，其次「含中文的 caption」。都没有就返回空串（由巡检报错）。 */
 export const figZh = (f) => {
