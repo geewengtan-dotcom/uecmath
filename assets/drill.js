@@ -19,6 +19,10 @@
   const tex = (s) => String(s ?? "").split("@@").map(texOne).join(CONJ);
   const bi = (zh, en) =>
     `<span data-lang="zh">${tex(zh)}</span><span data-lang="en">${tex(en || zh)}</span>`;
+  /* 界面串：T() 产出双片段（CSS 切换），t() 按当前语言取纯文本（给 textContent 与属性用）。 */
+  const langNow = () => (document.body.dataset.lang === "en" ? "en" : "zh");
+  const t = (zh, en) => (langNow() === "en" ? en : zh);
+  const T = (zh, en) => `<span data-lang="zh">${zh}</span><span data-lang="en">${en}</span>`;
 
   const CHLIST = JSON.parse(document.getElementById("ch-list").textContent);
   const $ = (s) => document.querySelector(s);
@@ -55,18 +59,18 @@
 
   function renderChGrid() {
     chGrid.innerHTML = CHLIST.map((c) =>
-      `<button class="chip${S.sel.has(c.no) ? " on" : ""}" data-ch="${c.no}"><i>CH ${String(c.no).padStart(2, "0")}</i><span>${esc(c.zh)}</span><s>${c.n}</s></button>`
+      `<button class="chip${S.sel.has(c.no) ? " on" : ""}" data-ch="${c.no}"><i>CH ${String(c.no).padStart(2, "0")}</i><span>${T(esc(c.zh), esc(c.en))}</span><s>${c.n}</s></button>`
     ).join("");
-    $("#chCount").textContent = S.sel.size ? `已选 ${S.sel.size} 章` : "未选 = 全站";
-    chSummary.textContent = S.sel.size ? `已选 ${S.sel.size} 章` : "全部 35 章";
+    $("#chCount").textContent = S.sel.size ? t(`已选 ${S.sel.size} 章`, `${S.sel.size} selected`) : t("未选 = 全站", "None = all");
+    chSummary.textContent = S.sel.size ? t(`已选 ${S.sel.size} 章`, `${S.sel.size} selected`) : t("全部 35 章", "All 35 chapters");
   }
   chGrid.addEventListener("click", (e) => {
     const b = e.target.closest("[data-ch]"); if (!b) return;
     const no = Number(b.dataset.ch);
     S.sel.has(no) ? S.sel.delete(no) : S.sel.add(no);
     b.classList.toggle("on", S.sel.has(no));
-    $("#chCount").textContent = S.sel.size ? `已选 ${S.sel.size} 章` : "未选 = 全站";
-    chSummary.textContent = S.sel.size ? `已选 ${S.sel.size} 章` : "全部 35 章";
+    $("#chCount").textContent = S.sel.size ? t(`已选 ${S.sel.size} 章`, `${S.sel.size} selected`) : t("未选 = 全站", "None = all");
+    chSummary.textContent = S.sel.size ? t(`已选 ${S.sel.size} 章`, `${S.sel.size} selected`) : t("全部 35 章", "All 35 chapters");
   });
   btnCh.addEventListener("click", () => {
     chPanel.hidden = !chPanel.hidden;
@@ -88,7 +92,7 @@
   function renderN() {
     const list = N_BY_PAPER[S.paper] || N_BY_PAPER.all;
     if (!list.includes(S.n)) S.n = S.paper === "p2" ? 5 : S.paper === "p1" ? 20 : 10;
-    $("#nGroup").innerHTML = `<b>题量</b>` + list.map((n) => `<button data-n="${n}"${n === S.n ? ' class="on"' : ""}>${n}</button>`).join("");
+    $("#nGroup").innerHTML = `<b>${T("题量", "Questions")}</b>` + list.map((n) => `<button data-n="${n}"${n === S.n ? ' class="on"' : ""}>${n}</button>`).join("");
   }
   $("#pGroup").addEventListener("click", (e) => {
     const b = e.target.closest("[data-p]"); if (!b) return;
@@ -158,7 +162,7 @@
   }
   function solHtml(q) {
     const rows = (q.sol || []).map((x) => `<div class="srow"><span class="slabel">${esc(x.label)}</span><div class="stext">${bi(x.text, x.textEn)}</div></div>`).join("");
-    const alt = q.alt ? `<div class="srow"><span class="slabel">另解</span><div class="stext">${typeof q.alt === "string" ? tex(q.alt) : bi(q.alt.body, q.alt.bodyEn)}</div></div>` : "";
+    const alt = q.alt ? `<div class="srow"><span class="slabel">${T("另解", "Alt. method")}</span><div class="stext">${typeof q.alt === "string" ? tex(q.alt) : bi(q.alt.body, q.alt.bodyEn)}</div></div>` : "";
     return rows + alt;
   }
 
@@ -173,10 +177,10 @@
       </div>`;
     }
     const picked = S.answers[i];
-    if (picked == null) return `<p class="verdict bad">未作答 · 正确答案 ${"ABCD"[q.an]}</p>`;
+    if (picked == null) return `<p class="verdict bad">${T(`未作答 · 正确答案 ${"ABCD"[q.an]}`, `Not answered · answer ${"ABCD"[q.an]}`)}</p>`;
     return picked === q.an
-      ? `<p class="verdict ok">✓ 正确</p>`
-      : `<p class="verdict bad">✕ 选 ${"ABCD"[picked]}，正确答案 ${"ABCD"[q.an]}</p>`;
+      ? `<p class="verdict ok">${T("✓ 正确", "✓ Correct")}</p>`
+      : `<p class="verdict bad">${T(`✕ 选 ${"ABCD"[picked]}，正确答案 ${"ABCD"[q.an]}`, `✕ Chose ${"ABCD"[picked]}, answer is ${"ABCD"[q.an]}`)}</p>`;
   }
 
   function qCard(q, i) {
@@ -189,25 +193,25 @@
       <div class="qhead">
         <span class="qno">Q${String(i + 1).padStart(2, "0")}</span>
         ${q.mk && !(q.op && q.op.length) ? `<span class="qmk">${esc(String(q.mk).replace(/%$/, ""))}%</span>` : ""}
-        <span class="badge">CH ${String(q.ch).padStart(2, "0")} · ${esc(q.chz)}</span>
-        <span class="badge">${esc(q.y)} · ${esc(q.sc)}</span>
+        <span class="badge">CH ${String(q.ch).padStart(2, "0")} · ${T(esc(q.chz), esc(q.che || q.chz))}</span>
+        <span class="badge">${esc(q.y)} · ${T(esc(q.sc), esc(q.scEn || q.sc))}</span>
         ${lvTxt ? `<span class="badge diff">${esc(lvTxt)}</span>` : ""}
-        <div class="qmeta"><button class="flagbtn${S.flags.has(i) ? " on" : ""}" data-flag="${i}" title="标记存疑">◆</button></div>
+        <div class="qmeta"><button class="flagbtn${S.flags.has(i) ? " on" : ""}" data-flag="${i}" title="${t("标记存疑", "Flag for review")}">◆</button></div>
       </div>
       <p class="stem">${bi(q.zh || q.en, q.en)}</p>
       ${tableHtml(q.tbl)}
       ${partsHtml(q)}
       ${q.op && q.op.length ? optHtml(q, i) : ""}
       ${q.op && q.op.length ? "" : `<div class="workspace"><span data-lang="zh">作答区 · 在纸上写</span><span data-lang="en">Working space · write on paper</span></div>`}
-      ${q.fig ? `<figure class="qfig"><img src="assets/papers/${esc(q.s)}/${esc(q.fig.src)}" alt="题图" loading="lazy">${q.fig.caption ? `<figcaption>${bi(q.fig.caption, q.fig.captionEn)}</figcaption>` : ""}</figure>` : ""}
+      ${q.fig ? `<figure class="qfig"><img src="assets/papers/${esc(q.s)}/${esc(q.fig.src)}" alt="${t("题图", "Question figure")}" loading="lazy">${q.fig.caption ? `<figcaption>${bi(q.fig.caption, q.fig.captionEn)}</figcaption>` : ""}</figure>` : ""}
       ${verdictHtml(q, i)}
       ${(() => {
         const hasSol = !!((q.sol && q.sol.length) || q.alt);
         const examLocked = S.limit > 0 && !S.submitted;
         if (!q.hint && !hasSol) return "";
         if (examLocked) return `<div class="locked-note"><span data-lang="zh">模拟考模式：提示与参考解在交卷后解锁。</span><span data-lang="en">Exam mode: hints and worked answers unlock after you hand in.</span></div>`;
-        return (q.hint ? `<details class="fold" data-k="hint"><summary><span class="fico">?</span>提示 · 卡住了再看</summary><div class="fold-body">${bi(q.hint, q.hintEn)}</div></details>` : "")
-          + (hasSol ? `<details class="fold" data-k="sol"><summary><span class="fico">=</span>参考解 · 对了答案再开</summary><div class="fold-body">${solHtml(q)}</div></details>` : "");
+        return (q.hint ? `<details class="fold" data-k="hint"><summary><span class="fico">?</span>${T("提示 · 卡住了再看", "Hint · only if stuck")}</summary><div class="fold-body">${bi(q.hint, q.hintEn)}</div></details>` : "")
+          + (hasSol ? `<details class="fold" data-k="sol"><summary><span class="fico">=</span>${T("参考解 · 对了答案再开", "Worked answer · after checking")}</summary><div class="fold-body">${solHtml(q)}</div></details>` : "");
       })()}
     </article>`;
   }
@@ -230,7 +234,11 @@
     const mcTotal = S.items.filter((q) => q.op && q.op.length).length;
     const answered = S.items.filter((q, i) => (q.op && q.op.length ? S.answers[i] != null : S.self[i] != null)).length;
     btnSubmit.disabled = !S.items.length || S.submitted;
-    btnSubmit.textContent = S.submitted ? "已交卷" : (mcTotal ? `交卷并批改（${answered}/${S.items.length}）` : "交卷对答案");
+    /* 空态保持静态模板的「交卷并批改」：此前会落到下面的 else 分支写成「交卷对答案」，
+       与静态模板不一致，也和 applyLangTexts() 打架。 */
+    btnSubmit.textContent = !S.items.length ? t("交卷并批改", "Hand in & mark")
+      : S.submitted ? t("已交卷", "Handed in")
+        : (mcTotal ? t(`交卷并批改（${answered}/${S.items.length}）`, `Hand in & mark (${answered}/${S.items.length})`) : t("交卷对答案", "Hand in & check"));
     btnAgain.hidden = !S.submitted;
     syncSheetSpace();
   }
@@ -251,15 +259,15 @@
   function paperHead() {
     const n = S.items.length;
     if (S.paper === "p1") {
-      return `<header class="paperhead"><div class="ph-l"><b>试卷一</b><span>PAPER 1</span></div>
-        <div class="ph-r"><em>选择题 · 共 ${n} 题</em><i>每题选一个答案</i></div></header>`;
+      return `<header class="paperhead"><div class="ph-l"><b>${T("试卷一", "Paper 1")}</b><span>PAPER 1</span></div>
+        <div class="ph-r"><em>${T(`选择题 · 共 ${n} 题`, `${n} multiple-choice questions`)}</em><i>${T("每题选一个答案", "Pick one answer per question")}</i></div></header>`;
     }
     if (S.paper === "p2") {
-      return `<header class="paperhead"><div class="ph-l"><b>试卷二</b><span>PAPER 2</span></div>
-        <div class="ph-r"><em>作答题 · 共 ${n} 题</em><i>在纸上写过程，交卷后对答案</i></div></header>`;
+      return `<header class="paperhead"><div class="ph-l"><b>${T("试卷二", "Paper 2")}</b><span>PAPER 2</span></div>
+        <div class="ph-r"><em>${T(`作答题 · 共 ${n} 题`, `${n} written questions`)}</em><i>${T("在纸上写过程，交卷后对答案", "Work on paper, check after handing in")}</i></div></header>`;
     }
-    return `<header class="paperhead"><div class="ph-l"><b>综合练习</b><span>MIXED</span></div>
-      <div class="ph-r"><em>共 ${n} 题</em><i>选择题自动批改，作答题目评</i></div></header>`;
+    return `<header class="paperhead"><div class="ph-l"><b>${T("综合练习", "Mixed set")}</b><span>MIXED</span></div>
+      <div class="ph-r"><em>${T(`共 ${n} 题`, `${n} questions`)}</em><i>${T("选择题自动批改，作答题目评", "Multiple choice auto-marked; written answers self-graded")}</i></div></header>`;
   }
 
   function renderAll() {
@@ -279,21 +287,21 @@
     const mc = S.items.map((q, i) => ({ q, i })).filter(({ q }) => q.op && q.op.length);
     const right = mc.filter(({ q, i }) => S.answers[i] === q.an).length;
     const rate = mc.length ? Math.round((right / mc.length) * 100) : 0;
-    return `<div class="result"><b>${right}/${mc.length}</b><span>正确率 ${rate}%${S.self && Object.keys(S.self).length ? ` · 自评 ${Object.values(S.self).filter(Boolean).length}/${Object.keys(S.self).length}` : ""}</span>
-      <button id="btnRetrySame">重做这一组</button></div>`;
+    return `<div class="result"><b>${right}/${mc.length}</b><span>${T(`正确率 ${rate}%`, `${rate}% correct`)}${S.self && Object.keys(S.self).length ? T(` · 自评 ${Object.values(S.self).filter(Boolean).length}/${Object.keys(S.self).length}`, ` · self-graded ${Object.values(S.self).filter(Boolean).length}/${Object.keys(S.self).length}`) : ""}</span>
+      <button id="btnRetrySame">${T("重做这一组", "Redo this set")}</button></div>`;
   }
 
   /* ---------- 计时 ---------- */
   let tick = null;
   function renderTimer() {
     const clock = $("#clock"), note = $("#timerNote");
-    if (!S.items.length) { clock.textContent = "--:--"; clock.classList.remove("warn"); note.textContent = "不限时"; return; }
-    if (!S.limit) { clock.textContent = "∞"; clock.classList.remove("warn"); note.textContent = "练习模式"; return; }
+    if (!S.items.length) { clock.textContent = "--:--"; clock.classList.remove("warn"); note.textContent = t("不限时", "No limit"); return; }
+    if (!S.limit) { clock.textContent = "∞"; clock.classList.remove("warn"); note.textContent = t("练习模式", "Practice mode"); return; }
     const left = Math.max(0, S.limit * 60 - Math.floor((Date.now() - S.startedAt) / 1000));
     const mm = String(Math.floor(left / 60)).padStart(2, "0"), ss = String(left % 60).padStart(2, "0");
     clock.textContent = `${mm}:${ss}`;
     clock.classList.toggle("warn", left <= 60);
-    note.textContent = left <= 0 ? "时间到" : "模拟考模式";
+    note.textContent = left <= 0 ? t("时间到", "Time's up") : t("模拟考模式", "Exam mode");
   }
   function startTick() {
     clearInterval(tick);
@@ -356,7 +364,7 @@
 
   function run(keepSame) {
     if (!S.data.length) {
-      dataError("题库是空的。");
+      dataError(t("题库是空的。", "The question bank is empty."));
       return;
     }
     S.pickWarn = "";
@@ -389,7 +397,21 @@
       const v = el.dataset[l];
       if (v != null) el.textContent = v;
     });
+    applyLangTexts();
   };
+
+  /* textContent 与属性式文案不在 [data-zh]/[data-lang] 里，切语言后要重算一次。
+     renderSheet()/renderTimer() 自己按空态、练习模式、考试模式分叉，这里不重复判断。 */
+  function applyLangTexts() {
+    const cc = $("#chCount");
+    if (cc) cc.textContent = S.sel.size ? t(`已选 ${S.sel.size} 章`, `${S.sel.size} selected`) : t("未选 = 全站", "None = all");
+    if (chSummary) chSummary.textContent = S.sel.size ? t(`已选 ${S.sel.size} 章`, `${S.sel.size} selected`) : t("全部 35 章", "All 35 chapters");
+    renderN();
+    document.querySelectorAll("[data-flag]").forEach((b) => { b.title = t("标记存疑", "Flag for review"); });
+    document.querySelectorAll(".qfig img").forEach((im) => { im.alt = t("题图", "Question figure"); });
+    renderSheet();
+    renderTimer();
+  }
   document.querySelectorAll("[data-lang-btn]").forEach((b) => {
     b.addEventListener("click", () => {
       document.body.dataset.lang = b.dataset.langBtn;
@@ -435,7 +457,7 @@
   function dataError(msg) {
     const box = $("#qEmpty");
     if (box) {
-      box.innerHTML = `<b>题库没加载出来。</b><br>${msg}<br>如果是直接双击 HTML 打开，请确认 <code>data/drill.js</code> 和 <code>drill.html</code> 在同一个文件夹里（或改用本地服务打开）。`;
+      box.innerHTML = `<b>${T("题库没加载出来。", "Couldn't load the question bank.")}</b><br>${msg}<br>${T("如果是直接双击 HTML 打开，请确认 <code>data/drill.js</code> 和 <code>drill.html</code> 在同一个文件夹里（或改用本地服务打开）。", "If you opened the file directly, make sure <code>data/drill.js</code> sits next to <code>drill.html</code> (or serve the folder over http).")}`;
     }
     const btn = $("#btnRun");
     if (btn) { btn.disabled = true; btn.style.opacity = ".5"; btn.style.cursor = "not-allowed"; }
@@ -448,7 +470,7 @@
     try {
       data = await loadData();
     } catch (e) {
-      dataError("读取失败：" + (e && e.message ? e.message : e));
+      dataError(t("读取失败：", "Load failed: ") + (e && e.message ? e.message : e));
       return;
     }
     S.data = data;
