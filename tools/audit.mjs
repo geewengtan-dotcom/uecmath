@@ -1,4 +1,5 @@
 import fs from "fs";
+import { scanFigure } from "./figcap.mjs";
 
 const files = fs.readdirSync("data").filter((f) => f.startsWith("questions-") && f.endsWith(".json"));
 
@@ -86,4 +87,22 @@ console.log("\n== D. 文本里残留 Markdown 粗体标记（** 会原样显示�
 for (const r of md) console.log(`  ${r.slug} Q${r.no}  ${r.md.join(" ")}`);
 console.log("\n== E. 页面 data-zh/data-en 属性值里仍含 $...$（切语言会露出 LaTeX）total", attr.length);
 for (const r of attr) console.log(`  ${r.slug}  ${r.n} 处  ${r.sample}`);
-fs.writeFileSync("_peek/audit.json", JSON.stringify({ opt, stem, thin, md, attr }, null, 1));
+// 报告文件放 _peek/：目录不存在时自己建（本地干净克隆里没有这个目录）
+const PEEK = "_peek";
+if (!fs.existsSync(PEEK)) fs.mkdirSync(PEEK, { recursive: true });
+
+// F. 图注双语：中文槽必须含中文、英文槽不得含中文、键名只允许 src/alt/caption/captionZh/captionEn
+// 同一套判定见 tools/figcap.mjs；CI 上由 tools/check-figcap.mjs 单独把关（这里只报告）
+const figBad = [];
+let figN = 0;
+for (const f of files) {
+  const d = JSON.parse(fs.readFileSync("data/" + f, "utf8"));
+  const slug = d.paper || f;
+  for (const q of d.questions) {
+    if (q.figure) { figN++; figBad.push(...scanFigure(q.figure, `${slug} Q${q.label ?? q.no} figure`)); }
+    for (const [i, g] of (q.figs || []).entries()) { figN++; figBad.push(...scanFigure(g, `${slug} Q${q.label ?? q.no} figs[${i}]`)); }
+  }
+}
+console.log("\n== F. 图注双语（中文槽含中文 / 英文槽不含中文 / 键名白名单）扫描", figN, "条  total", figBad.length);
+for (const b of figBad) console.log("  " + b);
+fs.writeFileSync(`${PEEK}/audit.json`, JSON.stringify({ opt, stem, thin, md, attr, figBad }, null, 1));

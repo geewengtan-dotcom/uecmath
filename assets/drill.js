@@ -24,6 +24,25 @@
   const t = (zh, en) => (langNow() === "en" ? en : zh);
   const T = (zh, en) => `<span data-lang="zh">${zh}</span><span data-lang="en">${en}</span>`;
 
+  /* 图注：两套键名并存（caption 中 + captionEn 英 / captionZh 中 + caption 英），
+     按「槽里是不是中文」判定，不按哪个键先出现——口径与 tools/figcap.mjs 一致。 */
+  const CJK = /[\u4e00-\u9fff]/;
+  const figZh = (f) => {
+    if (!f) return "";
+    const z = String(f.captionZh ?? "").trim();
+    if (z) return z;
+    const c = String(f.caption ?? "").trim();
+    return CJK.test(c) ? c : "";
+  };
+  const figEn = (f) => {
+    if (!f) return "";
+    const e = String(f.captionEn ?? "").trim();
+    if (e) return e;
+    const c = String(f.caption ?? "").trim();
+    return c && !CJK.test(c) ? c : "";
+  };
+  const hasCaption = (f) => !!(f && (String(f.caption ?? "").trim() || String(f.captionZh ?? "").trim() || String(f.captionEn ?? "").trim()));
+
   const CHLIST = JSON.parse(document.getElementById("ch-list").textContent);
   const $ = (s) => document.querySelector(s);
 
@@ -203,7 +222,7 @@
       ${partsHtml(q)}
       ${q.op && q.op.length ? optHtml(q, i) : ""}
       ${q.op && q.op.length ? "" : `<div class="workspace"><span data-lang="zh">作答区 · 在纸上写</span><span data-lang="en">Working space · write on paper</span></div>`}
-      ${q.fig ? `<figure class="qfig"><img src="assets/papers/${esc(q.s)}/${esc(q.fig.src)}" alt="${t("题图", "Question figure")}" loading="lazy">${q.fig.caption ? `<figcaption>${bi(q.fig.captionZh || q.fig.caption, q.fig.captionEn || (q.fig.captionZh ? q.fig.caption : ""))}</figcaption>` : ""}</figure>` : ""}
+      ${q.fig ? `<figure class="qfig"><img src="assets/papers/${esc(q.s)}/${esc(q.fig.src)}" alt="${t("题图", "Question figure")}" loading="lazy">${hasCaption(q.fig) ? `<figcaption>${bi(figZh(q.fig), figEn(q.fig))}</figcaption>` : ""}</figure>` : ""}
       ${verdictHtml(q, i)}
       ${(() => {
         const hasSol = !!((q.sol && q.sol.length) || q.alt);

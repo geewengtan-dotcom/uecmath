@@ -45,11 +45,12 @@ jobs:
       - name: 生成组卷页
         run: node tools/drill.mjs
 
-      - name: 三件套验收
+      - name: 四件套验收
         run: |
           node archive/verify-buckets.mjs
           node archive/qlink-check.mjs
           node archive/q4-check.mjs
+          node tools/check-figcap.mjs
 
       # 产物已进 .gitignore，不再要求「产物与提交一致」；这一步现在守的是别的东西：
       # 构建不该改动任何已跟踪的源文件，也不该生成没被忽略的新文件。
