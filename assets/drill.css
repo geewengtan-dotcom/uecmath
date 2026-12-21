@@ -251,7 +251,8 @@ details.fold[data-k="sol"]>summary .fico{color:var(--accent);border-color:var(--
 .result button{margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:var(--radius);padding:5px 12px;font:500 12.5px var(--sans);cursor:pointer}
 
 @media (max-width:960px){
-  .main{grid-template-columns:1fr;gap:0;padding-bottom:calc(var(--sheet-h,110px) + 24px)}
+  .main{grid-template-columns:minmax(0,1fr);gap:0;padding-bottom:calc(var(--sheet-h,110px) + 24px)}
+  .col-q{min-width:0}
   .col-s{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:28;padding:0 12px 12px}
   .sheet{border-radius:10px;padding:10px 12px 12px;border:1px solid var(--line-strong)}
   .timer{display:flex;align-items:baseline;justify-content:space-between;text-align:left;margin-bottom:8px}
