@@ -821,7 +821,7 @@ const qcard = (q, p, opt = {}) => {
             <summary><span class="fico">▣</span><span class="ftitle" data-zh="图 · 展开看题图" data-en="Figure">图 · 展开看题图</span><span class="fchev"></span></summary>
             <div class="fold-body figbox">
               <img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}" loading="lazy">
-              ${q.figure.caption ? `<span class="figcap">${biText(q.figure.caption, q.figure.captionEn)}</span>` : ""}
+              ${q.figure.caption ? `<span class="figcap">${biText(q.figure.captionZh || q.figure.caption, q.figure.captionEn || (q.figure.captionZh ? q.figure.caption : ""))}</span>` : ""}
             </div>
           </details>` : ""}
           ${q.hint ? `<details class="fold hint">
@@ -1342,7 +1342,7 @@ const nqCard = (q, chId = "", idx = 0) => {
   /* 选择题：选项排成两列方框，与试卷题卡同一套 .opts / .opt 样式；ans 有值时给正确项加绿框 + 「答案」chip */
   /* 图形题：笔记题卡也支持 figs（站内 svg），题干下方直接内联展示，不必点开原稿 */
   const figs = (q.figs || []).map((f) => `
-            <div class="figbox"><img src="../${f.src}" alt="${esc(f.alt || "题图")}" loading="eager" decoding="async">${f.caption ? `<span class="figcap">${biText(f.caption, f.captionEn || "")}</span>` : ""}</div>`).join("");
+            <div class="figbox"><img src="../${f.src}" alt="${esc(f.alt || "题图")}" loading="eager" decoding="async">${f.caption ? `<span class="figcap">${biText(f.captionZh || f.caption, f.captionEn || (f.captionZh ? f.caption : ""))}</span>` : ""}</div>`).join("");
   /* 数据表：笔记题卡也支持 tab（数组，可多张表），与试卷题卡共用 .ftab 样式 */
   const cellHtml = (c, head) => (c && typeof c === "object")
     ? biText(String(c.zh ?? ""), c.en == null ? "" : String(c.en))
