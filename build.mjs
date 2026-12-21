@@ -1985,6 +1985,12 @@ writeFileSync(join(ROOT, "assets", "search-index.json"), JSON.stringify(searchId
   scan("chapters/", join(ROOT, "chapters"));
   scan("papers/", join(ROOT, "papers"));
   scan("q/", join(ROOT, "q"));
+  /* drill.html 由 tools/drill.mjs 生成，跑 build 时它可能还不存在（产物出库后的干净检出就是如此）。
+     它属于站点页面，sitemap 必须收它，否则每次现场构建都会少一条。 */
+  if (!paths.includes("/drill.html")) {
+    const at = paths.indexOf("/");
+    paths.splice(at < 0 ? 0 : at, 0, "/drill.html");
+  }
   /* 断言：sitemap 的单题页集合必须与题目注册表逐条对齐（不重不漏） */
   {
     const inMap = new Set(paths.filter((u) => u.startsWith("/q/")).map((u) => u.slice(1)));
