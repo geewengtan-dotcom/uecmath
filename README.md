@@ -4,27 +4,46 @@ UEC 高级数学历年试题库。纯静态站，零框架，零运行时依赖�
 
 ## 目录
 
+生成的文件**不入库**（在 `.gitignore` 里），由 CI 与 Cloudflare 构建时写出：
+
 ```
-index.html              首页（题库列表 + 年份/卷别筛选）
-about.html              说明页
-papers/<slug>.html      每份试卷一页（题目 + 扫描页）
-assets/papers/<slug>/   扫描页 webp（130 dpi, q72）
-assets/katex/           KaTeX 样式与字体（构建产物依赖）
+index.html  about.html  mistakes.html  drill.html        构建生成
+papers/<slug>.html  chapters/*.html  q/*.html            构建生成
+api/<ch>/b*.json  sitemap.xml  robots.txt                构建生成
+assets/base.*.css  assets/q-index.json  assets/search-index.json   构建生成
+data/drill.js  data/drill.json  data/review.csv          构建生成
+```
+
+仓库里只有源码：
+
+```
+assets/papers/<slug>/   扫描页 webp（130 dpi, q72）与裁切出的题图
+assets/katex/           KaTeX 样式与字体
+assets/ux.js  assets/drill.js  assets/drill.css  手写前端
 data/papers.json        试卷元数据（由 tools/scan.py 生成，勿手改）
 data/questions-*.json   题目数据（人工维护）
-data/review.csv         校对表（由 build.mjs 导出，Excel 可直接打开）
 tools/scan.py           PDF → webp + papers.json
+tools/drill.mjs         组卷页生成器（写 drill.html 与 data/drill.*）
+tools/head-hints.mjs    head 补丁的单一来源（build 与 drill 共用）
 build.mjs               JSON → HTML
+wrangler.jsonc          Cloudflare 配置（assets 目录 ".".html 原样返回.空 previews）
+.assetsignore           哪些目录不进静态资源（工具链、依赖、源料）
+_headers  _redirects    缓存头与目录索引反代
 ```
 
 ## 流程
 
 ```powershell
-python tools\scan.py    # 扫描 uec-pdf，渲染页面，更新 papers.json
-node build.mjs          # 生成站点 + review.csv
+python tools\scan.py         # 扫描 uec-pdf，渲染页面，更新 papers.json（改试卷时才用）
+node build.mjs               # 生成站点 + review.csv
+node tools\drill.mjs         # 生成组卷页
+node archive\serve.mjs 8767  # 本地预览，打开 http://localhost:8767（archive/ 只在本机，不入公开仓库）
 ```
 
-打开 `index.html` 即可看。改题目只改 `data/questions-*.json`，然后重跑 `node build.mjs`。
+改题目只改 `data/questions-*.json`，然后重跑 `node build.mjs && node tools\drill.mjs`。
+
+**发布**：产物不提交。建分支 → 开 PR → `build-and-verify` 绿 → 合并，Cloudflare 用 main 的源码现场跑 `node build.mjs && node tools/drill.mjs` 再部署（约 75 秒）。`main` 有分支保护，不能直推。PR 的预览构建会给出预览地址，合并前用它核对。
+
 
 ## 题目数据格式
 
