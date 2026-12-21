@@ -1,0 +1,17 @@
+// 与 Cloudflare 构建环境自动生成的那份保持一致，只多一个空的 previews 块。
+// 目的有两个：
+//   1) 正式部署的行为不变（同样的 name / compatibility_date / assets.directory）
+//   2) 让 PR 预览构建不再因为「缺 previews 块」而失败
+//
+// 不要改成 wrangler.toml —— Cloudflare 自己生成的是 jsonc 格式，保持同款便于对照。
+{
+  "name": "uecmath",
+  "compatibility_date": "2026-12-16",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "."
+  },
+  "previews": {}
+}
