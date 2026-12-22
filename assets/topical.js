@@ -382,6 +382,12 @@
     const cnt = document.querySelector(".tpcnt");
     const left = DATA.length - done;
     updateBar(done);
+    /* 首页章节网格读这份进度（章号 → 已做/总数） */
+    try {
+      const P = JSON.parse(LS.get("uec-prog", "{}") || "{}");
+      P[CUR.no] = { d: done, t: DATA.length };
+      LS.set("uec-prog", JSON.stringify(P));
+    } catch {}
     if (cnt) {
       cnt.dataset.zh = `${DATA.length} 题 · 已做 ${done}`;
       cnt.dataset.en = `${DATA.length} questions · ${done} done`;

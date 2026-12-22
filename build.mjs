@@ -672,13 +672,9 @@ ${header("题库", "", "Papers", "papers")}
     <div class="cta">
       <a class="btn-primary" href="chapters/index.html"><span data-zh="按章节刷题" data-en="Start practising">按章节刷题</span><span aria-hidden="true">→</span></a>
       <a class="cta-alt" href="#papers" data-zh="或直接做整卷 ↓" data-en="or sit a whole paper ↓">或直接做整卷 ↓</a>
+      <a class="cta-alt" href="drill.html" data-zh="自选条件组卷 →" data-en="Build a custom set →">自选条件组卷 →</a>
     </div>
     <p class="statsline" data-zh="${CHAPTERS.length} 章 · ${TOTAL_Q} 题 · ${papers.length} 份整卷 · ${TOTAL_SCHOOLS} 所学校" data-en="${CHAPTERS.length} chapters · ${TOTAL_Q} questions · ${papers.length} papers · ${TOTAL_SCHOOLS} schools">${CHAPTERS.length} 章 · ${TOTAL_Q} 题 · ${papers.length} 份整卷 · ${TOTAL_SCHOOLS} 所学校</p>
-    <div class="howto">
-      <span><b>1</b><span data-zh="挑一章" data-en="Pick a chapter">挑一章</span></span>
-      <span><b>2</b><span data-zh="先自己想，卡住点提示" data-en="Try it, then the hint">先自己想，卡住点提示</span></span>
-      <span><b>3</b><span data-zh="对答案，看参考解" data-en="Check the key, read the answer">对答案，看参考解</span></span>
-    </div>
   </div>
 
   <div class="wrap">
@@ -688,6 +684,22 @@ ${header("题库", "", "Papers", "papers")}
         <div id="recent"></div>
       </div>
       <a class="rgo" id="recentgo" href="chapters/index.html"><span data-lang="zh">去挑一章 →</span><span data-lang="en">Pick a chapter →</span></a>
+    </div>
+  </div>
+
+  <div class="wrap hchaps" id="hchaps">
+    <div class="hchaps-hd">
+      <h2 class="hh"><span data-lang="zh">挑一章，开始刷题</span><span data-lang="en">Pick a chapter</span></h2>
+      <a class="hall" href="chapters/index.html"><span data-lang="zh">章节总览 →</span><span data-lang="en">All chapters →</span></a>
+    </div>
+    <div class="hgrid">${CHAPTERS.map((c) => {
+      const n = (chData.get(c.no) || []).length;
+      return `<a class="hch" href="chapters/${n ? "practice-" + c.id : c.id}.html" data-no="${c.no}" data-t="${n}"><span class="hno">${String(c.no).padStart(2, "0")}</span><span class="hname"><span data-lang="zh">${esc(c.zh)}</span><span data-lang="en">${esc(c.en)}</span></span><span class="hmeta"><span><span data-lang="zh">${n} 题</span><span data-lang="en">${n} Qs</span></span><span class="hdone"></span></span><span class="hbar"><i></i></span></a>`;
+    }).join("")}</div>
+    <div class="howto">
+      <span><b>1</b><span data-zh="挑一章" data-en="Pick a chapter">挑一章</span></span>
+      <span><b>2</b><span data-zh="先自己想，卡住点提示" data-en="Try it, then the hint">先自己想，卡住点提示</span></span>
+      <span><b>3</b><span data-zh="对答案，看参考解" data-en="Check the key, read the answer">对答案，看参考解</span></span>
     </div>
   </div>
 
@@ -747,6 +759,15 @@ try{
     go.href="chapters/practice-"+r.id+".html";
     go.innerHTML='<span data-lang="zh">接着做 →</span><span data-lang="en">Resume →</span>';
   }
+  const P=JSON.parse(localStorage.getItem("uec-prog")||"{}");
+  document.querySelectorAll(".hch").forEach(a=>{
+    const t=+a.dataset.t||0,d=Math.min(t,(P[a.dataset.no]||{}).d||0);
+    if(r&&String(r.no)===a.dataset.no)a.classList.add("last");
+    if(!t||!d)return;
+    a.querySelector(".hdone").textContent=d+"/"+t;
+    a.querySelector(".hbar i").style.width=Math.round(d/t*100)+"%";
+    if(d>=t)a.classList.add("done");
+  });
 }catch(e){}
 </script>
 ${LANGJS}
@@ -1725,7 +1746,29 @@ const cssGroup = (src, frozenBytes, frozenHash, name = "") => {
   }
   return { src, bytes, hash, file: `base.${hash}.css`, link: (pre = "") => `${THEME_BOOT}<link rel="stylesheet" href="${pre}assets/base.${hash}.css">` };
 };
-const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 36172, "6508a183", "G_PAGE"); // 根页 + 试卷页
+/* ---- S3：首页章节网格（只进 G_PAGE） ---- */
+const HOME_CSS = `
+.hero+.hero{padding-top:24px}
+.recentbar{max-width:none}
+.hchaps{margin-top:34px}
+.hchaps-hd{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 12px}
+.hh{font:600 17px var(--sans);color:var(--ink);margin:0}
+.hall{font-size:13px;color:var(--accent);text-decoration:none}
+.hall:hover{text-decoration:underline}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:10px}
+.hch{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:baseline;padding:12px 14px 14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);text-decoration:none;color:var(--ink);transition:border-color .15s ease,transform .15s ease}
+.hch:hover{border-color:var(--line-strong);transform:translateY(-1px)}
+.hch.last{border-color:var(--ink)}
+.hno{font:500 12px var(--mono);color:var(--faint)}
+.hname{font:500 14px/1.4 var(--sans);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
+.hmeta{grid-column:1/-1;display:flex;justify-content:space-between;font:400 11.5px var(--mono);color:var(--muted);margin-top:4px}
+.hbar{grid-column:1/-1;height:3px;border-radius:999px;background:var(--line);overflow:hidden;margin-top:6px}
+.hbar i{display:block;height:100%;width:0;background:var(--ink);border-radius:inherit;transition:width .22s cubic-bezier(.2,.7,.2,1)}
+.hch.done .hbar i{background:var(--ok)}
+.hchaps .howto{margin-top:22px}
+@media(max-width:560px){.hgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hch{padding:10px 11px 12px}.hname{font-size:13px}}
+`;
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}${HOME_CSS}`, 37762, "f49dafe8", "G_PAGE"); // 根页 + 试卷页
 const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42852, "90459157", "G_CHAPTER"); // 章节页
 const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 43071, "ff2dee28", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
 const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 55668, "42bfb8bc", "G_PRACTICE"); // 练习页（含 TP_CSS）
@@ -1783,7 +1826,7 @@ ${header(c.zh, "../", c.en, "chapters")}
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
 <script id="q-data" type="application/json">${data}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js?v=7"></script>
+<script src="../assets/topical.js?v=8"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
 <script src="../assets/fold-lazy.js?v=1" defer></script>
