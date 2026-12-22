@@ -70,7 +70,7 @@ console.log("drill.json", (size / 1048576).toFixed(2), "MB");
 
 const chList = metas.map((m) => ({ no: m.no, id: m.id, zh: m.zh, en: m.en, n: byCh[m.no] || 0 }));
 
-const VER = process.env.DRILL_VER || "20261222a";
+const VER = process.env.DRILL_VER || "20261222b";
 const html = `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>组卷练习 · uecmath</title>
@@ -88,7 +88,7 @@ const html = `<!DOCTYPE html>
       <a href="index.html" data-zh="题库" data-en="Papers">题库</a><a href="chapters/index.html" data-zh="章节" data-en="Chapters">章节</a>
       <a class="nav-drill" href="drill.html" aria-current="page" data-zh="组卷" data-en="Drill">组卷</a><a href="chapters/notes.html" data-zh="笔记" data-en="Notes">笔记</a><a href="mistakes.html" data-zh="错题本" data-en="Mistakes">错题本</a><a href="about.html" data-zh="说明" data-en="About">说明</a>
     </nav>
-    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)" aria-label="Search"><span>⌘K</span></button>
+    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)" aria-label="Search"><span class="k-txt">⌘K</span><svg class="k-ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg></button>
     <div class="lang"><button data-lang-btn="zh" aria-pressed="true">ZH</button><button data-lang-btn="en" aria-pressed="false">EN</button></div>
     <div class="theme" role="group" aria-label="Theme · 主题"><button type="button" data-set-theme="light" aria-pressed="false" aria-label="Light · 浅色" title="Light · 浅色"></button><button type="button" data-set-theme="dark" aria-pressed="false" aria-label="Dark · 深色" title="Dark · 深色"></button><button type="button" data-set-theme="system" aria-pressed="true" aria-label="System · 跟随系统" title="System · 跟随系统"></button></div>
     <a class="nav-cta" href="drill.html" aria-current="page" data-zh="组卷" data-en="Drill">组卷</a>

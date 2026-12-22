@@ -48,7 +48,7 @@ body[data-lang="zh"] [data-lang="zh"],body[data-lang="en"] [data-lang="en"]{disp
    高度固定 56px：assets/.bar{top:56px} 吸在它下面，改高度要连带改这里。
    与 build.mjs 里 THEME_CSS 的同名块保持一致（drill 不加载 base.*.css，所以这里再放一份）。 */
 .topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
-.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px;max-width:1000px;padding:0 26px}
 .brand{display:flex;align-items:center;gap:9px;flex:none;font-weight:700;font-size:16.5px;letter-spacing:-.02em;color:var(--ink)}
 .brand i{width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 14px var(--mono);font-style:normal}
 .brand small{display:none}
@@ -58,7 +58,11 @@ body[data-lang="zh"] [data-lang="zh"],body[data-lang="en"] [data-lang="en"]{disp
 .nav a:hover{color:var(--ink);background:var(--subtle)}
 .nav a[aria-current]{color:var(--ink);background:var(--subtle);font-weight:500}
 .nav .nav-drill{display:none}
+.cmdk-btn{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:6px;padding:3px 8px;font:500 11.5px var(--mono);cursor:pointer;transition:border-color .15s ease,color .15s ease,transform .12s ease}
+.cmdk-btn:hover{border-color:var(--line-strong);color:var(--ink)}
+.cmdk-btn:active{transform:scale(.97)}
 .topbar .cmdk-btn{height:32px;padding:0 10px;border-radius:8px}
+.cmdk-btn .k-ico{display:none}
 .lang{display:flex;align-items:center;gap:2px;height:32px;padding:0 3px 0 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted)}
 .lang button{height:24px;min-width:28px;padding:0 6px;border:0;border-radius:6px;background:transparent;font:500 11.5px var(--mono);letter-spacing:.04em;color:var(--muted);cursor:pointer;transition:background .15s ease,color .15s ease}
 .lang button:hover{color:var(--ink)}
@@ -80,10 +84,13 @@ body[data-lang="zh"] [data-lang="zh"],body[data-lang="en"] [data-lang="en"]{disp
    断点 860 与 build.mjs 的 THEME_CSS 一致：761–823 桌面版排不下，会把黑色主按钮挤出右缘。 */
 @media(max-width:860px){
   .topbar{position:static;background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none}
-  .topbar .wrap{flex-wrap:wrap;height:auto;gap:0 8px;padding:0 16px}
+  .topbar .wrap{flex-wrap:wrap;height:auto;gap:0 8px}
   .brand{order:1;height:48px}
   .navwrap{display:contents}
   .cmdk-btn{order:2;margin-left:auto}
+  .topbar .cmdk-btn{width:32px;padding:0;display:inline-grid;place-items:center}
+  .cmdk-btn .k-txt{display:none}
+  .cmdk-btn .k-ico{display:block}
   .lang{order:3}
   .theme{order:4}
   .nav{order:5;flex:1 0 100%;width:100%;height:38px;margin:0;justify-content:space-between;border-top:1px solid var(--line);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;font-size:13px}
@@ -92,6 +99,7 @@ body[data-lang="zh"] [data-lang="zh"],body[data-lang="en"] [data-lang="en"]{disp
   .nav .nav-drill{display:inline-block}
   .nav-cta{display:none}
 }
+@media(max-width:640px){.topbar .wrap{padding:0 16px}}
 @media(max-width:560px){
   .lang{padding-left:3px}
   .lang::before{display:none}
