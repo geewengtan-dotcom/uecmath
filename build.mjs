@@ -430,7 +430,8 @@ body{background-image:none}
 .nav a[aria-current]{color:var(--ink);background:var(--subtle);font-weight:500}
 .nav .nav-drill{display:none}
 .topbar .cmdk-btn{height:32px;padding:0 10px;border-radius:8px}
-.cmdk-btn .k-ico{display:none}
+.topbar .cmdk-btn{display:inline-flex;align-items:center;gap:6px;font:500 13px var(--sans,system-ui,sans-serif)}
+.cmdk-btn .k-ico{display:block;flex:none}
 .lang{display:flex;align-items:center;gap:2px;height:32px;padding:0 3px 0 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted)}
 .lang button{height:24px;min-width:28px;padding:0 6px;border:0;border-radius:6px;background:transparent;font:500 11.5px var(--mono);letter-spacing:.04em;color:var(--muted);cursor:pointer;transition:background .15s ease,color .15s ease}
 .lang button:hover{color:var(--ink)}
@@ -457,9 +458,8 @@ body{background-image:none}
   .brand{order:1;height:48px}
   .navwrap{display:contents}
   .cmdk-btn{order:2;margin-left:auto}
-  .topbar .cmdk-btn{width:32px;padding:0;display:inline-grid;place-items:center}
+  .topbar .cmdk-btn{width:32px;padding:0;display:inline-grid;place-items:center;gap:0}
   .cmdk-btn .k-txt{display:none}
-  .cmdk-btn .k-ico{display:block}
   .lang{order:3}
   .theme{order:4}
   .nav{order:5;flex:1 0 100%;width:100%;height:38px;margin:0;justify-content:space-between;border-top:1px solid var(--line);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;font-size:13px}
@@ -611,7 +611,7 @@ const header = (sub, pre = "", subEn = "", cur = "") => `<div class="topbar"><di
   <a class="brand" href="${pre}index.html"><i>μ</i>uecmath<small${subEn ? ` data-zh="${esc(sub)}" data-en="${esc(subEn)}"` : ""}>${esc(sub)}</small></a>
   <div class="navwrap">
     <nav class="nav" aria-label="Main">${NAV.map((n) => navA(pre, cur, n, n[0] === "drill" ? "nav-drill" : "")).join("")}</nav>
-    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (⌘K)" aria-label="Search"><span class="k-txt">⌘K</span><svg class="k-ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg></button>
+    <button type="button" class="cmdk-btn" id="cmdkBtn" title="Search (Ctrl/⌘ K)" aria-label="Search"><svg class="k-ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="k-txt"><span data-lang="zh">搜索</span><span data-lang="en">Search</span></span></button>
     <div class="lang"><button type="button" data-set-lang="zh" aria-pressed="false">ZH</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></div>
     <div class="theme" role="group" aria-label="Theme · 主题"><button type="button" data-set-theme="light" aria-pressed="false" aria-label="Light · 浅色" title="Light · 浅色"></button><button type="button" data-set-theme="dark" aria-pressed="false" aria-label="Dark · 深色" title="Dark · 深色"></button><button type="button" data-set-theme="system" aria-pressed="true" aria-label="System · 跟随系统" title="System · 跟随系统"></button></div>
     ${navA(pre, cur, NAV[2], "nav-cta")}
@@ -624,7 +624,7 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"zh"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=5";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=6";s.defer=true;document.head.appendChild(s);})();
 </script>`;
 
 /* ---------- 首页 ---------- */
@@ -1782,10 +1782,10 @@ const HOME_CSS = `
 .mkchip.on{background:var(--subtle);border-color:var(--line-strong);color:var(--ink)}
 @media(max-width:560px){.hgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hch{padding:10px 11px 12px}.hname{font-size:13px}}
 `;
-const G_PAGE = cssGroup(`${CSS}${THEME_CSS}${HOME_CSS}`, 39133, "ddfab1a3", "G_PAGE"); // 根页 + 试卷页
-const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 43254, "16a38b6a", "G_CHAPTER"); // 章节页
-const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 43473, "21d19be6", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 56070, "a58cf36f", "G_PRACTICE"); // 练习页（含 TP_CSS）
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}${HOME_CSS}`, 39229, "138c4967", "G_PAGE"); // 根页 + 试卷页
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 43350, "88ed09dd", "G_CHAPTER"); // 章节页
+const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 43569, "d26b2047", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 56166, "eb8e4f1b", "G_PRACTICE"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */

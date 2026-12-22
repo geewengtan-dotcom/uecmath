@@ -62,7 +62,8 @@ body[data-lang="zh"] [data-lang="zh"],body[data-lang="en"] [data-lang="en"]{disp
 .cmdk-btn:hover{border-color:var(--line-strong);color:var(--ink)}
 .cmdk-btn:active{transform:scale(.97)}
 .topbar .cmdk-btn{height:32px;padding:0 10px;border-radius:8px}
-.cmdk-btn .k-ico{display:none}
+.topbar .cmdk-btn{display:inline-flex;align-items:center;gap:6px;font:500 13px var(--sans,system-ui,sans-serif)}
+.cmdk-btn .k-ico{display:block;flex:none}
 .lang{display:flex;align-items:center;gap:2px;height:32px;padding:0 3px 0 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted)}
 .lang button{height:24px;min-width:28px;padding:0 6px;border:0;border-radius:6px;background:transparent;font:500 11.5px var(--mono);letter-spacing:.04em;color:var(--muted);cursor:pointer;transition:background .15s ease,color .15s ease}
 .lang button:hover{color:var(--ink)}
@@ -88,9 +89,8 @@ body[data-lang="zh"] [data-lang="zh"],body[data-lang="en"] [data-lang="en"]{disp
   .brand{order:1;height:48px}
   .navwrap{display:contents}
   .cmdk-btn{order:2;margin-left:auto}
-  .topbar .cmdk-btn{width:32px;padding:0;display:inline-grid;place-items:center}
+  .topbar .cmdk-btn{width:32px;padding:0;display:inline-grid;place-items:center;gap:0}
   .cmdk-btn .k-txt{display:none}
-  .cmdk-btn .k-ico{display:block}
   .lang{order:3}
   .theme{order:4}
   .nav{order:5;flex:1 0 100%;width:100%;height:38px;margin:0;justify-content:space-between;border-top:1px solid var(--line);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;font-size:13px}
