@@ -1620,12 +1620,12 @@ const TP_CSS = `
 .tpbtns .btn:disabled,.tpnav .btn:disabled{opacity:.38;cursor:default}
 .tpnav{display:flex;justify-content:space-between;margin-top:20px;gap:10px}
 .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.tpblock{margin:0 0 34px;scroll-margin-top:74px}
+.tpblock{margin:0 0 34px;scroll-margin-top:calc(57px + var(--tpbar-h,72px) + 14px)}
 .tpblock+.tpblock{border-top:1px solid var(--border);padding-top:26px}
 .tpsechd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--ink);font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink)}
 .tpsechd b{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:500}
 .tpsechd i{font-family:var(--mono);font-size:11px;font-style:normal;color:var(--faint);margin-left:auto}
-.tpqcard{scroll-margin-top:74px}
+.tpqcard{scroll-margin-top:calc(57px + var(--tpbar-h,72px) + 14px)}
 .nlb{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;overflow:hidden;background:#000;display:none;z-index:90;align-items:center;justify-content:center;padding:0;box-sizing:border-box;touch-action:none}
 .nlb.on{display:flex}
 .nlb img{max-width:100%;max-height:100%;background:#fff;display:block;transform-origin:0 0;touch-action:none;user-select:none;-webkit-user-drag:none}
@@ -1649,6 +1649,50 @@ const TP_CSS = `
   .tpside{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--border);padding-right:0;margin-bottom:16px}
   .tplist{max-height:260px;overflow:auto}
 }
+/* ---- S2：学生视角练习页（进度条 / 小节 chips / 题头 / 已做） ---- */
+html{scroll-padding-top:0}
+.tpwrap{--dur-fast:150ms;--dur:220ms;--ease:cubic-bezier(.2,.7,.2,1)}
+.tpbar{position:sticky;top:57px;z-index:15;margin:0 -20px 16px;padding:9px 20px 10px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tpprog{display:flex;align-items:center;gap:12px;font:500 12px var(--sans);color:var(--muted)}
+.tpprogtxt{flex:none;white-space:nowrap}
+.tpprogtxt b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.tpprog .track{flex:1;height:4px;border-radius:999px;background:var(--line);overflow:hidden}
+.tpprog .fill{display:block;height:100%;width:0;background:var(--ink);border-radius:inherit;transition:width var(--dur) var(--ease)}
+.tpchips{display:flex;gap:6px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+.tpchips::-webkit-scrollbar{display:none}
+.tpchip{flex:none;display:inline-flex;align-items:baseline;gap:6px;padding:3px 10px;border:1px solid var(--line);border-radius:var(--r-sm);font:500 12.5px var(--sans);color:var(--body);text-decoration:none;white-space:nowrap;transition:background var(--dur-fast) var(--ease),border-color var(--dur-fast) var(--ease),color var(--dur-fast) var(--ease)}
+.tpchip b{font:500 11.5px var(--mono);color:var(--faint)}
+.tpchip i{font:400 11px var(--mono);font-style:normal;color:var(--faint)}
+.tpchip:hover{border-color:var(--line-strong);color:var(--ink)}
+.tpchip.on{background:var(--subtle);border-color:var(--line-strong);color:var(--ink)}
+.tpchip[hidden]{display:none}
+.tpchip:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.tpqhead{flex-direction:column;align-items:stretch;gap:6px}
+.tpqhead .qhead-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tpqmeta{flex-wrap:nowrap}
+.tpqno-inline b{display:inline-flex;align-items:baseline;padding:3px 10px;border-radius:var(--r-sm);background:var(--subtle);font:600 14px var(--sans);color:var(--ink);line-height:1.3}
+.tpqno-inline .qno-tag{font:inherit;color:var(--muted);margin-right:1px}
+.tpqno-inline b small{font:500 12px var(--sans);color:var(--muted);margin-left:3px}
+.tpqcard .qcolophon{font:400 12.5px/1.6 var(--sans);color:var(--muted)}
+.tpqcard .qcolophon .dlv-tag{font-family:var(--mono);font-size:11.5px}
+.tpqcard .mkbtn::before,.tpqcard .tpdone::before{content:"";display:inline-block;flex:none;width:12px;height:12px}
+.tpqcard .mkbtn{display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 10px 0 8px}
+.tpqcard .mkbtn::before{background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 2h8v12l-4-3-4 3z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 2h8v12l-4-3-4 3z'/%3E%3C/svg%3E") center/contain no-repeat}
+.tpqcard .tpdone{width:auto;height:26px;padding:0 10px 0 8px;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-style:solid;border-radius:var(--r-sm);background:transparent;color:var(--muted);opacity:1;font:500 11.5px var(--sans);transition:border-color var(--dur-fast) var(--ease),background var(--dur-fast) var(--ease),color var(--dur-fast) var(--ease)}
+.tpqcard .tpdone::after{content:none}
+.tpqcard .tpdone::before{width:14px;height:14px;border:1.5px solid currentColor;border-radius:50%;background:center/9px no-repeat;transition:background-color var(--dur-fast) var(--ease),border-color var(--dur-fast) var(--ease)}
+.tpqcard .tpdone:hover{border-color:var(--line-strong);color:var(--ink)}
+.tpqcard .tpdone.on{background:var(--ok-soft);border-color:var(--ok-line);color:var(--ok)}
+.tpqcard .tpdone.on::before{background-color:var(--ok);border-color:var(--ok);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 8.5 3 3 6-7'/%3E%3C/svg%3E")}
+.tpdlab>span{display:none}
+body[data-lang="zh"] .tpdlab>[data-lang="zh"],body[data-lang="en"] .tpdlab>[data-lang="en"]{display:inline}
+.tpqcard.tpcur{outline:2px solid var(--line-strong);outline-offset:6px;border-radius:var(--r-md)}
+.tpqcard .fold.issue{margin-top:14px}
+@media(max-width:860px){
+  .tpbar{top:0;margin:0 -20px 12px}
+  .tpblock,.tpqcard{scroll-margin-top:calc(var(--tpbar-h,72px) + 14px)}
+}
+@media(max-width:560px){.tpchip i{display:none}}
 .tpnb{margin:34px 0 10px;padding-top:14px;border-top:1px solid var(--border)}
 .tpnbs{display:flex;gap:8px;margin-top:10px}
 .tpnbs img{width:86px;border:1px solid var(--border);border-radius:2px;display:block}
@@ -1684,7 +1728,7 @@ const cssGroup = (src, frozenBytes, frozenHash, name = "") => {
 const G_PAGE = cssGroup(`${CSS}${THEME_CSS}`, 36172, "6508a183", "G_PAGE"); // 根页 + 试卷页
 const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42852, "90459157", "G_CHAPTER"); // 章节页
 const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 43071, "ff2dee28", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 50989, "d6f6da67", "G_PRACTICE"); // 练习页（含 TP_CSS）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 55668, "42bfb8bc", "G_PRACTICE"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */
@@ -1739,7 +1783,7 @@ ${header(c.zh, "../", c.en, "chapters")}
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
 <script id="q-data" type="application/json">${data}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js?v=6"></script>
+<script src="../assets/topical.js?v=7"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
 <script src="../assets/fold-lazy.js?v=1" defer></script>

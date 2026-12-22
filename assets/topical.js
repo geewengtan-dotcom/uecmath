@@ -116,7 +116,7 @@
           <div class="tpqmeta">
             <a class="qlink-pg" href="../papers/${q.s}.html#${q.a}" data-zh="原卷 p.${q.pg} ↗" data-en="p.${q.pg} ↗">原卷 p.${q.pg} ↗</a>
             <button type="button" class="mkbtn${mkOn ? " on" : ""}" data-mk-key="${esc(mkKey)}" data-mk-label="${esc(q.lb)}" data-mk-ch="CH ${String(CHNO).padStart(2, "0")}" data-mk-src="${esc(q.y + " " + q.sc)}" data-mk-lv="${esc(lvTag)}" data-mk-url="chapters/practice-${CUR.id}.html#q-${i}" data-mk-stem="${esc(stemPlain)}" aria-pressed="${mkOn}" title="加入错题本 / Mistake book" data-zh="错题本" data-en="Mistake">错题本</button>
-            <button type="button" class="tpdone${done ? " on" : ""}" data-act="done" title="标记已做 / Mark done" aria-label="标记已做 / Mark done" aria-pressed="${done}"></button>
+            <button type="button" class="tpdone${done ? " on" : ""}" data-act="done" title="标记已做 / Mark done" aria-label="标记已做 / Mark done" aria-pressed="${done}"><span class="tpdlab"><span data-lang="zh">已做</span><span data-lang="en">Done</span></span></button>
           </div>
         </div>
         <div class="qcolophon">
@@ -129,12 +129,12 @@
       </div>
       <div class="tpcard">
         <p class="tpstem"><span data-lang="zh">${tex(q.zh || q.en)}</span><span data-lang="en">${tex(q.en)}</span></p>
-        ${q.iss ? `<details class="fold issue" data-k="issue" data-lazy="1"><summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span></summary><div class="fold-body"></div></details>` : ""}
         ${q.fig ? `<figure class="tpfig"><img src="../assets/papers/${q.s}/${esc(q.fig.src)}" alt="${esc(q.fig.alt || "题图")}"${q.fig.w && q.fig.h ? ` width="${q.fig.w}" height="${q.fig.h}"` : ""} loading="lazy">${(figZh(q.fig) || figEn(q.fig)) ? `<figcaption>${bi(figZh(q.fig), figEn(q.fig))}</figcaption>` : ""}</figure>` : ""}
         ${tableHtml(q.tbl)}
         ${partHtml(q)}
         ${q.op.length ? `<ol class="opts tpopts">${optHtml(q, rev)}</ol>` : ""}
         ${q.op.length ? `<div class="tpkeyrow"><button type="button" class="tplink" data-act="key" data-zh="${rev ? "收起答案" : "对答案"}" data-en="${rev ? "Hide key" : "Show key"}" aria-expanded="${rev}">${rev ? "收起答案" : "对答案"}</button></div>` : ""}
+        ${q.iss ? `<details class="fold issue" data-k="issue" data-lazy="1"><summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span></summary><div class="fold-body"></div></details>` : ""}
         ${q.hint ? `<details class="fold hint" data-k="hint" data-lazy="1"><summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint">提示 · 卡住了再看</span></summary><div class="fold-body"></div></details>` : ""}
         ${(q.sol.length || q.alt) ? `<details class="fold sol" data-k="sol" data-lazy="1"><summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span></summary><div class="fold-body"></div></details>` : ""}
       </div>
@@ -172,6 +172,7 @@
         <div class="tpfill"></div>
       </section>`).join("");
     const fill = [...main.querySelectorAll(".tpfill")];
+    buildBar(main);
 
     const flat = [];
     groups.forEach((g, gi) => g.items.forEach((q) => flat.push({ q, gi })));
@@ -272,11 +273,106 @@
     }
   }
 
+
+  /* ---------- 吸顶进度条 + 小节 chips ---------- */
+  const reduceMotion = () => window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const scrollBehavior = () => (reduceMotion() ? "auto" : "smooth");
+  let barEl = null;
+  function buildBar(main) {
+    if (barEl || !groups.length) return;
+    barEl = document.createElement("div");
+    barEl.className = "tpbar";
+    barEl.innerHTML = `<div class="tpprog" role="progressbar" aria-valuemin="0" aria-valuemax="${DATA.length}" aria-valuenow="0">
+        <span class="tpprogtxt"><b class="tpdn">0</b> / ${DATA.length} <span data-lang="zh">已做</span><span data-lang="en">done</span></span>
+        <span class="track"><span class="fill"></span></span>
+      </div>
+      <nav class="tpchips" aria-label="Sections">${groups.map((g) => `<a class="tpchip" href="#sec-${esc(g.no || "x")}" data-sec="sec-${esc(g.no || "x")}"><b>${esc(g.no || "—")}</b><span data-lang="zh">${esc(g.zh)}</span><span data-lang="en">${esc(g.en)}</span><i>${g.items.length}</i></a>`).join("")}</nav>`;
+    main.parentNode.insertBefore(barEl, main);
+    /* 吸顶条高度写进 CSS 变量：锚点跳转（chips / J·K / #q-N）的落点都靠它算 */
+    const syncH = () => document.documentElement.style.setProperty("--tpbar-h", Math.round(barEl.getBoundingClientRect().height) + "px");
+    syncH();
+    if (window.ResizeObserver) new ResizeObserver(syncH).observe(barEl); else window.addEventListener("resize", syncH);
+    barEl.querySelector(".tpchips").addEventListener("click", (e) => {
+      const a = e.target.closest(".tpchip");
+      if (!a) return;
+      e.preventDefault();
+      const t = document.getElementById(a.dataset.sec);
+      if (!t) return;
+      t.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
+      history.replaceState(null, "", "#" + a.dataset.sec);
+    });
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => { ticking = false; markActiveSection(); });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    markActiveSection();
+  }
+  const barBottom = () => (barEl ? barEl.getBoundingClientRect().bottom : 0);
+  function markActiveSection() {
+    if (!barEl) return;
+    const line = barBottom() + 24;
+    let cur = null;
+    document.querySelectorAll(".tpblock").forEach((b) => {
+      if (b.hidden) return;
+      if (b.getBoundingClientRect().top <= line) cur = b;
+    });
+    const id = cur ? cur.id : (document.querySelector(".tpblock:not([hidden])") || {}).id;
+    const row = barEl.querySelector(".tpchips");
+    barEl.querySelectorAll(".tpchip").forEach((c) => {
+      const on = c.dataset.sec === id;
+      if (on !== c.classList.contains("on")) {
+        c.classList.toggle("on", on);
+        if (on) row.scrollTo({ left: c.offsetLeft - (row.clientWidth - c.offsetWidth) / 2, behavior: scrollBehavior() });
+      }
+      c.hidden = !!(document.getElementById(c.dataset.sec) || {}).hidden;
+    });
+  }
+  function updateBar(done) {
+    if (!barEl) return;
+    const total = DATA.length || 1;
+    barEl.querySelector(".tpdn").textContent = String(done);
+    barEl.querySelector(".fill").style.width = Math.round((done / total) * 100) + "%";
+    barEl.querySelector(".tpprog").setAttribute("aria-valuenow", String(done));
+  }
+
+  /* ---------- 键盘：J/K 上下题，A 对答案 ---------- */
+  const visibleCards = () => [...document.querySelectorAll(".tpqcard")].filter((c) => !c.hidden && !(c.closest(".tpblock") || {}).hidden);
+  function flash(card) {
+    card.classList.add("tpcur");
+    setTimeout(() => card.classList.remove("tpcur"), 900);
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+    const k = e.key.toLowerCase();
+    if (k !== "j" && k !== "k" && k !== "a") return;
+    const t = e.target;
+    if (t && t.closest && t.closest("input,textarea,select,[contenteditable],dialog[open]")) return;
+    const cards = visibleCards();
+    if (!cards.length) return;
+    const line = barBottom() + 14;
+    if (k === "a") {
+      const cur = cards.find((c) => c.getBoundingClientRect().bottom > line + 40);
+      const btn = cur && cur.querySelector('[data-act="key"]');
+      if (btn) { e.preventDefault(); btn.click(); }
+      return;
+    }
+    let target = null;
+    if (k === "j") target = cards.find((c) => c.getBoundingClientRect().top > line + 12);
+    else for (const c of cards) if (c.getBoundingClientRect().top < line - 12) target = c;
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
+    flash(target);
+  });
+
   /* 侧栏锚点跳转 */
   function jump(id, push = true) {
     const el = document.getElementById(id);
     if (!el) return;
-    el.scrollIntoView({ behavior: "smooth", block: "start" });
+    el.scrollIntoView({ behavior: push ? scrollBehavior() : "auto", block: "start" });
     if (push) history.replaceState(null, "", `#${id}`);
     document.querySelectorAll(".tpq").forEach((a) => a.classList.toggle("on", a.dataset.i === String(Number(el.dataset.i))));
   }
@@ -285,6 +381,7 @@
     const done = DATA.filter(isDone).length;
     const cnt = document.querySelector(".tpcnt");
     const left = DATA.length - done;
+    updateBar(done);
     if (cnt) {
       cnt.dataset.zh = `${DATA.length} 题 · 已做 ${done}`;
       cnt.dataset.en = `${DATA.length} questions · ${done} done`;
@@ -323,6 +420,7 @@
         const any = b.querySelector(".tpqcard:not([hidden])");
         b.hidden = !any;
       });
+      markActiveSection();
     };
     fbar.addEventListener("click", (e) => {
       const b = e.target.closest("[data-tf]");
