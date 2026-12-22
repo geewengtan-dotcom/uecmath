@@ -293,7 +293,12 @@
     qcol.className = "col-q" + (S.paper === "p1" ? " p1" : S.paper === "p2" ? " p2" : "");
     if (!S.items.length) {
       qcol.innerHTML = `<p class="empty" data-lang="zh">选好条件，按「抽题开始」。默认从全站 1401 道试卷题里随机取 10 道。</p>
-        <p class="empty" data-lang="en">Pick your filters, then press Start. By default it draws 10 random questions from all 1401 paper questions.</p>`;
+        <p class="empty" data-lang="en">Pick your filters, then press Start. By default it draws 10 random questions from all 1401 paper questions.</p>
+        <div class="qstart" role="group" aria-label="Quick start">
+          <button type="button" class="qs" data-quick="all,10,all,0"><b>${T("随机 10 题", "Random 10")}</b><span class="qsd">${T("全站 · 不限时 · 先热身", "Whole bank · untimed · warm-up")}</span></button>
+          <button type="button" class="qs" data-quick="p1,20,all,0"><b>${T("选择题 20 题", "20 multiple-choice")}</b><span class="qsd">${T("试卷一 · 不限时 · 练手感", "Paper 1 · untimed · get the feel")}</span></button>
+          <button type="button" class="qs" data-quick="p2,5,all,45"><b>${T("模拟考 · 试卷二", "Mock exam · Paper 2")}</b><span class="qsd">${T("5 题 · 45 分钟计时", "5 questions · 45 min timer")}</span></button>
+        </div>`;
       if (S.pickWarn) qcol.insertAdjacentHTML("afterbegin", `<p class="pickwarn">${S.pickWarn}</p>`);
       renderSheet(); renderTimer(); return;
     }
@@ -393,6 +398,14 @@
   btnAgain.addEventListener("click", () => run(false));
 
   $("#btnRun").addEventListener("click", () => run(false));
+  /* 空态的「快速开始」：先点对应的配置按钮（它们各自维护 S），再点「抽题开始」 */
+  qcol.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-quick]");
+    if (!b) return;
+    const [p, n, d, t] = b.dataset.quick.split(",");
+    [`#pGroup [data-p="${p}"]`, `#nGroup [data-n="${n}"]`, `#dGroup [data-d="${d}"]`, `#tGroup [data-t="${t}"]`].forEach((sel) => { const x = document.querySelector(sel); if (x) x.click(); });
+    $("#btnRun").click();
+  });
 
   function run(keepSame) {
     if (!S.data.length) {

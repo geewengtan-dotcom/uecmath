@@ -1766,9 +1766,18 @@ const HOME_CSS = `
 .hbar i{display:block;height:100%;width:0;background:var(--ink);border-radius:inherit;transition:width .22s cubic-bezier(.2,.7,.2,1)}
 .hch.done .hbar i{background:var(--ok)}
 .hchaps .howto{margin-top:22px}
+.mkempty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:44px 20px 40px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);color:var(--muted)}
+.mkempty svg{color:var(--faint)}
+.mkempty .mkt{margin:8px 0 0;font:600 17px var(--sans);color:var(--ink)}
+.mkempty .mks{margin:0 0 14px;max-width:34em;font-size:13.5px;line-height:1.7}
+.mkchips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.mkchip{display:inline-flex;align-items:baseline;gap:6px;padding:3px 10px;border:1px solid var(--line);border-radius:var(--r-sm);background:transparent;font:500 12.5px var(--sans);color:var(--body);cursor:pointer;transition:background .15s ease,border-color .15s ease,color .15s ease}
+.mkchip i{font:400 11px var(--mono);font-style:normal;color:var(--faint)}
+.mkchip:hover{border-color:var(--line-strong);color:var(--ink)}
+.mkchip.on{background:var(--subtle);border-color:var(--line-strong);color:var(--ink)}
 @media(max-width:560px){.hgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hch{padding:10px 11px 12px}.hname{font-size:13px}}
 `;
-const G_PAGE = cssGroup(`${CSS}${THEME_CSS}${HOME_CSS}`, 37762, "f49dafe8", "G_PAGE"); // 根页 + 试卷页
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}${HOME_CSS}`, 38731, "2060e83f", "G_PAGE"); // 根页 + 试卷页
 const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42852, "90459157", "G_CHAPTER"); // 章节页
 const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 43071, "ff2dee28", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
 const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 55668, "42bfb8bc", "G_PRACTICE"); // 练习页（含 TP_CSS）
@@ -1860,14 +1869,23 @@ ${LANGJS}
 <script>
 window.addEventListener("DOMContentLoaded",()=>{
   const listEl=document.getElementById("mkList"),cntEl=document.getElementById("mkCount"),clrBtn=document.getElementById("mkClearBtn");
+  let curCh="";
   const render=()=>{
     const items=(window.uecMistakes?window.uecMistakes.all():[]);
     cntEl.textContent=String(items.length);
     if(!items.length){
-      listEl.innerHTML='<div class="note" data-zh="还没有加入错题本的题目。在任意题目右上角点「错题本」即可收藏。" data-en="No saved mistakes yet. Click Mistake on any question card to add it here.">还没有加入错题本的题目。在任意题目右上角点「错题本」即可收藏。</div>';
+      listEl.innerHTML='<div class="mkempty"><svg viewBox="0 0 16 16" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="M4 2h8v12l-4-3-4 3z"/></svg>'
+        +'<p class="mkt"><span data-lang="zh">错题本还是空的</span><span data-lang="en">Your mistake book is empty</span></p>'
+        +'<p class="mks"><span data-lang="zh">做题时遇到不会的，点题目右上角的「错题本」，它们会收在这里，考前按章回刷。</span><span data-lang="en">When a question trips you up, tap Mistake on its card. It will be collected here for review before the exam.</span></p>'
+        +'<a class="btn-primary" href="chapters/index.html"><span data-lang="zh">去刷一章</span><span data-lang="en">Pick a chapter</span><span aria-hidden="true">→</span></a></div>';
       return;
     }
-    listEl.innerHTML=items.map(it=>\`<article class="mkcard">
+    const chs=[...new Set(items.map(i=>i.ch).filter(Boolean))].sort();
+    if(curCh&&!chs.includes(curCh))curCh="";
+    const shown=curCh?items.filter(i=>i.ch===curCh):items;
+    const chip=(v,zh,en,n)=>'<button type="button" class="mkchip'+(curCh===v?' on':'')+'" data-mkch="'+v+'"><span data-lang="zh">'+zh+'</span><span data-lang="en">'+en+'</span><i>'+n+'</i></button>';
+    const chips=chs.length>1?'<div class="mkchips">'+chip("","全部","All",items.length)+chs.map(c=>chip(c,c,c,items.filter(i=>i.ch===c).length)).join("")+'</div>':"";
+    listEl.innerHTML=chips+shown.map(it=>\`<article class="mkcard">
       <div class="mkcard-main">
         <div class="mkcard-meta">\${[it.ch,it.label,it.src,it.lv].filter(Boolean).join(" · ")}</div>
         <div class="mkcard-stem">\${(it.stem||"").replace(/</g,"&lt;")}</div>
@@ -1884,6 +1902,8 @@ window.addEventListener("DOMContentLoaded",()=>{
   const start=()=>{
     if(started)return;started=true;
     listEl.addEventListener("click",(e)=>{
+      const c=e.target.closest("[data-mkch]");
+      if(c){curCh=c.dataset.mkch;render();return;}
       const b=e.target.closest("[data-rm]");if(!b)return;
       window.uecMistakes.remove(b.dataset.rm);render();
     });
