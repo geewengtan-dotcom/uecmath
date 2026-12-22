@@ -70,7 +70,7 @@ console.log("drill.json", (size / 1048576).toFixed(2), "MB");
 
 const chList = metas.map((m) => ({ no: m.no, id: m.id, zh: m.zh, en: m.en, n: byCh[m.no] || 0 }));
 
-const VER = process.env.DRILL_VER || "20261222c";
+const VER = process.env.DRILL_VER || "20261222d";
 const html = `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>组卷练习 · uecmath</title>

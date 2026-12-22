@@ -7,7 +7,7 @@
   /* ---------- 1. Mistake Book Store ---------- */
   const MK_KEY = "uec-mistakes-v1";
   const readMk = () => { try { return JSON.parse(localStorage.getItem(MK_KEY) || "{}"); } catch { return {}; } };
-  const writeMk = (m) => { try { localStorage.setItem(MK_KEY, JSON.stringify(m)); } catch {} };
+  const writeMk = (m) => { try { localStorage.setItem(MK_KEY, JSON.stringify(m)); } catch {} try { refreshBadge(); } catch {} };
 
   const uecMistakes = {
     all: () => Object.values(readMk()).sort((a, b) => (b.at || 0) - (a.at || 0)),
@@ -62,6 +62,36 @@
     d.showModal();
   };
 
+  /* ---------- 1b. Toast + 导航「错题本」角标（样式自带，组卷页等不加载 base.*.css 的页面也能用） ---------- */
+  (() => {
+    const st = document.createElement("style");
+    st.textContent = ".uec-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,12px);z-index:95;padding:9px 16px;border-radius:8px;background:var(--ink,#1a1a1a);color:var(--bg,#fff);font:500 13px var(--sans,system-ui,sans-serif);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease}.uec-toast.on{opacity:1;transform:translate(-50%,0)}.nbadge{display:inline-grid;place-items:center;min-width:16px;height:16px;padding:0 4px;margin-left:5px;border-radius:8px;background:var(--ink,#1a1a1a);color:var(--bg,#fff);font:600 10.5px var(--sans,system-ui,sans-serif);font-style:normal;vertical-align:1px}";
+    document.head.appendChild(st);
+  })();
+  let toastEl = null, toastTimer = 0;
+  function toast(zh, en) {
+    if (!toastEl) {
+      toastEl = document.createElement("div");
+      toastEl.className = "uec-toast";
+      toastEl.setAttribute("role", "status");
+      toastEl.setAttribute("aria-live", "polite");
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = lang() === "zh" ? zh : en;
+    toastEl.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("on"), 1500);
+  }
+  function refreshBadge() {
+    const n = Object.keys(readMk()).length;
+    document.querySelectorAll('.nav a[href$="mistakes.html"]').forEach((a) => {
+      let b = a.querySelector(".nbadge");
+      if (!n) { if (b) b.remove(); return; }
+      if (!b) { b = document.createElement("i"); b.className = "nbadge"; a.appendChild(b); }
+      b.textContent = String(n);
+    });
+  }
+
   /* Wire paper/note card mistake buttons */
   function syncMistakeBtns() {
     document.querySelectorAll("[data-mk-key]").forEach((btn) => {
@@ -84,8 +114,10 @@
     });
     btn.classList.toggle("on", on);
     btn.setAttribute("aria-pressed", String(on));
+    toast(on ? "已加入错题本" : "已移出错题本", on ? "Added to Mistake Book" : "Removed from Mistake Book");
   });
   syncMistakeBtns();
+  refreshBadge();
   window.uecSyncMistakes = syncMistakeBtns;
 
   /* ---------- 2b. Mistake stem typesetting ---------- */

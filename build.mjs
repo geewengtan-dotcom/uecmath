@@ -585,6 +585,11 @@ body{background-image:none}
 .stem.en{font-size:15.5px}
 .fold-body{font-size:15px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@keyframes uec-rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.hero,.phead{animation:uec-rise .3s cubic-bezier(.2,.7,.2,1) both}
+.btn-primary,.btn,.fbtn,.chcard,.hch{transition:background-color .15s ease,border-color .15s ease,transform .15s ease,color .15s ease}
+.btn-primary:active,.btn:active,.fbtn:active{transform:scale(.98)}
+.chcard:hover{transform:translateY(-1px)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 `;
 
@@ -1777,10 +1782,10 @@ const HOME_CSS = `
 .mkchip.on{background:var(--subtle);border-color:var(--line-strong);color:var(--ink)}
 @media(max-width:560px){.hgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hch{padding:10px 11px 12px}.hname{font-size:13px}}
 `;
-const G_PAGE = cssGroup(`${CSS}${THEME_CSS}${HOME_CSS}`, 38731, "2060e83f", "G_PAGE"); // 根页 + 试卷页
-const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 42852, "90459157", "G_CHAPTER"); // 章节页
-const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 43071, "ff2dee28", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 55668, "42bfb8bc", "G_PRACTICE"); // 练习页（含 TP_CSS）
+const G_PAGE = cssGroup(`${CSS}${THEME_CSS}${HOME_CSS}`, 39133, "ddfab1a3", "G_PAGE"); // 根页 + 试卷页
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 43254, "16a38b6a", "G_CHAPTER"); // 章节页
+const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 43473, "21d19be6", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 56070, "a58cf36f", "G_PRACTICE"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */
