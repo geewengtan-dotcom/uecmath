@@ -160,7 +160,7 @@
     cmdk.className = "cmdk-dlg";
     cmdk.innerHTML = `<div class="cmdk-box">
       <div class="cmdk-in-wrap">
-        <span class="cmdk-ico">⌘K</span>
+        <span class="cmdk-ico">${/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)?"⌘K":"Ctrl K"}</span>
         <input type="search" class="cmdk-input" autocomplete="off" spellcheck="false" placeholder="搜索章节、学校、考点… / Search chapters, schools, topics…">
         <button type="button" class="cmdk-esc">ESC</button>
       </div>
