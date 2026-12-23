@@ -17,11 +17,11 @@ const all = new Map();
 for (const m of metas) {
   const file = path.join(CH_DIR, `practice-${m.id}.html`);
   if (!fs.existsSync(file)) { console.log("skip", file); continue; }
-  const html = fs.readFileSync(file, "utf8");
-  const hit = html.match(/<script id="q-data"[^>]*>([\s\S]*?)<\/script>/);
-  if (!hit) { console.log("no q-data", m.id); continue; }
-  let list;
-  try { list = JSON.parse(hit[1]); } catch (e) { console.log("bad json", m.id); continue; }
+  const dir = path.join(CH_DIR, "d");
+  const list = fs.readdirSync(dir).filter((f) => f.startsWith(m.id + "-") && f.endsWith(".json"))
+    .flatMap((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))
+    .sort((a, b) => a.i - b.i);
+  list.forEach((q) => { delete q.i; delete q.g; });
   for (const q of list) {
     const k = key(q);
     if (all.has(k)) continue;

@@ -699,7 +699,7 @@ ${header("题库", "", "Papers", "papers")}
     </div>
     <div class="hgrid">${CHAPTERS.map((c) => {
       const n = (chData.get(c.no) || []).length;
-      return `<a class="hch" href="chapters/${n ? "practice-" + c.id : c.id}.html" data-no="${c.no}" data-t="${n}"><span class="hno">${String(c.no).padStart(2, "0")}</span><span class="hname"><span data-lang="zh">${esc(c.zh)}</span><span data-lang="en">${esc(c.en)}</span></span><span class="hmeta"><span><span data-lang="zh">${n} 题</span><span data-lang="en">${n} Qs</span></span><span class="hdone"></span></span><span class="hbar"><i></i></span></a>`;
+      return `<a class="hch" href="chapters/${c.id}.html" data-no="${c.no}" data-t="${n}"><span class="hno">${String(c.no).padStart(2, "0")}</span><span class="hname"><span data-lang="zh">${esc(c.zh)}</span><span data-lang="en">${esc(c.en)}</span></span><span class="hmeta"><span><span data-lang="zh">${n} 题</span><span data-lang="en">${n} Qs</span></span><span class="hdone"></span></span><span class="hbar"><i></i></span></a>`;
     }).join("")}</div>
     <div class="howto">
       <span><b>1</b><span data-zh="挑一章" data-en="Pick a chapter">挑一章</span></span>
@@ -761,7 +761,7 @@ try{
     document.getElementById("recent").innerHTML='<p class="rtitle"><span data-lang="zh">第 '+r.no+' 章 · '+r.zh+'</span><span data-lang="en">Ch '+r.no+' · '+r.en+'</span></p>'
       +'<p class="rsub"><span data-lang="zh">还剩 '+(r.left||0)+' 题没勾完</span><span data-lang="en">'+(r.left||0)+' left</span></p>';
     const go=document.getElementById("recentgo");
-    go.href="chapters/practice-"+r.id+".html";
+    go.href=r.s?"chapters/practice-"+r.id+".html?s="+encodeURIComponent(r.s).replace(/%2C/g,","):"chapters/"+r.id+".html";
     go.innerHTML='<span data-lang="zh">接着做 →</span><span data-lang="en">Resume →</span>';
   }
   const P=JSON.parse(localStorage.getItem("uec-prog")||"{}");
@@ -1486,31 +1486,8 @@ const noteQHtml = (c) => {
 };
 
 const chapterHtml = (c) => {
-  const list = entriesByCh.get(c.no);
-  const bySec = new Map();
-  for (const e of list) {
-    const k = e.sec || "";
-    if (!bySec.has(k)) bySec.set(k, []);
-    bySec.get(k).push(e);
-  }
-  const schools = [...new Set(list.map((e) => e.p.school))];
-  const blocks = [...bySec.entries()].map(([sec, es]) => {
-    const s = SEC.get(sec);
-    const title = s ? `${sec} ${s.zh}` : "未标小节";
-    const titleEn = s ? `${sec} ${s.en}` : "Section not set";
-    return `<h2 class="chsec"><b>${sec || "—"}</b><span data-zh="${esc(title)}" data-en="${esc(titleEn)}">${esc(title)}</span></h2>
-      ${es.map((e) => {
-        const noteKey = `${e.p.slug}/${e.anchor}${e.part ? "--" + String(e.part.label || "").replace(/[^\w]+/g, "") : ""}`;
-        const hasNote = noteIndex.has(noteKey) || noteIndex.has(`${e.p.slug}/${e.anchor}`);
-        const prev = clip(e.text || "（题面见原卷）");
-        return `<a class="qrow" href="../${qPathOf(e.p, e.q)}" data-qid="${qIdOf(e.p, e.q)}" data-school="${esc(e.p.school)}">
-          <span class="sid">${esc(e.sec || "")}</span>
-          <span class="tx">${esc(prev)}${e.q.issue ? '<span class="qflag" data-zh="原卷存疑" data-en="scan unclear">原卷存疑</span>' : ""}${hasNote ? ' <span class="note">· 笔记</span>' : ""}</span>
-          <span class="mt"><span class="dlv" data-zh="${esc(diffOf(e.q, e.p.slug, e.anchor).zh)}" data-en="${esc(diffOf(e.q, e.p.slug, e.anchor).en)}">${esc(diffOf(e.q, e.p.slug, e.anchor).zh)}</span> · ${esc(e.meta)} ↗</span>
-        </a>`;
-      }).join("")}`;
-  }).join("");
-
+  const groups = chGroups.get(c.no);
+  const total = (chData.get(c.no) || []).length;
   const nsrc = NOTES[c.no] || [];
   const nTotal = nsrc.reduce((s, f) => s + f.pages.length, 0);
   const notesBlock = nsrc.length ? `
@@ -1533,29 +1510,56 @@ ${G_CHAPTER.link("../")}</head>
 ${chHead(c.zh, c.en, "../")}
 <main><div class="wrap">
   <div class="crumbs"><a href="../chapters/index.html" data-zh="章节" data-en="Chapters">章节</a> / CH ${c.no}</div>
-  <div class="phead">
-    <span class="kicker">CH ${String(c.no).padStart(2, "0")} · ${c.sections.length} <span data-zh="小节" data-en="sections">小节</span></span>
+  <div class="pkhead">
     <h1 data-zh="${esc(c.zh)}" data-en="${esc(c.en)}">${esc(c.zh)}</h1>
-    <div class="m" data-zh="${esc(c.en)}" data-en="${esc(c.zh)}">${esc(c.en)}</div>
-    ${c.blurb.zh ? `<p style="max-width:62ch;font-size:14.5px;line-height:1.9;color:var(--ink-2,#4a463f)" data-zh="${esc(c.blurb.zh)}" data-en="${esc(c.blurb.en || "")}">${esc(c.blurb.zh)}</p>` : ""}
-    <div class="pmeta">
-      <div><b>${list.length}</b><span data-zh="题" data-en="questions">题</span></div>
-      <div><b>${schools.length}</b><span data-zh="所学校" data-en="schools">所学校</span></div>
-      <div><b>${[...new Set(list.map((e) => e.p.year))].length}</b><span data-zh="个年份" data-en="years">个年份</span></div>
-    </div>
-    <a class="btn primary" href="practice-${c.id}.html" style="display:inline-block;margin-top:14px;text-decoration:none" data-zh="开始练习 →" data-en="Start practising →">开始练习 →</a>
-    ${nsrc.length ? `<a class="nlink" href="#notes" data-zh="笔记 ${nTotal} 页 →" data-en="Notes, ${nTotal} pages →">笔记 ${nTotal} 页 →</a>` : ""}
+    <p data-zh="勾选要练的小节，只加载选中的题目。" data-en="Tick the sections you want. Only those questions are loaded.">勾选要练的小节，只加载选中的题目。</p>
   </div>
-  <div class="note" data-zh="这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。" data-en="This is a list, not a worksheet: each row jumps to the question on its paper page, where the full stem, hint and worked answer live. Stems here are plain-text previews only.">这里是题单，不是做题页：点一行回到原卷里那道题（题干、提示、参考解都在那边）。题干只留纯文本摘要，公式以原卷页为准。</div>
+  ${total ? `<div class="pklv" role="group" aria-label="Difficulty">
+    <button type="button" data-lv="" aria-pressed="true" data-zh="全部难度" data-en="All levels">全部难度</button>
+    <button type="button" data-lv="0" aria-pressed="false">L1–L2</button>
+    <button type="button" data-lv="1" aria-pressed="false">L3</button>
+    <button type="button" data-lv="2" aria-pressed="false">L4–L5</button>
+  </div>
+  <div class="pklist">${groups.map((g) => `
+    <label class="pkrow${g.items.length ? "" : " off"}">
+      <input type="checkbox" value="${g.g}" data-n="${g.items.length}" data-l="${g.lv.join(",")}"${g.items.length ? "" : " disabled"}>
+      <b>${g.g === "mix" ? '<span data-lang="zh">综</span><span data-lang="en">Mix</span>' : g.g}</b>
+      <span class="pkname"><span data-lang="zh">${esc(g.zh)}</span><span data-lang="en">${esc(g.en)}</span>${g.pts.length ? `<span class="pkpts">${g.pts.map((x) => `<i><span data-lang="zh">${esc(x.zh)}</span><span data-lang="en">${esc(x.en)}</span></i>`).join("")}</span>` : ""}</span>
+      <span class="pkct"><em class="pkn">${g.items.length}</em> <span data-zh="题" data-en="questions">题</span></span>
+    </label>`).join("")}
+  </div>
+  <div class="pkbar">
+    <button type="button" id="pkAll" data-zh="全选" data-en="Select all">全选</button>
+    <button type="button" id="pkNone" data-zh="清空" data-en="Clear">清空</button>
+    <span class="pksum" aria-live="polite"><span data-lang="zh">已选 <b class="pks">0</b> 节 · <b class="pkq">0</b> 题</span><span data-lang="en"><b class="pks">0</b> sections · <b class="pkq">0</b> questions</span></span>
+    <button type="button" id="pkGo" class="pkgo" disabled data-zh="开始练习 →" data-en="Start →">开始练习 →</button>
+  </div>` : '<p class="note" data-zh="这一章暂时没有题。" data-en="No questions in this chapter yet.">这一章暂时没有题。</p>'}
   ${notesBlock}
-  <div class="chlist">${blocks || '<p class="note">这一章暂时没有题。</p>'}</div>
 </div></main>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><button class="nprev">←</button><span class="ncap"></span><button class="nnext">→</button><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <div class="ncr" id="ncr"><div class="crbox"><div class="crimg"></div></div><div class="crbar"><span class="crcap"></span><button class="crfull">整页</button><button class="crclose">Esc</button></div></div>
 <div class="nmark" id="nmark"></div>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
 <script>
-document.querySelectorAll(".qrow").forEach(r=>{r.addEventListener("auxclick",()=>{})});
+(()=>{
+const boxes=[...document.querySelectorAll(".pkrow input")];if(!boxes.length)return;
+const KEY="uec-sel-${c.id}";let lv="";
+const count=(b)=>lv===""?+b.dataset.n:+b.dataset.l.split(",")[+lv];
+const sync=()=>{let ns=0,nq=0;
+  boxes.forEach(b=>{const n=count(b),row=b.closest(".pkrow");row.querySelector(".pkn").textContent=n;b.disabled=!n;row.classList.toggle("off",!n);
+    row.classList.toggle("on",b.checked&&!!n);if(b.checked&&n){ns++;nq+=n;}});
+  document.querySelectorAll(".pks").forEach(e=>e.textContent=ns);document.querySelectorAll(".pkq").forEach(e=>e.textContent=nq);
+  document.getElementById("pkGo").disabled=!nq;};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(boxes.filter(b=>b.checked).map(b=>b.value)))}catch{}};
+try{const sel=JSON.parse(localStorage.getItem(KEY)||"[]");boxes.forEach(b=>b.checked=sel.includes(b.value))}catch{}
+boxes.forEach(b=>b.addEventListener("change",()=>{save();sync()}));
+document.getElementById("pkAll").onclick=()=>{boxes.forEach(b=>{if(!b.disabled)b.checked=true});save();sync()};
+document.getElementById("pkNone").onclick=()=>{boxes.forEach(b=>b.checked=false);save();sync()};
+document.querySelectorAll(".pklv button").forEach(x=>x.onclick=()=>{lv=x.dataset.lv;document.querySelectorAll(".pklv button").forEach(y=>y.setAttribute("aria-pressed",String(y===x)));sync()});
+document.getElementById("pkGo").onclick=()=>{const sel=boxes.filter(b=>b.checked&&!b.disabled).map(b=>b.value);
+  location.href="practice-${c.id}.html?s="+sel.join(",")+(lv===""?"":"&lv="+["12","3","45"][+lv]);};
+sync();
+})();
 </script>
 <script src="../assets/notes.js?v=12" defer></script>
 ${LANGJS}
@@ -1582,8 +1586,43 @@ for (const [ch, list] of entriesByCh) {
   }
 }
 
+/* ---------- 小节归属（data/sections.json 补原数据缺的标签）与按节数据文件 ---------- */
+const SECDATA = existsSync(join(ROOT, "data", "sections.json")) ? read("data/sections.json") : { items: {}, pages: {} };
+const chGroups = new Map();
+for (const c of CHAPTERS) {
+  const list = chData.get(c.no) || [];
+  const valid = new Set(c.sections.map((x) => x.no));
+  const mixPts = new Map();
+  list.forEach((q, i) => {
+    q.i = i;
+    if (valid.has(String(q.sec))) { q.g = String(q.sec); return; }
+    const hit = SECDATA.items[`q:${q.s}/${q.a}${q.pl ? "#" + q.pl : ""}`];
+    q.g = hit && valid.has(hit.sec) ? hit.sec : "mix";
+    if (q.g === "mix") for (const n of (hit && hit.pts) || []) mixPts.set(n, (mixPts.get(n) || 0) + 1);
+  });
+  const defs = [...c.sections.map((x) => ({ g: x.no, zh: x.zh, en: x.en })), { g: "mix", zh: "综合复习", en: "Mixed review" }];
+  chGroups.set(c.no, defs.map((d) => {
+    const items = list.filter((q) => q.g === d.g);
+    const lv = [0, 0, 0];
+    for (const q of items) {
+      const n = Number((String(q.bz).match(/L(\d)/) || [])[1] || 0);
+      if (n >= 1 && n <= 2) lv[0]++; else if (n === 3) lv[1]++; else if (n >= 4) lv[2]++;
+    }
+    const pts = d.g === "mix"
+      ? [...mixPts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 4).map(([no]) => c.sections.find((x) => x.no === no)).filter(Boolean)
+      : [];
+    const json = JSON.stringify(items);
+    return { ...d, items, lv, pts, json, h: createHash("sha1").update(json).digest("hex").slice(0, 8) };
+  }).filter((d) => d.g !== "mix" || d.items.length));
+}
+
 /* ---------- Topical 练习页（一章一页，左目录右逐题） ---------- */
 const TP_CSS = `
+.tpload{text-align:center;padding:48px 16px;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+.tpload h2{margin:0;font-size:18px}.tpload .track{display:block;max-width:320px;height:4px;margin:18px auto 10px;background:var(--line);border-radius:2px;overflow:hidden}
+.tpload .fill{display:block;height:4px;width:0;background:var(--ink);transition:width .2s ease}
+.tpload p{margin:0;font-size:12.5px;color:var(--muted)}
+.tpload button{margin-top:14px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:6px;padding:8px 16px;cursor:pointer}
 .tpwrap{max-width:760px;margin:0 auto;padding:0 20px}
 .tpside{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:16px 14px 60px 0;border-right:1px solid var(--border);scrollbar-width:thin}
 .tpheadbar{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 0 2px;font-family:var(--mono);font-size:11px;color:var(--muted)}
@@ -1782,10 +1821,29 @@ const HOME_CSS = `
 .mkchip.on{background:var(--subtle);border-color:var(--line-strong);color:var(--ink)}
 @media(max-width:560px){.hgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hch{padding:10px 11px 12px}.hname{font-size:13px}}
 `;
+const PICK_CSS = `
+.pkhead h1{margin:8px 0 6px}.pkhead p{margin:0 0 18px;color:var(--muted);font-size:14px}
+.pklv{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.pklv button,.pkbar button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:8px 14px;font:500 13px var(--sans);cursor:pointer}
+.pklv button[aria-pressed="true"]{background:var(--line);font-weight:600}
+.pkrow{display:grid;grid-template-columns:auto 40px 1fr auto;gap:12px;align-items:center;padding:13px 16px;margin-bottom:8px;background:var(--surface);border:1px solid var(--line);border-radius:6px;cursor:pointer}
+.pkrow:hover{border-color:var(--line-strong)}.pkrow.on{border-color:var(--ink)}.pkrow.off{opacity:.45;cursor:default}
+.pkrow input{width:16px;height:16px;accent-color:var(--ink);margin:0}
+.pkrow>b{font:600 12px var(--mono);color:var(--muted)}
+.pkname{font-weight:600;font-size:15px;min-width:0}.pkname [data-lang]{line-height:1.5}
+.pkpts{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.pkpts i{font:400 11.5px var(--sans);font-style:normal;border:1px solid var(--line);border-radius:4px;padding:1px 7px;color:var(--muted)}
+.pkct{font-size:12.5px;color:var(--muted);white-space:nowrap}.pkct em{font-style:normal}
+.pkbar{position:sticky;bottom:12px;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0 32px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+.pksum{font-size:13px;color:var(--muted)}
+.pkbar .pkgo{margin-left:auto;background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:600;padding:10px 20px}
+.pkbar .pkgo:disabled{opacity:.4;cursor:default}
+@media(max-width:560px){.pkrow{grid-template-columns:auto 34px 1fr;gap:4px 10px;padding:12px}.pkct{grid-column:3}.pkbar .pkgo{width:100%;margin:0}}
+`;
+
 const G_PAGE = cssGroup(`${CSS}${THEME_CSS}${HOME_CSS}`, 39229, "138c4967", "G_PAGE"); // 根页 + 试卷页
-const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}`, 43350, "88ed09dd", "G_CHAPTER"); // 章节页
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${PICK_CSS}`, 45160, "9dfa533c", "G_CHAPTER"); // 章节页
 const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}`, 43569, "d26b2047", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 56166, "eb8e4f1b", "G_PRACTICE"); // 练习页（含 TP_CSS）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 56755, "b22bb668", "G_PRACTICE"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */
@@ -1803,17 +1861,21 @@ const practiceHtml = (c) => {
     return { no: x.no, id: x.id, zh: x.zh, en: x.en, cnt: list.length,
       secs: x.sections.map((ss) => ({ no: ss.no, zh: ss.zh, en: ss.en, cnt: list.filter((e) => String(e.sec || "") === ss.no).length })) };
   });
-  const data = JSON.stringify(chData.get(c.no)).replace(/</g, "\\u003c");
+  const manifest = JSON.stringify({
+    secs: chGroups.get(c.no).filter((g) => g.items.length).map((g) => ({ no: g.g, zh: g.zh, en: g.en, n: g.items.length, h: g.h })),
+    keys: chData.get(c.no).map((q) => `${q.s}-${q.a}${q.pl ? "-" + q.pl.replace(/\W+/g, "") : ""}`),
+  }).replace(/</g, "\\u003c");
   return `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
+<script>if(!/[?&]s=/.test(location.search)&&!location.hash)location.replace("${c.id}.html")</script>
 ${FONTLINK}
 <link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css"></head>
 <body data-lang="zh" data-ch="${c.no}">
 ${header(c.zh, "../", c.en, "chapters")}
 <main>
   <div class="tpwrap">
-    <div class="tpheadbar"><a class="tpback" href="index.html" data-zh="← 章节总览" data-en="← All chapters">← 章节总览</a><span class="tpcnt"></span></div>
+    <div class="tpheadbar"><a class="tpback" href="${c.id}.html" data-zh="← 换小节" data-en="← Change sections">← 换小节</a><span class="tpcnt"></span></div>
     <div class="tpmain">
       <div id="tpch" style="margin-bottom:14px">
         <span class="kicker">CH ${String(c.no).padStart(2, "0")} · ${c.sections.length} <span data-zh="小节" data-en="sections">小节</span> · ${chData.get(c.no).length} <span data-zh="题" data-en="questions">题</span></span>
@@ -1838,9 +1900,9 @@ ${header(c.zh, "../", c.en, "chapters")}
 </main>
 <footer><div class="wrap" data-zh="顺序按年份从新到旧；勾选与作答只存在本机浏览器，不做判分。" data-en="Newest year first. Ticks and drafts stay in your browser; nothing is graded.">顺序按年份从新到旧；勾选与作答只存在本机浏览器，不做判分。</div></footer>
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
-<script id="q-data" type="application/json">${data}</script>
+<script id="ch-data" type="application/json">${manifest}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js?v=8"></script>
+<script src="../assets/topical.js?v=9"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
 <script src="../assets/fold-lazy.js?v=1" defer></script>
@@ -1966,6 +2028,9 @@ writeFileSync(join(ROOT, "chapters", "index.html"), chaptersIndexHtml(), "utf8")
 if (MIXED.length) writeFileSync(join(ROOT, "chapters", "mixed.html"), mixedHtml(), "utf8");
 if (Object.keys(NOTES).length) writeFileSync(join(ROOT, "chapters", "notes.html"), notesIndexHtml(), "utf8");
 for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `${c.id}.html`), chapterHtml(c), "utf8");
+rmSync(join(ROOT, "chapters", "d"), { recursive: true, force: true });
+mkdirSync(join(ROOT, "chapters", "d"), { recursive: true });
+for (const c of CHAPTERS) for (const g of chGroups.get(c.no)) if (g.items.length) writeFileSync(join(ROOT, "chapters", "d", `${c.id}-${g.g}.json`), g.json, "utf8");
 for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `practice-${c.id}.html`), practiceHtml(c), "utf8");
 for (const p of papers) writeFileSync(join(ROOT, "papers", `${p.slug}.html`), paperHtml(p), "utf8");
 
@@ -2101,7 +2166,7 @@ writeFileSync(join(ROOT, "data", "review.csv"), "\ufeff" + rows.map((r) => r.map
 
 /* 全局 ⌘K 搜索索引 */
 const searchIdx = [
-  ...CHAPTERS.map((c) => ({ k: "ch", t: `CH ${String(c.no).padStart(2, "0")} ${c.zh}`, s: `${c.en} · ${(chData.get(c.no) || []).length} 题`, u: `chapters/practice-${c.id}.html` })),
+  ...CHAPTERS.map((c) => ({ k: "ch", t: `CH ${String(c.no).padStart(2, "0")} ${c.zh}`, s: `${c.en} · ${(chData.get(c.no) || []).length} 题`, u: `chapters/${c.id}.html` })),
   ...papers.map((p) => ({ k: "p", t: `${p.year} ${p.school}`, s: `${p.schoolEn || ""} · ${p.paper} · ${p.pages}p`, u: `papers/${p.slug}.html` })),
 ];
 for (const c of CHAPTERS) {
