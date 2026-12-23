@@ -1,7 +1,8 @@
 /* Topical 视图：一章一页，左侧小节目录，右侧按小节把同类题全部铺开（一页到底，不用逐题跳） */
-(() => {
+(async () => {
   const META = JSON.parse(document.getElementById("ch-meta").textContent);
-  const DATA = JSON.parse(document.getElementById("q-data").textContent);
+  const MAN = JSON.parse(document.getElementById("ch-data").textContent);
+  const DATA = [];
   const CHNO = Number(document.body.dataset.ch || 1);
   const BY_NO = new Map(META.map((c) => [c.no, c]));
   const CUR = BY_NO.get(CHNO) || META[0];
@@ -47,15 +48,52 @@
   const figEn = (f) => (f && (f.captionEn || (f.captionZh ? f.caption : ""))) || "";
   const isEN = () => document.documentElement.lang === "en" || document.body.dataset.lang === "en";
 
-  /* ---------- 按小节分组 ---------- */
-  const groups = (() => {
-    const secs = (CUR.secs || []).slice();
-    const known = new Set(secs.map((s) => s.no));
-    const rest = DATA.filter((q) => !known.has(q.sec || ""));
-    const gs = secs.map((s) => ({ no: s.no, zh: s.zh, en: s.en, items: DATA.filter((q) => (q.sec || "") === s.no) }));
-    if (rest.length) gs.push({ no: "", zh: "未标小节", en: "Section not set", items: rest });
-    return gs.filter((g) => g.items.length);
-  })();
+  /* ---------- 选中的小节 ---------- */
+  const params = new URLSearchParams(location.search);
+  const asked = (params.get("s") || "").split(",");
+  let picked = MAN.secs.filter((x) => asked.includes(x.no));
+  if (!picked.length) picked = MAN.secs; // 错题本/搜索的 #锚点 链接没有 ?s=：整章加载
+  const selStr = picked.length === MAN.secs.length && !params.get("s") ? "" : picked.map((x) => x.no).join(",");
+  let groups = [];
+  const byI = new Map();
+  const TOTAL = MAN.keys.length;
+
+  /* 加载页：超过 0.3 秒才出现，进度按已下载的小节与首屏题数计 */
+  const mainEl = document.getElementById("tpmain");
+  const names = (lang) => picked.map((x) => `${x.no === "mix" ? "" : x.no + " "}${lang === "en" ? x.en : x.zh}`).join(lang === "en" ? ", " : "、");
+  let loadEl = null, pct = 0;
+  const setPct = (v) => { pct = v; if (loadEl) loadEl.querySelector(".fill").style.width = Math.round(v * 100) + "%"; };
+  const loadTimer = setTimeout(() => {
+    loadEl = document.createElement("div");
+    loadEl.className = "tpload";
+    loadEl.setAttribute("role", "status");
+    loadEl.innerHTML = `<h2><span data-lang="zh">正在排版题目</span><span data-lang="en">Setting up your questions</span></h2>
+      <span class="track"><span class="fill"></span></span><p><span data-lang="zh">${esc(names("zh"))}</span><span data-lang="en">${esc(names("en"))}</span></p>`;
+    mainEl.parentNode.insertBefore(loadEl, mainEl);
+    mainEl.style.visibility = "hidden";
+    setPct(pct);
+  }, 300);
+  const hideLoad = () => { clearTimeout(loadTimer); if (loadEl) loadEl.remove(); loadEl = null; mainEl.style.visibility = ""; };
+
+  try {
+    let got = 0;
+    const parts = await Promise.all(picked.map(async (x) => {
+      const r = await fetch(`d/${CUR.id}-${x.no}.json?v=${x.h}`);
+      if (!r.ok) throw new Error(String(r.status));
+      const list = await r.json();
+      setPct((++got / picked.length) * 0.7);
+      return list;
+    }));
+    groups = picked.map((x, k) => ({ no: x.no, zh: x.zh, en: x.en, items: parts[k] }));
+    parts.flat().sort((a, b) => a.i - b.i).forEach((q) => { DATA.push(q); byI.set(q.i, q); });
+  } catch (e) {
+    clearTimeout(loadTimer);
+    if (loadEl) loadEl.remove();
+    mainEl.style.visibility = "";
+    mainEl.innerHTML = `<div class="tpload"><h2><span data-lang="zh">题目没载下来</span><span data-lang="en">Could not load the questions</span></h2>
+      <button type="button" onclick="location.reload()"><span data-lang="zh">重试</span><span data-lang="en">Retry</span></button></div>`;
+    return;
+  }
 
   /* ---------- 题目卡 ---------- */
   function optHtml(q, rev) {
@@ -105,17 +143,17 @@
     const stemSrc = String(q.zh || q.en || "");
     let stemPlain = stemSrc.slice(0, 200);
     if ((stemPlain.match(/\$/g) || []).length % 2) stemPlain = stemPlain.slice(0, stemPlain.lastIndexOf("$")).trim() + "…";
-    return `<article class="tpqcard${rev ? " revealed" : ""}" id="q-${i}" data-i="${i}" data-lv="${lvNum}" data-done="${done ? "1" : "0"}">
+    return `<article class="tpqcard${rev ? " revealed" : ""}" id="q-${q.i}" data-i="${q.i}" data-lv="${lvNum}" data-done="${done ? "1" : "0"}">
       <div class="tpqhead">
         <div class="qhead-top">
           <div class="tpqno-inline">
-            <span class="qno-idx">${String(i + 1).padStart(2, "0")}/${DATA.length}</span>
+            <span class="qno-idx">${String(DATA.indexOf(q) + 1).padStart(2, "0")}/${DATA.length}</span>
             <b><span class="qno-tag">Q</span>${esc(q.lb)}${q.pl ? `<small>${esc(q.pl)}</small>` : ""}</b>
             ${q.mk ? `<em class="qmarks-inline">${esc(q.mk)}</em>` : ""}
           </div>
           <div class="tpqmeta">
             <a class="qlink-pg" href="../papers/${q.s}.html#${q.a}" data-zh="原卷 p.${q.pg} ↗" data-en="p.${q.pg} ↗">原卷 p.${q.pg} ↗</a>
-            <button type="button" class="mkbtn${mkOn ? " on" : ""}" data-mk-key="${esc(mkKey)}" data-mk-label="${esc(q.lb)}" data-mk-ch="CH ${String(CHNO).padStart(2, "0")}" data-mk-src="${esc(q.y + " " + q.sc)}" data-mk-lv="${esc(lvTag)}" data-mk-url="chapters/practice-${CUR.id}.html#q-${i}" data-mk-stem="${esc(stemPlain)}" aria-pressed="${mkOn}" title="加入错题本 / Mistake book" data-zh="错题本" data-en="Mistake">错题本</button>
+            <button type="button" class="mkbtn${mkOn ? " on" : ""}" data-mk-key="${esc(mkKey)}" data-mk-label="${esc(q.lb)}" data-mk-ch="CH ${String(CHNO).padStart(2, "0")}" data-mk-src="${esc(q.y + " " + q.sc)}" data-mk-lv="${esc(lvTag)}" data-mk-url="chapters/practice-${CUR.id}.html#q-${q.i}" data-mk-stem="${esc(stemPlain)}" aria-pressed="${mkOn}" title="加入错题本 / Mistake book" data-zh="错题本" data-en="Mistake">错题本</button>
             <button type="button" class="tpdone${done ? " on" : ""}" data-act="done" title="标记已做 / Mark done" aria-label="标记已做 / Mark done" aria-pressed="${done}"><span class="tpdlab"><span data-lang="zh">已做</span><span data-lang="en">Done</span></span></button>
           </div>
         </div>
@@ -163,6 +201,7 @@
   function renderMain() {
     const main = document.getElementById("tpmain");
     if (!DATA.length) {
+      hideLoad();
       main.innerHTML = `<p class="note">这一章暂时没有题。</p>`;
       return;
     }
@@ -177,10 +216,11 @@
     const flat = [];
     groups.forEach((g, gi) => g.items.forEach((q) => flat.push({ q, gi })));
     let pos = 0;
-    const append = ({ q, gi }) => fill[gi].insertAdjacentHTML("beforeend", qCard(q, DATA.indexOf(q)));
+    const append = ({ q, gi }) => fill[gi].insertAdjacentHTML("beforeend", qCard(q));
 
     const t0 = performance.now();
     while (pos < FIRST_BATCH && pos < flat.length) append(flat[pos++]);
+    const SHOW_AT = Math.min(20, flat.length);
     window.__FIRST_BATCH_MS = performance.now() - t0;
 
     /* 等目标题渲出来再跳（不阻塞：渲到哪就跳到哪） */
@@ -195,9 +235,10 @@
 
     /* 剩余题目分片渲染：每片最多占 12ms 主线程，然后让出去处理点击/滚动 */
     (function drain() {
-      if (pos >= flat.length) { window.__KTEX = KTEX; pendingJump(); return; }
+      if (pos >= flat.length) { window.__KTEX = KTEX; hideLoad(); pendingJump(); return; }
       const t = performance.now();
       while (pos < flat.length && performance.now() - t < SLICE_MS) append(flat[pos++]);
+      if (pos >= SHOW_AT) hideLoad(); else setPct(0.7 + 0.3 * (pos / SHOW_AT));
       pendingJump();
       setTimeout(drain, 0);
     })();
@@ -208,7 +249,7 @@
       const btn = ev.target.closest("[data-act]");
       if (!btn) return;
       const card = btn.closest(".tpqcard");
-      const q = DATA[idxOf(card)];
+      const q = byI.get(idxOf(card));
       if (btn.dataset.act === "done") {
         const on = isDone(q);
         const applyToggle = () => {
@@ -255,12 +296,13 @@
       if (!d || d.tagName !== "DETAILS" || !d.open || d.dataset.lazy !== "1") return;
       const card = d.closest(".tpqcard");
       if (!card) return;
-      fillFold(d, DATA[idxOf(card)]);
+      fillFold(d, byI.get(idxOf(card)));
     }, true);
 
     /* 带 #题号 进来时不能把整章同步渲完（那是几秒的卡顿）：
        先补渲染到目标题出现，剩下的交给分片队列，渲到哪就跳到哪 */
     if (location.hash) {
+      hideLoad();
       const want = location.hash.slice(1);
       if (document.getElementById(want)) {
         jump(want, false);
@@ -377,15 +419,17 @@
     document.querySelectorAll(".tpq").forEach((a) => a.classList.toggle("on", a.dataset.i === String(Number(el.dataset.i))));
   }
 
+  const chDone = () => MAN.keys.filter((k) => LS.get("uec-done-" + k, "") === "1").length;
   const refreshCount = () => {
     const done = DATA.filter(isDone).length;
     const cnt = document.querySelector(".tpcnt");
-    const left = DATA.length - done;
+    const all = chDone();
+    const left = TOTAL - all;
     updateBar(done);
     /* 首页章节网格读这份进度（章号 → 已做/总数） */
     try {
       const P = JSON.parse(LS.get("uec-prog", "{}") || "{}");
-      P[CUR.no] = { d: done, t: DATA.length };
+      P[CUR.no] = { d: all, t: TOTAL };
       LS.set("uec-prog", JSON.stringify(P));
     } catch {}
     if (cnt) {
@@ -397,7 +441,7 @@
        此时不能把该章记成「上次浏览」，等真正激活再写。 */
     const markLast = () => {
       try {
-        LS.set("uec-last", JSON.stringify({ id: CUR.id, no: CUR.no, zh: CUR.zh, en: CUR.en, left }));
+        LS.set("uec-last", JSON.stringify({ id: CUR.id, no: CUR.no, zh: CUR.zh, en: CUR.en, left, s: selStr }));
       } catch {}
     };
     if (document.prerendering) document.addEventListener("prerenderingchange", markLast, { once: true });
@@ -428,6 +472,13 @@
       });
       markActiveSection();
     };
+    const preset = fbar.querySelector(`[data-tf="${/^(12|3|45)$/.test(params.get("lv") || "") ? params.get("lv") : "all"}"]`);
+    if (params.get("lv") && preset) {
+      curFilter = preset.dataset.tf;
+      fbar.querySelectorAll("[data-tf]").forEach((x) => x.setAttribute("aria-pressed", String(x === preset)));
+      applyFilter();
+      new MutationObserver(applyFilter).observe(mainEl, { childList: true, subtree: true });
+    }
     fbar.addEventListener("click", (e) => {
       const b = e.target.closest("[data-tf]");
       if (!b) return;
@@ -440,7 +491,7 @@
   if (resetBtn) {
     resetBtn.addEventListener("click", () => {
       const doReset = () => {
-        DATA.forEach((q) => LS.set(doneKey(q), ""));
+        MAN.keys.forEach((k) => LS.set("uec-done-" + k, ""));
         document.querySelectorAll(".tpdone.on").forEach((b) => {
           b.classList.remove("on");
           b.setAttribute("aria-pressed", "false");
