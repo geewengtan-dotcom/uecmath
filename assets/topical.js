@@ -77,14 +77,17 @@
 
   try {
     let got = 0;
-    const parts = await Promise.all(picked.map(async (x) => {
-      const r = await fetch(`d/${CUR.id}-${x.no}.json?v=${x.h}`);
+    const need = picked.reduce((n, x) => n + (x.n ? 1 : 0) + (x.nn ? 1 : 0), 0) || 1;
+    const get = async (url, kind) => {
+      const r = await fetch(url);
       if (!r.ok) throw new Error(String(r.status));
-      const list = await r.json();
-      setPct((++got / picked.length) * 0.7);
-      return list;
-    }));
-    groups = picked.map((x, k) => ({ no: x.no, zh: x.zh, en: x.en, items: parts[k] }));
+      const v = await r[kind]();
+      setPct((++got / need) * 0.7);
+      return v;
+    };
+    const parts = await Promise.all(picked.map((x) => (x.n ? get(`d/${CUR.id}-${x.no}.json?v=${x.h}`, "json") : [])));
+    const notes = await Promise.all(picked.map((x) => (x.nn ? get(`d/${CUR.id}-${x.no}.n.html?v=${x.nh}`, "text") : "")));
+    groups = picked.map((x, k) => ({ no: x.no, zh: x.zh, en: x.en, items: parts[k], nn: x.nn || 0, nhtml: notes[k] }));
     parts.flat().sort((a, b) => a.i - b.i).forEach((q) => { DATA.push(q); byI.set(q.i, q); });
   } catch (e) {
     clearTimeout(loadTimer);
@@ -200,19 +203,21 @@
 
   function renderMain() {
     const main = document.getElementById("tpmain");
-    if (!DATA.length) {
+    if (!DATA.length && !groups.some((g) => g.nn)) {
       hideLoad();
       main.innerHTML = `<p class="note">这一章暂时没有题。</p>`;
       return;
     }
     main.innerHTML = groups.map((g) => `
       <section class="tpblock" id="sec-${esc(g.no || "x")}">
-        <h2 class="tpsechd"><b>${esc(g.no || "—")}</b><span data-zh="${esc(g.zh)}" data-en="${esc(g.en)}">${esc(g.zh)}</span><i>${g.items.length}</i></h2>
+        <h2 class="tpsechd"><b>${esc(g.no || "—")}</b><span data-zh="${esc(g.zh)}" data-en="${esc(g.en)}">${esc(g.zh)}</span><i>${g.items.length + g.nn}</i></h2>
         <div class="tpfill"></div>
+        ${g.nhtml ? `<div class="tpnotes"><h3 class="tpnhd"><span data-lang="zh">笔记题</span><span data-lang="en">From the notes</span><i>${g.nn}</i></h3>${g.nhtml}</div>` : ""}
       </section>`).join("");
     const fill = [...main.querySelectorAll(".tpfill")];
     buildBar(main);
 
+    if (!DATA.length) hideLoad();
     const flat = [];
     groups.forEach((g, gi) => g.items.forEach((q) => flat.push({ q, gi })));
     let pos = 0;
@@ -244,6 +249,19 @@
     })();
 
     const idxOf = (card) => Number(card.dataset.i);
+
+    /* 笔记题的「对答案」：与考题一致，先作答再显示答案 */
+    main.addEventListener("click", (ev) => {
+      const btn = ev.target.closest("[data-nkey]");
+      if (!btn) return;
+      const card = btn.closest(".qcard");
+      const on = !card.classList.contains("revealed");
+      card.classList.toggle("revealed", on);
+      btn.setAttribute("aria-expanded", String(on));
+      btn.dataset.zh = on ? "收起答案" : "对答案";
+      btn.dataset.en = on ? "Hide key" : "Show key";
+      btn.textContent = isEN() ? btn.dataset.en : btn.dataset.zh;
+    });
 
     main.addEventListener("click", (ev) => {
       const btn = ev.target.closest("[data-act]");
@@ -328,7 +346,7 @@
         <span class="tpprogtxt"><b class="tpdn">0</b> / ${DATA.length} <span data-lang="zh">已做</span><span data-lang="en">done</span></span>
         <span class="track"><span class="fill"></span></span>
       </div>
-      <nav class="tpchips" aria-label="Sections">${groups.map((g) => `<a class="tpchip" href="#sec-${esc(g.no || "x")}" data-sec="sec-${esc(g.no || "x")}"><b>${esc(g.no || "—")}</b><span data-lang="zh">${esc(g.zh)}</span><span data-lang="en">${esc(g.en)}</span><i>${g.items.length}</i></a>`).join("")}</nav>`;
+      <nav class="tpchips" aria-label="Sections">${groups.map((g) => `<a class="tpchip" href="#sec-${esc(g.no || "x")}" data-sec="sec-${esc(g.no || "x")}"><b>${esc(g.no || "—")}</b><span data-lang="zh">${esc(g.zh)}</span><span data-lang="en">${esc(g.en)}</span><i>${g.items.length + g.nn}</i></a>`).join("")}</nav>`;
     main.parentNode.insertBefore(barEl, main);
     /* 吸顶条高度写进 CSS 变量：锚点跳转（chips / J·K / #q-N）的落点都靠它算 */
     const syncH = () => document.documentElement.style.setProperty("--tpbar-h", Math.round(barEl.getBoundingClientRect().height) + "px");
@@ -454,21 +472,23 @@
   /* 难度/状态筛选 & 重置本章进度（需二次确认） */
   const fbar = document.getElementById("tpFilters");
   if (fbar) {
-    let curFilter = "all";
+    let curFilter = "all", curType = "all";
     const applyFilter = () => {
       document.querySelectorAll(".tpqcard").forEach((c) => {
         const lv = Number(c.dataset.lv || 0);
         const dn = c.dataset.done === "1";
-        let show = true;
-        if (curFilter === "12") show = lv >= 1 && lv <= 2;
-        else if (curFilter === "3") show = lv === 3;
-        else if (curFilter === "45") show = lv >= 4;
-        else if (curFilter === "todo") show = !dn;
+        let show = curType !== "note";
+        if (curFilter === "12") show = show && lv >= 1 && lv <= 2;
+        else if (curFilter === "3") show = show && lv === 3;
+        else if (curFilter === "45") show = show && lv >= 4;
+        else if (curFilter === "todo") show = show && !dn;
         c.hidden = !show;
       });
+      /* 笔记题没有难度：按难度筛时不显示，其余照常 */
+      const noteOk = curType !== "exam" && !/^(12|3|45)$/.test(curFilter);
+      document.querySelectorAll(".tpnotes").forEach((n) => { n.hidden = !noteOk; });
       document.querySelectorAll(".tpblock").forEach((b) => {
-        const any = b.querySelector(".tpqcard:not([hidden])");
-        b.hidden = !any;
+        b.hidden = !(b.querySelector(".tpqcard:not([hidden])") || b.querySelector(".tpnotes:not([hidden])"));
       });
       markActiveSection();
     };
@@ -480,6 +500,13 @@
       new MutationObserver(applyFilter).observe(mainEl, { childList: true, subtree: true });
     }
     fbar.addEventListener("click", (e) => {
+      const t = e.target.closest("[data-tt]");
+      if (t) {
+        curType = t.dataset.tt;
+        fbar.querySelectorAll("[data-tt]").forEach((x) => x.setAttribute("aria-pressed", String(x === t)));
+        applyFilter();
+        return;
+      }
       const b = e.target.closest("[data-tf]");
       if (!b) return;
       curFilter = b.dataset.tf;
