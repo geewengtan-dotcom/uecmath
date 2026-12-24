@@ -1,0 +1,131 @@
+# 笔记阅读器改版 · 交接说明（供外部评审）
+
+> 分支：`feat/notes-reader-ux`（基于 `main` = `094d372e`，即 #33 合并后的线上状态）
+> 站点根：`C:\Users\Owner\.antigravity`　生产：`https://uecmath.geeweng-tan.workers.dev/`
+> 本文件给「没有本机环境、只能看仓库」的评审者用：结论都写成了可复现的命令与数字，不需要看截图。
+
+---
+
+## 一、这个分支做了什么
+
+目标是学生视角的三条痛点：翻页时视口乱跳、小节之间没有通路、笔记深链被吸顶栏遮住。改动只落在 4 个文件：
+
+| 文件 | 性质 | 说明 |
+|---|---|---|
+| `assets/book.js` | 重写（`?v=4`） | 翻页锚点锁、目录内滚动、单页/连续卷轴双模式、全屏放大浮层、双语 aria |
+| `assets/book.css` | 新增（`?v=3`） | 同章小节条、上一节/下一节条、模式开关、浮层；只做新增，唯一覆盖是单页本 |
+| `assets/fold-skel.css` | +10 行（`?v=2`） | 补 `.qcard.nqtyped` 的 `scroll-margin-top`（笔记题卡深链间距） |
+| `build.mjs` | +43/−? | 每本 `book-*.html` 输出小节条与上一节/下一节；mixed 页三处修复；三处版本号 |
+
+**四组冻结 CSS 零字节变动**（这是本仓库最容易被踩坏的约束）：
+
+```
+G_PAGE     39229 B / 138c4967
+G_CHAPTER  47967 B / f5ba9410
+G_NOTES    46376 B / 16b9b748
+G_PRACTICE 58105 B / fc808ff8
+```
+
+新增样式一律走独立文件 `assets/book.css`，没有上提到 `build.mjs` 的全局 CSS 常量。
+
+---
+
+## 二、已完成项与实测证据
+
+以下数字由评审方（本地 headless Chrome + CDP，`127.0.0.1:8099`）独立复测，不是实现方自报。
+
+| 项 | 实现 | 实测 |
+|---|---|---|
+| 翻页视口跳动（原 P0-1） | 根因是 `book.js` 每次切页都 `scrollIntoView()` 对齐底部目录里的当前页按钮，把整页往下拽。改为只在 `.bktoc` 横向容器内调整 `scrollLeft`；同时记录舞台顶边、换图后按差值 `scrollBy` 补回，`#bkstage` 用 `minHeight` 过渡防塌陷 | `book-02-2.2` / `book-22-22.2` / `book-13-13.2` 在 1280×800 连点 › 与连按 ArrowRight 翻完全部页：舞台顶边偏移 **maxDelta = 0px**、`scrollY` 不跳 0、扫描图上半截不出视口；375×812 同样 `maxDelta = 0` |
+| 书内无跨小节通路（原 P0-2） | `build.mjs` 用 `booksOfCh(c)`（与章节页同源）生成 `.bk-secs` 小节条与 `.bk-snav` 上一节/下一节；没有笔记的小节自动跳过 | 138 本 `book-*.html` 全部有条；跨节链接死链 **0**；`ch5` 正确跳过缺笔记的 5.3/5.5；14 本 `*-mix.html` 均无「下一节」；末节指向 `book-NN-mix.html` |
+| 笔记深链被吸顶栏遮（原 P0-4） | `.qcard.nqtyped` 原先没有 `scroll-margin-top`（只有 `.tpqcard`/`.tpblock` 有），补到 `fold-skel.css` 并与 `.tpqcard` 同值 | `.nqtyped` 与 `.tpqcard` 计算值：桌面 **144px = 144px**、375 **87px = 87px**；真深链 `practice-02.html?s=2.2#nq-2025-02-05-p4-1.9` 落在吸顶栏下方 **14px**（桌面）/ **15px**（手机），不再遮挡 |
+| `mixed.html` 三处 bug（原 P1-3） | `chHead(...)` 补第 4 参数 `"notes"`；面包屑改指 `notes.html`「笔记」；`data-zh`/`data-en` 换回正确方向 | 顶栏 `aria-current="page"` 落在「笔记」；面包屑「笔记 / 综合复习」；中文模式副标题「跨章综合卷 · 课堂笔记」，切 EN 变 `Cross-chapter papers, notebook scans` |
+| 单页本残留禁用控件（原 P2-4 之一） | `PAGES.length <= 1` 时给 `.bk` 加 `.is-single` | `book-01-1.1.html`：`#bkprev`/`#bknext`/`.bkhint` 均 `display:none`，舞台单列 948px（wrap 1000），不留空列 |
+
+---
+
+## 三、新增功能：单页 / 连续卷轴双模式
+
+- 开关在 `.bkbar` 右侧（`.bk-mode`），双语「单页 / 卷轴」，`aria-pressed` 同步；
+- 偏好存 `localStorage["uecmath-bk-mode"]`（`single` / `scroll`），切小节、刷新都保持一致；单页本强制 single 且不显示开关；
+- 卷轴模式：把本节所有页竖排成 `.bk-spage` 图块（`loading="lazy"` `decoding="async"`），每块保留锚点 `id="日期-pN"` 与该页的 `→ x.x` 链接；`.bkbar` 变 `position: sticky`；用 `IntersectionObserver` 把页码、日期与底部目录的当前项跟着滚动位置更新（实测滚到第 3 页时 `1/19 → 3/19`、目录 `p4` 高亮）；
+- 卷轴模式点图进入全屏浮层 `.bk-lb`（`role=dialog` `aria-modal`），打开时锁 `body` 滚动，Esc 或点背景关闭后恢复；
+- **图片一律不加 `will-change: transform`**（已知坑：会让放大只拉伸位图）。
+
+独立实测（`book-13-13.2.html`，19 页）：
+
+| 检查 | 结果 |
+|---|---|
+| 切卷轴后图块数 / 已加载数 | 19 / **2**（懒加载生效，全部 `loading="lazy"`） |
+| 文档横向溢出 | 0（1280 与 375 均 0；375 下单页宽 343px） |
+| 舞台隐藏 / 目录条吸附 | `#bkstage` → `display:none`；`.bkbar` → `sticky`（375 下高 42px） |
+| 页码跟随滚动 | `1/19 → 3/19`，`cap` 与目录高亮同步 |
+| 浮层 | 打开 `body.overflow=hidden`、关闭恢复空值 |
+| 切回单页 | 页码不丢（切前 3/19、切后 3/19），舞台回到视口内（`top=70px`） |
+| 切回后单页翻页 | `maxDelta = 0`（未退化） |
+| 刷新持久化 | `localStorage=scroll` 后重载：`.bk.is-scroll`、`#bkscroll` 存在 |
+
+---
+
+## 四、全部校验命令与结果（本分支重跑）
+
+```
+node build.mjs                  → 退出 0，1664 页、1401 题；四组 base css 字节/哈希不变
+node tools/drill.mjs            → 退出 0，drill.json 3.99 MB，1645 题
+node archive/verify-buckets.mjs → PASS · 1323 卡 / 3969 节点 / 147 桶 / 桶内 1323 题
+node archive/qlink-check.mjs    → missing 0
+node archive/q4-check.mjs       → PASS · 全部通过（含 [6] 四组冻结值）
+node tools/check-figcap.mjs     → figure 136 + drill.fig 189，0 违规
+node tools/audit.mjs            → C/D/E/F 各项 total 0
+```
+
+注意：本地若改过 CSS，构建前必须先删 `assets/base.*.css`，否则 `q4-check` 的 `[6]` 会红；CI 从零构建不受影响。
+
+---
+
+## 五、还没做的事（下一阶段候选，按收益排序）
+
+1. **`notes.html` 降噪**（P1-1）：单页平铺 28 章 / 138 本，桌面 6,276px、手机 9,541px；缺章内快跳、筛选/搜索、「继续上次阅读」。
+2. **统计口径不一致**（P1-2）：`chapters/index.html` 显示 35 章，`notes.html` 显示 28 章 / 138 本 / 522 页，横幅另写「27 章 82 份 522 页」并漏 `CH 23`。要统一到同一份索引数据，并对无笔记章节给空状态。
+3. **`.bktoc` 是盲页码**（P1-4）：只显示 `p1/p2/p3`，学生不知道每页讲哪题；建议补题号小字（如 `p4 · 1.8`）或悬停缩略。
+4. **暗色模式扫描图白闪**（P2-1）：WebP 加载时是纯白矩形；建议容器给深灰占位、加载后轻微降亮，并提供「原色」开关。
+5. **`notes.html` 卡片行高被长标题拉高**（P2-2）、**顶栏在 729/375 换行**（P2-3）。
+6. **单页模式手机端交互**（原 P0-3 剩余部分）：375 下舞台仍被左右各 34px 箭头挤到 328px；卷轴模式已有全屏浮层，单页模式仍是旧的内联 `zoom`。建议把浮层复用给单页模式，箭头改到舞台下方。
+7. **`Ctrl/⌘K` 增加「笔记」分组、Esc 稳定关闭**（P2-4 剩余）、**localStorage 已读/续看**。
+
+---
+
+## 六、硬约束（改这个仓库前必须知道）
+
+- **不要动** `build.mjs` 里 `cssGroup(...)` 的四行冻结值。改样式优先放页面专属 CSS（本分支就是 `assets/book.css`）；确实要上提全局 CSS，先 `CSS_UNFREEZE=1 node build.mjs` 取新「字节/哈希」写回四行，再普通构建一次，并删掉旧的 `assets/base.*.css`。
+- **改任何 `assets/` 下文件都要递增 `?v=`**，否则 7 天缓存内用户看不到变化。当前：`book.js?v=4`、`book.css?v=3`、`fold-skel.css?v=2`、`topical.js?v=14`、`notes.js?v=12`、`ux.js?v=6`。
+- 改 `.assetsignore` / `wrangler.jsonc` / `verify.yml` / `.node-version` / `package.json` 前要先确认，这些会直接影响 Cloudflare 现场构建。
+- 站点保持 `.html` URL 形态（`html_handling: none`），`sitemap.xml` 必须与页面数一致（当前 1,664）。
+- 中文页不得出现英文正文；所有新增文案用 `data-zh` / `data-en` 成对，或 `[data-lang]` 双 span（CSS 已按 `body[data-lang]` 互斥隐藏）。
+- 图片禁止 `will-change: transform`。
+- 改动走 PR：`main` 有分支保护，必须过 `build-and-verify`，合并即触发 Cloudflare 生产部署。
+
+---
+
+## 七、怎么验（不需要本机）
+
+1. 看 diff：`git diff main...feat/notes-reader-ux --stat`（4 个文件，源码；`chapters/*.html` 是构建产物，不入库）。
+2. 读 `assets/book.js` 的三个函数：`syncMeta()`（含 `revealChipInToc` 与 `is-edge`）、`show(i, push, modeAction)`（`keep` / `toc` / `init` 三种滚动语义）、`applyMode()`（双模式切换与页码保持）。
+3. 读 `build.mjs` 的 `bookHtml()`：`siblings = booksOfCh(c)`、`secStrip`、`secNav`、`book.css` 与 `book.js?v=4` 的引入位置。
+4. 读 `build.mjs` 的 `mixedHtml()`：`chHead(..., "notes")`、面包屑、`data-zh/data-en`。
+5. 有环境的话跑第五节的 7 条命令；需要浏览器行为时用 CDP：`Network.setCacheDisabled`、`Emulation.setDeviceMetricsOverride`（1280×800 / 375×812）。
+
+---
+
+## 八、回滚
+
+- 整支分支：`git checkout main && git branch -D feat/notes-reader-ux`（未合并前，随时可弃）。
+- 合并后单点回滚：`git revert <squash commit>`；若只想退回阅读器行为，把 `book.js?v=` 与 `book.css` 引入撤掉、或把 `book.css` 清空即可，冻结组不受影响。
+
+---
+
+## 九、交接状态
+
+- 分支已推送到 `origin/feat/notes-reader-ux`，**未开 PR、未合并**。
+- 已验证：源码可构建、7 条校验全绿、四组冻结值零变动、双模式与深链行为如上表。
+- 待评审：本文件第二节的「已完成」判断是否成立、第五节优先级是否需要调整。
