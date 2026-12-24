@@ -859,7 +859,7 @@ const qcard = (q, p, opt = {}) => {
           <div class="qcolophon">
             ${biSpan("col-topic", q.topicZh, q.topicEn)}
             ${q.ch ? `<span>·</span><a href="../chapters/${CH.get(q.ch)?.id || String(q.ch).padStart(2, "0")}.html">CH ${String(q.ch).padStart(2, "0")}</a>` : ""}
-            <span>·</span><span class="dlv-tag" data-lv="${d.level}" data-zh="${d.zh}" data-en="${d.en}">${d.zh}</span>
+            <span>·</span><span class="dlv-tag" data-lv="${d.level}" title="难度 L${d.level}（1 最易 · 5 最难）/ Difficulty L${d.level} (1 easiest · 5 hardest)" data-zh="${d.zh}" data-en="${d.en}">${d.zh}</span>
             <span>·</span>${badge}
           </div>
         </header>
@@ -1500,9 +1500,9 @@ ${chHead(c.zh, c.en, "../")}
   </div>
   ${total ? `<div class="pklv" role="group" aria-label="Difficulty">
     <button type="button" data-lv="" aria-pressed="true" data-zh="全部难度" data-en="All levels">全部难度</button>
-    <button type="button" data-lv="0" aria-pressed="false">L1–L2</button>
-    <button type="button" data-lv="1" aria-pressed="false">L3</button>
-    <button type="button" data-lv="2" aria-pressed="false">L4–L5</button>
+    <button type="button" data-lv="0" aria-pressed="false" title="较易 / Easier">L1–L2</button>
+    <button type="button" data-lv="1" aria-pressed="false" title="中等 / Medium">L3</button>
+    <button type="button" data-lv="2" aria-pressed="false" title="较难 / Harder">L4–L5</button>
   </div>
   <div class="pklist">${groups.map((g) => `
     <label class="pkrow${g.items.length || g.nn ? "" : " off"}">
@@ -1722,10 +1722,13 @@ const TP_CSS = `
 .nqtyped:not(.revealed) .opt.is-answer{border-color:var(--line)}
 .nqtyped:not(.revealed) .opt.is-answer .mark{color:inherit;font-weight:inherit}
 .nqtyped:not(.revealed) .tag-ans{display:none}
+#tpch .kicker,.tpqcard .dlv-tag{font-family:var(--sans);font-variant-numeric:tabular-nums}
 .tpsep{width:1px;height:20px;background:var(--line);margin:0 4px;align-self:center}
 .tpnotes{margin-top:18px}.tpnotes[hidden]{display:none}
 .tpnhd{display:flex;align-items:baseline;gap:8px;margin:0 0 10px;font:600 13px var(--sans);color:var(--muted)}
 .tpnhd i{font:500 11.5px var(--mono);font-style:normal;margin-left:auto}
+@media (prefers-reduced-motion:no-preference){.tpload{opacity:0;animation:tpshow 0s .3s forwards}@keyframes tpshow{to{opacity:1}}.tpsk i{animation:tppulse 1.4s ease-in-out infinite}@keyframes tppulse{50%{opacity:.55}}}
+.tpsk{display:grid;gap:10px;max-width:560px;margin:22px auto 0}.tpsk i{display:block;height:64px;border-radius:6px;background:var(--line);opacity:.8}
 .tpload{text-align:center;padding:48px 16px;background:var(--surface);border:1px solid var(--line);border-radius:6px}
 .tpload h2{margin:0;font-size:18px}.tpload .track{display:block;max-width:320px;height:4px;margin:18px auto 10px;background:var(--line);border-radius:2px;overflow:hidden}
 .tpload .fill{display:block;height:4px;width:0;background:var(--ink);transition:width .2s ease}
@@ -1831,7 +1834,9 @@ html{scroll-padding-top:0}
 .tpprogtxt b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
 .tpprog .track{flex:1;height:4px;border-radius:999px;background:var(--line);overflow:hidden}
 .tpprog .fill{display:block;height:100%;width:0;background:var(--ink);border-radius:inherit;transition:width var(--dur) var(--ease)}
-.tpchips{display:flex;gap:6px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+.tpchips{--fl:0px;--fr:0px;display:flex;gap:6px;margin-top:8px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent)}
+.tpchips.more{--fr:34px}.tpchips.less{--fl:34px}
+.tpchip i em,.tpsechd i em{font-style:normal;font-size:.88em;color:var(--faint);margin-left:4px}
 .tpchips::-webkit-scrollbar{display:none}
 .tpchip{flex:none;display:inline-flex;align-items:baseline;gap:6px;padding:3px 10px;border:1px solid var(--line);border-radius:var(--r-sm);font:500 12.5px var(--sans);color:var(--body);text-decoration:none;white-space:nowrap;transition:background var(--dur-fast) var(--ease),border-color var(--dur-fast) var(--ease),color var(--dur-fast) var(--ease)}
 .tpchip b{font:500 11.5px var(--mono);color:var(--faint)}
@@ -1853,7 +1858,7 @@ html{scroll-padding-top:0}
 .tpqcard .mkbtn::before{background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 2h8v12l-4-3-4 3z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 2h8v12l-4-3-4 3z'/%3E%3C/svg%3E") center/contain no-repeat}
 .tpqcard .tpdone{width:auto;height:26px;padding:0 10px 0 8px;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-style:solid;border-radius:var(--r-sm);background:transparent;color:var(--muted);opacity:1;font:500 11.5px var(--sans);transition:border-color var(--dur-fast) var(--ease),background var(--dur-fast) var(--ease),color var(--dur-fast) var(--ease)}
 .tpqcard .tpdone::after{content:none}
-.tpqcard .tpdone::before{width:14px;height:14px;border:1.5px solid currentColor;border-radius:50%;background:center/9px no-repeat;transition:background-color var(--dur-fast) var(--ease),border-color var(--dur-fast) var(--ease)}
+.tpqcard .tpdone::before{width:14px;height:14px;border:1.5px solid currentColor;border-radius:3px;background:center/9px no-repeat;transition:background-color var(--dur-fast) var(--ease),border-color var(--dur-fast) var(--ease)}
 .tpqcard .tpdone:hover{border-color:var(--line-strong);color:var(--ink)}
 .tpqcard .tpdone.on{background:var(--ok-soft);border-color:var(--ok-line);color:var(--ok)}
 .tpqcard .tpdone.on::before{background-color:var(--ok);border-color:var(--ok);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 8.5 3 3 6-7'/%3E%3C/svg%3E")}
@@ -1933,7 +1938,7 @@ const BOOK_CSS = `
 .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
 .book{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:baseline;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none}
 .book:hover{border-color:var(--line-strong);border-left-color:var(--ink)}
-.book .bno{font:600 12px var(--mono);color:var(--muted)}.book .bnm{font-weight:600;font-size:14px;min-width:0}.book .bpg{font:500 12px var(--mono);color:var(--muted);white-space:nowrap}
+.book .bno{font:600 12px var(--mono);color:var(--muted)}.book .bnm{font-weight:600;font-size:14px;min-width:0}.book .bpg{font:500 12px var(--sans);font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
 .shch{margin:0 0 26px}.shch .chsec i{font:500 11.5px var(--mono);font-style:normal;color:var(--muted);margin-left:auto}
 .shelves{margin-top:18px}.shelves>.mixcard{margin-bottom:22px}
 .bkpts{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:10px;font-size:12.5px;color:var(--muted)}.bkpts i{font-style:normal;border:1px solid var(--line);border-radius:4px;padding:1px 8px;color:var(--ink)}
@@ -1972,9 +1977,9 @@ const PICK_CSS = `
 `;
 
 const G_PAGE = cssGroup(`${CSS}${THEME_CSS}${HOME_CSS}`, 39229, "138c4967", "G_PAGE"); // 根页 + 试卷页
-const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${PICK_CSS}${BOOK_CSS}`, 47933, "a3310e97", "G_CHAPTER"); // 章节页
-const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}${BOOK_CSS}`, 46342, "13e9ab1d", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
-const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 57271, "77f8cda0", "G_PRACTICE"); // 练习页（含 TP_CSS）
+const G_CHAPTER = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${PICK_CSS}${BOOK_CSS}`, 47967, "f5ba9410", "G_CHAPTER"); // 章节页
+const G_NOTES = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${NOTES_CSS_EXTRA}${BOOK_CSS}`, 46376, "16b9b748", "G_NOTES"); // 笔记总页（多 219 B 专属规则）
+const G_PRACTICE = cssGroup(`${CSS}${CH_CSS}${THEME_CSS}${TP_CSS}`, 58105, "fc808ff8", "G_PRACTICE"); // 练习页（含 TP_CSS）
 const CSS_GROUPS = [G_PAGE, G_CHAPTER, G_NOTES, G_PRACTICE];
 /* 全站：笔记卡三个 <details> 的正文剥成空骨架（解答不搬，后续步骤按需取）。
    data-skel="1" 标记空 body，供取数脚本定位。 */
@@ -2011,15 +2016,21 @@ ${header(c.zh, "../", c.en, "chapters")}
       </div>
       <div class="tpfilters" id="tpFilters">
         <button type="button" class="fbtn" data-tf="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
-        <button type="button" class="fbtn" data-tf="12" aria-pressed="false">L1–L2</button>
-        <button type="button" class="fbtn" data-tf="3" aria-pressed="false">L3</button>
-        <button type="button" class="fbtn" data-tf="45" aria-pressed="false">L4–L5</button>
+        <button type="button" class="fbtn" data-tf="12" aria-pressed="false" title="较易 / Easier">L1–L2</button>
+        <button type="button" class="fbtn" data-tf="3" aria-pressed="false" title="中等 / Medium">L3</button>
+        <button type="button" class="fbtn" data-tf="45" aria-pressed="false" title="较难 / Harder">L4–L5</button>
         <button type="button" class="fbtn" data-tf="todo" aria-pressed="false" data-zh="未完成" data-en="To do">未完成</button>
         <span class="tpsep" aria-hidden="true"></span>
         <button type="button" class="fbtn" data-tt="all" aria-pressed="true" data-zh="全部题型" data-en="All types">全部题型</button>
         <button type="button" class="fbtn" data-tt="exam" aria-pressed="false" data-zh="只看考题" data-en="Exam only">只看考题</button>
         <button type="button" class="fbtn" data-tt="note" aria-pressed="false" data-zh="只看笔记题" data-en="Notes only">只看笔记题</button>
         <button type="button" class="tpreset" id="tpReset" data-zh="重置本章进度" data-en="Reset chapter">重置本章进度</button>
+      </div>
+      <div id="tploadbox" class="tpload" role="status" aria-live="polite">
+        <h2><span data-lang="zh">正在加载本节题目…</span><span data-lang="en">Loading questions…</span></h2>
+        <span class="track"><span class="fill"></span></span>
+        <p id="tpldmsg">&nbsp;</p>
+        <div class="tpsk" aria-hidden="true"><i></i><i></i><i></i></div>
       </div>
       <div id="tpmain"></div>
       ${booksOfCh(c).length ? `<div class="tpnb">
@@ -2032,7 +2043,7 @@ ${header(c.zh, "../", c.en, "chapters")}
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
 <script id="ch-data" type="application/json">${manifest}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js?v=11"></script>
+<script src="../assets/topical.js?v=14"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
 <script src="../assets/fold-lazy.js?v=1" defer></script>

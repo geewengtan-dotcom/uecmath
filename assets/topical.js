@@ -48,6 +48,9 @@
   const figEn = (f) => (f && (f.captionEn || (f.captionZh ? f.caption : ""))) || "";
   const isEN = () => document.documentElement.lang === "en" || document.body.dataset.lang === "en";
 
+  /* 小节题量：主数字 = 考题（和顶部进度条同口径），笔记题另列 */
+  const cntHtml = (g) => `<i title="${g.items.length} 道考题${g.nn ? ` + ${g.nn} 道笔记题` : ""} / ${g.items.length} exam${g.nn ? ` + ${g.nn} note questions` : ""}">${g.items.length}${g.nn ? `<em>+${g.nn}</em>` : ""}</i>`;
+
   /* ---------- 选中的小节 ---------- */
   const params = new URLSearchParams(location.search);
   const asked = (params.get("s") || "").split(",");
@@ -58,22 +61,18 @@
   const byI = new Map();
   const TOTAL = MAN.keys.length;
 
-  /* 加载页：超过 0.3 秒才出现，进度按已下载的小节与首屏题数计 */
+  /* 加载页：骨架写死在 HTML 里（慢网下脚本没到也能看见），CSS 延迟 0.3 秒才显示；这里只补文案和进度 */
   const mainEl = document.getElementById("tpmain");
   const names = (lang) => picked.map((x) => `${x.no === "mix" ? "" : x.no + " "}${lang === "en" ? x.en : x.zh}`).join(lang === "en" ? ", " : "、");
-  let loadEl = null, pct = 0;
+  let loadEl = document.getElementById("tploadbox"), pct = 0;
   const setPct = (v) => { pct = v; if (loadEl) loadEl.querySelector(".fill").style.width = Math.round(v * 100) + "%"; };
-  const loadTimer = setTimeout(() => {
-    loadEl = document.createElement("div");
-    loadEl.className = "tpload";
-    loadEl.setAttribute("role", "status");
-    loadEl.innerHTML = `<h2><span data-lang="zh">正在排版题目</span><span data-lang="en">Setting up your questions</span></h2>
-      <span class="track"><span class="fill"></span></span><p><span data-lang="zh">${esc(names("zh"))}</span><span data-lang="en">${esc(names("en"))}</span></p>`;
-    mainEl.parentNode.insertBefore(loadEl, mainEl);
-    mainEl.style.visibility = "hidden";
-    setPct(pct);
-  }, 300);
-  const hideLoad = () => { clearTimeout(loadTimer); if (loadEl) loadEl.remove(); loadEl = null; mainEl.style.visibility = ""; };
+  if (loadEl) loadEl.querySelector("#tpldmsg").innerHTML = `<span data-lang="zh">${esc(names("zh"))}</span><span data-lang="en">${esc(names("en"))}</span>`;
+  const slowTimer = setTimeout(() => {
+    if (!loadEl) return;
+    loadEl.querySelector("#tpldmsg").innerHTML = `<span data-lang="zh">加载较慢，请检查网络；也可以刷新重试</span><span data-lang="en">Slow connection — check your network or reload</span>`;
+    if (!loadEl.querySelector("button")) loadEl.insertAdjacentHTML("beforeend", `<button type="button" onclick="location.reload()"><span data-lang="zh">刷新重试</span><span data-lang="en">Reload</span></button>`);
+  }, 8000);
+  const hideLoad = () => { clearTimeout(slowTimer); if (loadEl) loadEl.remove(); loadEl = null; };
 
   try {
     let got = 0;
@@ -85,14 +84,14 @@
       setPct((++got / need) * 0.7);
       return v;
     };
-    const parts = await Promise.all(picked.map((x) => (x.n ? get(`d/${CUR.id}-${x.no}.json?v=${x.h}`, "json") : [])));
-    const notes = await Promise.all(picked.map((x) => (x.nn ? get(`d/${CUR.id}-${x.no}.n.html?v=${x.nh}`, "text") : "")));
+    const [parts, notes] = await Promise.all([
+      Promise.all(picked.map((x) => (x.n ? get(`d/${CUR.id}-${x.no}.json?v=${x.h}`, "json") : []))),
+      Promise.all(picked.map((x) => (x.nn ? get(`d/${CUR.id}-${x.no}.n.html?v=${x.nh}`, "text") : ""))),
+    ]);
     groups = picked.map((x, k) => ({ no: x.no, zh: x.zh, en: x.en, items: parts[k], nn: x.nn || 0, nhtml: notes[k] }));
     parts.flat().sort((a, b) => a.i - b.i).forEach((q) => { DATA.push(q); byI.set(q.i, q); });
   } catch (e) {
-    clearTimeout(loadTimer);
-    if (loadEl) loadEl.remove();
-    mainEl.style.visibility = "";
+    hideLoad();
     mainEl.innerHTML = `<div class="tpload"><h2><span data-lang="zh">题目没载下来</span><span data-lang="en">Could not load the questions</span></h2>
       <button type="button" onclick="location.reload()"><span data-lang="zh">重试</span><span data-lang="en">Retry</span></button></div>`;
     return;
@@ -164,7 +163,7 @@
           <span>${esc(q.y)} · ${esc(q.sc)}${q.lv ? " " + esc(q.lv) : ""}${q.pp ? " · " + esc(q.pp) : ""}</span>
           <span>·</span>
           <span data-zh="${esc(q.tz)}" data-en="${esc(q.te)}">${esc(q.tz)}</span>
-          ${q.bz ? `<span>·</span><span class="dlv-tag" data-lv="${lvNum}" data-zh="${esc(q.bz)}" data-en="${esc(q.be)}">${esc(q.bz)}</span>` : ""}
+          ${q.bz ? `<span>·</span><span class="dlv-tag" data-lv="${lvNum}" title="难度 L${lvNum}（1 最易 · 5 最难） / Difficulty L${lvNum} (1 easiest · 5 hardest)" data-zh="${esc(q.bz)}" data-en="${esc(q.be)}">${esc(q.bz)}</span>` : ""}
           ${q.iss ? `<span>·</span><span class="col-warn" data-zh="原卷存疑" data-en="Scan unclear">原卷存疑</span>` : ""}
         </div>
       </div>
@@ -210,7 +209,7 @@
     }
     main.innerHTML = groups.map((g) => `
       <section class="tpblock" id="sec-${esc(g.no || "x")}">
-        <h2 class="tpsechd"><b>${esc(g.no || "—")}</b><span data-zh="${esc(g.zh)}" data-en="${esc(g.en)}">${esc(g.zh)}</span><i>${g.items.length + g.nn}</i></h2>
+        <h2 class="tpsechd"><b>${esc(g.no || "—")}</b><span data-zh="${esc(g.zh)}" data-en="${esc(g.en)}">${esc(g.zh)}</span>${cntHtml(g)}</h2>
         <div class="tpfill"></div>
         ${g.nhtml ? `<div class="tpnotes"><h3 class="tpnhd"><span data-lang="zh">笔记题</span><span data-lang="en">From the notes</span><i>${g.nn}</i></h3>${g.nhtml}</div>` : ""}
       </section>`).join("");
@@ -346,12 +345,20 @@
         <span class="tpprogtxt"><b class="tpdn">0</b> / ${DATA.length} <span data-lang="zh">已做</span><span data-lang="en">done</span></span>
         <span class="track"><span class="fill"></span></span>
       </div>
-      <nav class="tpchips" aria-label="Sections">${groups.map((g) => `<a class="tpchip" href="#sec-${esc(g.no || "x")}" data-sec="sec-${esc(g.no || "x")}"><b>${esc(g.no || "—")}</b><span data-lang="zh">${esc(g.zh)}</span><span data-lang="en">${esc(g.en)}</span><i>${g.items.length + g.nn}</i></a>`).join("")}</nav>`;
+      <nav class="tpchips" aria-label="Sections">${groups.map((g) => `<a class="tpchip" href="#sec-${esc(g.no || "x")}" data-sec="sec-${esc(g.no || "x")}"><b>${esc(g.no || "—")}</b><span data-lang="zh">${esc(g.zh)}</span><span data-lang="en">${esc(g.en)}</span>${cntHtml(g)}</a>`).join("")}</nav>`;
     main.parentNode.insertBefore(barEl, main);
     /* 吸顶条高度写进 CSS 变量：锚点跳转（chips / J·K / #q-N）的落点都靠它算 */
     const syncH = () => document.documentElement.style.setProperty("--tpbar-h", Math.round(barEl.getBoundingClientRect().height) + "px");
     syncH();
     if (window.ResizeObserver) new ResizeObserver(syncH).observe(barEl); else window.addEventListener("resize", syncH);
+    const chipRow = barEl.querySelector(".tpchips");
+    const fadeEdges = () => {
+      chipRow.classList.toggle("less", chipRow.scrollLeft > 2);
+      chipRow.classList.toggle("more", chipRow.scrollLeft + chipRow.clientWidth < chipRow.scrollWidth - 2);
+    };
+    chipRow.addEventListener("scroll", fadeEdges, { passive: true });
+    window.addEventListener("resize", fadeEdges);
+    fadeEdges();
     barEl.querySelector(".tpchips").addEventListener("click", (e) => {
       const a = e.target.closest(".tpchip");
       if (!a) return;
