@@ -42,3 +42,13 @@
 @media (prefers-reduced-motion: reduce) {
   .fold-skel .fs-line { animation: none }
 }
+
+/* 笔记题卡深链避让粘性筛选栏（与 build.mjs .tpqcard 同值，放此处避免改 G_PRACTICE 冻结值） */
+.qcard.nqtyped {
+  scroll-margin-top: calc(57px + var(--tpbar-h, 72px) + 14px);
+}
+@media (max-width: 860px) {
+  .qcard.nqtyped {
+    scroll-margin-top: calc(var(--tpbar-h, 72px) + 14px);
+  }
+}

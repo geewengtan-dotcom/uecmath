@@ -2,7 +2,7 @@
 // 用法: node build.mjs
 import katex from "katex";
 import { createHash } from "node:crypto";
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync, openSync, readSync, closeSync } from "node:fs";
 import { gzipSync } from "node:zlib";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,6 +11,27 @@ import { figZh, figEn, hasCaption } from "./tools/figcap.mjs";
 
 const ROOT = fileURLToPath(new URL(".", import.meta.url));
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
+
+/* WebP 头解析：给笔记页 <img> 输出真实 width/height。
+   卷轴模式是懒加载，没有占位高度时深链会跳错页（浏览器只能按已加载的图估位），所以要真尺寸。
+   只读前 64 字节；解析不了就返回 null，模板里不写属性，退化为无占位。 */
+const _webpDims = new Map();
+const webpSize = (p) => {
+  if (_webpDims.has(p)) return _webpDims.get(p);
+  let out = null, fd;
+  try {
+    fd = openSync(join(ROOT, p), "r");
+    const b = Buffer.alloc(64);
+    if (readSync(fd, b, 0, 64, 0) >= 30 && b.toString("ascii", 0, 4) === "RIFF" && b.toString("ascii", 8, 12) === "WEBP") {
+      const ck = b.toString("ascii", 12, 16);
+      if (ck === "VP8X") out = { w: 1 + b.readUIntLE(24, 3), h: 1 + b.readUIntLE(27, 3) };
+      else if (ck === "VP8 ") out = { w: b.readUInt16LE(26) & 0x3fff, h: b.readUInt16LE(28) & 0x3fff };
+      else if (ck === "VP8L") { const v = b.readUInt32LE(21); out = { w: (v & 0x3fff) + 1, h: ((v >> 14) & 0x3fff) + 1 }; }
+    }
+  } catch { /* 文件缺失就退化为无占位 */ } finally { if (fd !== undefined) try { closeSync(fd); } catch { /* 忽略 */ } }
+  _webpDims.set(p, out);
+  return out;
+};
 
 /* 题图尺寸：从 SVG 的 width/height 或 viewBox 取，写进 <img width height>，
    让浏览器在图片到达前就按比例留出高度（消掉 CLS）。读不到就返回 null，不猜。 */
@@ -1307,13 +1328,13 @@ const mixedHtml = () => `<!DOCTYPE html>
 ${FONTLINK}
 ${G_CHAPTER.link("../")}</head>
 <body data-lang="zh">
-${chHead("综合复习", "Mixed revision", "../")}
+${chHead("综合复习", "Mixed revision", "../", "notes")}
 <main><div class="wrap">
-  <div class="crumbs"><a href="index.html" data-zh="章节" data-en="Chapters">章节</a> / <span data-zh="综合复习" data-en="Mixed revision">综合复习</span></div>
+  <div class="crumbs"><a href="notes.html" data-zh="笔记" data-en="Notes">笔记</a> / <span data-zh="综合复习" data-en="Mixed revision">综合复习</span></div>
   <div class="phead">
     <span class="kicker">MIX · ${MIXED.length} <span data-zh="份" data-en="sets">份</span> · ${mixPages} <span data-zh="页" data-en="pages">页</span>${MIXQ.length ? ` · ${MIXQ.length} <span data-zh="题片" data-en="crops">题片</span>` : ""}</span>
     <h1 data-zh="综合复习" data-en="Mixed revision">综合复习</h1>
-    <div class="m" data-zh="Cross-chapter papers, notebook scans" data-en="跨章综合卷 · 课堂笔记">Cross-chapter papers, notebook scans</div>
+    <div class="m" data-zh="跨章综合卷 · 课堂笔记" data-en="Cross-chapter papers, notebook scans">跨章综合卷 · 课堂笔记</div>
     <p style="max-width:62ch;font-size:14.5px;line-height:1.9;color:var(--ink-2,#4a463f)" data-zh="这几份是跨越多个章节的综合卷，单章题单收不住，所以单独放在这里。题目仍是英文，解释与批注用华文；点缩图看大图，左右键翻页，Esc 关闭。" data-en="These papers cut across several chapters, so they do not belong to any single chapter list and sit here instead. Questions are in English, the explanations and jottings in Chinese. Tap a thumbnail to enlarge; arrow keys page through, Esc closes.">这几份是跨越多个章节的综合卷，单章题单收不住，所以单独放在这里。题目仍是英文，解释与批注用华文；点缩图看大图，左右键翻页，Esc 关闭。</p>
   </div>
   <section class="notesec" id="notes">
@@ -1675,12 +1696,17 @@ const bookHtml = (b) => {
   const nm = bookName(c, g);
   const grp = (chGroups.get(c.no) || []).find((x) => x.g === g);
   const pts = grp && grp.pts || [];
-  const data = JSON.stringify(b.list.map((p) => ({
-    d: p.d, n: p.n,
-    s: `../notes/ch${String(p.ch).padStart(2, "0")}/${p.file}`,
-    h: `../notes2x/ch${String(p.ch).padStart(2, "0")}/${p.file}`,
-    q: p.qs.map((t) => ({ t: t.no, u: `practice-${CHAPTERS.find((x) => x.no === p.ch).id}.html#nq-${t.date}-p${t.page}-${t.no}` })),
-  }))).replace(/</g, "\\u003c");
+  const data = JSON.stringify(b.list.map((p) => {
+    const s = `../notes/ch${String(p.ch).padStart(2, "0")}/${p.file}`;
+    const dim = webpSize(`notes/ch${String(p.ch).padStart(2, "0")}/${p.file}`);
+    return {
+      d: p.d, n: p.n,
+      s,
+      h: `../notes2x/ch${String(p.ch).padStart(2, "0")}/${p.file}`,
+      iw: dim ? dim.w : 0, ih: dim ? dim.h : 0, /* 卷轴模式占位用真尺寸，缺失则 0（不写属性） */
+      q: p.qs.map((t) => ({ t: t.no, u: `practice-${CHAPTERS.find((x) => x.no === p.ch).id}.html#nq-${t.date}-p${t.page}-${t.no}` })),
+    };
+  })).replace(/</g, "\\u003c");
   const sets = [...new Set(b.list.map((p) => p.d))];
   const toc = sets.map((d) => {
     const ps = b.list.filter((p) => p.d === d);
@@ -1688,11 +1714,40 @@ const bookHtml = (b) => {
     return `<div class="bkset"><div class="bkd"><b>${esc(d)}</b>${tz ? `<span data-zh="${esc(tz)}" data-en="${esc(te || tz)}">${esc(tz)}</span>` : ""}</div><div class="bkpp">${ps.map((p) => `<button type="button" class="bkt" data-i="${b.list.indexOf(p)}">p${p.n}</button>`).join("")}</div></div>`;
   }).join("");
   const hasPractice = (chGroups.get(c.no) || []).some((x) => x.g === g && (x.items.length || x.nn));
+  /* 数据直接来自 booksOfCh(c)（与章节页同源），无笔记小节自动跳过 */
+  const siblings = booksOfCh(c);
+  const sibIdx = siblings.findIndex((x) => x.g === g);
+  const prevBook = sibIdx > 0 ? siblings[sibIdx - 1] : null;
+  const nextBook = sibIdx >= 0 && sibIdx < siblings.length - 1 ? siblings[sibIdx + 1] : null;
+  const secLabel = (x) => {
+    const xnm = bookName(x.c, x.g);
+    const noZh = x.g === "mix" ? "综" : x.g;
+    const noEn = x.g === "mix" ? "Mix" : x.g;
+    return {
+      zh: x.g === "mix" ? "综合复习" : `${noZh} ${xnm.zh}`,
+      en: x.g === "mix" ? "Mixed review" : `${noEn} ${xnm.en}`,
+      shortZh: x.g === "mix" ? "综合复习" : x.g,
+      shortEn: x.g === "mix" ? "Mixed review" : x.g,
+      noZh, noEn,
+    };
+  };
+  const secStrip = siblings.length > 1 ? `<nav class="bk-secs" aria-label="同章小节" data-aria-zh="同章小节" data-aria-en="Chapter sections">${siblings.map((x) => {
+    const lb = secLabel(x);
+    const on = x.g === g;
+    return `<a class="bk-sec${on ? " on" : ""}" href="book-${x.c.id}-${x.g}.html"${on ? ' aria-current="page"' : ""}><b><span data-lang="zh">${esc(lb.noZh)}</span><span data-lang="en">${esc(lb.noEn)}</span></b><i>${x.list.length} <span data-zh="页" data-en="pp">页</span></i></a>`;
+  }).join("")}</nav>` : "";
+  const secNav = (prevBook || nextBook) ? `<nav class="bk-snav" aria-label="小节翻页" data-aria-zh="小节翻页" data-aria-en="Section navigation">${prevBook ? (() => {
+    const lb = secLabel(prevBook);
+    return `<a class="bk-snav-btn prev" id="bkPrevSec" href="book-${prevBook.c.id}-${prevBook.g}.html"><span data-lang="zh">← 上一节：${esc(lb.shortZh)}</span><span data-lang="en">← Prev: ${esc(lb.shortEn)}</span></a>`;
+  })() : ""}${nextBook ? (() => {
+    const lb = secLabel(nextBook);
+    return `<a class="bk-snav-btn next" id="bkNextSec" href="book-${nextBook.c.id}-${nextBook.g}.html"><span data-lang="zh">下一节：${esc(lb.shortZh)} →</span><span data-lang="en">Next: ${esc(lb.shortEn)} →</span></a>`;
+  })() : ""}</nav>` : "";
   return `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${g === "mix" ? "" : g + " "}${esc(nm.en)} · Notes · uecmath</title>
 ${FONTLINK}
-${G_NOTES.link("../")}</head>
+${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/book.css?v=4"></head>
 <body data-lang="zh">
 ${chHead("笔记", "Handwritten notes", "../", "notes")}
 <main><div class="wrap">
@@ -1703,16 +1758,18 @@ ${chHead("笔记", "Handwritten notes", "../", "notes")}
     ${g === "mix" && pts.length ? `<div class="bkpts"><span data-zh="主要知识点" data-en="Main topics">主要知识点</span>${pts.map((x) => `<i><span data-lang="zh">${esc(x.zh)}</span><span data-lang="en">${esc(x.en)}</span></i>`).join("")}</div>` : ""}
     ${hasPractice ? `<a class="btn primary" href="practice-${c.id}.html?s=${g}" style="display:inline-block;margin-top:12px;text-decoration:none" data-zh="练习本节题 →" data-en="Practise this section →">练习本节题 →</a>` : ""}
   </div>
+  ${secStrip}
   <div class="bk">
     <div class="bkstage" id="bkstage"><button type="button" class="bkarr" id="bkprev" aria-label="Previous">‹</button><div class="bkview"><img id="bkimg" alt="" decoding="async"></div><button type="button" class="bkarr" id="bknext" aria-label="Next">›</button></div>
-    <div class="bkbar"><span id="bkcap"></span><span id="bkpos"></span><span class="bkhint" data-zh="← → 翻页 · 点图放大" data-en="← → turn pages · click to zoom">← → 翻页 · 点图放大</span></div>
+    <div class="bkbar"><span id="bkcap"></span><span id="bkpos" aria-live="polite" aria-atomic="true"></span><span class="bkhint" data-zh="← → 翻页 · 点图放大" data-en="← → turn pages · click to zoom">← → 翻页 · 点图放大</span></div>
     <div class="bkq" id="bkq"></div>
+    ${secNav}
     <div class="bktoc">${toc}</div>
   </div>
 </div></main>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
 <script id="bk-data" type="application/json">${data}</script>
-<script src="../assets/book.js?v=1" defer></script>
+<script src="../assets/book.js?v=6" defer></script>
 ${LANGJS}
 </body></html>`;
 };
@@ -2003,7 +2060,7 @@ const practiceHtml = (c) => {
 <title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
 <script>if(!/[?&]s=/.test(location.search)&&!location.hash)location.replace("${c.id}.html")</script>
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css"></head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css?v=2"></head>
 <body data-lang="zh" data-ch="${c.no}">
 ${header(c.zh, "../", c.en, "chapters")}
 <main>
