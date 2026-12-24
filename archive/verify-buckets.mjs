@@ -11,7 +11,8 @@ import { fileURLToPath } from "node:url";
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const CH = join(ROOT, "chapters");
 
-const pages = readdirSync(CH).filter((f) => /^practice-\d+\.html$/.test(f)).sort();
+/* 笔记卡现在按小节存成片段 chapters/d/<章>-<节>.n.html，不再内嵌在练习页里 */
+const pages = readdirSync(join(CH, "d")).filter((f) => f.endsWith(".n.html")).sort();
 
 const bucketCache = new Map();
 const bucket = (lz) => {
@@ -32,7 +33,7 @@ const perPage = [];
 const badCards = [];
 
 for (const f of pages) {
-  const html = readFileSync(join(CH, f), "utf8");
+  const html = readFileSync(join(CH, "d", f), "utf8");
   /* 找出所有 article 起点 */
   const starts = [];
   CARD.lastIndex = 0;
@@ -90,6 +91,10 @@ if (badCards.length) { console.log("\n[badCards]"); badCards.slice(0, 20).forEac
 if (missing.length) { console.log("\n[missing]"); missing.slice(0, 50).forEach((x) => console.log(JSON.stringify(x))); if (missing.length > 50) console.log(`… 另有 ${missing.length - 50} 条`); }
 if (empty.length) { console.log("\n[empty]"); empty.slice(0, 20).forEach((x) => console.log(JSON.stringify(x))); }
 if (orphan.length) { console.log("\n[orphan]"); orphan.slice(0, 20).forEach((x) => console.log(JSON.stringify(x))); if (orphan.length > 20) console.log(`… 另有 ${orphan.length - 20} 条`); }
-const pass = missing.length === 0 && empty.length === 0 && badCards.length === 0;
+/* 防「空转也通过」：卡数必须等于 data/notes-typed.json 里的已排版笔记题总数 */
+const typedTotal = Object.values(JSON.parse(readFileSync(join(ROOT, "data", "notes-typed.json"), "utf8"))).reduce((t, l) => t + l.length, 0);
+const countOk = cards === typedTotal && cards > 0;
+if (!countOk) console.log(`\n[count] 页面笔记卡 ${cards} ≠ notes-typed ${typedTotal}`);
+const pass = countOk && missing.length === 0 && empty.length === 0 && badCards.length === 0;
 console.log(`\n[result] ${pass ? "PASS" : "FAIL"} · ${cards} 卡 / ${nodes} 节点 / ${bucketFiles} 桶 / 桶内 ${bucketKeys} 题`);
 process.exit(pass ? 0 : 1);
