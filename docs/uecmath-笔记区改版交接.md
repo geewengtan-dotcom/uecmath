@@ -139,9 +139,11 @@ node tools/audit.mjs            → C/D/E/F 各项 total 0
 |---|---|
 | 草稿 PR（diff + CI） | `https://github.com/geewengtan-dotcom/uecmath/pull/34` |
 | 本文件 | `https://github.com/geewengtan-dotcom/uecmath/blob/feat/notes-reader-ux/docs/uecmath-笔记区改版交接.md` |
-| 分支预览站 | `https://bcd51c93-uecmath.geeweng-tan.workers.dev`（commit `e5ba4dc`） |
+| 分支预览站 | 取 PR #34 里 Cloudflare 机器人表格的 **Preview** 链接（每次推送都会换一个 hash 前缀，别用旧链接） |
 
 > 预览域名的 hash 前缀每推一次就换一个，最新地址取 PR 里 Cloudflare 机器人表格的 **Preview** 链接；旧 hash 仍可访问但内容是旧提交。
+
+> 第二轮（修复四个必须改）已在同一分支：commit `1404588b`，`build-and-verify` 与 `Workers Builds` 均通过。线上预览实测：375 深链第 15 页 gap 10px（fonts loaded）、700px 宽吸顶 `top:0`。
 
 预览站可直接核对的页面：
 
