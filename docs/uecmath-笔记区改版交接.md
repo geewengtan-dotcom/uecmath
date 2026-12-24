@@ -126,6 +126,7 @@ node tools/audit.mjs            → C/D/E/F 各项 total 0
 
 ## 九、交接状态
 
-- 分支已推送到 `origin/feat/notes-reader-ux`，**未开 PR、未合并**。
+- 分支已推送到 `origin/feat/notes-reader-ux`，对应 **草稿 PR #34**（`https://github.com/geewengtan-dotcom/uecmath/pull/34`），**未合并**；评审确认前不要转正、不要合并。
+- 分支提交：`8ed47f27`（基于 `main` = `094d372e`）。
 - 已验证：源码可构建、7 条校验全绿、四组冻结值零变动、双模式与深链行为如上表。
 - 待评审：本文件第二节的「已完成」判断是否成立、第五节优先级是否需要调整。
