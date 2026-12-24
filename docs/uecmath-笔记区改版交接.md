@@ -130,3 +130,31 @@ node tools/audit.mjs            → C/D/E/F 各项 total 0
 - 分支提交：`8ed47f27`（基于 `main` = `094d372e`）。
 - 已验证：源码可构建、7 条校验全绿、四组冻结值零变动、双模式与深链行为如上表。
 - 待评审：本文件第二节的「已完成」判断是否成立、第五节优先级是否需要调整。
+
+---
+
+## 十、公网入口（评审不用本机环境）
+
+| 用途 | 地址 |
+|---|---|
+| 草稿 PR（diff + CI） | `https://github.com/geewengtan-dotcom/uecmath/pull/34` |
+| 本文件 | `https://github.com/geewengtan-dotcom/uecmath/blob/feat/notes-reader-ux/docs/uecmath-笔记区改版交接.md` |
+| 分支预览站 | `https://34d9c068-uecmath.geeweng-tan.workers.dev`（commit `cbe79ec`） |
+
+预览站可直接核对的页面：
+
+- `…/chapters/book-27-27.1.html` —— 单页本（1 页），应无翻页箭头、无「下一节」
+- `…/chapters/book-13-13.2.html` —— 19 页，连点 › 看视口是否抖动；右上「单页 / 卷轴」切模式
+- `…/chapters/book-02-mix.html` —— 综合复习页，顶栏应高亮「笔记」、面包屑「笔记 / 综合复习」
+- `…/chapters/practice-02.html?s=2.2#nq-2025-02-05-p4-1.9` —— 深链，题卡不应被吸顶栏遮住
+- `…/chapters/book-05-5.6.html` —— 章末无 mix 的末节，应无「下一节」
+
+`build-and-verify` 在 `cbe79ec` 上已通过。
+
+## 十一、我本地没覆盖到的，建议重点怀疑
+
+1. **只在 Chrome headless + CDP 上验过**：iOS Safari 的 `position: sticky` 与 `IntersectionObserver` 根滚动行为没测过，卷轴模式的吸顶栏与页码跟随在真机上可能不一致。
+2. **压力场景只测了 3 本书**（1 / 5 / 19 页）：`minHeight` 过渡 + 换图后 `scrollBy` 补正在极快连翻、图未解码完成时是否累积误差，未做连续 50 次压测。
+3. **`stickyOffset()` 依赖 `--tpbar-h`**：主题、语言、字号变化后吸顶栏高度若变，偏移量是否需要重算，代码里只按当前值取；需要人工确认取值时机。
+4. **卷轴模式复制了每页锚点 `id="日期-pN"`**：同一文档里只有一份（单页模式数据不渲染），但若将来两种模式同时存在 DOM，会出现重复 id。
+5. **无障碍**：`aria-live` 只覆盖页码一处，切模式、翻节没有播报，键盘焦点在切模式后是否丢在按钮上未验。
