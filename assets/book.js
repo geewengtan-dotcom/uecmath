@@ -12,7 +12,7 @@
   const secsBar = $(".bk-secs");
   const nextSec = $("#bkNextSec");
   const MODE_KEY = "uecmath-bk-mode";
-  let cur = 0, zoom = false, reqSeq = 0;
+  let cur = 0, zoom = false, reqSeq = 0, zoomScrollY = 0;
   let mode = "single";
   let scrollBox = null, scrollObs = null, lb = null, lbImg = null, lbCap = null, prevBodyOverflow = "";
   const key = (p) => `${p.d}-p${p.n}`;
@@ -80,7 +80,7 @@
     lb.className = "bk-lb";
     lb.setAttribute("role", "dialog");
     lb.setAttribute("aria-modal", "true");
-    lb.innerHTML = `<div class="bk-lb-stage"><img alt="" decoding="async"></div><div class="bk-lb-bar"><span class="bk-lb-cap"></span><button type="button" class="bk-lb-close">Esc</button></div>`;
+    lb.innerHTML = `<div class="bk-lb-stage"><img alt="" decoding="async"></div><div class="bk-lb-bar"><span class="bk-lb-cap"></span><button type="button" class="bk-lb-close"><span data-lang="zh">关闭</span><span data-lang="en">Close</span><span class="bk-lb-k">Esc</span></button></div>`;
     document.body.appendChild(lb);
     lbImg = lb.querySelector("img");
     lbCap = lb.querySelector(".bk-lb-cap");
@@ -111,11 +111,17 @@
   }
 
   function stickyOffset() {
-    const topbarH = window.matchMedia("(max-width: 640px)").matches ? 0 : 57;
+    /* 顶栏在 ≤860 宽改为 static（与 build.mjs 的 @media(max-width:860px) 一致），此时不占吸顶位；
+       宽屏顶栏高度实测，不再写死 57，避免顶栏换行/字号变化后算错。 */
+    const tb = document.querySelector(".topbar");
+    const tbSticky = tb && getComputedStyle(tb).position === "sticky";
+    const topbarH = tbSticky ? Math.round(tb.getBoundingClientRect().height) : 0;
     const barH = bar ? Math.round(bar.getBoundingClientRect().height) : 0;
     return topbarH + barH + 10;
   }
 
+  /* 卷轴模式每页用真尺寸占位（iw/ih 由 build.mjs 从 WebP 头读出）：
+     懒加载的图在加载前没有固有高度，否则滚动目标会算早，深链落错页。 */
   function ensureScrollView() {
     if (scrollBox) return scrollBox;
     scrollBox = document.createElement("div");
@@ -123,7 +129,8 @@
     scrollBox.id = "bkscroll";
     scrollBox.innerHTML = PAGES.map((p, i) => {
       const qHtml = (p.q || []).map((q) => `<a href="${q.u}">→ ${q.t}</a>`).join("");
-      return `<figure class="bk-spage" id="${key(p)}" data-i="${i}"><img class="bk-spage-img" src="${p.s}" alt="${p.d} p${p.n}" loading="lazy" decoding="async" data-i="${i}"><figcaption class="bk-spage-ft"><span>${p.d} · p.${p.n} · ${i + 1} / ${PAGES.length}</span>${qHtml ? `<span class="bk-spage-q">${qHtml}</span>` : ""}</figcaption></figure>`;
+      const dim = p.iw > 0 && p.ih > 0 ? ` width="${p.iw}" height="${p.ih}"` : "";
+      return `<figure class="bk-spage" id="${key(p)}" data-i="${i}"><img class="bk-spage-img" src="${p.s}" alt="${p.d} p${p.n}"${dim} loading="lazy" decoding="async" data-i="${i}"><figcaption class="bk-spage-ft"><span>${p.d} · p.${p.n} · ${i + 1} / ${PAGES.length}</span>${qHtml ? `<span class="bk-spage-q">${qHtml}</span>` : ""}</figcaption></figure>`;
     }).join("");
     if (bar && bar.parentNode) {
       bar.parentNode.insertBefore(scrollBox, bar.nextSibling);
@@ -178,6 +185,21 @@
     syncAriaLang();
   }
 
+  /* 首屏字体 / 小节 chip 折行会让书页上方的高度变化几十像素，
+     滚动目标是在这之前算的，深链会偏低。版面稳定后再对一次；读者一旦自己滚动就放弃，不抢控制权。 */
+  function realignAfterLayout(i) {
+    let cancelled = false;
+    const cancel = () => { cancelled = true; };
+    const opts = { passive: true, once: true };
+    ["wheel", "touchmove", "keydown"].forEach((t) => window.addEventListener(t, cancel, opts));
+    const done = () => {
+      if (cancelled || mode !== "scroll" || cur !== i) return;
+      scrollToPageInScrollMode(i, "instant");
+    };
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(done).catch(() => {});
+    window.addEventListener("load", () => setTimeout(done, 60), { once: true });
+  }
+
   function applyMode(nextMode, scrollToCur) {
     if (PAGES.length <= 1) nextMode = "single";
     mode = nextMode === "scroll" ? "scroll" : "single";
@@ -191,6 +213,7 @@
       syncMeta(cur, false);
       if (scrollToCur) {
         requestAnimationFrame(() => scrollToPageInScrollMode(cur, "instant"));
+        realignAfterLayout(cur);
       }
     } else {
       closeLightbox();
@@ -219,7 +242,9 @@
       return;
     }
 
-    const prevTop = stage ? stage.getBoundingClientRect().top : 0;
+    /* 用文档坐标记录舞台位置：读者在图片加载期间自己滚动了，视口差值会把页面拽回去；
+       文档坐标只反映版面位移，滚动多少都不影响补偿量。 */
+    const prevTop = stage ? stage.getBoundingClientRect().top + window.scrollY : 0;
     const prevH = stage ? stage.offsetHeight : 0;
     if (modeAction === "keep" && stage && prevH > 0) {
       stage.style.minHeight = prevH + "px";
@@ -231,7 +256,7 @@
 
     const restoreAnchor = () => {
       if (mySeq !== reqSeq || modeAction !== "keep" || !stage) return;
-      const dy = stage.getBoundingClientRect().top - prevTop;
+      const dy = stage.getBoundingClientRect().top + window.scrollY - prevTop;
       if (Math.abs(dy) > 0.5) window.scrollBy({ top: dy, behavior: "instant" });
     };
 
@@ -259,11 +284,38 @@
   $("#bkprev").onclick = () => show(cur - 1, true, "keep");
   $("#bknext").onclick = () => show(cur + 1, true, "keep");
   document.querySelectorAll(".bkt").forEach((b) => b.addEventListener("click", () => show(Number(b.dataset.i), true, "toc")));
-  img.addEventListener("click", () => {
+  img.addEventListener("click", (e) => {
+    /* 放大要换 src，会把上一次 show() 挂的 onload 再触发一次，用旧位置补滚动 → 跳回顶部。
+       先吊销回调并让序号前进，再换图。 */
+    reqSeq++;
+    img.onload = null;
+    img.onerror = null;
+    const view = img.parentElement;
+    const vb = view.getBoundingClientRect();
+    const rx = vb.width ? Math.min(1, Math.max(0, ((e?.clientX ?? 0) - vb.left) / vb.width)) : 0.5;
+    const ry = vb.height ? Math.min(1, Math.max(0, ((e?.clientY ?? 0) - vb.top) / vb.height)) : 0.5;
+    const cx = e?.clientX ?? 0, cy = e?.clientY ?? 0;
     zoom = !zoom;
     stage.style.minHeight = "";
     stage.classList.toggle("zoom", zoom);
     img.src = zoom ? PAGES[cur].h : PAGES[cur].s;
+    if (!zoom) {
+      view.scrollTop = 0; view.scrollLeft = 0;
+      /* 退出放大时版面恢复原样，把整页滚动位置也放回去，读者不会被留在别处 */
+      const y = zoomScrollY;
+      requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
+      return;
+    }
+    zoomScrollY = window.scrollY;
+    /* 放大后舞台会缩到 80vh 并变成内部滚动容器，若不变，读者会看到图片顶端、丢掉刚才看的位置。
+       把点击处按同一屏幕坐标放回去。 */
+    const place = () => {
+      const b = view.getBoundingClientRect();
+      view.scrollTop = Math.max(0, ry * img.offsetHeight - (cy - b.top));
+      view.scrollLeft = Math.max(0, rx * img.offsetWidth - (cx - b.left));
+    };
+    requestAnimationFrame(() => requestAnimationFrame(place));
+    img.addEventListener("load", place, { once: true });
   });
   document.addEventListener("keydown", (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;

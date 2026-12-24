@@ -15,6 +15,13 @@
   margin-right: 0;
 }
 
+/* 阅读器自己用 minHeight + 文档坐标差做锚点补偿，关掉浏览器的滚动锚定，
+   否则放大/缩小引起的整体高度变化会被浏览器再补一次，和我们的补偿互相打架。
+   不给图片加 will-change: transform。 */
+.bk {
+  overflow-anchor: none;
+}
+
 /* 同章小节快切条 */
 .bk-secs {
   display: flex;
@@ -208,15 +215,17 @@
   overflow: auto;
   display: flex;
   align-items: flex-start;
-  justify-content: center;
   padding: 16px;
   cursor: zoom-out;
 }
+/* 不用 justify-content:center：图比视口宽时，居中会让左侧溢出部分永远滚不到。
+   margin:0 auto 在装得下时居中，装不下时退化为左右贴边。 */
 .bk-lb-stage img {
   display: block;
   max-width: none;
   width: auto;
   height: auto;
+  margin: 0 auto;
   background: #fff;
   border-radius: 4px;
 }
@@ -232,6 +241,9 @@
   border-top: 1px solid rgba(255, 255, 255, .14);
 }
 .bk-lb-close {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   border: 1px solid rgba(255, 255, 255, .28);
   background: transparent;
   color: #e8e6e0;
@@ -243,6 +255,23 @@
 .bk-lb-close:hover {
   background: rgba(255, 255, 255, .14);
 }
+.bk-lb-k {
+  opacity: .55;
+  font-size: 11px;
+}
+
+/* 顶栏在 ≤860 宽改为 static（build.mjs 的 @media(max-width:860px)），
+   吸顶参照物消失，阅读条的 top 与 .bk-spage 的 scroll-margin-top 必须同时归零，
+   否则 641–860 这段会留一条空白缝、内容从句子里穿过去。 */
+@media (max-width: 860px) {
+  .bk.is-scroll .bkbar {
+    top: 0;
+  }
+  .bk-spage {
+    scroll-margin-top: 56px;
+  }
+}
+
 @media (max-width: 640px) {
   .bk-secs {
     --fl: 0px;
@@ -263,13 +292,9 @@
     flex: none;
   }
   .bk.is-scroll .bkbar {
-    top: 0;
     margin-left: -14px;
     margin-right: -14px;
     padding: 8px 14px;
-  }
-  .bk-spage {
-    scroll-margin-top: 56px;
   }
   .bk-snav {
     margin-left: 0;

@@ -154,9 +154,38 @@ node tools/audit.mjs            → C/D/E/F 各项 total 0
 `build-and-verify` 在 `cbe79ec` 上已通过。
 
 ## 十一、我本地没覆盖到的，建议重点怀疑
-
 1. **只在 Chrome headless + CDP 上验过**：iOS Safari 的 `position: sticky` 与 `IntersectionObserver` 根滚动行为没测过，卷轴模式的吸顶栏与页码跟随在真机上可能不一致。
 2. **压力场景只测了 3 本书**（1 / 5 / 19 页）：`minHeight` 过渡 + 换图后 `scrollBy` 补正在极快连翻、图未解码完成时是否累积误差，未做连续 50 次压测。
-3. **`stickyOffset()` 依赖 `--tpbar-h`**：主题、语言、字号变化后吸顶栏高度若变，偏移量是否需要重算，代码里只按当前值取；需要人工确认取值时机。
+3. **`stickyOffset()` 现在实测顶栏**（`position: sticky` 才计入高度，否则按 0），不再写死 57；但字体切换导致顶栏换行时，滚动目标是在变化前算的，靠 `realignAfterLayout()` 在字体落位后补一次。这段在慢字体下是否够稳，只在本机验证过。
 4. **卷轴模式复制了每页锚点 `id="日期-pN"`**：同一文档里只有一份（单页模式数据不渲染），但若将来两种模式同时存在 DOM，会出现重复 id。
-5. **无障碍**：`aria-live` 只覆盖页码一处，切模式、翻节没有播报，键盘焦点在切模式后是否丢在按钮上未验。
+5. **无障碍**：`#bkpos` 有 `aria-live="polite"`（页码变化会播报），但切模式、翻节没有播报，浮层打开后焦点没有移进去、卷轴图片也无法用键盘打开。
+
+---
+
+## 十二、第一轮评审后的修复（四个必须改 + 两处文档更正）
+
+评审在本地构建 + headless Chromium 里复现了 4 个问题，全部已修并逐条复测。版本号已递增：`book.js?v=5`、`book.css?v=4`。
+
+| # | 问题 | 根因 | 修法 | 复测（1280×800 / 375×812） |
+|---|---|---|---|---|
+| ① | 点图放大时跳回顶部 | 放大换 `src` 会再次触发上次翻页留下的 `img.onload`，按旧位置补滚动 | `restoreAnchor` 的 `prevTop`/`dy` 改用文档坐标（`rect.top + scrollY`）；点击放大前 `reqSeq++` 并清 `img.onload/onerror` | `scrollY` 500 → 500 → 500（放大 / 退出都归位）；点击点漂移 dY=1px、dX=2px |
+| ② | 卷轴深链落错页 | 懒加载图没有固有高度，滚动目标算早了 | `build.mjs` 读 WebP 头给每页输出 `iw`/`ih`，卷轴图带 `width`/`height` 占位 | 375 打开第 15 页：落在 15/19，图顶距吸顶栏 10px；1280 同样 10px。522 个 WebP 全部解析成功 |
+| ③ | 浮层里超宽图左侧看不到 | `justify-content:center` 让溢出方向固定在左边，滚不到 | 删掉 `justify-content:center`，图片改 `margin: 0 auto` | 375：图宽 2811，`scrollLeft=0` 时左缘可见；1280 同样 |
+| ④ | 641–860px 吸顶错位 | 顶栏在 ≤860 已改 `static`，阅读条还停在 `top:57px` | 新增 `@media(max-width:860px)`：`.bk.is-scroll .bkbar{top:0}`、`.bk-spage{scroll-margin-top:56px}`；`stickyOffset()` 改为实测顶栏（`position:sticky` 才计入） | 700 / 820：`top:0`、滚动态 `rect.top:0`；861 / 1280：`top:57px`、`rect.top:57`、`scroll-margin-top:112px` |
+
+顺带做的三件事：
+
+- **`.bk{overflow-anchor:none}`**：阅读器自己用 `minHeight` + 文档坐标差做锚点补偿，浏览器再补一次会打架（放大时会把 `scrollY` 从 500 拽到 231）。关掉后放大 / 缩小的整页位置都不动。
+- **浮层关闭按钮**改成「关闭 / Close」+ 灰字 `Esc`，手机用户不必猜 Esc 是什么。
+- **`realignAfterLayout()`**：字体落位会让书页上方的高度变几十像素，深链因此偏低（实测差 38px）。版面稳定后再对一次；读者一旦自己滚动（wheel / touchmove / keydown）立即放弃，不抢控制权。
+
+文档更正（上一版与代码不符）：
+
+- `#bkpos` 当时**没有** `aria-live`，现在已在模板里加上 `aria-live="polite" aria-atomic="true"`。
+- `stickyOffset()` 当时写死 57、也不读 `--tpbar-h`，现在改为实测顶栏高度。
+
+复测脚本（都在 `archive/`，不入库）：`_vfy_fix1.mjs`（四项 + 单页连翻回归，`maxDelta=0`）、`_vfy_zoom.mjs`（放大点击点保持）、`_vfy_probe.mjs`（375 深链逐秒稳定）。
+
+七条校验重跑：build 退出 0（四组冻结值 138c4967 / f5ba9410 / 16b9b748 / fc808ff8 未变）、drill 1645、verify-buckets PASS 1323 卡、qlink-check missing 0、q4-check PASS、check-figcap 0 违规、audit total 0。
+
+仍未做：真机 iOS Safari 过一遍卷轴深链与吸顶条；浮层焦点管理与键盘打开卷轴图；卷轴滚动更新 URL hash。
