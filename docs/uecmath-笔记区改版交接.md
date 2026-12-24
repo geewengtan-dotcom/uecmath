@@ -191,3 +191,27 @@ node tools/audit.mjs            → C/D/E/F 各项 total 0
 七条校验重跑：build 退出 0（四组冻结值 138c4967 / f5ba9410 / 16b9b748 / fc808ff8 未变）、drill 1645、verify-buckets PASS 1323 卡、qlink-check missing 0、q4-check PASS、check-figcap 0 违规、audit total 0。
 
 仍未做：真机 iOS Safari 过一遍卷轴深链与吸顶条；浮层焦点管理与键盘打开卷轴图；卷轴滚动更新 URL hash。
+
+---
+
+## 十三、第二轮评审后的修复（两处抢滚动）
+
+评审复述：原来的四项都已修好；只剩新加的两段代码各会抢一次读者的滚动。已改，`book.js?v=6`。
+
+**① `realignAfterLayout()` 抢滚动（拖滚动条 / 脚本滚动不发 wheel 事件）**
+除了 wheel / touchmove / keydown，再加一道位置判据：初始定位完成后记下 `mine = scrollY`，`done()` 里若 `|scrollY - mine| > 2` 就认为读者已经在动，直接放弃；重对齐成功后把 `mine` 更新。
+
+复测方法（避开时序误差）：用 CDP `Fetch` 拦 `.woff2`，让 `document.fonts.ready` 停在 pending，等首次定位完成（`scrollY=7752`、图顶 52px）后用 `window.scrollBy(0,120)` 模拟拖滚动条 → 再放行字体 → `fonts.ready` 兑现、realign 触发：`scrollY` 保持 7872（`figTop=-30`，确实没被拽回）。
+
+**② 放大后高清图晚到覆盖读者平移**
+`place()` 记录上次摆好的位置 `placed`，下一次执行时若当前 `scrollTop`/`scrollLeft` 与 `placed` 相差超过 2px，说明读者自己平移过，放弃重摆。
+
+复测方法：用 CDP `Fetch` 拦 `*notes2x*` 卡住高清图 → 点图放大（1x 图 1406×1954，`.bkview` 可滚 1306px）→ 首次 place 落在 631/567 → 读者拖到 400 → 放行高清图 → 2x 到达（2811 宽）后位置保持 400/0。
+
+这两条判据都是「只让位、不强制」：位置没被动过就照旧校正，被动过就放手。
+
+**评审确认保留的两处**
+- `overflow-anchor:none` 保留。代价：卷轴模式把窗口从 1280 缩到 900，页码会从 10 漂到 11（开着锚定则不漂），影响很小。
+- 真 `width/height` 优于固定比例，762 条页面记录与实际图片尺寸全部一致，与 `loading=lazy` 无副作用。
+
+**已知仍未处理**：卷轴模式手机竖屏转横屏，页码会从 10 掉到 5（开不开锚定一样），可以在 `resize` 时按当前页重新对齐；真机 iOS Safari 仍未实测。

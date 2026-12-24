@@ -1769,7 +1769,7 @@ ${chHead("笔记", "Handwritten notes", "../", "notes")}
 </div></main>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
 <script id="bk-data" type="application/json">${data}</script>
-<script src="../assets/book.js?v=5" defer></script>
+<script src="../assets/book.js?v=6" defer></script>
 ${LANGJS}
 </body></html>`;
 };

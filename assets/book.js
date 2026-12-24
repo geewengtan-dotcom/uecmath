@@ -186,15 +186,21 @@
   }
 
   /* 首屏字体 / 小节 chip 折行会让书页上方的高度变化几十像素，
-     滚动目标是在这之前算的，深链会偏低。版面稳定后再对一次；读者一旦自己滚动就放弃，不抢控制权。 */
+     滚动目标是在这之前算的，深链会偏低。版面稳定后再对一次；读者一旦自己滚动就放弃，不抢控制权。
+     「自己滚动」不能只听 wheel/touchmove/keydown——拖滚动条、脚本滚动都不发这些事件，
+     所以再比对一次滚动位置：位置变了就认为读者已经在移动，让位。 */
   function realignAfterLayout(i) {
     let cancelled = false;
+    let mine = null;
     const cancel = () => { cancelled = true; };
     const opts = { passive: true, once: true };
     ["wheel", "touchmove", "keydown"].forEach((t) => window.addEventListener(t, cancel, opts));
+    requestAnimationFrame(() => requestAnimationFrame(() => { mine = scrollY; }));
     const done = () => {
       if (cancelled || mode !== "scroll" || cur !== i) return;
+      if (mine !== null && Math.abs(scrollY - mine) > 2) return;
       scrollToPageInScrollMode(i, "instant");
+      mine = scrollY;
     };
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(done).catch(() => {});
     window.addEventListener("load", () => setTimeout(done, 60), { once: true });
@@ -308,11 +314,16 @@
     }
     zoomScrollY = window.scrollY;
     /* 放大后舞台会缩到 80vh 并变成内部滚动容器，若不变，读者会看到图片顶端、丢掉刚才看的位置。
-       把点击处按同一屏幕坐标放回去。 */
+       把点击处按同一屏幕坐标放回去；但高清图晚到时要先看读者有没有自己平移过——
+       位置已经不是我们上次摆的那个点，就别再摆回去。 */
+    let placed = null;
     const place = () => {
+      if (!zoom) return;
+      if (placed && (Math.abs(view.scrollTop - placed[0]) > 2 || Math.abs(view.scrollLeft - placed[1]) > 2)) return;
       const b = view.getBoundingClientRect();
       view.scrollTop = Math.max(0, ry * img.offsetHeight - (cy - b.top));
       view.scrollLeft = Math.max(0, rx * img.offsetWidth - (cx - b.left));
+      placed = [view.scrollTop, view.scrollLeft];
     };
     requestAnimationFrame(() => requestAnimationFrame(place));
     img.addEventListener("load", place, { once: true });
