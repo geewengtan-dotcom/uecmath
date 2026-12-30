@@ -2095,7 +2095,7 @@ const practiceHtml = (c) => {
 <title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
 <script>if(!/[?&]s=/.test(location.search)&&!location.hash)location.replace("${c.id}.html")</script>
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css?v=2"><link rel="stylesheet" href="../assets/qsplit.css?v=1"></head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css?v=2"><link rel="stylesheet" href="../assets/qsplit.css?v=2"></head>
 <body data-lang="zh" data-ch="${c.no}">
 ${header(c.zh, "../", c.en, "chapters")}
 <main>

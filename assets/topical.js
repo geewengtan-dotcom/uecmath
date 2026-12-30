@@ -222,6 +222,22 @@
       if (c !== card) collapseCard(c);
     });
   }
+  /* 宽屏展开/收起时整张卡向两侧「撑开 / 收回」：量改动前后的宽度和左边距，用 WAAPI 在两者之间过渡。
+     窄屏是底部升层（CSS 动画负责），减少动效偏好下直接切换。 */
+  const REDUCE = matchMedia("(prefers-reduced-motion:reduce)");
+  function morph(card, change) {
+    if (REDUCE.matches || NARROW.matches || !card.animate) { change(); return; }
+    const w0 = card.getBoundingClientRect().width, m0 = parseFloat(getComputedStyle(card).marginLeft) || 0;
+    change();
+    const w1 = card.getBoundingClientRect().width, m1 = parseFloat(getComputedStyle(card).marginLeft) || 0;
+    if (Math.abs(w1 - w0) < 2 && Math.abs(m1 - m0) < 2) return;
+    if (card._morph) card._morph.cancel();
+    const an = card._morph = card.animate(
+      [{ width: w0 + "px", marginLeft: m0 + "px" }, { width: w1 + "px", marginLeft: m1 + "px" }],
+      { duration: 340, easing: "cubic-bezier(.2,.75,.2,1)" }
+    );
+    an.onfinish = an.oncancel = () => { if (card._morph === an) card._morph = null; };
+  }
   function syncSplit(card) {
     const box = card.querySelector(".tpcard");
     if (!box) return;
@@ -232,20 +248,24 @@
     const open = folds.some((d) => d.open);
     if (open) {
       closeOthers(card);
-      if (!aside) { aside = document.createElement("aside"); aside.className = "tpaside"; card.appendChild(aside); }
-      folds.forEach((d) => {
-        if (!d._home) { d._home = document.createComment("fold-home"); d.before(d._home); }
-        if (d.parentNode !== aside) aside.appendChild(d);
+      morph(card, () => {
+        if (!aside) { aside = document.createElement("aside"); aside.className = "tpaside"; card.appendChild(aside); }
+        folds.forEach((d) => {
+          if (!d._home) { d._home = document.createComment("fold-home"); d.before(d._home); }
+          if (d.parentNode !== aside) aside.appendChild(d);
+        });
+        card.classList.add("split");
+        syncTop();
       });
-      card.classList.add("split");
-      syncTop();
-    } else {
-      folds.forEach((d) => {
-        const m = d._home;
-        if (m && m.parentNode && d.parentNode === aside) m.parentNode.insertBefore(d, m);
+    } else if (card.classList.contains("split")) {
+      morph(card, () => {
+        folds.forEach((d) => {
+          const m = d._home;
+          if (m && m.parentNode && d.parentNode === aside) m.parentNode.insertBefore(d, m);
+        });
+        card.classList.remove("split");
+        if (aside) aside.remove();
       });
-      card.classList.remove("split");
-      if (aside) aside.remove();
     }
   }
   syncTop();
