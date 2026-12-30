@@ -1270,7 +1270,7 @@ ${chHead("章节", "Chapters", "../")}
     <h1><span data-lang="zh">从这里，按<span class="mk">章节</span>刷题</span><span data-lang="en">Study <span class="mk">chapter</span> by chapter</span></h1>
     <p data-zh="按课本 35 章的目录归题，点进去是一份题单：只列题干与出处，解答在原卷页。跨章的题会按门槛章拆到各子题上。" data-en="All questions filed under the 35 textbook chapters. Each chapter page is a plain list of stems with their source; solutions stay on the paper pages. Multi-topic parts are split by the chapter you must have studied first.">按课本 35 章的目录归题，点进去是一份题单：只列题干与出处，解答在原卷页。跨章的题会按门槛章拆到各子题上。</p>
   </div>
-  <p style="font-family:var(--mono);font-size:12px;margin:-10px 0 20px"><a href="notes.html" style="color:var(--accent)">→ <span data-zh="手写笔记：${Object.keys(NOTES).length} 章 ${Object.values(NOTES).flat().length} 份 ${Object.values(NOTES).flat().reduce((s, f) => s + f.pages.length, 0)} 页" data-en="Handwritten notes: ${Object.keys(NOTES).length} chapters, ${Object.values(NOTES).flat().length} sets, ${Object.values(NOTES).flat().reduce((s, f) => s + f.pages.length, 0)} pages">手写笔记：${Object.keys(NOTES).length} 章 ${Object.values(NOTES).flat().length} 份 ${Object.values(NOTES).flat().reduce((s, f) => s + f.pages.length, 0)} 页</span></a></p>
+  <p style="font-family:var(--mono);font-size:12px;margin:-10px 0 20px"><a href="notes.html" style="color:var(--accent)">→ <span data-zh="手写笔记：${notesStats().chapters} 章 ${notesStats().parts} 段 ${notesStats().pages} 页" data-en="Handwritten notes: ${notesStats().chapters} chapters, ${notesStats().parts} parts, ${notesStats().pages} pages">手写笔记：${notesStats().chapters} 章 ${notesStats().parts} 段 ${notesStats().pages} 页</span></a></p>
   <div class="chgrid">
     ${CHAPTERS.map((c) => `<a class="chcard" href="${c.id}.html">
       <span class="no">CH ${String(c.no).padStart(2, "0")}</span>
@@ -1354,35 +1354,36 @@ ${chHead("综合复习", "Mixed revision", "../", "notes")}
 ${LANGJS}
 </body></html>`;
 
-/* 手写笔记总页：35 章一览，点卡片进该章页的笔记区 */
+/* 手写笔记总页：每章一张卡，点进该章合订本；卡上的小节标签直达该节 */
 const notesIndexHtml = () => {
-  const books = [...BOOKS.values()];
-  const pgN = new Set(books.flatMap((b) => b.list.map((p) => `${p.ch}/${p.file}`))).size;
-  const shelves = CHAPTERS.map((c) => {
+  const st = notesStats();
+  const cards = CHAPTERS.map((c) => {
     const bs = booksOfCh(c);
     if (!bs.length) return "";
-    return `<section class="shch" id="ch-${c.id}"><h2 class="chsec"><b>CH ${String(c.no).padStart(2, "0")}</b><span data-lang="zh">${esc(c.zh)}</span><span data-lang="en">${esc(c.en)}</span><i>${bs.length} <span data-zh="本" data-en="books">本</span></i></h2><div class="shelf">${bs.map((x) => bookCardHtml(x)).join("")}</div></section>`;
+    const pg = new Set(bs.flatMap((x) => x.list.map((p) => p.file))).size;
+    const chips = bs.map((x) => `<a href="${binderHref(c, x.g)}" title="${esc(bookName(c, x.g).zh)}">${x.g === "mix" ? '<span data-lang="zh">综</span><span data-lang="en">Mix</span>' : x.g}<i>${x.list.length}</i></a>`).join("");
+    return `<article class="ncard" id="ch-${c.id}" data-c="${c.id}"><a class="ncard-main" href="binder-${c.id}.html"><span class="no">CH ${String(c.no).padStart(2, "0")}</span><h3><span data-lang="zh">${esc(c.zh)}</span><span data-lang="en">${esc(c.en)}</span></h3><span class="meta">${pg} <span data-zh="页" data-en="pp">页</span> · ${bs.length} <span data-zh="段" data-en="parts">段</span></span></a><div class="ncard-secs">${chips}</div></article>`;
   }).join("");
-  const cards = shelves;
   return `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Notes · uecmath</title>
 ${FONTLINK}
-${G_NOTES.link("../")}</head>
+${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/shelf.css?v=1"></head>
 <body data-lang="zh">
 ${chHead("笔记", "Handwritten notes", "../", "notes")}
 <main><div class="wrap">
   <div class="crumbs"><a href="index.html" data-zh="章节" data-en="Chapters">章节</a> / <span data-zh="手写笔记" data-en="Handwritten notes">手写笔记</span></div>
   <div class="phead">
-    <span class="kicker">NOTES · ${books.length} <span data-zh="本" data-en="books">本</span> · ${pgN} <span data-zh="页" data-en="pages">页</span></span>
+    <span class="kicker">NOTES · ${st.chapters} <span data-zh="章" data-en="chapters">章</span> · ${st.parts} <span data-zh="段" data-en="parts">段</span> · ${st.pages} <span data-zh="页" data-en="pages">页</span></span>
     <h1 data-zh="手写笔记" data-en="Handwritten notes">手写笔记</h1>
-    <div class="m" data-zh="每个小节一本 · 课堂演算影印" data-en="One notebook per section · class-work scans">每个小节一本 · 课堂演算影印</div>
-    <p style="max-width:64ch;font-size:14.5px;line-height:1.9;color:var(--ink-2,#4a463f)" data-zh="老师的课按小节整理成一本一本的：点进去翻页看整页影印，页下的小字题号可以跳到对应的笔记题。一页讲到好几节时，每一本都会收这一页；说不清是哪一节的放进「综合复习」。题目是英文版，解释与批注用华文。" data-en="Class notes are filed one notebook per section. Open one to turn through the scans; the small question numbers under a page jump to the matching note question. A page that spans several sections appears in each; anything that does not fit goes into Mixed review. Questions are in English, annotations in Chinese.">老师的课按小节整理成一本一本的：点进去翻页看整页影印，页下的小字题号可以跳到对应的笔记题。一页讲到好几节时，每一本都会收这一页；说不清是哪一节的放进「综合复习」。题目是英文版，解释与批注用华文。</p>
+    <p class="nsub" data-zh="课堂演算影印，每章合订成一份，从上往下连续看。点章名读整章，点小节号直接跳到那一节；一页讲到好几节时，每个小节都会收这一页；说不清是哪一节的放进「综合」。共 ${CHAPTERS.length} 章，其中 ${st.chapters} 章有笔记。" data-en="Class-work scans, bound into one scroll per chapter. Open a chapter to read it through, or tap a section number to jump straight to it. A page that covers several sections appears in each; unclear ones go to Mixed. ${st.chapters} of ${CHAPTERS.length} chapters have notes.">课堂演算影印，每章合订成一份，从上往下连续看。点章名读整章，点小节号直接跳到那一节；一页讲到好几节时，每个小节都会收这一页；说不清是哪一节的放进「综合」。共 ${CHAPTERS.length} 章，其中 ${st.chapters} 章有笔记。</p>
   </div>
-  <div class="shelves">${MIXED.length ? `<a class="chcard mixcard" href="mixed.html"><span class="no">MIX</span><h3 data-zh="综合复习" data-en="Mixed revision">综合复习</h3><div class="en" data-zh="跨章综合卷的课堂笔记" data-en="Cross-chapter papers, mixed topics">跨章综合卷的课堂笔记</div><div class="cnt">${MIXED.length} <span data-zh="份" data-en="sets">份</span> · ${mixPages} <span data-zh="页" data-en="pages">页</span> →</div></a>` : ""}${cards}
-  </div>
+  <a class="ncont" id="ncont" href="#" hidden><span class="k" data-zh="继续阅读" data-en="Continue">继续阅读</span><b id="ncontt"></b><span class="go">→</span></a>
+  ${MIXED.length ? `<a class="nmix" href="mixed.html"><b data-zh="综合复习" data-en="Mixed revision">综合复习</b><span data-zh="跨章综合卷的课堂笔记" data-en="Cross-chapter papers, mixed topics">跨章综合卷的课堂笔记</span><span class="go">→</span></a>` : ""}
+  <div class="ngrid">${cards}</div>
 </div></main>
 <footer><div class="wrap" data-zh="同一份笔记若跨章，归到最早出现的那一章；跨章综合卷单独放综合复习。" data-en="A set that spans several chapters is filed under the earliest one; cross-chapter papers live in Mixed revision.">同一份笔记若跨章，归到最早出现的那一章；跨章综合卷单独放综合复习。</div></footer>
+<script src="../assets/shelf.js?v=1" defer></script>
 ${LANGJS}
 </body></html>`;
 };
@@ -1696,6 +1697,13 @@ for (const c of CHAPTERS) for (const d of chGroups.get(c.no) || []) {
   });
   d.nh = createHash("sha1").update(d.nhtml).digest("hex").slice(0, 8);
 }
+/* 笔记总口径：一律从合订本数据算出，首页入口、书架页、合订本共用，不再各算各的 */
+const notesStats = () => {
+  const bs = [...BOOKS.values()];
+  const chs = new Set(bs.map((x) => x.c.no));
+  const pages = new Set(bs.flatMap((x) => x.list.map((p) => `${p.ch}/${p.file}`)));
+  return { chapters: chs.size, parts: bs.length, pages: pages.size };
+};
 const bookName = (c, g) => g === "mix" ? { zh: "综合复习", en: "Mixed review" } : (() => { const x = c.sections.find((y) => y.no === g) || { zh: g, en: g }; return { zh: plainName(x.zh), en: plainName(x.en) }; })();
 const booksOfCh = (c) => [...c.sections.map((x) => x.no), "mix"].map((g) => BOOKS.get(`${c.no}|${g}`)).filter(Boolean);
 const binderHref = (c, g, pre = "") => `${pre}binder-${c.id}.html${g ? `#s-${g}` : ""}`;
@@ -1769,7 +1777,7 @@ const binderHtml = (c) => {
 <title>CH ${c.no} ${esc(c.en)} · Notes binder · uecmath</title>
 ${FONTLINK}
 <script>try{var z=localStorage.getItem("uecmath-bd-zoom");if(/^(fit|125|150|200)$/.test(z))document.documentElement.dataset.bdz=z}catch(e){}</script>
-${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/binder.css?v=2"></head>
+${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/binder.css?v=3"></head>
 <body data-lang="zh" data-bd-ch="${c.id}">
 ${chHead("笔记", "Handwritten notes", "../", "notes")}
 <main><div class="wrap">
@@ -2234,7 +2242,7 @@ window.addEventListener("DOMContentLoaded",()=>{
     console.log(`base css: assets/${g.file} ${g.bytes} B sha256:${g.hash}`);
   }
   /* 按需取数的两个源文件不进 base 组（那四组有字节冻结），但要确保真的在盘上 */
-  for (const f of ["fold-skel.css", "fold-lazy.js", "binder.css", "binder.js"]) {
+  for (const f of ["fold-skel.css", "fold-lazy.js", "binder.css", "binder.js", "shelf.css", "shelf.js"]) {
     const p = join(ROOT, "assets", f);
     if (!existsSync(p)) throw new Error(`缺少按需取数源文件：assets/${f}`);
     const n = readFileSync(p).length;
