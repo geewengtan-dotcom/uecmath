@@ -215,3 +215,43 @@ node tools/audit.mjs            → C/D/E/F 各项 total 0
 - 真 `width/height` 优于固定比例，762 条页面记录与实际图片尺寸全部一致，与 `loading=lazy` 无副作用。
 
 **已知仍未处理**：卷轴模式手机竖屏转横屏，页码会从 10 掉到 5（开不开锚定一样），可以在 `resize` 时按当前页重新对齐；真机 iOS Safari 仍未实测。
+
+---
+
+## 十四、合并与上线核验（2026-12-24 合并，2026-12-30 复核）
+
+**合并方式**：PR #34 先转正草稿（REST `PATCH draft:false` 不生效，改用 GraphQL `markPullRequestReadyForReview`），再以 `sha=<head>` 保险做 **squash** 合并。
+
+| 项 | 值 |
+|---|---|
+| 分支 HEAD | `c78f7afd`（7 commits / 5 files / +927 −32） |
+| squash commit | `bbe128bb` |
+| 合并前 main | `094d372e` (#33) |
+| 合并后 main | `bbe128bb` |
+| PR 状态 | `closed`（已合并） |
+| CI（合并前 `c78f7afd`） | `build-and-verify` success、`Workers Builds: uecmath` success |
+| 生产部署（`bbe128bb`） | `Workers Builds: uecmath` completed/success |
+| 回滚 | `git revert bbe128bb` 后 push；或临时撤掉 `book.js` 引入（冻结组 CSS 不受影响） |
+
+**生产核验项（2026-12-24 与 2026-12-30 各做一次，结果一致）**
+
+- `https://uecmath.geeweng-tan.workers.dev/chapters/book-13-13.2.html` 引 `book.js?v=6`、`book.css?v=4`，含 `.bk-secs`、`#bkpos aria-live`、`bk-data` 中 19 个页位均带 `iw/ih`。
+- 线上 `assets/book.css`（6,928 B / 313 行）与 `assets/book.js`（15,976 B）与本地工作区**逐行 diff 完全一致**；`overflow-anchor:none`、`@media(max-width:860px)`、`mine` / `placed` 两条判据都在线上文件里。
+- 抽查 6 本 + sitemap 随机 3 本：`book.js?v=6`、`.bk-secs`、`iw/ih` 全部到位。
+- sitemap 仍 1,664 条，`chapters/book-*` 仍 138 本，首页 200。
+
+**核验方法的两个坑（写下来免得再踩）**
+
+第一次检查报了「线上没有 `overflow-anchor:none`」「线上有 `will-change:transform`」，两个都是假警报：前者正则漏了冒号后的空格，后者命中的是 CSS 注释里那句「不给图片加 `will-change: transform`」。结论：判断「线上有没有这段代码」时用逐行 diff 或字节比对，不要用单条正则。
+
+**合并后新增待办：真机 iOS Safari 补测（唯一未覆盖的主要风险）**
+
+打开 `…/chapters/book-13-13.2.html#2025-11-19-p1`（第 15 页深链），三处：
+
+1. 卷轴模式是否直接落在第 15 页，图顶距吸顶栏约 10px。
+2. 继续下滚：阅读条是否贴顶，页码是否从 `15 / 19` 跟随递增。
+3. 切回单页：点图放大 → 平移 → 再点退出，看整页是否跳（应回到原滚动位置）。
+
+出问题按上表回滚，不要在生产上直接打补丁。
+
+**仍未做（与第五节重叠部分已被本节取代）**：转横屏页码 10→5、浮层焦点管理与 `aria-label`、卷轴图键盘可打开、滚动静止后 `replaceState` 更新 hash、`notes.html` 降噪与统计口径、盲页码、暗色扫描图白闪、卡片行高与顶栏换行、`⌘K` 加「笔记」分组。
