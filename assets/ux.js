@@ -215,8 +215,8 @@
       return;
     }
     const items = q
-      ? idxCache.filter((x) => (x.t + " " + x.s).toLowerCase().includes(q)).slice(0, 24)
-      : idxCache.filter((x) => x.k === "ch" || x.k === "p");
+      ? idxCache.filter((x) => { const hay = (x.t + " " + x.s).toLowerCase(); return q.split(/\s+/).every((w) => hay.includes(w)); }).slice(0, 24)
+      : idxCache.filter((x) => x.k === "ch" || x.k === "p" || x.u === "chapters/notes.html");
     curHits = items;
     activeIdx = -1;
     if (!items.length) {

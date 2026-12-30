@@ -645,7 +645,7 @@ document.querySelectorAll("[data-set-lang]").forEach(b=>b.setAttribute("aria-pre
 document.querySelectorAll("[data-zh][data-en]").forEach(el=>{const v=el.dataset[lang];if(v!=null)el.textContent=v;});};
 document.querySelectorAll("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>{setLang(b.dataset.setLang);try{localStorage.setItem("uecmath-lang",b.dataset.setLang);}catch{}}));
 const ql=new URLSearchParams(location.search).get("lang");let saved=null;try{saved=localStorage.getItem("uecmath-lang");}catch{}setLang(ql==="zh"||ql==="en"?ql:(saved==="zh"||saved==="en"?saved:"zh"));
-(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=6";s.defer=true;document.head.appendChild(s);})();
+(()=>{const b=document.querySelector(".brand"),pre=(b&&b.getAttribute("href")||"").replace(/index\\.html$/,"");document.body.dataset.pre=pre;const s=document.createElement("script");s.src=pre+"assets/ux.js?v=7";s.defer=true;document.head.appendChild(s);})();
 </script>`;
 
 /* ---------- 首页 ---------- */
@@ -2407,6 +2407,18 @@ const searchIdx = [
   ...CHAPTERS.map((c) => ({ k: "ch", t: `CH ${String(c.no).padStart(2, "0")} ${c.zh}`, s: `${c.en} · ${(chData.get(c.no) || []).length} 题`, u: `chapters/${c.id}.html` })),
   ...papers.map((p) => ({ k: "p", t: `${p.year} ${p.school}`, s: `${p.schoolEn || ""} · ${p.paper} · ${p.pages}p`, u: `papers/${p.slug}.html` })),
 ];
+/* 笔记合订本：书架一条（默认列表里也显示）、每章一条、每小节一条，放在笔记题之前，搜「笔记」时排在前面 */
+searchIdx.push({ k: "book", t: "笔记书架 · 手写笔记", s: `Notes shelf · ${notesStats().chapters} 章 · ${notesStats().pages} 页`, u: "chapters/notes.html" });
+for (const c of CHAPTERS) {
+  const bs = booksOfCh(c);
+  if (!bs.length) continue;
+  const pg = new Set(bs.flatMap((x) => x.list.map((p) => p.file))).size;
+  searchIdx.push({ k: "book", t: `CH ${String(c.no).padStart(2, "0")} ${c.zh} · 笔记合订本`, s: `${c.en} · Notes binder · ${pg} 页`, u: `chapters/binder-${c.id}.html` });
+  for (const x of bs) {
+    const nm = bookName(c, x.g);
+    searchIdx.push({ k: "book", t: `${x.g === "mix" ? "综合复习" : x.g + " " + nm.zh} · 笔记`, s: `CH ${c.id} · Notes · ${nm.en} · ${x.list.length} 页`, u: `chapters/binder-${c.id}.html#s-${x.g}` });
+  }
+}
 for (const c of CHAPTERS) {
   for (const t of noteTypedOf(c.no)) {
     searchIdx.push({ k: "note", t: `${t.no} · ${t.topicZh || c.zh}`, s: `CH ${c.id} · ${t.date} p.${t.page}`, u: `chapters/practice-${c.id}.html#nq-${t.date}-p${t.page}-${t.no}` });
