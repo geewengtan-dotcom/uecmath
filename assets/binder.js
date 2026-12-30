@@ -64,8 +64,9 @@
   const realign = () => { const t = target(); if (t && !moved) { t.scrollIntoView({ block: "start", behavior: "instant" }); req(); } };
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(realign);
   addEventListener("load", () => setTimeout(realign, 60), { once: true });
-  /* 同一页面内换 hash（粘贴新地址、点旧书签）：浏览器不会为不存在的 id 滚动，这里按读者意图重新定位 */
-  addEventListener("hashchange", () => { moved = false; realign(); }, { passive: true });
+  /* 同一页面内换 hash（粘贴新地址、点旧书签）：浏览器不会为不存在的 id 滚动，这里按读者意图重新定位。
+     不能在这里动 moved：它是"读者已动手、开始记进度"的开关，置回 false 会让地址栏和 uecmath-bd-last 从此不再更新 */
+  addEventListener("hashchange", () => { const t = target(); if (t) { t.scrollIntoView({ block: "start", behavior: "instant" }); req(); } }, { passive: true });
   const line = () => {
     const top = parseFloat(getComputedStyle(root).getPropertyValue("--bd-top")) || 0;
     return top + (($(".bd-tools") || {}).offsetHeight || 46) + 40;
