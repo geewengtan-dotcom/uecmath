@@ -25,7 +25,7 @@
   const narrow = () => !matchMedia("(min-width:1081px)").matches;
 
   const st = { i: null, open: false, left: 44, hPx: 0, part: null, closing: false };
-  let pane = null, split = null, body = null, ratio = null;
+  let pane = null, split = null, body = null, ratio = null, wideTimer = 0;
 
   /* ---------- 组装 ---------- */
   function build() {
@@ -166,21 +166,9 @@
     document.querySelectorAll(".part.qp-hit").forEach((p) => p.classList.remove("qp-hit"));
   }
 
-  function requestClose() {
-    if (!st.open || st.closing) return;
-    st.closing = true;
-    document.body.classList.remove("qp-pulling");
-    document.body.classList.add("qp-closing");
-    if (!narrow()) {
-      // 宽屏：保留三列，让左列推到满宽、右列收到 0，同时容器从 1220 收窄到 760
-      document.body.classList.add("qp-wideclosing");
-      setTimeout(() => {
-        st.closing = false;
-        closeNow();
-      }, 300);
-      return;
-    }
-    // 钉住解答块：留在原位再下滑，避免题目块长满把它顶走
+  /* 收起前把面板钉在原地：脱离文档流、宽高冻结。
+     窄屏是为了不让题目块长满把它顶走；宽屏是为了不让轨道收缩把内容挤着重排。 */
+  function pinPane() {
     const pr = pane.getBoundingClientRect();
     pane.style.position = "absolute";
     pane.style.top = pr.top + window.scrollY + "px";
@@ -188,17 +176,29 @@
     pane.style.width = pr.width + "px";
     pane.style.maxHeight = pr.height + "px";
     pane.style.margin = "0";
+  }
+
+  function requestClose() {
+    if (!st.open || st.closing) return;
+    st.closing = true;
+    document.body.classList.remove("qp-pulling");
+    document.body.classList.add("qp-closing");
+    const wide = !narrow();
+    if (!wide) pinPane();
+    // 宽屏分两段：先让右栏原地淡出（宽度不动，避免文字重排），淡完再收窄容器与左列
+    else wideTimer = setTimeout(() => document.body.classList.add("qp-wideclosing"), 90);
     requestAnimationFrame(() =>
       requestAnimationFrame(() => {
-        pane.style.transform = "translateY(120px)";
+        pane.style.transform = wide ? "translateX(14px)" : "translateY(120px)";
         pane.style.opacity = "0";
       })
     );
     setTimeout(() => {
+      clearTimeout(wideTimer);
       pane.style.cssText = "";
       st.closing = false;
       closeNow();
-    }, 180);
+    }, wide ? 320 : 180);
   }
 
   /* ---------- 抓手拖动 ---------- */
@@ -334,10 +334,26 @@
       build();
       markParts();
       label();
-    } else if (inited) {
-      markParts();
-      // 重渲染后当前卡可能已被替换：收起，避免右栏挂着别的题
-      if (st.open && st.i && !main.querySelector(`.tpqcard[data-i="${st.i}"]`)) closeNow();
+      return;
+    }
+    if (!inited) return;
+    markParts();
+    if (!st.open || !st.i) return;
+    const card = main.querySelector(`.tpqcard[data-i="${st.i}"]`);
+    // 重渲染后当前卡没了：收起，避免右栏挂着别的题
+    if (!card) return closeNow();
+    // 重渲染重写了 #tpmain，窄屏插在卡后的抓手与右栏会被一并移除：原地接回去
+    if (narrow() && pane && !pane.isConnected) {
+      place(card);
+      document.body.classList.add("qp-open", "qp-shown");
+      st.hPx = pane.getBoundingClientRect().height;
+      label();
+      if (st.part) {
+        const p2 = [...card.querySelectorAll(".part")].find(
+          (pp) => ((pp.querySelector(".plabel") || {}).textContent || "").trim() === st.part
+        );
+        if (p2) p2.classList.add("qp-hit");
+      }
     }
   });
   mo.observe(main, { childList: true, subtree: true });

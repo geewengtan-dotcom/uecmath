@@ -15,9 +15,10 @@
   .tpwrap{transition:max-width var(--dur-slow,280ms) var(--ease,cubic-bezier(.2,.7,.2,1))}
   /* 只有宽屏才放宽到 1220（内容 1180）：窄屏必须保住线上 720 的卡宽 */
   body.qp-open .tpwrap{max-width:1220px}
-  /* 宽屏收起：保留三列，把左列推到满宽、右列收到 0，和容器收窄同时进行 */
-  body.qp-wideclosing .tpwrap{max-width:760px}
-  body.qp-wideclosing .tpmain{grid-template-columns:100% 0px 0px}
+  /* 宽屏收起：第一段只让右栏原地淡出（宽度不动，文字不重排），
+     90ms 后再收窄容器与左列，两段加起来 300ms 左右 */
+  body.qp-wideclosing .tpwrap{max-width:760px;transition-duration:200ms}
+  body.qp-wideclosing .tpmain{grid-template-columns:100% 0px 0px;transition-duration:200ms}
   body.qp-open .tpmain{
     display:grid;
     grid-template-columns:var(--qp-left,44%) 14px minmax(0,1fr);
