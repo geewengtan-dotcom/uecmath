@@ -1,7 +1,7 @@
 /* 题目页：只有展开「提示」或「参考解」时才把答案拆到右侧（宽屏）或底部升层（窄屏），
    两块都收起后回到原来的单列样貌。独立文件，不动四组冻结 base css。
    宽屏右栏的 top 由 topical.js 量顶栏后写入 --tps-top。 */
-article.tpqcard.split{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,34%,440px);column-gap:28px;align-items:start}
+article.tpqcard.split{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,35%,360px);column-gap:24px;align-items:start}
 article.tpqcard.split>.tpqhead{grid-column:1/-1}
 article.tpqcard.split>.tpcard{grid-column:1;min-width:0;margin-bottom:0}
 .tpaside{display:none}
@@ -19,9 +19,9 @@ article.tpqcard.split>.tpcard .fold[data-k="hint"],article.tpqcard.split>.tpcard
     border:0;border-top:1px solid var(--line);border-radius:14px 14px 0 0;padding:8px 14px calc(10px + env(safe-area-inset-bottom));
     box-shadow:0 -10px 30px rgba(0,0,0,.22)}
 }
-/* 展开时整张卡向两侧撑开（题干仍是原来的阅读宽度，答案另占一列），不再把题目挤成窄条 */
+/* 展开时整张卡适度向两侧撑开（约 +260px，和页面其余部分保持比例），答案另占一列，不再把题目挤成窄条 */
 @media(min-width:1120px){
-  article.tpqcard.split{--sw:min(1260px,calc(100vw - 56px));width:var(--sw);margin-left:calc((100% - var(--sw)) / 2)}
+  article.tpqcard.split{--sw:min(980px,calc(100vw - 56px));width:var(--sw);margin-left:calc((100% - var(--sw)) / 2)}
   article.tpqcard.split>.tpaside{animation:tpAsideIn .42s .06s cubic-bezier(.2,.75,.2,1) both;border:0;background:transparent;padding:0 4px 8px 0}
 }
 @media(max-width:1119px){

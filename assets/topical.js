@@ -234,7 +234,7 @@
     if (card._morph) card._morph.cancel();
     const an = card._morph = card.animate(
       [{ width: w0 + "px", marginLeft: m0 + "px" }, { width: w1 + "px", marginLeft: m1 + "px" }],
-      { duration: 340, easing: "cubic-bezier(.2,.75,.2,1)" }
+      { duration: 300, easing: "cubic-bezier(.2,.75,.2,1)" }
     );
     an.onfinish = an.oncancel = () => { if (card._morph === an) card._morph = null; };
   }

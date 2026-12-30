@@ -2095,7 +2095,7 @@ const practiceHtml = (c) => {
 <title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
 <script>if(!/[?&]s=/.test(location.search)&&!location.hash)location.replace("${c.id}.html")</script>
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css?v=2"><link rel="stylesheet" href="../assets/qsplit.css?v=2"></head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css?v=2"><link rel="stylesheet" href="../assets/qsplit.css?v=3"></head>
 <body data-lang="zh" data-ch="${c.no}">
 ${header(c.zh, "../", c.en, "chapters")}
 <main>
@@ -2135,7 +2135,7 @@ ${header(c.zh, "../", c.en, "chapters")}
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
 <script id="ch-data" type="application/json">${manifest}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js?v=17"></script>
+<script src="../assets/topical.js?v=18"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
 <script src="../assets/fold-lazy.js?v=1" defer></script>
