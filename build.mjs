@@ -1685,6 +1685,17 @@ const BOOKS = new Map(); // `${章号}|${节}` → { c, g, pages: Map(页key →
   }
   for (const b of BOOKS.values()) b.list = [...b.pages.values()].sort((x, y) => `${x.d}${String(x.n).padStart(3, "0")}`.localeCompare(`${y.d}${String(y.n).padStart(3, "0")}`));
 }
+/* 笔记题卡片里的「笔记 p.N ↗」：直连合订本对应小节的那一页。
+   目标页不在该节、或该章没有这一节的合订本时，退到合订本顶部，绝不指向不存在的锚点。 */
+for (const c of CHAPTERS) for (const d of chGroups.get(c.no) || []) {
+  if (!d.nn) continue;
+  d.nhtml = d.nhtml.replace(/href="book-([^"-]+)-([^"]+)\.html#([^"]+)"/g, (_, id, g, k) => {
+    const bk = BOOKS.get(`${c.no}|${g}`);
+    if (!bk) return `href="binder-${id}.html"`;
+    return bk.pages.has(k) ? `href="binder-${id}.html#s-${g}-${k}"` : `href="binder-${id}.html#s-${g}"`;
+  });
+  d.nh = createHash("sha1").update(d.nhtml).digest("hex").slice(0, 8);
+}
 const bookName = (c, g) => g === "mix" ? { zh: "综合复习", en: "Mixed review" } : (() => { const x = c.sections.find((y) => y.no === g) || { zh: g, en: g }; return { zh: plainName(x.zh), en: plainName(x.en) }; })();
 const booksOfCh = (c) => [...c.sections.map((x) => x.no), "mix"].map((g) => BOOKS.get(`${c.no}|${g}`)).filter(Boolean);
 const binderHref = (c, g, pre = "") => `${pre}binder-${c.id}.html${g ? `#s-${g}` : ""}`;
@@ -1758,7 +1769,7 @@ const binderHtml = (c) => {
 <title>CH ${c.no} ${esc(c.en)} · Notes binder · uecmath</title>
 ${FONTLINK}
 <script>try{var z=localStorage.getItem("uecmath-bd-zoom");if(/^(fit|125|150|200)$/.test(z))document.documentElement.dataset.bdz=z}catch(e){}</script>
-${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/binder.css?v=1"></head>
+${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/binder.css?v=2"></head>
 <body data-lang="zh" data-bd-ch="${c.id}">
 ${chHead("笔记", "Handwritten notes", "../", "notes")}
 <main><div class="wrap">
@@ -1785,7 +1796,7 @@ ${secs}
 <button type="button" class="bd-fab" id="bdfab" aria-controls="bdnav" aria-expanded="false"><span data-zh="目录" data-en="Index">目录</span> <b id="bdfabg"></b></button>
 <div class="bd-veil" id="bdveil" hidden></div>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
-<script src="../assets/binder.js?v=1" defer></script>
+<script src="../assets/binder.js?v=2" defer></script>
 ${LANGJS}
 </body></html>`;
 };

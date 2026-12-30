@@ -21,12 +21,13 @@ body[data-bd-ch] .wrap{max-width:1360px}
 .bd-scroll{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain}
 .bd-col{width:calc(var(--bd-f) * min(100%, 980px))}
 .bd-tools{position:sticky;top:var(--bd-top);z-index:5;display:flex;align-items:center;gap:12px;min-height:var(--bd-tools-h);padding:6px 12px;margin-bottom:12px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
-.bd-here{font:600 12.5px var(--mono);font-variant-numeric:tabular-nums}
-.bd-zs{margin-left:auto;display:flex;align-items:center;gap:6px}
+.bd-here{font:600 12.5px var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+.bd-zs{margin-left:auto;display:flex;align-items:center;gap:6px;flex-shrink:0}
 .bd-zl{font-size:12px;color:var(--muted);margin-right:2px}
 .bd-zs button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:4px 10px;font:500 12px var(--mono);cursor:pointer}
 .bd-zs button[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .bd-sec{margin:0 0 34px}
+.bd-sec{scroll-margin-top:calc(var(--bd-top) + var(--bd-tools-h) + 12px)}
 .bd-sh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--ink);scroll-margin-top:calc(var(--bd-top) + var(--bd-tools-h) + 12px)}
 .bd-sh h2{margin:0;font-size:20px;display:flex;gap:10px;align-items:baseline}
 .bd-sh h2 b{font:600 15px var(--mono);color:var(--muted)}
@@ -57,7 +58,7 @@ body[data-bd-ch] .wrap{max-width:1360px}
 /* 全屏查看：可拖动平移、滚轮/双指缩放、双击放大 */
 .bd-lb{position:fixed;inset:0;z-index:100;background:rgba(10,10,12,.92);display:none;overflow:hidden;touch-action:none;overscroll-behavior:contain}
 .bd-lb.on{display:block}
-.bd-lb img{position:absolute;left:50%;top:50%;max-width:94vw;max-height:86vh;background:#fff;transform-origin:center;user-select:none;-webkit-user-drag:none;cursor:grab;will-change:transform}
+.bd-lb img{position:absolute;left:50%;top:50%;max-width:94vw;max-height:86vh;background:#fff;transform-origin:center;user-select:none;-webkit-user-drag:none;cursor:grab}
 .bd-lb.drag img{cursor:grabbing}
 .bd-lb-bar{position:absolute;left:0;right:0;bottom:0;display:flex;gap:8px;align-items:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(0,0,0,.55);color:#eee;font:500 12.5px var(--mono)}
 .bd-lb-cap{margin-right:auto;font-variant-numeric:tabular-nums}

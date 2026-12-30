@@ -137,7 +137,7 @@
     lbImg.src = btn.dataset.h;
     lbImg.alt = $("img", btn).alt;
     const sec = f.closest(".bd-sec");
-    lbCap.textContent = `${sec.dataset.g === "mix" ? "综合" : sec.dataset.g} · ${$(".bd-cap", f).textContent} · ${li + 1} / ${figs.length}`;
+    lbCap.textContent = `${sec.dataset.g === "mix" ? "综合" : sec.dataset.g} · ${$(".bd-cap", f).textContent} · ${$(".bd-ix", f).textContent}`;
     reset();
   };
   const build = () => {
@@ -162,7 +162,7 @@
     lb.addEventListener("pointerdown", (e) => {
       if (e.target.closest(".bd-lb-bar")) return;
       lb.setPointerCapture(e.pointerId);
-      ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t: Date.now() });
+      ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t: Date.now(), onImg: e.target === lbImg });
       if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: S.s }; }
       lb.classList.add("drag");
     });
@@ -182,7 +182,7 @@
       if (!ptrs.size) lb.classList.remove("drag");
       /* 几乎没动的轻点：放大时是双击切换，没放大时点空白处关闭 */
       if (Math.hypot(e.clientX - p.x0, e.clientY - p.y0) < 6 && Date.now() - p.t < 350) {
-        const onImg = e.target === lbImg;
+        const onImg = p.onImg; /* setPointerCapture 会把 pointerup 的 target 改成 lb，判据要在按下时记 */
         const now = Date.now();
         if (onImg && now - (lb._tap || 0) < 320) { lb._tap = 0; if (S.s > 1) reset(); else zoomAt(2.5, e.clientX, e.clientY); }
         else { lb._tap = now; if (!onImg && S.s === 1) close(); }
@@ -225,6 +225,13 @@
       }
       return;
     }
-    if (e.key === "Escape" && nav.classList.contains("open")) setNav(false);
+    if (nav.classList.contains("open")) {
+      if (e.key === "Escape") { setNav(false); return; }
+      if (e.key === "Tab") {
+        const ls = $$("a", nav); const f = ls.indexOf(document.activeElement);
+        e.preventDefault();
+        ls[(f < 0 ? 0 : f + (e.shiftKey ? ls.length - 1 : 1)) % ls.length].focus();
+      }
+    }
   });
 })();
