@@ -1777,7 +1777,7 @@ const binderHtml = (c) => {
 <title>CH ${c.no} ${esc(c.en)} · Notes binder · uecmath</title>
 ${FONTLINK}
 <script>try{var z=localStorage.getItem("uecmath-bd-zoom");if(/^(fit|125|150|200)$/.test(z))document.documentElement.dataset.bdz=z}catch(e){}</script>
-${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/binder.css?v=3"></head>
+${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/binder.css?v=4"></head>
 <body data-lang="zh" data-bd-ch="${c.id}">
 ${chHead("笔记", "Handwritten notes", "../", "notes")}
 <main><div class="wrap">
@@ -1804,7 +1804,7 @@ ${secs}
 <button type="button" class="bd-fab" id="bdfab" aria-controls="bdnav" aria-expanded="false"><span data-zh="目录" data-en="Index">目录</span> <b id="bdfabg"></b></button>
 <div class="bd-veil" id="bdveil" hidden></div>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
-<script src="../assets/binder.js?v=2" defer></script>
+<script src="../assets/binder.js?v=3" defer></script>
 ${LANGJS}
 </body></html>`;
 };

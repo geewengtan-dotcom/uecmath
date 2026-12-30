@@ -58,9 +58,20 @@ body[data-bd-ch] .wrap{max-width:1360px}
 /* 全屏查看：可拖动平移、滚轮/双指缩放、双击放大 */
 .bd-lb{position:fixed;inset:0;z-index:100;background:rgba(10,10,12,.92);display:none;overflow:hidden;touch-action:none;overscroll-behavior:contain}
 .bd-lb.on{display:block}
-.bd-lb img{position:absolute;left:50%;top:50%;max-width:94vw;max-height:86vh;background:#fff;transform-origin:center;user-select:none;-webkit-user-drag:none;cursor:grab}
+.bd-lb img{position:absolute;left:50%;top:50%;max-width:94vw;max-height:86vh;max-height:86svh;background:#fff;transform-origin:center;user-select:none;-webkit-user-drag:none;cursor:grab}
 .bd-lb.drag img{cursor:grabbing}
 .bd-lb-bar{position:absolute;left:0;right:0;bottom:0;display:flex;gap:8px;align-items:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(0,0,0,.55);color:#eee;font:500 12.5px var(--mono)}
 .bd-lb-cap{margin-right:auto;font-variant-numeric:tabular-nums}
 .bd-lb-bar button{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:6px;min-width:34px;padding:6px 10px;font:600 13px var(--sans);cursor:pointer}
 .bd-lb-bar button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+/* 窄屏工具条：375 收紧间距让页码单行放下；320 换行，页码独占一行（高度由 binder.js measure() 读实际值） */
+@media(max-width:430px){
+  .bd-tools{gap:6px;padding:6px 8px}
+  .bd-zs{gap:4px}
+  .bd-zs button{padding:4px 7px}
+}
+@media(max-width:360px){
+  .bd-tools{flex-wrap:wrap;row-gap:4px;padding:4px 8px}
+  .bd-here{flex:1 1 100%;text-align:left}
+  .bd-zs{width:100%;margin-left:0;justify-content:flex-start}
+}
