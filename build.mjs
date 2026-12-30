@@ -2135,7 +2135,7 @@ ${header(c.zh, "../", c.en, "chapters")}
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
 <script id="ch-data" type="application/json">${manifest}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js?v=16"></script>
+<script src="../assets/topical.js?v=17"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
 <script src="../assets/fold-lazy.js?v=1" defer></script>

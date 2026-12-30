@@ -209,14 +209,17 @@
   /* 窄屏的升层是固定定位，同时开两张卡会叠成一团、还分不清属于哪一题：
      开这一张的提示/参考解时，把其他卡已经展开的折叠块收回原位，只留一层 */
   const NARROW = matchMedia("(max-width:1119px)");
+  /* 收回某一张卡上已展开的提示/参考解，并让它回到原位 */
+  function collapseCard(c) {
+    const open = ["hint", "sol"].map((k) => c.querySelector(`.fold[data-k="${k}"][open]`)).filter(Boolean);
+    if (!open.length) return;
+    open.forEach((d) => { d.open = false; });
+    syncSplit(c);
+  }
   function closeOthers(card) {
     if (!NARROW.matches) return;
     document.querySelectorAll("article.tpqcard").forEach((c) => {
-      if (c === card) return;
-      const other = ["hint", "sol"].map((k) => c.querySelector(`.fold[data-k="${k}"][open]`)).filter(Boolean);
-      if (!other.length) return;
-      other.forEach((d) => { d.open = false; });
-      syncSplit(c);
+      if (c !== card) collapseCard(c);
     });
   }
   function syncSplit(card) {
@@ -246,13 +249,13 @@
     }
   }
   syncTop();
-  /* 宽屏缩到窄屏时，已经开着的两张卡也会同时变升层：只留最靠上那一层 */
+  /* 宽屏缩到窄屏时，已经开着的两张卡也会同时变升层：只留最靠上那一张，其余收回原位 */
   function dedupeNarrow() {
     if (!NARROW.matches) return;
     const cards = [...document.querySelectorAll("article.tpqcard.split")];
     if (cards.length < 2) return;
     cards.sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
-    cards.slice(1).forEach((c) => closeOthers(c));
+    cards.slice(1).forEach((c) => collapseCard(c));
   }
   addEventListener("resize", () => { syncTop(); dedupeNarrow(); }, { passive: true });
 
