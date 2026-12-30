@@ -2095,7 +2095,7 @@ const practiceHtml = (c) => {
 <title>CH ${c.no} ${esc(c.en)} · Topical · uecmath</title>
 <script>if(!/[?&]s=/.test(location.search)&&!location.hash)location.replace("${c.id}.html")</script>
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css?v=2"><link rel="stylesheet" href="../assets/qsplit.css?v=1"></head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PRACTICE.link("../")}<link rel="stylesheet" href="../assets/fold-skel.css?v=2"></head>
 <body data-lang="zh" data-ch="${c.no}">
 ${header(c.zh, "../", c.en, "chapters")}
 <main>
@@ -2135,7 +2135,7 @@ ${header(c.zh, "../", c.en, "chapters")}
 <script id="ch-meta" type="application/json">${JSON.stringify(meta).replace(/</g, "\\u003c")}</script>
 <script id="ch-data" type="application/json">${manifest}</script>
 <script src="../assets/katex/katex.min.js"></script>
-<script src="../assets/topical.js?v=17"></script>
+<script src="../assets/topical.js?v=14"></script>
 <div class="nlb" id="nlb"><img alt=""><div class="nbar"><span class="ncap"></span><button class="nzout">−</button><button class="nzin">＋</button><button class="nclose">Esc</button></div></div>
 <script src="../assets/notes.js?v=12" defer></script>
 <script src="../assets/fold-lazy.js?v=1" defer></script>
@@ -2242,7 +2242,7 @@ window.addEventListener("DOMContentLoaded",()=>{
     console.log(`base css: assets/${g.file} ${g.bytes} B sha256:${g.hash}`);
   }
   /* 按需取数的两个源文件不进 base 组（那四组有字节冻结），但要确保真的在盘上 */
-  for (const f of ["fold-skel.css", "fold-lazy.js", "binder.css", "binder.js", "shelf.css", "shelf.js", "qsplit.css"]) {
+  for (const f of ["fold-skel.css", "fold-lazy.js", "binder.css", "binder.js", "shelf.css", "shelf.js"]) {
     const p = join(ROOT, "assets", f);
     if (!existsSync(p)) throw new Error(`缺少按需取数源文件：assets/${f}`);
     const n = readFileSync(p).length;
