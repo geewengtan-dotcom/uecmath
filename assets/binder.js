@@ -38,10 +38,35 @@
   let curSec = null, curFig = null, ticking = false, saveT = 0, moved = false;
   /* 读者自己动手之前不改地址栏、不存进度：深链刚落地时版面还在稳定，别把目标页覆盖掉 */
   ["wheel", "touchstart", "keydown", "pointerdown"].forEach((t) => addEventListener(t, () => { moved = true; }, { passive: true, once: true }));
-  const target = () => { try { return location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null; } catch { return null; } };
+  const target = () => {
+    try {
+      if (location.hash.length < 2) return null;
+      const id = decodeURIComponent(location.hash.slice(1));
+      const hit = document.getElementById(id);
+      if (hit) return hit;
+      const keep = (el) => { if (el && el.id) { try { history.replaceState(null, "", "#" + el.id); } catch {} } return el; };
+      /* 过期书签 a：旧跳转页把 #p<n> 改写成 s-<小节>-p<n>，合订本里的页图 id 带日期（s-<小节>-<日期>-p<n>），
+         所以按「该小节第 n 张页图」的序位落点，n 越界就退到小节开头 */
+      const m = /^s-(.+)-p(\d+)$/.exec(id);
+      if (m) {
+        const sec = document.getElementById("s-" + m[1]);
+        if (sec) { const pgs = $$(".bd-pg", sec); return keep(pgs[Number(m[2]) - 1] || sec); }
+      }
+      /* 过期书签 b：其余形如 s-<小节>-… 的旧 id，逐段去掉尾部退到还存在的上一级 */
+      const parts = id.split("-");
+      for (let n = parts.length - 1; n >= 2; n--) {
+        const cand = document.getElementById(parts.slice(0, n).join("-"));
+        if (cand) return keep(cand);
+      }
+      return null;
+    } catch { return null; }
+  };
   const realign = () => { const t = target(); if (t && !moved) { t.scrollIntoView({ block: "start", behavior: "instant" }); req(); } };
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(realign);
   addEventListener("load", () => setTimeout(realign, 60), { once: true });
+  /* 同一页面内换 hash（粘贴新地址、点旧书签）：浏览器不会为不存在的 id 滚动，这里按读者意图重新定位。
+     不能在这里动 moved：它是"读者已动手、开始记进度"的开关，置回 false 会让地址栏和 uecmath-bd-last 从此不再更新 */
+  addEventListener("hashchange", () => { const t = target(); if (t) { t.scrollIntoView({ block: "start", behavior: "instant" }); req(); } }, { passive: true });
   const line = () => {
     const top = parseFloat(getComputedStyle(root).getPropertyValue("--bd-top")) || 0;
     return top + (($(".bd-tools") || {}).offsetHeight || 46) + 40;
