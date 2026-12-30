@@ -206,6 +206,19 @@
     const sticky = tb && getComputedStyle(tb).position === "sticky";
     document.documentElement.style.setProperty("--tps-top", ((sticky ? Math.round(tb.getBoundingClientRect().height) : 0) + 14) + "px");
   }
+  /* 窄屏的升层是固定定位，同时开两张卡会叠成一团、还分不清属于哪一题：
+     开这一张的提示/参考解时，把其他卡已经展开的折叠块收回原位，只留一层 */
+  const NARROW = matchMedia("(max-width:1119px)");
+  function closeOthers(card) {
+    if (!NARROW.matches) return;
+    document.querySelectorAll("article.tpqcard").forEach((c) => {
+      if (c === card) return;
+      const other = ["hint", "sol"].map((k) => c.querySelector(`.fold[data-k="${k}"][open]`)).filter(Boolean);
+      if (!other.length) return;
+      other.forEach((d) => { d.open = false; });
+      syncSplit(c);
+    });
+  }
   function syncSplit(card) {
     const box = card.querySelector(".tpcard");
     if (!box) return;
@@ -215,6 +228,7 @@
     let aside = card.querySelector(":scope > .tpaside");
     const open = folds.some((d) => d.open);
     if (open) {
+      closeOthers(card);
       if (!aside) { aside = document.createElement("aside"); aside.className = "tpaside"; card.appendChild(aside); }
       folds.forEach((d) => {
         if (!d._home) { d._home = document.createComment("fold-home"); d.before(d._home); }
@@ -232,7 +246,15 @@
     }
   }
   syncTop();
-  addEventListener("resize", syncTop, { passive: true });
+  /* 宽屏缩到窄屏时，已经开着的两张卡也会同时变升层：只留最靠上那一层 */
+  function dedupeNarrow() {
+    if (!NARROW.matches) return;
+    const cards = [...document.querySelectorAll("article.tpqcard.split")];
+    if (cards.length < 2) return;
+    cards.sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+    cards.slice(1).forEach((c) => closeOthers(c));
+  }
+  addEventListener("resize", () => { syncTop(); dedupeNarrow(); }, { passive: true });
 
   function renderMain() {
     const main = document.getElementById("tpmain");
