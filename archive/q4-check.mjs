@@ -27,10 +27,10 @@ ok(reg.items.every((r) => onDisk.has(`${r.id}.html`)), "注册表每一条都有
 console.log("\n[2] sitemap.xml");
 const sm = rd("sitemap.xml");
 const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace("https://uecmath.geeweng-tan.workers.dev", ""));
-const htmlIn = (d) => readdirSync(`${ROOT}/${d}`).filter((f) => f.endsWith(".html") && !f.startsWith("_")).length;
+const htmlIn = (d) => readdirSync(`${ROOT}/${d}`).filter((f) => f.endsWith(".html") && !f.startsWith("_") && !/^book-/.test(f)).length;
 const rootPages = ["index", "about", "drill", "mistakes"].filter((f) => existsSync(`${ROOT}/${f}.html`)).length;
 const wantPages = htmlIn("q") + htmlIn("chapters") + htmlIn("papers") + rootPages;
-ok(locs.length === wantPages, `url 数 = ${locs.length}（磁盘页面 ${wantPages}）`);
+ok(locs.length === wantPages, `url 数 = ${locs.length}（磁盘页面 ${wantPages}，不含旧笔记本跳转页）`);
 const smQ = new Set(locs.filter((u) => u.startsWith("/q/")).map((u) => u.slice(1)));
 ok(smQ.size === 1401, `q/ 条目 = ${smQ.size}`);
 ok([...smQ].every((u) => onDisk.has(u.replace("q/", ""))), "sitemap 的 q/ 条目全部有文件");
@@ -85,18 +85,30 @@ ok(pickRows >= CH.length, `选节页小节行 = ${pickRows}`);
 ok(sumBad === 0, `选节页/练习页清单题数不一致的章 = ${sumBad}（含：清单 keys 数 = 考题数）`);
 ok(fileBad === 0, `缺失或题数不符的按节数据文件 = ${fileBad}`);
 ok(examTotal > 1200 && noteTotal > 1200, `考题 ${examTotal} / 笔记题 ${noteTotal}`);
-let books = 0, bookBad = 0;
+let books = 0, bookBad = 0, binders = 0, binderBad = 0;
 const seenImg = new Set();
+for (const f of readdirSync(`${ROOT}/chapters`).filter((x) => /^binder-.*\.html$/.test(x))) {
+  binders++;
+  const id = f.match(/^binder-(.+)\.html$/)[1];
+  const c = CH.find((x) => x.id === id);
+  const h = rd(`chapters/${f}`);
+  const secIds = [...h.matchAll(/<section class="bd-sec" id="s-([^"]+)"/g)].map((m) => m[1]);
+  const figs = [...h.matchAll(/<img src="\.\.\/(notes\/[^"]+)"/g)].map((m) => m[1]);
+  const navs = [...h.matchAll(/<a href="#s-([^"]+)" data-g=/g)].map((m) => m[1]);
+  if (!c || !secIds.length || !figs.length || secIds.join() !== navs.join() || !secIds.every((g) => g === "mix" || c.sections.some((x) => x.no === g))) binderBad++;
+  figs.forEach((p) => seenImg.add(p.replace("notes/", "")));
+}
+ok(binders > 0 && binderBad === 0, `合订本 ${binders} 份，章/节/侧栏对不上或为空 = ${binderBad}`);
+/* 旧链接跳转页：每个都要指向存在的合订本和小节锚点 */
 for (const f of readdirSync(`${ROOT}/chapters`).filter((x) => /^book-.*\.html$/.test(x))) {
   books++;
   const m = f.match(/^book-(\d+)-(.+)\.html$/);
-  const c = CH.find((x) => x.id === m[1]);
   const h = rd(`chapters/${f}`);
-  const data = JSON.parse(h.match(/id="bk-data" type="application\/json">(.*?)<\/script>/s)[1]);
-  if (!c || !(m[2] === "mix" || c.sections.some((x) => x.no === m[2])) || !data.length) bookBad++;
-  data.forEach((p) => seenImg.add(p.s.replace("../notes/", "")));
+  const to = h.match(/<noscript><meta http-equiv="refresh" content="0;url=(binder-[^#"]+\.html)#s-([^"]+)"/);
+  const tgt = to && existsSync(`${ROOT}/chapters/${to[1]}`) ? rd(`chapters/${to[1]}`) : "";
+  if (!to || !tgt.includes(`<section class="bd-sec" id="s-${to[2]}"`) || to[2] !== m[2]) bookBad++;
 }
-ok(books > 0 && bookBad === 0, `笔记本 ${books} 本，章/节对不上或为空 = ${bookBad}`);
+ok(books > 0 && bookBad === 0, `旧笔记本跳转页 ${books} 个，目标合订本/小节不存在 = ${bookBad}`);
 const NT = JSON.parse(rd("data/notes.json"));
 const allImg = new Set(Object.entries(NT).flatMap(([k, v]) => v.flatMap((f) => f.pages.map((p) => `ch${String(k).padStart(2, "0")}/${p}`))));
 const lost = [...allImg].filter((x) => !seenImg.has(x));

@@ -1685,91 +1685,118 @@ const BOOKS = new Map(); // `${章号}|${节}` → { c, g, pages: Map(页key →
   }
   for (const b of BOOKS.values()) b.list = [...b.pages.values()].sort((x, y) => `${x.d}${String(x.n).padStart(3, "0")}`.localeCompare(`${y.d}${String(y.n).padStart(3, "0")}`));
 }
+/* 笔记题卡片里的「笔记 p.N ↗」：直连合订本对应小节的那一页。
+   目标页不在该节、或该章没有这一节的合订本时，退到合订本顶部，绝不指向不存在的锚点。 */
+for (const c of CHAPTERS) for (const d of chGroups.get(c.no) || []) {
+  if (!d.nn) continue;
+  d.nhtml = d.nhtml.replace(/href="book-([^"-]+)-([^"]+)\.html#([^"]+)"/g, (_, id, g, k) => {
+    const bk = BOOKS.get(`${c.no}|${g}`);
+    if (!bk) return `href="binder-${id}.html"`;
+    return bk.pages.has(k) ? `href="binder-${id}.html#s-${g}-${k}"` : `href="binder-${id}.html#s-${g}"`;
+  });
+  d.nh = createHash("sha1").update(d.nhtml).digest("hex").slice(0, 8);
+}
 const bookName = (c, g) => g === "mix" ? { zh: "综合复习", en: "Mixed review" } : (() => { const x = c.sections.find((y) => y.no === g) || { zh: g, en: g }; return { zh: plainName(x.zh), en: plainName(x.en) }; })();
 const booksOfCh = (c) => [...c.sections.map((x) => x.no), "mix"].map((g) => BOOKS.get(`${c.no}|${g}`)).filter(Boolean);
+const binderHref = (c, g, pre = "") => `${pre}binder-${c.id}.html${g ? `#s-${g}` : ""}`;
 const bookCardHtml = (b, pre = "") => {
   const nm = bookName(b.c, b.g);
-  return `<a class="book" href="${pre}book-${b.c.id}-${b.g}.html"><b class="bno">${b.g === "mix" ? '<span data-lang="zh">综</span><span data-lang="en">Mix</span>' : b.g}</b><span class="bnm"><span data-lang="zh">${esc(nm.zh)}</span><span data-lang="en">${esc(nm.en)}</span></span><span class="bpg">${b.list.length} <span data-zh="页" data-en="pp">页</span></span></a>`;
+  return `<a class="book" href="${binderHref(b.c, b.g, pre)}"><b class="bno">${b.g === "mix" ? '<span data-lang="zh">综</span><span data-lang="en">Mix</span>' : b.g}</b><span class="bnm"><span data-lang="zh">${esc(nm.zh)}</span><span data-lang="en">${esc(nm.en)}</span></span><span class="bpg">${b.list.length} <span data-zh="页" data-en="pp">页</span></span></a>`;
 };
-const bookHtml = (b) => {
-  const { c, g } = b;
-  const nm = bookName(c, g);
-  const grp = (chGroups.get(c.no) || []).find((x) => x.g === g);
-  const pts = grp && grp.pts || [];
-  const data = JSON.stringify(b.list.map((p) => {
-    const s = `../notes/ch${String(p.ch).padStart(2, "0")}/${p.file}`;
-    const dim = webpSize(`notes/ch${String(p.ch).padStart(2, "0")}/${p.file}`);
-    return {
-      d: p.d, n: p.n,
-      s,
-      h: `../notes2x/ch${String(p.ch).padStart(2, "0")}/${p.file}`,
-      iw: dim ? dim.w : 0, ih: dim ? dim.h : 0, /* 卷轴模式占位用真尺寸，缺失则 0（不写属性） */
-      q: p.qs.map((t) => ({ t: t.no, u: `practice-${CHAPTERS.find((x) => x.no === p.ch).id}.html#nq-${t.date}-p${t.page}-${t.no}` })),
-    };
-  })).replace(/</g, "\\u003c");
-  const sets = [...new Set(b.list.map((p) => p.d))];
-  const toc = sets.map((d) => {
-    const ps = b.list.filter((p) => p.d === d);
-    const tz = ps[0].topicZh, te = ps[0].topicEn;
-    return `<div class="bkset"><div class="bkd"><b>${esc(d)}</b>${tz ? `<span data-zh="${esc(tz)}" data-en="${esc(te || tz)}">${esc(tz)}</span>` : ""}</div><div class="bkpp">${ps.map((p) => `<button type="button" class="bkt" data-i="${b.list.indexOf(p)}">p${p.n}</button>`).join("")}</div></div>`;
-  }).join("");
-  const hasPractice = (chGroups.get(c.no) || []).some((x) => x.g === g && (x.items.length || x.nn));
-  /* 数据直接来自 booksOfCh(c)（与章节页同源），无笔记小节自动跳过 */
-  const siblings = booksOfCh(c);
-  const sibIdx = siblings.findIndex((x) => x.g === g);
-  const prevBook = sibIdx > 0 ? siblings[sibIdx - 1] : null;
-  const nextBook = sibIdx >= 0 && sibIdx < siblings.length - 1 ? siblings[sibIdx + 1] : null;
-  const secLabel = (x) => {
-    const xnm = bookName(x.c, x.g);
-    const noZh = x.g === "mix" ? "综" : x.g;
-    const noEn = x.g === "mix" ? "Mix" : x.g;
-    return {
-      zh: x.g === "mix" ? "综合复习" : `${noZh} ${xnm.zh}`,
-      en: x.g === "mix" ? "Mixed review" : `${noEn} ${xnm.en}`,
-      shortZh: x.g === "mix" ? "综合复习" : x.g,
-      shortEn: x.g === "mix" ? "Mixed review" : x.g,
-      noZh, noEn,
-    };
-  };
-  const secStrip = siblings.length > 1 ? `<nav class="bk-secs" aria-label="同章小节" data-aria-zh="同章小节" data-aria-en="Chapter sections">${siblings.map((x) => {
-    const lb = secLabel(x);
-    const on = x.g === g;
-    return `<a class="bk-sec${on ? " on" : ""}" href="book-${x.c.id}-${x.g}.html"${on ? ' aria-current="page"' : ""}><b><span data-lang="zh">${esc(lb.noZh)}</span><span data-lang="en">${esc(lb.noEn)}</span></b><i>${x.list.length} <span data-zh="页" data-en="pp">页</span></i></a>`;
-  }).join("")}</nav>` : "";
-  const secNav = (prevBook || nextBook) ? `<nav class="bk-snav" aria-label="小节翻页" data-aria-zh="小节翻页" data-aria-en="Section navigation">${prevBook ? (() => {
-    const lb = secLabel(prevBook);
-    return `<a class="bk-snav-btn prev" id="bkPrevSec" href="book-${prevBook.c.id}-${prevBook.g}.html"><span data-lang="zh">← 上一节：${esc(lb.shortZh)}</span><span data-lang="en">← Prev: ${esc(lb.shortEn)}</span></a>`;
-  })() : ""}${nextBook ? (() => {
-    const lb = secLabel(nextBook);
-    return `<a class="bk-snav-btn next" id="bkNextSec" href="book-${nextBook.c.id}-${nextBook.g}.html"><span data-lang="zh">下一节：${esc(lb.shortZh)} →</span><span data-lang="en">Next: ${esc(lb.shortEn)} →</span></a>`;
-  })() : ""}</nav>` : "";
+/* 旧的 book-<章>-<节>.html：只留一个跳转页，旧链接（含 #日期-pN 深链）带着锚点进合订本 */
+const bookStubHtml = (b) => {
+  const to = `binder-${b.c.id}.html`;
+  const nm = bookName(b.c, b.g);
   return `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${g === "mix" ? "" : g + " "}${esc(nm.en)} · Notes · uecmath</title>
+<title>${g0(b.g)}${esc(nm.en)} · Notes · uecmath</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="${SITE}/chapters/${to}">
+<noscript><meta http-equiv="refresh" content="0;url=${to}#s-${b.g}"></noscript>
+<script>(function(){var h=location.hash.slice(1);location.replace("${to}#s-${b.g}"+(h&&h.indexOf("s-")!==0?"-"+h:""))})()</script></head>
+<body><p style="font:15px sans-serif;padding:24px"><a href="${to}#s-${b.g}">→ 笔记合订本 · Notes binder</a></p></body></html>`;
+};
+const g0 = (g) => (g === "mix" ? "" : g + " ");
+/* 一章一份合订本：每个小节自成一段，页连续往下排；同一页涉及多个小节时各出现一次并标注 */
+const binderHtml = (c) => {
+  const books = booksOfCh(c);
+  const where = new Map(); /* 页键 → 出现的小节 */
+  for (const b of books) for (const p of b.list) {
+    const k = `${p.d}-p${p.n}`;
+    if (!where.has(k)) where.set(k, []);
+    where.get(k).push(b.g);
+  }
+  const uniq = where.size;
+  const total = books.reduce((s, b) => s + b.list.length, 0);
+  const pre = `../notes/ch${String(c.no).padStart(2, "0")}/`;
+  const secLb = (b) => {
+    const nm = bookName(c, b.g);
+    return { no: b.g === "mix" ? ["综", "Mix"] : [b.g, b.g], zh: nm.zh, en: nm.en };
+  };
+  const nav = books.map((b) => {
+    const lb = secLb(b);
+    return `<a href="#s-${b.g}" data-g="${b.g}"><b><span data-lang="zh">${lb.no[0]}</span><span data-lang="en">${lb.no[1]}</span></b><span class="bd-nm"><span data-lang="zh">${esc(lb.zh)}</span><span data-lang="en">${esc(lb.en)}</span></span><i>${b.list.length}</i></a>`;
+  }).join("");
+  let idx = 0;
+  const secs = books.map((b) => {
+    const lb = secLb(b);
+    const grp = (chGroups.get(c.no) || []).find((x) => x.g === b.g);
+    const pts = (grp && grp.pts) || [];
+    const hasPractice = grp && (grp.items.length || grp.nn);
+    let lastD = null;
+    const figs = b.list.map((p, i) => {
+      const k = `${p.d}-p${p.n}`;
+      const rel = `notes/ch${String(p.ch).padStart(2, "0")}/${p.file}`;
+      const dim = webpSize(rel);
+      const also = where.get(k).filter((x) => x !== b.g);
+      const qs = p.qs.map((t) => `<a href="practice-${c.id}.html#nq-${t.date}-p${t.page}-${t.no}">→ ${esc(String(t.no))}</a>`).join("");
+      let head = "";
+      if (p.d !== lastD) {
+        lastD = p.d;
+        const tz = p.topicZh, te = p.topicEn;
+        head = `<div class="bd-set"><b>${esc(p.d)}</b>${tz ? `<span data-zh="${esc(tz)}" data-en="${esc(te || tz)}">${esc(tz)}</span>` : ""}</div>`;
+      }
+      idx++;
+      return `${head}<figure class="bd-pg" id="s-${b.g}-${k}" data-k="${k}"><button type="button" class="bd-open" data-h="../notes2x/ch${String(p.ch).padStart(2, "0")}/${p.file}" aria-label="${esc(k)}"><img src="../${rel}" alt="${esc(p.d)} p${p.n}" loading="lazy" decoding="async"${dim ? ` width="${dim.w}" height="${dim.h}"` : ""}></button><figcaption><span class="bd-cap">${esc(p.d)} · p.${p.n}</span><span class="bd-ix">${i + 1} / ${b.list.length}</span>${also.length ? `<span class="bd-also"><span data-zh="也见于" data-en="Also in">也见于</span> ${also.map((x) => (x === "mix" ? "综合" : x)).join(" · ")}</span>` : ""}${qs ? `<span class="bd-q">${qs}</span>` : ""}</figcaption></figure>`;
+    }).join("");
+    return `<section class="bd-sec" id="s-${b.g}" data-g="${b.g}">
+  <header class="bd-sh"><h2><b>${b.g === "mix" ? "" : b.g}</b><span data-lang="zh">${esc(lb.zh)}</span><span data-lang="en">${esc(lb.en)}</span></h2><i>${b.list.length} <span data-zh="页" data-en="pp">页</span></i>${hasPractice ? `<a class="bd-prac" href="practice-${c.id}.html?s=${b.g}" data-zh="练习本节题 →" data-en="Practise →">练习本节题 →</a>` : ""}</header>
+  ${b.g === "mix" && pts.length ? `<div class="bkpts"><span data-zh="主要知识点" data-en="Main topics">主要知识点</span>${pts.map((x) => `<i><span data-lang="zh">${esc(x.zh)}</span><span data-lang="en">${esc(x.en)}</span></i>`).join("")}</div>` : ""}
+  ${figs}
+</section>`;
+  }).join("\n");
+  return `<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CH ${c.no} ${esc(c.en)} · Notes binder · uecmath</title>
 ${FONTLINK}
-${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/book.css?v=4"></head>
-<body data-lang="zh">
+<script>try{var z=localStorage.getItem("uecmath-bd-zoom");if(/^(fit|125|150|200)$/.test(z))document.documentElement.dataset.bdz=z}catch(e){}</script>
+${G_NOTES.link("../")}<link rel="stylesheet" href="../assets/binder.css?v=2"></head>
+<body data-lang="zh" data-bd-ch="${c.id}">
 ${chHead("笔记", "Handwritten notes", "../", "notes")}
 <main><div class="wrap">
-  <div class="crumbs"><a href="notes.html" data-zh="笔记" data-en="Notes">笔记</a> / <a href="notes.html#ch-${c.id}">CH ${c.no}</a> / ${g === "mix" ? '<span data-zh="综合复习" data-en="Mixed review">综合复习</span>' : g}</div>
+  <div class="crumbs"><a href="notes.html" data-zh="笔记" data-en="Notes">笔记</a> / CH ${c.no}</div>
   <div class="phead">
-    <span class="kicker">CH ${String(c.no).padStart(2, "0")} · <span data-zh="笔记本" data-en="Notebook">笔记本</span> · ${b.list.length} <span data-zh="页" data-en="pages">页</span></span>
-    <h1><span data-lang="zh">${g === "mix" ? "" : g + " "}${esc(nm.zh)}</span><span data-lang="en">${g === "mix" ? "" : g + " "}${esc(nm.en)}</span></h1>
-    ${g === "mix" && pts.length ? `<div class="bkpts"><span data-zh="主要知识点" data-en="Main topics">主要知识点</span>${pts.map((x) => `<i><span data-lang="zh">${esc(x.zh)}</span><span data-lang="en">${esc(x.en)}</span></i>`).join("")}</div>` : ""}
-    ${hasPractice ? `<a class="btn primary" href="practice-${c.id}.html?s=${g}" style="display:inline-block;margin-top:12px;text-decoration:none" data-zh="练习本节题 →" data-en="Practise this section →">练习本节题 →</a>` : ""}
+    <span class="kicker">CH ${String(c.no).padStart(2, "0")} · <span data-zh="笔记合订本" data-en="Notes binder">笔记合订本</span> · ${uniq} <span data-zh="页" data-en="pages">页</span> · ${books.length} <span data-zh="段" data-en="parts">段</span></span>
+    <h1><span data-lang="zh">${esc(c.zh)}</span><span data-lang="en">${esc(c.en)}</span></h1>
+    ${total > uniq ? `<p class="bd-note" data-zh="同一页涉及多个小节时，在每个小节里各出现一次（共 ${uniq} 页原稿，展示 ${total} 页次）" data-en="A page that touches several sections appears once in each (${uniq} source pages, ${total} shown)">同一页涉及多个小节时，在每个小节里各出现一次（共 ${uniq} 页原稿，展示 ${total} 页次）</p>` : ""}
   </div>
-  ${secStrip}
-  <div class="bk">
-    <div class="bkstage" id="bkstage"><button type="button" class="bkarr" id="bkprev" aria-label="Previous">‹</button><div class="bkview"><img id="bkimg" alt="" decoding="async"></div><button type="button" class="bkarr" id="bknext" aria-label="Next">›</button></div>
-    <div class="bkbar"><span id="bkcap"></span><span id="bkpos" aria-live="polite" aria-atomic="true"></span><span class="bkhint" data-zh="← → 翻页 · 点图放大" data-en="← → turn pages · click to zoom">← → 翻页 · 点图放大</span></div>
-    <div class="bkq" id="bkq"></div>
-    ${secNav}
-    <div class="bktoc">${toc}</div>
+  <div class="bd">
+    <nav class="bd-nav" id="bdnav" aria-label="小节" data-aria-zh="小节目录" data-aria-en="Sections"><div class="bd-nav-h" data-zh="小节" data-en="Sections">小节</div>${nav}</nav>
+    <div class="bd-main">
+      <div class="bd-tools" role="toolbar" aria-label="阅读" data-aria-zh="阅读工具" data-aria-en="Reader tools">
+        <span class="bd-here" id="bdhere" aria-live="off"></span>
+        <span class="bd-zs"><span class="bd-zl" data-zh="页宽" data-en="Width">页宽</span>
+          <button type="button" data-z="fit" aria-pressed="true"><span data-zh="适合" data-en="Fit">适合</span></button><button type="button" data-z="125" aria-pressed="false">125%</button><button type="button" data-z="150" aria-pressed="false">150%</button><button type="button" data-z="200" aria-pressed="false">200%</button></span>
+      </div>
+      <div class="bd-scroll"><div class="bd-col">
+${secs}
+      </div></div>
+    </div>
   </div>
 </div></main>
+<button type="button" class="bd-fab" id="bdfab" aria-controls="bdnav" aria-expanded="false"><span data-zh="目录" data-en="Index">目录</span> <b id="bdfabg"></b></button>
+<div class="bd-veil" id="bdveil" hidden></div>
 <footer><div class="wrap">uecmath · CH ${c.no}</div></footer>
-<script id="bk-data" type="application/json">${data}</script>
-<script src="../assets/book.js?v=6" defer></script>
+<script src="../assets/binder.js?v=2" defer></script>
 ${LANGJS}
 </body></html>`;
 };
@@ -2091,7 +2118,7 @@ ${header(c.zh, "../", c.en, "chapters")}
       </div>
       <div id="tpmain"></div>
       ${booksOfCh(c).length ? `<div class="tpnb">
-        <a class="tpback" href="notes.html#ch-${c.id}" data-zh="这一章的笔记本 · ${booksOfCh(c).length} 本 →" data-en="Notebooks for this chapter · ${booksOfCh(c).length} →">这一章的笔记本 · ${booksOfCh(c).length} 本 →</a>
+        <a class="tpback" href="binder-${c.id}.html" data-zh="这一章的笔记本 · ${booksOfCh(c).length} 本 →" data-en="Notebooks for this chapter · ${booksOfCh(c).length} →">这一章的笔记本 · ${booksOfCh(c).length} 本 →</a>
       </div>` : ""}
     </div>
   </div>
@@ -2207,7 +2234,7 @@ window.addEventListener("DOMContentLoaded",()=>{
     console.log(`base css: assets/${g.file} ${g.bytes} B sha256:${g.hash}`);
   }
   /* 按需取数的两个源文件不进 base 组（那四组有字节冻结），但要确保真的在盘上 */
-  for (const f of ["fold-skel.css", "fold-lazy.js", "book.js"]) {
+  for (const f of ["fold-skel.css", "fold-lazy.js", "binder.css", "binder.js"]) {
     const p = join(ROOT, "assets", f);
     if (!existsSync(p)) throw new Error(`缺少按需取数源文件：assets/${f}`);
     const n = readFileSync(p).length;
@@ -2225,7 +2252,8 @@ writeFileSync(join(ROOT, "mistakes.html"), mistakesHtml(), "utf8");
 writeFileSync(join(ROOT, "chapters", "index.html"), chaptersIndexHtml(), "utf8");
 if (MIXED.length) writeFileSync(join(ROOT, "chapters", "mixed.html"), mixedHtml(), "utf8");
 if (Object.keys(NOTES).length) writeFileSync(join(ROOT, "chapters", "notes.html"), notesIndexHtml(), "utf8");
-for (const b of BOOKS.values()) writeFileSync(join(ROOT, "chapters", `book-${b.c.id}-${b.g}.html`), bookHtml(b), "utf8");
+for (const b of BOOKS.values()) writeFileSync(join(ROOT, "chapters", `book-${b.c.id}-${b.g}.html`), bookStubHtml(b), "utf8");
+for (const c of CHAPTERS) if (booksOfCh(c).length) writeFileSync(join(ROOT, "chapters", `binder-${c.id}.html`), binderHtml(c), "utf8");
 for (const c of CHAPTERS) writeFileSync(join(ROOT, "chapters", `${c.id}.html`), chapterHtml(c), "utf8");
 rmSync(join(ROOT, "chapters", "d"), { recursive: true, force: true });
 mkdirSync(join(ROOT, "chapters", "d"), { recursive: true });
@@ -2392,7 +2420,7 @@ writeFileSync(join(ROOT, "assets", "search-index.json"), JSON.stringify(searchId
   const paths = [];
   const scan = (pre, dir) => {
     if (!existsSync(dir)) return;
-    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_") && !/^google[0-9a-z]+\.html$/i.test(x)).sort()) {
+    for (const f of readdirSync(dir).filter((x) => x.endsWith(".html") && !x.startsWith("_") && !/^book-/.test(x) && !/^google[0-9a-z]+\.html$/i.test(x)).sort()) {
       paths.push(pre === "" && f === "index.html" ? "/" : `/${pre}${f}`);
     }
   };
@@ -2490,6 +2518,7 @@ if (process.env.ONLY) {
       const page = pre + f;
       if (!m) {
         if (page === "drill.html" || page === "chapters/_svgt.html") { lines.push(`[css] ${page} 自有样式`); continue; }
+        if (/^chapters\/book-.*\.html$/.test(page)) continue; /* 旧笔记本跳转页：无样式 */
         throw new Error(`页面未命中 base.<hash>.css 外链：${page}`);
       }
       const hash = m[1];
