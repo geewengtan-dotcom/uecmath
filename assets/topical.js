@@ -200,6 +200,40 @@
     d.dataset.filled = "1";
   }
 
+  /* ---------- 答案分栏：展开提示/参考解时挪到右栏（宽屏）或底部升层（窄屏），两块都收起挪回原位 ---------- */
+  function syncTop() {
+    const tb = document.querySelector(".topbar");
+    const sticky = tb && getComputedStyle(tb).position === "sticky";
+    document.documentElement.style.setProperty("--tps-top", ((sticky ? Math.round(tb.getBoundingClientRect().height) : 0) + 14) + "px");
+  }
+  function syncSplit(card) {
+    const box = card.querySelector(".tpcard");
+    if (!box) return;
+    /* 两块可能已经在右栏里，所以从整张卡片找，不能只在 .tpcard 里找 */
+    const folds = ["hint", "sol"].map((k) => card.querySelector(`.fold[data-k="${k}"]`)).filter(Boolean);
+    if (!folds.length) return;
+    let aside = card.querySelector(":scope > .tpaside");
+    const open = folds.some((d) => d.open);
+    if (open) {
+      if (!aside) { aside = document.createElement("aside"); aside.className = "tpaside"; card.appendChild(aside); }
+      folds.forEach((d) => {
+        if (!d._home) { d._home = document.createComment("fold-home"); d.before(d._home); }
+        if (d.parentNode !== aside) aside.appendChild(d);
+      });
+      card.classList.add("split");
+      syncTop();
+    } else {
+      folds.forEach((d) => {
+        const m = d._home;
+        if (m && m.parentNode && d.parentNode === aside) m.parentNode.insertBefore(d, m);
+      });
+      card.classList.remove("split");
+      if (aside) aside.remove();
+    }
+  }
+  syncTop();
+  addEventListener("resize", syncTop, { passive: true });
+
   function renderMain() {
     const main = document.getElementById("tpmain");
     if (!DATA.length && !groups.some((g) => g.nn)) {
@@ -310,9 +344,14 @@
     /* toggle 不冒泡，用捕获阶段接住：展开哪一块就现渲染哪一块 */
     main.addEventListener("toggle", (ev) => {
       const d = ev.target;
-      if (!d || d.tagName !== "DETAILS" || !d.open || d.dataset.lazy !== "1") return;
+      if (!d || d.tagName !== "DETAILS") return;
       const card = d.closest(".tpqcard");
       if (!card) return;
+      if (d.dataset.k === "hint" || d.dataset.k === "sol") {
+        /* toggle 是排队派发的，open 状态可能还没落到 DOM 上；推到下一个任务再判分栏 */
+        setTimeout(() => syncSplit(card), 0);
+      }
+      if (!d.open || d.dataset.lazy !== "1") return;
       fillFold(d, byI.get(idxOf(card)));
     }, true);
 
