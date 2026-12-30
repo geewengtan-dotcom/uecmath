@@ -24,8 +24,8 @@
   const reduceMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   const narrow = () => !matchMedia("(min-width:1081px)").matches;
 
-  const st = { i: null, open: false, left: 44, hPx: 0, part: null, closing: false };
-  let pane = null, split = null, body = null, ratio = null, wideTimer = 0;
+  const st = { i: null, open: false, left: 44, hPx: 0, part: null, kind: null, closing: false };
+  let pane = null, split = null, body = null, ratio = null, wideTimer = 0, pxTimer = 0;
 
   /* ---------- 组装 ---------- */
   function build() {
@@ -62,19 +62,35 @@
     const b = d.querySelector(".fold-body");
     return b ? b.innerHTML : "";
   };
+  /* 取内容：不动卡内那个折叠条，用一个离屏克隆把内容渲染出来再抄回去。
+     这样点击时卡里不会先展开一帧原生的样子（那正是"先出旧版再来新版"的中间帧）。 */
   function ensure(d) {
     if (!d) return Promise.resolve("");
     if (d.dataset.filled === "1") return Promise.resolve(readBody(d));
-    if (!d.open) {
-      d.dataset.qpOwn = "1";
-      d.open = true;
-    }
+    const card = d.closest(".tpqcard");
+    if (!card) return Promise.resolve(readBody(d));
+    const holder = document.createElement("div");
+    holder.style.cssText = "position:absolute;left:-9999px;top:0;width:640px;visibility:hidden;pointer-events:none";
+    const clone = d.cloneNode(true);
+    clone.open = false;
+    delete clone.dataset.filled;
+    clone.dataset.qpOwn = "1";
+    clone.dataset.lazy = "1";
+    holder.appendChild(clone);
+    card.appendChild(holder);
+    clone.open = true;
     return new Promise((res) => {
       let n = 0;
       const tick = () => {
-        if (d.dataset.filled === "1" || ++n > 40) {
-          d.open = false;
-          res(readBody(d));
+        if (clone.dataset.filled === "1" || ++n > 40) {
+          const html = readBody(clone);
+          if (html) {
+            const b = d.querySelector(".fold-body");
+            if (b) b.innerHTML = html;
+            d.dataset.filled = "1";
+          }
+          holder.remove();
+          res(html);
           return;
         }
         requestAnimationFrame(tick);
@@ -83,39 +99,125 @@
     });
   }
 
+  /* 小问标记出现在段首时切段；切不齐就整段返回（宁可整段，不要错切）。
+     提示体是双语两槽（每个槽一份完整文本），所以必须逐槽切，不能在两个槽之间切。 */
+  function cutByLabel(html, labels, want) {
+    if (!html || !want || labels.length < 2) return html;
+    const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const re = new RegExp(`(?<=^|。|\\.|！|？|</p>|<br>)\\s*(?=${labels.map(esc).join("|")})`);
+    const cutOne = (inner) => {
+      const segs = inner.split(re).filter((x) => x.trim());
+      if (segs.length !== labels.length) return null;
+      const i = labels.indexOf(want);
+      if (i < 0) return null;
+      // 段首本身就是 "(b)"，标题里已经写了，正文去掉重复标记
+      return segs[i].replace(new RegExp(`^\\s*${esc(want)}`), "").trim() || segs[i];
+    };
+    const t = document.createElement("div");
+    t.innerHTML = html;
+    const slots = [...t.querySelectorAll("[data-lang]")];
+    if (!slots.length) return html;
+    for (const s of slots) {
+      const r = cutOne(s.innerHTML);
+      if (r == null) return html;
+      s.innerHTML = r;
+    }
+    return t.innerHTML;
+  }
+
+  /* 解答按小问取行：只要该小问那一行，另解跟着整题一起留 */
+  function pickRows(html, want) {
+    if (!html || !want) return html;
+    const t = document.createElement("div");
+    t.innerHTML = html;
+    const rows = [...t.querySelectorAll(".srow")];
+    const keep = rows.filter((r) => {
+      const s = r.querySelector(".slabel");
+      if (!s) return false;
+      const txt = s.textContent.trim();
+      return txt.startsWith(want) || /^(另解|Alt)/.test(txt);
+    });
+    if (!keep.length) return html;
+    return keep.map((r) => r.outerHTML).join("");
+  }
+
   /* ---------- 打开 ---------- */
   async function openPane(card, kind, partLabel) {
     if (!card) return;
     build();
     const i = card.dataset.i;
-    const qno = (card.querySelector(".tpqno-inline b") || {}).textContent || card.id;
+    const rawNo = ((card.querySelector(".tpqno-inline b") || {}).textContent || card.id).trim().replace(/\s+/g, " ");
+    const qno = rawNo.replace(/\s*\([^)]*\)\s*/g, " ").trim() || rawNo;
     st.i = i;
     st.part = partLabel || null;
+    if (!partLabel) card.querySelectorAll(".part.qp-hit").forEach((p) => p.classList.remove("qp-hit"));
+    st.kind = kind;
+    // 宽屏打开：列宽用 px 从「当前卡宽」过渡到目标宽，容器同时放宽。
+    // 这样题卡只会从 720 平滑收到 519；若用百分比，起始容器还窄，卡会先被挤到 299 再弹回。
+    const wideOpen = !narrow();
+    if (wideOpen) {
+      const startW = Math.round(card.getBoundingClientRect().width) || 720;
+      const targetContent = Math.min(1220, innerWidth) - 40;
+      document.documentElement.style.setProperty("--qp-left", startW + "px");
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => {
+          document.documentElement.style.setProperty("--qp-left", Math.round((targetContent * st.left) / 100) + "px");
+        })
+      );
+      clearTimeout(pxTimer);
+      pxTimer = setTimeout(() => {
+        document.documentElement.style.setProperty("--qp-left", st.left + "%");
+      }, 360);
+    }
     document.body.classList.add("qp-open");
 
-    pane.querySelector(".qp-qno").textContent = qno.trim().replace(/\s+/g, " ");
+    pane.querySelector(".qp-qno").textContent = partLabel ? `${qno} · ${partLabel}` : qno;
     body.innerHTML = '<div class="qp-skel"><i></i><i></i><i></i></div>';
     place(card);
     label();
 
-    const hintD = card.querySelector('details.fold[data-k="hint"]');
-    const solD = card.querySelector('details.fold[data-k="sol"]');
+    const labels = [...card.querySelectorAll(".tppart .plabel")].map((e) => e.textContent.trim());
+    const needHint = kind === "hint" || kind === "part";
+    const needSol = kind === "sol" || kind === "part";
+    const hintD = needHint ? card.querySelector('details.fold[data-k="hint"]') : null;
+    const solD = needSol ? card.querySelector('details.fold[data-k="sol"]') : null;
     const [hintHtml, solHtml] = await Promise.all([ensure(hintD), ensure(solD)]);
-    if (st.i !== i) return; // 期间换了题
+    if (st.i !== i || st.kind !== kind || (st.part || null) !== (partLabel || null)) return; // 期间换了目标
+
+    const hTxt = hintHtml ? cutByLabel(hintHtml, labels, partLabel) : "";
+    const sTxt = solHtml ? pickRows(solHtml, partLabel) : "";
+    const hHead = partLabel ? `${partLabel} · 提示` : "提示";
 
     body.innerHTML =
-      (hintHtml ? `<div class="qp-hint"><h4>${(qno || "").trim().replace(/\s+/g, " ")} · 提示</h4>${hintHtml}</div>` : "") +
-      (solHtml ? `<div class="qp-sol">${solHtml}</div>` : "") ||
-      '<div class="qp-skel">这一题没有提示与参考解。</div>';
+      (hTxt ? `<div class="qp-hint"><h4>${hHead}</h4>${hTxt}</div>` : "") +
+      (sTxt ? `<div class="qp-sol">${sTxt}</div>` : "") ||
+      `<div class="qp-skel">这一题没有${needHint ? "提示" : ""}${needHint && needSol ? "与" : ""}${needSol ? "参考解" : ""}。</div>`;
 
     st.open = true;
+    pane.classList.remove("qp-ready");
     requestAnimationFrame(() => {
       if (narrow()) st.hPx = pane.getBoundingClientRect().height;
       label();
+      pane.classList.add("qp-ready");
       document.body.classList.add("qp-shown");
       if (partLabel) hitPart(card, partLabel);
-      if (narrow()) pane.scrollIntoView({ block: "nearest" });
+      alignCard(card);
+      const sel = getSelection();
+      if (sel && sel.rangeCount) sel.removeAllRanges();
     });
+  }
+
+  /* 打开后把题卡的头放到位：头部贴着上方的 sticky 栏下沿 12px，
+     既不钻到栏底下，也不会跑到屏幕很上面只剩题身。已经在舒适区就不动。 */
+  function alignCard(card) {
+    const bar = document.querySelector(".tpbar");
+    const bb = bar ? bar.getBoundingClientRect().bottom : 130;
+    const r = card.getBoundingClientRect();
+    const ideal = bb + 12;
+    if (r.top >= ideal - 4 && r.top <= ideal + 72) return;
+    const y = Math.max(0, window.scrollY + r.top - ideal);
+    const reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
+    window.scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" });
   }
 
   function hitPart(card, label) {
@@ -161,7 +263,9 @@
     st.open = false;
     st.i = null;
     st.part = null;
-    document.body.classList.remove("qp-open", "qp-shown", "qp-closing", "qp-wideclosing", "qp-pulling");
+    st.kind = null;
+    document.body.classList.remove("qp-open", "qp-shown", "qp-closing", "qp-wideclosing", "qp-pulling", "qp-sized");
+    if (pane) pane.classList.remove("qp-ready");
     if (body) body.innerHTML = "";
     document.querySelectorAll(".part.qp-hit").forEach((p) => p.classList.remove("qp-hit"));
   }
@@ -221,6 +325,7 @@
             if (pull) clearPull();
             const h = Math.max(innerHeight * 0.28, Math.min(innerHeight * 0.64, h0 + (y0 - ev.clientY)));
             st.hPx = h;
+            document.body.classList.add("qp-sized");
             document.documentElement.style.setProperty("--qp-h", Math.round(h) + "px");
             label();
           }
@@ -281,6 +386,31 @@
   }
 
   /* ---------- 事件委托（#tpmain 被重写也照样工作） ---------- */
+
+  /* 折叠条：直接拦下点击，不让 details 原生展开（否则卡里会闪一帧旧样式） */
+  main.addEventListener(
+    "click",
+    (ev) => {
+      const sum = ev.target.closest("summary");
+      if (!sum) return;
+      const d = sum.parentElement;
+      if (!d || d.tagName !== "DETAILS" || !d.classList.contains("fold")) return;
+      const k = d.dataset.k;
+      if (k !== "hint" && k !== "sol") return; // 图 / 录入说明保持原生折叠
+      const card = d.closest(".tpqcard");
+      if (!card) return;
+      ev.preventDefault();
+      ev.stopPropagation();
+      // 同一种、同一题，再点一次就收回
+      if (st.open && st.i === card.dataset.i && st.kind === k && !st.part) {
+        requestClose();
+        return;
+      }
+      openPane(card, k, null);
+    },
+    true
+  );
+
   main.addEventListener(
     "toggle",
     (ev) => {
@@ -303,19 +433,20 @@
   );
 
   main.addEventListener("click", (ev) => {
-    const part = ev.target.closest(".tppart, .part");
-    if (!part || !part.classList.contains("tppart")) return;
+    const part = ev.target.closest(".tppart");
+    if (!part) return;
+    // 单击留给"选中文字/划词"，只有双击才定位到右栏
+    if (ev.detail !== 2) return;
     const card = part.closest(".tpqcard");
     if (!card) return;
-    const lb = (part.querySelector(".plabel") || {}).textContent || "";
-    const labelTxt = lb.trim();
-    if (st.open && st.i === card.dataset.i && st.part === labelTxt) {
-      requestClose(); // 再点同一小问 → 收回
+    const labelTxt = ((part.querySelector(".plabel") || {}).textContent || "").trim();
+    if (st.open && st.i === card.dataset.i && st.part === labelTxt && st.kind === "part") {
+      requestClose(); // 同一小问再双击 → 收回
       return;
     }
     if (!card.querySelector('details.fold[data-k="sol"]')) return;
     ev.preventDefault();
-    openPane(card, "sol", labelTxt);
+    openPane(card, "part", labelTxt);
   });
 
   /* 小问可点的视觉提示 */

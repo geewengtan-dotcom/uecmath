@@ -52,8 +52,11 @@
   .qp-split:hover .qp-grip,body.qp-drag .qp-grip{background:var(--accent,#2c4788);height:60px;width:4px}
 
   body.qp-open .qp-pane{
-    grid-area:pane;display:flex;flex-direction:column;min-width:0;    position:sticky;top:calc(57px + var(--tpbar-h,72px) + 12px);
+    grid-area:pane;display:flex;flex-direction:column;min-width:0;
+    position:sticky;top:calc(57px + var(--tpbar-h,72px) + 12px);
     align-self:start;
+    /* 高度跟随内容：内容少就矮，不再固定 260px 留一大片空白 */
+    min-height:0;
     max-height:calc(100dvh - 57px - var(--tpbar-h,72px) - 24px);
     border:1px solid var(--line,#e2d7c0);border-radius:var(--r-md,10px);background:var(--surface,#fffdf5);
     overflow:hidden;
@@ -86,13 +89,16 @@
 
   body.qp-open .qp-pane{
     display:flex;flex-direction:column;width:100%;min-width:0;
-    max-height:var(--qp-h,56vh);
+    /* 高度跟随内容（内容少就矮）；只有用户拖过抓手才改用他定的 px 高度 */
+    height:auto;
+    max-height:min(62vh,620px);
     border:1px solid var(--line,#e2d7c0);border-radius:var(--r-md,10px);background:var(--surface,#fffdf5);
     overflow:hidden;
     opacity:0;transform:translateY(26px);
     transition:opacity var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1)),
                transform var(--dur-slow,280ms) var(--ease,cubic-bezier(.2,.7,.2,1))
   }
+  body.qp-sized .qp-pane{height:var(--qp-h,56vh);max-height:var(--qp-h,56vh)}
   body.qp-open.qp-shown .qp-pane{opacity:1;transform:none}
   body.qp-closing .qp-pane{opacity:0;transform:translateY(120px);transition:opacity 150ms ease,transform 175ms var(--ease,cubic-bezier(.2,.7,.2,1))}
 }
@@ -104,7 +110,7 @@
   font:500 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050)
 }
 .qp-hd b{color:var(--ink,#241d14);font-weight:700}
-.qp-hd .qp-ratio{margin-left:auto;color:var(--faint,#7e7260);white-space:nowrap}
+.qp-hd .qp-ratio{margin-left:auto;color:var(--faint,#7e7260);white-space:nowrap;display:none}
 .qp-hd .qp-x{
   border:1px solid var(--line,#e2d7c0);background:var(--surface,#fffdf5);border-radius:var(--radius,4px);
   font:500 10.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050);
@@ -135,7 +141,7 @@
 
 /* 左侧被选中的小问：与样张同款淡蓝底（窄屏也给，点小问后能看见是哪一个） */
 .tpcard .part.qp-hit{background:var(--accent-soft,rgba(44,71,136,.08));border-radius:var(--r-sm,6px)}
-.tpcard .part.qp-hot{cursor:pointer}
+.tpcard .part.qp-hot{cursor:pointer;touch-action:manipulation}
 
 /* 拖动中关掉过渡，跟手才不飘 */
 body.qp-drag .tpmain{transition:none}
@@ -143,6 +149,8 @@ body.qp-drag .qp-pane{transition:none}
 
 /* 骨架：内容还没到时先占位，避免高度跳变 */
 .qp-skel{padding:14px 12px;color:var(--faint,#7e7260);font:500 12px var(--mono,"IBM Plex Mono",monospace)}
+/* 内容还没到位时正文不可见：避免先看到骨架、再被真实内容顶一下 */
+.qp-pane:not(.qp-ready) .qp-body{visibility:hidden}
 .qp-skel i{display:block;height:9px;border-radius:999px;background:var(--subtle,#f2f1ed);margin:0 0 8px}
 .qp-skel i:nth-child(2){width:70%}
 .qp-skel i:nth-child(3){width:45%}
