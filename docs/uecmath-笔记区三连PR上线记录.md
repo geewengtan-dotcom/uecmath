@@ -150,3 +150,73 @@
 
 - iOS Safari 真机一直没测；用户 2026-12-30 明确「等真有问题再说」，先记录不阻塞。
 - 手机竖屏转横屏页码 10→5 仍未处理。
+
+---
+
+## 八、补记：#39（2026-12-30 上线，`4f3eb267`）
+
+练习题页（`chapters/practice-XX.html`）的「解答与题目同屏」。默认样貌**完全不变**，只有读者展开「提示」或「参考解」时才把解答挪出去。
+
+### 行为
+
+| 操作 | 结果 |
+|---|---|
+| 刚进页面 | 单列，提示 / 参考解仍收在「对答案」下方，与改版前一致 |
+| 点开「提示」 | 该题两栏：题干与选项留左栏，提示在右栏展开，**参考解仍收起、跟着到右栏** |
+| 再点「参考解」 | 两块都在右栏展开，左栏不动 |
+| 两块都收起 | 右栏移除，折叠条按原顺序回到「对答案」下方，回到第一种样貌 |
+| 窄屏（≤1119px）开任意一块 | 底部升层，题目留在上半屏 |
+| 窄屏已有一层时再开另一张卡 | 前一层的折叠块自动收回原位，**同时只有一层** |
+| 宽屏开着两张卡把窗口缩窄 | 只保留最靠上那一张，其余收回原位 |
+
+### 改了什么
+
+| 文件 | 改动 |
+|---|---|
+| `assets/qsplit.css`（新增） | `article.tpqcard.split` 两栏网格（`minmax(0,1fr)` + `minmax(320px,392px)`，间距 26px）、`.tpaside` 粘性右栏 `top:var(--tps-top,78px)`；`@media(max-width:1119px)` 改 `position:fixed`、高最多 64vh、圆角 14px。全部包在 `@media`/类名里，未动四组冻结 base css |
+| `assets/topical.js` | 新增 `syncTop()`（量 `.topbar` 实际高度写 `--tps-top`，不让吸顶条压住答案）与 `syncSplit(card)`（展开任一块时把 `.fold[data-k=hint|sol]` 移进 `aside.tpaside`，注释节点 `_home` 记原位；两块都收起时移回并删 `aside`） |
+| `assets/topical.js` | 窄屏单层：`NARROW = matchMedia("(max-width:1119px)")`、`collapseCard(c)`、`closeOthers(card)`；`resize` 里的 `dedupeNarrow()` 只留最靠上那一张 |
+| `build.mjs` | 练习页加 `qsplit.css?v=1`；`topical.js` v14 → v15 → v16 → **v17**；资产存在性检查数组加入 `qsplit.css` |
+
+`issue`（录入说明）不参与分栏，仍留在左栏。
+
+### 验收数字
+
+- 三态：`split false → true(sticky) → true → false`；关闭后 `.tpcard` 子节点顺序恢复为 `opts → tpkeyrow → hint → sol`，`aside` 已移除。
+- 断点：1366 用 `sticky`，1100 与 899 用 `fixed`；三档均无横向滚动、控制台 0 报错。
+- 与「对答案」互不影响：只开答案时 `split=false`、`revealed=true`、选项高亮正常；分栏后关闭，`revealed` 保持。
+- 窄屏单层（899/1100，第 1 题开提示+参考解、再开第 2 题提示）：改前两个 `fixed` 层重叠 **151px**；改后只剩 1 层、重叠 0，第 1 题折叠块收回原位、顺序恢复。
+- 缩窗：1366 开两张（两层）→ 缩到 899 只剩 1 层、重叠 0 → 放回 1366 恢复 `sticky`。
+- 六条校验全 exit 0；构建 `pages=1554`；sitemap 1,554 条；`search-index` 2,974 条 / `"k":"book"` 167。
+
+### 生产核验（`uecmath.geeweng-tan.workers.dev/chapters/practice-01.html?s=1.1,1.3,1.4`）
+
+| 项 | 线上实际 |
+|---|---|
+| 资源 | 引 `topical.js?v=17` 与 `qsplit.css?v=1`，非旧缓存 |
+| 1366 | 两张卡各一个 `sticky` 栏，重叠 0 |
+| 899 / 1100 | 开第 2 题后只剩 1 层、重叠 0；第 1 题 `split=false`、`aside` 移除、顺序恢复 |
+| 缩窗 1366 → 899 | 只留最靠上那张，重叠 0 |
+| `chapters/practice-10.html` | 200，同样引 `qsplit.css?v=1` |
+| 站点数字 | sitemap 1,554；`search-index` 2,974 / `"k":"book"` 167 |
+| Workers Builds | success |
+
+### 踩坑
+
+1. **`toggle` 是排队派发的**：事件里直接判 `d.open` 会拿到旧值，必须推到下一个任务再判分栏。
+2. **挪进 `aside` 后就查不到**：关闭时若仍只在 `.tpcard` 里查折叠块会找不到、关不掉，要从整张卡片查。
+3. **窄屏两层会叠成一团**：固定定位的升层同时开两张卡会重叠、且上面那层属于已翻过去的题，读者会误认。改法取「开新一层就把其它卡收回原位」，另在 `resize` 里给宽转窄去重。
+4. **去重不能借 `closeOthers`**：`closeOthers(c)` 会关掉「除 c 以外所有卡」，对排序后的每张卡依次调用，最后留下的是最靠下那张，和注释里的「最靠上」不符。改为直接对「除保留者以外」的卡调 `collapseCard`，实测缩窗后留下 `q-1`。
+
+### 回滚
+
+- 整体：`git revert 4f3eb267`，只涉及 `qsplit.css` / `topical.js` / `build.mjs`，不改数据与冻结 CSS。
+- 只退分栏：删掉 `qsplit.css` 的 `<link>` 并把 `topical.js` 退回 `?v=14`，练习页立刻回到改动前的单列样貌。
+- 只退窄屏单层：删掉 `closeOthers` / `dedupeNarrow` 与 `syncSplit` 里的 `closeOthers(card)` 调用，宽屏分栏不受影响。
+
+### 未做 / 仍要知道
+
+- 单题页 `q/*.html` 结构不同，分栏改造按约定留到第二批。
+- 1100 宽仍走底部升层（分栏要 1120 以上）：窄屏已经单层，不再出问题，断点暂不调。
+- 升层最高占屏 64%，题干只剩上面一小截，属设计取舍，先保持。
+- iOS Safari 真机四项（深链落点、阅读条贴顶、点图放大平移退出、地址栏收放遮图）仍未测；用户已同意先记录。真出问题 `git revert 4f3eb267` 只回退这三个文件。
