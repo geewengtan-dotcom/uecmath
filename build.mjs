@@ -2413,7 +2413,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}${inlineOn(id) ? `<link rel="stylesheet" href="../assets/fig.css?v=1">` : ""}</head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}${inlineOn(id) ? `<link rel="stylesheet" href="../assets/fig.css?v=2">` : ""}</head>
 <body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
@@ -2424,7 +2424,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   </div>
 </main>
 ${LANGJS}
-${sideOn(id) ? `<script src="../assets/qside.js?v=3" defer></script>` : ""}${inlineOn(id) ? `<script src="../assets/fig.js?v=1" defer></script>` : ""}
+${sideOn(id) ? `<script src="../assets/qside.js?v=3" defer></script>` : ""}${inlineOn(id) ? `<script src="../assets/fig.js?v=2" defer></script>` : ""}
 </body></html>`;
   };
   QSINGLE.forEach(({ p, q }, i) => writeFileSync(join(ROOT, "q", `${qIdOf(p, q)}.html`), qPage(p, q, i), "utf8"));
