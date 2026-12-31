@@ -1,0 +1,161 @@
+/* qpan.css —— 练习题页「题干与解答同屏」版式层（P1）
+   目标：宽屏页面级右栏（题干在左、提示与参考解在右，可拖比例），窄屏就地上下叠堆。
+   边界：
+   · 不改 base.*.css 一行，不改 URL/深链形态，不改详情折叠的文本；
+   · 收起态完全等于现状（720 单列），只有展开时才接管布局；
+   · 交互与动画在 qpan.js，本文件只负责栅格、粘性与过渡。
+   */
+
+/* 抓手与解答栏的公共外形 */
+.qp-split,.qp-pane{display:none}
+
+/* ── 宽屏：三列（题目 / 抓手 / 解答） ───────────────────── */
+@media (min-width:1081px){
+  /* 容器宽度也参与过渡：否则收起时 1220→760 是瞬切，题目会"啪"地跳一下 */
+  .tpwrap{transition:max-width var(--dur-slow,280ms) var(--ease,cubic-bezier(.2,.7,.2,1))}
+  /* 只有宽屏才放宽到 1220（内容 1180）：窄屏必须保住线上 720 的卡宽 */
+  body.qp-open .tpwrap{max-width:1220px}
+  /* 宽屏收起：第一段只让右栏原地淡出（宽度不动，文字不重排），
+     90ms 后再收宽容器与左列。列宽跟 --qp-left 走 px 过渡（JS 里从当前宽到 720），
+     这样题卡只会 519→720 单调变宽，不会先被压成 317 再弹回。 */
+  body.qp-wideclosing .tpwrap{max-width:760px;transition-duration:200ms}
+  body.qp-wideclosing .tpmain{grid-template-columns:var(--qp-left,44%) 0px minmax(0,1fr);transition-duration:200ms}
+  body.qp-open .tpmain{
+    display:grid;
+    grid-template-columns:var(--qp-left,44%) 14px minmax(0,1fr);
+    grid-template-areas:"head head head" "filt filt filt" "bar bar bar" "list split pane" "note note note";
+    grid-template-rows:auto auto auto 1fr auto;
+    align-items:start;
+    transition:grid-template-columns var(--dur-slow,280ms) var(--ease,cubic-bezier(.2,.7,.2,1));
+  }
+  body.qp-open .tpmain > #tpch{grid-area:head}
+  body.qp-open .tpmain > #tpFilters{grid-area:filt}
+  body.qp-open .tpmain > #tploadbox{grid-area:list}
+  body.qp-open .tpmain > .tpbar{grid-area:bar}
+  body.qp-open .tpmain > #tpmain{grid-area:list;min-width:0}
+  body.qp-open .tpmain > .tpnb{grid-area:note}
+
+  body.qp-open .qp-split{
+    grid-area:split;display:flex;align-items:center;justify-content:center;
+    align-self:stretch;min-height:120px;position:relative;
+    cursor:col-resize;touch-action:none;
+    opacity:0;transition:opacity var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1))
+  }
+  body.qp-open.qp-shown .qp-split{opacity:1}
+  .qp-split .qp-grip{
+    width:3px;height:34px;border-radius:999px;background:var(--line-strong,#c2b294);
+    transition:height var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1)),
+               background var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1)),
+               width var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1))
+  }
+  /* 抓手本身 3px 点不到，两侧各撑 10px 热区 */
+  .qp-split::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:26px;transform:translateX(-50%)}
+  .qp-split:hover .qp-grip,body.qp-drag .qp-grip{background:var(--accent,#2c4788);height:60px;width:4px}
+
+  body.qp-open .qp-pane{
+    grid-area:pane;display:flex;flex-direction:column;min-width:0;
+    position:sticky;top:calc(57px + var(--tpbar-h,72px) + 12px);
+    align-self:start;
+    /* 高度跟随内容：内容少就矮，不再固定 260px 留一大片空白 */
+    min-height:0;
+    max-height:calc(100dvh - 57px - var(--tpbar-h,72px) - 24px);
+    border:1px solid var(--line,#e2d7c0);border-radius:var(--r-md,10px);background:var(--surface,#fffdf5);
+    overflow:hidden;
+    opacity:0;transform:translateX(14px);
+    transition:opacity var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1)),
+               transform var(--dur-slow,280ms) var(--ease,cubic-bezier(.2,.7,.2,1))
+  }
+  body.qp-open.qp-shown .qp-pane{opacity:1;transform:none}
+  /* 关闭：顺着收起方向滑出，不做宽度塌缩 */
+  body.qp-closing .qp-pane{opacity:0;transform:translateX(14px);transition:opacity 150ms ease,transform 175ms var(--ease,cubic-bezier(.2,.7,.2,1))}
+}
+
+/* ── 窄屏：就地上下叠堆（题在上、解在下），整页仍然滚动 ───── */
+@media (max-width:1080px){
+  /* 窄屏收起态拿掉抓手，否则它会把一行撑满再把题卡往左推（#42 的根因） */
+  body.qp-open .qp-split{
+    display:flex;align-items:center;justify-content:center;
+    width:100%;height:18px;position:relative;cursor:row-resize;touch-action:none;
+    opacity:0;transition:opacity var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1))
+  }
+  body.qp-open.qp-shown .qp-split{opacity:1}
+  .qp-split .qp-grip{
+    width:48px;height:4px;border-radius:999px;background:var(--line-strong,#c2b294);
+    transition:width var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1)),
+               height var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1)),
+               background var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1))
+  }
+  .qp-split::before{content:"";position:absolute;left:0;right:0;top:50%;height:40px;transform:translateY(-50%)}
+  .qp-split:hover .qp-grip,body.qp-drag .qp-grip{width:76px;height:5px;background:var(--accent,#2c4788)}
+
+  body.qp-open .qp-pane{
+    display:flex;flex-direction:column;width:100%;min-width:0;
+    /* 高度跟随内容（内容少就矮）；只有用户拖过抓手才改用他定的 px 高度 */
+    height:auto;
+    max-height:min(62vh,620px);
+    border:1px solid var(--line,#e2d7c0);border-radius:var(--r-md,10px);background:var(--surface,#fffdf5);
+    overflow:hidden;
+    opacity:0;transform:translateY(26px);
+    transition:opacity var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1)),
+               transform var(--dur-slow,280ms) var(--ease,cubic-bezier(.2,.7,.2,1))
+  }
+  body.qp-sized .qp-pane{height:var(--qp-h,56vh);max-height:var(--qp-h,56vh)}
+  body.qp-open.qp-shown .qp-pane{opacity:1;transform:none}
+  body.qp-closing .qp-pane{opacity:0;transform:translateY(120px);transition:opacity 150ms ease,transform 175ms var(--ease,cubic-bezier(.2,.7,.2,1))}
+}
+
+/* ── 解答栏内部（两态共用，全部用本站既有字号与配色） ────── */
+.qp-hd{
+  display:flex;align-items:center;gap:8px;padding:7px 12px;flex:none;
+  border-bottom:1px solid var(--line,#e2d7c0);
+  font:500 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050)
+}
+.qp-hd b{color:var(--ink,#241d14);font-weight:700}
+.qp-hd .qp-ratio{margin-left:auto;color:var(--faint,#7e7260);white-space:nowrap;display:none}
+.qp-hd .qp-x{
+  border:1px solid var(--line,#e2d7c0);background:var(--surface,#fffdf5);border-radius:var(--radius,4px);
+  font:500 10.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050);
+  padding:2px 7px;cursor:pointer;flex:none
+}
+.qp-hd .qp-x:hover{border-color:var(--line-strong,#c2b294);color:var(--ink,#241d14)}
+
+.qp-body{flex:1;min-height:0;overflow:auto;padding:0 0 10px;scrollbar-width:thin;
+  scrollbar-color:var(--line-strong,#c2b294) transparent;overscroll-behavior:contain}
+.qp-body::-webkit-scrollbar{width:5px}
+.qp-body::-webkit-scrollbar-thumb{background:var(--line-strong,#c2b294);border-radius:999px}
+
+.qp-hint{margin:9px 12px 0;border:1px solid var(--line,#e2d7c0);border-radius:var(--r-sm,6px);padding:8px 11px;
+  font-size:13.5px;line-height:1.8;color:var(--body,#42382a)}
+.qp-hint h4{margin:0 0 3px;font:600 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050)}
+.qp-hint .katex{font-size:.98em}
+
+/* 解答行沿用站内 .srow / .slabel / .stext 的既有外观，只把容器换成卡片 */
+.qp-sol{margin:9px 12px 0;border:1px solid var(--line,#e2d7c0);border-radius:var(--r-sm,6px);overflow:hidden}
+.qp-sol .srow{padding:9px 12px;border-bottom:1px solid var(--line,#e2d7c0);transition:background var(--dur,220ms) var(--ease,cubic-bezier(.2,.7,.2,1))}
+.qp-sol .srow:last-child{border-bottom:0}
+.qp-sol .srow.qp-hit{background:var(--accent-soft,rgba(44,71,136,.08))}
+.qp-sol .slabel{font:700 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--accent,#2c4788);white-space:nowrap}
+.qp-sol .stext{font-size:14px;line-height:1.8;color:var(--ink,#241d14);min-width:0}
+.qp-sol .stext p{margin:0 0 2px}
+/* 长公式在窄右栏里自己横向滚，不把两列撑开 */
+.qp-sol .katex-display{overflow-x:auto;overflow-y:hidden;padding-bottom:1px}
+
+/* 左侧被选中的小问：与样张同款淡蓝底（窄屏也给，点小问后能看见是哪一个） */
+.tpcard .part.qp-hit{background:var(--accent-soft,rgba(44,71,136,.08));border-radius:var(--r-sm,6px)}
+.tpcard .part.qp-hot{cursor:pointer;touch-action:manipulation}
+
+/* 拖动中关掉过渡，跟手才不飘 */
+body.qp-drag .tpmain{transition:none}
+body.qp-drag .qp-pane{transition:none}
+
+/* 骨架：内容还没到时先占位，避免高度跳变 */
+.qp-skel{padding:14px 12px;color:var(--faint,#7e7260);font:500 12px var(--mono,"IBM Plex Mono",monospace)}
+/* 内容还没到位时正文不可见：避免先看到骨架、再被真实内容顶一下 */
+.qp-pane:not(.qp-ready) .qp-body{visibility:hidden}
+.qp-skel i{display:block;height:9px;border-radius:999px;background:var(--subtle,#f2f1ed);margin:0 0 8px}
+.qp-skel i:nth-child(2){width:70%}
+.qp-skel i:nth-child(3){width:45%}
+
+@media (prefers-reduced-motion:reduce){
+  body.qp-open .tpmain,body.qp-open .qp-pane,body.qp-open .qp-split,.qp-split .qp-grip{transition:none}
+}

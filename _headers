@@ -5,6 +5,13 @@
 /assets/*
   Cache-Control: public, max-age=604800
 
+# 还在打磨的两个文件不走长缓存：改了立刻生效，不必再靠 ?v= 提号
+/assets/qpan.css
+  Cache-Control: no-cache
+
+/assets/qpan.js
+  Cache-Control: no-cache
+
 /api/*
   Cache-Control: public, max-age=0, must-revalidate
 
