@@ -965,8 +965,8 @@ const paperHtml = (p) => {
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}${QSIDE_ALL_PAPERS ? `<link rel="stylesheet" href="../assets/qside.css?v=1">` : ""}</head>
-<body data-lang="zh">
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}${QSIDE_ALL_PAPERS ? `<link rel="stylesheet" href="../assets/qside.css?v=2">` : ""}</head>
+<body data-lang="zh"${QSIDE_ALL_PAPERS ? ` data-qside="paper"` : ""}>
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
   <div class="wrap">
@@ -1003,7 +1003,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   });
 </script>
 ${LANGJS}
-${QSIDE_ALL_PAPERS ? `<script src="../assets/qside.js?v=1" defer></script>` : ""}
+${QSIDE_ALL_PAPERS ? `<script src="../assets/qside.js?v=2" defer></script>` : ""}
 </body></html>`;
 };
 
@@ -2323,7 +2323,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${QSIDE_SAMPLE.has(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=1">` : ""}</head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${QSIDE_SAMPLE.has(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=2">` : ""}</head>
 <body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
@@ -2334,7 +2334,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   </div>
 </main>
 ${LANGJS}
-${QSIDE_SAMPLE.has(id) ? `<script src="../assets/qside.js?v=1" defer></script>` : ""}
+${QSIDE_SAMPLE.has(id) ? `<script src="../assets/qside.js?v=2" defer></script>` : ""}
 </body></html>`;
   };
   QSINGLE.forEach(({ p, q }, i) => writeFileSync(join(ROOT, "q", `${qIdOf(p, q)}.html`), qPage(p, q, i), "utf8"));
