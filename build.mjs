@@ -863,6 +863,38 @@ const qcard = (q, p, opt = {}) => {
   let stemPlain = stemSrc.slice(0, 200);
   if ((stemPlain.match(/\$/g) || []).length % 2) stemPlain = stemPlain.slice(0, stemPlain.lastIndexOf("$")).trim() + "…";
   const pageHref = p.pagesFiles && p.pagesFiles[q.page - 1] ? `../${p.pagesFiles[q.page - 1]}` : "";
+  /* ---- P3a：题干与解答条件分栏（只在 QSIDE_SAMPLE 列出的页面启用） ----
+     左列 .qmain = 题干 + 表格 + 小问 + 选项；右列 .qside = 录入说明/图/提示/另解/参考解。
+     两段各自的内部顺序、文本内容与原单栏版逐字相同，只是多了一层父节点。 */
+  const stemHtml = q.en ? `<p class="stem" data-lang="en">${renderText(q.en)}</p>
+          <p class="stem" data-lang="zh">${renderText(q.zh || q.en)}</p>` : "";
+  const issueHtml = q.issue ? `<details class="fold issue">
+            <summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span><span class="fchev"></span></summary>
+            <div class="fold-body">${biText(q.issue, q.issueEn)}</div>
+          </details>` : "";
+  const figHtml = q.figure ? `<details class="fold fig">
+            <summary><span class="fico">▣</span><span class="ftitle" data-zh="图 · 展开看题图" data-en="Figure">图 · 展开看题图</span><span class="fchev"></span></summary>
+            <div class="fold-body figbox">
+              <img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}"${(() => { const d = figDims(p.slug, q.figure.src); return d ? ` width="${d.w}" height="${d.h}"` : ""; })()} loading="lazy">
+              ${hasCaption(q.figure) ? `<span class="figcap">${biText(figZh(q.figure), figEn(q.figure))}</span>` : ""}
+            </div>
+          </details>` : "";
+  const hintHtml = q.hint ? `<details class="fold hint">
+            <summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint · open only if stuck">提示 · 卡住了再看</span><span class="fchev"></span></summary>
+            <div class="fold-body">${biText(q.hint, q.hintEn)}</div>
+          </details>` : "";
+  const altHtml = q.alt ? `<details class="fold alt">
+            <summary><span class="fico">↯</span>${biSpan("ftitle", `另解${altTitle(q.alt, "zh")}`, `Alt${altTitle(q.alt, "en")}`)}<span class="fchev"></span></summary>
+            <div class="fold-body">${biText(altBody(q.alt, "zh"), altBody(q.alt, "en"))}</div>
+          </details>` : "";
+  const solHtml = sol ? `<details class="fold sol">
+            <summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span><span class="fchev"></span></summary>
+            <div class="fold-body">${sol}</div>
+          </details>` : "";
+  const optsHtml = q.options ? `<ol class="opts">${opts}</ol>` : "";
+  const bodyHtml = opt.side
+    ? `<div class="qmain">${stemHtml}${table}${parts}${optsHtml}</div><div class="qside">${issueHtml}${figHtml}${hintHtml}${altHtml}${solHtml}</div>`
+    : `${stemHtml}${issueHtml}${table}${parts}${optsHtml}${figHtml}${hintHtml}${altHtml}${solHtml}`;
   return `
       <article class="qcard" id="${qAnchor}" data-qid="${qid}">
         <header class="qhead">
@@ -884,35 +916,7 @@ const qcard = (q, p, opt = {}) => {
             <span>·</span>${badge}
           </div>
         </header>
-        <div class="qbody">
-          ${q.en ? `<p class="stem" data-lang="en">${renderText(q.en)}</p>
-          <p class="stem" data-lang="zh">${renderText(q.zh || q.en)}</p>` : ""}
-          ${q.issue ? `<details class="fold issue">
-            <summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span><span class="fchev"></span></summary>
-            <div class="fold-body">${biText(q.issue, q.issueEn)}</div>
-          </details>` : ""}
-          ${table}${parts}
-          ${q.options ? `<ol class="opts">${opts}</ol>` : ""}
-          ${q.figure ? `<details class="fold fig">
-            <summary><span class="fico">▣</span><span class="ftitle" data-zh="图 · 展开看题图" data-en="Figure">图 · 展开看题图</span><span class="fchev"></span></summary>
-            <div class="fold-body figbox">
-              <img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}"${(() => { const d = figDims(p.slug, q.figure.src); return d ? ` width="${d.w}" height="${d.h}"` : ""; })()} loading="lazy">
-              ${hasCaption(q.figure) ? `<span class="figcap">${biText(figZh(q.figure), figEn(q.figure))}</span>` : ""}
-            </div>
-          </details>` : ""}
-          ${q.hint ? `<details class="fold hint">
-            <summary><span class="fico">?</span><span class="ftitle" data-zh="提示 · 卡住了再看" data-en="Hint · open only if stuck">提示 · 卡住了再看</span><span class="fchev"></span></summary>
-            <div class="fold-body">${biText(q.hint, q.hintEn)}</div>
-          </details>` : ""}
-          ${q.alt ? `<details class="fold alt">
-            <summary><span class="fico">↯</span>${biSpan("ftitle", `另解${altTitle(q.alt, "zh")}`, `Alt${altTitle(q.alt, "en")}`)}<span class="fchev"></span></summary>
-            <div class="fold-body">${biText(altBody(q.alt, "zh"), altBody(q.alt, "en"))}</div>
-          </details>` : ""}
-          ${sol ? `<details class="fold sol">
-            <summary><span class="fico">=</span><span class="ftitle" data-zh="参考解 · 对了答案再开" data-en="Worked answer">参考解 · 对了答案再开</span><span class="fchev"></span></summary>
-            <div class="fold-body">${sol}</div>
-          </details>` : ""}
-        </div>
+        <div class="qbody">${bodyHtml}</div>
       </article>`;
 };
 
@@ -2288,13 +2292,19 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
   }
   if (QSINGLE.length !== TOTAL_Q) throw new Error(`单题总数 ${QSINGLE.length} ≠ ${TOTAL_Q}`);
   mkdirSync(join(ROOT, "q"), { recursive: true });
+  /* P3a 灰度：只有这三页接条件分栏（qside.css / qside.js），其余单题页暂不动。 */
+  const QSIDE_SAMPLE = new Set([
+    "2026-payfong-q4",
+    "2023-peimin-p2yi4-q12",
+    "2025-chung-hwa-pre-p2yi4-q30"
+  ]);
   const NAVS = `display:flex;justify-content:space-between;gap:12px;margin:34px 0 40px;padding-top:16px;border-top:1px solid rgba(31,43,37,.14);font-size:14px`;
   const qPage = (p, q, i) => {
     const id = qIdOf(p, q);
     const prev = QSINGLE[i - 1], next = QSINGLE[i + 1];
     const stem = String(q.zh || q.en || "").replace(/\$[^$]*\$/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim().slice(0, 150);
     const label = q.label ?? q.no;
-    const body = qcard(q, p, { perm: false })
+    const body = qcard(q, p, { perm: false, side: QSIDE_SAMPLE.has(id) })
       .replace(/<details class="fold/g, '<details open class="fold')
       .replace(/data-mk-url="papers\//g, 'data-mk-url="../papers/');
     const navLink = (t, sub) => (t
@@ -2306,7 +2316,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css"></head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${QSIDE_SAMPLE.has(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=1">` : ""}</head>
 <body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
@@ -2317,6 +2327,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   </div>
 </main>
 ${LANGJS}
+${QSIDE_SAMPLE.has(id) ? `<script src="../assets/qside.js?v=1" defer></script>` : ""}
 </body></html>`;
   };
   QSINGLE.forEach(({ p, q }, i) => writeFileSync(join(ROOT, "q", `${qIdOf(p, q)}.html`), qPage(p, q, i), "utf8"));

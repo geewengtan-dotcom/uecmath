@@ -1,0 +1,32 @@
+/* qside.css —— 单题页「题干左、解答右」条件分栏（P3a 灰度）
+   只有 build.mjs 的 QSIDE_SAMPLE 里列出的页面会引用本文件；
+   分栏与否由 qside.js 在运行时按内容高度决定，不满足条件的卡保持原单栏排版。
+   窄屏（<1081）一律单栏。打印单栏。 */
+
+@media (min-width: 1081px) {
+  .qcard.qside-on .qbody {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+  }
+  /* 题干常驻：右列滚到底时左列仍贴在视口上沿 */
+  .qcard.qside-on .qmain {
+    min-width: 0;
+    position: sticky;
+    top: 14px;
+  }
+  .qcard.qside-on .qside { min-width: 0; }
+  .qcard.qside-on .qside .fold:first-child { margin-top: 0; }
+
+  /* .qcard 原本是 overflow:hidden（裁剪圆角）。hidden 会把它变成一个不滚动的
+     滚动容器，position:sticky 在里面完全失效。clip 不建立滚动容器，
+     圆角裁剪照样生效，吸顶才能工作。旧浏览器不认 clip 时退回 hidden，只是不吸顶。 */
+  .qcard.qside-on { overflow: clip; }
+}
+
+@media print {
+  .qcard.qside-on .qbody { display: block; }
+  .qcard.qside-on .qmain { position: static; }
+  .qcard.qside-on { overflow: hidden; }
+}
