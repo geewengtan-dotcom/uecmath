@@ -15,11 +15,8 @@
   .tpwrap{transition:max-width var(--dur-slow,280ms) var(--ease,cubic-bezier(.2,.7,.2,1))}
   /* 只有宽屏才放宽到 1220（内容 1180）：窄屏必须保住线上 720 的卡宽 */
   body.qp-open .tpwrap{max-width:1220px}
-  /* 宽屏收起：第一段只让右栏原地淡出（宽度不动，文字不重排），
-     90ms 后再收宽容器与左列。列宽跟 --qp-left 走 px 过渡（JS 里从当前宽到 720），
-     这样题卡只会 519→720 单调变宽，不会先被压成 317 再弹回。 */
-  body.qp-wideclosing .tpwrap{max-width:760px;transition-duration:200ms}
-  body.qp-wideclosing .tpmain{grid-template-columns:var(--qp-left,44%) 0px minmax(0,1fr);transition-duration:200ms}
+  /* 收起不再走「右栏先原地淡出、再收 90ms 后收窄容器」那套两段式：
+     宽屏收起改成幕下一次性还原（JS 的 closeWide），所以没有 qp-wideclosing 的轨道过渡。 */
   body.qp-open .tpmain{
     display:grid;
     grid-template-columns:var(--qp-left,44%) 14px minmax(0,1fr);
@@ -66,8 +63,7 @@
                transform var(--dur-slow,280ms) var(--ease,cubic-bezier(.2,.7,.2,1))
   }
   body.qp-open.qp-shown .qp-pane{opacity:1;transform:none}
-  /* 关闭：顺着收起方向滑出，不做宽度塌缩 */
-  body.qp-closing .qp-pane{opacity:0;transform:translateX(14px);transition:opacity 150ms ease,transform 175ms var(--ease,cubic-bezier(.2,.7,.2,1))}
+  /* 宽屏没有"滑出"这一步：收起是幕布盖住后一次性还原（closeWide），加的是 qp-instant */
 }
 
 /* ── 窄屏：就地上下叠堆（题在上、解在下），整页仍然滚动 ───── */
