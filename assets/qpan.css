@@ -156,6 +156,20 @@ body.qp-drag .qp-pane{transition:none}
 .qp-skel i:nth-child(2){width:70%}
 .qp-skel i:nth-child(3){width:45%}
 
+/* ── 宽屏单屏↔双屏切换的「加载」幕布（只在 ≥1081px 出现） ── */
+.qp-veil{display:none}
+@media (min-width:1081px){
+  .qp-veil{
+    position:fixed;left:0;right:0;top:57px;bottom:0;z-index:30;
+    background:var(--bg,#f4f3ef);display:flex;align-items:flex-start;justify-content:center;padding-top:24vh;
+    opacity:0;pointer-events:none;transition:opacity 70ms ease
+  }
+  body.qp-veil-on .qp-veil{opacity:1;pointer-events:auto;transition-duration:40ms}
+  .qp-veil .fold-skel{width:min(320px,70vw);padding:0}
+  .qp-veil .fold-skel .fs-line{height:10px;margin-bottom:10px}
+}
+
 @media (prefers-reduced-motion:reduce){
+  .qp-veil{transition:none!important}
   body.qp-open .tpmain,body.qp-open .qp-pane,body.qp-open .qp-split,.qp-split .qp-grip{transition:none}
 }

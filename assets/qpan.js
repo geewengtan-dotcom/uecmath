@@ -24,6 +24,24 @@
   const reduceMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   const narrow = () => !matchMedia("(min-width:1081px)").matches;
 
+  /* 「加载」幕布：只盖宽屏的单屏↔双屏切换（整页重排最卡的那一下），
+     窄屏保持原有就地动效；双屏内换题不走幕布。淡入 40ms、淡出 70ms，收起时总计不超过约 160ms。 */
+  let veil = null, veilBusy = false;
+  const wait = (ms) => new Promise((r) => setTimeout(r, reduceMotion() ? 0 : ms));
+  function veilOn() {
+    if (!veil) {
+      veil = document.createElement("div");
+      veil.className = "qp-veil";
+      veil.setAttribute("aria-hidden", "true");
+      const en = document.body.dataset.lang === "en";
+      veil.innerHTML = `<div class="fold-skel"><span class="fs-line"></span><span class="fs-line"></span><span class="fs-line short"></span><span class="fs-txt">${en ? "Loading…" : "分屏加载中…"}</span></div>`;
+      document.body.append(veil);
+    }
+    void veil.offsetWidth;
+    document.body.classList.add("qp-veil-on");
+    return wait(45);
+  }
+  const veilOff = () => { document.body.classList.remove("qp-veil-on"); setTimeout(() => (veilBusy = false), reduceMotion() ? 0 : 80); };
   const st = { i: null, open: false, left: 44, hPx: 0, part: null, kind: null, closing: false };
   let pane = null, split = null, body = null, ratio = null, wideTimer = 0, pxTimer = 0;
 
@@ -152,7 +170,9 @@
 
   /* ---------- 打开 ---------- */
   async function openPane(card, kind, partLabel) {
-    if (!card) return;
+    if (!card || veilBusy) return;
+    const veiled = !st.open && !narrow();
+    if (veiled) { veilBusy = true; await veilOn(); }
     build();
     const i = card.dataset.i;
     const rawNo = ((card.querySelector(".tpqno-inline b") || {}).textContent || card.id).trim().replace(/\s+/g, " ");
@@ -191,7 +211,7 @@
     const hintD = needHint ? card.querySelector('details.fold[data-k="hint"]') : null;
     const solD = needSol ? card.querySelector('details.fold[data-k="sol"]') : null;
     const [hintHtml, solHtml] = await Promise.all([ensure(hintD), ensure(solD)]);
-    if (st.i !== i || st.kind !== kind || (st.part || null) !== (partLabel || null)) return; // 期间换了目标
+    if (st.i !== i || st.kind !== kind || (st.part || null) !== (partLabel || null)) { if (veiled) veilOff(); return; } // 期间换了目标
 
     const hTxt = hintHtml ? cutByLabel(hintHtml, labels, partLabel) : "";
     const sTxt = solHtml ? pickRows(solHtml, partLabel) : "";
@@ -213,6 +233,7 @@
       alignCard(card);
       const sel = getSelection();
       if (sel && sel.rangeCount) sel.removeAllRanges();
+      if (veiled) veilOff();
     });
   }
 
@@ -291,11 +312,12 @@
   }
 
   function requestClose() {
-    if (!st.open || st.closing) return;
+    if (!st.open || st.closing || veilBusy) return;
     st.closing = true;
     document.body.classList.remove("qp-pulling");
     document.body.classList.add("qp-closing");
     const wide = !narrow();
+    if (wide) { veilBusy = true; veilOn(); setTimeout(veilOff, 90); }
     if (!wide) pinPane();
     // 宽屏分两段：先让右栏原地淡出（宽度不动，避免文字重排），淡完再收宽容器与左列
     else {
