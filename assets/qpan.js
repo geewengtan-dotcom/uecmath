@@ -450,16 +450,20 @@
     true
   );
 
+  /* 手机上没地方"双击"：触屏窄屏点一次就展开；桌面保留单击划词、双击才定位 */
+  let lastPointer = "mouse";
+  main.addEventListener("pointerdown", (ev) => { lastPointer = ev.pointerType || "mouse"; }, true);
+
   main.addEventListener("click", (ev) => {
     const part = ev.target.closest(".tppart");
     if (!part) return;
-    // 单击留给"选中文字/划词"，只有双击才定位到右栏
-    if (ev.detail !== 2) return;
+    const oneTap = lastPointer === "touch" && matchMedia("(max-width:1080px)").matches;
+    if (oneTap ? ev.detail !== 1 : ev.detail !== 2) return;
     const card = part.closest(".tpqcard");
     if (!card) return;
     const labelTxt = ((part.querySelector(".plabel") || {}).textContent || "").trim();
     if (st.open && st.i === card.dataset.i && st.part === labelTxt && st.kind === "part") {
-      requestClose(); // 同一小问再双击 → 收回
+      requestClose(); // 同一小问再点/再双击 → 收回
       return;
     }
     if (!card.querySelector('details.fold[data-k="sol"]')) return;
