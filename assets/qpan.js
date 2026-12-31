@@ -239,6 +239,7 @@
     st.open = true;
     pane.classList.remove("qp-ready");
     requestAnimationFrame(() => {
+      if (narrow()) blockBig(body); // 只在窄栏把大公式摆成独行；宽屏栏够宽，保持原样
       if (narrow()) st.hPx = pane.getBoundingClientRect().height;
       label();
       pane.classList.add("qp-ready");
@@ -248,6 +249,32 @@
       const sel = getSelection();
       if (sel && sel.rangeCount) sel.removeAllRanges();
       if (veiled) veilOff();
+    });
+  }
+
+  /* 大运算符公式（积分、求和、堆叠分数）在窄栏里自己占一行。
+     它们会把行盒撑高，和上下行挤在一起——密度一高就"糊成一团"。
+     判据不认 LaTeX 关键字，直接量渲染后的高度：超过行高 1.55 倍就算大。
+     紧跟的标点一起挪进块里，免得标点单独落到下一行（对齐参考教材的排法）。 */
+  function blockBig(root) {
+    if (!root) return;
+    const lh = parseFloat(getComputedStyle(root).lineHeight) || 25;
+    const limit = lh * 1.55;
+    [...root.querySelectorAll(".katex")].forEach((k) => {
+      if (!k.isConnected || k.closest(".qp-big") || k.closest(".katex-display")) return;
+      if (k.getBoundingClientRect().height <= limit) return;
+      const wrap = document.createElement("span");
+      wrap.className = "qp-big";
+      k.replaceWith(wrap);
+      wrap.append(k);
+      const nx = wrap.nextSibling;
+      if (nx && nx.nodeType === 3) {
+        const m = /^([，。；、,.;:）)])/.exec(nx.nodeValue);
+        if (m) {
+          nx.nodeValue = nx.nodeValue.slice(m[1].length);
+          wrap.append(document.createTextNode(m[1]));
+        }
+      }
     });
   }
 
