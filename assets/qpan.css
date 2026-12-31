@@ -124,6 +124,8 @@
   font-size:13.5px;line-height:1.8;color:var(--body,#42382a)}
 .qp-hint h4{margin:0 0 3px;font:600 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050)}
 .qp-sol h4{margin:0;padding:8px 12px 0;font:600 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050)}
+/* 大运算符公式独自成行：积分、求和、堆叠分数挤在密排句子里会糊成一团 */
+.qp-hint .qp-big,.qp-sol .qp-big{display:block;margin:2px 0}
 .qp-hint .katex{font-size:.98em}
 
 /* 解答行沿用站内 .srow / .slabel / .stext 的既有外观，只把容器换成卡片 */
