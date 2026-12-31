@@ -43,7 +43,7 @@
   }
   const veilOff = () => { document.body.classList.remove("qp-veil-on"); setTimeout(() => (veilBusy = false), reduceMotion() ? 0 : 80); };
   const st = { i: null, open: false, left: 44, hPx: 0, part: null, kind: null, closing: false };
-  let pane = null, split = null, body = null, ratio = null, wideTimer = 0, pxTimer = 0;
+  let pane = null, split = null, body = null, ratio = null, pxTimer = 0;
 
   /* ---------- 组装 ---------- */
   function build() {
@@ -307,7 +307,7 @@
     st.i = null;
     st.part = null;
     st.kind = null;
-    document.body.classList.remove("qp-open", "qp-shown", "qp-closing", "qp-wideclosing", "qp-pulling", "qp-sized");
+    document.body.classList.remove("qp-open", "qp-shown", "qp-closing", "qp-pulling", "qp-sized");
     if (pane) pane.classList.remove("qp-ready");
     if (body) body.innerHTML = "";
     document.querySelectorAll(".part.qp-hit").forEach((p) => p.classList.remove("qp-hit"));
@@ -331,7 +331,6 @@
     veilBusy = true;
     await veilOn();
     clearTimeout(pxTimer);
-    clearTimeout(wideTimer);
     const card = st.i != null ? main.querySelector(`.tpqcard[data-i="${st.i}"]`) : null;
     const top0 = card ? card.getBoundingClientRect().top : null;
     document.body.classList.add("qp-instant");
@@ -347,38 +346,26 @@
     setTimeout(() => document.body.classList.remove("qp-instant"), 120);
   }
 
+  /* 窄屏收起：面板钉在原地、下移淡出，180ms 后复原并清空。
+     宽屏收起走 closeWide（幕下一次性还原），旧的两段式轨道收窄已删除。 */
   function requestClose() {
     if (!st.open || st.closing || veilBusy) return;
     st.closing = true;
     document.body.classList.remove("qp-pulling");
     if (!narrow()) { closeWide(); return; }
     document.body.classList.add("qp-closing");
-    const wide = false;
-    if (!wide) pinPane();
-    // 宽屏分两段：先让右栏原地淡出（宽度不动，避免文字重排），淡完再收宽容器与左列
-    else {
-      clearTimeout(pxTimer); // 别让展开时那笔 % 复位在收起途中改掉列宽
-      const card = st.i != null ? main.querySelector(`.tpqcard[data-i="${st.i}"]`) : null;
-      const startW = card ? Math.round(card.getBoundingClientRect().width) : 0;
-      const endW = Math.min(760, innerWidth) - 40;
-      if (startW) document.documentElement.style.setProperty("--qp-left", startW + "px");
-      wideTimer = setTimeout(() => {
-        document.documentElement.style.setProperty("--qp-left", endW + "px");
-        document.body.classList.add("qp-wideclosing");
-      }, 90);
-    }
+    pinPane();
     requestAnimationFrame(() =>
       requestAnimationFrame(() => {
-        pane.style.transform = wide ? "translateX(14px)" : "translateY(120px)";
+        pane.style.transform = "translateY(120px)";
         pane.style.opacity = "0";
       })
     );
     setTimeout(() => {
-      clearTimeout(wideTimer);
       pane.style.cssText = "";
       st.closing = false;
       closeNow();
-    }, wide ? 320 : 180);
+    }, 180);
   }
 
   /* ---------- 抓手拖动 ---------- */
