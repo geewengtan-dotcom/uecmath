@@ -169,6 +169,9 @@ body.qp-drag .qp-pane{transition:none}
   .qp-veil .fold-skel .fs-line{height:10px;margin-bottom:10px}
 }
 
+/* 幕下切换：一步到位，不要任何过渡 */
+body.qp-instant .tpwrap,body.qp-instant .tpmain,body.qp-instant .qp-pane,body.qp-instant .qp-split{transition:none!important}
+
 @media (prefers-reduced-motion:reduce){
   .qp-veil{transition:none!important}
   body.qp-open .tpmain,body.qp-open .qp-pane,body.qp-open .qp-split,.qp-split .qp-grip{transition:none}

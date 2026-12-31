@@ -311,13 +311,35 @@
     pane.style.margin = "0";
   }
 
+  /* 宽屏收起：幕布盖住 → 幕下一次性还原（qp-instant 关掉过渡）→ 揭开。
+     和打开那一半同一套逻辑；还原时把当前题卡钉回原视口位置，揭开后不跳。 */
+  async function closeWide() {
+    veilBusy = true;
+    await veilOn();
+    clearTimeout(pxTimer);
+    clearTimeout(wideTimer);
+    const card = st.i != null ? main.querySelector(`.tpqcard[data-i="${st.i}"]`) : null;
+    const top0 = card ? card.getBoundingClientRect().top : null;
+    document.body.classList.add("qp-instant");
+    if (pane) pane.style.cssText = "";
+    closeNow();
+    await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+    if (card && card.isConnected && top0 != null) {
+      const d = card.getBoundingClientRect().top - top0;
+      if (Math.abs(d) > 1) window.scrollBy({ top: d, behavior: "auto" });
+    }
+    st.closing = false;
+    veilOff();
+    setTimeout(() => document.body.classList.remove("qp-instant"), 120);
+  }
+
   function requestClose() {
     if (!st.open || st.closing || veilBusy) return;
     st.closing = true;
     document.body.classList.remove("qp-pulling");
+    if (!narrow()) { closeWide(); return; }
     document.body.classList.add("qp-closing");
-    const wide = !narrow();
-    if (wide) { veilBusy = true; veilOn(); setTimeout(veilOff, 90); }
+    const wide = false;
     if (!wide) pinPane();
     // 宽屏分两段：先让右栏原地淡出（宽度不动，避免文字重排），淡完再收宽容器与左列
     else {
