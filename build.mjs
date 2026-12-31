@@ -984,7 +984,7 @@ const paperHtml = (p) => {
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}${QSIDE_ALL_PAPERS ? `<link rel="stylesheet" href="../assets/qside.css?v=2">` : ""}</head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}${QSIDE_ALL_PAPERS ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}</head>
 <body data-lang="zh"${QSIDE_ALL_PAPERS ? ` data-qside="paper"` : ""}>
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
@@ -1022,7 +1022,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   });
 </script>
 ${LANGJS}
-${QSIDE_ALL_PAPERS ? `<script src="../assets/qside.js?v=2" defer></script>` : ""}
+${QSIDE_ALL_PAPERS ? `<script src="../assets/qside.js?v=3" defer></script>` : ""}
 </body></html>`;
 };
 
@@ -2318,19 +2318,22 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
   }
   if (QSINGLE.length !== TOTAL_Q) throw new Error(`单题总数 ${QSINGLE.length} ≠ ${TOTAL_Q}`);
   mkdirSync(join(ROOT, "q"), { recursive: true });
-  /* P3a 灰度：只有这三页接条件分栏（qside.css / qside.js），其余单题页暂不动。 */
+  /* P3a：单题页条件分栏。1,401 页全量接入（先做过 3 页灰度），
+     分栏与否仍由 qside.js 按卡高逐页决定；窄屏一律单栏。 */
+  const QSIDE_ALL_SINGLE = true;
   const QSIDE_SAMPLE = new Set([
     "2026-payfong-q4",
     "2023-peimin-p2yi4-q12",
     "2025-chung-hwa-pre-p2yi4-q30"
   ]);
+  const sideOn = (id) => QSIDE_ALL_SINGLE || QSIDE_SAMPLE.has(id);
   const NAVS = `display:flex;justify-content:space-between;gap:12px;margin:34px 0 40px;padding-top:16px;border-top:1px solid rgba(31,43,37,.14);font-size:14px`;
   const qPage = (p, q, i) => {
     const id = qIdOf(p, q);
     const prev = QSINGLE[i - 1], next = QSINGLE[i + 1];
     const stem = String(q.zh || q.en || "").replace(/\$[^$]*\$/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim().slice(0, 150);
     const label = q.label ?? q.no;
-    const body = qcard(q, p, { perm: false, side: QSIDE_SAMPLE.has(id) })
+    const body = qcard(q, p, { perm: false, side: sideOn(id) })
       .replace(/<details class="fold/g, '<details open class="fold')
       .replace(/data-mk-url="papers\//g, 'data-mk-url="../papers/');
     const navLink = (t, sub) => (t
@@ -2342,7 +2345,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${QSIDE_SAMPLE.has(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=2">` : ""}</head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}</head>
 <body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
@@ -2353,7 +2356,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   </div>
 </main>
 ${LANGJS}
-${QSIDE_SAMPLE.has(id) ? `<script src="../assets/qside.js?v=2" defer></script>` : ""}
+${sideOn(id) ? `<script src="../assets/qside.js?v=3" defer></script>` : ""}
 </body></html>`;
   };
   QSINGLE.forEach(({ p, q }, i) => writeFileSync(join(ROOT, "q", `${qIdOf(p, q)}.html`), qPage(p, q, i), "utf8"));
