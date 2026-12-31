@@ -127,6 +127,7 @@
 .qp-hint{margin:9px 12px 0;border:1px solid var(--line,#e2d7c0);border-radius:var(--r-sm,6px);padding:8px 11px;
   font-size:13.5px;line-height:1.8;color:var(--body,#42382a)}
 .qp-hint h4{margin:0 0 3px;font:600 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050)}
+.qp-sol h4{margin:0;padding:8px 12px 0;font:600 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050)}
 .qp-hint .katex{font-size:.98em}
 
 /* 解答行沿用站内 .srow / .slabel / .stext 的既有外观，只把容器换成卡片 */
@@ -156,6 +157,23 @@ body.qp-drag .qp-pane{transition:none}
 .qp-skel i:nth-child(2){width:70%}
 .qp-skel i:nth-child(3){width:45%}
 
+/* ── 宽屏单屏↔双屏切换的「加载」幕布（只在 ≥1081px 出现） ── */
+.qp-veil{display:none}
+@media (min-width:1081px){
+  .qp-veil{
+    position:fixed;left:0;right:0;top:57px;bottom:0;z-index:30;
+    background:var(--bg,#f4f3ef);display:flex;align-items:flex-start;justify-content:center;padding-top:24vh;
+    opacity:0;pointer-events:none;transition:opacity 70ms ease
+  }
+  body.qp-veil-on .qp-veil{opacity:1;pointer-events:auto;transition-duration:40ms}
+  .qp-veil .fold-skel{width:min(320px,70vw);padding:0}
+  .qp-veil .fold-skel .fs-line{height:10px;margin-bottom:10px}
+}
+
+/* 幕下切换：一步到位，不要任何过渡 */
+body.qp-instant .tpwrap,body.qp-instant .tpmain,body.qp-instant .qp-pane,body.qp-instant .qp-split{transition:none!important}
+
 @media (prefers-reduced-motion:reduce){
+  .qp-veil{transition:none!important}
   body.qp-open .tpmain,body.qp-open .qp-pane,body.qp-open .qp-split,.qp-split .qp-grip{transition:none}
 }

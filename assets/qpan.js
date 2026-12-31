@@ -24,6 +24,24 @@
   const reduceMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   const narrow = () => !matchMedia("(min-width:1081px)").matches;
 
+  /* 「加载」幕布：只盖宽屏的单屏↔双屏切换（整页重排最卡的那一下），
+     窄屏保持原有就地动效；双屏内换题不走幕布。淡入 40ms、淡出 70ms，收起时总计不超过约 160ms。 */
+  let veil = null, veilBusy = false;
+  const wait = (ms) => new Promise((r) => setTimeout(r, reduceMotion() ? 0 : ms));
+  function veilOn() {
+    if (!veil) {
+      veil = document.createElement("div");
+      veil.className = "qp-veil";
+      veil.setAttribute("aria-hidden", "true");
+      const en = document.body.dataset.lang === "en";
+      veil.innerHTML = `<div class="fold-skel"><span class="fs-line"></span><span class="fs-line"></span><span class="fs-line short"></span><span class="fs-txt">${en ? "Loading…" : "分屏加载中…"}</span></div>`;
+      document.body.append(veil);
+    }
+    void veil.offsetWidth;
+    document.body.classList.add("qp-veil-on");
+    return wait(45);
+  }
+  const veilOff = () => { document.body.classList.remove("qp-veil-on"); setTimeout(() => (veilBusy = false), reduceMotion() ? 0 : 80); };
   const st = { i: null, open: false, left: 44, hPx: 0, part: null, kind: null, closing: false };
   let pane = null, split = null, body = null, ratio = null, wideTimer = 0, pxTimer = 0;
 
@@ -152,7 +170,9 @@
 
   /* ---------- 打开 ---------- */
   async function openPane(card, kind, partLabel) {
-    if (!card) return;
+    if (!card || veilBusy) return;
+    const veiled = !st.open && !narrow();
+    if (veiled) { veilBusy = true; await veilOn(); }
     build();
     const i = card.dataset.i;
     const rawNo = ((card.querySelector(".tpqno-inline b") || {}).textContent || card.id).trim().replace(/\s+/g, " ");
@@ -181,6 +201,10 @@
     document.body.classList.add("qp-open");
 
     pane.querySelector(".qp-qno").textContent = partLabel ? `${qno} · ${partLabel}` : qno;
+    // 头部副标题跟着这一栏实际显示的内容走：点提示就写「提示」，不要永远挂「提示与参考解」
+    const subKind = kind === "hint" ? "提示" : kind === "sol" ? "参考解" : "提示与参考解";
+    pane.querySelector(".qp-sub").textContent = subKind;
+    pane.setAttribute("aria-label", subKind);
     body.innerHTML = '<div class="qp-skel"><i></i><i></i><i></i></div>';
     place(card);
     label();
@@ -191,16 +215,26 @@
     const hintD = needHint ? card.querySelector('details.fold[data-k="hint"]') : null;
     const solD = needSol ? card.querySelector('details.fold[data-k="sol"]') : null;
     const [hintHtml, solHtml] = await Promise.all([ensure(hintD), ensure(solD)]);
-    if (st.i !== i || st.kind !== kind || (st.part || null) !== (partLabel || null)) return; // 期间换了目标
+    if (st.i !== i || st.kind !== kind || (st.part || null) !== (partLabel || null)) { if (veiled) veilOff(); return; } // 期间换了目标
 
     const hTxt = hintHtml ? cutByLabel(hintHtml, labels, partLabel) : "";
     const sTxt = solHtml ? pickRows(solHtml, partLabel) : "";
-    const hHead = partLabel ? `${partLabel} · 提示` : "提示";
+    // 正文里只有一段时不再重复小标题（头部已经写了类型）；两段都有才各自标「提示」「参考解」
+    const both = !!hTxt && !!sTxt;
+    const hHead = "提示";
+    const sHead = "参考解";
 
     body.innerHTML =
-      (hTxt ? `<div class="qp-hint"><h4>${hHead}</h4>${hTxt}</div>` : "") +
-      (sTxt ? `<div class="qp-sol">${sTxt}</div>` : "") ||
+      (hTxt ? `<div class="qp-hint">${both ? `<h4>${hHead}</h4>` : ""}${hTxt}</div>` : "") +
+      (sTxt ? `<div class="qp-sol">${both ? `<h4>${sHead}</h4>` : ""}${sTxt}</div>` : "") ||
       `<div class="qp-skel">这一题没有${needHint ? "提示" : ""}${needHint && needSol ? "与" : ""}${needSol ? "参考解" : ""}。</div>`;
+    pane.querySelector(".qp-sub").textContent = both
+      ? "提示与参考解"
+      : hTxt
+        ? "提示"
+        : sTxt
+          ? "参考解"
+          : subKind;
 
     st.open = true;
     pane.classList.remove("qp-ready");
@@ -213,6 +247,7 @@
       alignCard(card);
       const sel = getSelection();
       if (sel && sel.rangeCount) sel.removeAllRanges();
+      if (veiled) veilOff();
     });
   }
 
@@ -290,12 +325,35 @@
     pane.style.margin = "0";
   }
 
+  /* 宽屏收起：幕布盖住 → 幕下一次性还原（qp-instant 关掉过渡）→ 揭开。
+     和打开那一半同一套逻辑；还原时把当前题卡钉回原视口位置，揭开后不跳。 */
+  async function closeWide() {
+    veilBusy = true;
+    await veilOn();
+    clearTimeout(pxTimer);
+    clearTimeout(wideTimer);
+    const card = st.i != null ? main.querySelector(`.tpqcard[data-i="${st.i}"]`) : null;
+    const top0 = card ? card.getBoundingClientRect().top : null;
+    document.body.classList.add("qp-instant");
+    if (pane) pane.style.cssText = "";
+    closeNow();
+    await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+    if (card && card.isConnected && top0 != null) {
+      const d = card.getBoundingClientRect().top - top0;
+      if (Math.abs(d) > 1) window.scrollBy({ top: d, behavior: "auto" });
+    }
+    st.closing = false;
+    veilOff();
+    setTimeout(() => document.body.classList.remove("qp-instant"), 120);
+  }
+
   function requestClose() {
-    if (!st.open || st.closing) return;
+    if (!st.open || st.closing || veilBusy) return;
     st.closing = true;
     document.body.classList.remove("qp-pulling");
+    if (!narrow()) { closeWide(); return; }
     document.body.classList.add("qp-closing");
-    const wide = !narrow();
+    const wide = false;
     if (!wide) pinPane();
     // 宽屏分两段：先让右栏原地淡出（宽度不动，避免文字重排），淡完再收宽容器与左列
     else {
