@@ -220,12 +220,18 @@
     .kinfo{display:none}
     .work.open{flex-direction:column;align-items:center}
     .work{position:relative}
-    .work.open .left{width:100%;max-width:760px;height:var(--ps-top,44%);flex:none}
-    .work.open .split{display:flex;width:100%;max-width:760px;height:18px;cursor:row-resize;touch-action:none}
+    /* 开合两态、以及跨 1080 断点，题卡都是同一个 720（和线上卡宽、宽屏收起态一致），不再 718↔758 跳 40px */
+    .left{width:100%;max-width:720px}
+    .work.open .left{width:100%;max-width:720px;height:var(--ps-top,44%);flex:none}
+    /* 抓手只在展开态存在：收起后直接拿掉。否则它的宽度要从整行宽慢慢缩到 0，
+       这几十毫秒里它撑爆一行，居中对齐把题卡往左推再滑回来，就是「突然横向」 */
+    .split{transition:opacity var(--dur) var(--ease)}
+    .work:not(.open) .split{display:none}
+    .work.open .split{display:flex;align-self:center;width:100%;max-width:720px;height:18px;cursor:row-resize;touch-action:none}
     .work.open .split::before{width:100%;height:40px}
     .work.open .split .grip{width:48px;height:4px;background:var(--line-strong)}
     .work.open .split:hover .grip,.work.open.drag .split .grip{width:76px;height:5px;background:var(--accent)}
-    .work.open .right{display:flex;width:100%;max-width:760px;height:auto;flex:1;transform:none}
+    .work.open .right{display:flex;width:100%;max-width:720px;height:auto;flex:1;transform:none}
     .work.open .right .rcard{height:100%}
     .work:not(.open) .right{display:none}
     /* 窄屏收起走上下：底块往下滑出，而不是像分栏那样往右缩 */
