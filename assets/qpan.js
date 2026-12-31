@@ -42,7 +42,7 @@
     return wait(45);
   }
   const veilOff = () => { document.body.classList.remove("qp-veil-on"); setTimeout(() => (veilBusy = false), reduceMotion() ? 0 : 80); };
-  const st = { i: null, open: false, left: 44, hPx: 0, part: null, kind: null, closing: false };
+  const st = { i: null, open: false, left: 58, hPx: 0, part: null, kind: null, closing: false };
   let pane = null, split = null, body = null, ratio = null, pxTimer = 0;
 
   /* ---------- 组装 ---------- */
@@ -421,7 +421,7 @@
           }
         } else {
           const r = host.getBoundingClientRect();
-          st.left = Math.max(34, Math.min(60, Math.round(((ev.clientX - r.left) / r.width) * 100)));
+          st.left = Math.max(34, Math.min(63, Math.round(((ev.clientX - r.left) / r.width) * 100)));
           document.documentElement.style.setProperty("--qp-left", st.left + "%");
           label();
         }

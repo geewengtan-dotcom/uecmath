@@ -19,7 +19,7 @@
      宽屏收起改成幕下一次性还原（JS 的 closeWide），所以没有 qp-wideclosing 的轨道过渡。 */
   body.qp-open .tpmain{
     display:grid;
-    grid-template-columns:var(--qp-left,44%) 14px minmax(0,1fr);
+    grid-template-columns:var(--qp-left,58%) 14px minmax(0,1fr);
     grid-template-areas:"head head head" "filt filt filt" "bar bar bar" "list split pane" "note note note";
     grid-template-rows:auto auto auto 1fr auto;
     align-items:start;
