@@ -31,10 +31,11 @@ createServer((req, res) => {
     const h = { "content-type": mime, "content-length": body.length };
     if (gzOk) h["content-encoding"] = "gzip";
     if (/^\/(assets|api)\//.test(p)) h["cache-control"] = "public, max-age=604800";
-    else h["cache-control"] = "no-cache";
+    else h["cache-control"] = "no-store, no-cache, must-revalidate";
     res.writeHead(200, h);
     res.end(body);
   } catch { res.writeHead(500); res.end("500"); }
-}).listen(PORT, "127.0.0.1", () => {
+}).listen(PORT, process.env.HOST || "127.0.0.1", () => {
   console.log(`preview: http://127.0.0.1:${PORT}/chapters/practice-22.html`);
+  if ((process.env.HOST || "") === "0.0.0.0") console.log(`LAN: http://<本机IP>:${PORT}/  （手机同一 Wi-Fi 可访问）`);
 });

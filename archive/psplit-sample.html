@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>uecmath · 练习题页样张（紧凑页头 + 双栏平移）</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<script src="../assets/katex/katex.min.js"></script>
+<style>
+  /* 只用本站 token：暖纸底、墨色、accent #2c4788、圆角 10/6/4、不加投影 */
+  :root{
+    --bg:#f4f3ef; --surface:#fff; --subtle:#f2f1ed;
+    --line:#e8e6e0; --line-strong:#d3d0c7;
+    --ink:#1b1a17; --body:#3b3934; --muted:#66635b; --faint:#8c8880;
+    --accent:#2c4788; --accent-soft:color-mix(in srgb,var(--accent) 8%,transparent);
+    --accent-line:color-mix(in srgb,var(--accent) 24%,transparent);
+    --r-sm:6px; --r-md:10px; --radius:4px;
+    --sans:"Hanken Grotesk","Inter","Noto Sans SC","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;
+    --serif:"Newsreader","Noto Serif SC","Songti SC",Georgia,serif;
+    --mono:"IBM Plex Mono","JetBrains Mono","Cascadia Code",Consolas,monospace;
+    --dur-fast:150ms; --dur:220ms; --dur-slow:280ms;
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.75;
+    -webkit-font-smoothing:antialiased;display:flex;flex-direction:column;overflow:hidden}
+
+  /* ── 1 顶栏 48px ───────────────────────────────── */
+  .top{height:48px;flex:none;border-bottom:1px solid var(--line)}
+  .top-in{max-width:1180px;height:100%;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:16px;position:relative}
+  .brand{display:flex;align-items:center;gap:7px;color:var(--ink);font-weight:700;font-size:14px;white-space:nowrap}
+  .brand i{width:23px;height:23px;border-radius:6px;background:var(--ink);color:var(--bg);display:grid;place-items:center;
+    font-family:var(--serif);font-style:normal;font-size:14px}
+  .nav{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:2px}
+  .nav button{border:0;background:none;font:500 12.5px var(--sans);color:var(--body);padding:4px 9px;border-radius:var(--r-sm);cursor:pointer;
+    transition:background var(--dur-fast) var(--ease),color var(--dur-fast) var(--ease)}
+  .nav button:hover{background:var(--subtle);color:var(--ink)}
+  .nav button.on{background:var(--subtle);color:var(--ink);font-weight:600}
+  .top-r{margin-left:auto;display:flex;align-items:center;gap:6px}
+  .seg{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--surface);border-radius:var(--r-sm);padding:1px}
+  .seg button{border:0;background:none;font:600 10.5px var(--mono);color:var(--faint);height:22px;padding:0 7px;border-radius:4px;cursor:pointer}
+  .seg button.on{background:var(--subtle);color:var(--ink)}
+  .pill{height:24px;padding:0 8px;border:1px solid var(--line);background:var(--surface);border-radius:var(--r-sm);
+    font:500 11.5px var(--sans);color:var(--body);cursor:pointer;white-space:nowrap}
+  .pill:hover{border-color:var(--line-strong);color:var(--ink)}
+  .cta{height:24px;padding:0 10px;border:0;border-radius:var(--r-sm);background:var(--ink);color:#fff;font:600 11.5px var(--sans);cursor:pointer}
+
+  /* ── 2 页头：换小节 + 标题 + kicker，44px ─────── */
+  .pagehead{flex:none}
+  .ph-in{max-width:1180px;margin:0 auto;padding:5px 16px 4px;display:flex;align-items:baseline;gap:10px;min-height:44px}
+  .back{font:500 11.5px var(--mono);color:var(--muted);text-decoration:none;padding:2px 5px;border-radius:var(--radius);white-space:nowrap}
+  .back:hover{color:var(--accent);background:var(--accent-soft)}
+  h1{margin:0;font:600 22px/1.25 var(--serif);color:var(--ink);letter-spacing:-.01em;white-space:nowrap}
+  .vtag{color:var(--accent);font-weight:700}
+  .kick{font:500 10.5px var(--mono);color:var(--faint);white-space:nowrap;margin-left:auto;padding-right:2px}
+  .kick b{color:var(--muted);font-weight:600}
+
+  /* ── 3 进度 + 小节 chip：一行 32px ─────────────── */
+  .strip{flex:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .strip-in{max-width:1180px;margin:0 auto;padding:4px 16px;display:flex;align-items:center;gap:8px;min-height:32px}
+  .prog{display:inline-flex;align-items:center;gap:6px;font:500 11px var(--mono);color:var(--muted);
+    padding-right:8px;border-right:1px solid var(--line);white-space:nowrap}
+  .prog b{color:var(--ink);font-weight:700}
+  .bar{width:44px;height:4px;border-radius:999px;background:#e6e3dd;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:var(--ink);transition:width var(--dur-slow) var(--ease)}
+  .chip{display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 8px;border:1px solid var(--line);
+    background:var(--surface);border-radius:var(--r-sm);font:500 12px var(--sans);color:var(--muted);cursor:pointer;white-space:nowrap;
+    transition:border-color var(--dur-fast) var(--ease),color var(--dur-fast) var(--ease)}
+  .chip:hover{border-color:var(--line-strong);color:var(--ink)}
+  .chip.on{color:var(--ink);border-color:var(--line-strong);font-weight:600}
+  .chip em{font:500 10.5px var(--mono);color:var(--faint);font-style:normal}
+  .strip-r{margin-left:auto;display:flex;align-items:center;gap:6px}
+
+  /* ── 4 工作区：左栏让位，右栏平移进来 ─────────── */
+  .stage{flex:1;min-height:0;display:flex;justify-content:center;padding:8px 16px 10px}
+  .work{width:100%;max-width:1180px;height:100%;display:flex;align-items:flex-start;justify-content:center;--ps-left:44%}
+
+  .left{width:min(720px,100%);flex:none;min-width:0;height:100%;overflow:auto;padding-right:2px;
+    transition:width var(--dur-slow) var(--ease),height var(--dur) var(--ease);scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent}
+  .left::-webkit-scrollbar{width:5px}
+  .left::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:999px}
+  .work.open .left{width:var(--ps-left)}
+
+  /* 小节标题：跟线上 .tpsec h2 同款（20px 衬线 + 一条深色细线），给阅读一个落点 */
+  .sect{display:flex;align-items:baseline;gap:10px;padding:0 0 8px;margin:0 0 14px;border-bottom:1px solid var(--ink)}
+  .sect h2{margin:0;font:600 20px/1.5 var(--serif);color:var(--ink);letter-spacing:-.01em}
+  .sect .sn{margin-left:auto;font:500 11.5px var(--mono);color:var(--faint)}
+
+  /* 卡片＝「题头(卡片外) + 白卡(卡片内)」，跟线上练习题页 article.tpqcard / .tpcard 一致 */
+  .qcard{background:none;border:0;border-radius:0;padding:0;margin:0 0 26px}
+  .qcard:last-child{margin-bottom:0}
+  .chead{margin:0 0 12px}
+  .cqno{display:flex;align-items:baseline;gap:8px;min-height:24px}
+  .cqno .idx{font:500 12px var(--mono);color:var(--faint)}
+  .cqno b{font:700 13.5px var(--mono);color:var(--ink);letter-spacing:.01em}
+  .qcard.active .cqno b{color:var(--accent)}
+  .cqno .pct{font:500 11px var(--mono);color:var(--faint)}
+  .cqno .cmeta-r{margin-left:auto;display:flex;align-items:center;gap:6px}
+  .cmeta-r a{color:var(--accent);text-decoration:none;padding:1px 4px;border-radius:var(--radius);font:500 11px var(--mono)}
+  .cmeta-r a:hover{background:var(--accent-soft)}
+  .mini{border:1px solid var(--line);background:none;border-radius:var(--r-sm);font:500 11.5px var(--sans);
+    color:var(--muted);height:26px;padding:0 10px 0 8px;cursor:pointer;white-space:nowrap}
+  .mini:hover{border-color:var(--line-strong);color:var(--ink)}
+  /* 题源/难度那一行，跟线上 .qcolophon 同字号同色 */
+  .colophon{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:8px 0 0;
+    font-size:12.5px;line-height:20px;color:var(--muted)}
+  .colophon .sep{color:var(--faint)}
+  .colophon .lv{color:var(--accent);font-weight:600}
+  .tpcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:22px 22px 18px}
+  .qcard.active .tpcard{border-color:var(--line-strong)}
+
+  .stem{font-size:15px;line-height:1.95;color:var(--ink);margin:0 0 12px}
+  .parts{display:flex;flex-direction:column;gap:1px;margin:0 -9px}
+  .part{display:grid;grid-template-columns:46px 1fr auto;gap:8px;align-items:start;padding:4px 9px;
+    border:1px solid transparent;border-radius:var(--r-sm);cursor:pointer;
+    transition:background var(--dur-fast) var(--ease),border-color var(--dur-fast) var(--ease)}
+  .part:hover{background:var(--subtle)}
+  .part.hit{background:var(--accent-soft);border-color:var(--accent-line)}
+  .part .pid{font:700 12px var(--mono);color:var(--accent);padding-top:3px;white-space:nowrap}
+  .part .ptx{font-size:14.5px;line-height:1.7;color:var(--ink);min-width:0}
+  .part .pm{font:500 10.5px var(--mono);color:var(--faint);text-align:right;padding-top:4px;white-space:nowrap}
+  .part .pm i{display:block;font:500 10px var(--sans);color:var(--accent);opacity:0;transition:opacity var(--dur-fast) var(--ease);font-style:normal}
+  .part.hit .pm i{opacity:1}
+
+  .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:14px 0 0;padding:0;list-style:none}
+  .opt{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:3px;
+    background:var(--surface);cursor:pointer;min-width:0;overflow-x:auto;font-size:14px;line-height:1.8;color:var(--body)}
+  .opt:hover{border-color:var(--line-strong);background:var(--subtle)}
+  .opt b{font:600 11px var(--mono);color:var(--muted);flex:none;width:10px}
+  .opt .mk{margin-left:auto;font:700 12px var(--mono);flex:none}
+  .opt.sel{border-color:var(--accent-line);background:var(--accent-soft)}
+  .opt.sel b{color:var(--accent)}
+  .opt.ok{border-color:color-mix(in srgb,var(--ok) 40%,transparent);background:color-mix(in srgb,var(--ok) 9%,transparent)}
+  .opt.ok .mk{color:var(--ok)}
+  .opt.no{border-color:color-mix(in srgb,var(--warn) 40%,transparent);background:color-mix(in srgb,var(--warn) 8%,transparent)}
+  .opt.no .mk{color:var(--warn)}
+  .picknote{margin:2px 12px 12px;font:500 12.5px var(--sans);color:var(--muted)}
+  /* 选择题的「对答案」：只露答案，不展开右栏 */
+  .ansline{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:10px 0 0;min-height:24px}
+  .ansbtn{border:0;background:none;color:var(--accent);font:500 12.5px var(--sans);padding:2px 2px;cursor:pointer}
+  .ansbtn:hover{text-decoration:underline}
+  .ansv{font:500 12px var(--mono);color:var(--ink);opacity:0;transition:opacity var(--dur-fast) var(--ease)}
+  .ansv.on{opacity:1}
+  .ansv em{font-style:normal;color:var(--ok);font-weight:700}
+  .picknote em{font:700 12px var(--mono);font-style:normal;color:var(--ink)}
+  .picknote .good{color:var(--ok);font-weight:700}
+  .picknote .bad{color:var(--warn);font-weight:700}
+
+  /* 两个抽屉改成线上 details.fold 那样的整行；右边那档是「同屏看解」的入口 */
+  .drawers{display:flex;flex-direction:column;gap:7px;margin-top:14px}
+  .dbox{border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;
+    transition:border-color var(--dur-fast) var(--ease),background var(--dur-fast) var(--ease)}
+  .dbox:hover{border-color:var(--line-strong);background:var(--subtle)}
+  .dtrig{width:100%;display:flex;align-items:center;gap:8px;border:0;background:none;padding:7px 12px;cursor:pointer;
+    font:500 13px var(--sans);color:var(--muted);text-align:left;white-space:nowrap;overflow:hidden}
+  .dtrig .ic{width:18px;height:18px;border-radius:999px;background:var(--subtle);color:var(--muted);display:grid;place-items:center;
+    font:700 10.5px var(--mono);flex:none}
+  .dbox:hover .dtrig .ic,.dbox.on .dtrig .ic{background:var(--accent-soft);color:var(--accent)}
+  .dbox.on{border-color:var(--accent-line)}
+  .dbox.on .dtrig{color:var(--body)}
+  .dtrig .lb{overflow:hidden;text-overflow:ellipsis}
+  .dtrig .hint{margin-left:auto;font:500 11px var(--mono);color:var(--faint);white-space:nowrap}
+
+  .split{width:0;opacity:0;pointer-events:none;flex:none;align-self:stretch;display:flex;align-items:center;justify-content:center;
+    cursor:col-resize;touch-action:none;transition:width var(--dur-slow) var(--ease),opacity var(--dur) var(--ease)}
+  .work.open .split{width:14px;opacity:1;pointer-events:auto}
+  .grip{width:3px;height:34px;border-radius:999px;background:var(--line-strong);
+    transition:height var(--dur) var(--ease),background var(--dur) var(--ease),width var(--dur) var(--ease)}
+  .split:hover .grip,.work.drag .grip{background:var(--accent);height:60px;width:4px}
+  /* 抓手热区：本身只有 3px 宽，触屏点不到，用伪元素在两侧各撑 10px */
+  .split::before{content:"";position:absolute;align-self:stretch;width:26px;height:100%;left:50%;transform:translateX(-50%)}
+  .split{position:relative}
+  .work.drag .left,.work.drag .right{transition:none}
+
+  .right{width:0;opacity:0;transform:translateX(14px);pointer-events:none;flex:none;min-width:0;height:100%;overflow:hidden;
+    transition:flex var(--dur-slow) var(--ease),opacity var(--dur) var(--ease) 60ms,transform var(--dur-slow) var(--ease) 40ms}
+  .work.open .right{flex:1;width:auto;opacity:1;transform:none;pointer-events:auto}
+  .rcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);height:100%;
+    display:flex;flex-direction:column;overflow:hidden}
+  .rhd{display:flex;align-items:center;gap:8px;padding:6px 12px;border-bottom:1px solid var(--line);
+    font:500 11.5px var(--mono);color:var(--muted)}
+  .rhd b{color:var(--ink);font-weight:700}
+  .rhd .mm{margin-left:auto;display:flex;gap:4px}
+  .rhd .mm button{border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);font:500 10px var(--mono);
+    color:var(--muted);padding:1px 5px;cursor:pointer}
+  .rhd .mm button.on{border-color:var(--accent-line);color:var(--accent);background:var(--accent-soft)}
+  .rbody{overflow:auto;flex:1;min-height:0;scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent}
+  .rbody::-webkit-scrollbar{width:5px}
+  .rbody::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:999px}
+  .hintbox{margin:9px 12px 0;border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 11px;
+    font-size:13.5px;line-height:1.8;color:var(--body)}
+  .hintbox h4{margin:0 0 3px;font:600 11.5px var(--mono);color:var(--muted)}
+  .solwrap{margin:9px 12px 12px;border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden}
+  .solrow{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:9px 12px;border-bottom:1px solid var(--line);
+    transition:background var(--dur) var(--ease)}
+  .solrow:last-child{border-bottom:0}
+  .solrow.hit{background:var(--accent-soft)}
+  .solrow .sl{font:700 11.5px var(--mono);color:var(--accent);padding-top:2px;white-space:nowrap}
+  .solrow .sb{font-size:14px;line-height:1.8;color:var(--ink);min-width:0}
+  .solrow .sb p{margin:0 0 2px}
+  .eq{margin:3px 0;overflow-x:auto;padding-bottom:1px}
+  .eq .katex-display{margin:.18em 0}
+  .solrow.ans .sb{font-weight:600}
+  /* 解答栏滚到底后继续下拉 → 收起 */
+  .rfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 12px;border-top:1px solid var(--line);
+    font:500 10.5px var(--mono);color:var(--faint);background:var(--bg)}
+  .rbody{overscroll-behavior:contain}
+   .pullhint{position:fixed;left:50%;top:0;transform:translateX(-50%) translateY(6px);
+    font:500 11px var(--mono);color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-line);
+    border-radius:999px;padding:3px 11px;opacity:0;transition:opacity var(--dur-fast) var(--ease),transform var(--dur-fast) var(--ease);
+    pointer-events:none;z-index:60}
+  .pullhint.on{opacity:1;transform:translateX(-50%) translateY(0)}
+  .pullhint b{font-weight:700}
+  .work.pulling .right{transition:none}
+
+
+  /* 窄屏：左右改成上下，题目在上、解答在下，仍然同屏 */
+  @media(max-width:1080px){
+    .kinfo{display:none}
+    .work.open{flex-direction:column;align-items:center}
+    .work{position:relative}
+    /* 开合两态、以及跨 1080 断点，题卡都是同一个 720（和线上卡宽、宽屏收起态一致），不再 718↔758 跳 40px */
+    .left{width:100%;max-width:720px}
+    .work.open .left{width:100%;max-width:720px;height:var(--ps-top,44%);flex:none}
+    /* 抓手只在展开态存在：收起后直接拿掉。否则它的宽度要从整行宽慢慢缩到 0，
+       这几十毫秒里它撑爆一行，居中对齐把题卡往左推再滑回来，就是「突然横向」 */
+    .split{transition:opacity var(--dur) var(--ease)}
+    .work:not(.open) .split{display:none}
+    .work.open .split{display:flex;align-self:center;width:100%;max-width:720px;height:18px;cursor:row-resize;touch-action:none}
+    .work.open .split::before{width:100%;height:40px}
+    .work.open .split .grip{width:48px;height:4px;background:var(--line-strong)}
+    .work.open .split:hover .grip,.work.open.drag .split .grip{width:76px;height:5px;background:var(--accent)}
+    .work.open .right{display:flex;width:100%;max-width:720px;height:auto;flex:1;transform:none}
+    .work.open .right .rcard{height:100%}
+    .work:not(.open) .right{display:none}
+    /* 窄屏收起走上下：底块往下滑出，而不是像分栏那样往右缩 */
+    .right{transform:translateY(26px)}
+    .work.closing .right{transition:transform 180ms var(--ease),opacity 150ms var(--ease)}
+    /* 收起时解答块先脱离文档流钉在原位，题目块立刻长满，
+       这样只有「解答往下滑出」一个动作，不会整页往下跳 */
+    .work.closing .left{height:100%}
+  }
+  /* 手机：顶栏只留品牌 + 搜索 + 组卷；strip 横向可滑、不显示滚动条 */
+  @media(max-width:760px){
+    .nav,.top-r .seg{display:none}
+    .ph-in h1{font-size:17px;white-space:normal;min-width:0}
+    .strip-in{overflow-x:auto;scrollbar-width:none}
+    .strip-in::-webkit-scrollbar{display:none}
+    .strip-r{display:none}
+    .cmeta .src{display:none}
+    .cmeta-r .mini{display:none}
+    .eq .katex{font-size:.93em}
+    .drawers{grid-template-columns:1fr}
+    .solrow{grid-template-columns:1fr;gap:2px}
+    .solrow .sl{padding-top:0;font-size:11px}
+    .hintbox{font-size:13px}
+  }
+  /* ── B 档（更松）：?density=b ─────────────────── */
+  body[data-density="b"] .top{height:56px}
+  body[data-density="b"] .ph-in{min-height:60px;padding:10px 16px 8px;gap:12px}
+  body[data-density="b"] .ph-in h1{font-size:25px}
+  body[data-density="b"] .back{font-size:12px}
+  body[data-density="b"] .kick{font-size:11px}
+  body[data-density="b"] .strip-in{min-height:44px;padding:7px 16px;gap:9px}
+  body[data-density="b"] .chip{height:28px;font-size:12.5px}
+  body[data-density="b"] .prog{font-size:11.5px}
+  body[data-density="b"] .bar{width:52px}
+  body[data-density="b"] .stage{padding:12px 16px 12px}
+  body[data-density="b"] .qcard{padding:15px 18px 13px}
+  @media(prefers-reduced-motion:reduce){.left,.right,.split,.bar i{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div class="brand"><i>μ</i><span>uecmath</span></div>
+    <nav class="nav">
+      <button type="button">题库</button><button type="button" class="on">章节</button>
+      <button type="button">笔记</button><button type="button">错题本</button><button type="button">说明</button>
+    </nav>
+    <div class="top-r">
+      <button class="pill" type="button">搜索</button>
+      <div class="seg"><button class="on" type="button">ZH</button><button type="button">EN</button></div>
+      <div class="seg"><button class="on" type="button">☀</button><button type="button">☾</button></div>
+      <button class="cta" type="button">组卷</button>
+    </div>
+  </div>
+</header>
+
+<div class="pagehead">
+  <div class="ph-in">
+    <a class="back" href="#" onclick="return false">← 换小节</a>
+    <h1>直角坐标系与直线</h1>
+    <span class="kick"><span class="kinfo">CH 01 · 7 小节 · 82 题 · </span><b class="vtag">样张 v3</b></span>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="strip-in">
+    <span class="prog"><span><b>0</b>/27 已做</span><span class="bar"><i></i></span></span>
+    <button class="chip on" type="button">1.1 直角坐标系 <em>27 +2</em></button>
+    <button class="chip" type="button">1.3 多边形的面积 <em>0 +2</em></button>
+    <button class="chip" type="button">1.4 直线的斜率 <em>0 +2</em></button>
+    <div class="strip-r">
+      <button class="chip on" type="button">全部</button>
+      <button class="chip" type="button">只看考题</button>
+      <button class="chip" type="button">未做</button>
+    </div>
+  </div>
+</div>
+
+<main class="stage">
+  <div class="work" id="work">
+    <section class="left" id="leftPane" aria-label="题目列表"></section>
+    <div class="split" id="split" role="separator" aria-orientation="vertical" title="拖动调整比例"><div class="grip"></div></div>
+    <section class="right" aria-label="提示与参考解">
+      <div class="rcard">
+        <div class="rhd"><b id="rno">Q10</b><span>提示与参考解</span>
+          <div class="mm"><button type="button" data-ratio="44" class="on">44/56</button><button type="button" data-ratio="50">50/50</button></div>
+        </div>
+        <div class="rbody" id="rightBody"></div>
+        <div class="rfoot"><span id="rread">左右 44% / 56%</span><span>再点同一小问或按 Esc 收起</span></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+const K = (tex, display) => katex.renderToString(tex, { throwOnError:false, displayMode:!!display });
+const $ = (s) => document.getElementById(s);
+const work = $('work');
+
+const Q = {
+  q10:{ no:'Q10', pos:'06/27', pct:'10%', lv:'L4',
+    src:'2026 · 吉隆坡循人中学 · 毕业考 · 点线距离、垂线与圆',
+    stem:`已知一点 ${K('P(2,-1)')} 与一条直线 ${K('l:2x-y+3=0')}，求：`,
+    parts:[
+      {id:'a1',lb:'(a)(i)', tx:`点 ${K('P')} 到直线 ${K('l')} 的距离。`, mk:'2%'},
+      {id:'a2',lb:'(a)(ii)',tx:`过点 ${K('P')} 且与直线 ${K('l')} 垂直的直线方程式。`, mk:'3%'},
+      {id:'b', lb:'(b)',    tx:`已知一圆经过点 ${K('A(1,2)')} 且与直线 ${K('2x-y+1=0')} 相切于点 ${K('P(1,3)')}。求此圆的方程式。`, mk:'5%'}
+    ],
+    hint:`(a) 直接代点到直线距离公式。(b) $P$ 是切点，圆心在过 $P$ 且垂直于切线的方向 $(2,-1)$ 上；设圆心后用半径 $=|CP|$ 与 $|CA|$ 相等解参数。`,
+    sol:[
+      {id:'a1',lb:'(a)(i)', body:`<p>代公式：</p><div class="eq">${K('d=\\dfrac{|2(2)-(-1)+3|}{\\sqrt{2^{2}+(-1)^{2}}}=\\dfrac{8}{\\sqrt5}=\\dfrac{8\\sqrt5}{5}\\approx3.58',1)}</div>`},
+      {id:'a2',lb:'(a)(ii)',body:`<p>${K('l')} 的斜率为 ${K('2')}，故所求斜率为 ${K('-\\tfrac12')}：</p><div class="eq">${K('y+1=-\\dfrac12(x-2)\\;\\Rightarrow\\;x+2y=0',1)}</div>`},
+      {id:'b', lb:'(b)',   body:`<p>圆心 ${K('C(1+2t,\\;3-t)')}，半径：</p><div class="eq">${K('r=\\dfrac{|2(1+2t)-(3-t)+1|}{\\sqrt5}=\\dfrac{|5t|}{\\sqrt5}=\\sqrt5\\,t\\;\\Rightarrow\\;r^{2}=5t^{2}',1)}</div>
+        <p>又 ${K('|CA|^{2}=r^{2}')}：</p><div class="eq">${K('(2t)^{2}+(1-t)^{2}=5t^{2}\\;\\Rightarrow\\;t=\\tfrac12',1)}</div>
+        <p>圆心 ${K('(2,\\tfrac52)')}$，${K('r^{2}=\\tfrac54')}$。</p>`},
+      {id:'ans',lb:'答案',ans:true,body:`<p>(a)(i) ${K('\\dfrac{8\\sqrt5}{5}')}　(a)(ii) ${K('x+2y=0')}　(b) ${K('(x-2)^{2}+(y-\\tfrac52)^{2}=\\tfrac54')}</p>`}
+    ]},
+  q11:{ no:'Q11', pos:'11/27', pct:'6%', lv:'L3',
+    src:'2026 · 芙蓉中华中学 · 毕业考 · 圆的方程与位置关系',
+    stem:`已知圆 ${K('C:x^{2}+y^{2}-4x-2y+1=0')}。`,
+    parts:[
+      {id:'a',lb:'(a)',tx:`求圆心与半径。`, mk:'3%'},
+      {id:'b',lb:'(b)',tx:`判断点 ${K('P(4,3)')} 与圆 ${K('C')} 的位置关系。`, mk:'3%'}
+    ],
+    hint:`先配方成标准式，再把点代进 $(x-a)^{2}+(y-b)^{2}$ 与 $r^{2}$ 比较。`,
+    sol:[
+      {id:'a',lb:'(a)',body:`<div class="eq">${K('(x-2)^{2}+(y-1)^{2}=4\\;\\Rightarrow\\;C(2,1),\\;r=2',1)}</div>`},
+      {id:'b',lb:'(b)',body:`<div class="eq">${K('|PC|^{2}=(4-2)^{2}+(3-1)^{2}=8>4=r^{2}',1)}</div><p>故 ${K('P')} 在圆外。</p>`},
+      {id:'ans',lb:'答案',ans:true,body:`<p>圆心 ${K('(2,1)')}$、${K('r=2')}$；点 ${K('P')} 在圆外。</p>`}
+    ]},
+  q16:{ no:'Q16', pos:'16/27', pct:'4%', lv:'L2', ans:'D',
+    src:'2026 · 大山脚日新独立中学 I · 毕业考 · 三点共线',
+    stem:`已知 ${K('A(-8,7)')}、${K('B(-p,p+1)')} 与 ${K('C(1,1)')} 三点共线，求 ${K('p')} 的值。`,
+    opts:[{k:'A',v:'-3'},{k:'B',v:'-2'},{k:'C',v:'3'},{k:'D',v:'2'}],
+    hint:`三点共线 ⇔ 两段斜率相等。取 $AC$ 与 $BC$ 各算一次，消去分母解 $p$。`,
+    sol:[
+      {id:'s1',lb:'斜率',body:`<div class="eq">${K('m_{AC}=\\dfrac{1-7}{1+8}=-\\dfrac23',1)}</div><div class="eq">${K('m_{BC}=\\dfrac{p}{-p-1}=-\\dfrac23\\;\\Rightarrow\\;-3p=-2p-2',1)}</div>`},
+      {id:'s2',lb:'求解',body:`<div class="eq">${K('-3p+2p=-2\\;\\Rightarrow\\;p=2',1)}</div>`},
+      {id:'ans',lb:'答案',ans:true,body:`<p>${K('p=2')}，选 (D)。</p>`}
+    ]}
+};
+const ORDER = ['q10','q11','q16'];
+const st = { active:'q10', open:false, hit:null, left:44, top:44, picked:{}, ansShown:{} };
+
+function cardHtml(qid){
+  const q = Q[qid];
+  const on = st.open && st.active === qid;
+  return `<article class="qcard${st.active===qid?' active':''}" data-q="${qid}">
+    <div class="chead">
+      <div class="cqno">
+        <span class="idx">${q.pos}</span><b>${q.no}</b><span class="pct">${q.pct}</span>
+        <span class="cmeta-r"><a href="#" onclick="return false">原卷 ↗</a><button class="mini" type="button">错题本</button><button class="mini" type="button">已做</button></span>
+      </div>
+      <div class="colophon"><span>${q.src.split(' · ')[0]}</span><span class="sep">·</span><span>${q.src.split(' · ').slice(1).join(' · ')}</span><span class="sep">·</span><span class="lv">高数一 · ${q.lv}</span></div>
+    </div>
+    <div class="tpcard">
+    <p class="stem">${q.stem}</p>
+    ${q.parts ? `<div class="parts">${q.parts.map(p=>`
+      <div class="part${st.open&&st.active===qid&&st.hit===p.id?' hit':''}" data-q="${qid}" data-part="${p.id}">
+        <span class="pid">${p.lb}</span><span class="ptx">${p.tx}</span>
+        <span class="pm">${p.mk}<i>再点收起</i></span></div>`).join('')}</div>`:''}
+    ${q.opts ? `<ol class="opts">${q.opts.map(o=>`<li class="opt${st.picked[qid]===o.k?' sel':''}" data-k="${o.k}" data-q="${qid}"><b>${o.k}</b><span>${K(o.v)}</span><span class="mk"></span></li>`).join('')}</ol>
+      <div class="ansline"><span class="ansv${st.ansShown[qid]?' on':''}">答案 <em>(${q.ans})</em></span>
+        <button class="ansbtn" type="button" data-q="${qid}">${st.ansShown[qid]?'收起答案':'对答案'}</button></div>`:''}
+    <div class="drawers">
+      <div class="dbox${on?' on':''}"><button class="dtrig" type="button" data-q="${qid}" data-open="hint">
+        <span class="ic">?</span><span class="lb">提示 · 卡住了再看</span><span class="hint">${on?"收起 ⇄":"平移展开 ⇄"}</span></button></div>
+      <div class="dbox${on?' on':''}"><button class="dtrig" type="button" data-q="${qid}" data-open="sol">
+        <span class="ic">=</span><span class="lb">参考解 · 对了答案再开</span><span class="hint">${on?"收起 ⇄":"平移展开 ⇄"}</span></button></div>
+    </div>
+    </div></article>`;
+}
+function rightHtml(){
+  const q = Q[st.active];
+  return `<div class="hintbox"><h4>${q.no} · 提示</h4>${q.hint.replace(/\$([^$]+)\$/g,(_,t)=>K(t))}</div>
+    <div class="solwrap">${q.sol.map(r=>`
+      <div class="solrow${r.ans?' ans':''}${st.hit===r.id?' hit':''}" data-sol="${r.id}">
+        <span class="sl">${r.lb}</span><span class="sb">${r.body}</span></div>`).join('')}</div>
+    ${q.opts ? `<div class="picknote" id="picknote"></div>` : ''}`;
+}
+function render(){
+  $('leftPane').innerHTML = `<div class="sect"><h2>1.1 直角坐标系</h2><span class="sn">27 +2</span></div>`
+    + ORDER.map(cardHtml).join('');
+  $('rightBody').innerHTML = rightHtml();
+  $('rno').textContent = Q[st.active].no;
+  work.classList.toggle('open', st.open);
+  work.style.setProperty('--ps-left', st.left + '%');
+  work.style.setProperty('--ps-top', st.top + '%');
+  label();
+  bind();
+  ORDER.forEach(paint);
+}
+function bind(){
+  document.querySelectorAll('.part').forEach(el => el.addEventListener('click', () => {
+    const qid = el.dataset.q, pid = el.dataset.part;
+    if (st.open && st.active===qid && st.hit===pid){ requestClose(); return; }
+    st.active = qid; st.open = true; st.hit = pid; render();
+    requestAnimationFrame(()=>{
+      document.querySelector(`.qcard[data-q="${qid}"]`)?.scrollIntoView({ block:'nearest' });
+      const t = document.querySelector(`.solrow[data-sol="${pid}"]`);
+      if (t) t.scrollIntoView({ block:'nearest', behavior:'smooth' });
+    });
+  }));
+  document.querySelectorAll('.dtrig').forEach(el => el.addEventListener('click', () => {
+    if (st.open && st.active === el.dataset.q){ requestClose(); return; }
+    st.active = el.dataset.q; st.open = true; st.hit = null; render();
+    requestAnimationFrame(()=>document.querySelector(`.qcard[data-q="${el.dataset.q}"]`)?.scrollIntoView({block:'nearest'}));
+  }));
+  document.querySelectorAll('.opt').forEach(el => el.addEventListener('click', () => {
+    const qid = el.dataset.q;
+    st.picked[qid] = el.dataset.k;
+    paint(qid);                      /* 只标记选了哪个，不展开、不滚动、不跳位 */
+  }));
+  document.querySelectorAll('.ansbtn').forEach(el => el.addEventListener('click', () => {
+    const qid = el.dataset.q;
+    st.ansShown[qid] = !st.ansShown[qid];        /* 就地切换，不重绘左栏，不跳位 */
+    el.textContent = st.ansShown[qid] ? '收起答案' : '对答案';
+    const v = el.parentElement.querySelector('.ansv');
+    if (v) v.classList.toggle('on', !!st.ansShown[qid]);
+    paint(qid);
+  }));
+}
+
+/* 选项标记：未展开时只显示「已选」；展开参考解后才判对错 */
+function paint(qid){
+  const q = Q[qid], card = document.querySelector(`.qcard[data-q="${qid}"]`);
+  if (!card) return;
+  const got = st.picked[qid];
+  const reveal = !!q.ans && (!!st.ansShown[qid] || (st.open && st.active === qid));
+  card.querySelectorAll('.opt').forEach(o => {
+    const mk = o.querySelector('.mk');
+    o.classList.toggle('sel', !!got && o.dataset.k === got);
+    o.classList.remove('ok', 'no');
+    if (mk) mk.textContent = '';
+    if (!reveal) return;
+    const isAns = o.dataset.k === q.ans, isPick = o.dataset.k === got;
+    if (isPick){ o.classList.add(isAns ? 'ok' : 'no'); if (mk) mk.textContent = isAns ? '✓' : '✗'; }
+    else if (isAns){ o.classList.add('ok'); if (mk) mk.textContent = '✓'; }
+  });
+  const note = $('picknote');
+  if (note && reveal){
+    const good = got === q.ans;
+    note.innerHTML = `你选 <em>(${got})</em>　<span class="${good ? 'good' : 'bad'}">${good ? '对' : '不对，正确答案是 (' + q.ans + ')'}</span>`;
+  }
+}
+function closeAll(){ st.open = false; st.hit = null; render(); }
+/* 窄屏所有收起都先走同一段「往下滑出 + 淡出」，再塌成单栏。
+   否则关闭瞬间宽度从 100% 塌到 0，读起来就是横向收缩。 */
+function requestClose(){
+  if (!st.open || work.classList.contains('closing')) return;
+  if (!vertical()){ closeAll(); return; }
+  work.classList.remove('pulling');
+  /* 钉住解答块：脱离文档流、留在原位，题目块长满时不会把它顶下去 */
+  const wr = work.getBoundingClientRect(), pr = pane.getBoundingClientRect();
+  pane.style.position = 'absolute';
+  pane.style.height = 'auto';
+  pane.style.top = Math.round(pr.top - wr.top) + 'px';
+  pane.style.left = '0';
+  pane.style.right = '0';
+  pane.style.margin = '0 auto';
+  work.classList.add('closing');
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    pane.style.transform = 'translateY(120px)';
+    pane.style.opacity = '0';
+    pullHint.classList.remove('on');
+  }));
+  setTimeout(() => {
+    work.classList.remove('closing', 'pulling');
+    pane.style.cssText = '';
+    closeAll();
+  }, 175);
+}
+
+const vertical = () => matchMedia('(max-width:1080px)').matches;
+function label(){
+  $('rread').textContent = vertical() ? `上下 ${st.top}% / ${100-st.top}%` : `左右 ${st.left}% / ${100-st.left}%`;
+}
+$('split').addEventListener('pointerdown', (e) => {
+  if (!st.open) return;
+  e.preventDefault(); work.classList.add('drag');
+  const topBefore = st.top, leftBefore = st.left, y0 = e.clientY;
+  const move = (ev) => {
+    const r = work.getBoundingClientRect();
+    if (vertical()){
+      const dy = ev.clientY - y0;
+      if (dy >= 12){
+        /* 往下拉 = 收起手势：解答整块跟着往下让位，不用先拉到比例极限 */
+        paintPull(dy - 12);
+      } else {
+        /* 往上拉 = 调比例 */
+        st.top = Math.max(28, Math.min(64, Math.round(((ev.clientY - r.top)/r.height)*100)));
+        work.style.setProperty('--ps-top', st.top + '%');
+        if (pullPx) clearPull();
+      }
+    } else {
+      st.left = Math.max(34, Math.min(60, Math.round(((ev.clientX - r.left)/r.width)*100)));
+      work.style.setProperty('--ps-left', st.left + '%');
+    }
+    label();
+  };
+  const up = () => {
+    work.classList.remove('drag');
+    removeEventListener('pointermove', move); removeEventListener('pointerup', up); removeEventListener('pointercancel', up);
+    const go = vertical() && pullPx >= CLOSE_AT;
+    if (go){ closeByPull(); return; }
+    clearPull();
+  };
+  addEventListener('pointermove', move); addEventListener('pointerup', up); addEventListener('pointercancel', up);
+});
+document.querySelectorAll('[data-ratio]').forEach(b => b.addEventListener('click', () => {
+  st.left = Number(b.dataset.ratio); work.style.setProperty('--ps-left', st.left + '%');
+  document.querySelectorAll('[data-ratio]').forEach(x => x.classList.toggle('on', x === b));
+  label();
+}));
+addEventListener('keydown', (e) => { if (e.key === 'Escape') requestClose(); });
+
+/* 按住中间抓手一直往下拉 → 收起解答（只在窄屏上下堆叠时生效） */
+const pane = document.querySelector('.right');
+const pullHint = document.createElement('div');
+pullHint.className = 'pullhint'; pullHint.innerHTML = '松手<b>收起解答</b>';
+document.body.appendChild(pullHint);
+const PULL_MAX = 96;
+const CLOSE_AT = 88;
+let pullPx = 0;
+function clearPull(){
+  pullPx = 0;
+  work.classList.remove('pulling');
+  pane.style.transform = ''; pane.style.opacity = '';
+  pullHint.classList.remove('on');
+}
+function paintPull(v){
+  if (!st.open || !vertical()){ clearPull(); return; }
+  pullPx = v;
+  work.classList.add('pulling');
+  const d = Math.min(v * 0.75, PULL_MAX);
+  pane.style.transform = `translateY(${d.toFixed(1)}px)`;
+  pane.style.opacity = String(Math.max(0.4, 1 - v / 260).toFixed(2));
+  /* 提示条浮在解答块上沿，跟着一起下移 */
+  pullHint.style.top = Math.round(pane.getBoundingClientRect().top - 28) + 'px';
+  pullHint.classList.toggle('on', v > 20);
+}
+/* 顺着手指的方向把解答继续往下滑出，再塌掉单栏；否则收尾那一下会横向闪 */
+function closeByPull(){
+  pullPx = 0;
+  pullHint.classList.remove('on');
+  work.classList.remove('pulling');   // 保留当前拉动位移当起点，不先回弹
+  requestClose();
+}
+
+
+const _d = new URLSearchParams(location.search).get("density");
+if (_d) document.body.dataset.density = _d;
+render();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
