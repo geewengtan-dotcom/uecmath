@@ -127,6 +127,7 @@
 .qp-hint{margin:9px 12px 0;border:1px solid var(--line,#e2d7c0);border-radius:var(--r-sm,6px);padding:8px 11px;
   font-size:13.5px;line-height:1.8;color:var(--body,#42382a)}
 .qp-hint h4{margin:0 0 3px;font:600 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050)}
+.qp-sol h4{margin:0;padding:8px 12px 0;font:600 11.5px var(--mono,"IBM Plex Mono",monospace);color:var(--muted,#6b6050)}
 .qp-hint .katex{font-size:.98em}
 
 /* 解答行沿用站内 .srow / .slabel / .stext 的既有外观，只把容器换成卡片 */

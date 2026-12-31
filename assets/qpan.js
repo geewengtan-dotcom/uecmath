@@ -201,6 +201,10 @@
     document.body.classList.add("qp-open");
 
     pane.querySelector(".qp-qno").textContent = partLabel ? `${qno} · ${partLabel}` : qno;
+    // 头部副标题跟着这一栏实际显示的内容走：点提示就写「提示」，不要永远挂「提示与参考解」
+    const subKind = kind === "hint" ? "提示" : kind === "sol" ? "参考解" : "提示与参考解";
+    pane.querySelector(".qp-sub").textContent = subKind;
+    pane.setAttribute("aria-label", subKind);
     body.innerHTML = '<div class="qp-skel"><i></i><i></i><i></i></div>';
     place(card);
     label();
@@ -215,12 +219,22 @@
 
     const hTxt = hintHtml ? cutByLabel(hintHtml, labels, partLabel) : "";
     const sTxt = solHtml ? pickRows(solHtml, partLabel) : "";
-    const hHead = partLabel ? `${partLabel} · 提示` : "提示";
+    // 正文里只有一段时不再重复小标题（头部已经写了类型）；两段都有才各自标「提示」「参考解」
+    const both = !!hTxt && !!sTxt;
+    const hHead = "提示";
+    const sHead = "参考解";
 
     body.innerHTML =
-      (hTxt ? `<div class="qp-hint"><h4>${hHead}</h4>${hTxt}</div>` : "") +
-      (sTxt ? `<div class="qp-sol">${sTxt}</div>` : "") ||
+      (hTxt ? `<div class="qp-hint">${both ? `<h4>${hHead}</h4>` : ""}${hTxt}</div>` : "") +
+      (sTxt ? `<div class="qp-sol">${both ? `<h4>${sHead}</h4>` : ""}${sTxt}</div>` : "") ||
       `<div class="qp-skel">这一题没有${needHint ? "提示" : ""}${needHint && needSol ? "与" : ""}${needSol ? "参考解" : ""}。</div>`;
+    pane.querySelector(".qp-sub").textContent = both
+      ? "提示与参考解"
+      : hTxt
+        ? "提示"
+        : sTxt
+          ? "参考解"
+          : subKind;
 
     st.open = true;
     pane.classList.remove("qp-ready");
