@@ -1,9 +1,9 @@
-/* _figgate.mjs —— 内联题图的静态闸门（补 Claude 复核要求的三条）
+/* check-figinline.mjs —— 内联题图的静态闸门（CI 里跟着 build 跑）
    1) 源 SVG 的 <style> 里不能有 @media / @keyframes / @font-face / @import / @supports
       —— 正则作用域化只认普通选择器，遇到 at-rule 会静默漏掉
    2) 构建产物里，内联图的 <style> 块内每条选择器都必须带 #fN 前缀（没有裸选择器漏出）
    3) 同页 #fN 唯一，且 style 引用的 id 都真实存在；每条内联 <svg> 都有 role + aria-label
-   用法: node archive\_figgate.mjs */
+   用法: node tools/check-figinline.mjs */
 import fs from "node:fs";
 import path from "node:path";
 

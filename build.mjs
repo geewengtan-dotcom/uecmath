@@ -71,12 +71,13 @@ const inlineFig = (slug, src, alt) => {
     return `<style>${scoped}</style>`;
   });
   /* 2) 根标签：补 id（上面 scoped 要用）与无障碍属性（<img> 原来的 alt 不能丢） */
+  const aria = esc(alt || "原卷图形").replace(/"/g, "&quot;");
   s = s.replace(/<svg\b([^>]*?)\s*>/i, (_m, attrs) => {
     const a = attrs.replace(/\s(?:id|role|aria-label)="[^"]*"/gi, "");
-    const aria = esc(alt || "原卷图形").replace(/"/g, "&quot;");
     return `<svg${a} id="${fid}" role="img" aria-label="${aria}">`;
   });
-  return `<span class="figsvg" tabindex="0">${s}</span>`;
+  /* 容器可聚焦、可点击，所以要有 button 语义，否则读屏只说「图片」不知道能放大 */
+  return `<span class="figsvg" tabindex="0" role="button" aria-label="放大题图">${s}</span>`;
 };
 
 const FIGDIMS = new Map();
@@ -2384,8 +2385,9 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
   /* S0 灰度：题图内联（L1）先只开下面这几页单题页。
      practice 页这里接不了 —— 它的卡片是 assets/topical.js?v=14 在客户端渲染的，
      构建期没有 qcard HTML 可内联；卷子页（papers）也留到 S1 之后。
-     灰度期只多一条 <link rel=stylesheet fig.css>，关掉就回到原来的 <img>。 */
-  const INLINE_FIG_ALL = false;
+     灰度期只多一条 <link rel=stylesheet fig.css>，关掉就回到原来的 <img>。
+     INLINE_FIG_ALL=1 可在本地一次全开，用来扫「所有有图页」的深色/亮块问题，不用改源码。 */
+  const INLINE_FIG_ALL = process.env.INLINE_FIG_ALL === "1";
   const INLINE_FIG_PAGES = new Set([
     "2026-sinmin-p2b-q29",          /* 大立体图 674×511（audit BUG-05 那张） */
     "2024-tsunjin-I-pre-p2jia-q1",  /* 三棱柱，源文件带 <style> 块，验作用域化 */

@@ -39,10 +39,13 @@
         hide(false);
       }
     });
-    /* 安卓返回键 / 手势返回：我们自己 push 过一条历史，pop 就等于「关掉放大层」 */
-    window.addEventListener("popstate", function () {
-      if (lb.classList.contains("on")) hide(true);
-      else pushed = false;
+    /* 安卓返回键 / 手势返回：pop 回来的是「进入放大层之前」那条历史，state 不是 {figlb:1}。
+       判这一条是为了防快速「关→开」的竞态：hide() 里的 back() 是异步的，用户若立刻再打开，
+       这条迟到的 pop 会落在新层上，此时 e.state 仍是 {figlb:1} —— 忽略它，别把新层关掉。 */
+    window.addEventListener("popstate", function (e) {
+      if (!lb.classList.contains("on")) { pushed = false; return; }
+      if (e.state && e.state.figlb) return;
+      hide(true);
     });
   }
 
@@ -67,8 +70,10 @@
       try { lastFocus.focus({ preventScroll: true }); } catch (e) { try { lastFocus.focus(); } catch (e2) {} }
     }
     if (pushed && !fromPop) {
+      /* back() 是异步的：这里只是「发出回退请求」，真正落地在下一个 popstate。
+         正在回退时又打开放大层的情况由 popstate 里的 state 判断兜住。 */
       pushed = false;
-      try { history.back(); } catch (e) { /* 历史不可用就直接关 */ }
+      try { history.back(); } catch (e) { /* 历史不可用就直接关，层已经收起了 */ }
       return;
     }
     pushed = false;

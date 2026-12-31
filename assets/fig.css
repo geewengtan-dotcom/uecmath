@@ -24,6 +24,18 @@
   --fig-warn: #e07a68;
 }
 
+/* 「跟随系统」时站点不写 data-theme，深色由 base.css 的 prefers-color-scheme 实现，
+   所以这里必须有同一份深色变量，否则系统深色下图里的浅蓝填充会是一块亮色。
+   用 :root:not([data-theme="light"]) 与 base.css 的判定保持同一条边界。 */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --fig-tint: rgba(125, 162, 245, .22);
+    --fig-tint-weak: rgba(125, 162, 245, .09);
+    --fig-accent: #7DA2F5;
+    --fig-warn: #e07a68;
+  }
+}
+
 /* ---------- 容器 ---------- */
 .figbox .figsvg {
   display: block;
@@ -39,6 +51,9 @@
   display: block;
   margin: 0 auto;
   color: var(--ink);        /* 让图里的 currentColor 跟着主题走 */
+  /* 图里 10 张的 <text> 根本没写 fill（默认黑），下面按色值覆盖的规则管不到，
+     这里给 svg 根一个墨色继承：写了 fill 属性的元素优先级更高，不受影响。 */
+  fill: currentColor;
 }
 
 /* 图注独立成行，不被 svg 的居中吃掉 */
@@ -110,6 +125,7 @@
   overflow: auto;
   -webkit-overflow-scrolling: touch;
   touch-action: pinch-zoom;
+  overscroll-behavior: contain;   /* 滚到头不把背景带着一起滚 */
   padding: 12px 10px 56px;
 }
 .figlb.on { display: flex; }
@@ -153,7 +169,8 @@
 }
 
 /* ---------- 打印 ---------- */
-/* 深色主题下打印：图要退回浅色变量，否则是深底深线 */
+/* 深色主题下打印：图要退回浅色变量，否则是深底深线。
+   两条都要写——手动深色看 data-theme，跟随系统看 prefers-color-scheme。 */
 @media print {
   :root[data-theme="dark"] {
     --ink: #1b1a17;
@@ -164,6 +181,19 @@
     --fig-accent: #1f6fb2;
     --fig-warn: #c0392b;
   }
+}
+@media print and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #1b1a17;
+    --body: #3b3934;
+    --sheet: #fff;
+    --fig-tint: #c9d6e3;
+    --fig-tint-weak: #eef2f6;
+    --fig-accent: #1f6fb2;
+    --fig-warn: #c0392b;
+  }
+}
+@media print {
   .figbox .figsvg { cursor: auto; }
   .figbox .figsvg svg { max-width: 100%; }
   .figbox .figsvg svg text { stroke: #fff; }
