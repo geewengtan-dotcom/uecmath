@@ -103,6 +103,15 @@
      提示体是双语两槽（每个槽一份完整文本），所以必须逐槽切，不能在两个槽之间切。 */
   function cutByLabel(html, labels, want) {
     if (!html || !want || labels.length < 2) return html;
+    try {
+      return cutByLabelInner(html, labels, want);
+    } catch {
+      // 后行断言在老 Safari（<16.4）会抛错：宁可整段显示，也不要让右栏停在骨架
+      return html;
+    }
+  }
+
+  function cutByLabelInner(html, labels, want) {
     const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     const re = new RegExp(`(?<=^|。|\\.|！|？|</p>|<br>)\\s*(?=${labels.map(esc).join("|")})`);
     const cutOne = (inner) => {
@@ -207,15 +216,14 @@
     });
   }
 
-  /* 打开后把题卡的头放到位：头部贴着上方的 sticky 栏下沿 12px，
-     既不钻到栏底下，也不会跑到屏幕很上面只剩题身。已经在舒适区就不动。 */
+  /* 打开后把题卡的头放到位：落点直接取该卡的 scroll-margin-top，
+     和 J/K、深链用的是同一条基准线，按一次 J 就能跳到下一题，不会"白按一次"。
+     已经在基准线附近（-4 ~ +72）就不动，免得无谓地扯一下画面。 */
   function alignCard(card) {
-    const bar = document.querySelector(".tpbar");
-    const bb = bar ? bar.getBoundingClientRect().bottom : 130;
+    const smt = parseFloat(getComputedStyle(card).scrollMarginTop) || 144;
     const r = card.getBoundingClientRect();
-    const ideal = bb + 12;
-    if (r.top >= ideal - 4 && r.top <= ideal + 72) return;
-    const y = Math.max(0, window.scrollY + r.top - ideal);
+    if (r.top >= smt - 4 && r.top <= smt + 72) return;
+    const y = Math.max(0, window.scrollY + r.top - smt);
     const reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
     window.scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" });
   }
@@ -289,8 +297,18 @@
     document.body.classList.add("qp-closing");
     const wide = !narrow();
     if (!wide) pinPane();
-    // 宽屏分两段：先让右栏原地淡出（宽度不动，避免文字重排），淡完再收窄容器与左列
-    else wideTimer = setTimeout(() => document.body.classList.add("qp-wideclosing"), 90);
+    // 宽屏分两段：先让右栏原地淡出（宽度不动，避免文字重排），淡完再收宽容器与左列
+    else {
+      clearTimeout(pxTimer); // 别让展开时那笔 % 复位在收起途中改掉列宽
+      const card = st.i != null ? main.querySelector(`.tpqcard[data-i="${st.i}"]`) : null;
+      const startW = card ? Math.round(card.getBoundingClientRect().width) : 0;
+      const endW = Math.min(760, innerWidth) - 40;
+      if (startW) document.documentElement.style.setProperty("--qp-left", startW + "px");
+      wideTimer = setTimeout(() => {
+        document.documentElement.style.setProperty("--qp-left", endW + "px");
+        document.body.classList.add("qp-wideclosing");
+      }, 90);
+    }
     requestAnimationFrame(() =>
       requestAnimationFrame(() => {
         pane.style.transform = wide ? "translateX(14px)" : "translateY(120px)";
