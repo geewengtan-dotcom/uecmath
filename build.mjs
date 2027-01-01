@@ -892,8 +892,9 @@ const qcard = (q, p, opt = {}) => {
             <div class="fold-body">${sol}</div>
           </details>` : "";
   const optsHtml = q.options ? `<ol class="opts">${opts}</ol>` : "";
+  /* 题图属于题目本身，跟题干同列（左列）；只有提示/另解/参考解/录入说明放右列。 */
   const bodyHtml = opt.side
-    ? `<div class="qmain">${stemHtml}${table}${parts}${optsHtml}</div><div class="qside">${issueHtml}${figHtml}${hintHtml}${altHtml}${solHtml}</div>`
+    ? `<div class="qmain">${stemHtml}${table}${parts}${optsHtml}${figHtml}</div><div class="qside">${issueHtml}${hintHtml}${altHtml}${solHtml}</div>`
     : `${stemHtml}${issueHtml}${table}${parts}${optsHtml}${figHtml}${hintHtml}${altHtml}${solHtml}`;
   return `
       <article class="qcard" id="${qAnchor}" data-qid="${qid}">
@@ -936,7 +937,12 @@ const SECTIONS = {
   "": { zh: "试卷一 · 选择题", en: "Paper 1 · Multiple choice" }
 };
 
-const withSections = (qs, p) => {
+/* P3b：48 份卷子页全量接入条件分栏（qside.css / qside.js）。
+   卷子页的折叠项默认收起，判据按「收起态」量卡高——初始视图不会因为分栏而变高；
+   逐题展开时左列 sticky 把题干（含题图）钉住，右列解答自己往下滚。 */
+const QSIDE_ALL_PAPERS = true;
+
+const withSections = (qs, p, opt = {}) => {
   let out = "";
   let cur = null;
   for (const q of qs) {
@@ -946,7 +952,7 @@ const withSections = (qs, p) => {
       const s = SECTIONS[key] || { zh: key, en: key };
       out += `<h2 class="sech" data-zh="${esc(s.zh)}" data-en="${esc(s.en)}">${esc(s.zh)}</h2>`;
     }
-    out += qcard(q, p);
+    out += qcard(q, p, opt);
   }
   return out;
 };
@@ -959,8 +965,8 @@ const paperHtml = (p) => {
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${p.year} ${esc(p.schoolEn || p.school)} · ${levelLabelEn(p)} · uecmath</title>
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}</head>
-<body data-lang="zh">
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}${QSIDE_ALL_PAPERS ? `<link rel="stylesheet" href="../assets/qside.css?v=2">` : ""}</head>
+<body data-lang="zh"${QSIDE_ALL_PAPERS ? ` data-qside="paper"` : ""}>
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
   <div class="wrap">
@@ -977,7 +983,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
     </div>
     ${qd ? `<div class="note"><b data-zh="已录入 ${qd.questions.length} 题" data-en="${qd.questions.length} questions catalogued">已录入 ${qd.questions.length} 题</b>
       <span data-zh="· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认；带「原卷存疑」标记的，卷面本身有问题，点开下面的「录入说明」看原文与本站的改法。原卷有学生笔迹，仅作参考。" data-en="· Each question has a collapsible hint; some have an alternative method. Answers computed during re-typesetting; those marked “needs review” are unconfirmed. Questions tagged “scan unclear” have a defect in the printed paper itself; open the editor’s note to see the original wording and what was changed.">· 每题下方有「提示」，卡住了再看；带绿色标记的题另附「另解」。答案由重排者逐题计算，标「待核对」的还没确认。原卷有学生笔迹，仅作参考。</span></div>
-      ${withSections(qd.questions, p)}`
+      ${withSections(qd.questions, p, QSIDE_ALL_PAPERS ? { side: true } : {})}`
     : `<div class="note" data-zh="这份卷还没录入题目，下面是扫描页，可直接点开看。" data-en="This paper has not been catalogued; the scans are below.">这份卷还没录入题目，下面是扫描页，可直接点开看。</div>`}
     <h2 style="font-family:var(--serif);font-size:18px;color:var(--ink);margin:26px 0 4px" data-zh="扫描页" data-en="Scanned pages">扫描页</h2>
     <div class="gallery">${gallery}</div>
@@ -997,6 +1003,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   });
 </script>
 ${LANGJS}
+${QSIDE_ALL_PAPERS ? `<script src="../assets/qside.js?v=2" defer></script>` : ""}
 </body></html>`;
 };
 
@@ -2316,7 +2323,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${QSIDE_SAMPLE.has(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=1">` : ""}</head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${QSIDE_SAMPLE.has(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=2">` : ""}</head>
 <body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
@@ -2327,7 +2334,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   </div>
 </main>
 ${LANGJS}
-${QSIDE_SAMPLE.has(id) ? `<script src="../assets/qside.js?v=1" defer></script>` : ""}
+${QSIDE_SAMPLE.has(id) ? `<script src="../assets/qside.js?v=2" defer></script>` : ""}
 </body></html>`;
   };
   QSINGLE.forEach(({ p, q }, i) => writeFileSync(join(ROOT, "q", `${qIdOf(p, q)}.html`), qPage(p, q, i), "utf8"));

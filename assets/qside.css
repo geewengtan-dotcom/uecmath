@@ -10,11 +10,13 @@
     gap: 22px;
     align-items: start;
   }
-  /* 题干常驻：右列滚到底时左列仍贴在视口上沿 */
+  /* 题干常驻：右列滚到底时左列仍贴在视口上沿之下。
+     站点顶栏是 fixed 的 57px（与 qpan.css 同一基准），sticky 必须让开它，
+     否则滚到卡底时题干最后几行会被顶栏盖住、题目看不到。 */
   .qcard.qside-on .qmain {
     min-width: 0;
     position: sticky;
-    top: 14px;
+    top: calc(57px + 12px);
   }
   .qcard.qside-on .qside { min-width: 0; }
   .qcard.qside-on .qside .fold:first-child { margin-top: 0; }
