@@ -21,6 +21,10 @@
   .qcard.qside-on .qside { min-width: 0; }
   .qcard.qside-on .qside .fold:first-child { margin-top: 0; }
 
+  /* 446px 列里的大公式（积分、求和、堆叠分数）自己独占一行，别跟中文挤在一行里
+     被从中间折断；标点由 qside.js 一起吸进块里。 */
+  .qcard.qside-on .qside-big { display: block; margin: 2px 0; }
+
   /* .qcard 原本是 overflow:hidden（裁剪圆角）。hidden 会把它变成一个不滚动的
      滚动容器，position:sticky 在里面完全失效。clip 不建立滚动容器，
      圆角裁剪照样生效，吸顶才能工作。旧浏览器不认 clip 时退回 hidden，只是不吸顶。 */
