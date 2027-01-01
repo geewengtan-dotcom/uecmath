@@ -23,6 +23,9 @@ data/*
 !data/drill.js
 !data/drill.json
 
+# 构建期自用的题号索引（182 KB）：只有 archive/q4-check.mjs 读，页面不加载
+assets/q-index.json
+
 # 调试残留截图
 preview-*.png
 live-*.png
