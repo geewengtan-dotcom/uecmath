@@ -862,7 +862,13 @@ const qcard = (q, p, opt = {}) => {
   const stemSrc = String(q.zh || q.en || "");
   let stemPlain = stemSrc.slice(0, 200);
   if ((stemPlain.match(/\$/g) || []).length % 2) stemPlain = stemPlain.slice(0, stemPlain.lastIndexOf("$")).trim() + "…";
-  const pageHref = p.pagesFiles && p.pagesFiles[q.page - 1] ? `../${p.pagesFiles[q.page - 1]}` : "";
+  /* 原卷扫描有时一面 PDF 拼了跨页两面（如 2023-jitsin-pre 的 p03 同时含原卷第 4、5 页），
+     这类题的 page 会越过页图数量；此时退回最后一页图，别让「原页」链接整条消失。 */
+  const pgN = Number(q.page);
+  const pgList = p.pagesFiles || [];
+  let pgFile = "";
+  if (Number.isFinite(pgN) && pgN >= 1 && pgList.length) pgFile = pgList[Math.min(pgN, pgList.length) - 1] || "";
+  const pageHref = pgFile ? `../${pgFile}` : "";
   /* ---- P3a：题干与解答条件分栏（只在 QSIDE_SAMPLE 列出的页面启用） ----
      左列 .qmain = 题干 + 表格 + 小问 + 选项；右列 .qside = 录入说明/图/提示/另解/参考解。
      两段各自的内部顺序、文本内容与原单栏版逐字相同，只是多了一层父节点。 */
@@ -938,9 +944,12 @@ const SECTIONS = {
 };
 
 /* P3b：48 份卷子页全量接入条件分栏（qside.css / qside.js）。
-   卷子页的折叠项默认收起，判据按「收起态」量卡高——初始视图不会因为分栏而变高；
-   逐题展开时左列 sticky 把题干（含题图）钉住，右列解答自己往下滚。 */
+   判据按「展开态」量：qside.js 在 DOMContentLoaded 把 details 全开，量完分栏/单栏两种卡高再复原，
+   只有「分栏后不变高」的卡才留双栏；逐题展开时左列 sticky 把题干（含题图）钉住，右列解答自己往下滚。 */
 const QSIDE_ALL_PAPERS = true;
+/* 构建期自检：原卷扫描有时一页 PDF 拼了跨页两面，题的 page 会越过页图数量，
+   这些题的「原页」链接只能退回最后一页图；这里把它们打出来，别让页码偏移悄悄过关。 */
+const PAGE_OVER = [];
 
 const withSections = (qs, p, opt = {}) => {
   let out = "";
@@ -959,6 +968,16 @@ const withSections = (qs, p, opt = {}) => {
 
 const paperHtml = (p) => {
   const qd = qmap.get(p.slug);
+  if (qd) {
+    const nPg = p.pagesFiles.length;
+    const over = qd.questions.filter((q) => Number.isFinite(Number(q.page)) && Number(q.page) > nPg);
+    if (over.length)
+      PAGE_OVER.push(
+        `${p.slug}：${over.length} 题页码越过 ${nPg} 张原卷页图（${over
+          .map((q) => `q${q.no}→p${q.page}`)
+          .join("、")}），原页链接已退回最后一页`
+      );
+  }
   const gallery = p.pagesFiles.map((f, i) => `
       <a href="../${f}" target="_blank" rel="noopener"><img src="../${f}" alt="第 ${i + 1} 页" loading="lazy"><span>p.${i + 1}</span></a>`).join("");
   return `<!DOCTYPE html>
@@ -2576,6 +2595,11 @@ if (process.env.ONLY) {
 }
 
 console.log(`built: index.html, about.html, ${papers.length} paper pages, ${CHAPTERS.length} chapter pages, ${rows.length - 1} questions`);
+if (PAGE_OVER.length) {
+  console.warn(`[warn] 原卷页码越界 ${PAGE_OVER.length} 份：`);
+  for (const w of PAGE_OVER) console.warn("   " + w);
+} else console.log("原页链接：全部 页码↔页图 对齐");
+
 
 
 
