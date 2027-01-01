@@ -41,6 +41,10 @@ const webpSize = (p) => {
    也拿不到页面的 @font-face —— 图里 773 处 KaTeX_Math 现在其实在走回退字体。
    净化只做三件事，颜色全部交给 assets/fig.css 的属性选择器覆盖，129 个源文件一个都不改。 */
 const INLINE_SEQ = { n: 0 };
+/* 题图资源版本号：<img> 引的 SVG 与 fig.css 都走 /assets/* 7 天长缓存，
+   改了源图 viewBox 或 fig.css 必须提这个号，否则老访客 7 天内还是旧图。
+   内联页不受影响（SVG 在 HTML 里），但未内联的位图 / 卷子页 / 回下岗仍靠它破缓存。 */
+const FIG_VER = 4;
 /* <style> 块里的颜色是"真 CSS"，优先级高于 fig.css 的属性选择器，所以必须在这一层就换掉，
    否则 j1 那种 text{fill:#111} / .cv{stroke:#222} 在深色下仍是深色线压在深底上。 */
 const FIG_PAINT = {
@@ -936,7 +940,7 @@ const qcard = (q, p, opt = {}) => {
   /* 题图：默认仍走 <img>（位图、以及没开内联的页面）；开了内联的 SVG 换成页面内 <svg>。
      读不到文件或净化失败就退回 <img>，不会让题目丢图。 */
   const figImg = q.figure
-    ? `<img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}"${(() => { const d = figDims(p.slug, q.figure.src); return d ? ` width="${d.w}" height="${d.h}"` : ""; })()} loading="lazy">`
+    ? `<img src="../assets/papers/${p.slug}/${q.figure.src}?v=${FIG_VER}" alt="${esc(q.figure.alt || "原卷图形")}"${(() => { const d = figDims(p.slug, q.figure.src); return d ? ` width="${d.w}" height="${d.h}"` : ""; })()} loading="lazy">`
     : "";
   const figInner = !q.figure
     ? ""
@@ -2422,7 +2426,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}${inlineOn(id) ? `<link rel="stylesheet" href="../assets/fig.css?v=3">` : ""}</head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}${inlineOn(id) ? `<link rel="stylesheet" href="../assets/fig.css?v=${FIG_VER}">` : ""}</head>
 <body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>

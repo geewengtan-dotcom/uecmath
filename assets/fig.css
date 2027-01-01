@@ -43,7 +43,7 @@
     --fig-accent: #7DA2F5; --fig-warn: #e07a68;
   }
   /* 压线标签描一圈纸色边（只在深色；浅色保持原图，光晕会啃断曲线） */
-  :root[data-theme="dark"] .figbox .figsvg svg text { paint-order: stroke; stroke: var(--sheet); stroke-width: 3px; stroke-linejoin: round; }
+  :root[data-theme="dark"] .figbox .figsvg svg text { paint-order: stroke; stroke: var(--sheet); stroke-width: 2px; stroke-linejoin: round; }
   :root[data-theme="dark"] .figbox .figsvg svg :is([fill="#111"], [fill="#1a1a1a"], [fill="#222"]) { fill: currentColor; }
   :root[data-theme="dark"] .figbox .figsvg svg :is([stroke="#111"], [stroke="#1a1a1a"], [stroke="#222"]) { stroke: currentColor; }
   :root[data-theme="dark"] .figbox .figsvg svg :is([stroke="#333"], [stroke="#444"]) { stroke: currentColor; opacity: .70; }
@@ -78,7 +78,7 @@
     --fig-accent: #7DA2F5; --fig-warn: #e07a68;
   }
   /* 压线标签描一圈纸色边（只在深色；浅色保持原图，光晕会啃断曲线） */
-  :root:not([data-theme="light"]) .figbox .figsvg svg text { paint-order: stroke; stroke: var(--sheet); stroke-width: 3px; stroke-linejoin: round; }
+  :root:not([data-theme="light"]) .figbox .figsvg svg text { paint-order: stroke; stroke: var(--sheet); stroke-width: 2px; stroke-linejoin: round; }
   :root:not([data-theme="light"]) .figbox .figsvg svg :is([fill="#111"], [fill="#1a1a1a"], [fill="#222"]) { fill: currentColor; }
   :root:not([data-theme="light"]) .figbox .figsvg svg :is([stroke="#111"], [stroke="#1a1a1a"], [stroke="#222"]) { stroke: currentColor; }
   :root:not([data-theme="light"]) .figbox .figsvg svg :is([stroke="#333"], [stroke="#444"]) { stroke: currentColor; opacity: .70; }
