@@ -35,6 +35,51 @@ const webpSize = (p) => {
 
 /* 题图尺寸：从 SVG 的 width/height 或 viewBox 取，写进 <img width height>，
    让浏览器在图片到达前就按比例留出高度（消掉 CLS）。读不到就返回 null，不猜。 */
+/* ---------- 题图内联（S0 灰度） ----------
+   把 <img src="…svg"> 换成页面里的 <svg>。理由不只是深色底：
+   <img> 引的 SVG 是一个独立文档，既拿不到页面的 CSS 变量（currentColor / --sheet），
+   也拿不到页面的 @font-face —— 图里 773 处 KaTeX_Math 现在其实在走回退字体。
+   净化只做三件事，颜色全部交给 assets/fig.css 的属性选择器覆盖，129 个源文件一个都不改。 */
+const INLINE_SEQ = { n: 0 };
+/* <style> 块里的颜色是"真 CSS"，优先级高于 fig.css 的属性选择器，所以必须在这一层就换掉，
+   否则 j1 那种 text{fill:#111} / .cv{stroke:#222} 在深色下仍是深色线压在深底上。 */
+const FIG_PAINT = {
+  "#111": "currentColor", "#1a1a1a": "currentColor", "#222": "currentColor", "#333": "currentColor", "#444": "currentColor",
+  "#555": "currentColor", "#666": "currentColor", "#777": "currentColor", "#888": "currentColor", "#999": "currentColor",
+  "#9aa6ae": "currentColor", "#8a97a6": "currentColor", "#9aa6b2": "currentColor",
+  "#fff": "var(--sheet)", "#ffffff": "var(--sheet)",
+  "#c9d6e3": "var(--fig-tint)", "#c9d8ec": "var(--fig-tint)", "#d9e2ef": "var(--fig-tint)", "#dbe4f0": "var(--fig-tint)",
+  "#cfe0f5": "var(--fig-tint)", "#dbe7f6": "var(--fig-tint)", "#8fa8c8": "var(--fig-tint)", "#a8bfdd": "var(--fig-tint)",
+  "#1f6fb2": "var(--fig-accent)", "#2b5d8c": "var(--fig-accent)", "#1f6feb": "var(--fig-accent)",
+  "#c0392b": "var(--fig-warn)",
+};
+const inlineFig = (slug, src, alt) => {
+  let s;
+  try { s = readFileSync(join(ROOT, "assets", "papers", slug, src), "utf8"); } catch { return ""; }
+  s = s.replace(/<\?xml[\s\S]*?\?>/gi, "").replace(/<!DOCTYPE[\s\S]*?>/gi, "")
+       .replace(/<!--[\s\S]*?-->/g, "").trim();
+  const fid = "f" + (++INLINE_SEQ.n);
+  /* 1) <style> 在 HTML 文档里是全局作用域的：j1 那种 text{fill:#111} 内联后会染掉整页正文，
+        所以把块内每条选择器都限定到本图 #fN 下；颜色同时换成主题变量。 */
+  s = s.replace(/<style\b[^>]*>([\s\S]*?)<\/style>/gi, (_m, css) => {
+    const scoped = css.replace(/([^{}]+)\{([^{}]*)\}/g, (_x, group, body) => {
+      const sels = group.split(",").map((x) => x.trim()).filter(Boolean).map((x) => `#${fid} ${x}`);
+      const paint = body.replace(/\b(fill|stroke)\s*:\s*(#[0-9a-fA-F]{3,6})/g,
+        (mm, prop, hex) => `${prop}:${FIG_PAINT[hex.toLowerCase()] || hex}`);
+      return `${sels.join(",")}{${paint.replace(/\s+/g, " ").trim()}}`;
+    });
+    return `<style>${scoped}</style>`;
+  });
+  /* 2) 根标签：补 id（上面 scoped 要用）与无障碍属性（<img> 原来的 alt 不能丢） */
+  const aria = esc(alt || "原卷图形").replace(/"/g, "&quot;");
+  s = s.replace(/<svg\b([^>]*?)\s*>/i, (_m, attrs) => {
+    const a = attrs.replace(/\s(?:id|role|aria-label)="[^"]*"/gi, "");
+    return `<svg${a} id="${fid}" role="img" aria-label="${aria}">`;
+  });
+  /* 容器可聚焦、可点击，所以要有 button 语义，否则读屏只说「图片」不知道能放大 */
+  return `<span class="figsvg" tabindex="0" role="button" aria-label="放大题图">${s}</span>`;
+};
+
 const FIGDIMS = new Map();
 const figDims = (slug, src) => {
   if (!slug || !src) return null;
@@ -878,10 +923,20 @@ const qcard = (q, p, opt = {}) => {
             <summary><span class="fico">!</span><span class="ftitle" data-zh="录入说明 · 原卷存疑" data-en="Editor's note · scan unclear">录入说明 · 原卷存疑</span><span class="fchev"></span></summary>
             <div class="fold-body">${biText(q.issue, q.issueEn)}</div>
           </details>` : "";
+  /* 题图：默认仍走 <img>（位图、以及没开内联的页面）；开了内联的 SVG 换成页面内 <svg>。
+     读不到文件或净化失败就退回 <img>，不会让题目丢图。 */
+  const figImg = q.figure
+    ? `<img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}"${(() => { const d = figDims(p.slug, q.figure.src); return d ? ` width="${d.w}" height="${d.h}"` : ""; })()} loading="lazy">`
+    : "";
+  const figInner = !q.figure
+    ? ""
+    : (opt.inline && /\.svg$/i.test(q.figure.src || "")
+        ? (inlineFig(p.slug, q.figure.src, q.figure.alt) || figImg)
+        : figImg);
   const figHtml = q.figure ? `<details class="fold fig">
             <summary><span class="fico">▣</span><span class="ftitle" data-zh="图 · 展开看题图" data-en="Figure">图 · 展开看题图</span><span class="fchev"></span></summary>
             <div class="fold-body figbox">
-              <img src="../assets/papers/${p.slug}/${q.figure.src}" alt="${esc(q.figure.alt || "原卷图形")}"${(() => { const d = figDims(p.slug, q.figure.src); return d ? ` width="${d.w}" height="${d.h}"` : ""; })()} loading="lazy">
+              ${figInner}
               ${hasCaption(q.figure) ? `<span class="figcap">${biText(figZh(q.figure), figEn(q.figure))}</span>` : ""}
             </div>
           </details>` : "";
@@ -2327,13 +2382,26 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
     "2025-chung-hwa-pre-p2yi4-q30"
   ]);
   const sideOn = (id) => QSIDE_ALL_SINGLE || QSIDE_SAMPLE.has(id);
+  /* S0 灰度：题图内联（L1）先只开下面这几页单题页。
+     practice 页这里接不了 —— 它的卡片是 assets/topical.js?v=14 在客户端渲染的，
+     构建期没有 qcard HTML 可内联；卷子页（papers）也留到 S1 之后。
+     灰度期只多一条 <link rel=stylesheet fig.css>，关掉就回到原来的 <img>。
+     INLINE_FIG_ALL=1 可在本地一次全开，用来扫「所有有图页」的深色/亮块问题，不用改源码。 */
+  const INLINE_FIG_ALL = process.env.INLINE_FIG_ALL === "1";
+  const INLINE_FIG_PAGES = new Set([
+    "2026-sinmin-p2b-q29",          /* 大立体图 674×511（audit BUG-05 那张） */
+    "2024-tsunjin-I-pre-p2jia-q1",  /* 三棱柱，源文件带 <style> 块，验作用域化 */
+    "2024-hinhua-II-q19",           /* 强调蓝 stroke，验 --fig-accent */
+    "2023-keat-hwa-q11"             /* 浅蓝区域填充，验 --fig-tint */
+  ]);
+  const inlineOn = (id) => INLINE_FIG_ALL || INLINE_FIG_PAGES.has(id);
   const NAVS = `display:flex;justify-content:space-between;gap:12px;margin:34px 0 40px;padding-top:16px;border-top:1px solid rgba(31,43,37,.14);font-size:14px`;
   const qPage = (p, q, i) => {
     const id = qIdOf(p, q);
     const prev = QSINGLE[i - 1], next = QSINGLE[i + 1];
     const stem = String(q.zh || q.en || "").replace(/\$[^$]*\$/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim().slice(0, 150);
     const label = q.label ?? q.no;
-    const body = qcard(q, p, { perm: false, side: sideOn(id) })
+    const body = qcard(q, p, { perm: false, side: sideOn(id), inline: inlineOn(id) })
       .replace(/<details class="fold/g, '<details open class="fold')
       .replace(/data-mk-url="papers\//g, 'data-mk-url="../papers/');
     const navLink = (t, sub) => (t
@@ -2345,7 +2413,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}</head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}${inlineOn(id) ? `<link rel="stylesheet" href="../assets/fig.css?v=2">` : ""}</head>
 <body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
@@ -2356,7 +2424,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   </div>
 </main>
 ${LANGJS}
-${sideOn(id) ? `<script src="../assets/qside.js?v=3" defer></script>` : ""}
+${sideOn(id) ? `<script src="../assets/qside.js?v=3" defer></script>` : ""}${inlineOn(id) ? `<script src="../assets/fig.js?v=2" defer></script>` : ""}
 </body></html>`;
   };
   QSINGLE.forEach(({ p, q }, i) => writeFileSync(join(ROOT, "q", `${qIdOf(p, q)}.html`), qPage(p, q, i), "utf8"));
