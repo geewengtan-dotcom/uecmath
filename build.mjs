@@ -2382,6 +2382,8 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
     const body = qcard(q, p, { perm: false, side: sideOn(id), inline: inlineOn(id) })
       .replace(/<details class="fold/g, '<details open class="fold')
       .replace(/data-mk-url="papers\//g, 'data-mk-url="../papers/');
+    /* fig.css/fig.js 只给真的内联出 SVG 的页：以渲染结果为准，位图题图和无图题都不引 */
+    const hasFigSvg = body.includes('class="figsvg"');
     const navLink = (t, sub) => (t
       ? `<a href="${qIdOf(t.p, t.q)}.html" style="text-decoration:none;color:inherit;max-width:46%"><span style="display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(31,43,37,.5)">${sub}</span><span style="display:block;margin-top:3px">${esc(t.p.year)} ${esc(t.p.school)} · Q${esc(String(t.q.label ?? t.q.no))}</span></a>`
       : `<span style="max-width:46%"></span>`);
@@ -2391,7 +2393,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}${inlineOn(id) ? `<link rel="stylesheet" href="../assets/fig.css?v=${FIG_VER}">` : ""}</head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}${hasFigSvg ? `<link rel="stylesheet" href="../assets/fig.css?v=${FIG_VER}">` : ""}</head>
 <body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>
@@ -2402,7 +2404,7 @@ ${header(p.school, "../", p.schoolEn || p.school, "papers")}
   </div>
 </main>
 ${LANGJS}
-${sideOn(id) ? `<script src="../assets/qside.js?v=3" defer></script>` : ""}${inlineOn(id) ? `<script src="../assets/fig.js?v=2" defer></script>` : ""}
+${sideOn(id) ? `<script src="../assets/qside.js?v=3" defer></script>` : ""}${hasFigSvg ? `<script src="../assets/fig.js?v=2" defer></script>` : ""}
 </body></html>`;
   };
   QSINGLE.forEach(({ p, q }, i) => writeFileSync(join(ROOT, "q", `${qIdOf(p, q)}.html`), qPage(p, q, i), "utf8"));
