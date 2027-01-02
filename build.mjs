@@ -135,12 +135,7 @@ const CH = new Map(CHAPTERS.map((c) => [c.no, c]));
 const SEC = new Map();
 for (const c of CHAPTERS) for (const s of c.sections) SEC.set(s.no, { ch: c.no, zh: s.zh, en: s.en });
 
-/* 题卡上的章徽标：中英各一套，指向章页 */
-const chChip = (no, label) => {
-  const c = CH.get(no);
-  if (!c) return "";
-  return `<a class="chip ch" href="../chapters/${c.id}.html" title="第 ${no} 章">${esc(label || c.zh)}</a>`;
-};
+/* 题卡上的章徽标：指向章页 */
 const chChipInline = (no) => {
   const c = CH.get(no);
   return c ? `<a class="cchip" href="../chapters/${c.id}.html">${no}</a>` : "";
@@ -928,7 +923,7 @@ const qcard = (q, p, opt = {}) => {
   let pgFile = "";
   if (Number.isFinite(pgN) && pgN >= 1 && pgList.length) pgFile = pgList[Math.min(pgN, pgList.length) - 1] || "";
   const pageHref = pgFile ? `../${pgFile}` : "";
-  /* ---- P3a：题干与解答条件分栏（只在 QSIDE_SAMPLE 列出的页面启用） ----
+  /* ---- P3a：题干与解答条件分栏（单题页全量启用；QSIDE_SAMPLE 仅为灰度回滚锚） ----
      左列 .qmain = 题干 + 表格 + 小问 + 选项；右列 .qside = 录入说明/图/提示/另解/参考解。
      两段各自的内部顺序、文本内容与原单栏版逐字相同，只是多了一层父节点。 */
   const stemHtml = q.en ? `<p class="stem" data-lang="en">${renderText(q.en)}</p>
@@ -1192,38 +1187,6 @@ const nqBtns = (pages, f, pre, collage) => {
   }
   if (!btns.length) return "";
   return `<div class="nidx">${btns.join("")}</div>`;
-};
-const noteIndexHtml = (no, f) => {
-  const o = ocrOf(f.file);
-  if (!o) return "";
-  return nqBtns(o.pages, f, `../notes/ch${String(no).padStart(2, "0")}`, o.collage);
-};
-
-/* 章页的笔记区：以页缩图为主体，题号缩成缩图下方的小字按钮 */
-const notePagesHtml = (no, f, o) => {
-  const pre = `../notes/ch${String(no).padStart(2, "0")}`;
-  const cid = String(no).padStart(2, "0");
-  const pmap = new Map(((o && o.pages) || []).map((p) => [p.page, p.anchors]));
-  const typedMap = new Map();
-  for (const t of noteTypedOf(no)) {
-    const k = `${t.date}|${t.page}`;
-    if (!typedMap.has(k)) typedMap.set(k, []);
-    typedMap.get(k).push(t);
-  }
-  return `<div class="notegrid">${f.pages.map((pg) => {
-    const m = /-p(\d+)\.webp$/.exec(pg);
-    const pn = m ? Number(m[1]) : 0;
-    const list = (pmap.get(pn) || []).slice().sort((x, z) => (x.y == null ? 9 : x.y) - (z.y == null ? 9 : z.y));
-    const chips = list.map((a, k) => {
-      const label = a.group && a.group.length ? a.group.join("·") : a.no;
-      const isPage = a.y == null || (o && o.collage);
-      return `<button class="nq${isPage ? " pageonly" : ""}" data-full="${pre}/${pg}" data-cap="${esc(f.date)} · ${esc(a.no)}"${isPage ? "" : ` data-y="${a.y}" data-y2="${y2of(list, k)}"`} title="${isPage ? "该题在此页（不裁图）" : "看该题"}">${esc(label)}</button>`;
-    }).join("");
-    const qJumps = (typedMap.get(`${f.date}|${pn}`) || []).map((t) =>
-      `<a class="npg-qjump" href="practice-${cid}.html#nq-${esc(t.date)}-p${t.page}-${esc(t.no)}" title="跳到对应考题 / Jump to question">→ ${esc(t.no)}</a>`
-    ).join("");
-    return `<figure class="npg" id="note-${esc(f.date)}-p${pn}"><button class="nthumb" data-full="${pre}/${pg}" data-cap="${esc(f.date)} · ${pn}/${f.pages.length}"><img loading="lazy" src="${pre}/${pg}" alt="${esc(f.date)} p${pn}"></button><figcaption class="npgb"><span class="npgn">p${pn}</span><span class="nqs">${chips}${qJumps ? `<span class="npg-jumps">${qJumps}</span>` : ""}</span></figcaption></figure>`;
-  }).join("")}</div>`;
 };
 
 /* 综合卷的题号索引：页图在 notes/mix/，锚点来自 data/notes-mix-ocr.json */
@@ -2390,6 +2353,8 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
   /* P3a：单题页条件分栏。1,401 页全量接入（先做过 3 页灰度），
      分栏与否仍由 qside.js 按卡高逐页决定；窄屏一律单栏。 */
   const QSIDE_ALL_SINGLE = true;
+  /* 回滚锚，勿删：把上面 QSIDE_ALL_SINGLE 改 false 就退回这 3 页灰度，
+     不用改第二处代码、也不用重建 1,401 页的逻辑。 */
   const QSIDE_SAMPLE = new Set([
     "2026-payfong-q4",
     "2023-peimin-p2yi4-q12",
