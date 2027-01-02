@@ -65,11 +65,21 @@ const inlineFig = (slug, src, alt) => {
     const scoped = css.replace(/([^{}]+)\{([^{}]*)\}/g, (_x, group, body) => {
       const sels = group.split(",").map((x) => x.trim()).filter(Boolean).map((x) => `#${fid} ${x}`);
       const paint = body.replace(/\b(fill|stroke)\s*:\s*(#[0-9a-fA-F]{3,6})/g,
-        (mm, prop, hex) => `${prop}:${FIG_PAINT[hex.toLowerCase()] || hex}`);
+        (mm, prop, hex) => {
+        const to = FIG_PAINT[hex.toLowerCase()];
+        if (!to) return `${prop}:${hex}`;
+        if (to === "var(--sheet)") return `${prop}:${to}`;
+        /* 浅色下不定义这些变量，落回原色；只有深色（fig.css）才给值 */
+        const v = to === "currentColor" ? "--fig-ink" : to.slice(4, -1);
+        return `${prop}:var(${v}, ${hex})`;
+      });
       return `${sels.join(",")}{${paint.replace(/\s+/g, " ").trim()}}`;
     });
     return `<style>${scoped}</style>`;
   });
+  /* KaTeX_Math 的数字是旧式字形（20、5x−20 会高低不齐），且 <img> 时代从没真正用上它。
+     内联后去掉，保持线上一直以来的字形（Times 系），标签位置也不偏移。 */
+  s = s.replace(/(['"]?)KaTeX_Math\1\s*,\s*/g, "");
   /* 2) 根标签：补 id（上面 scoped 要用）与无障碍属性（<img> 原来的 alt 不能丢） */
   const aria = esc(alt || "原卷图形").replace(/"/g, "&quot;");
   s = s.replace(/<svg\b([^>]*?)\s*>/i, (_m, attrs) => {
@@ -2382,12 +2392,11 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
     "2025-chung-hwa-pre-p2yi4-q30"
   ]);
   const sideOn = (id) => QSIDE_ALL_SINGLE || QSIDE_SAMPLE.has(id);
-  /* S0 灰度：题图内联（L1）先只开下面这几页单题页。
-     practice 页这里接不了 —— 它的卡片是 assets/topical.js?v=14 在客户端渲染的，
-     构建期没有 qcard HTML 可内联；卷子页（papers）也留到 S1 之后。
-     灰度期只多一条 <link rel=stylesheet fig.css>，关掉就回到原来的 <img>。
-     INLINE_FIG_ALL=1 可在本地一次全开，用来扫「所有有图页」的深色/亮块问题，不用改源码。 */
-  const INLINE_FIG_ALL = process.env.INLINE_FIG_ALL === "1";
+  /* 题图内联（L1）：所有有 SVG 题图的单题页默认开启（位图题图仍走 <img>）。
+     练习页（卡片由 assets/topical.js 在客户端渲染）与卷子页还没接。
+     回滚：构建环境设 INLINE_FIG_ALL=0，就只剩下面这 4 页灰度内联；
+     要完全回到 <img>，再把这个集合清空。 */
+  const INLINE_FIG_ALL = process.env.INLINE_FIG_ALL !== "0";
   const INLINE_FIG_PAGES = new Set([
     "2026-sinmin-p2b-q29",          /* 大立体图 674×511（audit BUG-05 那张） */
     "2024-tsunjin-I-pre-p2jia-q1",  /* 三棱柱，源文件带 <style> 块，验作用域化 */
@@ -2413,7 +2422,7 @@ for (const p of papers) for (const q of qmap.get(p.slug)?.questions || []) QSING
 <meta name="description" content="${esc(stem)}">
 <link rel="canonical" href="https://uecmath.geeweng-tan.workers.dev/q/${id}.html">
 ${FONTLINK}
-<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}${inlineOn(id) ? `<link rel="stylesheet" href="../assets/fig.css?v=2">` : ""}</head>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">${G_PAGE.link("../")}<link rel="stylesheet" href="../assets/qpage.css">${sideOn(id) ? `<link rel="stylesheet" href="../assets/qside.css?v=3">` : ""}${inlineOn(id) ? `<link rel="stylesheet" href="../assets/fig.css?v=3">` : ""}</head>
 <body data-lang="zh">
 ${header(p.school, "../", p.schoolEn || p.school, "papers")}
 <main>

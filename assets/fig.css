@@ -1,4 +1,4 @@
-/* fig.css v=1 —— 题图内联（S0 灰度）的统一皮肤
+/* fig.css v=3 —— 题图内联（S0 灰度）的统一皮肤
    只作用在 .figsvg（构建期把 <img src="…svg"> 换成页面内 <svg> 后的容器），
    位图题图与页面其它 SVG 完全不受影响。
 
@@ -9,32 +9,6 @@
       既解决深色刺眼，又不删元素（删了后面的线会穿出来）。
    3) 图里的 <text> 加主题色描边（原卷里标签压线的老毛病），深色下也读得清。
    配色值不改源文件，靠属性选择器覆盖（presentation attribute 优先级低于 CSS）。 */
-
-:root {
-  --fig-tint: #c9d6e3;        /* 浅蓝区域填充（27 处） */
-  --fig-tint-weak: #eef2f6;   /* 更浅的区域填充 */
-  --fig-accent: #1f6fb2;      /* 强调蓝（14 处） */
-  --fig-warn: #c0392b;        /* 红（5 处） */
-}
-
-[data-theme="dark"] {
-  --fig-tint: rgba(125, 162, 245, .22);
-  --fig-tint-weak: rgba(125, 162, 245, .09);
-  --fig-accent: #7DA2F5;
-  --fig-warn: #e07a68;
-}
-
-/* 「跟随系统」时站点不写 data-theme，深色由 base.css 的 prefers-color-scheme 实现，
-   所以这里必须有同一份深色变量，否则系统深色下图里的浅蓝填充会是一块亮色。
-   用 :root:not([data-theme="light"]) 与 base.css 的判定保持同一条边界。 */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --fig-tint: rgba(125, 162, 245, .22);
-    --fig-tint-weak: rgba(125, 162, 245, .09);
-    --fig-accent: #7DA2F5;
-    --fig-warn: #e07a68;
-  }
-}
 
 /* ---------- 容器 ---------- */
 .figbox .figsvg {
@@ -59,58 +33,80 @@
 /* 图注独立成行，不被 svg 的居中吃掉 */
 .figbox .figsvg + .figcap { display: block; }
 
-/* ---------- 文字 ---------- */
-/* 原卷图里标签常压在棱线/曲线上，加一圈纸面色描边就能读。
-   stroke-width 3px 对已有的 4px 光晕是轻微收窄，视觉一致。 */
-.figbox .figsvg svg text {
-  paint-order: stroke;
-  stroke: var(--sheet);
-  stroke-width: 3px;
-  stroke-linejoin: round;
-}
-
-/* ---------- 笔色 → currentColor ---------- */
-/* 原图本来就用几档灰表示层次（#111 主线、#333 次线、#999 轴/轻线），
-   这里按原色值分档给不透明度，浅色和深色下层次保持一致，不把灰阶抹平成一种。 */
-.figbox .figsvg svg :is([fill="#111"], [fill="#1a1a1a"], [fill="#222"]) { fill: currentColor; }
-.figbox .figsvg svg :is([stroke="#111"], [stroke="#1a1a1a"], [stroke="#222"]) { stroke: currentColor; }
-
-.figbox .figsvg svg :is([stroke="#333"], [stroke="#444"]) { stroke: currentColor; opacity: .70; }
-.figbox .figsvg svg :is([stroke="#555"], [stroke="#666"]) { stroke: currentColor; opacity: .60; }
-.figbox .figsvg svg :is([stroke="#777"], [stroke="#888"], [stroke="#999"],
+/* ---------- 颜色覆盖：只在屏幕深色下 ----------
+   浅色和打印完全按源图原色（阴影深浅是题意的一部分）。
+   两条深色路径要各写一遍：手动切换写 data-theme；「跟随系统」不写，靠 prefers-color-scheme。
+   原图的灰阶层次在深色下按原色值分档给不透明度；填充侧的灰只换色。 */
+@media screen {
+  :root[data-theme="dark"] {
+    --fig-ink: currentColor; --fig-tint: rgba(125, 162, 245, .22); --fig-tint-weak: rgba(125, 162, 245, .09);
+    --fig-accent: #7DA2F5; --fig-warn: #e07a68;
+  }
+  /* 压线标签描一圈纸色边（只在深色；浅色保持原图，光晕会啃断曲线） */
+  :root[data-theme="dark"] .figbox .figsvg svg text { paint-order: stroke; stroke: var(--sheet); stroke-width: 3px; stroke-linejoin: round; }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([fill="#111"], [fill="#1a1a1a"], [fill="#222"]) { fill: currentColor; }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([stroke="#111"], [stroke="#1a1a1a"], [stroke="#222"]) { stroke: currentColor; }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([stroke="#333"], [stroke="#444"]) { stroke: currentColor; opacity: .70; }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([stroke="#555"], [stroke="#666"]) { stroke: currentColor; opacity: .60; }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([stroke="#777"], [stroke="#888"], [stroke="#999"],
                          [stroke="#9aa6ae"], [stroke="#8a97a6"], [stroke="#9aa6b2"]) {
   stroke: currentColor;
-  opacity: .45;
-}
-/* 填充侧的灰（小方块、实心点、箭头）：只换色，不加透明度，避免把实心色块冲淡 */
-.figbox .figsvg svg :is([fill="#333"], [fill="#444"], [fill="#555"], [fill="#666"],
+  opacity: .45; }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([fill="#333"], [fill="#444"], [fill="#555"], [fill="#666"],
                          [fill="#777"], [fill="#888"], [fill="#999"]) { fill: currentColor; }
-
-/* ---------- 白 ---------- */
-/* 整图白底矩形、遮线白多边形、文字白光晕，全部换成纸面背景色 */
-.figbox .figsvg svg :is([fill="#fff"], [fill="#ffffff"]) { fill: var(--sheet); }
-.figbox .figsvg svg :is([stroke="#fff"], [stroke="#ffffff"]) { stroke: var(--sheet); }
-
-/* ---------- 浅蓝区域填充（两档） ---------- */
-.figbox .figsvg svg :is([fill="#c9d6e3"], [fill="#c9d8ec"], [fill="#d9e2ef"], [fill="#dbe4f0"],
+  :root[data-theme="dark"] .figbox .figsvg svg :is([fill="#fff"], [fill="#ffffff"]) { fill: var(--sheet); }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([stroke="#fff"], [stroke="#ffffff"]) { stroke: var(--sheet); }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([fill="#c9d6e3"], [fill="#c9d8ec"], [fill="#d9e2ef"], [fill="#dbe4f0"],
                           [fill="#cfe0f5"], [fill="#dbe7f6"], [fill="#8fa8c8"], [fill="#a8bfdd"]) {
-  fill: var(--fig-tint);
-}
-.figbox .figsvg svg :is([fill="#dfe4ea"], [fill="#cfd6de"], [fill="#eef2f6"], [fill="#d3dae2"],
+  fill: var(--fig-tint); }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([fill="#dfe4ea"], [fill="#cfd6de"], [fill="#eef2f6"], [fill="#d3dae2"],
                           [fill="#f7f9fb"], [fill="#dfe7ee"], [fill="#f4f6f9"], [fill="#eef1f5"],
                           [fill="#f2f5f8"], [fill="#e9edf2"], [fill="#cfcfcf"], [fill="#eef4fb"],
                           [fill="#e8eef7"], [fill="#dbe3ec"], [fill="#f5f7fa"], [fill="#dcdcdc"],
                           [fill="#e9e9e9"], [fill="#eaf1fa"], [fill="#eef1f4"], [fill="#eef3f8"],
                           [fill="#eef3fb"], [fill="#eef3fa"], [fill="#d8dee6"], [fill="#dde7f4"],
                           [fill="#e6ebf1"]) {
-  fill: var(--fig-tint-weak);
+  fill: var(--fig-tint-weak); }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([fill="#1f6fb2"], [fill="#2b5d8c"], [fill="#1f6feb"]) { fill: var(--fig-accent); }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([stroke="#1f6fb2"], [stroke="#2b5d8c"], [stroke="#1f6feb"]) { stroke: var(--fig-accent); }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([fill="#c0392b"]) { fill: var(--fig-warn); }
+  :root[data-theme="dark"] .figbox .figsvg svg :is([stroke="#c0392b"]) { stroke: var(--fig-warn); }
 }
-
-/* ---------- 强调蓝 / 红 ---------- */
-.figbox .figsvg svg :is([fill="#1f6fb2"], [fill="#2b5d8c"], [fill="#1f6feb"]) { fill: var(--fig-accent); }
-.figbox .figsvg svg :is([stroke="#1f6fb2"], [stroke="#2b5d8c"], [stroke="#1f6feb"]) { stroke: var(--fig-accent); }
-.figbox .figsvg svg :is([fill="#c0392b"]) { fill: var(--fig-warn); }
-.figbox .figsvg svg :is([stroke="#c0392b"]) { stroke: var(--fig-warn); }
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --fig-ink: currentColor; --fig-tint: rgba(125, 162, 245, .22); --fig-tint-weak: rgba(125, 162, 245, .09);
+    --fig-accent: #7DA2F5; --fig-warn: #e07a68;
+  }
+  /* 压线标签描一圈纸色边（只在深色；浅色保持原图，光晕会啃断曲线） */
+  :root:not([data-theme="light"]) .figbox .figsvg svg text { paint-order: stroke; stroke: var(--sheet); stroke-width: 3px; stroke-linejoin: round; }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([fill="#111"], [fill="#1a1a1a"], [fill="#222"]) { fill: currentColor; }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([stroke="#111"], [stroke="#1a1a1a"], [stroke="#222"]) { stroke: currentColor; }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([stroke="#333"], [stroke="#444"]) { stroke: currentColor; opacity: .70; }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([stroke="#555"], [stroke="#666"]) { stroke: currentColor; opacity: .60; }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([stroke="#777"], [stroke="#888"], [stroke="#999"],
+                         [stroke="#9aa6ae"], [stroke="#8a97a6"], [stroke="#9aa6b2"]) {
+  stroke: currentColor;
+  opacity: .45; }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([fill="#333"], [fill="#444"], [fill="#555"], [fill="#666"],
+                         [fill="#777"], [fill="#888"], [fill="#999"]) { fill: currentColor; }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([fill="#fff"], [fill="#ffffff"]) { fill: var(--sheet); }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([stroke="#fff"], [stroke="#ffffff"]) { stroke: var(--sheet); }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([fill="#c9d6e3"], [fill="#c9d8ec"], [fill="#d9e2ef"], [fill="#dbe4f0"],
+                          [fill="#cfe0f5"], [fill="#dbe7f6"], [fill="#8fa8c8"], [fill="#a8bfdd"]) {
+  fill: var(--fig-tint); }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([fill="#dfe4ea"], [fill="#cfd6de"], [fill="#eef2f6"], [fill="#d3dae2"],
+                          [fill="#f7f9fb"], [fill="#dfe7ee"], [fill="#f4f6f9"], [fill="#eef1f5"],
+                          [fill="#f2f5f8"], [fill="#e9edf2"], [fill="#cfcfcf"], [fill="#eef4fb"],
+                          [fill="#e8eef7"], [fill="#dbe3ec"], [fill="#f5f7fa"], [fill="#dcdcdc"],
+                          [fill="#e9e9e9"], [fill="#eaf1fa"], [fill="#eef1f4"], [fill="#eef3f8"],
+                          [fill="#eef3fb"], [fill="#eef3fa"], [fill="#d8dee6"], [fill="#dde7f4"],
+                          [fill="#e6ebf1"]) {
+  fill: var(--fig-tint-weak); }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([fill="#1f6fb2"], [fill="#2b5d8c"], [fill="#1f6feb"]) { fill: var(--fig-accent); }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([stroke="#1f6fb2"], [stroke="#2b5d8c"], [stroke="#1f6feb"]) { stroke: var(--fig-accent); }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([fill="#c0392b"]) { fill: var(--fig-warn); }
+  :root:not([data-theme="light"]) .figbox .figsvg svg :is([stroke="#c0392b"]) { stroke: var(--fig-warn); }
+}
 
 /* ---------- 点击放大（窄屏「标注缩到 4px」靠它解决） ----------
    图现在是 DOM 节点，放大就是克隆一份铺满视口，不用动只认 <img> 的灯箱。
@@ -176,10 +172,6 @@
     --ink: #1b1a17;
     --body: #3b3934;
     --sheet: #fff;
-    --fig-tint: #c9d6e3;
-    --fig-tint-weak: #eef2f6;
-    --fig-accent: #1f6fb2;
-    --fig-warn: #c0392b;
   }
 }
 @media print and (prefers-color-scheme: dark) {
@@ -187,15 +179,10 @@
     --ink: #1b1a17;
     --body: #3b3934;
     --sheet: #fff;
-    --fig-tint: #c9d6e3;
-    --fig-tint-weak: #eef2f6;
-    --fig-accent: #1f6fb2;
-    --fig-warn: #c0392b;
   }
 }
 @media print {
   .figbox .figsvg { cursor: auto; }
   .figbox .figsvg svg { max-width: 100%; }
-  .figbox .figsvg svg text { stroke: #fff; }
   .figlb { display: none !important; }
 }
