@@ -44,7 +44,7 @@ const INLINE_SEQ = { n: 0 };
 /* 题图资源版本号：<img> 引的 SVG 与 fig.css 都走 /assets/* 7 天长缓存，
    改了源图 viewBox 或 fig.css 必须提这个号，否则老访客 7 天内还是旧图。
    内联页不受影响（SVG 在 HTML 里），但未内联的位图 / 卷子页 / 回下岗仍靠它破缓存。 */
-const FIG_VER = 4;
+const FIG_VER = 5;
 /* <style> 块里的颜色是"真 CSS"，优先级高于 fig.css 的属性选择器，所以必须在这一层就换掉，
    否则 j1 那种 text{fill:#111} / .cv{stroke:#222} 在深色下仍是深色线压在深底上。 */
 const FIG_PAINT = {
