@@ -1,31 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420" font-family="Times New Roman, serif" font-size="15">
 <style>text{fill:#111}.lbl{font-style:italic;font-size:16}.sm{font-size:13}.ax{stroke:#333;stroke-width:1.2;fill:none}.cv{stroke:#222;stroke-width:1.6;fill:none}.hl{stroke:#222;stroke-width:1.0;fill:none}.dash{stroke:#666;stroke-width:1.0;stroke-dasharray:5 4;fill:none}.sh{fill:#dbe4f0;stroke:none}</style>
 <rect width="560" height="420" fill="#fff"/>
-<polygon class="hl" points="520.0,370.0 320.0,370.0 320.0,170.0 520.0,170.0"/>
-<polygon class="cv" points="300.0,250.0 100.0,250.0 300.0,50.0"/>
-<line class="cv" x1="300.0" y1="250.0" x2="520.0" y2="370.0"/>
-<line class="cv" x1="100.0" y1="250.0" x2="320.0" y2="370.0"/>
-<line class="cv" x1="300.0" y1="50.0" x2="520.0" y2="170.0"/>
-<line class="cv" x1="320.0" y1="370.0" x2="320.0" y2="170.0"/>
-<line class="cv" x1="320.0" y1="170.0" x2="520.0" y2="170.0"/>
-<line class="dash" x1="520.0" y1="170.0" x2="320.0" y2="370.0"/>
-<polyline class="hl" points="509.0,370.0 509.0,359.0 520.0,359.0"/>
-<line class="hl" x1="410.0" y1="110.0" x2="100.0" y2="250.0"/>
-<line class="hl" x1="410.0" y1="110.0" x2="320.0" y2="170.0"/>
-<circle cx="520.0" cy="370.0" r="2.6" fill="#222"/>
-<text x="534" y="386" class="lbl" text-anchor="middle">D</text>
-<circle cx="320.0" cy="370.0" r="2.6" fill="#222"/>
-<text x="312" y="388" class="lbl" text-anchor="middle">E</text>
-<circle cx="520.0" cy="170.0" r="2.6" fill="#222"/>
-<text x="534" y="164" class="lbl" text-anchor="middle">F</text>
-<circle cx="320.0" cy="170.0" r="2.6" fill="#222"/>
-<text x="308" y="164" class="lbl" text-anchor="middle">G</text>
-<circle cx="300.0" cy="250.0" r="2.6" fill="#222"/>
-<text x="286" y="254" class="lbl" text-anchor="middle">A</text>
-<circle cx="100.0" cy="250.0" r="2.6" fill="#222"/>
-<text x="86" y="264" class="lbl" text-anchor="middle">B</text>
-<circle cx="300.0" cy="50.0" r="2.6" fill="#222"/>
-<text x="308" y="42" class="lbl" text-anchor="middle">C</text>
-<circle cx="410.0" cy="110.0" r="2.6" fill="#222"/>
-<text x="406.0" y="98.0" class="lbl" text-anchor="middle">K</text>
+<line class="cv" x1="57.0" y1="331.0" x2="174.0" y2="351.0"/>
+<line class="cv" x1="174.0" y1="351.0" x2="60.0" y2="164.0"/>
+<line class="cv" x1="60.0" y1="164.0" x2="57.0" y2="331.0"/>
+<line class="dash" x1="57.0" y1="331.0" x2="383.0" y2="237.0"/>
+<line class="cv" x1="174.0" y1="351.0" x2="500.0" y2="257.0"/>
+<line class="cv" x1="60.0" y1="164.0" x2="386.0" y2="70.0"/>
+<line class="dash" x1="383.0" y1="237.0" x2="500.0" y2="257.0"/>
+<line class="dash" x1="500.0" y1="257.0" x2="503.0" y2="90.0"/>
+<line class="dash" x1="503.0" y1="90.0" x2="386.0" y2="70.0"/>
+<line class="dash" x1="386.0" y1="70.0" x2="383.0" y2="237.0"/>
+<line class="hl" x1="174.0" y1="351.0" x2="223.0" y2="117.0"/>
+<line class="hl" x1="223.0" y1="117.0" x2="503.0" y2="90.0"/>
+<line class="cv" x1="386.0" y1="70.0" x2="500.0" y2="257.0"/>
+<polyline class="hl" points="69.8,333.2 70.0,320.2 57.2,318.0"/>
+<polyline class="hl" points="59.8,177.0 72.3,173.4 72.5,160.4"/>
+<polyline class="hl" points="490.2,87.8 490.0,100.8 502.8,103.0"/>
+<circle cx="57.0" cy="331.0" r="2.6" fill="#222"/>
+<text x="39.0" y="353.0" class="lbl" text-anchor="middle">A</text>
+<circle cx="174.0" cy="351.0" r="2.6" fill="#222"/>
+<text x="168.0" y="371.0" class="lbl" text-anchor="middle">B</text>
+<circle cx="60.0" cy="164.0" r="2.6" fill="#222"/>
+<text x="44.0" y="154.0" class="lbl" text-anchor="middle">C</text>
+<circle cx="383.0" cy="237.0" r="2.6" fill="#222"/>
+<text x="369.0" y="255.0" class="lbl" text-anchor="middle">D</text>
+<circle cx="500.0" cy="257.0" r="2.6" fill="#222"/>
+<text x="516.0" y="271.0" class="lbl" text-anchor="middle">E</text>
+<circle cx="386.0" cy="70.0" r="2.6" fill="#222"/>
+<text x="386.0" y="56.0" class="lbl" text-anchor="middle">F</text>
+<circle cx="503.0" cy="90.0" r="2.6" fill="#222"/>
+<text x="519.0" y="84.0" class="lbl" text-anchor="middle">G</text>
+<circle cx="223.0" cy="117.0" r="2.6" fill="#222"/>
+<text x="209.0" y="109.0" class="lbl" text-anchor="middle">K</text>
 </svg>
